@@ -1,0 +1,2258 @@
+[
+ {
+  "id": "TK-DAH-64AC86C9",
+  "anki_guid": "Ev0+N:hCZ2",
+  "upstream_nid": 1793887284895,
+  "status": "raw",
+  "text": "Kolorektal kanserlerde tümörün submukozayı aşarak yalnızca {{c1::muskularis propriayı::Tümör Evresi (T)}} invaze etmesi evrelemede T2 olarak tanımlanır.",
+  "spot": "Tümörün derinlik invazyonunda: T1 submukoza, T2 muskularis propria, T3 subseroza/perikolik yağ dokusu, T4 seroza perforasyonu veya komşu organ tutulumudur.",
+  "ayirici": [
+   {
+    "terim": "T1",
+    "aciklama": "Submukoza sınırlı tutulum"
+   },
+   {
+    "terim": "T2",
+    "aciklama": "Muskularis propria katmanı tutulumu"
+   },
+   {
+    "terim": "T3",
+    "aciklama": "Subseroza veya peritonize olmayan perikolik doku invazyonu"
+   },
+   {
+    "terim": "T4",
+    "aciklama": "Visseral periton perforasyonu veya direkt organ invazyonu"
+   }
+  ],
+  "kodlama": "T2 = Tabaka 2 (Muskularis propria)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi",
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::01_Akut_Apandisit_Divertikülit_Volvulus_ve_Kolorektal_Kanserler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-6A70B00F",
+  "anki_guid": "g!]Oa{T!WH",
+  "upstream_nid": 1793888194820,
+  "status": "raw",
+  "text": "Crohn hastalığında bağırsak tutulumu segmenter olup, lezyonlar arasında sağlam mukoza alanlarının kalması {{c1::skip lezyon::Patolojik özellik}} olarak adlandırılır.",
+  "spot": "Transmural inflamasyon ve granülom oluşumu ile seyreden kronik inflamatuar süreç.",
+  "ayirici": [
+   {
+    "terim": "Crohn",
+    "aciklama": "Transmural tutulum, skip lezyonlar."
+   },
+   {
+    "terim": "Ülseratif kolit",
+    "aciklama": "Mukozal tutulum, sürekli yayılım."
+   }
+  ],
+  "kodlama": "Crohn = Skip lezyon = Transmural",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::01_Özofagus_Mide_Peptik_Ülser_GİS_Kanama_Malabsorpsiyon_ve_İBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-7650F3DE",
+  "anki_guid": "F#~i@KT=@2",
+  "upstream_nid": 1793894735115,
+  "status": "raw",
+  "text": "Kolorektal adenokarsinomlarda tedavi planlamasında KRAS, BRAF ve MSI testleri kullanılırken, {{c1::KIT::Onkojen}} mutasyonu bu tümörler için rutin bir belirteç değildir.",
+  "spot": "KIT mutasyonu daha çok GIST tümörlerinde görülür.",
+  "ayirici": [
+   {
+    "terim": "KRAS/BRAF",
+    "aciklama": "EGFR inhibitörü direnci"
+   },
+   {
+    "terim": "MSI",
+    "aciklama": "Lynch sendromu taraması"
+   }
+  ],
+  "kodlama": "KIT = GIST",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-9C1755F5",
+  "anki_guid": "c@gc4v]ee2",
+  "upstream_nid": 1793895935205,
+  "status": "raw",
+  "text": "Duodenum biyopsisinde intraepitelyal lenfosit artışı görülen bir hastada ayırıcı tanıda {{c1::Mikrovillus inklüzyon hastalığı::Klinik tablo / Hastalık}} yer almaz, çünkü bu hastalık daha çok konjenital bir emilim bozukluğudur.",
+  "spot": "İntraepitelyal lenfosit artışı genellikle çölyak hastalığı gibi immün aracılı süreçlerde görülür.",
+  "ayirici": [
+   {
+    "terim": "Gluten enteropatisi",
+    "aciklama": "İntraepitelyal lenfosit artışı tipiktir"
+   },
+   {
+    "terim": "H. pylori",
+    "aciklama": "Gastrik mukoza tutulumu"
+   }
+  ],
+  "kodlama": "İntraepitelyal lenfosit = İmmün aktivasyon.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-EDD08E50",
+  "anki_guid": "x:[iv0.pcy",
+  "upstream_nid": 1793898641874,
+  "status": "raw",
+  "text": "Kar fırtınası paterni ve hidropik villuslar ile karakterize, fetusun saptanmadığı tablo {{c1::mol hidatidiform::Patolojik bulgu / Gen / Tümör}}'dir.",
+  "spot": "Tam mol hidatidiformda fertilizasyon sonrası fetal doku gelişmez, trofoblastik proliferasyon izlenir.",
+  "ayirici": [
+   {
+    "terim": "Koryokarsinom",
+    "aciklama": "Malign trofoblastik tümör."
+   }
+  ],
+  "kodlama": "Kar fırtınası = Mol.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-0CD9B8FC",
+  "anki_guid": "ebgOO#*hnM",
+  "upstream_nid": 1793898641965,
+  "status": "raw",
+  "text": "Çölyak hastalığında villus atrofisi ile birlikte artan intraepitelyal lenfositlerin fenotipi genellikle {{c1::CD8::Lenfosit Belirteci}} pozitif T hücreleridir.",
+  "spot": "Gluten duyarlılığına bağlı gelişen T hücre aracılı mukozal hasar.",
+  "ayirici": [
+   {
+    "terim": "CD4",
+    "aciklama": "Helper T hücreleri"
+   },
+   {
+    "terim": "CD20",
+    "aciklama": "B hücreleri"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::01_Özofagus_Mide_Peptik_Ülser_GİS_Kanama_Malabsorpsiyon_ve_İBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-D3735495",
+  "anki_guid": "ijyPgjI`kF",
+  "upstream_nid": 1793914932051,
+  "status": "raw",
+  "text": "İnce bağırsaklarda bulunan {{c1::Paneth hücreleri::Fizyolojik mekanizma / Yapı}}, lizozim salgılayarak bağırsak florasının dengelenmesinde rol oynar.",
+  "spot": "Bu hücreler, kriptaların tabanında yerleşmiş olup antimikrobiyal savunma mekanizmalarına katkıda bulunur.",
+  "ayirici": [
+   {
+    "terim": "Lizozim",
+    "aciklama": "Bakteriyel hücre duvarını yıkan enzim"
+   },
+   {
+    "terim": "Kripta",
+    "aciklama": "Paneth hücrelerinin bulunduğu anatomik bölge"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-0502A252",
+  "anki_guid": "dZgCv1ttL)",
+  "upstream_nid": 1793917735605,
+  "status": "raw",
+  "text": "Karsinoembriyonik antijen (CEA), özellikle {{c1::kolorektal::Enzim / Metabolit / Molekül}} kanserlerinin takibinde kullanılan bir tümör belirtecidir.",
+  "spot": "CEA kolorektal kanserlerin takibinde nüksü belirlemek için kullanılan bir tümör belirtecidir.",
+  "ayirici": [
+   {
+    "terim": "CA 19-9",
+    "aciklama": "Pankreas kanseri takibinde kullanılan belirteçtir."
+   },
+   {
+    "terim": "AFP",
+    "aciklama": "Hepatosellüler karsinom ve germ hücreli tümörlerde artar."
+   }
+  ],
+  "kodlama": "CEA = Kolon kanseri takibi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi",
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-C13798EB",
+  "anki_guid": "n)W!>az!&e",
+  "upstream_nid": 1793918201725,
+  "status": "raw",
+  "text": "{{c1::Tropheryma whipplei::Mikroorganizma / Virülans / Tanı}}, ince bağırsak mukozasında makrofajlar içinde birikerek {{c2::malabsorpsiyon::Klinik Sendrom}} ve kilo kaybına yol açan bir etkendir.",
+  "spot": "İnce bağırsak villuslarında atrofi ve makrofaj infiltrasyonu ile karakterize sistemik hastalık.",
+  "ayirici": [
+   {
+    "terim": "Tanı",
+    "aciklama": "İnce bağırsak biyopsisinde PAS pozitif makrofajlar"
+   },
+   {
+    "terim": "Klinik",
+    "aciklama": "Artrit, diyare, karın ağrısı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::01_Özofagus_Mide_Peptik_Ülser_GİS_Kanama_Malabsorpsiyon_ve_İBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-3DFAC07F",
+  "anki_guid": "AL(|D=4f@(",
+  "upstream_nid": 1793955151703,
+  "status": "raw",
+  "text": "Ailesel adenomatöz polipozis (FAP) sendromu, {{c1::APC::Tümör Süpresör Gen}} genindeki germline mutasyonlar sonucu gelişir.",
+  "spot": "APC proteini, beta-katenini yıkarak WNT sinyal yolağını baskılar; kaybı beta-katenin birikimine ve kolonik epitel proliferasyonuna yol açar.",
+  "ayirici": [
+   {
+    "terim": "APC",
+    "aciklama": "WNT yolağı inhibitörü"
+   },
+   {
+    "terim": "Beta-katenin",
+    "aciklama": "Hücre içi sinyal molekülü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-CAAE1490",
+  "anki_guid": "wEwC,b(nLH",
+  "upstream_nid": 1793955151721,
+  "status": "raw",
+  "text": "Lynch sendromu (HNPCC), {{c1::DNA mismatch repair (MMR)::DNA Onarım Mekanizması}} genlerindeki (MSH2, MLH1) mutasyonlar nedeniyle gelişir.",
+  "spot": "DNA eşleşme hatalarının düzeltilememesi, mikrosatellit instabilitesine ve kolon kanseri riskinde artışa neden olur.",
+  "ayirici": [
+   {
+    "terim": "MSH2/MLH1",
+    "aciklama": "DNA onarım genleri"
+   },
+   {
+    "terim": "Mikrosatellit instabilitesi",
+    "aciklama": "Lynch sendromu özelliği"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-D6CB0E66",
+  "anki_guid": "iDfLL5pt.X",
+  "upstream_nid": 1793955211708,
+  "status": "raw",
+  "text": "DNA tamir mekanizmalarındaki defektler, {{c1::Lynch sendromu::Klinik tablo / Hastalık}} gibi kalıtsal kanser sendromlarına zemin hazırlar.",
+  "spot": "DNA mismatch tamir genlerindeki mutasyonlar mikrosatellit instabilitesine ve kanser gelişimine yol açar.",
+  "ayirici": [
+   {
+    "terim": "FAP",
+    "aciklama": "APC geni mutasyonu ile karakterize, binlerce polip ile seyreder."
+   },
+   {
+    "terim": "Peutz-Jeghers",
+    "aciklama": "STK11 mutasyonu ile karakterize, hamartomatöz poliplerle seyreder."
+   }
+  ],
+  "kodlama": "Lynch = Mismatch tamir defekti (MSI-H ile karakterizedir).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-D7C35EF3",
+  "anki_guid": "h4vFC@k)<o",
+  "upstream_nid": 1793955331759,
+  "status": "raw",
+  "text": "Whipple hastalığı, {{c1::PAS (+)::Boyama Özelliği}} makrofajların dokularda birikimi ile karakterize, sistemik tutulum gösteren bir hastalıktır.",
+  "spot": "Tropheryma whipplei bakterisinin neden olduğu, ince bağırsak mukozasında yüklü makrofaj birikimiyle seyreden emilim bozukluğudur.",
+  "ayirici": [
+   {
+    "terim": "Çölyak Hastalığı",
+    "aciklama": "Gluten duyarlılığına bağlı villöz atrofi ve intraepitelyal lenfosit artışı ile karakterizedir."
+   },
+   {
+    "terim": "Mycobacterium avium (MAI)",
+    "aciklama": "AIDS hastalarında görülen ve PAS (+) boyanan asidorezistan basillerdir."
+   }
+  ],
+  "kodlama": "Whipple = White (beyaz) makrofajlar ve PAS (+) boyanma.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::01_Özofagus_Mide_Peptik_Ülser_GİS_Kanama_Malabsorpsiyon_ve_İBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-A04BD6FE",
+  "anki_guid": "g{[pX_qBC%",
+  "upstream_nid": 1793955421803,
+  "status": "raw",
+  "text": "Tipik ve atipik karsinoid tümör ayrımında kullanılan en temel histolojik kriter {{c1::mitoz sayısı::Tanı Kriteri}} ve nekroz varlığıdır.",
+  "spot": "Nöroendokrin tümörlerde malignite potansiyelini belirlemek için mitoz sayısı ve nekroz değerlendirilir.",
+  "ayirici": [
+   {
+    "terim": "Küçük hücreli karsinom",
+    "aciklama": "Yüksek mitotik indeks ve yaygın nekroz."
+   },
+   {
+    "terim": "Tipik karsinoid",
+    "aciklama": "Düşük mitotik indeks ve nekroz yokluğu."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-3B0C2F43",
+  "anki_guid": "k,}U/hE)%I",
+  "upstream_nid": 1793955451645,
+  "status": "raw",
+  "text": "Transmural miyokard enfarktüsü, koroner arterin tam tıkanması sonucu gelişen ve {{c1::subendokardiyal::Anatomik bölge}} bölgeden başlayan iskemi ile karakterizedir.",
+  "spot": "Koroner perfüzyonun kesilmesiyle miyokardın tüm katmanlarında gelişen iskemi ve nekroz.",
+  "ayirici": [
+   {
+    "terim": "Prinzmetal anjina",
+    "aciklama": "Koroner arter spazmı sonucu gelişir."
+   },
+   {
+    "terim": "Stabil anjina",
+    "aciklama": "Eforla artan, dinlenmekle azalan iskemi."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-2C5740DE",
+  "anki_guid": "j>wxJ}<J||",
+  "upstream_nid": 1793955991648,
+  "status": "raw",
+  "text": "Kronik gastrit zemininde gelişen, midenin en sık izlenen polip türü {{c1::Hiperplastik polip::Patolojik bulgu / Gen / Tümör}}'dir.",
+  "spot": "Kronik inflamasyona sekonder gelişen reaktif epiteliyal proliferasyon.",
+  "ayirici": [
+   {
+    "terim": "Malignite riski",
+    "aciklama": "%1.5 cm'den büyükse displazi riski artar."
+   },
+   {
+    "terim": "Lokalizasyon",
+    "aciklama": "Genellikle antrum."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-F880E417",
+  "anki_guid": "z4%YC&+2`!",
+  "upstream_nid": 1793955991662,
+  "status": "raw",
+  "text": "Uzun süreli proton pompa inhibitörü (PPİ) kullanımı ile ilişkili olan ve genellikle fundus/korpus yerleşimi gösteren lezyon {{c1::Fundik gland polibi::Patolojik bulgu / Gen / Tümör}}'dir.",
+  "spot": "Asit baskılanmasına bağlı gastrin artışının glandüler dilatasyona yol açması.",
+  "ayirici": [
+   {
+    "terim": "Sporadik",
+    "aciklama": "PPİ kullanımı ile ilişkili."
+   },
+   {
+    "terim": "Sendromik",
+    "aciklama": "FAP (Familyal Adenomatöz Polipozis) ile ilişkili."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-867EE745",
+  "anki_guid": "wDx[jArTaf",
+  "upstream_nid": 1793956062019,
+  "status": "raw",
+  "text": "Whipple hastalığında ince bağırsak biyopsisinde lamina propriada {{c1::PAS pozitif::Boyama yöntemi}} makrofaj birikimi gözlenir.",
+  "spot": "Tropheryma whipplei bakterisinin makrofajlar tarafından fagosite edilip sindirilememesi sonucu lizozomlarda birikmesiyle karakterizedir.",
+  "ayirici": [
+   {
+    "terim": "Klinik",
+    "aciklama": "Artrit, lenfadenopati, hiperpigmentasyon"
+   },
+   {
+    "terim": "Etken",
+    "aciklama": "Tropheryma whipplei"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi",
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::03_Pankreas_ve_Dalak_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-96470BC1",
+  "anki_guid": "Plj}_xf:*v",
+  "upstream_nid": 1793956062032,
+  "status": "raw",
+  "text": "Ülseratif kolitte inflamasyon sınırlı olup sadece {{c1::mukoza ve submukoza::Anatomik katman}} tabakalarını tutar.",
+  "spot": "Hastalık rektumdan başlayıp proksimale doğru devamlılık gösteren yüzeysel bir inflamasyonla ilerler.",
+  "ayirici": [
+   {
+    "terim": "Tutulum",
+    "aciklama": "Rektumdan başlar, proksimale yayılır"
+   },
+   {
+    "terim": "Histoloji",
+    "aciklama": "Kript apseleri"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::01_Özofagus_Mide_Peptik_Ülser_GİS_Kanama_Malabsorpsiyon_ve_İBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-7CFB70AA",
+  "anki_guid": "J!tC@AIkOQ",
+  "upstream_nid": 1793956062071,
+  "status": "raw",
+  "text": "Ülseratif kolitte görülen 'yalancı polip' yapıları, aslında {{c1::iyileşme ve rejenerasyon::Patolojik süreç}} sonucu oluşan mukoza adacıklarıdır.",
+  "spot": "Yoğun inflamasyon ve ülserasyon alanları arasında kalan sağlam mukoza dokusunun kabarık görünümüdür.",
+  "ayirici": [
+   {
+    "terim": "Ayırıcı Tanı",
+    "aciklama": "Adenomatöz polip değil"
+   },
+   {
+    "terim": "Klinik",
+    "aciklama": "Kanlı mukuslu dışkılama"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::01_Özofagus_Mide_Peptik_Ülser_GİS_Kanama_Malabsorpsiyon_ve_İBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-19E6F3DD",
+  "anki_guid": "hfK(k_u%1.",
+  "upstream_nid": 1793956062086,
+  "status": "raw",
+  "text": "Crohn hastalığında transmural inflamasyon nedeniyle en sık görülen komplikasyonlardan biri {{c1::fistül::Klinik komplikasyon}} oluşumudur.",
+  "spot": "Bağırsak duvarının tüm katlarını tutan inflamasyon, komşu organlara veya cilt yüzeyine uzanan kanallar oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Fistül türleri",
+    "aciklama": "Entero-enterik, entero-vezikal"
+   },
+   {
+    "terim": "Risk",
+    "aciklama": "Perianal hastalık"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::01_Özofagus_Mide_Peptik_Ülser_GİS_Kanama_Malabsorpsiyon_ve_İBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-1030B2D4",
+  "anki_guid": "GYTzV&`J!9",
+  "upstream_nid": 1793956062117,
+  "status": "raw",
+  "text": "Ülseratif kolitte kolon kanseri gelişimi için en önemli risk faktörü {{c1::hastalık süresi::Zaman faktörü}} ve yaygın tutulumdur.",
+  "spot": "Kronik inflamasyonun epitelde oluşturduğu displastik değişiklikler, zamanla karsinoma progresyon gösterir.",
+  "ayirici": [
+   {
+    "terim": "Koruyucu faktör",
+    "aciklama": "Sigara kullanımı (ÜK için)"
+   },
+   {
+    "terim": "Takip",
+    "aciklama": "Düzenli kolonoskopik tarama"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::01_Özofagus_Mide_Peptik_Ülser_GİS_Kanama_Malabsorpsiyon_ve_İBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-97970D6E",
+  "anki_guid": "ra]x2MM0(:",
+  "upstream_nid": 1793956062131,
+  "status": "raw",
+  "text": "Crohn hastalığında görülen 'atlamalı lezyonlar' (skip lesions), mukozanın {{c1::sağlam ve hastalıklı::Doku durumu}} alanlarının yan yana bulunmasıdır.",
+  "spot": "İnflamasyonun bağırsak boyunca sürekli bir hat izlemeyip odaksal olarak dağılmasıdır.",
+  "ayirici": [
+   {
+    "terim": "Karşıt durum",
+    "aciklama": "Ülseratif kolitte devamlı tutulum"
+   },
+   {
+    "terim": "Tutulum",
+    "aciklama": "Terminal ileum en sık tutulan bölgedir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::01_Özofagus_Mide_Peptik_Ülser_GİS_Kanama_Malabsorpsiyon_ve_İBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-D453CC1A",
+  "anki_guid": "CLjqq~*BRs",
+  "upstream_nid": 1793956062146,
+  "status": "raw",
+  "text": "Ülseratif kolitte histolojik olarak kriptlerin tabanında nötrofil birikimi ile karakterize {{c1::kript apsesi::Patolojik bulgu}} görülür.",
+  "spot": "İnflamatuvar hücrelerin kript lümenine göç etmesi sonucu oluşan akut inflamasyon odağıdır.",
+  "ayirici": [
+   {
+    "terim": "Diğer bulgu",
+    "aciklama": "Kript distorsiyonu"
+   },
+   {
+    "terim": "Diğer bulgu",
+    "aciklama": "Goblet hücresi azalması"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-9F225785",
+  "anki_guid": "J3p9cSMFM8",
+  "upstream_nid": 1793956062168,
+  "status": "raw",
+  "text": "Crohn hastalığının etiyolojisinde en önemli genetik mutasyon {{c1::NOD2::Patolojik bulgu / Gen / Tümör}} geninde görülür.",
+  "spot": "NOD2 mutasyonu, bağırsak mukozasında bakteriyel tanıma defekti yaparak kronik inflamatuar süreci tetikler.",
+  "ayirici": [
+   {
+    "terim": "ATG16L1",
+    "aciklama": "Otofaji yolağında görevli Crohn ile ilişkili gendir."
+   },
+   {
+    "terim": "IL23R",
+    "aciklama": "İnflamatuar yanıtı düzenleyen Crohn ile ilişkili gendir."
+   }
+  ],
+  "kodlama": "NOD2 = Bakteriyi tanıyamaz, Crohn'u başlatır.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::01_Özofagus_Mide_Peptik_Ülser_GİS_Kanama_Malabsorpsiyon_ve_İBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-BDB5C795",
+  "anki_guid": "Iw=O|kE=w_",
+  "upstream_nid": 1793956062180,
+  "status": "raw",
+  "text": "Toksik megakolon, özellikle {{c1::ülseratif kolit::Patolojik bulgu / Gen / Tümör}} hastalarında gelişen, kolonun aşırı dilatasyonu ile seyreden hayatı tehdit edici bir komplikasyondur.",
+  "spot": "Ülseratif kolitte transmural inflamasyonun neden olduğu nöromüsküler felç, kolonun aşırı genişlemesine yol açar.",
+  "ayirici": [
+   {
+    "terim": "İskemik Kolit",
+    "aciklama": "Düşük akım sonrası gelişen mukozal nekroz tablosudur."
+   },
+   {
+    "terim": "C. difficile",
+    "aciklama": "Psödomembranöz kolit ile toksik megakolon yapabilir."
+   }
+  ],
+  "kodlama": "Ülseratif kolit + dilatasyon = Toksik megakolon riski.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::01_Özofagus_Mide_Peptik_Ülser_GİS_Kanama_Malabsorpsiyon_ve_İBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-12C87046",
+  "anki_guid": "t;9K6Eg^qK",
+  "upstream_nid": 1793956087413,
+  "status": "raw",
+  "text": "Gardner sendromu, ailesel adenomatöz polipozis tablosuna ek olarak {{c1::osteom::Ekstra-intestinal bulgu}} ve yumuşak doku tümörlerinin eşlik ettiği bir varyanttır.",
+  "spot": "APC gen mutasyonuna bağlı polipozise osteom ve yumuşak doku tümörlerinin eklenmesi Gardner sendromudur.",
+  "ayirici": [
+   {
+    "terim": "Turcot",
+    "aciklama": "FAP ile birlikte santral sinir sistemi tümörleridir."
+   },
+   {
+    "terim": "Peutz-Jeghers",
+    "aciklama": "Hamartomatöz polip ve mukokutanöz pigmentasyon ile seyreder."
+   }
+  ],
+  "kodlama": "Gardner = Osteom + Yumuşak doku + FAP.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-92BCEC8B",
+  "anki_guid": "wa%p[h@]j.",
+  "upstream_nid": 1793956087426,
+  "status": "raw",
+  "text": "Herediter non-polipozis kolon kanseri (Lynch sendromu) patogenezinde {{c1::DNA tamir genleri::Moleküler mekanizma}} mutasyonları rol oynar.",
+  "spot": "Mikrosatellit instabilitesi (MSI) sonucu DNA replikasyon hataları düzeltilemez ve karsinogenez hızlanır.",
+  "ayirici": [
+   {
+    "terim": "MLH1",
+    "aciklama": "DNA tamir geni"
+   },
+   {
+    "terim": "MSH2",
+    "aciklama": "DNA tamir geni"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-6FEA09A2",
+  "anki_guid": "y&j}()cEz+",
+  "upstream_nid": 1793956087440,
+  "status": "raw",
+  "text": "Hiperplastik polipler kolonun en sık görülen {{c1::non-neoplastik::Polip sınıfı}} lezyonlarıdır.",
+  "spot": "Kript tabanlarında proliferasyon artışı ve matür hücre birikimi ile karakterize, malignite potansiyeli taşımayan yapılardır.",
+  "ayirici": [
+   {
+    "terim": "Yerleşim",
+    "aciklama": "Genellikle rektosigmoid bölge"
+   },
+   {
+    "terim": "Histoloji",
+    "aciklama": "Tırtıklı yüzey görünümü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-A044BBC0",
+  "anki_guid": "we_y)qO$Go",
+  "upstream_nid": 1793956087466,
+  "status": "raw",
+  "text": "Juvenil polipozis sendromunda görülen poliplerin histolojik yapısında {{c1::inflamatuvar debris::Histolojik içerik}} ve genişlemiş kistik glandlar izlenir.",
+  "spot": "SMAD4 veya BMPR1A gen mutasyonları sonucu epitelin stromal destek dokusu ile anormal etkileşimi sonucu oluşur.",
+  "ayirici": [
+   {
+    "terim": "Klinik",
+    "aciklama": "Rektal kanama"
+   },
+   {
+    "terim": "Malignite",
+    "aciklama": "Adenokarsinom riski artmıştır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-2700CB1E",
+  "anki_guid": "p|5,%:`js#",
+  "upstream_nid": 1793956087479,
+  "status": "raw",
+  "text": "Sessil serrata adenomlar, histolojik olarak {{c1::kript bazalinde dilatasyon::Histolojik bulgu}} ve lateral büyüme paterni gösteren premalign lezyonlardır.",
+  "spot": "Hiperplastik polip ile benzerlik gösterse de, displazi gelişimi açısından yüksek risk taşırlar.",
+  "ayirici": [
+   {
+    "terim": "Yerleşim",
+    "aciklama": "Genellikle sağ kolon"
+   },
+   {
+    "terim": "Malignite",
+    "aciklama": "İnvasiv karsinoma ilerleyebilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-408AFE97",
+  "anki_guid": "iaCkjkO5vI",
+  "upstream_nid": 1793956087519,
+  "status": "raw",
+  "text": "Crohn hastalığında tutulum genellikle {{c1::terminal ileum::Anatomik bölge}} ağırlıklı olup, transmural inflamasyon izlenir.",
+  "spot": "Granülomatöz inflamasyon ve atlamalı tutulum, hastalığın karakteristik patolojik özellikleridir.",
+  "ayirici": [
+   {
+    "terim": "Komplikasyon",
+    "aciklama": "Fistül ve striktür"
+   },
+   {
+    "terim": "Klinik",
+    "aciklama": "Karın ağrısı ve diyare"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-E0B4FB8B",
+  "anki_guid": "er=>t4F3O~",
+  "upstream_nid": 1793956087532,
+  "status": "raw",
+  "text": "Villöz adenomlar, tübüler adenomlara kıyasla daha yüksek {{c1::malignite::Patolojik risk}} potansiyeline sahip, geniş tabanlı lezyonlardır.",
+  "spot": "Yüzey alanının genişliği ve villöz yapı, epitelin karsinomatöz transformasyon riskini artırır.",
+  "ayirici": [
+   {
+    "terim": "Klinik",
+    "aciklama": "Mukus sekresyonu"
+   },
+   {
+    "terim": "Elektrolit",
+    "aciklama": "Hipopotasemi riski"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-165A090D",
+  "anki_guid": "H)I?/GCj3l",
+  "upstream_nid": 1793956087546,
+  "status": "raw",
+  "text": "Mikrosatellit instabilitesi saptanan kolon kanserlerinde, {{c1::MLH1::Patolojik bulgu / Gen / Tümör}} veya MSH2 gibi DNA tamir proteinlerinin kaybı immünohistokimyasal olarak gösterilebilir.",
+  "spot": "DNA mismatch tamir mekanizmasının bozulması, genomik kararsızlığa ve mutasyon birikimine neden olur.",
+  "ayirici": [
+   {
+    "terim": "Sporadik",
+    "aciklama": "Genellikle MLH1 promoter metilasyonu"
+   },
+   {
+    "terim": "Herediter",
+    "aciklama": "Germline mutasyon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-4898D274",
+  "anki_guid": "B3Al1~Ww%Y",
+  "upstream_nid": 1793956111939,
+  "status": "raw",
+  "text": "Sporadik kolorektal adenokarsinom gelişiminde en sık görülen moleküler anomali {{c1::APC gen mutasyonu::Patolojik bulgu / Gen / Tümör}} ile başlayan süreçtir.",
+  "spot": "APC genindeki inaktive edici mutasyonlar, WNT sinyal yolağını sürekli aktif tutarak adenom gelişimini başlatır.",
+  "ayirici": [
+   {
+    "terim": "KRAS",
+    "aciklama": "Adenomdan karsinoma geçişte rol oynayan mutasyondur."
+   },
+   {
+    "terim": "p53",
+    "aciklama": "Karsinomun invazyon ve metastaz aşamasında mutasyona uğrar."
+   }
+  ],
+  "kodlama": "APC = Adenomun başlangıcı, ilk basamak mutasyon.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-F1FB1C13",
+  "anki_guid": "m*fe4A{h_X",
+  "upstream_nid": 1793956111980,
+  "status": "raw",
+  "text": "Karsinoid tümörlerin en sık yerleştiği gastrointestinal bölge {{c1::ince bağırsak::Anatomik Bölge}} olarak bildirilmiştir.",
+  "spot": "Nöroendokrin hücrelerden köken alan bu tümörler, serotonin gibi vazoaktif aminlerin aşırı üretimi ile klinik tablo oluşturabilir.",
+  "ayirici": [
+   {
+    "terim": "Karsinoid sendrom",
+    "aciklama": "Karaciğer metastazı sonrası sistemik dolaşıma serotonin salınımı ile oluşur."
+   },
+   {
+    "terim": "Tanı",
+    "aciklama": "İdrarda 5-HIAA artışı ile konur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-62B31B90",
+  "anki_guid": "MJ%;Jo3Lrc",
+  "upstream_nid": 1793956112040,
+  "status": "raw",
+  "text": "Lynch sendromunda DNA tamir mekanizmasındaki bozukluklar {{c1::mikrosatellit instabilite::Moleküler Fenotip}} ile sonuçlanır.",
+  "spot": "Mismatch repair (MMR) genlerindeki (MLH1, MSH2 gibi) mutasyonlar, genomik instabiliteye ve kanser gelişimine zemin hazırlar.",
+  "ayirici": [
+   {
+    "terim": "Sporadik karsinom",
+    "aciklama": "Genellikle APC mutasyonu ile başlar."
+   },
+   {
+    "terim": "CIMP fenotipi",
+    "aciklama": "MLH1 metilasyonu ile ilişkilidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-0D3B577B",
+  "anki_guid": "iqj0qFV9%u",
+  "upstream_nid": 1793956112096,
+  "status": "raw",
+  "text": "Karsinoid tümörlerin tanısında idrarda saptanan {{c1::5-HIAA::Metabolit}} düzeyi, serotonin yıkım ürününü yansıtır.",
+  "spot": "Nöroendokrin tümörlerin ürettiği serotonin, karaciğerde 5-HIAA metabolitine dönüşerek idrarla atılır.",
+  "ayirici": [
+   {
+    "terim": "Kromogranin A",
+    "aciklama": "Tüm nöroendokrin tümörlerde yükselen genel belirteçtir."
+   },
+   {
+    "terim": "Sinaptofizin",
+    "aciklama": "Nöroendokrin tümör tanısında kullanılan diğer belirteçtir."
+   }
+  ],
+  "kodlama": "5-HIAA = Serotonin yıkımı, karsinoid tümör göstergesi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-48ED3C88",
+  "anki_guid": "ML[5M{TnP#",
+  "upstream_nid": 1793956112123,
+  "status": "raw",
+  "text": "Kolorektal adenokarsinom gelişiminde {{c1::KRAS::Patolojik bulgu / Gen / Tümör}} mutasyonu, adenomdan karsinoma geçiş sürecinde sinyal iletimini sürekli aktif tutar.",
+  "spot": "KRAS mutasyonu, EGFR sinyal yolağını sürekli açık tutarak adenomun malignleşmesini ve büyümesini sağlar.",
+  "ayirici": [
+   {
+    "terim": "BRAF",
+    "aciklama": "MSI-yüksek kolorektal kanserlerde sık görülen mutasyondur."
+   },
+   {
+    "terim": "APC",
+    "aciklama": "Adenom gelişimini başlatan ilk genetik olaydır."
+   }
+  ],
+  "kodlama": "KRAS = Adenomdan karsinoma geçiş, sinyal iletimi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-4FAE84D1",
+  "anki_guid": "HDuM8;xo`7",
+  "upstream_nid": 1793956141795,
+  "status": "raw",
+  "text": "Peutz-Jeghers sendromunda görülen hamartomatöz poliplerin gelişiminden sorumlu olan gen mutasyonu {{c1::STK11::Patolojik bulgu / Gen / Tümör}} genidir.",
+  "spot": "STK11 mutasyonu, hücre polaritesini ve büyümesini düzenleyen LKB1 kinazın kaybına yol açarak polip oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Cowden",
+    "aciklama": "PTEN mutasyonu ile seyreden hamartomatöz sendromdur."
+   },
+   {
+    "terim": "Juvenile Polipozis",
+    "aciklama": "SMAD4 mutasyonu ile seyreden hamartomatöz sendromdur."
+   }
+  ],
+  "kodlama": "STK11 = Peutz-Jeghers, hamartomatöz polip.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-3A8953EA",
+  "anki_guid": "NU#~+vaQ>%",
+  "upstream_nid": 1793956141808,
+  "status": "raw",
+  "text": "Turcot sendromu, ailesel adenomatöz polipozis veya Lynch sendromu zemininde gelişen ve özellikle {{c1::medulloblastom::Beyin tümörü}} veya glioblastom riski ile karakterize bir tablodur.",
+  "spot": "DNA tamir mekanizmalarındaki veya APC yolundaki defektler, hem kolonik adenom hem de santral sinir sistemi tümörlerinin eş zamanlı gelişimine zemin hazırlar.",
+  "ayirici": [
+   {
+    "terim": "Gardner Sendromu",
+    "aciklama": "APC mutasyonu, osteom ve yumuşak doku tümörleri"
+   },
+   {
+    "terim": "Lynch Sendromu",
+    "aciklama": "DNA mismatch tamir gen mutasyonları"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-369766D8",
+  "anki_guid": "Ps~H*#<YB)",
+  "upstream_nid": 1793956141834,
+  "status": "raw",
+  "text": "Psödomiksoma peritonei tablosu, en sık {{c1::apendiks::Patolojik bulgu / Gen / Tümör}} kaynaklı müsinöz kistadenokarsinomların peritona yayılımı sonucu oluşur.",
+  "spot": "Apendiks kaynaklı müsinöz tümörlerin peritona yayılıp müsin birikimi yapması psödomiksoma peritonei tablosunu oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Mezotelyoma",
+    "aciklama": "Peritonun primer malign tümörüdür."
+   },
+   {
+    "terim": "Karsinomatozis",
+    "aciklama": "Metastatik karsinomların peritona yayılımıdır."
+   }
+  ],
+  "kodlama": "Psödomiksoma = Apendiks müsinöz tümörü, periton yayılımı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-8A5B9245",
+  "anki_guid": "Ok^?-W.,[V",
+  "upstream_nid": 1793956801934,
+  "status": "raw",
+  "text": "Endometriyum karsinomu tanısı alan genç hastalarda, aile öyküsü varsa {{c1::mikrosatellit instabilitesi::Moleküler Test}} analizi öncelikli düşünülmelidir.",
+  "spot": "Genç yaşta endometriyum kanseri, Lynch sendromu gibi herediter kanser sendromlarının bir göstergesi olabilir.",
+  "ayirici": [
+   {
+    "terim": "Lynch Sendromu",
+    "aciklama": "MSH2, MLH1 mutasyonları"
+   },
+   {
+    "terim": "Sporadik Kanser",
+    "aciklama": "PTEN mutasyonları"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-3D5FA5D4",
+  "anki_guid": "P(QLE4{m*s",
+  "upstream_nid": 1793956831624,
+  "status": "raw",
+  "text": "Psödomiksoma peritonei tablosuna en sık yol açan over kökenli patoloji {{c1::müsinoz kistadenokarsinom::Malign Tümör}} olarak kabul edilir.",
+  "spot": "Peritoneal kavitede yaygın jelatinöz implantlar ve asit birikimi ile karakterize klinik bir tablodur.",
+  "ayirici": [
+   {
+    "terim": "Asit",
+    "aciklama": "Jelatinöz karakterde"
+   },
+   {
+    "terim": "Ayırıcı tanı",
+    "aciklama": "Apendiks tümörleri"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-CE21CBEF",
+  "anki_guid": "u)Wtl>n%O=",
+  "upstream_nid": 1793957251769,
+  "status": "raw",
+  "text": "Gardner sendromu ile ilişkili olan ve genellikle karın duvarında yerleşen fibröz proliferasyon {{c1::desmoid tümör::Klinik tablo / Hastalık}} olarak adlandırılır.",
+  "spot": "FAP (Familyal Adenomatöz Polipozis) hastalarında görülen bu lezyonlar, metastaz yapmaz ancak lokal invazivdir.",
+  "ayirici": [
+   {
+    "terim": "Beta-katenin",
+    "aciklama": "Desmoid tümörlerin patogenezinde rol oynayan protein."
+   },
+   {
+    "terim": "FAP",
+    "aciklama": "Kolon polipleri ve desmoid tümör birlikteliği."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-920434EE",
+  "anki_guid": "pz`%rdSs]@",
+  "upstream_nid": 1793957281261,
+  "status": "raw",
+  "text": "Peutz-Jeghers sendromunda görülen {{c1::lentigo::Lezyon Tipi}} lezyonları, güneş ışığından bağımsız olarak gelişir.",
+  "spot": "Bazal tabakada melanosit hiperplazisi sonucu oluşan, mukoza ve dudaklarda izlenen pigmentasyonlardır.",
+  "ayirici": [
+   {
+    "terim": "Ephelis",
+    "aciklama": "Güneşle artan çillerdir"
+   },
+   {
+    "terim": "Melazma",
+    "aciklama": "Gebelikle ilişkili pigmentasyon artışıdır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-FD2A53A3",
+  "anki_guid": "ijMdl(SvA6",
+  "upstream_nid": 1793959013178,
+  "status": "raw",
+  "text": "Şiddetli kaşıntılı vesiküllerle seyreden Dermatitis herpetiformis vakalarının neredeyse tamamına {{c1::Çölyak hastalığı::Patolojik bulgu / Gen / Tümör}} eşlik etmektedir.",
+  "spot": "Gıdadaki glutene karşı bağırsak mukozasında gelişen IgA antikorları, epidermal transglutaminaz antijeni ile çapraz reaksiyon verir.",
+  "ayirici": [
+   {
+    "terim": "Paraneoplastik Pemfigus",
+    "aciklama": "Hematolojik maligniteler (Non-Hodgkin Lenfoma)"
+   },
+   {
+    "terim": "Dermatitis Herpetiformis",
+    "aciklama": "Gluten enteropatisi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi",
+   "tus_king::11_Kucuk_Stajlar::04_Dermatoloji::01_Eritemli_Skuamlı_Psoriazis_Liken_Ekzematöz_Ürtiker_ve_Büllöz_Pemfigus_Hastalıklar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-D981C32D",
+  "anki_guid": "G%.1(8<i;U",
+  "upstream_nid": 1794006241837,
+  "status": "raw",
+  "text": "Çölyak hastalığında tanı için en etkili yöntem {{c1::ince bağırsak biyopsisi::Tanı Testi}} iken, taramada {{c2::antikor testleri::Klinik tanı / Belirteç / Tedavi}} kullanılır.",
+  "spot": "Biyopsi, villüs atrofisi ve kript hiperplazisini göstererek kesin tanı sağlar.",
+  "ayirici": [
+   {
+    "terim": "D-Xylose testi",
+    "aciklama": "Emilim bozukluğunu gösterir."
+   },
+   {
+    "terim": "Kolonoskopi",
+    "aciklama": "Çölyak tanısında yeri yoktur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::01_Özofagus_Mide_Peptik_Ülser_GİS_Kanama_Malabsorpsiyon_ve_İBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-F1C42ADE",
+  "anki_guid": "lbs4|fBX1U",
+  "upstream_nid": 1794006301770,
+  "status": "raw",
+  "text": "Ülseratif kolitin kronik döneminde tipik olarak {{c1::psödopolip::Klinik tanı / Belirteç / Tedavi}} görülürken, Crohn hastalığında {{c2::transmural tutulum::Klinik tanı / Belirteç / Tedavi}} daha karakteristiktir.",
+  "spot": "Psödopolip, ülseratif kolitteki iyileşme ve inflamasyon döngüsü sonrası oluşan mukoza adacıklarıdır.",
+  "ayirici": [
+   {
+    "terim": "Crohn",
+    "aciklama": "Granülom ve fistülleşme görülür."
+   },
+   {
+    "terim": "Ülseratif Kolit",
+    "aciklama": "Yüzeyel ülserler ve mukozal frajilite izlenir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::01_Özofagus_Mide_Peptik_Ülser_GİS_Kanama_Malabsorpsiyon_ve_İBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-1F002624",
+  "anki_guid": "wS;e`_9}W9",
+  "upstream_nid": 1794006301799,
+  "status": "raw",
+  "text": "Kolonda çok sayıda adenomatöz polip ve beyinde glioblastom birlikteliği {{c1::Turcot sendromu::Genetik Sendrom}} için tipiktir.",
+  "spot": "Turcot sendromu, ailesel adenomatöz polipozis ile santral sinir sistemi tümörlerinin birlikteliğidir.",
+  "ayirici": [
+   {
+    "terim": "Gardner sendromu",
+    "aciklama": "Osteom ve yumuşak doku tümörleri ile ilişkilidir."
+   },
+   {
+    "terim": "Peutz-Jeghers sendromu",
+    "aciklama": "Mukokutanöz pigmentasyon ile karakterizedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-8F1625F7",
+  "anki_guid": "nK*M>>R65M",
+  "upstream_nid": 1794006331584,
+  "status": "raw",
+  "text": "{{c1::Turcot sendromu::Klinik tanı / Belirteç / Tedavi}} hastalarında kolonda çok sayıda adenomatöz polip ile birlikte {{c2::santral sinir sistemi tümörü::Klinik Bulgular}} görülmesi beklenir.",
+  "spot": "Genetik yatkınlık sonucu hem intestinal hem de nörolojik neoplazilerin eş zamanlı gelişimi.",
+  "ayirici": [
+   {
+    "terim": "Gardner sendromu",
+    "aciklama": "Osteom ve yumuşak doku tümörleri ile karakterizedir."
+   },
+   {
+    "terim": "Peutz-Jeghers sendromu",
+    "aciklama": "Hamartomatöz polipler ve mukokütanöz pigmentasyon ile seyreder."
+   }
+  ],
+  "kodlama": "Turcot = Beyin tümörü + Kolon polibi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-AD879E2D",
+  "anki_guid": "xyNGPX5TJh",
+  "upstream_nid": 1794008011626,
+  "status": "raw",
+  "text": "Çölyak hastalığında {{c1::HLA-DQ8::Genetik}} antijenlerini taşıyan bireylerde, {{c2::gliadin::Protein}} fraksiyonuna karşı gelişen immün yanıt sonucu villus atrofisi oluşur.",
+  "spot": "İnce bağırsak mukozasında gliadin kaynaklı T-hücre aracılı inflamasyon villus atrofisine yol açar.",
+  "ayirici": [
+   {
+    "terim": "İnek sütü alerjisi",
+    "aciklama": "Gliadin değil süt proteinine karşı gelişen immün yanıt."
+   },
+   {
+    "terim": "Tropikal sprue",
+    "aciklama": "Enfeksiyöz etken kaynaklı malabsorbsiyon ve villus atrofisi."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-B5D00635",
+  "anki_guid": "Nd;^|^Z7S0",
+  "upstream_nid": 1794008041797,
+  "status": "raw",
+  "text": "Whipple hastalığı, {{c1::Tropheryma whipplei::Pediatrik sendrom / Bulgular}} etkenli kronik sistemik bir enfeksiyon olup, duodenal biyopside {{c2::PAS (+) makrofajlar::Pediatrik sendrom / Bulgular}} görülmesiyle tanı kesinleşir.",
+  "spot": "Malabsorbsiyon, eklem ağrıları ve nörolojik tutulumla seyreden multisistemik bir hastalıktır.",
+  "ayirici": [
+   {
+    "terim": "PAS boyası",
+    "aciklama": "Makrofaj içindeki bakteriyi gösterir"
+   },
+   {
+    "terim": "Nörolojik tutulum",
+    "aciklama": "Whipple'da sık görülür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::01_Özofagus_Mide_Peptik_Ülser_GİS_Kanama_Malabsorpsiyon_ve_İBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-0A3F427B",
+  "anki_guid": "j6&_RUm1;;",
+  "upstream_nid": 1794008071588,
+  "status": "raw",
+  "text": "{{c1::Çölyak hastalığı::Klinik tablo / Hastalık}} tanısında altın standart {{c2::ince bağırsak biyopsisi::Tanı yöntemi}} ile gösterilen total villöz atrofi ve kript hiperplazisidir.",
+  "spot": "Gluten alımı sonrası gelişen immün aracılı enteropati, villus yapısının bozulması ve kript derinliğinin artmasıyla karakterizedir.",
+  "ayirici": [
+   {
+    "terim": "USG",
+    "aciklama": "Çölyak tanısında yeri yoktur."
+   },
+   {
+    "terim": "Tedavi",
+    "aciklama": "Glutensiz diyetle klinik düzelme."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::01_Özofagus_Mide_Peptik_Ülser_GİS_Kanama_Malabsorpsiyon_ve_İBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-EB897494",
+  "anki_guid": "faB?R[a;Ph",
+  "upstream_nid": 1794008071629,
+  "status": "raw",
+  "text": "{{c1::Whipple hastalığı::Enfeksiyon}}, Tropheryma whipplei etkeniyle gelişen, {{c2::eklem ağrısı, ishal ve kilo kaybı::Eklem}} ile seyreden sistemik bir hastalıktır.",
+  "spot": "Makrofajlarda PAS pozitif inklüzyonlar ile karakterize kronik bir enfeksiyondur.",
+  "ayirici": [
+   {
+    "terim": "Ek bulgular",
+    "aciklama": "Lenfadenopati, hiperpigmentasyon, nörolojik tutulum."
+   },
+   {
+    "terim": "Sistem",
+    "aciklama": "Gastrointestinal ve sistemik tutulum."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-D8C6BB24",
+  "anki_guid": "mJY$#4fJX]",
+  "upstream_nid": 1794008101774,
+  "status": "raw",
+  "text": "Ülseratif kolit hastalarında endoskopik olarak görülen {{c1::psödopolip::Endoskopik bulgu}} ve histopatolojik olarak izlenen {{c2::kript apsesi::Histopatolojik bulgu}} tipik özelliklerdir.",
+  "spot": "Mukozal inflamasyonun şiddetli seyri sonucu oluşur.",
+  "ayirici": [
+   {
+    "terim": "Crohn hastalığı",
+    "aciklama": "Transmural inflamasyon ve granülomlar."
+   },
+   {
+    "terim": "Ülseratif kolit",
+    "aciklama": "Mukozal sınırlı inflamasyon."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-5A0A5CEE",
+  "anki_guid": "GYW86_`<CN",
+  "upstream_nid": 1794008101779,
+  "status": "raw",
+  "text": "Crohn hastalığında radyolojik olarak izlenen {{c1::kaldırım taşı::Radyolojik bulgu}} görünümü, {{c2::transmural inflamasyon::Patofizyoloji}} ile ilişkilidir.",
+  "spot": "Derin ülserler ve ödemli mukoza adalarının oluşturduğu görüntü.",
+  "ayirici": [
+   {
+    "terim": "Ülseratif kolit",
+    "aciklama": "Yüzeyel mukoza tutulumu."
+   },
+   {
+    "terim": "Crohn",
+    "aciklama": "Segmental tutulum (atlama bölgeleri)."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-D1F3B822",
+  "anki_guid": "QlZyYNmxp|",
+  "upstream_nid": 1794014690666,
+  "status": "raw",
+  "text": "Gastrointestinal sistemin herhangi bir segmentini tutabilen, transmural ve granülamatöz karakterli inflamatuar bağırsak hastalığı {{c1::Crohn hastalığı::Cerrahi patoloji / Yaklaşım}} olarak bilinir.",
+  "spot": "Crohn hastalığı gastrointestinal sistemde ağızdan anüse kadar tüm bölümleri tutabilen, transmembran ve granülamatöz karakterde kronik bir inflamasyondur.",
+  "ayirici": [
+   {
+    "terim": "Ülseratif kolit",
+    "aciklama": "Sadece kolon mukozasını tutar"
+   },
+   {
+    "terim": "Divertikülozis",
+    "aciklama": "Edinsel mukoza fıtıklaşmasıdır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::01_Özofagus_Mide_Peptik_Ülser_GİS_Kanama_Malabsorpsiyon_ve_İBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-C30F1AF6",
+  "anki_guid": "w3_elU@@><",
+  "upstream_nid": 1794014710743,
+  "status": "raw",
+  "text": "Bağırsak duvarında kalınlaşma, kaldırım taşı manzarası ve derin ülserlerin izlendiği transmural inflamasyon tablosu {{c1::Crohn hastalığı::Cerrahi patoloji / Yaklaşım}} için tipiktir.",
+  "spot": "Crohn hastalığında bağırsak duvarının tam kat inflamasyonu, taştı manzarası ve kaldırım taşı ülserasyonları izlenir.",
+  "ayirici": [
+   {
+    "terim": "Ülseratif Kolit",
+    "aciklama": "Sürekli tutulum, rektum tutulumu ve yüzeyel geniş ülserler görülür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::01_Özofagus_Mide_Peptik_Ülser_GİS_Kanama_Malabsorpsiyon_ve_İBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-822D92A6",
+  "anki_guid": "Ms<w#SvQ$w",
+  "upstream_nid": 1794014821791,
+  "status": "raw",
+  "text": "Ülseratif kolit hastalarında kronik inflamasyon ve iyileşme süreçleri sonucunda mukozanın kabarık adacıklar oluşturması {{c1::psödopolip::Patolojik bulgu}} olarak tanımlanır.",
+  "spot": "Mukoza defektleri arasında kalan sağlam mukoza adacıkları inflamasyon ve ödem etkisiyle polipoid görünüm kazanır.",
+  "ayirici": [
+   {
+    "terim": "Kurşun boru manzarası",
+    "aciklama": "Fibrozis nedeniyle haustral yapının kaybolması"
+   },
+   {
+    "terim": "Kript apseleri",
+    "aciklama": "Akut inflamasyon göstergesi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-2EA6119E",
+  "anki_guid": "IzK^S*4e5,",
+  "upstream_nid": 1794014821800,
+  "status": "raw",
+  "text": "Crohn hastalığı tüm bağırsak duvarını tutan {{c1::transmural::Patolojik yayılım}} karakterde iken, ülseratif kolit sadece mukoza ve submukozayı ilgilendirir.",
+  "spot": "Crohn hastalığında derin ülserasyonlar, fistül ve apse gelişimine yatkınlık transmural tutulum nedeniyle çok daha fazladır.",
+  "ayirici": [
+   {
+    "terim": "Ülseratif kolit",
+    "aciklama": "Sadece mukoza ve submukozal tutulum"
+   },
+   {
+    "terim": "Granülom",
+    "aciklama": "Crohn için spesifik ancak her vakada görülmeyen bulgu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::01_Özofagus_Mide_Peptik_Ülser_GİS_Kanama_Malabsorpsiyon_ve_İBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-E39A3642",
+  "anki_guid": "K:<}w)}YB6",
+  "upstream_nid": 1794014851645,
+  "status": "raw",
+  "text": "Makroskopik olarak Crohn hastalığında transmural tutulum ve mezenterik yağ bağlanması görülürken, ülseratif kolitte ise bu bulgular {{c1::görülmez::Patolojik Bulgular}} ve tutulum sınırlıdır.",
+  "spot": "Ülseratif kolit mukoza ve submukozayı tutan yüzeyel bir hastalıktır, Crohn ise tüm duvarı kat eder.",
+  "ayirici": [
+   {
+    "terim": "Ülseratif Kolit",
+    "aciklama": "Yüzeyel mukoza tutulumu, duvar kalınlaşması yok"
+   },
+   {
+    "terim": "Crohn Hastalığı",
+    "aciklama": "Transmural tutulum ve mezenterik yağlanma"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::01_Özofagus_Mide_Peptik_Ülser_GİS_Kanama_Malabsorpsiyon_ve_İBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-89B1969C",
+  "anki_guid": "kSr(MfN@^9",
+  "upstream_nid": 1794014851663,
+  "status": "raw",
+  "text": "Ülseratif kolit tanısında rektum tutulumu kuraldır ve rektum tutulumu varlığı sayesinde alınan biyopside {{c1::kript apsesi::Histopatolojik Bulgular}} tespiti ile kesin tanı konulabilir.",
+  "spot": "Rektal tutulumun olmaması ülseratif kolit tanısından uzaklaştırır; kript apsesi akut inflamasyonun güvenilir göstergesidir.",
+  "ayirici": [
+   {
+    "terim": "Rektal Tutulum",
+    "aciklama": "Tanı için şarttır"
+   },
+   {
+    "terim": "Kript Apsesi",
+    "aciklama": "Akut dönem mikroskopik bulgusudur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::01_Özofagus_Mide_Peptik_Ülser_GİS_Kanama_Malabsorpsiyon_ve_İBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-F33BAA2E",
+  "anki_guid": "Kac<}I;PiX",
+  "upstream_nid": 1794014912044,
+  "status": "raw",
+  "text": "Familiyal adenomatöz polipozis ve Gardner sendromu {{c1::yüzde 100::Oran}} malign potansiyele sahip adenomatöz polipozis sendromlarıdır.",
+  "spot": "FAP ve Gardner sendromu, APC gen mutasyonu nedeniyle kolorektal kansere dönüşür.",
+  "ayirici": [
+   {
+    "terim": "Peutz-Jeghers",
+    "aciklama": "Hamartomatöz polipozis, malignite riski daha düşük."
+   },
+   {
+    "terim": "Lynch Sendromu",
+    "aciklama": "Polipozis olmadan gelişen herediter kanser."
+   }
+  ],
+  "kodlama": "FAP = %100 kanser riski.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-6B5EBB61",
+  "anki_guid": "l$ro$})sXW",
+  "upstream_nid": 1794014912078,
+  "status": "raw",
+  "text": "Kolorektal polipler arasında malignite potansiyeli en yüksek olan lezyon grubu {{c1::villöz adenom::Polip Tipi}} türleridir.",
+  "spot": "Villöz adenomlar geniş yüzey alanları nedeniyle en yüksek malignite potansiyeline sahiptir.",
+  "ayirici": [
+   {
+    "terim": "Tübüler adenom",
+    "aciklama": "Daha küçük ve daha düşük malignite riski taşır."
+   },
+   {
+    "terim": "Tübülovillöz adenom",
+    "aciklama": "İkisinin arasında orta derece malignite riski gösterir."
+   }
+  ],
+  "kodlama": "Villöz = Villi (uzun), daha çok yüzey, daha çok kanser.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-A91957C1",
+  "anki_guid": "Q7aYZ,j!+?",
+  "upstream_nid": 1794014912103,
+  "status": "raw",
+  "text": "Gardner sendromuna kolorektal adenomatöz polipozis yanında {{c1::osteom ve epidermoid kist::Klinik Bulgular}} bulguları eşlik eder.",
+  "spot": "Gardner sendromu FAP'ın ekstraintestinal bulgularla seyreden varyantıdır.",
+  "ayirici": [
+   {
+    "terim": "Turcot sendromu",
+    "aciklama": "MSS tümörleri"
+   },
+   {
+    "terim": "Gardner sendromu",
+    "aciklama": "Osteom ve diş anomalileri"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-9C72A0AC",
+  "anki_guid": "IleuzF{)X*",
+  "upstream_nid": 1794014912107,
+  "status": "raw",
+  "text": "Turcot sendromunda adenomatöz polipozis tablosuna glioma ve medulloblastoma gibi {{c1::merkezi sinir sistemi tümörleri::Sinir / Nöral yapı}} eşlik eder.",
+  "spot": "Turcot sendromu, FAP veya Lynch sendromuna eşlik eden beyin tümörleri tablosudur.",
+  "ayirici": [
+   {
+    "terim": "Gardner sendromu",
+    "aciklama": "FAP'a osteom ve yumuşak doku tümörleri eşlik eder."
+   },
+   {
+    "terim": "FAP",
+    "aciklama": "Sadece kolonik adenomlar ile karakterize polipozis sendromudur."
+   }
+  ],
+  "kodlama": "Turcot = T-ümör (Beyin tümörü).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-C628AC8F",
+  "anki_guid": "v5W]WgnSQL",
+  "upstream_nid": 1794014971766,
+  "status": "raw",
+  "text": "Peutz-Jeghers sendromu {{c1::hamartamatöz::Lezyon tipi}} polipozis ile karakterize iken, Gardner sendromu {{c2::adenomatöz::Lezyon tipi}} polipozis ve deri kemik lezyonları ile seyreder.",
+  "spot": "Peutz-Jeghers hamartom ile seyrederken, Gardner sendromu adenom ve ekstra-kolonik bulgularla seyreder.",
+  "ayirici": [
+   {
+    "terim": "Peutz-Jeghers",
+    "aciklama": "Hamartomatöz polipler ve dudak pigmentasyonu."
+   },
+   {
+    "terim": "Gardner",
+    "aciklama": "Adenomatöz polipler, osteom ve desmoid tümörler."
+   }
+  ],
+  "kodlama": "Gardner = G-öze (Osteom, deri lezyonu).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-7D397B05",
+  "anki_guid": "hXOtWje6jC",
+  "upstream_nid": 1794015301770,
+  "status": "raw",
+  "text": "Crohn hastalığına bağlı gelişen iç fistüller en sık {{c1::ince bağırsak::Anatomik Bölge}} segmentleri arasında görülürken, ülseratif kolitte fistül komplikasyonu gelişme olasılığı {{c2::çok düşük::Klinik Gidiş}} düzeydedir.",
+  "spot": "Crohn transmural tutulum gösterirken ülseratif kolit sadece mukozayı etkiler.",
+  "ayirici": [
+   {
+    "terim": "Crohn",
+    "aciklama": "Fistül ve apse sık görülür"
+   },
+   {
+    "terim": "Ülseratif kolit",
+    "aciklama": "Mukozal sınırlıdır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::01_Özofagus_Mide_Peptik_Ülser_GİS_Kanama_Malabsorpsiyon_ve_İBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-D345E3E4",
+  "anki_guid": "fz=y2YDUq=",
+  "upstream_nid": 1794041591597,
+  "status": "raw",
+  "text": "Desmoid tümör gelişiminde kalıtsal risk faktörü olarak tanımlanan ve kolonda polipozisle seyreden hastalık {{c1::Familial Adenomatöz Polipozis::Genetik sendrom}} ve bunun varyantı olan {{c2::Gardner sendromu::Genetik sendrom}}dur.",
+  "spot": "APC gen mutasyonu ile ilişkili FAP ve Gardner sendromlu olgularda intraabdominal ve karın duvarı desmoid tümör sıklığı belirgin artmıştır.",
+  "ayirici": [
+   {
+    "terim": "FAP / Gardner Sendromu",
+    "aciklama": "Desmoid tümör için en belirgin genetik risk"
+   },
+   {
+    "terim": "Erkek Cinsiyet",
+    "aciklama": "Desmoid tümör için koruyucu / en az olası risk faktörüdür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-523B0FF0",
+  "anki_guid": "PQVu{5VgI`",
+  "upstream_nid": 1794054162664,
+  "status": "raw",
+  "text": "{{c1::Tropheryma whipplei::Mikroorganizma / Virülans / Tanı}} enfeksiyonu, ince bağırsak {{c2::lamina propria::Anatomik Bölge}} tabakasında makrofaj birikimi ile karakterize malabsorbsiyon tablosuna yol açar.",
+  "spot": "İnce bağırsak mukozasında makrofaj birikimi ile besin emiliminin bozulduğu sistemik bir enfeksiyondur.",
+  "ayirici": [
+   {
+    "terim": "Çölyak hastalığı",
+    "aciklama": "Gluten duyarlılığı ile villus atrofisi yapar."
+   },
+   {
+    "terim": "Crohn hastalığı",
+    "aciklama": "Granülomatöz inflamasyon ile karakterize bağırsak hastalığıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-DFA4B828",
+  "anki_guid": "t{*nb3#mfi",
+  "upstream_nid": 1794055031442,
+  "status": "raw",
+  "text": "{{c1::Primer Sklerozan Kolanjit::Patolojik bulgu / Gen / Tümör}} hastalarında en sık eşlik eden gastrointestinal hastalık {{c2::Ülseratif kolit::Patolojik bulgu / Gen / Tümör}}'tir.",
+  "spot": "PSK, inflamatuvar bağırsak hastalıkları, özellikle ülseratif kolit ile çok güçlü bir korelasyona sahiptir.",
+  "ayirici": [
+   {
+    "terim": "Ülseratif kolit",
+    "aciklama": "PSK hastalarının büyük çoğunluğunda eşlik eder."
+   },
+   {
+    "terim": "Crohn hastalığı",
+    "aciklama": "PSK ile daha nadir birliktelik gösterir."
+   }
+  ],
+  "kodlama": "PSC = Ülseratif kolit",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::01_Özofagus_Mide_Peptik_Ülser_GİS_Kanama_Malabsorpsiyon_ve_İBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-D1CBEA68",
+  "anki_guid": "Js;v/%#B&v",
+  "upstream_nid": 1794057431772,
+  "status": "raw",
+  "text": "{{c1::Turcot sendromu::Polipozis}} ile ilişkili olarak hastalarda {{c2::glioblastom::Tümör}} gibi santral sinir sistemi tümörleri saptanabilir.",
+  "spot": "Turcot sendromu, ailesel adenomatöz polipozis ile beyin tümörlerinin birlikteliğidir.",
+  "ayirici": [
+   {
+    "terim": "Gardner sendromu",
+    "aciklama": "Osteom ve yumuşak doku tümörleri ile karakterizedir."
+   },
+   {
+    "terim": "Peutz-Jeghers sendromu",
+    "aciklama": "Mukokutanöz pigmentasyon ile karakterizedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-5D9362CF",
+  "anki_guid": "QC6/wpJ!Hj",
+  "upstream_nid": 1794058001694,
+  "status": "raw",
+  "text": "Adenomatöz polipozis tablosuna santral sinir sistemi tümörlerinin eşlik etmesi durumuna {{c1::Turcot sendromu::Klinik tablo / Hastalık}} denir.",
+  "spot": "Adenomatöz poliplerin eşlik ettiği kolorektal neoplazi tablolarında nöral krest kökenli tümörlerin eşlik etmesiyle karakterizedir.",
+  "ayirici": [
+   {
+    "terim": "Gardner sendromu",
+    "aciklama": "Osteom ve yumuşak doku tümörleri"
+   },
+   {
+    "terim": "Peutz-Jeghers",
+    "aciklama": "Hamartomatöz polipler ve mukokütanöz pigmentasyon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-55263841",
+  "anki_guid": "wLu*dE(w?)",
+  "upstream_nid": 1794658331143,
+  "status": "raw",
+  "text": "Gastrointestinal sistemde {{c1::ince bağırsak::Anatomik bölge}} villus yoğunluğu ve geniş yüzey alanı nedeniyle absorbsiyonun en yoğun olduğu bölgedir.",
+  "spot": "Mide boşalma hızı absorbsiyon hızını, ince bağırsakta kalış süresi ise absorbsiyon miktarını belirler.",
+  "ayirici": [
+   {
+    "terim": "Cmax ve Tmax",
+    "aciklama": "Absorbsiyon hızı göstergesi"
+   },
+   {
+    "terim": "EAA (Eğri Altı Alan)",
+    "aciklama": "Absorbsiyon miktarı göstergesi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-826AFC9B",
+  "anki_guid": "d^-ei9Th+h",
+  "upstream_nid": 1794673430971,
+  "status": "raw",
+  "text": "Karsinoembriyonik antijen (CEA) düzeyleri en yüksek oranda {{c1::kolorektal::Patolojik bulgu / Gen / Tümör}} kanserlerinde gözlenir.",
+  "spot": "CEA, kolorektal kanserlerin takibinde kullanılan ve tümör yükü ile korele olan bir glikoproteindir.",
+  "ayirici": [
+   {
+    "terim": "AFP",
+    "aciklama": "Hepatosellüler karsinom ve germ hücreli tümörlerde yükselen belirteçtir."
+   },
+   {
+    "terim": "CA 19-9",
+    "aciklama": "Pankreas kanserlerinde yüksek oranda saptanan tümör belirtecidir."
+   }
+  ],
+  "kodlama": "CEA = Kolon kanseri takibinde 'altın' standart.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-97179694",
+  "anki_guid": "pzipNj*2Al",
+  "upstream_nid": 1794673445931,
+  "status": "raw",
+  "text": "Lynch sendromu olan hastalarda endometriyum kanseri gelişimi açısından {{c1::DNA mismatch repair::Fizyolojik mekanizma / Yapı}} genlerinde mutasyon beklenir.",
+  "spot": "Mismatch repair genlerindeki (MLH1, MSH2, MSH6, PMS2) defektler mikrosatellit instabilitesine yol açar.",
+  "ayirici": [
+   {
+    "terim": "Lynch Sendromu",
+    "aciklama": "Otozomal dominant geçişli"
+   },
+   {
+    "terim": "Mikrosatellit İnstabilitesi",
+    "aciklama": "DNA tamir mekanizması bozukluğu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-5A04F30D",
+  "anki_guid": "P0!je>Ev[#",
+  "upstream_nid": 1794673446386,
+  "status": "raw",
+  "text": "Sol kolon yerleşimli hiperplastik polipler, genellikle {{c1::malignite potansiyeli olmayan::Klinik özellik}} lezyonlar olarak kabul edilir.",
+  "spot": "Hiperplastik polipler, epitelin olgunlaşma bozukluğu sonucu oluşan benign lezyonlardır.",
+  "ayirici": [
+   {
+    "terim": "Sessil serrata adenom",
+    "aciklama": "Premalign potansiyel taşır"
+   },
+   {
+    "terim": "Adenomatöz polip",
+    "aciklama": "Neoplastik epitel içerir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-92AA7340",
+  "anki_guid": "Rb1pyO@Pkq",
+  "upstream_nid": 1794673446390,
+  "status": "raw",
+  "text": "Lynch sendromunda (HNPCC) en sık mutasyona uğrayan genler {{c1::MSH2 ve MLH1::Fizyolojik mekanizma / Yapı}} olup mikrosatellit instabilitesine yol açarlar.",
+  "spot": "DNA mismatch tamir genlerindeki mutasyonlar, DNA replikasyonu sırasında oluşan hataların düzeltilememesine ve genomik instabiliteye neden olur.",
+  "ayirici": [
+   {
+    "terim": "APC mutasyonu",
+    "aciklama": "Ailesel adenomatöz polipozis"
+   },
+   {
+    "terim": "SMAD4 mutasyonu",
+    "aciklama": "Juvenil polipozis"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-B842939C",
+  "anki_guid": "y.d)9rZ8c}",
+  "upstream_nid": 1794673446398,
+  "status": "raw",
+  "text": "İnce bağırsakta en sık görülen benign neoplazm {{c1::adenom::Tümör Tipi}} olarak bildirilmektedir.",
+  "spot": "İnce bağırsak, geniş yüzey alanına rağmen malignite açısından kolona göre daha düşük risk taşır.",
+  "ayirici": [
+   {
+    "terim": "Adenokarsinom",
+    "aciklama": "İnce bağırsakta en sık görülen malignitedir."
+   },
+   {
+    "terim": "Karsinoid tümör",
+    "aciklama": "Nöroendokrin kökenli malignitelerdir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::05. Gastrointestinal Sistem Patolojisi::02. İnce ve Kalın Bağırsak ile Apendiks Patolojisi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

@@ -1,0 +1,3477 @@
+[
+ {
+  "id": "TK-DAH-258C21AD",
+  "anki_guid": "oe./di/,3[",
+  "upstream_nid": 1793887285019,
+  "status": "raw",
+  "text": "Pozitif basınçlı ventilasyondaki travma hastasında sistemik hipotansiyonla birlikte peak solunum yolu basıncının aşırı yükselmesi ve ventile etmede direnç görülmesi öncelikle {{c1::basınçlı pnömotoraks::Klinik tanı / Belirteç / Tedavi}} varlığını düşündürür.",
+  "spot": "Basınçlı pnömotoraksta plevral aralıkta biriken havanın mediasteni karşıya itmesi akciğer kompliyansını düşürerek airway basıncını 70 mBar üzerine çıkarır ve venöz dönüşü engelleyerek şok oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Basınçlı pnömotoraks / Masif hemotoraks / Diyafragma rüptürü",
+    "aciklama": "Akciğer kompliyansını bozarak yüksek airway basıncı ve solutma güçlüğü yapar."
+   },
+   {
+    "terim": "Perikard tamponadı",
+    "aciklama": "Kardiyojenik/obstrüktif şok yapar ancak direkt olarak akciğer içi ventilasyon direnci veya solunum yolu basınç artışına yol açmaz."
+   }
+  ],
+  "kodlama": "Yüksek airway basıncı + Hipotansiyon = Basınçlı Pnömotoraks (Tamponat hava yolunu tıkamaz!).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-2795928E",
+  "anki_guid": "JmI2^L|V0@",
+  "upstream_nid": 1793889850675,
+  "status": "raw",
+  "text": "Laringoskopi ve endotrakeal entübasyon sırasında oluşabilecek komplikasyonlar arasında diş kırılması, laringospazm ve hava yolu hasarı bulunurken, {{c1::intrakraniyal hipotansiyon::Klinik tanı / Belirteç / Tedavi}} bu işlemle ilişkili değildir.",
+  "spot": "Entübasyon sırasında oluşan mekanik travma veya laringeal refleksler komplikasyonların temelini oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Özofagus entübasyonu",
+    "aciklama": "Hipoksiye yol açar."
+   },
+   {
+    "terim": "Laringospazm",
+    "aciklama": "Hava yolu obstrüksiyonu yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-9925B0F7",
+  "anki_guid": "B;2sM$*c5o",
+  "upstream_nid": 1793891799725,
+  "status": "raw",
+  "text": "Rektus kılıfı hematomu, genellikle {{c1::inferior epigastrik arter::Arter}} dallarının yırtılması sonucu gelişir.",
+  "spot": "Rektus kası içindeki vasküler yapıların travma veya antikoagülasyonla rüptürü.",
+  "ayirici": [
+   {
+    "terim": "Fothergill belirtisi",
+    "aciklama": "Karın kasları kasıldığında kitle hareket etmez."
+   }
+  ],
+  "kodlama": "Epigastrik arter = Hematom kaynağı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-0E966CC0",
+  "anki_guid": "gbbS~hmo+|",
+  "upstream_nid": 1793897506140,
+  "status": "raw",
+  "text": "Boyun cerrahisi sonrası omuz hareketlerinde kısıtlılık ve omuz düşüklüğü gelişen hastada {{c1::spinal aksesuar sinir::Kranial sinir}} yaralanması düşünülmelidir.",
+  "spot": "Spinal aksesuar sinir hasarı trapezius kasını felç ederek omuz düşüklüğüne ve abduksiyon kısıtlılığına yol açar.",
+  "ayirici": [
+   {
+    "terim": "Uzun Torasik Sinir",
+    "aciklama": "Hasarında kanat skapula (serratus anterior) gelişir."
+   },
+   {
+    "terim": "Aksiller Sinir",
+    "aciklama": "Hasarında deltoid felci ve omuz abduksiyon kaybı olur."
+   }
+  ],
+  "kodlama": "Aksesuar sinir = Omuzun 'aksesuar' (yardımcı) hareketlerini yönetir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-86D31252",
+  "anki_guid": "e+6S(!d&&",
+  "upstream_nid": 1793897575192,
+  "status": "raw",
+  "text": "Omuz ve kalça eklemlerinde eklem yüzeyini genişleten {{c1::labrum articulare::Fizyolojik mekanizma / Yapı}} bulunur.",
+  "spot": "Labrum articulare, eklem çukurunun kenarlarına tutunarak derinliği artıran fibrokartilajinöz bir halkadır ve femur veya humerus başının eklem içinde stabil kalmasını sağlar.",
+  "ayirici": [
+   {
+    "terim": "Labrum glenoidale",
+    "aciklama": "Cavitas glenoidalis'in kenarlarını genişleterek art. humeri stabilizasyonuna katkı sağlar; yırtılmasına SLAP veya Bankart lezyonu denir."
+   },
+   {
+    "terim": "Labrum acetabulare",
+    "aciklama": "Acetabulum kenarını tutarak kalça eklemi derinliğini ve stabilitesini artırır; transverse acetabular ligament ile kesintisiz devam eder."
+   },
+   {
+    "terim": "Meniscus articularis",
+    "aciklama": "Diz ekleminde tibia ve femur arasındaki uyumsuzluğu gideren C ve O şeklinde serbest fibrokartilaj yapıdır."
+   }
+  ],
+  "kodlama": "Labrum = Çukuru derinleştiren fibrokartilaj halka (Omuzda Glenoidale, Kalçada Acetabulare).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-EB9B43EE",
+  "anki_guid": "FX$+FA;-(g",
+  "upstream_nid": 1793897695177,
+  "status": "raw",
+  "text": "Ülseratif kolitte cerrahi tedavi endikasyonları arasında medikal tedaviye direnç, toksik megakolon ve malignite riski yer alırken, {{c1::immünsüpresif ilaç kullanımı::Klinik tanı / Belirteç / Tedavi}} tek başına bir cerrahi endikasyon değildir.",
+  "spot": "Cerrahi, hayatı tehdit eden komplikasyonlar veya medikal tedavinin başarısızlığı durumunda düşünülür.",
+  "ayirici": [
+   {
+    "terim": "Toksik megakolon",
+    "aciklama": "Acil cerrahi endikasyonu"
+   },
+   {
+    "terim": "Displazi",
+    "aciklama": "Profilaktik cerrahi endikasyonu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-05703C3B",
+  "anki_guid": "i[zshkxbvU",
+  "upstream_nid": 1793897896198,
+  "status": "raw",
+  "text": "Abdominal aort çevresinde fibröz plak oluşumu, mezenterik kalınlaşma ve bilateral hidronefroz ile karakterize tablo {{c1::Ormond hastalığı::Klinik tablo / Hastalık}} olarak adlandırılır.",
+  "spot": "Retroperitoneal dokunun idiyopatik inflamasyonu sonucu üreterlerin basıya uğraması ve obstrüktif üropati gelişmesi.",
+  "ayirici": [
+   {
+    "terim": "Akut mezenterik iskemi",
+    "aciklama": "Vasküler tıkanıklık"
+   },
+   {
+    "terim": "Tersiyer peritonit",
+    "aciklama": "İntraabdominal enfeksiyon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-DF08AB4A",
+  "anki_guid": "3@34vzKm#",
+  "upstream_nid": 1793898097497,
+  "status": "raw",
+  "text": "Derin ven trombozu öyküsü olan hastalarda tromboembolik risk nedeniyle {{c1::Tamoksifen::Klinik tanı / Belirteç / Tedavi}} kullanımı kontrendikedir.",
+  "spot": "Tamoksifenin östrojenik etkileri pıhtılaşma riskini artırır.",
+  "ayirici": [
+   {
+    "terim": "Lobüler Karsinoma in situ",
+    "aciklama": "Risk azaltıcı tedavi adayı"
+   },
+   {
+    "terim": "Atipik Duktal Hiperplazi",
+    "aciklama": "Yüksek riskli lezyon"
+   }
+  ],
+  "kodlama": "Tamoksifen = Tromboz riski.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-4F7DF4B1",
+  "anki_guid": "h/_$Vdw}A5",
+  "upstream_nid": 1793898115148,
+  "status": "raw",
+  "text": "Oral kontraseptif kullanımı, uzun süreli immobilizasyon ve ani başlayan dispne tablosunda, akciğer grafisi normal olan hastada öncelikle {{c1::pulmoner emboli::Klinik tanı / Belirteç / Tedavi}} düşünülmelidir.",
+  "spot": "Hiperkoagülabilite ve staz sonucu oluşan venöz trombozun pulmoner artere embolize olması.",
+  "ayirici": [
+   {
+    "terim": "Risk Faktörü",
+    "aciklama": "OKS, immobilizasyon"
+   },
+   {
+    "terim": "Klinik",
+    "aciklama": "Dispne, taşikardi, normal akciğer grafisi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-3830EDA8",
+  "anki_guid": "v@xZHldjSY",
+  "upstream_nid": 1793898349401,
+  "status": "raw",
+  "text": "Elektrik yanıklarında giriş ve çıkış noktalarının varlığı, derin doku hasarı riski nedeniyle hastanın {{c1::Yanık merkezi::Sevk Kriteri}} sevkini zorunlu kılar.",
+  "spot": "Elektrik akımı vücutta derin dokularda gizli hasar ve kardiyak aritmi riski oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Kimyasal Yanık",
+    "aciklama": "Dokuda koagülasyon veya likefaksiyon nekrozu yapan ajanlar."
+   },
+   {
+    "terim": "Termal Yanık",
+    "aciklama": "Isı transferi ile oluşan yüzeyel veya derin doku hasarı."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-E9AF0212",
+  "anki_guid": "BC>e8Ww!4",
+  "upstream_nid": 1793898349409,
+  "status": "raw",
+  "text": "Evre III abdominal kompartman sendromunda mesane içi basınç değeri {{c1::26-35::Basınç Değeri}} mmHg aralığındadır.",
+  "spot": "Abdominal basınç artışı, organ perfüzyonunu bozarak çoklu organ yetmezliğine giden süreci başlatır.",
+  "ayirici": [
+   {
+    "terim": "Evre I",
+    "aciklama": "12-15 mmHg basınç aralığı."
+   },
+   {
+    "terim": "Evre IV",
+    "aciklama": "35 mmHg üzeri basınç değeri."
+   }
+  ],
+  "kodlama": "Evre 3 = 26-35 mmHg (Cerrahi dekompresyon düşün).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::07_Ürogenital_Sistem_ve_Pelvis_Tabanı_Anatomisi::01_Böbrekler_Üreter_Mesane_ve_Üretra",
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-1177FA39",
+  "anki_guid": "NbbO-]i,M*",
+  "upstream_nid": 1793898362463,
+  "status": "raw",
+  "text": "Karotis endarterektomi sonrası dilde deviasyon, {{c1::hipoglossal::Kraniyal Sinir}} sinir hasarını düşündürür.",
+  "spot": "Dilin motor innervasyonunu sağlayan sinir hasar gördüğünde dil sağlam tarafa doğru itilir.",
+  "ayirici": [
+   {
+    "terim": "Vagus",
+    "aciklama": "Ses kısıklığı"
+   },
+   {
+    "terim": "Fasiyal sinir",
+    "aciklama": "Yüz asimetrisi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-412B9F6B",
+  "anki_guid": "sgDV|;!S8]",
+  "upstream_nid": 1793898599143,
+  "status": "raw",
+  "text": "Umbilikus hizasında pulsatil kitle ile başvuran hastalarda abdominal aort anevrizması şüphesiyle ilk yapılması gereken görüntüleme yöntemi {{c1::ultrasonografi::Görüntüleme}}'dir.",
+  "spot": "Non-invaziv, ucuz ve hızlı bir tarama yöntemidir.",
+  "ayirici": [
+   {
+    "terim": "BT Anjiyografi",
+    "aciklama": "Cerrahi planlama öncesi anatomik detay için kullanılır."
+   },
+   {
+    "terim": "USG",
+    "aciklama": "Tarama ve ilk tanı için kullanılır."
+   }
+  ],
+  "kodlama": "USG = İlk basamak",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-32A82279",
+  "anki_guid": "P_x@B]MCJ[",
+  "upstream_nid": 1793898689141,
+  "status": "raw",
+  "text": "Hasar kontrol cerrahisi endikasyonları arasında hipotermi, koagülopati ve asidoz yer alırken {{c1::alkaloz::Metabolik durum}} bu kriterler arasında değildir.",
+  "spot": "Hasar kontrol cerrahisi, ölümcül üçlü olan asidoz, hipotermi ve koagülopatiyi düzeltmeyi hedefler.",
+  "ayirici": [
+   {
+    "terim": "Hipovolemik Şok",
+    "aciklama": "Kan kaybına bağlı gelişen ve sıvı resüsitasyonu gerektiren tablodur."
+   },
+   {
+    "terim": "Nörojenik Şok",
+    "aciklama": "Spinal kord hasarı sonrası vazodilatasyonla seyreden şok tablosudur."
+   }
+  ],
+  "kodlama": "Ölümcül üçlü = Asidoz, Hipotermi, Koagülopati.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-F56D68B8",
+  "anki_guid": "HpuK[+]i`~",
+  "upstream_nid": 1793899191854,
+  "status": "raw",
+  "text": "Regio epigastrica bölgesindeki bir cilt enfeksiyonu durumunda lenfatik yayılımın ilk olarak {{c1::nodi pectorales::Lenf nodu / Lenfatik yapı}} lenf düğümlerine olması beklenir.",
+  "spot": "Regio epigastrica, umbilikusun üstünde kaldığı için lenfatik drenajı aksiller bölgedeki nodi pectorales'e doğrudur. Bu, karın üst duvarı enfeksiyonlarının aksiller lenfadenopati yapabileceğini gösterir.",
+  "ayirici": [
+   {
+    "terim": "Nodi parasternales",
+    "aciklama": "Toraksın iç kısmından ve meme dokusunun medialinden lenf toplar."
+   },
+   {
+    "terim": "Nodi axillares",
+    "aciklama": "Memenin büyük kısmından ve umbilikus üstü karın duvarından lenf toplar."
+   }
+  ],
+  "kodlama": "Epigastrik bölge = Aksiller lenf nodlarına (Pektoral grup) drenaj yapar.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-71E96A7A",
+  "anki_guid": "gu021QMp#p",
+  "upstream_nid": 1793914896885,
+  "status": "raw",
+  "text": "Tat duyusunu ileten kraniyal sinirler arasında {{c1::VII (Fasiyal)::Kraniyal sinir}} ön 2/3 dil kısmından, {{c2::IX (Glossofaringeal)::Kraniyal sinir}} ise arka 1/3 kısımdan sorumludur.",
+  "spot": "Dilin farklı bölgelerindeki tat tomurcukları, farklı kraniyal sinirler aracılığıyla beyin sapına sinyal gönderir.",
+  "ayirici": [
+   {
+    "terim": "VII",
+    "aciklama": "Korda timpani dalı."
+   },
+   {
+    "terim": "IX",
+    "aciklama": "Arka dil bölgesi."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-7A422EC3",
+  "anki_guid": "L/0+sCMKS0",
+  "upstream_nid": 1794012211601,
+  "status": "raw",
+  "text": "Kapalı kafa travması olan hipovolemik hastalar için {{c1::hipertonik NaCl::İntravenöz Sıvı}} tercih edilir çünkü {{c2::serebral perfüzyonu::Klinik Etki}} artırır.",
+  "spot": "Hipertonik sodyum klorür solüsyonları intrakraniyal basıncı ve beyin ödemini azalttığı için travma hastalarında önemlidir.",
+  "ayirici": [
+   {
+    "terim": "Albümin",
+    "aciklama": "Alerjik reaksiyon ve böbrek yetmezliğine yol açabilir"
+   },
+   {
+    "terim": "Dekstran",
+    "aciklama": "Vasküler cerrahiden sonra pıhtılaşmayı önlemeye yardımcı olur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-E857EDBC",
+  "anki_guid": "Qvb|ml:rfJ",
+  "upstream_nid": 1794012211646,
+  "status": "raw",
+  "text": "Cerrahi hastalarında uygunsuz ADH salınım sendromuna yol açabilecek tetikleyiciler arasında {{c1::ağrı::Tetikleyici Etken}} ve {{c2::kafa travması::Tetikleyici Etken}} yer alır.",
+  "spot": "SIADH ağrı, korku, enfeksiyon, hipoglisemi, endokrin bozukluklar, kafa travması ve beyin ameliyatları sonrasında görülebilir.",
+  "ayirici": [
+   {
+    "terim": "Mannitol infüzyonu",
+    "aciklama": "ADH düzeyini artırabilir"
+   },
+   {
+    "terim": "Aşırı sodyumlu enteral beslenme",
+    "aciklama": "Hipernatremi yapar"
+   },
+   {
+    "terim": "Ekstrasellüler sıvı açığı",
+    "aciklama": "Hipovolemi yapar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-F35EBE00",
+  "anki_guid": "MEY9I.g;.)",
+  "upstream_nid": 1794012211651,
+  "status": "raw",
+  "text": "Uygunsuz ADH salınım sendromunun tedavisinde temel yaklaşım {{c1::su alımının kısıtlanması::Tedavi Yöntemi}} olup, laboratuvarda idrar sodyum konsantrasyonunun {{c2::yüksek::Laboratuvar Bulgusu}} olması beklenir.",
+  "spot": "Hücre dışı hacmin korunması için ADH salınımının artması idrar sodyumunu ve ozmolalitesini yükseltir.",
+  "ayirici": [
+   {
+    "terim": "Yalnız I",
+    "aciklama": "Eksik önerme"
+   },
+   {
+    "terim": "Yalnız III",
+    "aciklama": "Eksik önerme"
+   },
+   {
+    "terim": "I ve II",
+    "aciklama": "Doğru kombinasyon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-D5FBE9A7",
+  "anki_guid": "e>*;`_,SI|",
+  "upstream_nid": 1794012241814,
+  "status": "raw",
+  "text": "Uygunsuz antidiüretik hormon salınımı sendromunda plazma ozmolaritesi {{c1::275 mOsm/L altında::Ozmolarite}} olup, idrar sodyumu {{c2::20 mEq/L üzerinde::Laboratuvar}} seyretmektedir.",
+  "spot": "SIADH, uygunsuz ADH salınımı sonucu su tutulumu ve dilüsyonel hiponatremi ile karakterize bir tablodur.",
+  "ayirici": [
+   {
+    "terim": "Diabetes insipidus",
+    "aciklama": "ADH eksikliği ile poliüri ve hipernatremi yapar."
+   },
+   {
+    "terim": "Tuz kaybı sendromu",
+    "aciklama": "Hiponatremi ile birlikte hipovolemi görülür."
+   }
+  ],
+  "kodlama": "SIADH = Düşük ozmolarite, yüksek idrar sodyumu.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-BB0B88F1",
+  "anki_guid": "EL2Egqfzo=",
+  "upstream_nid": 1794012241832,
+  "status": "raw",
+  "text": "Cerrahi sonrası dönemde görülen hiponatreminin temel klinik bulguları {{c1::santral sinir sistemi::Sinir / Nöral yapı}} kaynaklı olup, temel patoloji {{c2::beyin ödemidir::Patofizyoloji}}.",
+  "spot": "Hücre içi hipoozmolarite suyun nöron içine geçişine ve kafa içi basınç artışına neden olur.",
+  "ayirici": [
+   {
+    "terim": "Baş ağrısı ve konfüzyon",
+    "aciklama": "KİBAS bulgusudur"
+   },
+   {
+    "terim": "Tükürük artışı",
+    "aciklama": "Otonomik bulgulardan biridir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-210B4B46",
+  "anki_guid": "oa6=y;8$d5",
+  "upstream_nid": 1794012361854,
+  "status": "raw",
+  "text": "Abdominal veya torasik cerrahi kesilerine bağlı {{c1::ağrı::Klinik Durum}} ve diafragma hareket kısıtlılığı, hastada yeterli solunumu engelleerek {{c2::respiratuar asidoz::Asit-Baz Bozukluğu}} gelişimini kolaylaştırır.",
+  "spot": "Solunum kaslarının yetersiz çalışması alveolar ventilasyonu düşürür.",
+  "ayirici": [
+   {
+    "terim": "Erken Postop Ağrı",
+    "aciklama": "Hipoventilasyon ve asidoz"
+   },
+   {
+    "terim": "Anksiyete",
+    "aciklama": "Hiperventilasyon ve alkaloz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-1CD849C2",
+  "anki_guid": "p]X4xOxpy",
+  "upstream_nid": 1794012392275,
+  "status": "raw",
+  "text": "Uygunsuz antidiüretik hormon salınımı sendromunda görülen hiponatremi tablosuna eşlik eden laboratuvar bulgusu olarak {{c1::artmış idrar ozmolalitesi::Laboratuvar}} ve {{c2::yüksek idrar sodyumu::Laboratuvar}} tespit edilir.",
+  "spot": "Böbrekler uygunsuz şekilde sodyum atımını artırırken suyu tutmaya devam eder.",
+  "ayirici": [
+   {
+    "terim": "Prerenal Durum",
+    "aciklama": "Düşük idrar sodyumu görülür."
+   },
+   {
+    "terim": "Osmolarite Değişimi",
+    "aciklama": "İdrar plazmaya göre daha yoğundur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-ACA466D1",
+  "anki_guid": "y/<VGAzi28",
+  "upstream_nid": 1794012392307,
+  "status": "raw",
+  "text": "Cerrahi hastalarında görülen hipervolemik hipernatremi tablosuna sıklıkla neden olan durumlar arasında Cushing sendromu ve {{c1::primer hiperdosteronizm::Endokrinopati}} yer alır.",
+  "spot": "Mineralokortikoid fazlalığı böbreklerden sodyum ve su reabsorpsiyonunu artırır.",
+  "ayirici": [
+   {
+    "terim": "Hipovolemik Hipernatremi",
+    "aciklama": "Su kayıplarında görülür."
+   },
+   {
+    "terim": "Övolemik Hipernatremi",
+    "aciklama": "Diabetes insipidus kaynaklıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-BC78D3C2",
+  "anki_guid": "d_W.Q!>Io8",
+  "upstream_nid": 1794012481908,
+  "status": "raw",
+  "text": "Şilöz asit etiyolojisinde en sık görülen altta yatan patoloji {{c1::Abdominal maligniteler::Cerrahi patoloji / Yaklaşım}} tablosudur.",
+  "spot": "Lenfatik kanal bütünlüğünün tümör veya cerrahi manipülasyonla bozulması şilöz sıvı birikimine neden olur.",
+  "ayirici": [
+   {
+    "terim": "Siroz",
+    "aciklama": "Şilöz asitin nadir olmayan diğer nedenlerindendir."
+   },
+   {
+    "terim": "Travma",
+    "aciklama": "Akut lenfatik yaralanmalarda görülebilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-779E96BA",
+  "anki_guid": "L8]c9WL?wM",
+  "upstream_nid": 1794012512981,
+  "status": "raw",
+  "text": "Travma sonrasında erken dönemde gözlenen polinükleer lökosit aktivasyonunda iskemi, reperfüzyon, sitokinler ve {{c1::oksijen radikalleri::Molekül}} doğrudan rol oynayan tetikleyicilerdir.",
+  "spot": "Reaktif oksijen türleri, hücre membranlarını okside ederek doku hasarını ve inflamasyonu şiddetlendirir.",
+  "ayirici": [
+   {
+    "terim": "Nitrik oksit",
+    "aciklama": "Vazodilatasyon ve immün modülasyon yapar."
+   },
+   {
+    "terim": "Prostaglandinler",
+    "aciklama": "İnflamasyon ve ağrı iletiminde rol oynar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-537A7B45",
+  "anki_guid": "s=;5BL4R=v",
+  "upstream_nid": 1794012571858,
+  "status": "raw",
+  "text": "Travmalı ve kanamalı hastalarda ölüm triadını kırmak için uygulanan hasar kontrol resüsitasyonunda sistolik kan basıncının {{c1::90 mmHg::Cerrahi patoloji / Yaklaşım}} civarında tutulması hedeflenir.",
+  "spot": "Hipotansiyonu izin verici düzeyde tutarak pıhtılaşmış damarların tekrar kanaması engellenir.",
+  "ayirici": [
+   {
+    "terim": "Hipertansif acil",
+    "aciklama": "Organ hasarını önlemek için kan basıncı kontrollü düşürülmelidir."
+   },
+   {
+    "terim": "Nörotravma",
+    "aciklama": "Beyin perfüzyonunu korumak için sistolik basınç 100 mmHg üzerinde tutulur."
+   }
+  ],
+  "kodlama": "Ölüm triadı: Hipotermi + Asidoz + Koagülopati",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-B9B3322D",
+  "anki_guid": "rtD1MZy1^p",
+  "upstream_nid": 1794012571862,
+  "status": "raw",
+  "text": "Hasar kontrol resüsitasyonu stratejisinde travmatik koagülopatiyi önlemek ve pıhtılaşma faktörlerini korumak amacıyla eritrosit süspansiyonu ile taze donmuş plazma {{c1::1:1 oranında}} verilmelidir.",
+  "spot": "Eşit oranda kan ürünü replasmanı dilüsyonel koagülopatinin gelişmesini engeller ve yaşam şansını artırır.",
+  "ayirici": [
+   {
+    "terim": "Kristaloid yüksek hacim",
+    "aciklama": "Koagülopatiyi tetikler"
+   },
+   {
+    "terim": "Isıtma",
+    "aciklama": "Hipotermiyi önler"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-40775C73",
+  "anki_guid": "K=l6f.n!Gn",
+  "upstream_nid": 1794012571866,
+  "status": "raw",
+  "text": "Kanayan bir travma hastasında sınırlı sıvı resüsitasyonu stratejisi, cerrahi olarak {{c1::kanama kontrolü sağlandığında::Cerrahi patoloji / Yaklaşım}} sonlandırılır.",
+  "spot": "Hipotansif resüsitasyon stratejisi cerrahi olarak kanama odakları tam olarak durdurulana kadar sürdürülür.",
+  "ayirici": [
+   {
+    "terim": "Medikal takip",
+    "aciklama": "Cerrahi müdahale gerektirmeyen durumlarda sıvı tedavisi idameye geçilir."
+   },
+   {
+    "terim": "Non-operatif yaklaşım",
+    "aciklama": "Dalak yaralanmalarında hemodinamisi stabil hastalarda uygulanır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-B27811A4",
+  "anki_guid": "J}u=jwjDx|",
+  "upstream_nid": 1794012601788,
+  "status": "raw",
+  "text": "Hasar kontrol cerrahisinin temel endikasyonları arasında refrakter hipotermi, ciddi asidoz ve refrakter {{c1::koagülopati::Klinik Durum}} yer alır.",
+  "spot": "Fizyolojik rezervi tükenmiş ölüm üçlüsü (triadı) gelişen hastalarda anatomik onarım yerine kısa süreli hemostatik cerrahi uygulanmalıdır.",
+  "ayirici": [
+   {
+    "terim": "Alkaloz",
+    "aciklama": "Resüsitasyon komplikasyonudur"
+   },
+   {
+    "terim": "Masif transfüzyon",
+    "aciklama": "Endikasyonun sonucudur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-761AC661",
+  "anki_guid": "mU(!]r($+N",
+  "upstream_nid": 1794012601794,
+  "status": "raw",
+  "text": "Hasar kontrol cerrahisinin ilk aşaması kanama ve kontaminasyonun önlenmesine yönelik exploratif laparatomi, packing ve hızlı yara {{c1::kapatılmasıdır::Cerrahi Yaklaşım}}.",
+  "spot": "Kritik cerrahi hastalarında fizyolojik çöküşü önlemek için batın geçici olarak paketlenerek kapatılır.",
+  "ayirici": [
+   {
+    "terim": "Definitif cerrahi",
+    "aciklama": "Hastanın fizyolojisi bozulmadığı durumlarda yapılan tam onarım ameliyatıdır."
+   },
+   {
+    "terim": "Açık batın",
+    "aciklama": "Kompartman sendromunu önlemek için karın duvarı gevşek bırakılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-E15724B2",
+  "anki_guid": "hf0/gWz=t8",
+  "upstream_nid": 1794012601799,
+  "status": "raw",
+  "text": "Hasar kontrol cerrahisinin üçüncü aşaması ise yoğun bakım sonrası hastanın mevcut yaralanmalarının kalıcı {{c1::onarımı ve rekonstrüksiyonunu::Cerrahi Aşama}} içermektedir.",
+  "spot": "Fizyolojik parametreler normale döndükten sonra kesin cerrahi işlemler planlanır.",
+  "ayirici": [
+   {
+    "terim": "İlk aşama",
+    "aciklama": "Sadece packing"
+   },
+   {
+    "terim": "İkinci aşama",
+    "aciklama": "Yoğun bakım resüsitasyonu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-FA4DA42A",
+  "anki_guid": "c!HJn}-GT0",
+  "upstream_nid": 1794012601823,
+  "status": "raw",
+  "text": "Sistemik inflamatuar yanıt sendromu tanı kriterlerinde solunum hızının dakikada 20'nin üzerinde olması veya PaCO2 değerinin {{c1::<32 mmHg::Laboratuvar Değeri}} olması beklenir.",
+  "spot": "Sistemik inflamasyonda solunum merkezi uyarılır ve kanda karbondioksit atılımı artarak parsiyel basınç düşer.",
+  "ayirici": [
+   {
+    "terim": "Metabolik asidoz",
+    "aciklama": "Kompansatuar olarak PaCO2 değeri düşer."
+   },
+   {
+    "terim": "Akut solunum sıkıntısı",
+    "aciklama": "Artmış solunum sayısı hipoksi bulgusudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-CD476100",
+  "anki_guid": "I:FOJHFc99",
+  "upstream_nid": 1794012601856,
+  "status": "raw",
+  "text": "Sistematik değerlendirmede laktat düzeyi ve baz açığı şokun şiddetini belirlemede kritik rol oynarken, kritik bilgi olarak kan basıncından önce {{c1::intravasküler volüm::Klinik Parametre}} kaybının en doğru göstergesidir.",
+  "spot": "Kan basıncı düşmeden önce gelişen erken kompanzasyon mekanizmaları nedeniyle ilk kaybedilen intravasküler volümdür.",
+  "ayirici": [
+   {
+    "terim": "Kronik hipertansiyon",
+    "aciklama": "Hastalar normal kan basıncında bile şok tablosunda olabilir."
+   },
+   {
+    "terim": "Yaşlı hastalar",
+    "aciklama": "Fizyolojik rezerv azlığı nedeniyle erken bulgu vermezler."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-4C6A6404",
+  "anki_guid": "rYXSt*aQAI",
+  "upstream_nid": 1794012652500,
+  "status": "raw",
+  "text": "Akut respiratuar distres sendromu (ARDS) kriterleri arasında yer alan {{c1::PaO2 / FiO2::Solunum Parametresi}} oranının {{c2::200::Eşik Değer}} değerinin altında olması gerekir.",
+  "spot": "Bu oran alveolar-arteriyel oksijen gradyanını ve akciğerdeki şant miktarını objektif olarak gösteren temel kriterdir.",
+  "ayirici": [
+   {
+    "terim": "Akciğer grafisi",
+    "aciklama": "Bilateral infiltrasyon görülür."
+   },
+   {
+    "terim": "PAKB",
+    "aciklama": "18 mmHg'nin altında olmalıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-83C54FB2",
+  "anki_guid": "gAvPPZ[_~a",
+  "upstream_nid": 1794012671584,
+  "status": "raw",
+  "text": "Akut respiratuvar distres sendromu tanı kriterleri arasında bulunan {{c1::bilateral diffüz infiltrasyon::Kriter}} bulgusu ve {{c2::pulmoner arter kama basıncının 18 mmHg altında olması::Kriter}} şartı bir arada değerlendirilir.",
+  "spot": "ARDS tablosunda artmış alveoler-arteryal oksijen gradiyenti ve bilateral pulmoner infiltrasyonlar izlenirken pulmoner kapiller kama basıncı normal sınırlardadır.",
+  "ayirici": [
+   {
+    "terim": "PaO2/FiO2 oranı",
+    "aciklama": "200 mmHg altında olmalıdır"
+   },
+   {
+    "terim": "Predispozan faktör",
+    "aciklama": "Mutlaka bulunmalıdır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-48CF490E",
+  "anki_guid": "p]Pc2[ocv5",
+  "upstream_nid": 1794012721800,
+  "status": "raw",
+  "text": "Doku yaralanması meydana geldiği anda damar bütünlüğünün korunması ve kanamanın durdurulması için vücudun gösterdiği ilk fizyolojik cevap {{c1::vasokonstriksiyon::Fizyolojik mekanizma}} sürecidir.",
+  "spot": "Hasar gören arteriol ve venüllerin düz kasları kasılarak kan kaybını minimalize eder.",
+  "ayirici": [
+   {
+    "terim": "Trombosit agregasyonu",
+    "aciklama": "Hemen ardından başlar"
+   },
+   {
+    "terim": "Fibrin oluşumu",
+    "aciklama": "Koagülasyon kaskadının sonucudur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-B696F63C",
+  "anki_guid": "EUkeW8[Fqe",
+  "upstream_nid": 1794012721832,
+  "status": "raw",
+  "text": "Yara kontraksiyonu evresinde yara kenarlarını birbirine yaklaştırarak boyutu küçülten ve aktin filamentlerinden zengin özelleşmiş hücreler {{c1::myofibroblastlar::Hücresel eleman}} olarak adlandırılır.",
+  "spot": "Bu hücreler fibroblastların kasılma yeteneği kazanmış versiyonlarıdır.",
+  "ayirici": [
+   {
+    "terim": "Granülositler",
+    "aciklama": "İltihabi yanıtta rol alır"
+   },
+   {
+    "terim": "Kapiller endoteli",
+    "aciklama": "Anjiyogenezi sağlar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-D8B68B22",
+  "anki_guid": "iK0ITTY40c",
+  "upstream_nid": 1794012781995,
+  "status": "raw",
+  "text": "Ephedra içeren bitkisel çaylar doğrudan ve dolaylı {{c1::sempatomimetik etkiler::Cerrahi patoloji / Yaklaşım}} yoluyla kalp hızı ve kan basıncını artırarak perioperatif dönemde komplikasyon yaratabilir.",
+  "spot": "Endojen katekolamin depolarını tüketerek intraoperatif hemodinamik instabiliteye ve miyokardiyal iskemiye neden olur.",
+  "ayirici": [
+   {
+    "terim": "Garlic (Sarımsak)",
+    "aciklama": "Trombosit agregasyonunu engeller."
+   },
+   {
+    "terim": "St. John's wort",
+    "aciklama": "Sitokrom P450 enzimlerini indükler."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-0F5BE27B",
+  "anki_guid": "g;I3=z<rt)",
+  "upstream_nid": 1794012811810,
+  "status": "raw",
+  "text": "Travma hastalarında görülen akut travmatik koagülopati gelişiminde temel tetikleyici mekanizmalar {{c1::şok::Klinik Durum}} ve {{c2::doku hasarı::Klinik Durum}} varlığıdır.",
+  "spot": "Sistemik hipoperfüzyon ve doku hasarı, endotel üzerinde bulunan trombomodulin-trombin kompleksini aktive ederek protein C yolunu uyarır.",
+  "ayirici": [
+   {
+    "terim": "Dilüsyonel Koagülopati",
+    "aciklama": "Resüsitasyon sıvıları ile faktörlerin seyreltilmesi sonucu sonradan eklenir."
+   },
+   {
+    "terim": "Hemofili",
+    "aciklama": "Kalıtsal bir bozukluk olup akut travmatik koagülopatinin temel patofizyolojisi değildir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-EA09BBB0",
+  "anki_guid": "Hfn3MUx;2c",
+  "upstream_nid": 1794012811820,
+  "status": "raw",
+  "text": "Hasar kontrol cerrahisinde mortaliteyi belirleyen ölüm üçlüsü varlığında ameliyat esnasında {{c1::pH < 7,3::Laboratuvar Kriteri}}, vücut ısısı {{c2::<35°C::Klinik Kriter}} veya koagülopati bulguları dikkate alınmalıdır.",
+  "spot": "Bu kritik sınırlara ulaşan hastalarda uzatılmış cerrahi işlemlerden kaçınılarak hızlıca hasar kontrol stratejilerine geçilmelidir.",
+  "ayirici": [
+   {
+    "terim": "Normotermi",
+    "aciklama": "Cerrahi başarının göstergesidir, ölüm üçlüsünde ısı düşüktür."
+   },
+   {
+    "terim": "Normal pH",
+    "aciklama": "Asidoz tablosunun olmadığını gösterir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-5A11EFC5",
+  "anki_guid": "m{ioaIav[9",
+  "upstream_nid": 1794012841783,
+  "status": "raw",
+  "text": "Travma hastalarının ilk değerlendirilmesinde en önemli öncelik yeterli bir havayolunun sağlanmasıdır ve tüm girişimler ilk yardımın {{c1::A-B-C::Travma Önceliği}} kuralı ile {{c2::Airway-Breathing-Circulation::Basamak}} sırasına göre uygulanmalıdır.",
+  "spot": "Hayati tehlike oluşturan solunum ve dolaşım sorunları ancak hava yolu güvence altına alındıktan sonra etkili bir şekilde yönetilebilir.",
+  "ayirici": [
+   {
+    "terim": "Airway",
+    "aciklama": "Hava yolu açıklığı"
+   },
+   {
+    "terim": "Breathing",
+    "aciklama": "Solunum desteği"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-7E40A8E2",
+  "anki_guid": "yI3,0q1z2a",
+  "upstream_nid": 1794012879943,
+  "status": "raw",
+  "text": "Glasgow koma skorlamasında hastanın nörolojik durumunu değerlendiren üç temel bileşen {{c1::göz, sözel ve motor yanıt::Klinik Bileşen}} olarak belirlenmiştir.",
+  "spot": "Bilinç düzeyinin objektif takibinde standart bir skorlama sağlar.",
+  "ayirici": [
+   {
+    "terim": "Sadece motor yanıt",
+    "aciklama": "Tek başına yetersizdir."
+   },
+   {
+    "terim": "Pupilla refleksi",
+    "aciklama": "GKS içinde yer almaz."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-E90A5842",
+  "anki_guid": "lW5mw[5)0n",
+  "upstream_nid": 1794012879958,
+  "status": "raw",
+  "text": "Künt karın travmalarında intraperitoneal kanamaları en yüksek hassasiyetle gösteren ancak invaziv olan tanı yöntemi {{c1::diyagnostik periton lavajı::Tanı Yöntemi}} olarak adlandırılır.",
+  "spot": "Karın içerisine verilen sıvının geri alınarak incelenmesi esasına dayanır.",
+  "ayirici": [
+   {
+    "terim": "Direkt grafi",
+    "aciklama": "Serbest hava dışında sınırlı bilgi verir."
+   },
+   {
+    "terim": "Abdominal ultrasonografi",
+    "aciklama": "Hızlıdır ancak bazı lezyonları kaçırabilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::03_Karaciğer_Safra_Yolları_Pankreas_Dalak_ve_Periton",
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-495779CD",
+  "anki_guid": "r6I@qkdmu7",
+  "upstream_nid": 1794012879986,
+  "status": "raw",
+  "text": "Karın içi kanaması şüphesi olan ancak hemodinamisi stabil olan hastalarda anatomik detayları en iyi gösteren tetkik {{c1::bilgisayarlı tomografi (BT)::Görüntüleme}} incelemesidir.",
+  "spot": "Organ parankim yaralanmalarını ve retroperitoneal hematomları yüksek doğrulukla gösterir.",
+  "ayirici": [
+   {
+    "terim": "Direkt grafi",
+    "aciklama": "Sadece serbest havayı gösterir."
+   },
+   {
+    "terim": "Parosentez",
+    "aciklama": "Hassasiyeti düşüktür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-81F2A6C6",
+  "anki_guid": "tN{-`r5Pe]",
+  "upstream_nid": 1794012911784,
+  "status": "raw",
+  "text": "Künt karın travması sonrası {{c1::peritonit::Klinik Bulgular}} bulguları saptanan hastada, hemodinamik durumdan bağımsız olarak {{c2::laparotomi::Cerrahi Girişim}} kesin endikasyondur.",
+  "spot": "Peritonit, batın içi organ perforasyonu veya masif kanamanın göstergesidir.",
+  "ayirici": [
+   {
+    "terim": "Takipne",
+    "aciklama": "Tek başına cerrahi endikasyonu değildir."
+   },
+   {
+    "terim": "Konfüzyon",
+    "aciklama": "Kafa travması ekarte edilmelidir."
+   }
+  ],
+  "kodlama": "Peritonit = Laparotomi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::03_Karaciğer_Safra_Yolları_Pankreas_Dalak_ve_Periton",
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-DF78405B",
+  "anki_guid": "x?F^<2c*U4",
+  "upstream_nid": 1794012939931,
+  "status": "raw",
+  "text": "Penetran karın travmalarında en sık yaralanan organ {{c1::ince bağırsak::Cerrahi patoloji / Yaklaşım}} iken, künt karın travmalarında en sık yaralanan solid organ {{c2::karaciğer::Cerrahi patoloji / Yaklaşım}} olarak kabul edilir.",
+  "spot": "Penetran yaralanmalarda ince bağırsakların geniş yüzey alanı yaralanma riskini artırırken, künt travmalarda karaciğerin büyüklüğü ve fiksasyonu yaralanmaya yatkınlığı belirler.",
+  "ayirici": [
+   {
+    "terim": "İnce bağırsak",
+    "aciklama": "Penetran travmada en sık"
+   },
+   {
+    "terim": "Karaciğer",
+    "aciklama": "Künt travmada en sık solid organ"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::03_Karaciğer_Safra_Yolları_Pankreas_Dalak_ve_Periton",
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-F8B9AC14",
+  "anki_guid": "G{v7`J-c8w",
+  "upstream_nid": 1794012939939,
+  "status": "raw",
+  "text": "Hemodinamik olarak stabil olmayan penetran karın travmalı hastalarda tanısal tetkiklerle vakit kaybetmeden doğrudan {{c1::acil laparotomi::Cerrahi Girişim}} endikasyonu konulmalıdır.",
+  "spot": "Stabil olmayan batın travmalarında kanama odağını hızla kontrol etmek için acil laparotomi şarttır.",
+  "ayirici": [
+   {
+    "terim": "Donör Laparotomi",
+    "aciklama": "Stabil hastalarda öncelikle detaylı görüntüleme yöntemleri tercih edilir."
+   },
+   {
+    "terim": "Hasar Kontrol Cerrahisi",
+    "aciklama": "Çoklu travmada hayat kurtaran kısa süreli ilk ameliyattır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-6FF46217",
+  "anki_guid": "Jb;tM9d5Y,",
+  "upstream_nid": 1794012939968,
+  "status": "raw",
+  "text": "Künt travma sonrası gelişen retroperitoneal hematomların en sık nedeni {{c1::pelvis kırıkları::Cerrahi patoloji / Yaklaşım}} olup, bu hastalarda psoas gölgesinin silinmesi tipik bir radyolojik bulgudur.",
+  "spot": "Pelvis kırıkları arkadaki büyük damarları yırtarak geniş retroperitoneal hematomlara yol açar.",
+  "ayirici": [
+   {
+    "terim": "İntraperitoneal Kanama",
+    "aciklama": "Genellikle batın içi organ yaralanmalarına bağlı serbest sıvı verir."
+   },
+   {
+    "terim": "Retroperitoneal Hematom",
+    "aciklama": "Psoas gölgesini silen ve genellikle pelvis kırığına ikincil kanamadır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::03_Karaciğer_Safra_Yolları_Pankreas_Dalak_ve_Periton",
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-A874160D",
+  "anki_guid": "I`vId#R3D|",
+  "upstream_nid": 1794012939978,
+  "status": "raw",
+  "text": "Ayakta direkt batın grafisinde retroperitoneal hava saptanması {{c1::duodenum 2. ve 3. parça::Retroperitoneal Organ}} perforasyonunu düşündürmeli ve tanı için {{c2::ağızdan kontrastlı BT::Görüntüleme}} yapılmalıdır.",
+  "spot": "Retroperitoneal duodenum perforasyonları serbest hava yerine retroperitoneal amfizem bulgusu verir.",
+  "ayirici": [
+   {
+    "terim": "Mide Perforasyonu",
+    "aciklama": "Ayakta direkt batın grafisinde klasik subdiyafragmatik serbest hava verir."
+   },
+   {
+    "terim": "İnce Bağırsak Perforasyonu",
+    "aciklama": "Genellikle intraperitoneal serbest hava ve peritonit tablosu yaratır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-6BFBE0CA",
+  "anki_guid": "v(_}$@KZ(U",
+  "upstream_nid": 1794012992069,
+  "status": "raw",
+  "text": "Abdominal kompartman sendromunda intraabdominal basınç artışına ikincil olarak renal kan akımında düşme, santral venöz basınçta yükselme ve {{c1::kardiyak outputta::Klinik Parametre}} azalma meydana gelir.",
+  "spot": "Artmış intraabdominal basınç inferior vena kavaya baskı yaparak venöz dönüşü azaltır ve kardiyak debiyi düşürür.",
+  "ayirici": [
+   {
+    "terim": "İdrar Çıkkısı",
+    "aciklama": "Kompartman sendromunda azalır."
+   },
+   {
+    "terim": "Tepe İnspiratuvar Basınç",
+    "aciklama": "Artış gösterir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-9D3E978F",
+  "anki_guid": "w@2}6U{/*/",
+  "upstream_nid": 1794012992088,
+  "status": "raw",
+  "text": "Amerikan Yanık Birliği kriterlerine göre hastanın yanık merkezine sevki, toplam vücut yüzeyinin {{c1::yüzde 10'undan::Klinik Oran}} daha geniş ikinci derece yanıklar için endikedir.",
+  "spot": "Özel uzmanlık, yoğun bakım desteği ve multidisipliner rehabilitasyon gerektiren majör yanıkların merkezde izlenmesi şarttır.",
+  "ayirici": [
+   {
+    "terim": "Yüz, el ve eklem yanıkları",
+    "aciklama": "Genişliğine bakılmaksızın sevkindikasyonudur."
+   },
+   {
+    "terim": "Küçük birinci derece yanıklar",
+    "aciklama": "Merkez sevki gerektirmez."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-A1106566",
+  "anki_guid": "bQZR;<?wP)",
+  "upstream_nid": 1794012992097,
+  "status": "raw",
+  "text": "Yanık hastalarının ilk 24 saatlik resüsitasyonunda kolloid içeren sıvılardan kaçınılmasının temel nedeni, artmış kapiller geçirgenlik nedeniyle kolloidlerin {{c1::interstisyel aralığa::Klinik Kompartman}} geçerek ödemi şiddetlendirmesidir.",
+  "spot": "Erken dönemde damar dışına kaçan makromoleküller onkotik basınç dengesini bozarak hipovolemiyi derinleştirir.",
+  "ayirici": [
+   {
+    "terim": "Kristaloid Solüsyonlar",
+    "aciklama": "Hücre dışı sıvıyı dengeli şekilde replase eder."
+   },
+   {
+    "terim": "Hipertonik Solüsyonlar",
+    "aciklama": "Özel endikasyonlarda tercih edilebilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-9B8F1FBD",
+  "anki_guid": "wk8z:+Tt<R",
+  "upstream_nid": 1794013021743,
+  "status": "raw",
+  "text": "Erişkin {{c1::yanık hastalarının ilk 24 saatlik sıvı resüsitasyonunda::Cerrahi patoloji / Yaklaşım}} Parkland formülüne göre {{c2::4 mL / kg / % yanlık yüzdesi::Değer}} kristaloid kullanılarak hesaplanır.",
+  "spot": "Parkland formülü, yanık sonrası gelişen kapiller kaçak ve intravasküler volüm kaybını telafi etmek için standart kristaloid replasman hacmini belirler.",
+  "ayirici": [
+   {
+    "terim": "Brooke Formülü",
+    "aciklama": "2 mL / kg / % yanlık yüzdesi"
+   },
+   {
+    "terim": "Galveston Formülü",
+    "aciklama": "Çocuklarda alan başına hesaplanır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-B7F623D8",
+  "anki_guid": "p9ot#V$1QV",
+  "upstream_nid": 1794013021766,
+  "status": "raw",
+  "text": "Kafa travması sonrasında görülen akut stres ülseri {{c1::Cushing ülseri::Cerrahi patoloji / Yaklaşım}} olarak adlandırılırken, ağır yanıklar sonrasında gelişen {{c2::Curling ülseri::Cerrahi patoloji / Yaklaşım}} olarak adlandırılır.",
+  "spot": "Beyin hasarı mide asit salgısını artırarak mukozal ülserasyonlara ve kanamalara sebep olur.",
+  "ayirici": [
+   {
+    "terim": "Curling Ülseri",
+    "aciklama": "Ciddi cilt yanıkları sonrasında gelişen akut stres ülseridir."
+   },
+   {
+    "terim": "Cushing Ülseri",
+    "aciklama": "Kafa içi basınç artışı veya kafa travması sonrasında görülür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-7A80BF29",
+  "anki_guid": "lvrQ*@%A5%",
+  "upstream_nid": 1794013021800,
+  "status": "raw",
+  "text": "İpsilateral memede, pektoral kaslarda ve toraks duvarında hipoplazi veya agenezi ile karakterize konjenital tablo {{c1::Poland sendromu::Klinik tablo / Hastalık}} olarak bilinir.",
+  "spot": "Poland sendromu, embriyolojik dönemde subklavyan arter dal gelişim kusuruna bağlı olarak göğüs duvarı kaslarının ve meme dokusunun eksikliği ile kendini gösterir.",
+  "ayirici": [
+   {
+    "terim": "Klinefelter sendromu",
+    "aciklama": "Jinekomasti ile karakterize genetik hastalıktır"
+   },
+   {
+    "terim": "Li-Fraumeni sendromu",
+    "aciklama": "Genetik kanser predispozisyonudur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-59481082",
+  "anki_guid": "E~xpx><q(t",
+  "upstream_nid": 1794013321865,
+  "status": "raw",
+  "text": "Bası semptomları, retrosternal uzanım ve {{c1::malignite şüphesi::Cerrahi patoloji / Yaklaşım}} basit guatr hastalarında cerrahi tedavi endikasyonları arasında yer alır.",
+  "spot": "Nontoksik difüz guatr asemptomatikse takip edilir, ancak bası veya malignite riski varsa operasyon gerektirir.",
+  "ayirici": [
+   {
+    "terim": "Cerrahi Endikasyonlar",
+    "aciklama": "Bası, malignite kuşkusu, kozmetik sorun"
+   },
+   {
+    "terim": "Nontoksik Difüz Büyüme",
+    "aciklama": "Genellikle medikal izlenir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-236F8EDD",
+  "anki_guid": "NivqE;Bwnn",
+  "upstream_nid": 1794013351595,
+  "status": "raw",
+  "text": "Graves hastalığında görülen infiltratif opthalmopatinin temel etiyolojik nedeni retroorbital boşluktaki {{c1::mukopolisakkarit birikimi::Cerrahi patoloji / Yaklaşım}} ve {{c2::ödem::Cerrahi patoloji / Yaklaşım}} tablosudur.",
+  "spot": "Tiroid antikorları göz arkası dokularda mukopolisakkarit birikimi ve ödem yaparak egzoftalmi oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Orbital Selülit",
+    "aciklama": "Akut enfeksiyon kaynaklı ateş ve ağrılı göz şişliğidir."
+   },
+   {
+    "terim": "Orbita Tümörü",
+    "aciklama": "Tek taraflı ilerleyici görme kaybı yapan kitle lezyonudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-542C037A",
+  "anki_guid": "w?/N~REXaP",
+  "upstream_nid": 1794013861808,
+  "status": "raw",
+  "text": "Modifiye radikal boyun diseksiyonu sonrası hastanın {{c1::omzunu kaldıramaması::Cerrahi patoloji / Yaklaşım}}, {{c2::spinal aksesuar sinir::Sinir / Nöral yapı}} hasarını düşündüren tipik bir postoperatif bulgudur.",
+  "spot": "Boyun diseksiyonunda sinirin kesilmesi trapezius kasının felcine ve omuz hareketlerinin kaybına yol açar.",
+  "ayirici": [
+   {
+    "terim": "Frenik sinir",
+    "aciklama": "Diyafram paralizisi ve buna bağlı solunum sıkıntısına neden olur."
+   },
+   {
+    "terim": "Hipoglossal sinir",
+    "aciklama": "Dilin lezyon tarafına deviasyonu ve atrofi ile sonuçlanır."
+   }
+  ],
+  "kodlama": "Aksesuar sinir = Omuz silkememe (Trapezius)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-E409D803",
+  "anki_guid": "cB]h0mg&u>",
+  "upstream_nid": 1794013991851,
+  "status": "raw",
+  "text": "Klinik tabloda ACTH düzeylerinin en yüksek saptandığı Cushing sendromu tipi {{c1::ektopik ACTH salgılayan tümörler::Etiyoloji}}'dir.",
+  "spot": "Özellikle küçük hücreli akciğer kanseri gibi durumlarda kontrolsüz ve aşırı yüksek ACTH üretimi görülür.",
+  "ayirici": [
+   {
+    "terim": "Ektopik ACTH",
+    "aciklama": "En yüksek ACTH seviyeleri"
+   },
+   {
+    "terim": "Cushing Hastalığı",
+    "aciklama": "Orta-yüksek ACTH"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-7D7B5359",
+  "anki_guid": "DKfh!Vs#+`",
+  "upstream_nid": 1794014021444,
+  "status": "raw",
+  "text": "Feokromositoma cerrahisi öncesi hazırlıkta {{c1::alfa adrenerjik blokör::İlaç grubu}} tedavisine başlanmalı, taşikardi gelişirse {{c2::beta blokör::İlaç grubu}} eklenmelidir.",
+  "spot": "Alfa blokajı vazokonstrüksiyonu çözer, beta blokajı ise taşikardiyi kontrol eder.",
+  "ayirici": [
+   {
+    "terim": "Sadece Beta Blokör",
+    "aciklama": "Alfa blokajı olmadan verilirse hipertansif kriz tetiklenir."
+   },
+   {
+    "terim": "Fenoksibenzamin",
+    "aciklama": "Geri dönüşümsüz alfa blokör, cerrahi hazırlıkta kullanılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-C30437A9",
+  "anki_guid": "p-GMbe,)z|",
+  "upstream_nid": 1794014221771,
+  "status": "raw",
+  "text": "Özofagusun kostik yanıklarında nötralizan ajanların kullanımı {{c1::kontrendikedir::Tedavi Yaklaşımı}}, çünkü açığa çıkan ısı reaksiyonu doku hasarını {{c2::daha da artırır::Patofizyoloji}}.",
+  "spot": "Kuvvetli asitler koagülasyon nekrozuna neden olurken, bazlar daha derin penetrasyon gösteren kolikülasyon nekrozuna neden olur.",
+  "ayirici": [
+   {
+    "terim": "Nötralizan Ajanlar",
+    "aciklama": "Isı açığa çıkararak ek hasar oluşturur."
+   },
+   {
+    "terim": "Emetik Verilmesi",
+    "aciklama": "Kusma esnasında tekrar yanık oluşturacağı için kontrendikedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-FCC66765",
+  "anki_guid": "E`9Nl^_.pu",
+  "upstream_nid": 1794014281825,
+  "status": "raw",
+  "text": "Akut başlayan şiddetli karın ağrısı ile başvuran ve fizik muayenede tahta karın saptanan hastada peptik ülser perforasyonunu göstermek için öncelikle yapılması gereken tetkik {{c1::ayakta direkt karın grafisi::Görüntüleme Yöntemi}} veya {{c2::abdominal bilgisayarlı tomografi::Görüntüleme Yöntemi}}dir.",
+  "spot": "Diafragma altında serbest hava varlığını göstermede ayakta direkt grafi tarama amacıyla kullanılırken, en duyarlı ve altın standart tetkik abdominal BT'dir. Baryumlu incelemeler kontrendikedir.",
+  "ayirici": [
+   {
+    "terim": "Karın ultrasonografisi",
+    "aciklama": "Perforasyonda tanı değeri düşüktür"
+   },
+   {
+    "terim": "Baryumlu grafi",
+    "aciklama": "Perforasyon şüphesinde kontrendikedir"
+   },
+   {
+    "terim": "Abdominal BT",
+    "aciklama": "Serbest hava ve retroperiton için en değerlidir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-F19861EF",
+  "anki_guid": "I~JTm+`-yg",
+  "upstream_nid": 1794014314877,
+  "status": "raw",
+  "text": "Duodenal ülserin pankreasa penetrasyonu durumunda ortaya çıkan en tipik ve uyarıcı yansıyan ağrı semptomu {{c1::sırt ağrısı::Cerrahi patoloji / Yaklaşım}} olarak bilinir.",
+  "spot": "Retroperitoneal komşuluk nedeniyle derin organ yayılımı arkaya doğru yansır.",
+  "ayirici": [
+   {
+    "terim": "Akut Karın",
+    "aciklama": "Perforasyon bulgusudur"
+   },
+   {
+    "terim": "Kanama",
+    "aciklama": "Melena veya hematemez ile görülür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-9177E539",
+  "anki_guid": "w;OFWeTmJd",
+  "upstream_nid": 1794014671779,
+  "status": "raw",
+  "text": "Gastrektomi sonrasında gelişen megaloblastik aneminin en sık etiyolojik nedenlerinden biri olan tablo {{c1::afferent-loop sendromu::Postgastrektomi Komplikasyonu}} olarak bilinir.",
+  "spot": "Bakteriyel aşırı çoğalma ve B12 vitamini emilim kusuru megaloblastik anemiyi tetikler.",
+  "ayirici": [
+   {
+    "terim": "Demir Eksikliği",
+    "aciklama": "Mide cerrahisi sonrası genel aneminin en sık nedenidir."
+   },
+   {
+    "terim": "Safra Kesesi Taşları",
+    "aciklama": "Vagal denervasyon ile ilişkilidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-243FBF7C",
+  "anki_guid": "xv4Ke#S,Xw",
+  "upstream_nid": 1794014736068,
+  "status": "raw",
+  "text": "Malign karsinoid sendrom kliniğinde görülen bulgular arasında bronkokonstriksiyon ve diyare yer alırken, tipik olarak {{c1::glomerülonefrit::Nefrolojik Patoloji}} tablosu eşlik etmez.",
+  "spot": "Sendrom tablosu düz kas kasılmaları ve vazodilatasyon üzerine kuruludur, glomerüler hasarla doğrudan ilişkisi yoktur.",
+  "ayirici": [
+   {
+    "terim": "Flushing",
+    "aciklama": "Deride ani kızarıklık atakları"
+   },
+   {
+    "terim": "Bronkokonstriksiyon",
+    "aciklama": "Astım nefes darlığı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-60FF89DB",
+  "anki_guid": "ww6?~60(NP",
+  "upstream_nid": 1794014761794,
+  "status": "raw",
+  "text": "Kör lup sendromu tablosunda, Meckel divertikülü zemininde aşırı çoğalan aerob ve anaerob bakterilerin varlığı {{c1::Vitamin B12::Cerrahi patoloji / Yaklaşım}} malabsorpsiyonuna yol açarak Schilling testinin bozulmasına neden olur.",
+  "spot": "Bakteriyel aşırı çoğalım intraluminal bileşenlerin emilimini bozarak hematolojik ve sistemik bulgular doğurur.",
+  "ayirici": [
+   {
+    "terim": "Etken Bakteriler",
+    "aciklama": "Aerob ve anaeroblar"
+   },
+   {
+    "terim": "Tedavi Temeli",
+    "aciklama": "Tetrasiklin ve parenteral B12"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-731153C9",
+  "anki_guid": "mop?h%lo/w",
+  "upstream_nid": 1794014851672,
+  "status": "raw",
+  "text": "Soliter rektal ülser sendromu sıklıkla internal intussusepsiyon ile birlikte görülür ve ağrı, kanama ile {{c1::mukuslu akıntı::Cerrahi patoloji / Yaklaşım}} şikayetlerine yol açar.",
+  "spot": "Rektal mukozanın kronik travma ve prolapsusu sonucu anterior rektal duvarda tipik lezyonlar gelişir.",
+  "ayirici": [
+   {
+    "terim": "Başlıca Semptomlar",
+    "aciklama": "Kanama, ağrı ve mukuslu akıntı"
+   },
+   {
+    "terim": "Eşlik Eden Durum",
+    "aciklama": "Internal intussusepsiyon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-22E012A7",
+  "anki_guid": "P1*Qvx-L-c",
+  "upstream_nid": 1794014912094,
+  "status": "raw",
+  "text": "Peutz-Jeghers sendromu gastrointestinal sistemde hamartomatöz polipler ile birlikte karakteristik {{c1::mukokütanöz hiperpigmentasyon::Klinik Bulgular}} bulgusuyla karakterizedir.",
+  "spot": "Peutz-Jeghers sendromu hamartomatöz polipler ve mukokütanöz pigmentasyon ile karakterize genetik hastalıktır.",
+  "ayirici": [
+   {
+    "terim": "Cowden sendromu",
+    "aciklama": "Hamartomatöz polipler ve deri trikolemmonları ile seyreder."
+   },
+   {
+    "terim": "Cronkhite-Canada",
+    "aciklama": "Hamartomatöz polipler, alopesi ve tırnak distrofisi görülür."
+   }
+  ],
+  "kodlama": "Peutz = Pigmentasyon (dudak içi lekeler).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-98BDBEEA",
+  "anki_guid": "k^]mD`(w+N",
+  "upstream_nid": 1794014912098,
+  "status": "raw",
+  "text": "Peutz-Jeghers sendromundan sorumlu genetik mutasyon {{c1::STK11::Cerrahi patoloji / Yaklaşım}} olarak bilinen tümör supresör gen defektidir.",
+  "spot": "STK11 geni mutasyonu, hücre polaritesi ve büyüme kontrolünü bozarak hamartomlara yol açar.",
+  "ayirici": [
+   {
+    "terim": "APC mutasyonu",
+    "aciklama": "FAP sendromunda görülen adenomatöz polipozis genidir."
+   },
+   {
+    "terim": "PTEN mutasyonu",
+    "aciklama": "Cowden sendromunda görülen hamartomatöz polipozis genidir."
+   }
+  ],
+  "kodlama": "STK11 = Peutz-Jeghers (11 harf/sayı).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-13DC9D9B",
+  "anki_guid": "FU]ExW@l0)",
+  "upstream_nid": 1794014912117,
+  "status": "raw",
+  "text": "Lynch sendromu gelişiminde temel moleküler bozukluk DNA tamir mekanizmalarından {{c1::MMR gen mutasyonları::Genetik Mekanizma}} sonucunda oluşur.",
+  "spot": "MMR gen mutasyonları, DNA replikasyon hatalarının tamir edilememesi sonucu mikrosatellit instabilitesine yol açar.",
+  "ayirici": [
+   {
+    "terim": "APC mutasyonu",
+    "aciklama": "Kromozomal instabilite yoluyla kanser gelişimi sağlar."
+   },
+   {
+    "terim": "KRAS mutasyonu",
+    "aciklama": "Sinyal iletim yollarını bozarak tümör progresyonuna neden olur."
+   }
+  ],
+  "kodlama": "MMR = Mismatch Repair (Hata tamiri yok).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-F5FA0FA5",
+  "anki_guid": "CRiXabGxT!",
+  "upstream_nid": 1794014971759,
+  "status": "raw",
+  "text": "Lynch sendromunda en sık görülen ekstrakolonik malignite {{c1::endometriyum::Cerrahi patoloji / Yaklaşım}} kanseridir ve bu hastalarda {{c2::MSH6::Cerrahi patoloji / Yaklaşım}} mutasyonu risk artışından sorumludur.",
+  "spot": "DNA mismatch repair gen kusurları sonucu gelişen Lynch sendromunda jinekolojik kanserler sıktır.",
+  "ayirici": [
+   {
+    "terim": "MSH2",
+    "aciklama": "Endometriyum kanseri riskini belirgin artırır"
+   },
+   {
+    "terim": "Diğer",
+    "aciklama": "Over, mide, üriner sistem tümörleri eşlik edebilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-377235FC",
+  "anki_guid": "LPBwEf<p1@",
+  "upstream_nid": 1794014971813,
+  "status": "raw",
+  "text": "AFAP gelişiminden sorumlu olan ve 1. kromozomda yer alan genetik kusur {{c1::MYH::Cerrahi patoloji / Yaklaşım}} geninde görülen {{c2::otozomal resesif::Kalıtım şekli}} geçişli mutasyondur.",
+  "spot": "MYH mutasyonu, DNA oksidatif hasar tamirini bozarak adenom gelişimine neden olur.",
+  "ayirici": [
+   {
+    "terim": "APC mutasyonu",
+    "aciklama": "Otozomal dominant geçişli klasik FAP."
+   },
+   {
+    "terim": "Lynch sendromu",
+    "aciklama": "MMR gen mutasyonu ile seyreden dominant tablo."
+   }
+  ],
+  "kodlama": "MYH = M-utasyon (Otozomal resesif).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-AA66AF6B",
+  "anki_guid": "B+?H8BfW(-",
+  "upstream_nid": 1794015061788,
+  "status": "raw",
+  "text": "Peutz-Jeghers sendromunda görülen gastrointestinal polipler histopatolojik olarak sıklıkla {{c1::hamartomatöz::Polip Tipi}} yapıda olup, bu sendromdan sorumlu tutulan genetik mutasyon {{c2::STK11 / LKB1::Mutasyon Geni}} geninde gerçekleşir.",
+  "spot": "Mukokütanöz melanotik pigmentasyon ve intususepsiyon risk artışı ile karakterize otozomal dominant bir sendromdur.",
+  "ayirici": [
+   {
+    "terim": "Adenomatöz polip",
+    "aciklama": "Karsinoma progresyon riski yüksektir.<n>• Hiperplastik polip: Genellikle malign potansiyeli yoktur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-655B55C4",
+  "anki_guid": "v98H7@nGz;",
+  "upstream_nid": 1794015091582,
+  "status": "raw",
+  "text": "Kolonoskopide {{c1::10-20 polip::Cerrahi patoloji / Yaklaşım}} saptanan olgularda ilk kontrol kolonoskopisi {{c2::1 yıl::Süre}} sonra yapılmalıdır.",
+  "spot": "Çok sayıda polip varlığı, yüksek riskli adenom grubuna girdiğini gösterir.",
+  "ayirici": [
+   {
+    "terim": "<3 polip",
+    "aciklama": "Düşük riskli, 5-10 yıl sonra kontrol."
+   },
+   {
+    "terim": ">10 polip",
+    "aciklama": "Yüksek riskli, 1 yıl sonra kontrol."
+   }
+  ],
+  "kodlama": "10-20 = 1 yıl sonra kontrol.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-F9162299",
+  "anki_guid": "vr-2<AYC<!",
+  "upstream_nid": 1794015091624,
+  "status": "raw",
+  "text": "Sigmoid rezeksiyonu sonrasında retrograde ejakülasyon gelişen bir hastada en olası yaralanma {{c1::superior hipogastrik pleksus::Sinir / Nöral yapı}} zedelenmesidir.",
+  "spot": "Pelvik diseksiyon sırasında otonom sinirlerin hasar görmesi sempatik denervasyonla üreme fonksiyonunu bozar.",
+  "ayirici": [
+   {
+    "terim": "Pudendal sinir",
+    "aciklama": "Somatik duyu"
+   },
+   {
+    "terim": "İnferior mezenterik pleksus",
+    "aciklama": "Proksimal kolon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-A2D0F80B",
+  "anki_guid": "yYl/}eX6zl",
+  "upstream_nid": 1794015121772,
+  "status": "raw",
+  "text": "Retroperitoneal kanamalarda göbek çevresinde ciltte ekimoz görülmesi kliniğe {{c1::Cullen bulgusu::Fizik muayene}} adını verir.",
+  "spot": "Kanın retroperitoneal alandan falks formasyonları ve ligamentler yoluyla periumbilikal deriye ulaşmasıyla oluşur.",
+  "ayirici": [
+   {
+    "terim": "Grey Turner bulgusu",
+    "aciklama": "Böğürde ekimoz"
+   },
+   {
+    "terim": "Rovsing bulgusu",
+    "aciklama": "Sol alt kadfran baskısı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-17C87096",
+  "anki_guid": "uT]CL;zc#H",
+  "upstream_nid": 1794015271668,
+  "status": "raw",
+  "text": "Soliter rektal ülser sendromu veya rektal kanama şikayetiyle başvuran hastalarda ilk yapılması gereken fizik muayene yöntemi {{c1::rektal muayene::Cerrahi patoloji / Yaklaşım}} ve sonrasında uygun endoskopik incelemedir.",
+  "spot": "Perianal ve rektal patolojilerin atlanmaması için ileri tetkiklerden önce mutlaka parmakla rektal muayene yapılmalıdır.",
+  "ayirici": [
+   {
+    "terim": "Rektal Muayene",
+    "aciklama": "En basit ve ilk basamak inceleme"
+   },
+   {
+    "terim": "Kolonoskopi",
+    "aciklama": "Tüm kolon mukozasının değerlendirilmesi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-A44FD4E0",
+  "anki_guid": "BP3=Q@|oIn",
+  "upstream_nid": 1794015301785,
+  "status": "raw",
+  "text": "Rektovajinal fistüllerin en sık obstetrik nedeni {{c1::epizyotomi::Obstetrik Neden}} ve travmalar iken, etiyolojide yer alması en az beklenen durum {{c2::ülseratif kolit::Hastalık Grubu}} hastalığıdır.",
+  "spot": "Rektovajinal fistüller genellikle travmatik veya cerrahi hasar sonucu gelişen anatomik defektlerdir.",
+  "ayirici": [
+   {
+    "terim": "Crohn hastalığı",
+    "aciklama": "Rektovajinal fistülün en sık görülen inflamatuar nedenidir."
+   },
+   {
+    "terim": "Radyoterapi",
+    "aciklama": "Pelvik malignite sonrası gelişen fistül nedenidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-03E6F11D",
+  "anki_guid": "wUVPN/{g&*",
+  "upstream_nid": 1794015331591,
+  "status": "raw",
+  "text": "Cerrahi eksplorasyonda retroperitoneal organları ve duodenum/pankreası görebilmek amacıyla uygulanan girişim {{c1::Kocher manevrası::Cerrahi patoloji / Yaklaşım}} olarak adlandırılır.",
+  "spot": "Vena kava inferior veya aort kanamaları ile pankreas cerrahisinde duodenum ve pankreasın retroperitoneal yüzü serbestleştirilir.",
+  "ayirici": [
+   {
+    "terim": "Kocher",
+    "aciklama": "Duodenum ve pankreas ekskresyonu"
+   },
+   {
+    "terim": "Cattle-Braasch",
+    "aciklama": "Süperenterik arter yaralanmalarında sağ medial visseral rotasyon"
+   },
+   {
+    "terim": "Mattox",
+    "aciklama": "Sol medial visseral rotasyon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-4EDCBB69",
+  "anki_guid": "mzu8xQw4(4",
+  "upstream_nid": 1794015361777,
+  "status": "raw",
+  "text": "Hızlı büyüyen bir hemanjiom, trombositopeni ve akut ya da kronik tüketim koagülopatisinin birlikteliği {{c1::Kasabach-Merritt sendromu::Klinik tablo / Hastalık}} olarak adlandırılır.",
+  "spot": "Dev hemanjiomlar içinde trombositlerin ve pıhtılaşma faktörlerinin tüketilmesi sonucunda ciddi koagülopati tablosu gelişebilir.",
+  "ayirici": [
+   {
+    "terim": "Budd-Chiari sendromu",
+    "aciklama": "Hepatik ven trombozu"
+   },
+   {
+    "terim": "Gilbert sendromu",
+    "aciklama": "Konjuge olmayan hiperbilirubinemi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-C3216F1B",
+  "anki_guid": "GeZ9{x}0N~",
+  "upstream_nid": 1794015451613,
+  "status": "raw",
+  "text": "Karaciğerin fonksiyonel anatomisinde caudate lob tek başına {{c1::Segment 1::Anatomik segment}} olarak kabul edilirken, vena kavaya direkt açılan venöz drenaj da bu segmente aittir.",
+  "spot": "Caudate lobun (Segment 1) retrohepatik vena kavayla doğrudan ilişkisi ve bağımsız venöz drenajı cerrahi rezeksiyonlarda kritik önem taşır.",
+  "ayirici": [
+   {
+    "terim": "Sağ posterior segmentler",
+    "aciklama": "Segment 6 ve 7"
+   },
+   {
+    "terim": "Sol lateral segment rezeksiyonu",
+    "aciklama": "Segment 2 ve 3"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-AD0069CF",
+  "anki_guid": "lQiChOXf)J",
+  "upstream_nid": 1794015481777,
+  "status": "raw",
+  "text": "Budd-Chiari sendromu, karaciğer venöz çıkışını engelleyerek {{c1::posthepatik::Cerrahi patoloji / Yaklaşım}} düzeyde portal hipertansiyon ve {{c2::inferior vena kava::Ven / Venöz sinüs}} akım bozukluğu tablosu oluşturur.",
+  "spot": "Hepatik venlerin veya retrohepatik vena kavanın trombozu ile kan akımı geriye doğru engellenir.",
+  "ayirici": [
+   {
+    "terim": "Şistozomiyazis",
+    "aciklama": "Presinüzoidal intrahepatik"
+   },
+   {
+    "terim": "Siroz",
+    "aciklama": "İntrahepatik sinüzoidal"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-6672E902",
+  "anki_guid": "wd)RvG@Hct",
+  "upstream_nid": 1794040608532,
+  "status": "raw",
+  "text": "Akut pankreatitte en sık görülen sistemik komplikasyon {{c1::ARDS (akut respiratuvar distres sendromu)::Komplikasyon}} iken, en sık görülen lokal komplikasyon {{c2::psödokist::Komplikasyon}}'tir.",
+  "spot": "Sistemik inflamasyon ARDS'ye, lokal inflamasyon ise psödokist oluşumuna neden olur.",
+  "ayirici": [
+   {
+    "terim": "Renal yetmezlik",
+    "aciklama": "Pankreatitin sık görülen diğer bir sistemik komplikasyonudur."
+   },
+   {
+    "terim": "Gastrointestinal kanama",
+    "aciklama": "Pankreatit sonrası gelişebilen ciddi bir komplikasyondur."
+   }
+  ],
+  "kodlama": "Sistemik = ARDS, Lokal = Psödokist.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-EEB1C723",
+  "anki_guid": "v#;mr$W9GE",
+  "upstream_nid": 1794040754542,
+  "status": "raw",
+  "text": "Kronik pankreatit hastalarında en sık görülen cerrahi tedavi endikasyonu {{c1::medikal tedaviye dirençli şiddetli ağrı::Klinik Durum}} iken, tek başına cerrahi göstergesi sayılmayan parankim bulgusu {{c2::pankreas kalsifikasyonu::Radyolojik Bulgu}} olarak tanımlanır.",
+  "spot": "Pankreatik kalsifikasyonlar hastalık seyrinin doğal bir sonucu olup semptom oluşturmadıkça ameliyat gerektirmez. Cerrahiye giden hastaların büyük kısmında temel neden duktal hipertansiyon ve perinöral inflamasyona bağlı dayanılmaz ağrıdır.",
+  "ayirici": [
+   {
+    "terim": "Dirençli Ağrı",
+    "aciklama": "En sık ameliyat nedeni"
+   },
+   {
+    "terim": "Pankreatik Kalsifikasyon",
+    "aciklama": "Cerrahi endikasyon DEĞİLDİR"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-E77D866A",
+  "anki_guid": "xn09fh#w:7",
+  "upstream_nid": 1794041346662,
+  "status": "raw",
+  "text": "Yemek sonrasında artan karın ağrısı ve epigastrik bölgede sistolik üfürüm ile karakterize {{c1::çölyak arter kompresyon sendromu::Arter}}, damarın dışarıdan {{c2::median arkuat ligaman::Cerrahi patoloji / Yaklaşım}} tarafından basıya uğraması sonucu oluşur.",
+  "spot": "Diyaframın median arkuat ligamanı çölyak arter orijinine dışarıdan bası yaparak özellikle postprandiyal doku perfüzyonunu bozar.",
+  "ayirici": [
+   {
+    "terim": "SMA Sendromu",
+    "aciklama": "Duodenum 3. kıtasının SMA ve aort arasında sıkışmasıdır."
+   },
+   {
+    "terim": "İntestinal anjina",
+    "aciklama": "Aterosklerotik darlığa bağlı kronik iskemidir."
+   }
+  ],
+  "kodlama": "Epigastrik üfürüm + postprandiyal ağrı varlığında düşünülmelidir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-DE405BF9",
+  "anki_guid": "n!FT/`Sp/W",
+  "upstream_nid": 1794041591586,
+  "status": "raw",
+  "text": "Rektus kılıfı hematomlarında klinik gidişatı kötüleşen ve kanaması devam eden hemodinamik olarak stabil hastalarda minimal invaziv ilk tercih {{c1::anjiografik embolizasyon::Girişimsel yöntem}} uygulamasıdır.",
+  "spot": "Cerrahi müdahale öncesinde kanayan inferior epigastrik arter damar yatağını kapatmada endovasküler yöntemler ilk basamaktır.",
+  "ayirici": [
+   {
+    "terim": "Anjiografik embolizasyon",
+    "aciklama": "Non-operatif ilk invaziv basamak"
+   },
+   {
+    "terim": "Cerrahi ligasyon",
+    "aciklama": "Anjiografi başarısızlığında uygulanır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-48BFE633",
+  "anki_guid": "A?@VD6#PH~",
+  "upstream_nid": 1794041831785,
+  "status": "raw",
+  "text": "İntraabdominal apselerin tedavisinde küratif başarı için olmazsa olmaz üç temel unsur {{c1::Kaynak kontrolü::Tedavi adımı}}, {{c2::Görüntüleme kılavuzluğunda drenaj::Cerrahi patoloji / Yaklaşım}} ve uygun sistemik antibiyotik uygulamasıdır.",
+  "spot": "Yalnızca antibiyotik kullanımı kapsüllü ve pürülan apse odağına yetersiz penetre olacağı için mutlaka perkütan veya cerrahi drenaj ile odağın ortadan kaldırılması şarttır.",
+  "ayirici": [
+   {
+    "terim": "Perkütan drenaj",
+    "aciklama": "USG veya BT eşliğinde ilk tercih"
+   },
+   {
+    "terim": "Açık cerrahi drenaj",
+    "aciklama": "Perkütan drenajın başarısız veya teknik olarak imkansız olduğu durumlar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-90A90D8D",
+  "anki_guid": "ck|X}UUV|s",
+  "upstream_nid": 1794041831840,
+  "status": "raw",
+  "text": "Familial adenomatöz polipozis (FAP) hastalarında abdominal cerrahiler sonrasında ve karın duvarında görülme sıklığı belirgin artan lokal invaziv benign mezenşimal tümör {{c1::Desmoid tümör::Klinik tablo / Hastalık}}'dür.",
+  "spot": "APC gen mutasyonu olan FAP hastalarında β-katenin birikimi sonucu fibromatozis (desmoid tümör) gelişimi tetiklenir.",
+  "ayirici": [
+   {
+    "terim": "Desmoid tümör",
+    "aciklama": "Metastaz yapmaz fakat lokal invazif ve nüks riski yüksek fibroplastik kitle"
+   },
+   {
+    "terim": "FAP ilişkisi",
+    "aciklama": "Gardner sendromu ve desmoid tümör birlikteliği"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-83FCA9D3",
+  "anki_guid": "O/zV8Us{LW",
+  "upstream_nid": 1794042327250,
+  "status": "raw",
+  "text": "Rektus abdominis kaslarının orta hattan yana doğru ayrılmasıyla karakterize {{c1::diastasis recti::Klinik durum}} tablosunda gerçek bir fıtık kesesi bulunmadığı için boğulma riski yoktur ve cerrahi tedavi {{c2::zorunlu değildir::Klinik yaklaşım}}.",
+  "spot": "Linea albanın zayıflayıp genişlemesidir; defekt içi inkarserasyon veya strangülasyon riski bulunmadığından konservatif izlem veya rektus plikasyonu düşünülür.",
+  "ayirici": [
+   {
+    "terim": "Göbek fıtığı",
+    "aciklama": "Periton kesesi ve dar boynu olduğu için cerrahi onarım endikedir."
+   },
+   {
+    "terim": "Epigastrik fıtık",
+    "aciklama": "Genellikle preperitoneal yağ dokusu strangüle olduğundan ağrılıdır ve opere edilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-36DDDF2C",
+  "anki_guid": "oLu_D8a[[7",
+  "upstream_nid": 1794042531914,
+  "status": "raw",
+  "text": "Sağda parçalı femur kırığı nedeniyle yatırılan hastada 3. günde nefes darlığı, taşnefes ve retinada peteşiler gelişmesi durumunda en olası tanı {{c1::Yağ embolisi sendromu::Klinik sendrom}} tablosudur.",
+  "spot": "Uzun kemik kırıklarından salınan yağ damlacıklarının pulmoner kapiller yatağı ve sistemik dolaşımı tıkanmasıyla tipik triad ortaya çıkar.",
+  "ayirici": [
+   {
+    "terim": "Trikemboemboli",
+    "aciklama": "Uzun süreli immobilizasyonda daha geç görülür."
+   },
+   {
+    "terim": "Sepsis",
+    "aciklama": "Genellikle odak enfeksiyonuna bağlıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-7F6F22BA",
+  "anki_guid": "Ep1@IsSruA",
+  "upstream_nid": 1794042531919,
+  "status": "raw",
+  "text": "Abdominal kolektomi sonrasında subklavyan kateterizasyon girişimi yapılan hastada ani hipotansiyon, taşikardi ve solunum sıkıntısı geliştiğinde çekilen grafide akciğerde hava görünümü ve {{c1::Pnömotoraks::Komplikasyon}} veya {{c2::mediastinal şift::Komplikasyon}} düşünülmelidir.",
+  "spot": "Kateterizasyon sırasında plevra yapraklarının iğne ile delinmesi sonucu plevral boşlukta basınçlı hava birikebilir.",
+  "ayirici": [
+   {
+    "terim": "Perikardiyal tamponad",
+    "aciklama": "Genellikle kalp delinmelerinde görülür."
+   },
+   {
+    "terim": "Hava embolisi",
+    "aciklama": "Venöz sisteme hava kaçmasıyla oluşur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-281F1AB2",
+  "anki_guid": "QH.s<aeBc]",
+  "upstream_nid": 1794042572420,
+  "status": "raw",
+  "text": "PaO2/FiO2 oranının 200'ün altında olması, pulmoner arter kama basıncının 18 mmHg'nın altında seyretmesi ve bilateral infiltrasyon saptanması {{c1::akut respiratuvar distres sendromu::Klinik Tablo}} tanısı için temel kriterler olup en sık {{c2::nonkardiyak pulmoner ödem::Patofizyoloji}} tablosuyla karakterizedir.",
+  "spot": "ARDS, akciğer dışı nedenli olmayan yaygın alveolar hasar ve ödem tablosudur.",
+  "ayirici": [
+   {
+    "terim": "Kardiyojenik ödem",
+    "aciklama": "PCWP > 18 mmHg ile karakterize kalp yetmezliği."
+   },
+   {
+    "terim": "Pnömoni",
+    "aciklama": "Lokalize infiltrasyon ve ateş ile seyreden enfeksiyöz tablo."
+   }
+  ],
+  "kodlama": "ARDS = Akciğerde yaygın, PCWP düşük, hipoksemi dirençli.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-48964DB0",
+  "anki_guid": "QI<`/SxwX$",
+  "upstream_nid": 1794042634474,
+  "status": "raw",
+  "text": "Karın ameliyatlarından sonra erken dönemde yara açılması yani dehiscence gelişiminde fasya katmanının kapatılmasındaki {{c1::teknik hatalar::Etiyoloji}} en önemli etkenler arasındadır.",
+  "spot": "Fasyanın uygunsuz sütür materyali veya hatalı teknikle kapatılması erken dönem yara bütünlüğünü bozar.",
+  "ayirici": [
+   {
+    "terim": "İnsizyon yeri",
+    "aciklama": "Yara ayrılması ile doğrudan ilişkilidir"
+   },
+   {
+    "terim": "Hematom",
+    "aciklama": "Bası yaparak ayrılmayı tetikler"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-E93184C9",
+  "anki_guid": "Q&J`d$bgAJ",
+  "upstream_nid": 1794042634480,
+  "status": "raw",
+  "text": "Abdominal cerrahi sonrasında yara ayrılması riskini en az düzeyde tutan klinik durumlar arasında hastanın postoperatif dönemde {{c1::erken mobilize edilmesi::Klinik Yönetim}} yer alır.",
+  "spot": "Erken mobilizasyon genel dolaşımı ve solunumu destekler, yara iyileşme direncini olumlu etkiler.",
+  "ayirici": [
+   {
+    "terim": "Steroid kullanımı",
+    "aciklama": "Yara iyileşmesini bozar"
+   },
+   {
+    "terim": "Malnütrisyon",
+    "aciklama": "Kollajen sentezini azaltır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-1C9BB43D",
+  "anki_guid": "t]6;{yhS[b",
+  "upstream_nid": 1794042634484,
+  "status": "raw",
+  "text": "İntraabdominal basıncın indirect olarak ölçülmesinde ve klinik takibinde en güvenilir ve en sık kullanılan yöntem {{c1::mesane içi basınç ölçümü::Tanı Yöntemi}} uygulamasıdır.",
+  "spot": "Foley sonda sistemi üzerinden mesane sıvı basıncının ölçülmesi intraabdominal basıncı doğrudan yansıtır.",
+  "ayirici": [
+   {
+    "terim": "Santral venöz basınç",
+    "aciklama": "Volüm durumunu gösterir"
+   },
+   {
+    "terim": "İdrar çıkışı takibi",
+    "aciklama": "Perfüzyon göstergesidir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-A4A1AF77",
+  "anki_guid": "K+uIqjp`?n",
+  "upstream_nid": 1794042634489,
+  "status": "raw",
+  "text": "Evre IV abdominal kompartman sendromu tablosunda mesane içi basınç seviyesi genellikle {{c1::35 mmHg üstü::Klinik Eşik}} değerine ulaşmaktadır.",
+  "spot": "İleri derece artmış intraabdominal basınç çoklu organ yetmezliği riskini katbekat artırır.",
+  "ayirici": [
+   {
+    "terim": "5-10 mmHg",
+    "aciklama": "Normal fizyolojik basınç"
+   },
+   {
+    "terim": "11-15 mmHg",
+    "aciklama": "Hafif intraabdominal hipertansiyon"
+   }
+  ],
+  "kodlama": "Evre IV = 35 mmHg üzeri",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu",
+   "tus_king::11_Kucuk_Stajlar::07_Ortopedi_Travmatoloji_ve_FTR::01_Erişkin_Kırıklar_Çıkıklar_Spor_Yaralanmaları_ve_Ortopedik_Aciller"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-AA599C37",
+  "anki_guid": "_QJ5+);h0",
+  "upstream_nid": 1794042715875,
+  "status": "raw",
+  "text": "Normal sağlıklı bireylerde supin pozisyonda ölçülen fizyolojik intraabdominal basınç ortalama {{c1::5-10 mmHg::Basınç Sınırı}} kadardır.",
+  "spot": "İntraabdominal basınç, organ perfüzyonunu korumak için belirli bir eşik değerdedir.",
+  "ayirici": [
+   {
+    "terim": "İntraabdominal hipertansiyon",
+    "aciklama": "Basıncın 12 mmHg üzerine çıkması durumu."
+   },
+   {
+    "terim": "Abdominal kompartman sendromu",
+    "aciklama": "Basıncın 20 mmHg üzerine çıkıp organ yetmezliği yapması."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-9A6C5FF5",
+  "anki_guid": "GGq?rmHN0p",
+  "upstream_nid": 1794042715879,
+  "status": "raw",
+  "text": "Abdominal kompartman sendromu tanısı genellikle intraabdominal basıncın {{c1::20-25 mmHg::Basınç Sınırı}} üzerine çıkması ve organ disfonksiyonu görülmesiyle konur.",
+  "spot": "Yüksek basınç intraabdominal organlarda iskemi ve çoklu organ yetmezliğine yol açar.",
+  "ayirici": [
+   {
+    "terim": "Tanı Sınırı",
+    "aciklama": ">20-25 mmHg"
+   },
+   {
+    "terim": "Cerrahi Endikasyon",
+    "aciklama": "Genellikle 25 mmHg üzeri"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu",
+   "tus_king::11_Kucuk_Stajlar::07_Ortopedi_Travmatoloji_ve_FTR::01_Erişkin_Kırıklar_Çıkıklar_Spor_Yaralanmaları_ve_Ortopedik_Aciller"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-F7519E47",
+  "anki_guid": "Kz|Y5M,3-x",
+  "upstream_nid": 1794042715892,
+  "status": "raw",
+  "text": "Abdominal kompartman sendromunun en erken ve sık bulgularından biri renal perfüzyonun bozulmasına bağlı olarak gelişen {{c1::oligüri veya anüri::Böbrek Bulgusu}} durumudur.",
+  "spot": "Artan karın içi basınç, renal venöz dönüşü engelleyerek idrar çıkışını azaltır.",
+  "ayirici": [
+   {
+    "terim": "Hipovolemik şok",
+    "aciklama": "Düşük kardiyak debi nedeniyle gelişen oligüri."
+   },
+   {
+    "terim": "Akut tübüler nekroz",
+    "aciklama": "İskemi sonrası gelişen böbrek parankim hasarı."
+   }
+  ],
+  "kodlama": "Kompartman = Oligüri + Yüksek basınç.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu",
+   "tus_king::11_Kucuk_Stajlar::07_Ortopedi_Travmatoloji_ve_FTR::01_Erişkin_Kırıklar_Çıkıklar_Spor_Yaralanmaları_ve_Ortopedik_Aciller"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-023BB652",
+  "anki_guid": "Dosf~|fsPo",
+  "upstream_nid": 1794042715897,
+  "status": "raw",
+  "text": "Abdominal kompartman sendromu evre 1 (12-15 mmHg) olgularda tedavi yaklaşımı olarak {{c1::övolemiyi sağlamak::Medikal Tedavi}} ve medikal dekompresyon uygulanır.",
+  "spot": "Düşük evrelerde sıvı dengesinin düzenlenmesi ve diüretik tedavisi basıncı düşürebilir.",
+  "ayirici": [
+   {
+    "terim": "Evre 3 (21-25 mmHg)",
+    "aciklama": "Cerrahi dekompresyon (laparotomi)"
+   },
+   {
+    "terim": "Evre 4 (>25 mmHg)",
+    "aciklama": "Acil cerrahi dekompresyon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu",
+   "tus_king::11_Kucuk_Stajlar::07_Ortopedi_Travmatoloji_ve_FTR::01_Erişkin_Kırıklar_Çıkıklar_Spor_Yaralanmaları_ve_Ortopedik_Aciller"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-49B24634",
+  "anki_guid": "IGP0V.3PC@",
+  "upstream_nid": 1794042715918,
+  "status": "raw",
+  "text": "Mekanik ventilatördeki yoğun bakım hastalarında stres gastriti profilaksisi için en yaygın kullanılan ajanlardan biri {{c1::sukralfat::GİS İlacı}} ajanıdır.",
+  "spot": "Mide mukozasını koruyarak mukozal hasarı ve kanama riskini önler.",
+  "ayirici": [
+   {
+    "terim": "Stres Ülseri",
+    "aciklama": "Mukozal iskemi sonucu gelişir"
+   },
+   {
+    "terim": "Profilaksi",
+    "aciklama": "Asit baskılayıcılar ve mukoza koruyucular"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-E9143085",
+  "anki_guid": "Qmdj1U?O`+",
+  "upstream_nid": 1794042731772,
+  "status": "raw",
+  "text": "T6 düzeyinden duranın dışına kateter konulan bir hastada fraksiparin başlanmadan kateterin çekilmesinin üzerinden geçmesi gereken güvenli süre en az {{c1::2::Cerrahi patoloji / Yaklaşım}} saat olmalıdır.",
+  "spot": "Spinal hematom gelişimini önlemek için antikoagülan başlanması veya kateter çekilmesi hususunda belirli zaman aralıklarına uyulmalıdır.",
+  "ayirici": [
+   {
+    "terim": "Düşük Molekül Ağırlıklı Heparin",
+    "aciklama": "Profilaktik dozda verildikten sonra kateter çekimi için 12 saat beklenir."
+   },
+   {
+    "terim": "Unfraksiyone Heparin",
+    "aciklama": "İnfüzyon kesildikten sonra PTT normale dönünce kateter çekilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-CDF6A010",
+  "anki_guid": "KE<LFNxIhi",
+  "upstream_nid": 1794042731789,
+  "status": "raw",
+  "text": "Hipotansiyon, oligüri, hipoksi ve hiperkapni saptanan, mesane içi basıncı yüksek olan akut pankreatitli hastada en olası tanı {{c1::abdominal kompartman sendromu::Cerrahi patoloji / Yaklaşım}} tablosudur.",
+  "spot": "İntraabdominal basıncın 20 mmHg üzerine çıkması ve organ yetmezliği bulgularının eşlik etmesiyle karakterizedir.",
+  "ayirici": [
+   {
+    "terim": "Hipovolemik Şok",
+    "aciklama": "Sıvı eksikliğine bağlı gelişir ancak mesane içi basınç yüksekliği beklenmez."
+   },
+   {
+    "terim": "Akut Böbrek Yetmezliği",
+    "aciklama": "İzole böbrek tutulumudur, intraabdominal basınç artışı şart değildir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu",
+   "tus_king::11_Kucuk_Stajlar::07_Ortopedi_Travmatoloji_ve_FTR::01_Erişkin_Kırıklar_Çıkıklar_Spor_Yaralanmaları_ve_Ortopedik_Aciller"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-1354CEEA",
+  "anki_guid": "fU%&9HsCj=",
+  "upstream_nid": 1794060341835,
+  "status": "raw",
+  "text": "Hemodinamik instabilite veya peritonit varlığı gösteren künt karın travmalı olgularda kesin {{c1::laparatomi::Tedavi Yöntemi}} endikasyonu bulunurken, stabil hastalarda öncelikle {{c2::bilgisayarlı tomografi::Tanı Yöntemi}} tercih edilir.",
+  "spot": "Travma hastalarında hemodinamik durum ve batın içi organ hasarının varlığı tedavi yaklaşımını doğrudan belirler.",
+  "ayirici": [
+   {
+    "terim": "Laparoskopi",
+    "aciklama": "Hemodinamik instabilitede yetersizdir"
+   },
+   {
+    "terim": "Peritoneal lavaj",
+    "aciklama": "Artık yerini görüntüleme yöntemlerine bırakmıştır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::03_Karaciğer_Safra_Yolları_Pankreas_Dalak_ve_Periton",
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-5AD35657",
+  "anki_guid": "oN@P^}&C-V",
+  "upstream_nid": 1794060342021,
+  "status": "raw",
+  "text": "Künt karın travmalı hastalarda içi boş organ yaralanması veya kanama odağını hızlıca taramak için ilk tercih edilen noninvaziv yöntem {{c1::odaklanmış ultrasonografi::Tanı Yöntemi}} ikir, organ yaralanmasının derecesini en iyi gösteren ise {{c2::bilgisayarlı tomografi::Tanı Yöntemi}} tir.",
+  "spot": "Acil serviste hızlı karar alabilmek için radyolojik tetkiklerin hastanın hemodinamisine göre seçilmesi gerekir.",
+  "ayirici": [
+   {
+    "terim": "Diagnostik Peritoneal Lavaj",
+    "aciklama": "İnvaziv bir yöntemdir"
+   },
+   {
+    "terim": "Direkt Grafi",
+    "aciklama": "Travmada duyarlılığı düşüktür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-F4E63F6E",
+  "anki_guid": "uYmGk]Ax`2",
+  "upstream_nid": 1794060342025,
+  "status": "raw",
+  "text": "Karaciğer yaralanmalarında hemodinamik olarak stabil olmak koşuluyla {{c1::1, 2. ve 3. derece::Cerrahi patoloji / Yaklaşım}} lezyonlar nonoperatif izlenebilirken, {{c2::jukstahepatik venöz::Cerrahi patoloji / Yaklaşım}} yaralanmalar acil cerrahi müdahale gerektirir.",
+  "spot": "Karaciğer travmalarında eşlik eden retrohepatik vena cava hasarları yüksek mortaliteye sahiptir.",
+  "ayirici": [
+   {
+    "terim": "Konservatif İzlem",
+    "aciklama": "Yalnızca düşük dereceli olgularda geçerlidir"
+   },
+   {
+    "terim": "Cerrahi Müdahale",
+    "aciklama": "Aktif ve durdurulamayan kanamalarda şarttır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-2FA27BE4",
+  "anki_guid": "s}5GYvvMpE",
+  "upstream_nid": 1794060342043,
+  "status": "raw",
+  "text": "Karaciğer laserasyonlarında cerrahi onarım sırasında kanamayı durdurmak için {{c1::hemostatik ajanlar::Tedavi Yöntemi}} veya derin dikişler kullanılırken, büyük avülsiyonlarda {{c2::abdominal packing::Cerrahi Teknik}} hayat kurtarıcıdır.",
+  "spot": "Karaciğer parankiminin frajil yapısı nedeniyle sütür atılması zor olabilir ve özel hemostatik malzemeler gerektirir.",
+  "ayirici": [
+   {
+    "terim": "Splek Arter Embolizasyonu",
+    "aciklama": "Dalak travmalarında tercih edilir"
+   },
+   {
+    "terim": "Peritoneal Lavaj",
+    "aciklama": "Tanı amaçlıdır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-0BBD4B0D",
+  "anki_guid": "fHsk=LtxaS",
+  "upstream_nid": 1794060390075,
+  "status": "raw",
+  "text": "Gövdede dördüncü intercostal aralık ile simfizis pubis arasındaki {{c1::ateşli silah yaralanması::Travma Tipi}}, hemodinamik olarak stabil olsa dahi {{c2::laparotomi::Cerrahi Yaklaşım}} endikasyonu oluşturur.",
+  "spot": "Ateşli silahların oluşturduğu yüksek kinetik enerji ve organ hasarı riski erken cerrahi eksplorasyon gerektirir.",
+  "ayirici": [
+   {
+    "terim": "Delici kesici alet",
+    "aciklama": "Seri fizik muayene ile takip edilebilir."
+   },
+   {
+    "terim": "Künt travma",
+    "aciklama": "Görüntüleme önceliklidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-48071037",
+  "anki_guid": "j!ORz0>UnR",
+  "upstream_nid": 1794060390082,
+  "status": "raw",
+  "text": "Ateşli silah yaralanmalarında hemodinamik stabilite varlığında {{c1::sağ üst kadran::Anatomik Bölge}} yaralanmalarında doğrudan cerrahi yerine {{c2::abdominal tomografi::Görüntüleme Yöntemi}} tercih edilir.",
+  "spot": "Karaciğer parankimi merminin enerjisini absorbe ederek sınırlı yaralanma oluşturabilir.",
+  "ayirici": [
+   {
+    "terim": "Sol üst kadran",
+    "aciklama": "Acil cerrahi gerekebilir."
+   },
+   {
+    "terim": "Alt kadranlar",
+    "aciklama": "Genellikle laparotomi gerektirir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-20BC21E3",
+  "anki_guid": "M$>r?I/A&7",
+  "upstream_nid": 1794060390354,
+  "status": "raw",
+  "text": "Delici kesici alet yaralanmalarında karın duvarında peritonun geçilip girilmediğini anlamak için uygulanan ilk girişim {{c1::lokal yara eksplorasyonu::Klinik Girişim}} olup, periton sağlam ise {{c2::hasta taburcu edilir::Klinik Yaklaşım}}.",
+  "spot": "Fasiyal bütünlüğün korunup korunmadığı yara yerinin lokal olarak incelenmesiyle anlaşılır.",
+  "ayirici": [
+   {
+    "terim": "Laparotomi",
+    "aciklama": "Periton geçilmişse düşünülür."
+   },
+   {
+    "terim": "Tomografi",
+    "aciklama": "Stabil hastalarda ek incelemedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-BF8895B5",
+  "anki_guid": "B+g+QQQj&n",
+  "upstream_nid": 1794060390366,
+  "status": "raw",
+  "text": "Kürt travma geçiren bir hastada görünür kanama odağı olmadan gelişen şok tablosunda {{c1::retroperitoneal hematom::Komplikasyon}} mutlaka akla gelmeli ve en sık nedeni {{c2::pelvis kırıkları::Anatomik Yaralanma}} olarak değerlendirilmelidir.",
+  "spot": "Retroperitoneal alandaki büyük damar ve kemik kırığı kanamaları dışarıya klinik bulgu vermez.",
+  "ayirici": [
+   {
+    "terim": "Böbrek yaralanması",
+    "aciklama": "Daha az sıklıkta hematom yapar."
+   },
+   {
+    "terim": "Karaciğer rüptürü",
+    "aciklama": "İntraabdominal kanama yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::03_Karaciğer_Safra_Yolları_Pankreas_Dalak_ve_Periton",
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-A632BEC4",
+  "anki_guid": "FA;o*g*{}K",
+  "upstream_nid": 1794060390372,
+  "status": "raw",
+  "text": "Retroperitoneal hematomların anatomik sınıflandırmasında birinci bölge {{c1::santal bölge::Anatomik Bölge}} olup büyük ana damarları içerirken, ikinci bölge {{c2::flank veya böbrek bölgesi::Anatomik Bölge}} olarak adlandırılır.",
+  "spot": "Zona I majör vasküler yapıları, Zona II ise böbrek ve böbrek üstü bezlerini kapsar.",
+  "ayirici": [
+   {
+    "terim": "Pelvik bölge",
+    "aciklama": "Üçüncü bölge olarak sınıflandırılır."
+   },
+   {
+    "terim": "Mesane bölgesi",
+    "aciklama": "Retroperitoneal sınıflandırma dışındadır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::07_Ürogenital_Sistem_ve_Pelvis_Tabanı_Anatomisi::01_Böbrekler_Üreter_Mesane_ve_Üretra",
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-38BFE1BC",
+  "anki_guid": "iu2rCX!8Yn",
+  "upstream_nid": 1794060390409,
+  "status": "raw",
+  "text": "Künt karın travmalarında solid organ yaralanmalarında (dalak, karaciğer, böbrek) hasta hemodinamik olarak stabilse öncelikli olarak {{c1::konservatif takip::Klinik Yaklaşım}} uygulanırken, {{c2::duodenum rüptürü::Anatomik Yaralanma}} gibi içi boş organ yaralanmalarında cerrahi şarttır.",
+  "spot": "Solid organlar sıklıkla kendiliğinden iyileşebilirken içi boş organ perforasyonları peritonite yol açar.",
+  "ayirici": [
+   {
+    "terim": "Grade I dalak hematomu",
+    "aciklama": "Konservatif izlenebilir."
+   },
+   {
+    "terim": "Böbrek çevresi hematom",
+    "aciklama": "Genellikle takip edilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::03_Karaciğer_Safra_Yolları_Pankreas_Dalak_ve_Periton",
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-95B8D280",
+  "anki_guid": "upwUcyBm27",
+  "upstream_nid": 1794060410554,
+  "status": "raw",
+  "text": "Acil serviste resüsitatif torakotomi endikasyonları arasında {{c1::penetran göğüs travması::Cerrahi patoloji / Yaklaşım}} için hastane öncesi süre {{c2::15 dakikadan kısa::Süre Kriteri}} olan vakalar yer alır.",
+  "spot": "Kısa süreli kardiyopulmoner resüsitasyon yapılan penetran toraks travmalarında resüsitatif torakotomi hayat kurtarıcı olabilir.",
+  "ayirici": [
+   {
+    "terim": "Künt travma",
+    "aciklama": "Hastane öncesi CPR süresi 10 dakikadan kısa olmalıdır"
+   },
+   {
+    "terim": "Gövde dışı penetran travma",
+    "aciklama": "CPR süresi 5 dakikadan kısa olmalıdır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-7463C242",
+  "anki_guid": "`o-zh(9@t",
+  "upstream_nid": 1794060410570,
+  "status": "raw",
+  "text": "Penetran boyun yaralanmalarında {{c1::Zon 2::Anatomik Zon}} cerrahi olarak ulaşılması en kolay bölge olup ameliyat öncesi {{c2::radyolojik görüntülemeler::Tanı Yöntemi}} diğer zonlara göre daha az önceliklidir.",
+  "spot": "Zon 2 mandibula açısı ile krikoid kartilaj arasında kalır ve cerrahi eksplorasyon için anatomik olarak en rahat erişilen alandır.",
+  "ayirici": [
+   {
+    "terim": "Zon 1",
+    "aciklama": "Torasik girişten krikoid kartilaja uzanır"
+   },
+   {
+    "terim": "Zon 3",
+    "aciklama": "Mandibula açısından kafa tabanına kadar uzanır"
+   },
+   {
+    "terim": "Anjiyoembolizasyon",
+    "aciklama": "Özellikle ulaşılması zor zonlardaki lezyonlara uygulanır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-6CB7507F",
+  "anki_guid": "u-!FcYn:wR",
+  "upstream_nid": 1794060410575,
+  "status": "raw",
+  "text": "Stabil boyun travması hastalarında {{c1::bilgisayarlı tomografi::Görüntüleme Yöntemi}} yaralanmayı ve anatomiye komşuluğu göstermek için kullanılan {{c2::en uygun yöntem::Tanısal Yaklaşım}} olarak kabul edilir.",
+  "spot": "Hızla genişleyen hematom veya masif hemoptizisi olan stabil olmayan hastalar ise tetkik bekletilmeksizin doğrudan ameliyathaneye alınmalıdır.",
+  "ayirici": [
+   {
+    "terim": "Zon 1",
+    "aciklama": "Torasik outlet yapılarını içerir"
+   },
+   {
+    "terim": "Hızlı genişleyen hematom",
+    "aciklama": "Acil cerrahi endikasyonudur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-E298B23F",
+  "anki_guid": "p0N^EMtk(U",
+  "upstream_nid": 1794060410579,
+  "status": "raw",
+  "text": "FAST uygulamasında {{c1::Morrison poşu::Anatomik Bölge}}, değerlendirilen anatomik oluşumlar arasında yer alırken, {{c2::retroperitoneal alan::Anatomik Bölge}} ultrasonografi ile değerlendirmede yetersiz kalır.",
+  "spot": "Retroperitoneal organ yaralanmaları sıvı serbestleşmesi sınırlı olduğundan FAST ile sıklıkla gözden kaçabilir.",
+  "ayirici": [
+   {
+    "terim": "Perihepatik bölge",
+    "aciklama": "11. kostaya yerleştirilen prob ile değerlendirilir"
+   },
+   {
+    "terim": "Subsiksoid bölge",
+    "aciklama": "Perikardiyal alanı incelemek için kullanılır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-E4BCFFD8",
+  "anki_guid": "y<^a0W(hb|",
+  "upstream_nid": 1794060410584,
+  "status": "raw",
+  "text": "Anterior abdominal bıçak yaralanmalarında tanı amaçlı yapılan peritoneal lavajda pozitif bulgu kabul edilen {{c1::kırmızı kan hücresi sayısı::Diyagnostik Eşik}} sınırı 100.000/mm3 üzeriyken, {{c2::beyaz küre sayısı::Diyagnostik Eşik}} sınırı 500/mm3 üzeridir.",
+  "spot": "Peritoneal lavaj sıvı analizi travmatik batın içi organ ve damar yaralanmalarının erken tanısında yüksek duyarlılığa sahiptir.",
+  "ayirici": [
+   {
+    "terim": "Amilaz seviyesi",
+    "aciklama": "20 IU/L üzerinde olması pozitiftir"
+   },
+   {
+    "terim": "Alkalen fosfataz",
+    "aciklama": "2 IU/L üzerinde olması pozitiftir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-B2DB07D4",
+  "anki_guid": "J=s{.0=J4;",
+  "upstream_nid": 1794060410595,
+  "status": "raw",
+  "text": "Künt karın travması nedeniyle değerlendirilen bir hastada karın bilgisayarlı tomografisi çekmek için {{c1::hemodinamik instabilite::Klinik Durum}} en önemli kontrendikasyon oluştururken, {{c2::ajite olma durumu::Cerrahi patoloji / Yaklaşım}} tetkik güvenliğini bozar.",
+  "spot": "Hemodinamik instabilite, hastanın acil cerrahiye alınması gerektiğini gösteren mutlak bulgudur.",
+  "ayirici": [
+   {
+    "terim": "Hemodinamik stabilite",
+    "aciklama": "BT ile detaylı inceleme yapılabilen durum."
+   },
+   {
+    "terim": "Peritonit bulguları",
+    "aciklama": "BT beklenmeden eksploratif laparotomi endikasyonu."
+   }
+  ],
+  "kodlama": "Stabil değilse = BT çekme, ameliyata al.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-3EC76BC5",
+  "anki_guid": "cs^G.6H7v0",
+  "upstream_nid": 1794060410604,
+  "status": "raw",
+  "text": "Abdominal vasküler yaralanmalarda pelvik iliak damar yaralanmalarının bulunduğu alan {{c1::Zon III::Retroperitoneal Zon}} olarak adlandırılırken, {{c2::supra cölyak aort yaralanmaları::Cerrahi patoloji / Yaklaşım}} için lateral retroperitoneal yaklaşım tercih edilir.",
+  "spot": "Retroperitoneal hematomların yerleştiği zonlar cerrahi eksplorasyon stratejisini doğrudan belirler.",
+  "ayirici": [
+   {
+    "terim": "Zon I",
+    "aciklama": "Periankreatik ve visceral damarları kapsar"
+   },
+   {
+    "terim": "Zon II",
+    "aciklama": "Periankreatik dışı lateral parankimal alanları içerir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::01_Özofagus_Mide_Peptik_Ülser_GİS_Kanama_Malabsorpsiyon_ve_İBH",
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-9E6E4346",
+  "anki_guid": "EQ#Ox|}1w+",
+  "upstream_nid": 1794060410609,
+  "status": "raw",
+  "text": "Ciddi solunum sıkıntısı, ağır yüz ve boyun yanığı olan hastada acil entübasyon kriterleri mevcutken, {{c1::krikotiroidotomi::Cerrahi Girişim}} işlemi {{c2::8 yaşından küçük çocuklar::Yaş Grubu}} için kontrendikedir.",
+  "spot": "Pediatrik popülasyonda laringeal yapıların darlığı ve krikoid kartilajın hassasiyeti nedeniyle krikotiroidotomi yerine cerrahi trakeostomi veya iğne krikotiroidotomi tercih edilir.",
+  "ayirici": [
+   {
+    "terim": "8 yaş üstü çocuklar",
+    "aciklama": "Acil durumda krikotiroidotomi yapılabilir"
+   },
+   {
+    "terim": "Yüz yanığı",
+    "aciklama": "Üst hava yolu ödemi nedeniyle entübasyon endikasyonudur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-176695B7",
+  "anki_guid": "j&c<~<~d.!",
+  "upstream_nid": 1794673425352,
+  "status": "raw",
+  "text": "Kapalı kafa travması geçiren kritik hastalarda sekonder beyin hasarını önlemek amacıyla sistolik kan basıncının {{c1::110 mmHg::Klinik Değer}} civarında tutulması hedeflenir.",
+  "spot": "Hipotansiyon beyin perfüzyonunu bozarak mortaliteyi artırır, bu nedenle kafa travmalarında normotansiyon veya hafif hipertansiyon hedeflenir.",
+  "ayirici": [
+   {
+    "terim": "Yüksek tansiyon",
+    "aciklama": "Ödem riskini artırır"
+   },
+   {
+    "terim": "Çok düşük tansiyon",
+    "aciklama": "İskemiye neden olur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::02. Yara İyileşmesi, Cerrahi Enfeksiyonlar, Yanık ve Travma::02. Yanıklar, Travma ve Abdominal Kompartman Sendromu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::02_Yara_İyileşmesi_Cerrahi_Enfeksiyonlar_Yanık_ve_Travma::02_Yanıklar_Travma_ve_Abdominal_Kompartman_Sendromu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

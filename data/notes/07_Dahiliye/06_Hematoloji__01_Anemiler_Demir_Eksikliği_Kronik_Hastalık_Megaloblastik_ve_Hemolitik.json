@@ -1,0 +1,3473 @@
+[
+ {
+  "id": "TK-DAH-DCD9C0B3",
+  "anki_guid": "qs>0AuHr/*",
+  "upstream_nid": 1793886787350,
+  "status": "raw",
+  "text": "Polimiyalji romatika tanısı alan bir hastada temporal bölgede ağrı ve görme kaybı gelişmesi durumunda eşlik eden {{c1::dev hücreli arterit::Klinik tanı / Belirteç / Tedavi}} dışlanmalıdır.",
+  "spot": "PMR ve Dev Hücreli Arterit (Temporal Arterit) aynı spektrumun farklı klinik görünümleridir.",
+  "ayirici": [
+   {
+    "terim": "Çene kladikasyosu",
+    "aciklama": "Dev hücreli arterit için tipik bir bulgudur."
+   },
+   {
+    "terim": "Yüksek doz steroid",
+    "aciklama": "Dev hücreli arterit eşlik ediyorsa tedavi dozu artırılmalıdır."
+   }
+  ],
+  "kodlama": "PMR + Baş ağrısı = Temporal Arterit?",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-AC25D6F4",
+  "anki_guid": "L<QRd|_tpM",
+  "upstream_nid": 1793891566951,
+  "status": "raw",
+  "text": "Mikrositer anemi ile başvuran bir hastada, yüksek ferritin ve yüksek transferrin satürasyonu {{c1::sideroblastik anemi::Klinik tablo / Hastalık}} tanısını destekler.",
+  "spot": "Demir kullanım bozukluğu sonucu demir mitokondride birikir, eritrosit yapımında kullanılamaz.",
+  "ayirici": [
+   {
+    "terim": "İlgili Ayırıcı Kavram 1",
+    "aciklama": "Demir eksikliği (Düşük ferritin)"
+   },
+   {
+    "terim": "İlgili Ayırıcı Kavram 2",
+    "aciklama": "Talasemi (Normal/Yüksek ferritin)"
+   }
+  ],
+  "kodlama": "Demir yüksek + Mikrositer = Sideroblastik.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-3069237E",
+  "anki_guid": "eQT%=?:m1h",
+  "upstream_nid": 1793893715080,
+  "status": "raw",
+  "text": "Anti-LKM-3 antikor pozitifliği, kronik karaciğer tutulumu ile seyreden {{c1::delta hepatit::Viral enfeksiyon}} enfeksiyonu ile ilişkilendirilebilir.",
+  "spot": "Otoimmün mekanizmaların viral enfeksiyonlarla tetiklenmesi veya moleküler taklit.",
+  "ayirici": [
+   {
+    "terim": "Primer biliyer siroz",
+    "aciklama": "Genellikle AMA pozitifliği ile seyreder."
+   },
+   {
+    "terim": "Primer sklerozan kolanjit",
+    "aciklama": "Genellikle p-ANCA pozitifliği ile ilişkilidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-FBEB4F19",
+  "anki_guid": "shtaCo+a[T",
+  "upstream_nid": 1793898071150,
+  "status": "raw",
+  "text": "Terapötik aferez uygulamaları, patolojik antikorların veya proteinlerin uzaklaştırılmasında kullanılırken, {{c1::orak hücreli anemi::Hematolojik Hastalık}} krizinde hedef, anormal eritrositlerin sağlıklı donör eritrositleri ile değiştirilmesidir.",
+  "spot": "Eritrosit değişimi, orak hücreli anemideki vazo-oklüzif krizi hızlıca çözer.",
+  "ayirici": [
+   {
+    "terim": "Plazmaferez",
+    "aciklama": "Antikorları uzaklaştırmak için kullanılır."
+   },
+   {
+    "terim": "Lökoferez",
+    "aciklama": "Lösemi blastlarını azaltmak için kullanılır."
+   }
+  ],
+  "kodlama": "Orak hücre = Kanı 'değiştir' (exchange).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler",
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-361C0AB9",
+  "anki_guid": "Jqs>txfA!w",
+  "upstream_nid": 1793898292015,
+  "status": "raw",
+  "text": "Masif splenomegali, pansitopeni ve monositopeni tablosu ile başvuran hastalarda {{c1::saçlı hücreli lösemi::Klinik tablo / Hastalık}} ayırıcı tanıda mutlaka düşünülmelidir.",
+  "spot": "B-lenfosit kökenli, sitoplazmik uzantıları olan hücrelerin kemik iliği ve dalakta infiltrasyonu ile karakterizedir.",
+  "ayirici": [
+   {
+    "terim": "KML",
+    "aciklama": "Genellikle lökositoz ile seyreder"
+   },
+   {
+    "terim": "Aplastik Anemi",
+    "aciklama": "Splenomegali beklenmez"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::06_Kan_ve_İmmün_Sistem_Fizyolojisi::01_Eritropoez_Lökositler_ve_Kan_Grupları",
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-70DFE8F8",
+  "anki_guid": "tgD)^Zp@s3",
+  "upstream_nid": 1793898561815,
+  "status": "raw",
+  "text": "Kırmızı hücre dağılım genişliği (RDW) parametresi demir eksikliği anemisinde artarken, {{c1::talasemi taşıyıcılığı::Klinik tanı / Belirteç / Tedavi}} durumunda genellikle normal sınırlarda kalır.",
+  "spot": "RDW, eritrosit boyutlarındaki varyasyonu (anizositoz) gösterir.",
+  "ayirici": [
+   {
+    "terim": "Megaloblastik anemi",
+    "aciklama": "RDW artar."
+   },
+   {
+    "terim": "Sepsis",
+    "aciklama": "RDW mortalite belirtecidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-7F04C70E",
+  "anki_guid": "JS+nR/qmq>",
+  "upstream_nid": 1793898561847,
+  "status": "raw",
+  "text": "Herediter anjiyoödem tedavisinde bradikinin yolağı etkili olduğu için {{c1::antihistaminikler::İlaç Grubu}} klinik yanıt vermez.",
+  "spot": "C1 esteraz inhibitör eksikliği sonucu bradikinin artışı ile vasküler geçirgenlik artar.",
+  "ayirici": [
+   {
+    "terim": "Otozomal dominant",
+    "aciklama": "Kalıtım şeklidir."
+   },
+   {
+    "terim": "Östrojen",
+    "aciklama": "Atakları tetikleyebilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-D5F3FF17",
+  "anki_guid": "A$}xpF|vge",
+  "upstream_nid": 1793898671094,
+  "status": "raw",
+  "text": "Hemolitik anemilerde kemik iliğinin eritrosit üretimini artırmasına bağlı olarak {{c1::retikülosit sayısı::Laboratuvar}} artarken, B12 eksikliğinde yapım yetersizliği nedeniyle bu değer düşüktür.",
+  "spot": "Hemoliz durumunda eritrosit ömrü kısaldığı için kemik iliği kompanse edici yanıt verir.",
+  "ayirici": [
+   {
+    "terim": "Hemoliz Belirteçleri",
+    "aciklama": "LDH artışı, haptoglobin düşüklüğü"
+   },
+   {
+    "terim": "B12 Eksikliği",
+    "aciklama": "Megaloblastik anemi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-553A2290",
+  "anki_guid": "{&*8SwEC:",
+  "upstream_nid": 1793916472775,
+  "status": "raw",
+  "text": "Eritrosit membran iskeletinin temelini oluşturan ve hücreye esneklik kazandıran protein {{c1::Spektrin::Protein}} proteinidir.",
+  "spot": "Spektrin tetramerleri, ankirin ve protein 4.1 aracılığıyla membran iskeletine bağlanarak hücrenin bikonkay şeklini korumasını sağlar.",
+  "ayirici": [
+   {
+    "terim": "Ankirin",
+    "aciklama": "Spektrini Bant 3'e bağlar"
+   },
+   {
+    "terim": "Protein 4.1",
+    "aciklama": "Spektrini aktine bağlar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::06_Kan_ve_İmmün_Sistem_Fizyolojisi::02_Trombositler_Hemostaz_Koagülasyon_ve_Fibrinoliz",
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-4D3D7200",
+  "anki_guid": "q{N4FUHI%1",
+  "upstream_nid": 1793916486840,
+  "status": "raw",
+  "text": "Eritrosit iskeletinde yer alan {{c1::ankrin::Protein}} proteini, spektrin ağını hücre membranına bağlayarak yapısal bütünlüğü sağlar.",
+  "spot": "Ankrin, eritrosit iskeletindeki spektrin ağını hücre membranına bağlayarak hücrenin esnekliğini ve bütünlüğünü korur.",
+  "ayirici": [
+   {
+    "terim": "Spektrin",
+    "aciklama": "İskeletin ana yapısal proteinidir."
+   },
+   {
+    "terim": "Band 3",
+    "aciklama": "Membran içi iyon kanalıdır."
+   }
+  ],
+  "kodlama": "Ankrin = Çapa (Ankraj) görevi görür",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-AF443277",
+  "anki_guid": "l-jd6a8:?c",
+  "upstream_nid": 1793916921272,
+  "status": "raw",
+  "text": "Akut faz reaktanı olmayan, ancak demir depolarının vücuttaki durumunu yansıtan en güvenilir gösterge {{c1::ferritin::Protein}}'dir.",
+  "spot": "Ferritin, demirin hücre içi depo formudur.",
+  "ayirici": [
+   {
+    "terim": "Hemosiderin",
+    "aciklama": "Ferritinin kısmen parçalanmış, uzun süreli depo formudur."
+   },
+   {
+    "terim": "Transferrin",
+    "aciklama": "Demirin plazmadaki taşıyıcı proteinidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::02_Protein_Yapısı_Katlanması_ve_Plazma_Proteinleri",
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-5B134704",
+  "anki_guid": "HW|X$+U8!9",
+  "upstream_nid": 1793917359880,
+  "status": "raw",
+  "text": "Folik asit eksikliği, {{c1::megaloblastik anemi::Klinik tablo / Hastalık}} tablosuna yol açarken, B12 eksikliğinden farklı olarak nörolojik bozukluklar genellikle görülmez.",
+  "spot": "DNA sentezindeki yavaşlama, eritrositlerin olgunlaşmasını geciktirerek makrositer anemiye neden olur.",
+  "ayirici": [
+   {
+    "terim": "Folat",
+    "aciklama": "DNA sentezi"
+   },
+   {
+    "terim": "B12",
+    "aciklama": "Miyelin sentezi ve nörolojik fonksiyonlar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::01_Suda_ve_Yağda_Çözünen_Vitaminler_ile_Mineraller",
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-85EA8FFE",
+  "anki_guid": "C(@bkemQT5",
+  "upstream_nid": 1793917401282,
+  "status": "raw",
+  "text": "Kör loop sendromunda, bağırsak lümeninde aşırı çoğalan bakterilerin B12 vitaminini tüketmesi sonucu {{c1::megaloblastik anemi::Klinik Tablo}} gelişebilir.",
+  "spot": "Kör loop sendromunda bakteriyel aşırı çoğalma, serbest B12'yi tüketerek emilimini engeller ve anemiye yol açar.",
+  "ayirici": [
+   {
+    "terim": "Kör loop sendromu",
+    "aciklama": "Bakteriler B12'yi tüketir ve folat sentezler."
+   },
+   {
+    "terim": "Çölyak hastalığı",
+    "aciklama": "Proksimal ince bağırsak hasarıyla demir ve folat emilimini bozar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::01_Suda_ve_Yağda_Çözünen_Vitaminler_ile_Mineraller",
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-744C650F",
+  "anki_guid": "xKg,P?a-U|",
+  "upstream_nid": 1793917467005,
+  "status": "raw",
+  "text": "Demir eksikliği anemisi, {{c1::hemoglobin::Protein}} sentezinin aksaması sonucu gelişen mikrositer anemi tipidir.",
+  "spot": "Demir eksikliği hem sentezini kısıtlayarak eritrositlerin küçük ve hipokromik olmasına neden olur.",
+  "ayirici": [
+   {
+    "terim": "Talasemi",
+    "aciklama": "Demir düzeyi normal veya yüksek, mikrositer anemi."
+   },
+   {
+    "terim": "Sideroblastik anemi",
+    "aciklama": "Demir kullanımı bozuk, halkalı sideroblastlar görülür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler",
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-291DBE10",
+  "anki_guid": "p_I1W6,bn@",
+  "upstream_nid": 1793918737194,
+  "status": "raw",
+  "text": "Bruselloz tanısında standart tüp aglütinasyon testinde yalancı negatifliğe yol açan blokan (inkomplet) antikorları saptayabilmek amacıyla kullanılan yöntem {{c1::Coombs::Mikroorganizma / Virülans / Tanı}} testidir.",
+  "spot": "Blokan antikorlar antijene bağlanmalarına rağmen aglütinasyon yapamazlar; Coombs serumu eklenerek bu antikorlar köprülenir.",
+  "ayirici": [
+   {
+    "terim": "Standart Wright testi",
+    "aciklama": "Direkt aglütinasyonu gösterir"
+   },
+   {
+    "terim": "Coombs testi",
+    "aciklama": "Blokan antikor varlığında aglütinasyonu tetikler"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-44A13304",
+  "anki_guid": "Je9@ml7zjU",
+  "upstream_nid": 1793954851695,
+  "status": "raw",
+  "text": "Otoimmün hemolitik anemide, eritrosit yüzeyindeki antijenlere karşı oluşan antikorların varlığı {{c1::Coombs::Tanı testi}} testi ile gösterilir.",
+  "spot": "Coombs testi eritrosit yüzeyine bağlı antikorları tespit ederek otoimmün hemolitik anemiyi doğrular.",
+  "ayirici": [
+   {
+    "terim": "Osmotik frajilite",
+    "aciklama": "Herediter sferositoz tanısında kullanılan eritrosit dayanıklılık testidir."
+   },
+   {
+    "terim": "Ham testi",
+    "aciklama": "Paroksismal nokturnal hemoglobinüri tanısında kullanılan asitli ortam testidir."
+   }
+  ],
+  "kodlama": "Coombs = 'C'anlı 'O'toimmün 'M'ekanizma 'B'elirleme 'S'istemi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-21550A0C",
+  "anki_guid": "x3WEFYUHEb",
+  "upstream_nid": 1793955295277,
+  "status": "raw",
+  "text": "DNA sentezi ve tek karbon transferi reaksiyonlarında kofaktör olarak görev yapan {{c1::folat::Vitamin}} eksikliği, megaloblastik anemiye yol açar.",
+  "spot": "Nükleotid sentezi için gerekli olan bu vitaminin eksikliği, hücre bölünmesini yavaşlatarak büyük eritrositlere neden olur.",
+  "ayirici": [
+   {
+    "terim": "B12 Vitamini",
+    "aciklama": "Eksikliğinde folatın aksine nörolojik semptomlar ve metilmalonik asit artışı görülür."
+   },
+   {
+    "terim": "Demir Eksikliği",
+    "aciklama": "Mikrositik hipokrom anemi ve düşük ferritin düzeyleri ile karakterize tablodur."
+   }
+  ],
+  "kodlama": "Folat = Fetüs (nöral tüp) ve Fazla büyük hücreler.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar",
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-891502DC",
+  "anki_guid": "ys1iBxeh:8",
+  "upstream_nid": 1793955661937,
+  "status": "raw",
+  "text": "Paroksismal noktürnal hemoglobinüride (PNH), eritrosit membranındaki {{c1::GPI (glikozilfosfatidilinozitol)::Molekül}} çapalı proteinlerin eksikliği kompleman aracılı lizise yol açar.",
+  "spot": "GPI çapa eksikliği, kompleman regülatör proteinlerinin yokluğuna ve eritrosit lizisine yol açar.",
+  "ayirici": [
+   {
+    "terim": "Herediter sferositoz",
+    "aciklama": "Membran protein defekti, kompleman bağımsız."
+   },
+   {
+    "terim": "Otoimmün hemolitik anemi",
+    "aciklama": "Antikor aracılı, kompleman bağımsız."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler",
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-03BE08C6",
+  "anki_guid": "v~.rJ>;rsw",
+  "upstream_nid": 1793955871624,
+  "status": "raw",
+  "text": "Plummer-Vinson sendromunda görülen özofageal {{c1::web::Patolojik bulgu / Gen / Tümör}} oluşumu, hastada disfaji ve demir eksikliği anemisi ile karakterizedir.",
+  "spot": "Kronik demir eksikliği, özofagus mukozasında atrofi ve web oluşumuna zemin hazırlayarak malignite riskini artırır.",
+  "ayirici": [
+   {
+    "terim": "Schatzki halkası",
+    "aciklama": "Alt özofagus sfinkteri seviyesinde görülür."
+   },
+   {
+    "terim": "Zenker divertikülü",
+    "aciklama": "Faringoözofageal bileşkede oluşur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-0EBC7D2A",
+  "anki_guid": "eax_[l~Fd!",
+  "upstream_nid": 1793961483333,
+  "status": "raw",
+  "text": "{{c1::Benzen::Toksik madde}}, kemik iliği depresyonu ve aplastik anemi yapabilen toksik bir bileşiktir.",
+  "spot": "Hematopoetik kök hücreler üzerinde toksik etki gösterir.",
+  "ayirici": [
+   {
+    "terim": "Karbon monoksit",
+    "aciklama": "Retinal hemoraji ve metabolik asidoz."
+   },
+   {
+    "terim": "Ozon",
+    "aciklama": "Bronşit ve amfizem tablo."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-AEB3FB69",
+  "anki_guid": "MR|,0@I>D",
+  "upstream_nid": 1794002702034,
+  "status": "raw",
+  "text": "Periferik yaymada {{c1::dakrosit::Morfolojik bulgu}} görülmesi miyelofibrozis, hemolitik anemiler ve şiddetli demir eksikliğinde saptanır.",
+  "spot": "Gözyaşı şeklindeki eritrositler, kemik iliğindeki mimari bozulmalar veya fibrotik süreçler sonucunda şekil değiştirir.",
+  "ayirici": [
+   {
+    "terim": "Şistosit",
+    "aciklama": "Parçalanmış, miğfer şekilli hücre"
+   },
+   {
+    "terim": "Rulo formasyonu",
+    "aciklama": "Üst üste yığılmış madeni para görünümü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-6FA76E4E",
+  "anki_guid": "L$&W,YAFYW",
+  "upstream_nid": 1794002702101,
+  "status": "raw",
+  "text": "Yüz hücre içinde beş segmentli en az beş nötrofil görülmesi {{c1::hipersegmente nötrofil::Morfolojik bulgu}} olup B12 veya folat eksikliğini düşündürür.",
+  "spot": "DNA sentez bozukluğu nedeniyle olgunlaşma kusuru yaşayan nötrofillerde segment sayısı artar.",
+  "ayirici": [
+   {
+    "terim": "Lökositroblastik tablo",
+    "aciklama": "Miyeloblastların periferde görülmesi"
+   },
+   {
+    "terim": "Çekirdekli eritrosit",
+    "aciklama": "Normoblast varlığı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::06_Kan_ve_İmmün_Sistem_Fizyolojisi::01_Eritropoez_Lökositler_ve_Kan_Grupları",
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A5DD9F37",
+  "anki_guid": "Bua0#=`0{v",
+  "upstream_nid": 1794002702105,
+  "status": "raw",
+  "text": "Diyetle alınan demir emilimini engelleyen maddeler arasında {{c1::fitat::Emilim İnhibitörü}}, {{c2::tannat::Emilim İnhibitörü}} ve antiasitler yer alır.",
+  "spot": "Bu ajanlar gastrointestinal kanalda demir ile çözünmeyen kompleksler oluşturarak biyoyararlanımı düşürür.",
+  "ayirici": [
+   {
+    "terim": "Askorbat",
+    "aciklama": "Emilimi artırır"
+   },
+   {
+    "terim": "Süksinat",
+    "aciklama": "Emilimi artırır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-E5D5A992",
+  "anki_guid": "Auy`6VW&as",
+  "upstream_nid": 1794002702114,
+  "status": "raw",
+  "text": "Demir eksikliği anemisi gelişim sürecinde laboratuvar bulgusu olarak ilk düşen parametre {{c1::depo demiri::Hematolojik Parametre}}, son düzelen ise {{c2::ferritin::Hematolojik Parametre}} düzeyidir.",
+  "spot": "Organizmanın demir depoları boşalmadan önce eritropoez etkilenmez; tedavi sonrasında depoların dolması uzun sürer.",
+  "ayirici": [
+   {
+    "terim": "Serum demiri",
+    "aciklama": "Erken dönemde düşer"
+   },
+   {
+    "terim": "Retikülozit",
+    "aciklama": "Tedavide ilk düzelen"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-1052940A",
+  "anki_guid": "yDRdQf}9L/",
+  "upstream_nid": 1794002702124,
+  "status": "raw",
+  "text": "Demir eksikliği anemisinde MCV düşük, serum demiri belirgin düşük, SDBK yüksek ve ferritin {{c1::düşük::Demir Parametresi}}, depo demiri ise {{c2::negatif::Demir Parametresi}} saptanır.",
+  "spot": "Demir depolarının tamamen tükenmesi ve demir bağlama kapasitesinin kompansatuar artışı temel patolojidir.",
+  "ayirici": [
+   {
+    "terim": "Kronik hastalık anemisi",
+    "aciklama": "Ferritin normal veya yüksek"
+   },
+   {
+    "terim": "Talasemi",
+    "aciklama": "Ferritin normal veya yüksek"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-5C82C1C7",
+  "anki_guid": "yeM>b(Y!B(",
+  "upstream_nid": 1794002702129,
+  "status": "raw",
+  "text": "Sideroblastik aneminin kesin tanısı kemik iliği incelemesinde {{c1::ring sideroblast::Tanısal Bulgusu}} görülmesi ile konulur.",
+  "spot": "Demir yüklü mitokondrilerin çekirdek etrafında halka oluşturacak şekilde birikmesi karakteristik bulgudur.",
+  "ayirici": [
+   {
+    "terim": "Demir eksikliği",
+    "aciklama": "Depo demiri negatiftir"
+   },
+   {
+    "terim": "Kronik hastalık",
+    "aciklama": "Depo demiri artmıştır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-1106149D",
+  "anki_guid": "GudeS2r#-n",
+  "upstream_nid": 1794002702141,
+  "status": "raw",
+  "text": "Demir eksikliği ile kronik hastalık anemisinin ayrımında kullanılan en güvenilir test {{c1::kemik iliği depo demiri::Tanı Yöntemi}} değerlendirmesidir.",
+  "spot": "Depo demirinin varlığı veya yokluğu iki tabloyu kesin olarak birbirinden ayırır.",
+  "ayirici": [
+   {
+    "terim": "Serum ferritin",
+    "aciklama": "Akut fazdan etkilenir"
+   },
+   {
+    "terim": "MCV",
+    "aciklama": "Her ikisinde de düşük olabilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C0A6CD61",
+  "anki_guid": "NDo9?KMHDL",
+  "upstream_nid": 1794002702146,
+  "status": "raw",
+  "text": "Demir eksikliği ve inflamasyon anemisi ayrımında kullanılan {{c1::sTfR/log ferritin::Oran}} değeri >2 olduğunda {{c2::demir eksikliği::Anemi Türü}} düşünülür.",
+  "spot": "Demir eksikliğinde hücre yüzeyi transferrin reseptörleri artarken inflamasyonda bu oran düşük kalır.",
+  "ayirici": [
+   {
+    "terim": "<1 oran",
+    "aciklama": "İnflamasyon anemisi"
+   },
+   {
+    "terim": "Ferritin",
+    "aciklama": "Akut faz proteini"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-EC8CC9AA",
+  "anki_guid": "gPc2@y,.Y1",
+  "upstream_nid": 1794002731585,
+  "status": "raw",
+  "text": "Megaloblastik anemilerde intramedüller hemoliz varlığına rağmen eritrosit yapım ve yıkım dengesizliği nedeniyle {{c1::retikülosit sayısı düşük veya normal::Klinik tanı / Belirteç / Tedavi}} olarak saptanır.",
+  "spot": "DNA sentez bozukluğu nedeniyle kemik iliğinde etkisiz eritropoez ve intramedüller yıkım meydana gelir.",
+  "ayirici": [
+   {
+    "terim": "Demir eksikliği",
+    "aciklama": "Retikülosit sayısı düşüktür ancak MCV düşüktür."
+   },
+   {
+    "terim": "Aplastik anemi",
+    "aciklama": "Retikülosit düşüktür ancak kemik iliği hiposellülerdir."
+   }
+  ],
+  "kodlama": "Megaloblastik = DNA sentezi bozuk, retikülosit üretimi yetersiz.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::06_Kan_ve_İmmün_Sistem_Fizyolojisi::01_Eritropoez_Lökositler_ve_Kan_Grupları",
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-79D18A10",
+  "anki_guid": "s{]@Ul&`>G",
+  "upstream_nid": 1794002731589,
+  "status": "raw",
+  "text": "Periferik yaymada nötrofillerde {{c1::hipersegmentasyon::Klinik tanı / Belirteç / Tedavi}} saptanması durumunda öncelikle {{c2::Vitamin B12 veya folat eksikliği::Klinik tanı / Belirteç / Tedavi}} düşünülmelidir.",
+  "spot": "Nükleik asit sentezinin aksaması hem eritrositleri hem de lökositleri etkileyerek hipersegmentasyona yol açar.",
+  "ayirici": [
+   {
+    "terim": "Vitamin B12 Eksikliği",
+    "aciklama": "Hipersegmentasyon ve nörolojik bulgu"
+   },
+   {
+    "terim": "Folat Eksikliği",
+    "aciklama": "Sadece megaloblastik anemi ve hipersegmentasyon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-F5EFCB81",
+  "anki_guid": "g?9]b>7zOP",
+  "upstream_nid": 1794002731603,
+  "status": "raw",
+  "text": "Aplastik anemide kemik iliğinde hipoplazi ile birlikte {{c1::yağ dokusunda artış::Klinik tanı / Belirteç / Tedavi}} ve periferik kanda {{c2::pansitopeni::Klinik tanı / Belirteç / Tedavi}} gözlenir.",
+  "spot": "Tümhematopoetik serilerin kök hücrelerinde azalma ve yerini yağ dokusunun alması söz konusudur.",
+  "ayirici": [
+   {
+    "terim": "Aplastik Anemi",
+    "aciklama": "Pansitopeni ve hiposelüler ilik"
+   },
+   {
+    "terim": "Hemolitik Anemi",
+    "aciklama": "Retikülositoz ve hiperselüler ilik"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-D9070194",
+  "anki_guid": "E<m+TGo*P[",
+  "upstream_nid": 1794002731608,
+  "status": "raw",
+  "text": "Genç yaş (< 40 yaş) ağır aplastik anemide ilk tercih edilen tedavi yöntemi {{c1::HLA uygun kardeş donörden kemik iliği nakli::Kemik yapı / Oluşum}} olmalıdır.",
+  "spot": "Kök hücre rezervini yenilemek ve hematopoetik yetmezliği ortadan kaldırmak için allojenik nakil hayat kurtarıcıdır.",
+  "ayirici": [
+   {
+    "terim": "Genç Hasta",
+    "aciklama": "Allogreft nakli ilk tercih"
+   },
+   {
+    "terim": "Yaşlı/Vericisi Olmayan",
+    "aciklama": "İmmünsüpresif tedavi (ATG + Siklosporin)"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler",
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-697CFE97",
+  "anki_guid": "f-Q`Z!<GA)",
+  "upstream_nid": 1794002731613,
+  "status": "raw",
+  "text": "Fanconi aplastik anemisi tipik olarak kemik iliği yetmezliği tablosuna eşlik eden {{c1::baş parmak yokluğu::Klinik tanı / Belirteç / Tedavi}} ve {{c2::ciltte pigmentasyon kaybı::Klinik tanı / Belirteç / Tedavi}} ile tanınır.",
+  "spot": "Konjenital bir DNA onarım bozukluğu hastalığı olup erken yaşta pansitopeni ile kendini gösterir.",
+  "ayirici": [
+   {
+    "terim": "Fanconi Anemisi",
+    "aciklama": "İskelet anomalileri ve pansitopeni"
+   },
+   {
+    "terim": "Edinsel Aplastik Anemi",
+    "aciklama": "İdiyopatik veya toksik etkenler"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik",
+   "tus_king::08_Pediatri::09_Pediatrik_Hematoloji_ve_Onkoloji::01_Pediatrik_Anemiler_Kemik_İliği_Yetmezlikleri_ve_Kanama_Diyatezleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-64E5E73D",
+  "anki_guid": "yj|0`Jyh6+",
+  "upstream_nid": 1794002731622,
+  "status": "raw",
+  "text": "Kronik benzene maruz kalan bireylerde en belirgin hematolojik bozukluk olarak {{c1::aplastik anemi::Klinik tanı / Belirteç / Tedavi}} veya lösemi gelişme riski artmıştır.",
+  "spot": "Benzen toksisitesi kemik iliği kök hücrelerini doğrudan inhibe ederek multipl serilerde yetmezlik yaratır.",
+  "ayirici": [
+   {
+    "terim": "Benzen Maruziyeti",
+    "aciklama": "Hematopoetik sistem hasarı"
+   },
+   {
+    "terim": "Solunum Sistemi",
+    "aciklama": "Kronik toksisitede öncelikli hedef değildir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-2845C832",
+  "anki_guid": "M(}O&NGP~}",
+  "upstream_nid": 1794002731627,
+  "status": "raw",
+  "text": "Aşırı B12 vitamini eksikliğinde görülen nörolojik bozukluklar folat eksikliğinden farklı olarak {{c1::miyelin kılıf sentezinin bozulması::Klinik tanı / Belirteç / Tedavi}} mekanizmasıyla açıklanır.",
+  "spot": "Folat eksikliği megaloblastik anemi yapar ancak metionin sentaz basamağındaki rolü farklı olduğu için miyelin kaybına yol açmaz.",
+  "ayirici": [
+   {
+    "terim": "B12 Eksikliği",
+    "aciklama": "Megaloblastik anemi + Nörolojik bulgu"
+   },
+   {
+    "terim": "Folat Eksikliği",
+    "aciklama": "Yalnızca megaloblastik anemi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-85C70619",
+  "anki_guid": "wWZBGPpim/",
+  "upstream_nid": 1794002761774,
+  "status": "raw",
+  "text": "Çocukluk çağında pansitopeni, iskelet anomalileri ve cafe-au-lait lekeleri ile karakterize durum {{c1::Fanconi aplastik anemisi::Klinik tablo / Hastalık}} olarak adlandırılır ve en sık {{c2::diepoksibütan (DEB) veya mitomin-C::Mutajen Ajan}} ile yapılan kırık testiyle tanı alır.",
+  "spot": "DNA onarım defekti ile karakterize konjenital aplastik anemi tablosudur.",
+  "ayirici": [
+   {
+    "terim": "Orak hücreli anemi",
+    "aciklama": "Otozplenektomi nedeniyle splenomegali görülmez."
+   },
+   {
+    "terim": "Hipersplenizm",
+    "aciklama": "Retikülosit sayısı yüksektir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik",
+   "tus_king::08_Pediatri::09_Pediatrik_Hematoloji_ve_Onkoloji::01_Pediatrik_Anemiler_Kemik_İliği_Yetmezlikleri_ve_Kanama_Diyatezleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-7E627591",
+  "anki_guid": "J![vA>TD}U",
+  "upstream_nid": 1794002761783,
+  "status": "raw",
+  "text": "Kronik hastalık anemisinde hepsetin düzeyleri {{c1::artar::Regülasyon}}, buna karşın serbest çözünür transferrin reseptör (sTfR) düzeyleri demir eksikliğinden farklı olarak {{c2::düşüktür::Laboratuvar}}.",
+  "spot": "Enflamatuar sitokinler demir emilimini ve kullanımını sınırlar.",
+  "ayirici": [
+   {
+    "terim": "Demir eksikliği anemisi",
+    "aciklama": "sTfR düzeyleri artmıştır."
+   },
+   {
+    "terim": "Sideroblastik anemi",
+    "aciklama": "Kesin tanısı kemik iliği biyopsisi ile konur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-02FD5F0D",
+  "anki_guid": "gKiJB5K}nv",
+  "upstream_nid": 1794002761803,
+  "status": "raw",
+  "text": "Herediter sferositoz tanısında eritrosit membran deformabilitesini ve ozmotik dayanıklılığı ölçen en değerli tarama testi {{c1::osmotik frajilite testi::Klinik tanı / Belirteç / Tedavi}} iken, kesin tanı {{c2::genetik mutasyon analizi::Tanısal Test}} ile konur.",
+  "spot": "Sferositler hipotonik solüsyonlarda normal eritrositlerden daha kolay hemolize olur.",
+  "ayirici": [
+   {
+    "terim": "Eozin-5-maleimide (EMA) testi",
+    "aciklama": "Akım sitometrisi ile tanıda kullanılır."
+   },
+   {
+    "terim": "Kemik iliği biyopsisi",
+    "aciklama": "Sferositoz tanısında rutin gerekmez."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-0E7E9FB6",
+  "anki_guid": "iDTXLX%%^}",
+  "upstream_nid": 1794002761807,
+  "status": "raw",
+  "text": "Glukoz-6-fosfat dehidrogenaz (G6PD) eksikliği ve paroksismal noktürnal hemoglobinüri (PNH) tablolarında hemoliz tipi {{c1::intravasküler::Hemoliz Tipi}} olup, bu durumlarda splenektomi {{c2::faydasızdır::Tedavi Yanıtı}}.",
+  "spot": "Hücre içi enzim eksikliği veya membran komplement duyarlılığı dalak dışı mekanizmalarla yıkım yapar.",
+  "ayirici": [
+   {
+    "terim": "Herediter sferositoz",
+    "aciklama": "Ekstravasküler hemoliz görülür ve splenektomi ile klinik düzelir."
+   },
+   {
+    "terim": "Sicak tip AIHA",
+    "aciklama": "Ekstravasküler hemoliz karakteristiktir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::04_HMP_Şantı_Pentoz_Fosfat_Fruktoz_ve_Galaktoz_Metabolizması",
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-874B3C6E",
+  "anki_guid": "K!Lej9;Cvw",
+  "upstream_nid": 1794002761817,
+  "status": "raw",
+  "text": "Aspirin, sülfonamid ve primakin gibi ajanların alımı sonrasında oksidatif stres ile intravasküler hemoliz geliştiren enzim eksikliği {{c1::Glukoz 6-fosfat dehidrogenaz::Enzim}} eksikliğidir.",
+  "spot": "NADPH üretim yetersizliği eritrositleri oksidatif hasara karşı savunmasız bırakır.",
+  "ayirici": [
+   {
+    "terim": "Pirüvat karboksilaz",
+    "aciklama": "Glikoliz yolu enzim defektidir."
+   },
+   {
+    "terim": "Hekzokinaz",
+    "aciklama": "Glikolizin ilk basamak enzimidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-1C3ABDDC",
+  "anki_guid": "sh/[Ov(gg5",
+  "upstream_nid": 1794002791874,
+  "status": "raw",
+  "text": "Glukoz-6-fosfat dehidrogenaz eksikliği bulunan hastalarda hemoliz krizine en sık sebep olan tetikleyici etken {{c1::infeksiyonlar::Tetkik / Etken}}, kronik tabloyu önlemede ise {{c2::riskli ilaçlardan kaçınılması::Tedavi yaklaşımi}} kritik önem taşır.",
+  "spot": "Enzim aktivitesinin düşük olması nedeniyle oksidatif ajanlar ve enfeksiyonlar eritrosit yıkımını hızlandırır.",
+  "ayirici": [
+   {
+    "terim": "Favizm",
+    "aciklama": "Bakla alımı sonrasında gelişen akut hemoliz tablosudur."
+   },
+   {
+    "terim": "Sülfonamidler",
+    "aciklama": "Dapson ve kotrimoksazol riskli ilaçlar arasındadır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-3F92CD20",
+  "anki_guid": "t.w<#LV,Ee",
+  "upstream_nid": 1794002791883,
+  "status": "raw",
+  "text": "Hipoksik koşullarda eritrositlerde konfigürasyon değişikliği, vazooklüzyon ve anemi ile karakterize {{c1::orak hücreli anemi::Klinik tablo / Hastalık}} tablosunda mutasyon sonucunda glutamik asit yerine {{c2::valin::Amino asit}} aminoasidi geçer.",
+  "spot": "HbS molekülünün deoksi durumda polimerize olması eritrosit deformabilitesini bozarak tıkanmalara yol açar.",
+  "ayirici": [
+   {
+    "terim": "Alfa talasemi minör",
+    "aciklama": "Mikrositer anemi yapar ancak oraklaşma görülmez."
+   },
+   {
+    "terim": "Demir eksikliği anemisi",
+    "aciklama": "Hipokrom mikrositer tablodur, vazooklüzyon yapmaz."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler",
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-B94D7B7E",
+  "anki_guid": "N.rV97*MWz",
+  "upstream_nid": 1794002791902,
+  "status": "raw",
+  "text": "Hemoglobin elektroforezinde HbA'nın tamamen bulunmadığı (0 olduğu) durumlar beta talasemi majör, orak hücre anemisi ve {{c1::alfa talasemi majör::Klinik tanı / Belirteç / Tedavi}} tablolarıdır; beta talasemi minörde ise HbA oranı {{c2::>%90::Laboratuvar bulgusu}} civarındadır.",
+  "spot": "Talassemi majör formlarında normal beta globin sentezlenemediği için HbA sentezi sıfırlanır.",
+  "ayirici": [
+   {
+    "terim": "HbA2 >%3.5",
+    "aciklama": "Beta talasemi taşıt rezervini gösterir."
+   },
+   {
+    "terim": "HbF artışı",
+    "aciklama": "Beta talasemi majörde kompanse edici olarak görülür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler",
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-04F22582",
+  "anki_guid": "Mg_ynI!-:j",
+  "upstream_nid": 1794002791912,
+  "status": "raw",
+  "text": "Mikrositer anemi saptanan bir hastada transferrin satürasyonu ve ferritin düzeyi normal bulunurken hafif mikrositoz varsa öncelikle {{c1::talasemi taşıyıcılığı::Klinik tanı / Belirteç / Tedavi}}, ferritin düşük ve RDW yüksekse {{c2::demir eksikliği anemisi::Klinik tablo / Hastalık}} düşünülmelidir.",
+  "spot": "Demir eksikliğinde demir depoları boşalır ve ferritin düşerken, talasemi taşıcılığında depolar normal veya artmıştır.",
+  "ayirici": [
+   {
+    "terim": "Aplastik anemi",
+    "aciklama": "Makrositer karakterli bir anemidir."
+   },
+   {
+    "terim": "Pernisiyöz anemi",
+    "aciklama": "B12 vitamini eksikliğine bağlı makrositer tablodur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-9277A7E1",
+  "anki_guid": "fm1A<WMQ<2",
+  "upstream_nid": 1794002791917,
+  "status": "raw",
+  "text": "Paroksismal nokturnal hemoglobinüri tablosunda kompleman ilişkili intravasküler hemoliz görülür ve {{c1::direkt coombs testi::Klinik tanı / Belirteç / Tedavi}} negatifleşirken; sıcak tip otoimmün hemolitik anemide ise etken otoantikor tipine bağlı olarak {{c2::direkt coombs testi pozitif::Laboratuvar bulgusu}} saptanır.",
+  "spot": "PNH, PIG-A gen mutasyonu sonucu membran proteinlerinin eksikliği ile komplemana duyarlı hale gelmesiyle oluşur.",
+  "ayirici": [
+   {
+    "terim": "Rh uyuşmazlığı",
+    "aciklama": "Coombs testi pozitif seyreden immün hemolizdir."
+   },
+   {
+    "terim": "Soğuk aglutinin hastalığı",
+    "aciklama": "IgM tipi antikorlar rol oynar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-BD8B0F4D",
+  "anki_guid": "u{]6_{bPs,",
+  "upstream_nid": 1794002821778,
+  "status": "raw",
+  "text": "Talasemilerde görülen hemolitik süreç immün aracılı olmayıp doğrudan {{c1::hemoglobin yapısındaki defekte::Patofizyoloji}} bağlı olarak gelişirken, {{c2::otoimmün hemolitik anemiler::Hastalık Grubu}} direkt coombs testi pozitifliği ile karakterizedir.",
+  "spot": "Talasemilerde eritrosit içi yapısal bozukluklar dalakta erken yıkıma yol açar.",
+  "ayirici": [
+   {
+    "terim": "Beta talasemi",
+    "aciklama": "Hemoglobin zincir sentez bozukluğu"
+   },
+   {
+    "terim": "Lenfomalar",
+    "aciklama": "Sekonder immün sistem etkilenmesi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler",
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-3D8D0F9B",
+  "anki_guid": "E?Z)?3ludg",
+  "upstream_nid": 1794002821784,
+  "status": "raw",
+  "text": "{{c1::Paroksismal nokturnal hemoglobinüri::Klinik tanı / Belirteç / Tedavi}} bir kök hücre bozukluğu iken, {{c2::paroksismal soğuk hemoglobinüri::Klinik tanı / Belirteç / Tedavi}} ise genellikle kendiliğinden düzelen otoimmün hemolitik bir anemidir.",
+  "spot": "PNH klonal hematopoietik kök hücre mutasyonu ile seyreder.",
+  "ayirici": [
+   {
+    "terim": "PNH",
+    "aciklama": "Klonal kök hücre hastalığı"
+   },
+   {
+    "terim": "PSH",
+    "aciklama": "Donath-Landsteiner antikoru ile seyreden akut tablo"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler",
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-1CF996C1",
+  "anki_guid": "L{*]#T]?r]",
+  "upstream_nid": 1794002821789,
+  "status": "raw",
+  "text": "Sıcak tip otoimmün hemolitik aneminin birinci basamak medikal tedavisinde öncelikle {{c1::kortikosteroid::Klinik tanı / Belirteç / Tedavi}} tercih edilirken, yanıtsız olgularda {{c2::splenektomi::Klinik tanı / Belirteç / Tedavi}} uygulanabilir.",
+  "spot": "Kortikosteroidler makrofajların antikor kaplı eritrositleri fagositozunu baskılar.",
+  "ayirici": [
+   {
+    "terim": "Siklofosfamid",
+    "aciklama": "İkinci basamak ajan"
+   },
+   {
+    "terim": "Ritüksimab",
+    "aciklama": "Antikor üreten B hücrelerini hedefleyen ajan"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik",
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::03_Pankreas_ve_Dalak_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-36197F55",
+  "anki_guid": "n$Oh=j!X~^",
+  "upstream_nid": 1794002821793,
+  "status": "raw",
+  "text": "Mikroanjiyopatik hemolitik anemi tablosunda periferik yaymada karakteristik olarak {{c1::şistositler::Laboratuvar Bulgusu}} ve eşlik eden {{c2::trombositopeni::Laboratuvar Bulgusu}} izlenmektedir.",
+  "spot": "Küçük damarlardaki fibrin ağları eritrositlerin parçalanmasına ve mekanik hemolize neden olur.",
+  "ayirici": [
+   {
+    "terim": "TTP",
+    "aciklama": "ADAMTS13 eksikliği ile karakterize MAHA"
+   },
+   {
+    "terim": "HÜS",
+    "aciklama": "Genellikle çocuklarda böbrek tutulumu ön planda olan MAHA"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-5B8E2A03",
+  "anki_guid": "uQ55=_{N}R",
+  "upstream_nid": 1794002821803,
+  "status": "raw",
+  "text": "Orak hücreli anemide en sık gelişen akut kriz türü {{c1::ağrılı kriz::Klinik Komplikasyon}} iken, ölüme en sık neden olan kriz ise {{c2::akut göğüs sendromu::Klinik Komplikasyon}} olarak bilinmektedir.",
+  "spot": "Vazooklüzyon mikroveyllerde iskemi ve infarktüslere yol açar.",
+  "ayirici": [
+   {
+    "terim": "Hidroksiüre",
+    "aciklama": "HbF düzeyini artırarak krizleri önler"
+   },
+   {
+    "terim": "Dalak enfarktüsü",
+    "aciklama": "Oto-splenektomi ile sonuçlanır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler",
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-5F6F107F",
+  "anki_guid": "bT6-UBn?pD",
+  "upstream_nid": 1794002821807,
+  "status": "raw",
+  "text": "Paroksismal nokturnal hemoglobinüri tablosundan sorumlu olan primer mutasyon {{c1::PIG A gen::Genetik}} mutasyonu olup, klinik olarak intravasküler hemoliz ve pansitopeni ile kendini gösterir.",
+  "spot": "GPI çapa proteinlerinin sentez bozukluğu kompleman regülatör proteinlerin hücre yüzeyinden kaybolmasına yol açar.",
+  "ayirici": [
+   {
+    "terim": "Eculizumab",
+    "aciklama": "C5 inhibitörü monoklonal antikor"
+   },
+   {
+    "terim": "Coombs testi",
+    "aciklama": "PNH vakalarında genellikle negatiftir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler",
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-947C4AAC",
+  "anki_guid": "v_`tXHeeCS",
+  "upstream_nid": 1794002851611,
+  "status": "raw",
+  "text": "Yetmiş beş yaşında splenomegali ve pansitopeni ile başvuran hastanın periferik yaymasında saçaksı uzantılı lenfositlerin görülmesi {{c1::saçıklı hücreli lösemi::Klinik tanı / Belirteç / Tedavi}} tanısını düşündürür ve kemik iliği aspirasyonunda sıklıkla {{c2::dry tap (kuru aspirasyon)::Klinik tanı / Belirteç / Tedavi}} izlenir.",
+  "spot": "Saçıklı hücreli lösemi (HCL) B hücre kökenli nadir bir malignitedir; en sık BRAF mutasyonu görülür ve retikülin lif artışı nedeniyle aspirasyon güçleşir.",
+  "ayirici": [
+   {
+    "terim": "Kronik miyeloid lösemi",
+    "aciklama": "Çok yüksek lökosit sayısı ve bazofili ile seyreder"
+   },
+   {
+    "terim": "Aplastik anemi",
+    "aciklama": "Splenomegali görülmez"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::04_Solunum_Sistemi_ve_Hematopatoloji::02_Lenfoma_Lösemi_Miyelom_ve_Timus_Dalak_Patolojisi",
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C17F6BF8",
+  "anki_guid": "Ic5Q#8cEDp",
+  "upstream_nid": 1794002911661,
+  "status": "raw",
+  "text": "Demir eksikliği anemisinde reaktif olarak trombosit sayısında artış görülmesine {{c1::sekonder trombositoz::Klinik Tablo}} adı verilir.",
+  "spot": "İnflamatuar süreçler, enfeksiyonlar ve demir eksikliği trombositopoezi tetikler.",
+  "ayirici": [
+   {
+    "terim": "Esansiyel trombositoz",
+    "aciklama": "Klonal bir miyeloproliferatif hastalıktır."
+   },
+   {
+    "terim": "Polisitemia vera",
+    "aciklama": "Eritrosit ağırlıklı artıştır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-8AC8F555",
+  "anki_guid": "in=(GHR.bt",
+  "upstream_nid": 1794002941936,
+  "status": "raw",
+  "text": "Megaloblastik anemilerde periferik yaymada karakteristik olarak makrositer eritrositlerin yanı sıra {{c1::hipersegmente nötrofil::Hematolojik Bulgu}} görülmesi tanı için çok değerlidir.",
+  "spot": "B12 vitamini veya folat eksikliği DNA sentezini bozarak tüm hızla bölünen hücrelerde nükleer sitoplazmik olgunlaşma disfonksiyonuna yol açar.",
+  "ayirici": [
+   {
+    "terim": "Hipersegmente Nötrofil",
+    "aciklama": "5'ten fazla loblu çekirdek"
+   },
+   {
+    "terim": "Hiposegmente Nötrofil",
+    "aciklama": "Pelger Huet anomalisi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::06_Kan_ve_İmmün_Sistem_Fizyolojisi::01_Eritropoez_Lökositler_ve_Kan_Grupları",
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-D7D280C3",
+  "anki_guid": "vpDlH1Nd2{",
+  "upstream_nid": 1794003001808,
+  "status": "raw",
+  "text": "Aktivasyonu sonrasında aPTT uzaması saptanan ancak protrombin zamanı normal olan bir hastada, ilk olarak {{c1::Faktör VIII, IX, XI veya XII::Klinik tanı / Belirteç / Tedavi}} eksikliği ya da {{c2::faktör inhibitörü varlığı::Klinik tanı / Belirteç / Tedavi}} akla getirilmelidir.",
+  "spot": "İntrinsik yolağı oluşturan faktörlerin eksikliği veya bu faktörlere karşı gelişen otoantikorlar sadece aPTT süresini uzatırken ekstrinsik ve ortak yolağı etkilemez.",
+  "ayirici": [
+   {
+    "terim": "Faktör VII eksikliği",
+    "aciklama": "Sadece ekstrinsik yolağı etkilediği için protrombin zamanını (PT) uzatır, aPTT normal kalır."
+   },
+   {
+    "terim": "Ortak yol faktör eksiklikleri",
+    "aciklama": "Hem PT hem de aPTT değerlerinin birlikte uzamasına neden olur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-48727B3F",
+  "anki_guid": "xY?6MLZV$P",
+  "upstream_nid": 1794003031631,
+  "status": "raw",
+  "text": "Evans sendromu, otoimmün trombositopeni ile birlikte {{c1::otoimmün hemolitik aneminin::Eşlik Eden Tablo}} birlikteliğidir ve bu tabloda {{c2::nörolojik bulgu::Beklenmeyen Bulgular}} ile şistositler beklenmez.",
+  "spot": "Evans sendromu iki farklı hematolojik hücre soyuna karşı immün yıkım ile karakterizedir.",
+  "ayirici": [
+   {
+    "terim": "TTP",
+    "aciklama": "Nörolojik bulgu ve şistositler tipiktir."
+   },
+   {
+    "terim": "ITP",
+    "aciklama": "Sadece izole trombositopeni görülür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C76B1945",
+  "anki_guid": "tn0MGT[SF:",
+  "upstream_nid": 1794003091625,
+  "status": "raw",
+  "text": "Bernard Soulier sendromunda trombositlerdeki {{c1::Gp 1b-9::Klinik tanı / Belirteç / Tedavi}} eksikliğine bağlı olarak adezyon kusuru görülürken, Glanzmann trombastenisinde ise {{c2::Gp 2b-3a::Klinik tanı / Belirteç / Tedavi}} eksikliği nedeniyle agrigasyon kusuru oluşur.",
+  "spot": "Her iki hastalık da otosomal resesif geçişli kalıtsal primer hemostaz bozuklukları olup kanama zamanı uzamıştır.",
+  "ayirici": [
+   {
+    "terim": "von Willebrand faktör",
+    "aciklama": "Gp 1b reseptörüne bağlanarak adezyonu sağlar."
+   },
+   {
+    "terim": "Fibrinojen",
+    "aciklama": "Gp 2b-3a üzerinden trombositleri birbirine bağlar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-63495086",
+  "anki_guid": "Ii%@nK2><|",
+  "upstream_nid": 1794003121803,
+  "status": "raw",
+  "text": "Akut hemolitik transfüzyon reaksiyonları genellikle {{c1::A-B-O::Kan Grubu}} uyumsuzluğuna bağlı olarak gelişirken, gecikmiş formlar sıklıkla {{c2::Rh::Kan Grubu}} sistemine karşı oluşur.",
+  "spot": "İmmünolojik yıkım intravasküler veya ekstravasküler hemoliz ile sonuçlanır.",
+  "ayirici": [
+   {
+    "terim": "Anafilaksi",
+    "aciklama": "IgA eksikliğinde görülür."
+   },
+   {
+    "terim": "TRALI",
+    "aciklama": "Antikor aracılıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-380E0D69",
+  "anki_guid": "ko|9{%-,<",
+  "upstream_nid": 1794003151636,
+  "status": "raw",
+  "text": "Germ hücreli testis tümörlerinin en sık görülen tipik kromozomal anomalisi kısa kolu ilgilendiren {{c1::i(12p)::Kromozomal Anomali}} izokromozomudur.",
+  "spot": "12. kromozomun kısa kolunun duplikasyonu ve gain mutasyonu germ hücreli neoplazilerin karakteristik bulgusudur.",
+  "ayirici": [
+   {
+    "terim": "t(8;14)",
+    "aciklama": "Burkitt lenfoma karakteristiğidir."
+   },
+   {
+    "terim": "t(11;22)",
+    "aciklama": "Ewing sarkom translokasyonudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-CB1C62FD",
+  "anki_guid": "B==bn!?T%.",
+  "upstream_nid": 1794003190247,
+  "status": "raw",
+  "text": "Alkitleyici ajanlar grubunda yer alan ve kemik iliği nakli öncesi hazırlık rejiminde sıklıkla tercih edilen bifunksiyonel alkitleyici ilaç {{c1::Busulfan::Klinik tanı / Belirteç / Tedavi}} olarak bilinir.",
+  "spot": "Busulfan güçlü miyelosupresif etkisi nedeniyle kondisyon rejimi olarak hematopoietik kök hücre nakillerinde kullanılır.",
+  "ayirici": [
+   {
+    "terim": "Bendamustin",
+    "aciklama": "Alkitleyici gruptadır"
+   },
+   {
+    "terim": "İfosfamid",
+    "aciklama": "Alkitleyici ajanlar arasındadır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-21434797",
+  "anki_guid": "qKhTGCZuj/",
+  "upstream_nid": 1794003511602,
+  "status": "raw",
+  "text": "Kronik hemodiyaliz hastalarında anemi ayırıcı tanısında {{c1::C-reaktif protein::Laboratuvar}} düzeyi inflamasyonu, {{c2::ferritin::Laboratuvar}} düzeyi ise demir depolarını değerlendirmek için kullanılır.",
+  "spot": "KBH anemisinde en sık neden EPO eksikliğidir, ancak inflamasyon hepsidin artışı ile demir kullanımını bozar.",
+  "ayirici": [
+   {
+    "terim": "B12 vitamini",
+    "aciklama": "Anemi ayırıcı tanısında bakılır."
+   },
+   {
+    "terim": "Eritropoetin düzeyi",
+    "aciklama": "KBH anemisinde rutin bakılması önerilmez."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::06_Kan_ve_İmmün_Sistem_Fizyolojisi::01_Eritropoez_Lökositler_ve_Kan_Grupları",
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-4658AB00",
+  "anki_guid": "c#Joa&vLr6",
+  "upstream_nid": 1794003511607,
+  "status": "raw",
+  "text": "Kronik böbrek hastalığında eritropoetin tedavisine direncin en sık nedeni {{c1::demir eksikliği::Anemi Nedeni}} ve {{c2::enfeksiyon/inflamasyon::Anemi Nedeni}} durumudur.",
+  "spot": "Fonksiyonel demir eksikliği (hepsidin yüksekliği) EPO'nun kemik iliğindeki etkisini kısıtlar.",
+  "ayirici": [
+   {
+    "terim": "Alüminyum toksisitesi",
+    "aciklama": "EPO direncine neden olur."
+   },
+   {
+    "terim": "Hiperparatiroidizm",
+    "aciklama": "Kemik iliği fibrozisi ile anemiye yol açar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-DDFCCE28",
+  "anki_guid": "B$/lFQX%<1",
+  "upstream_nid": 1794003751631,
+  "status": "raw",
+  "text": "{{c1::Hiperdinamik::Klinik tanı / Belirteç / Tedavi}} durumlar (hipertiroidi, anemi) ve {{c2::kısa PR::Klinik tanı / Belirteç / Tedavi}} aralığı, S1 sesinin şiddetini artıran faktörlerdir.",
+  "spot": "Kapakların kapanma hızı ve basınç farkı arttıkça S1 sesinin şiddeti belirginleşir.",
+  "ayirici": [
+   {
+    "terim": "Mitral Darlık",
+    "aciklama": "Kapak sertleştiği için S1 sesi şiddetli ve tokmak gibi duyulur."
+   },
+   {
+    "terim": "Mitral Yetmezlik",
+    "aciklama": "Kapak tam kapanamadığı için S1 sesi genellikle zayıflar."
+   }
+  ],
+  "kodlama": "Kısa PR = Kapak kapanmadan ventrikül kasılması, şiddetli S1.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-46762F45",
+  "anki_guid": "CsHa9v}Y+M",
+  "upstream_nid": 1794003901803,
+  "status": "raw",
+  "text": "Kalp yetmezliği tanısında kullanılan en spesifik semptom {{c1::Paroksismal nokturnal dispne::Klinik Bulgular}} olarak kabul edilir.",
+  "spot": "Gece yatar pozisyonda gelişen dispne, pulmoner ödemin en tipik göstergesidir.",
+  "ayirici": [
+   {
+    "terim": "Ortopne",
+    "aciklama": "Yatar pozisyonda nefes darlığı, daha az spesifik."
+   },
+   {
+    "terim": "Efor Dispnesi",
+    "aciklama": "Kalp yetmezliğinde erken dönem belirtisi."
+   }
+  ],
+  "kodlama": "PND = Kalp yetmezliği için en spesifik semptom.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C709AC8E",
+  "anki_guid": "M7Zh%3qry/",
+  "upstream_nid": 1794004951626,
+  "status": "raw",
+  "text": "Orak hücreli anemi hastalarında pnömokok pnömonisi riskinin artmasının temel nedeni, gelişen {{c1::fonksiyonel aspleni::Klinik tanı / Belirteç / Tedavi}} durumudur.",
+  "spot": "Dalağın kapsüllü bakterilere karşı immünolojik temizleme fonksiyonunun kaybı.",
+  "ayirici": [
+   {
+    "terim": "S. pneumoniae",
+    "aciklama": "Kapsüllü bakteri"
+   },
+   {
+    "terim": "Orak hücreli anemi",
+    "aciklama": "Fonksiyonel aspleni yapar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::02_Gram_Pozitif_Bakteriler::01_Staphylococcus_ve_Streptococcus_Türleri",
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-9D826201",
+  "anki_guid": "B^0yqWc.+7",
+  "upstream_nid": 1794005641828,
+  "status": "raw",
+  "text": "{{c1::Eritrosit sedimentasyon hızı::Laboratuvar}}, {{c2::polimiyalji romatika::Klinik tanı / Belirteç / Tedavi}} ve dev hücreli arterit gibi inflamatuar durumlarda belirgin şekilde yükselir.",
+  "spot": "Ancak orak hücreli anemi ve polisitemi vera gibi durumlarda yalancı düşük sonuçlar verebilir.",
+  "ayirici": [
+   {
+    "terim": "Multipl miyelom",
+    "aciklama": "ESR çok yüksek"
+   },
+   {
+    "terim": "Siroz",
+    "aciklama": "ESR düşük"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-4253DD14",
+  "anki_guid": "w^xd3:mKTk",
+  "upstream_nid": 1794005671612,
+  "status": "raw",
+  "text": "{{c1::Sistemik lupus eritematozus::Otoimmün hastalık}}, {{c2::Coombs pozitif hemolitik anemi::Laboratuvar}} ve trombositopeni ile prezente olabilen sistemik bir tablodur.",
+  "spot": "İmmünolojik bozukluklar sonucu gelişen, çoklu organ tutulumu ve otoantikor üretimi ile seyreden kronik hastalık.",
+  "ayirici": [
+   {
+    "terim": "Kelebek tarzı döküntü",
+    "aciklama": "SLE tipik cilt bulgusu"
+   },
+   {
+    "terim": "Renal tutulum",
+    "aciklama": "Hastaların %30-50'sinde görülür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-6EE89568",
+  "anki_guid": "yf`>&7O:i;",
+  "upstream_nid": 1794005761813,
+  "status": "raw",
+  "text": "Romatoid artrit seyrinde gelişen en sık hematolojik tutulum {{c1::kronik hastalık anemisi::Hematolojik bulgu}} iken, en sık nörolojik tutulum {{c2::karpal tünel sendromu::Nörolojik bulgu}}dur.",
+  "spot": "Kronik inflamasyon, hepcidin artışı üzerinden demir metabolizmasını bozarak anemiye yol açar; sinovyal proliferasyon ise sinir basısına neden olur.",
+  "ayirici": [
+   {
+    "terim": "Kronik hastalık anemisi",
+    "aciklama": "RA'da en sık"
+   },
+   {
+    "terim": "Karpal tünel",
+    "aciklama": "RA'da en sık nörolojik"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-928FFCA3",
+  "anki_guid": "ecs$=WOyVX",
+  "upstream_nid": 1794005903144,
+  "status": "raw",
+  "text": "Deri prik testinde yalancı negatif sonuçları önlemek için hastanın {{c1::H1 reseptör blokeri::İlaç Grubu}} kullanmaması gerekir.",
+  "spot": "Antihistaminikler, mast hücrelerinden salınan histaminin etkisini bloke ederek deri testindeki wheal-flare reaksiyonunu baskılar.",
+  "ayirici": [
+   {
+    "terim": "Glukokortikoid",
+    "aciklama": "Testi etkileyebilir"
+   },
+   {
+    "terim": "Mast hücresi stabilizatörü",
+    "aciklama": "Testi etkileyebilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-684BD9DE",
+  "anki_guid": "tsI15Fhl$f",
+  "upstream_nid": 1794006061817,
+  "status": "raw",
+  "text": "Gebeliğin intrahepatik kolestazında {{c1::vitamin K::Replasman}} eksikliği, steatore ve PTZ uzaması durumunda replase edilmelidir.",
+  "spot": "Safra tuzlarının bağırsak lümenine ulaşamaması yağda eriyen vitaminlerin emilimini bozar.",
+  "ayirici": [
+   {
+    "terim": "Ursodeoksikolik asit",
+    "aciklama": "Kaşıntı tedavisinde kullanılır"
+   },
+   {
+    "terim": "Kolestiramin",
+    "aciklama": "Kaşıntı için alternatif tedavi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-BDAA875E",
+  "anki_guid": "EZidXBOe*=",
+  "upstream_nid": 1794006121791,
+  "status": "raw",
+  "text": "Tip A kronik gastrit {{c1::korpus::Klinik tanı / Belirteç / Tedavi}} ağırlıklı tutulum gösterirken, Tip B kronik gastrit {{c2::antrum::Klinik tanı / Belirteç / Tedavi}} ağırlıklı tutulum gösterir.",
+  "spot": "Tip A otoimmün kökenli olup parietal hücre yıkımı ve hipergastrinemi ile seyreder.",
+  "ayirici": [
+   {
+    "terim": "Tip A",
+    "aciklama": "Pernisiyöz anemi riski."
+   },
+   {
+    "terim": "Tip B",
+    "aciklama": "H. pylori ilişkili."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-6B1FC55F",
+  "anki_guid": "KqaZ&.rJ{o",
+  "upstream_nid": 1794006241767,
+  "status": "raw",
+  "text": "Çölyak hastalığında malabsorbsiyon tablosu gelişmeden önce klinik olarak en erken saptanan eksiklik {{c1::demir::Vitamin/Mineral}} eksikliğidir.",
+  "spot": "Proksimal ince bağırsak epitelindeki harabiyet, demir ve folik asit emilimini diğer besinlerden daha erken bozar.",
+  "ayirici": [
+   {
+    "terim": "B12 vitamini",
+    "aciklama": "Distal ileum tutulumunda etkilenir."
+   },
+   {
+    "terim": "Albümin",
+    "aciklama": "İleri evre malabsorbsiyonda düşer."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi",
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-9B6B4ED7",
+  "anki_guid": "sB5AB^A5uX",
+  "upstream_nid": 1794006331604,
+  "status": "raw",
+  "text": "Sol taraf kolon kanserlerinde {{c1::hematokezya::Klinik Bulgular}} ve bağırsak alışkanlıklarında değişiklik ön plandayken, sağ kolon tümörlerinde {{c2::demir eksikliği anemisi::Laboratuvar Bulgusu}} daha sıktır.",
+  "spot": "Lümen çapı ve dışkı kıvamı farkı klinik semptomların farklılaşmasına neden olur.",
+  "ayirici": [
+   {
+    "terim": "Melena",
+    "aciklama": "Genellikle üst GİS kanaması göstergesidir."
+   },
+   {
+    "terim": "Kolik tarzda ağrı",
+    "aciklama": "Obstrüksiyonun erken belirtisi olabilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-41CED0F2",
+  "anki_guid": "AWu3Ond,WR",
+  "upstream_nid": 1794006691597,
+  "status": "raw",
+  "text": "Erizipel tablosunda etken genellikle {{c1::A grubu beta hemolitik streptokoklar::Klinik tanı / Belirteç / Tedavi}} olup, lezyonlar {{c2::keskin sınırlı ve yüzeysel::Klinik Bulgular}} karakterdedir.",
+  "spot": "Erizipel, dermis ve üst subkutan dokuyu tutan, lenfatik yayılımın eşlik edebildiği akut bir enfeksiyondur.",
+  "ayirici": [
+   {
+    "terim": "Sellülit",
+    "aciklama": "Sınırları belirsizdir ve daha derin dokuları tutar."
+   },
+   {
+    "terim": "Erizipeloid",
+    "aciklama": "Erysipelothrix rhusiopathiae etkenidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-D3C93C97",
+  "anki_guid": "H#pCV2V-vn",
+  "upstream_nid": 1794007681794,
+  "status": "raw",
+  "text": "Pernisiyöz anemide, {{c1::parietal hücrelere::Pediatrik sendrom / Bulgular}} karşı gelişen antikorlar sonucunda {{c2::intrinsik faktör::Protein}} salınımı bozularak megaloblastik anemi gelişir.",
+  "spot": "İntrinsik faktör eksikliği, B12 vitamininin terminal ileumdan emilimini engelleyerek kobalamin eksikliğine ve buna bağlı hematolojik bozukluklara yol açar.",
+  "ayirici": [
+   {
+    "terim": "Schilling Testi",
+    "aciklama": "Etiyolojik ayrıcı tanı için kullanılır"
+   },
+   {
+    "terim": "Gastrin Düzeyi",
+    "aciklama": "Pariertal hücre harabiyetinde artış gösterir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::09_Gastrointestinal_Sistem_Fizyolojisi::02_Tükrük_Mide_Pankreas_Safra_Salgıları_ve_Emilim",
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-323569AF",
+  "anki_guid": "C#CjrH/5th",
+  "upstream_nid": 1794007891619,
+  "status": "raw",
+  "text": "Çocukluk çağında tekrarlayan karın ağrısı sebepleri arasında {{c1::Orak hücreli anemi::Klinik tablo / Hastalık}}, {{c2::Kurşun zehirlenmesi::Pediatrik sendrom / Bulgular}}, pankreatit ve volvulus yer alırken demir eksikliği anemisi ağrı yapmaz.",
+  "spot": "Demir eksikliği anemisi direkt olarak akut veya tekrarlayan karın ağrısına sebep olan patolojiler arasında yer almaz.",
+  "ayirici": [
+   {
+    "terim": "Orak Hücreli Anemi",
+    "aciklama": "Karın ağrısı yapabilir"
+   },
+   {
+    "terim": "Demir Eksikliği Anemisi",
+    "aciklama": "Karın ağrısı nedeni değildir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-0D57B86B",
+  "anki_guid": "ghs^^Ss5DM",
+  "upstream_nid": 1794008131616,
+  "status": "raw",
+  "text": "Wilson hastalığı kliniğinde görülen {{c1::hemolitik anemi::Hematolojik bulgu}}, genellikle {{c2::Coombs negatif::Test sonucu}} karakterindedir.",
+  "spot": "Bakırın eritrosit membranına toksik etkisi sonucu Coombs negatif hemolitik anemi gelişir.",
+  "ayirici": [
+   {
+    "terim": "Wilson",
+    "aciklama": "Coombs negatif anemi."
+   },
+   {
+    "terim": "Otoimmün hemolitik anemi",
+    "aciklama": "Coombs pozitif."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-2285188E",
+  "anki_guid": "z~+#]{?s,N",
+  "upstream_nid": 1794010441818,
+  "status": "raw",
+  "text": "Mikrositik anemi ayırıcı tanısında {{c1::transkobalamin II::Eksiklik}} eksikliği değil, {{c2::demir eksikliği::Pediatrik sendrom / Bulgular}} anemisi en sık nedendir.",
+  "spot": "Transkobalamin II eksikliği B12 vitamininin dokulara taşınmasını bozar ve makrositik anemiye yol açar.",
+  "ayirici": [
+   {
+    "terim": "Mikrositik nedenler",
+    "aciklama": "Talasemi, sideroblastik anemi, kurşun zehirlenmesi"
+   },
+   {
+    "terim": "Makrositik nedenler",
+    "aciklama": "B12 eksikliği, folik asit eksikliği"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-7DD2CB36",
+  "anki_guid": "F&_T!h_1I>",
+  "upstream_nid": 1794010471637,
+  "status": "raw",
+  "text": "B12 eksikliğinde görülen {{c1::hipersegmentasyon::Nötrofil}} ve megaloblastik anemi, {{c2::metiyonin sentetaz::Enzim}} aktivitesinin azalması sonucu gelişir.",
+  "spot": "Metiyonin sentetaz aktivitesi azaldığında DNA sentezi durur ve kemik iliğinde megaloblastik değişiklikler ile nötrofil hipersegmentasyonu gelişir.",
+  "ayirici": [
+   {
+    "terim": "Folat Eksikliği",
+    "aciklama": "DNA sentezini bozar ancak nörolojik bulgu yapmaz."
+   },
+   {
+    "terim": "Orotik Asidüri",
+    "aciklama": "B12/Folat tedavisine yanıt vermeyen megaloblastik anemi yapar."
+   }
+  ],
+  "kodlama": "Hipersegmentasyon = B12 veya folat eksikliğinin erken bulgusu.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::01_Aminoasitlerin_Yapısı_Özellikleri_ve_Sınıflandırılması",
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-0F3D750A",
+  "anki_guid": "AoR>U},%)`",
+  "upstream_nid": 1794010501860,
+  "status": "raw",
+  "text": "Demir eksikliği anemisinde laboratuvar bulgusu olarak {{c1::serum ferritin::Parametre}} düşerken, {{c2::demir bağlama kapasitesi::Parametre}} artar.",
+  "spot": "Demir depoları boşaldığında vücut demiri bağlamak için transferrin sentezini artırır.",
+  "ayirici": [
+   {
+    "terim": "Serum demiri",
+    "aciklama": "Demir eksikliğinde düşer."
+   },
+   {
+    "terim": "RDW",
+    "aciklama": "Demir eksikliğinde artar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-27369BB7",
+  "anki_guid": "H-q_N,Xx@^",
+  "upstream_nid": 1794010531606,
+  "status": "raw",
+  "text": "Demir eksikliği anemisinde {{c1::serum ferritin::Pediatrik sendrom / Bulgular}} düzeyi azalırken, {{c2::serum transferrin reseptör (sTfR)::Pediatrik sendrom / Bulgular}} düzeyi artar.",
+  "spot": "Ferritin depoların boşaldığını gösterir, sTfR ise eritroid prekürsörlerin demir açlığını yansıtan en erken parametrelerden biridir.",
+  "ayirici": [
+   {
+    "terim": "Ferritin",
+    "aciklama": "Akut faz reaktanı"
+   },
+   {
+    "terim": "sTfR",
+    "aciklama": "Demir eksikliğinde artan reseptör"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::02_Protein_Yapısı_Katlanması_ve_Plazma_Proteinleri",
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-6301399E",
+  "anki_guid": "v]P@L:e.Q2",
+  "upstream_nid": 1794010531615,
+  "status": "raw",
+  "text": "Pulmoner hemosiderozis, akciğerlerde {{c1::hemosiderin::Pediatrik sendrom / Bulgular}} birikimi ile karakterize olup, {{c2::demir eksikliği anemisi::Pediatrik sendrom / Bulgular}} tablosuna yol açabilir.",
+  "spot": "Akciğer içi kanama sonrası alveoler makrofajlar eritrositleri fagosite eder ve hemoglobin hemosiderine dönüşür.",
+  "ayirici": [
+   {
+    "terim": "Hemoptizi",
+    "aciklama": "Sık görülen semptom"
+   },
+   {
+    "terim": "Bronkoalveoler lavaj",
+    "aciklama": "Tanı yöntemi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::01_Hücre_Hasarı_İnflamasyon_Onarım_ve_Hemodinamik_Bozukluklar::01_Hücresel_Adaptasyonlar_Hücre_Hasarı_Nekroz_Apoptoz_ve_Birikimler",
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-BFE4F9F3",
+  "anki_guid": "IB#H|-tj+,",
+  "upstream_nid": 1794010531625,
+  "status": "raw",
+  "text": "Demir eksikliği anemisi tedavisinde en erken yanıt {{c1::retikülosit::Pediatrik sendrom / Bulgular}} sayısında artış ile görülürken, {{c2::hemoglobin::Pediatrik sendrom / Bulgular}} düzeyindeki yükselme daha geç dönemde izlenir.",
+  "spot": "Demir tedavisi kemik iliğinde eritropoezi hızlandırır ve retikülositler birkaç gün içinde periferik kana dökülür.",
+  "ayirici": [
+   {
+    "terim": "B12 Tedavisi",
+    "aciklama": "Retikülosit yanıtı 3-5 günde başlar, nörolojik düzelme çok daha geçtir."
+   },
+   {
+    "terim": "Eritropoetin Tedavisi",
+    "aciklama": "Retikülosit yanıtı hızlıdır ancak demir desteği şarttır."
+   }
+  ],
+  "kodlama": "Retikülosit = Tedaviye verilen en hızlı yanıt.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::06_Kan_ve_İmmün_Sistem_Fizyolojisi::01_Eritropoez_Lökositler_ve_Kan_Grupları",
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-80CB5B20",
+  "anki_guid": "t:&`SzMLOE",
+  "upstream_nid": 1794010531643,
+  "status": "raw",
+  "text": "Folat eksikliği {{c1::megaloblastik anemi::Pediatrik sendrom / Bulgular}} tablosuna yol açarken, {{c2::demir eksikliği anemisi::Pediatrik sendrom / Bulgular}} mikrositer hipokrom anemiye neden olur.",
+  "spot": "Folat eksikliği DNA sentezini bozarak hücre bölünmesini engeller ve makrositoza neden olur.",
+  "ayirici": [
+   {
+    "terim": "MCV",
+    "aciklama": "Folat eksikliğinde yüksek"
+   },
+   {
+    "terim": "MCV",
+    "aciklama": "Demir eksikliğinde düşük"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-BE6DBE35",
+  "anki_guid": "bWv$a!alO^",
+  "upstream_nid": 1794010561757,
+  "status": "raw",
+  "text": "Demir eksikliği anemisi tedavisinde kullanılan {{c1::ferröz::Pediatrik sendrom / Bulgular}} tuzları, {{c2::ferrik::Pediatrik sendrom / Bulgular}} tuzlarına göre gastrointestinal sistemde daha yüksek oranda absorbe edilmektedir.",
+  "spot": "Ferro (+2) demir, bağırsaklardan emilim için uygun olan formdur; ferrik (+3) demirin emilimi daha düşüktür.",
+  "ayirici": [
+   {
+    "terim": "Ferroz",
+    "aciklama": "+2 değerlikli demir formu"
+   },
+   {
+    "terim": "Ferrik",
+    "aciklama": "+3 değerlikli demir formu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-C2631E76",
+  "anki_guid": "jI:g3isqp1",
+  "upstream_nid": 1794010561816,
+  "status": "raw",
+  "text": "Paroksismal noktürnal hemoglobinüri (PNH), {{c1::eritrosit membran::Hücresel Yapı}} defektine bağlı gelişen, {{c2::intravasküler hemoliz::Patofizyoloji}} ile seyreden bir hastalıktır.",
+  "spot": "PNH'de GPI-çapa proteini eksikliği, kompleman düzenleyici proteinlerin hücre yüzeyinden kaybına ve kompleman aracılı hemolize neden olur.",
+  "ayirici": [
+   {
+    "terim": "Herediter Sferositoz",
+    "aciklama": "Membran protein defekti ile ekstravasküler hemoliz yapar."
+   },
+   {
+    "terim": "G6PD Eksikliği",
+    "aciklama": "Oksidatif stres sonrası epizodik hemoliz yapar."
+   }
+  ],
+  "kodlama": "PNH = Gece idrar koyulaşması, kompleman duyarlılığı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-57A99454",
+  "anki_guid": "DJb^*;@:>H",
+  "upstream_nid": 1794010592031,
+  "status": "raw",
+  "text": "Herediter sferositoz tanısında en spesifik laboratuvar bulgusu {{c1::MCHC::Eritrosit indeksi}} değerinin %35'in üzerinde olması ve {{c2::RDW::Eritrosit indeksi}} yüksekliğinin eşlik etmesidir.",
+  "spot": "Artmış MCHC ve yüksek RDW, eritrositlerin küreleştiğini ve boyutlarının değişken olduğunu gösteren spesifik bulgulardır.",
+  "ayirici": [
+   {
+    "terim": "Demir Eksikliği",
+    "aciklama": "MCHC düşüktür, RDW yüksektir."
+   },
+   {
+    "terim": "Talasemi Taşıyıcılığı",
+    "aciklama": "MCHC normal veya düşük, RDW genellikle normaldir."
+   }
+  ],
+  "kodlama": "MCHC > %35 = Sferositoz için en güçlü ipucu.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-4B555892",
+  "anki_guid": "D=yw0i~nAd",
+  "upstream_nid": 1794010651798,
+  "status": "raw",
+  "text": "{{c1::Otoimmün hemolitik anemi::Klinik tablo / Hastalık}} tanısında {{c2::Coombs testi::Pediatrik sendrom / Bulgular}} pozitifliği, eritrosit yüzeyindeki antikorların varlığını gösterir.",
+  "spot": "Eritrositlerin dalak makrofajları tarafından yabancı olarak algılanıp yıkılması sonucu hemoliz gelişir.",
+  "ayirici": [
+   {
+    "terim": "Sferositoz",
+    "aciklama": "Osmotik frajilite artmıştır."
+   },
+   {
+    "terim": "Talasemi",
+    "aciklama": "Osmotik frajilite azalmıştır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-060619E5",
+  "anki_guid": "HFbL^*O}=k",
+  "upstream_nid": 1794010711630,
+  "status": "raw",
+  "text": "Evans sendromu, {{c1::otoimmün hemolitik anemi::Hematolojik Durum}} ile {{c2::immün trombositopenik purpura::Hematolojik Durum}} birlikteliği olarak tanımlanır.",
+  "spot": "Her iki hücre serisine karşı eş zamanlı otoantikor gelişimi söz konusudur.",
+  "ayirici": [
+   {
+    "terim": "Nötropeni",
+    "aciklama": "Evans sendromunda görülebilir"
+   },
+   {
+    "terim": "Sferositoz",
+    "aciklama": "AIHA bulgusudur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-8F7A6488",
+  "anki_guid": "i.F_hR;-u5",
+  "upstream_nid": 1794011496955,
+  "status": "raw",
+  "text": "Sistemik lupus eritematozus tanısında {{c1::direkt Coombs::Pediatrik sendrom / Bulgular}} pozitifliği, immün hemolitik anemi varlığını gösteren bir laboratuvar kriteridir.",
+  "spot": "Orta çaplı damarların vasküliti sonucu sistemik inflamasyon ve koroner arter hasarı gelişir.",
+  "ayirici": [
+   {
+    "terim": "Kızıl",
+    "aciklama": "Boğaz ağrısı ve çilek dili ile karakterizedir."
+   },
+   {
+    "terim": "Stafilokokal Haşlanmış Deri",
+    "aciklama": "Deskuamasyon daha yaygındır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-23F51142",
+  "anki_guid": "hy7WZmRPy*",
+  "upstream_nid": 1794014161805,
+  "status": "raw",
+  "text": "Atrofik oral mukoza ve üst özofageal web ile seyreden {{c1::Plummer-Vinson sendromu::Klinik tablo / Hastalık}}, en sık {{c2::demir eksikliği anemisi::Hematolojik bulgu}} ile birliktedir.",
+  "spot": "Plummer-Vinson sendromu atrofik oral mukoza, üst özofageal web ve demir eksikliği anemisi ile karakterize premalign bir tablodur.",
+  "ayirici": [
+   {
+    "terim": "",
+    "aciklama": "Demir eksikliği anemisi"
+   },
+   {
+    "terim": "",
+    "aciklama": "Üst özofageal web"
+   },
+   {
+    "terim": "",
+    "aciklama": "Atrofik oral mukoza"
+   },
+   {
+    "terim": "",
+    "aciklama": "Krikofaringeus kası disfaji nedeni"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-335D52E9",
+  "anki_guid": "Ox8iy4Ar<F",
+  "upstream_nid": 1794014651566,
+  "status": "raw",
+  "text": "Gastrektomi sonrasında en sık görülen metabolik ve hematolojik komplikasyon olan {{c1::demir eksikliği anemisi::Komplikasyon}}, emilimin ağırlıklı olarak yapıldığı {{c2::duodenum::Anatomik Bölge}} segmentinin pasaj dışı kalmasından kaynaklanır.",
+  "spot": "Demir emiliminin en yoğun olduğu duodenumun devre dışı kalması kronik anemiye yol açar.",
+  "ayirici": [
+   {
+    "terim": "B12 eksikliği",
+    "aciklama": "İntrinsik faktör kaybı nedeniyle daha geç dönemde gelişir."
+   },
+   {
+    "terim": "Kalsiyum eksikliği",
+    "aciklama": "Duodenum bypass sonrası kemik metabolizmasını etkileyebilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-028B83BE",
+  "anki_guid": "gh<,Xzo:qv",
+  "upstream_nid": 1794014671755,
+  "status": "raw",
+  "text": "Mide karsinoid tiplerinden en sık görüleni olan {{c1::Tip I mide karsinoidi::Cerrahi patoloji / Yaklaşım}}, kronik atrofik gastrit ve {{c2::pernisiyöz anemi::Hematolojik Tablo}} tablosu ile yakın ilişkilidir.",
+  "spot": "Aşırı gastrin salınımı ve enterochromaffin- hücre hiperplazisi zemininde gelişir.",
+  "ayirici": [
+   {
+    "terim": "Tip II Karsinoid",
+    "aciklama": "MEN-1 ve Zollinger-Ellison ile ilişkilidir."
+   },
+   {
+    "terim": "Tip III Karsinoid",
+    "aciklama": "Sporadik ve agresif seyirlidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi",
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-4750534B",
+  "anki_guid": "O:>3*6OhMH",
+  "upstream_nid": 1794015011846,
+  "status": "raw",
+  "text": "Sağ kolon tümörleri sıklıkla kronik kanamaya bağlı {{c1::demir eksikliği anemisi::Klinik Tablo}} ile klinik verirken, sol kolon tümörleri lümen çapının dar olması nedeniyle {{c2::obstrüksiyon::Klinik Tablo}} bulguları ile kendini gösterir.",
+  "spot": "Sağ kolonun çapı geniş ve içeriği sıvı olduğu için tıkanıklık geç ortaya çıkar; sol kolonun çapı dar ve içeriği katıdır.",
+  "ayirici": [
+   {
+    "terim": "Hematokezya",
+    "aciklama": "Sol kolon ve rektum tümörlerinde daha sık görülür"
+   },
+   {
+    "terim": "Tenesmus",
+    "aciklama": "Rektum ve sigmoid yerleşimli lezyonlarda tipiktir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-052A750D",
+  "anki_guid": "IEe`JZqJjI",
+  "upstream_nid": 1794047290706,
+  "status": "raw",
+  "text": "{{c1::Demir eksikliği anemisi::Klinik tablo / Hastalık}} olan hastalarda, kanama miktarını azalttığı için {{c2::depo progesteron asetat::Obstetrik / Jinekolojik spot}} kullanımı tedavi edici bir seçenek olarak tercih edilebilir.",
+  "spot": "Depo progesteron asetat endometriyumu atrofiye uğratarak menstrüel kanama miktarını belirgin şekilde azaltır.",
+  "ayirici": [
+   {
+    "terim": "Meme kanseri",
+    "aciklama": "Kesin kontrendikasyon"
+   },
+   {
+    "terim": "Karaciğer adenomu",
+    "aciklama": "Rölatif kontrendikasyon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::04_Erkek_ve_Kadın_Üreme_Fizyolojisi",
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-BA5CF23A",
+  "anki_guid": "dl!jXNBzn7",
+  "upstream_nid": 1794055011507,
+  "status": "raw",
+  "text": "{{c1::Plummer-Vinson sendromu::Özofagus patolojisi}} demir eksikliği anemisi, {{c2::özofageal web::Patolojik bulgu / Gen / Tümör}} ve yutma güçlüğü triadı ile karakterizedir.",
+  "spot": "Üst özofagus mukozasında atrofi ve web oluşumu ile seyreden, skuamöz hücreli karsinom riskini artıran bir durumdur.",
+  "ayirici": [
+   {
+    "terim": "Demir eksikliği",
+    "aciklama": "Mikrositer anemi yapar."
+   },
+   {
+    "terim": "Magnezyum eksikliği",
+    "aciklama": "Kas krampları ve tremor ile seyreder."
+   }
+  ],
+  "kodlama": "Plummer-Vinson = Demir eksikliği + Web + Disfaji.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-65D268EB",
+  "anki_guid": "kF>?p6.m/l",
+  "upstream_nid": 1794057067203,
+  "status": "raw",
+  "text": "Akut romatizmal ateşte {{c1::Carey-Coombs üfürümü::Oskültasyon}} akut dönemde mitral valvülit ve ödem nedeniyle duyulan {{c2::midiyastolik::Üfürüm tipi}} bir üfürümdür.",
+  "spot": "Bu üfürüm, akut inflamasyonun kapak üzerindeki etkisini ve endokardiyal tutulumu yansıtır.",
+  "ayirici": [
+   {
+    "terim": "Carey-Coombs",
+    "aciklama": "Akut dönem mitral valvülit"
+   },
+   {
+    "terim": "Kronik mitral darlık",
+    "aciklama": "Geç dönem sekeli"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik",
+   "tus_king::08_Pediatri::05_Pediatrik_Kardiyoloji::03_Akut_Romatizmal_Ateş_ARA_Kawasaki_Miyokardit_ve_Pediatrik_Aritmiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-11AB9C99",
+  "anki_guid": "wN(.h0a!ZH",
+  "upstream_nid": 1794057636236,
+  "status": "raw",
+  "text": "Hiper-IgE (Job) sendromunda {{c1::STAT3::Klinik tanı / Belirteç / Tedavi}} mutasyonu sonucu {{c2::kaba aslan yüzü::Klinik tanı / Belirteç / Tedavi}} ve tekrarlayan deri apseleri görülür.",
+  "spot": "STAT3 mutasyonu Th17 hücre farklılaşmasını bozar, bu da mukokutanöz kandidiyazis ve stafilokoksik enfeksiyonlara yatkınlık yaratır.",
+  "ayirici": [
+   {
+    "terim": "Egzama",
+    "aciklama": "Job sendromu triadı"
+   },
+   {
+    "terim": "Skolyoz",
+    "aciklama": "Job sendromu bulgusu"
+   }
+  ],
+  "kodlama": "Triadı (Egzama, tekrarlayan apseler, eozinofili) hatırla.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-9F6219FF",
+  "anki_guid": "hu#a8qsj>e",
+  "upstream_nid": 1794057697950,
+  "status": "raw",
+  "text": "{{c1::11-beta hidroksisteroid dehidrogenaz tip 2::Enzim}} eksikliği veya inhibisyonu durumunda kortizolün {{c2::mineralokortikoid::Klinik tanı / Belirteç / Tedavi}} reseptörlerini aktive etmesi sonucu hipertansiyon gelişir.",
+  "spot": "Normalde bu enzim kortizolü inaktif forma çevirerek mineralokortikoid reseptörlerini korur; eksikliğinde kortizol aşırı mineralokortikoid etki gösterir.",
+  "ayirici": [
+   {
+    "terim": "Ektopik ACTH",
+    "aciklama": "Kortizol artışı ile mineralokortikoid etki"
+   },
+   {
+    "terim": "Primer Hiperaldosteronizm",
+    "aciklama": "Aldosteron artışı ile mineralokortikoid etki"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-F2EF2C08",
+  "anki_guid": "btTd=%.TG0",
+  "upstream_nid": 1794057985730,
+  "status": "raw",
+  "text": "Kronik tip A gastrit korpus ağırlıklı tutulum gösterip {{c1::karsinoid tümör riski::Komplikasyon}} taşırken, tip B gastrit ise antrum ağırlıklı tutulum gösterip {{c2::MALToma riski::Komplikasyon}} ile ilişkilidir.",
+  "spot": "Otoimmün kökenli tip A gastrit korpus atrofisi yaparken, H. pylori kökenli tip B gastrit antrumda yoğunlaşır.",
+  "ayirici": [
+   {
+    "terim": "Pernisiyöz anemi",
+    "aciklama": "Tip A gastritte pariyetal hücre harabiyetine bağlı görülür."
+   },
+   {
+    "terim": "Hipergastrinemi",
+    "aciklama": "Tip A gastritte asit azlığına sekonder gelişir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-DC6D34F2",
+  "anki_guid": "hh({^fq0*:",
+  "upstream_nid": 1794058025703,
+  "status": "raw",
+  "text": "Toplam gastrektomi sonrasındaki ilk dönemde gelişen megaloblastik aneminin nedeni {{c1::B12 vitamini eksikliği::Klinik tanı / Belirteç / Tedavi}} iken, uzun vadede ortaya çıkmasının sebebi {{c2::karaciğer depolarının tükenmesi::Patofizyoloji}} sürecidir.",
+  "spot": "Mide rezeksiyonu sonrası intrinsik faktör kaybı ve depo tükenme süreleri tablonun zamanlamasını belirler.",
+  "ayirici": [
+   {
+    "terim": "Karaciğer depoları",
+    "aciklama": "Genellikle 3-4 yıl boyunca idare edebilir."
+   },
+   {
+    "terim": "İlk düzelen bulgu",
+    "aciklama": "Kemik iliğindeki megaloblastik değişikliklerdir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::01_Suda_ve_Yağda_Çözünen_Vitaminler_ile_Mineraller",
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-BDACEB61",
+  "anki_guid": "FsvB`~?PI?",
+  "upstream_nid": 1794058025718,
+  "status": "raw",
+  "text": "Akut megaloblastik anemi tablosuna yol açabilen ve B12 vitaminini oksitleyerek inaktif hale getiren ajan {{c1::nitroz oksit::İlaç/Gaz}} olarak bilinir ve {{c2::metiyonin sentaz::Enzim}} inhibisyonu ile etki gösterir.",
+  "spot": "Anestezi gazı veya çevresel maruziyetler koenzim formlarını bozarak hızla hematolojik tablo yaratabilir.",
+  "ayirici": [
+   {
+    "terim": "Pemetreksat",
+    "aciklama": "Vit B12 ve folatı birlikte azaltan antineoplastik ajandır."
+   },
+   {
+    "terim": "Tropikal sprue",
+    "aciklama": "Malabsorbsiyon tablosu yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::01_Aminoasitlerin_Yapısı_Özellikleri_ve_Sınıflandırılması",
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A3A303CD",
+  "anki_guid": "e|6+OR&<hz",
+  "upstream_nid": 1794058025723,
+  "status": "raw",
+  "text": "Herediter sferositoz patogenezinde en sık görülen membran iskelet protein eksikliği {{c1::ankrin::Protein}} iken, bunu sıklıkla {{c2::spektrin::Protein}} eksikliği takip eder.",
+  "spot": "Membran elastikiyetinin kaybolması sferositlerin dalak sinüsoitlerinde hapsolup yıkılmasına neden olur.",
+  "ayirici": [
+   {
+    "terim": "Band 3 ve Band 4.2",
+    "aciklama": "Daha nadir görülen protein eksiklikleridir."
+   },
+   {
+    "terim": "Osmotik frajilite",
+    "aciklama": "Tanı testleri arasında ilk sıralarda yer alır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-776B2D73",
+  "anki_guid": "oN>xD6Fz&X",
+  "upstream_nid": 1794058025728,
+  "status": "raw",
+  "text": "Herediter sferositoz tanısında kullanılan ve iskelet proteinlerine bağlanarak azlığı saptayan akış sitometri testi {{c1::Eozin-5-maleimide (EMA) testi::Klinik tanı / Belirteç / Tedavi}}, kesin tanı yöntemi ise {{c2::genetik mutasyon analizi::Tanı Testi}} olarak uygulanır.",
+  "spot": "Eritrosit membran proteinlerindeki yapısal kusurlar floresan boyaların bağlanma kapasitesini doğrudan etkiler.",
+  "ayirici": [
+   {
+    "terim": "Osmotik frajilite testi",
+    "aciklama": "Klasik tarama testidir."
+   },
+   {
+    "terim": "Asit gliserol lizis testi",
+    "aciklama": "Alternatif duyarlı yöntemlerdendir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-F3393713",
+  "anki_guid": "Fdxr6kByFz",
+  "upstream_nid": 1794058025738,
+  "status": "raw",
+  "text": "Paroksismal nokturnal hemoglobinüri (PNH) patogenezinde eritrosit membranını komplemandan koruyan {{c1::CD59 (MIRL)::Proteini}} ve {{c2::CD58/CD55 (DAF)::Protein}} proteinlerinin eksikliği rol oynar.",
+  "spot": "PIGA gen mutasyonu sonucu glikozil fosfatidil inositol (GPI) kanca sentezlenemez ve bu koruyucu proteinler membrana tutunamaz.",
+  "ayirici": [
+   {
+    "terim": "CD55 ve CD59",
+    "aciklama": "GPI kancası ile membrana bağlanır."
+   },
+   {
+    "terim": "İntravasküler hemoliz",
+    "aciklama": "Kompleman atak kompleksi ile tetiklenir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler",
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-D736A93B",
+  "anki_guid": "u><.U[MGm[",
+  "upstream_nid": 1794058331850,
+  "status": "raw",
+  "text": "{{c1::Fankoni aplastik anemisi::Klinik tablo / Hastalık}}, multipl konjenital anomalilerle birlikte görülen, genellikle dört ila on iki yaşlarında ortaya çıkan {{c2::pansitopeni::Hematolojik tablo}} ile karakterizedir.",
+  "spot": "DNA onarım mekanizmalarındaki bozukluklar sonucunda ilerleyici kemik iliği yetmezliği gelişir.",
+  "ayirici": [
+   {
+    "terim": "Fankoni anemisi",
+    "aciklama": "Pansitopeni ve konjenital anomaliler"
+   },
+   {
+    "terim": "Glukoz-6-fosfat dehidrogenaz eksikliği",
+    "aciklama": "İntravasküler hemoliz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-6CD14CB9",
+  "anki_guid": "k7>{4Xc![.",
+  "upstream_nid": 1794059524977,
+  "status": "raw",
+  "text": "{{c1::İnvaziv pnömokok enfeksiyonu::Risk Grubu}} için {{c2::demir eksikliği anemisi::Risk Dışı Durum}} bir endikasyon oluşturmaz.",
+  "spot": "Pnömokok aşıları immün yetmezlik, anatomik/fonksiyonel aspleni, BOS kaçağı ve kronik organ yetmezliklerinde endikedir ancak anemi tek başına risk faktörü değildir.",
+  "ayirici": [
+   {
+    "terim": "Aspleni",
+    "aciklama": "Yüksek risk"
+   },
+   {
+    "terim": "Nefrotik sendrom",
+    "aciklama": "Yüksek risk"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::02_Gram_Pozitif_Bakteriler::01_Staphylococcus_ve_Streptococcus_Türleri",
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-00923D85",
+  "anki_guid": "b]}mqB^7>L",
+  "upstream_nid": 1794059791620,
+  "status": "raw",
+  "text": "Demir eksikliği anemisi ve talasemiler {{c1::mikrositik::Morfoloji}} anemi grubunda yer alırken, {{c2::B12 vitamini eksikliği::Etiyoloji}} makrositik anemiye neden olur.",
+  "spot": "MCV değerinin 80 fl altında olması mikrositozu, 100 fl üzerinde olması makrositozu tanımlar.",
+  "ayirici": [
+   {
+    "terim": "Mikrositik",
+    "aciklama": "Demir eksikliği, talasemi, sideroblastik anemi"
+   },
+   {
+    "terim": "Makrositik",
+    "aciklama": "Folik asit eksikliği, B12 eksikliği"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::01_Suda_ve_Yağda_Çözünen_Vitaminler_ile_Mineraller",
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-7F467205",
+  "anki_guid": "K`A04X/#:&",
+  "upstream_nid": 1794059831659,
+  "status": "raw",
+  "text": "{{c1::Transkobalamin II::Protein}} eksikliği, B12 vitamininin hücre içine girişini engellediği için serum B12 düzeyi normal olsa dahi {{c2::megaloblastik anemi::Klinik tablo / Hastalık}} tablosuna yol açar.",
+  "spot": "Transkobalamin I B12'yi kanda taşır ancak hücre içine girişi sağlayan asıl taşıyıcı Transkobalamin II'dir.",
+  "ayirici": [
+   {
+    "terim": "Transkobalamin I",
+    "aciklama": "B12'nin kanda %90'ını taşır"
+   },
+   {
+    "terim": "Transkobalamin II",
+    "aciklama": "B12'nin hücre içine girişini sağlar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-FE6C0776",
+  "anki_guid": "k]}(ON:|n`",
+  "upstream_nid": 1794059831767,
+  "status": "raw",
+  "text": "{{c1::Tiamin cevaplı megaloblastik anemi::Klinik tablo / Hastalık}}, diyabetes mellitus ve optik atrofi ile seyreden, {{c2::tiamin taşıyıcı::Pediatrik sendrom / Bulgular}} genindeki mutasyon sonucu oluşan nadir bir tablodur.",
+  "spot": "Tiamin transportundaki bozukluk hem hematolojik hem de nörolojik/endokrin sistemleri etkiler.",
+  "ayirici": [
+   {
+    "terim": "Semptomlar",
+    "aciklama": "Megaloblastik anemi, nötropeni, trombositopeni"
+   },
+   {
+    "terim": "İlişkili durumlar",
+    "aciklama": "İşitme kaybı ve diyabet"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::01_Suda_ve_Yağda_Çözünen_Vitaminler_ile_Mineraller",
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-A5E659C9",
+  "anki_guid": "J/j[uGpenR",
+  "upstream_nid": 1794060041781,
+  "status": "raw",
+  "text": "Hemolitik üremik sendromda {{c1::Coombs testi::Laboratuvar}} sonucu {{c2::negatif::Pediatrik sendrom / Bulgular}} olarak saptanır, bu durum otoimmün hemolitik anemiden ayırıcı tanıda kritiktir.",
+  "spot": "HÜS'te hemoliz immün aracılı değil, mekanik parçalanma (mikroanjiyopatik) kaynaklıdır.",
+  "ayirici": [
+   {
+    "terim": "PT ve PTT",
+    "aciklama": "HÜS'te genellikle normaldir."
+   },
+   {
+    "terim": "Coombs testi",
+    "aciklama": "Otoimmün anemilerde pozitiftir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik",
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::01_İYE_Vezikoüreteral_Reflü_VUR_Tübülopatiler_ve_Pediatrik_GN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-C79524B1",
+  "anki_guid": "L}kM?cti;d",
+  "upstream_nid": 1794060184970,
+  "status": "raw",
+  "text": "Egzokrin pankreatik yetmezlik ve pansitopeni bulgularıyla başvuran konjenital aplastik anemi tablosu {{c1::Schwachman-Diamond sendromu::İmmün Yetmezlik}} olarak adlandırılırken, {{c2::Job sendromu::İmmün Yetmezlik}} yüksek IgE ve tekrarlayan stafilokok apseleriyle seyreder.",
+  "spot": "Kemik iliği ve ekzokrin bez yetmezlikleri multisistemik tutulum gösteren genetik sendromlardır.",
+  "ayirici": [
+   {
+    "terim": "Schwachman-Diamond",
+    "aciklama": "Pankreas yetmezliği ve pansitopeni"
+   },
+   {
+    "terim": "Job sendromu",
+    "aciklama": "Çok yüksek IgE ve stafilokok apseleri"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-F2D77058",
+  "anki_guid": "wg2h_62>J_",
+  "upstream_nid": 1794658571084,
+  "status": "raw",
+  "text": "Fenitoinin absorbsiyon düzeyinde aynı taşıyıcı için yarışarak folik asit emilimini azaltması {{c1::Farmakokinetik antagonizma::Etkileşim tipi}} örneğidir ve sonucunda {{c2::megaloblastik anemi::Klinik tablo / Hastalık}} gelişebilir.",
+  "spot": "İlacın vücuttaki absorpsiyon, dağılım, metabolizma veya atılım aşamasında birbirini etkilemesidir.",
+  "ayirici": [
+   {
+    "terim": "",
+    "aciklama": "Rifampin mikrozomal enzimleri indükleyerek warfarinin etkisini azaltır (Metabolik farmakokinetik etkileşim)."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları",
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-3E73F607",
+  "anki_guid": "lkNB)1GC-k",
+  "upstream_nid": 1794673427251,
+  "status": "raw",
+  "text": "Splenektomi sonrasında en yüksek klinik düzelmenin ve kalıcı remisyonun görüldüğü hemolitik anemi tipi {{c1::herediter sferositoz::Klinik tanı / Belirteç / Tedavi}} iken, glikoz-6-fosfat dehidrogenaz eksikliğinde splenektomi {{c2::faydasızdır::Tedavi Yaklaşımı}} çünkü hemoliz intravasküler karakterlidir.",
+  "spot": "Sferositlerin dalakta parçalanması engellendiğinde iskelet defektine rağmen hücre ömrü normale yakın uzar.",
+  "ayirici": [
+   {
+    "terim": "PNH",
+    "aciklama": "Kompleman aracılı intravasküler hemolizdir, splenektomi yapılmaz."
+   },
+   {
+    "terim": "Otoimmün hemolitik anemi",
+    "aciklama": "Dalak hemoliz alanıdır ancak yanıt değişebilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-2DC622EF",
+  "anki_guid": "nnB-]?oez/",
+  "upstream_nid": 1794673427383,
+  "status": "raw",
+  "text": "Kronik atrofık gastrit ve mukozal atrofiye yol açarak gastrik adenokarsinom riskini belirgin artıran otoimmün klinik tablo {{c1::Pernisiyöz anemi::Klinik tablo / Hastalık}} olarak tanımlanır.",
+  "spot": "Paryetal hücre ve intrensek faktör antikorları aklorhidriye, hipergastrinemiye ve glandüler atrofiye yol açarak intestinal metaplazi ve displazi zeminini hazırlar.",
+  "ayirici": [
+   {
+    "terim": "Menetrier hastalığı",
+    "aciklama": "Mukozal kıvrımlarda hipertrofi ve protein kaybı ile seyreder, kanser riski taşır"
+   },
+   {
+    "terim": "Pernisiyöz anemi",
+    "aciklama": "Otoimmün gastrit ve B12 eksikliği zemininde mide karsinomu riski taşır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A5B1EE38",
+  "anki_guid": "M>nq55(l({",
+  "upstream_nid": 1794673427882,
+  "status": "raw",
+  "text": "Herediter sferositoz patogenezinde en sık eritrosit membran proteinlerinden {{c1::ankrin::Protein}}, spektrin, band 3 veya band 4 protein eksikliği görülür.",
+  "spot": "Membran iskelet protein eksikliği eritrositlerin esnekliğini kaybetmesine ve sferosit dönüşmesine neden olur.",
+  "ayirici": [
+   {
+    "terim": "Herediter eliptositoz",
+    "aciklama": "Farklı membran iskelet bozuklukları"
+   },
+   {
+    "terim": "G6PD eksikliği",
+    "aciklama": "Enzim defekti"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-279714B0",
+  "anki_guid": "M43nx.9%f(",
+  "upstream_nid": 1794673427886,
+  "status": "raw",
+  "text": "Paroksismal noktürnal hemoglobinüri (PNH) tablosunda eritrosit membranını komplemandan koruyan {{c1::CD55 ve CD59::Membran Proteini}} moleküllerinin eksikliği {{c2::PIGA gen mutasyonu::Genetik Temel}} sonucunda gelişir.",
+  "spot": "GPI kancası sentezlenemediği için koruyucu proteinler hücre yüzeyine tutunamaz.",
+  "ayirici": [
+   {
+    "terim": "ABO uyumsuz nakil",
+    "aciklama": "Akut intravasküler hemoliz nedenidir."
+   },
+   {
+    "terim": "G6PD eksikliği",
+    "aciklama": "Enzim eksikliğine bağlı intravasküler hemolizdir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-93FA2F6C",
+  "anki_guid": "CyN(-fKxA@",
+  "upstream_nid": 1794673427894,
+  "status": "raw",
+  "text": "Pernisiyöz anemide mide mukozasında {{c1::parietal hücrelere::Klinik tanı / Belirteç / Tedavi}} ve {{c2::intrensek faktöre::Klinik tanı / Belirteç / Tedavi}} karşı gelişen otoantikorlar sorumlu tutulmaktadır.",
+  "spot": "Otoimmün süreç sonucu oluşan atrofik gastrit, intrensek faktör eksikliğine ve buna bağlı B12 malabsorpsiyonuna neden olur.",
+  "ayirici": [
+   {
+    "terim": "Parietal Hücre Antikoru",
+    "aciklama": "Gastrik mukoza atrofisi"
+   },
+   {
+    "terim": "İntrensek Faktör Antikoru",
+    "aciklama": "B12 emilim kusuru"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-2056F7FB",
+  "anki_guid": "q!E!!RPlZ7",
+  "upstream_nid": 1794673427915,
+  "status": "raw",
+  "text": "Kolon karsinomlarında sağ kolon yerleşimli tümörler genellikle {{c1::demir eksikliği anemisi::Klinik Bulgular}} ile prezente olur.",
+  "spot": "Sağ kolon tümörleri genellikle ekzofitik büyür ve lümeni daraltmadığı için obstrüksiyon bulgusu vermeden gizli kanamaya neden olur.",
+  "ayirici": [
+   {
+    "terim": "Sol kolon tümörleri",
+    "aciklama": "Lümen daralması nedeniyle obstrüksiyon ve dışkılama alışkanlığında değişiklik yapar."
+   },
+   {
+    "terim": "Rektosigmoid",
+    "aciklama": "Kolon kanserlerinin en sık yerleştiği bölgedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-5DD93CD5",
+  "anki_guid": "nr9@Nei4dV",
+  "upstream_nid": 1794673427939,
+  "status": "raw",
+  "text": "Demir eksikliği anemisinde, vücut demir depolarının boşalmasıyla birlikte serum {{c1::ferritin::Protein}} düzeyi düşerken, total demir bağlama kapasitesi artar.",
+  "spot": "Demir depoları tükendiğinde hepcidin baskılanır ve transferrin reseptörleri artarak demir bağlanma kapasitesi yükselir.",
+  "ayirici": [
+   {
+    "terim": "Kronik Hastalık Anemisi",
+    "aciklama": "Ferritin yüksek, total demir bağlama kapasitesi düşüktür."
+   },
+   {
+    "terim": "Sideroblastik Anemi",
+    "aciklama": "Ferritin yüksek, demir kullanımı bozuk, halkalı sideroblastlar görülür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-8798A5C4",
+  "anki_guid": "j6kV-(prg_",
+  "upstream_nid": 1794673427943,
+  "status": "raw",
+  "text": "Herediter sferositozda eritrosit membran bütünlüğünü bozan temel defektler genellikle {{c1::ankrin, spektrin veya bant 3::Protein}} proteinlerini kodlayan genlerdeki mutasyonlardır.",
+  "spot": "Membran protein eksikliği, eritrositlerin esnekliğini azaltarak dalakta yıkımına neden olur.",
+  "ayirici": [
+   {
+    "terim": "G6PD eksikliği",
+    "aciklama": "Oksidatif stresle hemoliz, membran defekti yok."
+   },
+   {
+    "terim": "Orak hücreli anemi",
+    "aciklama": "Hemoglobin yapısı bozuk, membran defekti yok."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-451C4D26",
+  "anki_guid": "k!L1AQx`l)",
+  "upstream_nid": 1794673428018,
+  "status": "raw",
+  "text": "Hemolitik anemi şüphesi olan ve direkt Coombs testi pozitif saptanan hastalarda en olası tanı {{c1::otoimmün hemolitik anemi::Klinik tablo / Hastalık}} olarak kabul edilir.",
+  "spot": "Eritrosit yüzeyindeki antikorlar kompleman aktivasyonu veya makrofaj yıkımına neden olur.",
+  "ayirici": [
+   {
+    "terim": "PNH",
+    "aciklama": "CD55/CD59 eksikliği"
+   },
+   {
+    "terim": "Megaloblastik anemi",
+    "aciklama": "MCV yüksekliği"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-7412032D",
+  "anki_guid": "JpE$]VJW*l",
+  "upstream_nid": 1794673442917,
+  "status": "raw",
+  "text": "Hipergonadotropik amenore, hipertansiyon ve 46,XX karyotipe sahip hastada en olası enzim eksikliği {{c1::17α-hidroksilaz::Enzim}} eksikliğidir.",
+  "spot": "17α-hidroksilaz eksikliği, seks steroidleri ve kortizol sentezini bozarak mineralokortikoid fazlalığına ve hipertansiyona yol açar.",
+  "ayirici": [
+   {
+    "terim": "21-Hidroksilaz Eksikliği",
+    "aciklama": "En sık tip, tuz kaybı ve virilizasyon ile karakterize konjenital adrenal hiperplazi formudur."
+   },
+   {
+    "terim": "11β-Hidroksilaz Eksikliği",
+    "aciklama": "Hipertansiyon ve virilizasyona yol açan, 11-deoksikortikosteron birikimi ile seyreden nadir bir enzim eksikliğidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::06. Hematoloji::01. Anemiler (Demir Eksikliği, Kronik Hastalık, Megaloblastik ve Hemolitik)",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

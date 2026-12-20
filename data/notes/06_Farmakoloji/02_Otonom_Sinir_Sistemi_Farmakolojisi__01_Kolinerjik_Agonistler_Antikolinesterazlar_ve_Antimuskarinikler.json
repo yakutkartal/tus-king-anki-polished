@@ -1,0 +1,2521 @@
+[
+ {
+  "id": "TK-PED-88715C64",
+  "anki_guid": "vsuch8[d>n",
+  "upstream_nid": 1793887284771,
+  "status": "raw",
+  "text": "Antikolinerjik zehirlenmelerde klinik tabloyu düzeltmek için kullanılan spesifik antidot {{c1::fizostigmin::Pediatrik sendrom / Bulgular}} iken, atropin bu zehirlenmenin tedavisinde değil aksine kendisi bir antikolinerjiktir.",
+  "spot": "Fizostigmin, santral etkili bir antikolinesteraz olarak antikolinerjik toksisiteyi tersine çeviren spesifik antidottur.",
+  "ayirici": [
+   {
+    "terim": "Organofosfat zehirlenmesi",
+    "aciklama": "Kolinerjik kriz yapar, atropin ve pralidoksim ile tedavi edilir."
+   },
+   {
+    "terim": "Serotonin sendromu",
+    "aciklama": "Hiperrefleksi ve klonus ile seyreder, siproheptadin ile tedavi edilir."
+   }
+  ],
+  "kodlama": "Fizostigmin = Fiziksel (santral) etkileri düzeltir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-E8298E6C",
+  "anki_guid": "oV0`wI:+2i",
+  "upstream_nid": 1793897491207,
+  "status": "raw",
+  "text": "Organofosfat zehirlenmesinde kolinerjik kriz tablosunda beklenen bulgular arasında {{c1::idrar retansiyonu::İlaç / Reseptör / Etki}} yer almaz, aksine mesane kontraksiyonu artar.",
+  "spot": "Asetilkolinesteraz inhibisyonu sonucu muskarinik aşırı uyarılma olur.",
+  "ayirici": [
+   {
+    "terim": "Hipotansiyon",
+    "aciklama": "Muskarinik etki"
+   },
+   {
+    "terim": "Bronş sekresyonu",
+    "aciklama": "Muskarinik etki"
+   }
+  ],
+  "kodlama": "Organofosfat = Kolinerjik aşırı yük",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-4E8B632F",
+  "anki_guid": "u+=xt)wv<C",
+  "upstream_nid": 1793897590960,
+  "status": "raw",
+  "text": "Jeneralize ganglion blokajı sonucunda sempatik ve parasempatik iletim kesilir ancak {{c1::terleme::Otonomik Etki}} sempatik kolinerjik lifler nedeniyle etkilenmez.",
+  "spot": "Ganglion blokajı otonom iletimi keser ancak sempatik kolinerjik lifler terlemeyi sürdürdüğü için etkilenmez.",
+  "ayirici": [
+   {
+    "terim": "Atropin",
+    "aciklama": "Muskarinik reseptörleri bloke eder, terlemeyi doğrudan inhibe eder."
+   },
+   {
+    "terim": "Heksametonyum",
+    "aciklama": "Nikotinik ganglion reseptörlerini bloke eden klasik ajandır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-7FBF6367",
+  "anki_guid": "dy.eL6%YzX",
+  "upstream_nid": 1793897939073,
+  "status": "raw",
+  "text": "Muskarinik agonistler {{c1::bradikardi::Kardiyovasküler Etki}} ve gastrointestinal motilite artışına neden olur.",
+  "spot": "Asetilkolin reseptörlerini uyararak parasempatik sistemi aktive eden ve düz kas kasılmasını artıran ilaçlardır.",
+  "ayirici": [
+   {
+    "terim": "Atropin",
+    "aciklama": "Muskarinik reseptörleri bloke ederek taşikardi yapan ilaçtır."
+   },
+   {
+    "terim": "Neostigmin",
+    "aciklama": "Asetilkolinesterazı inhibe ederek dolaylı muskarinik etki yapan ilaçtır."
+   }
+  ],
+  "kodlama": "Muskarinik = Bradikardi, salgı artışı, motilite artışı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-B45682B5",
+  "anki_guid": "MA{Xn4D;^R",
+  "upstream_nid": 1793898265204,
+  "status": "raw",
+  "text": "Uyarılmasıyla sodyum iyon geçirgenliğini hızla artıran ve depolarizasyona neden olan reseptör tipi {{c1::Nikotinik-kolinerjik::İlaç / Reseptör / Etki}}'dür.",
+  "spot": "İyonotropik reseptör yapısında olup doğrudan kanal açar.",
+  "ayirici": [
+   {
+    "terim": "Muskarinik",
+    "aciklama": "G-protein kenetli (metabotropik)"
+   },
+   {
+    "terim": "Beta-adrenerjik",
+    "aciklama": "Gs kenetli"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-FA5386DB",
+  "anki_guid": "Dd2l:o9vh4",
+  "upstream_nid": 1793898441903,
+  "status": "raw",
+  "text": "Denerve çizgili kaslarda aşırı duyarlılık nedeniyle {{c1::neostigmin::İlaç / Reseptör / Etki}} gibi antikolinesterazlar belirgin etki gösterir.",
+  "spot": "Denervasyon sonrası kaslarda asetilkolin reseptörleri artar ve duyarlılık yükselir.",
+  "ayirici": [
+   {
+    "terim": "Kürar",
+    "aciklama": "Nöromüsküler blokaj yaparak felç oluşturur."
+   },
+   {
+    "terim": "Süksinilkolin",
+    "aciklama": "Depolarizan blokaj yaparak kasılma sonrası gevşeme sağlar."
+   }
+  ],
+  "kodlama": "Denervasyon = Denervasyon hipersensitivitesi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler",
+   "tus_king::11_Kucuk_Stajlar::09_Halk_Sağlığı_Biyoistatistik_Radyoloji_Acil_Tıp_ve_Adli_Tıp::01_Halk_Sağlığı_Epidemiyoloji_ve_Biyoistatistik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-6221EED5",
+  "anki_guid": "v9n8Au|Iw,",
+  "upstream_nid": 1793898539150,
+  "status": "raw",
+  "text": "Tiotropium, uzun etkili bir {{c1::muskarinik antagonist::İlaç Sınıfı}} olup KOAH hastalarında bronkodilatasyon sağlamak amacıyla kullanılır.",
+  "spot": "M3 reseptörlerinin blokajı ile asetilkolin kaynaklı bronkokonstriksiyonun önlenmesi.",
+  "ayirici": [
+   {
+    "terim": "Salmeterol",
+    "aciklama": "Uzun etkili beta-2 agonist"
+   },
+   {
+    "terim": "İpratropium",
+    "aciklama": "Kısa etkili antikolinerjik"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler",
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::01_SFT_Astım_KOAH_Bronşiektazi_ve_Solunum_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-27763DC5",
+  "anki_guid": "P*UU(,(qq.",
+  "upstream_nid": 1793898642024,
+  "status": "raw",
+  "text": "Kronik açık açılı glokomda göz içi basıncını düşüren, aköz hümör yapımını azaltan beta blokör {{c1::timolol::İlaç / Reseptör / Etki}} iken, aköz hümör çıkışını artıran antikolinesteraz ajan {{c2::fizostigmin::İlaç / Reseptör / Etki}}'dır.",
+  "spot": "Timolol aköz hümör üretimini baskılarken, fizostigmin trabeküler ağdan çıkışı kolaylaştırarak göz içi basıncını düşürür.",
+  "ayirici": [
+   {
+    "terim": "Timolol",
+    "aciklama": "Beta blokör, aköz hümör yapımını azaltarak göz içi basıncını düşürür."
+   },
+   {
+    "terim": "Fizostigmin/Pilokarpin",
+    "aciklama": "Kolinerjik ajanlar, siliyer kası kasarak aköz hümör drenajını artırır."
+   },
+   {
+    "terim": "Latanoprost",
+    "aciklama": "Prostaglandin analoğu, üveoskleral yoldan drenajı artırarak basıncı düşürür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-9FD6EBB1",
+  "anki_guid": "lk?Inx#,ac",
+  "upstream_nid": 1793900858407,
+  "status": "raw",
+  "text": "Penil ereksiyon sürecinde parasempatik sinir uçlarından salınan {{c1::asetilkolin::Nörotransmitter}} ve endotel hücrelerinden salınan {{c2::nitrik oksit::Nörotransmitter}}, düz kaslarda gevşemeyi sağlar.",
+  "spot": "Parasempatik uyarı cGMP artışına yol açarak kavernöz düz kasları gevşetir ve kan akışını artırır.",
+  "ayirici": [
+   {
+    "terim": "Norepinefrin",
+    "aciklama": "Sempatik uyarıyla vazokonstriksiyon yaparak ereksiyonun sonlanmasını sağlar."
+   },
+   {
+    "terim": "PDE-5",
+    "aciklama": "cGMP'yi yıkarak ereksiyonu sonlandıran hücre içi enzimdir."
+   }
+  ],
+  "kodlama": "NO = Nitrik Oksit damarı açar, kanı doldurur.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-AE48DB79",
+  "anki_guid": "LtMse@a31",
+  "upstream_nid": 1793959305238,
+  "status": "raw",
+  "text": "Hemikolinyum, kolinin presinaptik nörona geri alımını sağlayan {{c1::taşıyıcıyı::İlaç / Reseptör / Etki}} bloke ederek asetilkolin sentezini kısıtlar.",
+  "spot": "Kolinin hücre içine girişi engellenince, yeni asetilkolin sentezi için hammadde eksikliği oluşur.",
+  "ayirici": [
+   {
+    "terim": "Vezamikol",
+    "aciklama": "Asetilkolinin veziküle girişini engeller"
+   },
+   {
+    "terim": "Kokain",
+    "aciklama": "Noradrenalin geri alımını engeller"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::01_İstirahat_Zar_Potansiyeli_Aksiyon_Potansiyeli_ve_Sinaptik_İleti",
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-AE4B4AD6",
+  "anki_guid": "GoW=Ep0PAn",
+  "upstream_nid": 1793959305247,
+  "status": "raw",
+  "text": "Vezamikol, asetilkolinin sitoplazmadan {{c1::vezikül::Hücre İçi Organel}} içine taşınmasını inhibe eden bir ajandır.",
+  "spot": "Vezikül içindeki asetilkolin konsantrasyonu azalınca sinaptik iletim bozulur.",
+  "ayirici": [
+   {
+    "terim": "Hemikolinyum",
+    "aciklama": "Kolin alımını engeller"
+   },
+   {
+    "terim": "Vezamikol",
+    "aciklama": "Vezikül dolumunu engeller"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-DC50E502",
+  "anki_guid": "f`>AcmApcz",
+  "upstream_nid": 1793959361909,
+  "status": "raw",
+  "text": "{{c1::Pilokarpin::İlaç / Reseptör / Etki}}, ekzokrin bez salgılarını (ter, tükürük, gözyaşı) en güçlü uyaran muskarinik agonisttir.",
+  "spot": "Pilokarpin tükürük ve ter bezlerini en güçlü uyaran muskarinik agonisttir.",
+  "ayirici": [
+   {
+    "terim": "Betanekol",
+    "aciklama": "Mesane ve bağırsak üzerinde daha etkilidir."
+   },
+   {
+    "terim": "Metakolin",
+    "aciklama": "Bronş provokasyon testinde tercih edilir."
+   }
+  ],
+  "kodlama": "Pilokarpin = Pilo (ter) + Karpin (bez).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::01_İstirahat_Zar_Potansiyeli_Aksiyon_Potansiyeli_ve_Sinaptik_İleti",
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-B171C5DA",
+  "anki_guid": "mwD~`$9blL",
+  "upstream_nid": 1793959362304,
+  "status": "raw",
+  "text": "{{c1::Neostigmin::İlaç / Reseptör / Etki}}, mesane detrusör kasını kasarak idrar retansiyonunu gidermede kullanılan bir kolinesteraz inhibitörüdür.",
+  "spot": "Mesane ve gastrointestinal sistemdeki muskarinik reseptörleri uyararak düz kas kontraksiyonunu artırır.",
+  "ayirici": [
+   {
+    "terim": "Betanekol",
+    "aciklama": "Sadece muskarinik etkili, mesane atonisi tedavisinde kullanılır."
+   },
+   {
+    "terim": "Pilokarpin",
+    "aciklama": "Daha çok göz ve salgı bezleri üzerinde etkilidir."
+   }
+  ],
+  "kodlama": "Neostigmin = Nörojenik mesane ve postoperatif ileus ilacı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-E134783B",
+  "anki_guid": "AKNW<v*0Sv",
+  "upstream_nid": 1793959362597,
+  "status": "raw",
+  "text": "{{c1::Kolinerjik kriz::İlaç / Reseptör / Etki}}, aşırı asetilkolin birikimi sonucu oluşan, kas fasikülasyonları ve paralizi ile seyreden klinik tablodur.",
+  "spot": "Nikotinik reseptörlerin aşırı uyarılması ve ardından desensitizasyonu ile oluşur.",
+  "ayirici": [
+   {
+    "terim": "Kolinerjik kriz",
+    "aciklama": "Kas güçsüzlüğü ve fasikülasyon görülür."
+   },
+   {
+    "terim": "Miyastenik kriz",
+    "aciklama": "İlaç dozunun yetersizliği sonucu oluşur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-E10BD5E5",
+  "anki_guid": "Hy^I6Q2AeO",
+  "upstream_nid": 1793959391573,
+  "status": "raw",
+  "text": "Alzheimer hastalığının semptomatik tedavisinde kullanılan {{c1::donepezil::İlaç / Reseptör / Etki}}, santral etkili bir {{c2::asetilkolinesteraz inhibitörü::İlaç / Reseptör / Etki}} olarak görev yapar.",
+  "spot": "Beyindeki asetilkolin yıkımını engelleyerek kolinerjik iletimi artırıp bilişsel fonksiyonları destekler.",
+  "ayirici": [
+   {
+    "terim": "Memantin",
+    "aciklama": "NMDA reseptör antagonisti, glutamat eksitotoksisitesini önler."
+   },
+   {
+    "terim": "Rivastigmin",
+    "aciklama": "Hem asetilkolinesteraz hem bütirilkolinesteraz inhibitörüdür."
+   }
+  ],
+  "kodlama": "Donepezil = Alzheimer'da ilk basamak tedavi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler",
+   "tus_king::11_Kucuk_Stajlar::01_Nöroloji::02_Demanslar_Alzheimer_ve_Hareket_Bozuklukları_Parkinson"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-602510DB",
+  "anki_guid": "GY]ZKCkgzW",
+  "upstream_nid": 1793959391785,
+  "status": "raw",
+  "text": "Glokom tedavisinde göz içi basıncını düşürmek amacıyla kullanılan {{c1::pilokarpin::İlaç / Reseptör / Etki}}, {{c2::muskarinik reseptör::İlaç / Reseptör / Etki}} agonisti bir alkaloiddir.",
+  "spot": "Gözde muskarinik reseptörleri uyararak siliyer kası kasar ve trabeküler ağdan drenajı artırır.",
+  "ayirici": [
+   {
+    "terim": "Timolol",
+    "aciklama": "Beta blokör, aköz hümör yapımını azaltır."
+   },
+   {
+    "terim": "Latanoprost",
+    "aciklama": "Üveoskleral yoldan drenajı artıran prostaglandin analoğudur."
+   }
+  ],
+  "kodlama": "Pilokarpin = Göz bebeğini küçülten (miyozis) glokom ilacı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-36C3F48D",
+  "anki_guid": "w=O=Jy+w4J",
+  "upstream_nid": 1793959391810,
+  "status": "raw",
+  "text": "Neostigmin, {{c1::kuaterner amonyum::Kimyasal Yapı}} yapısında olduğu için kan-beyin bariyerini geçemez ve sadece periferik etkiler gösterir.",
+  "spot": "Kuaterner amonyum yapısı polar olduğu için kan-beyin bariyerini geçemez ve periferik etki gösterir.",
+  "ayirici": [
+   {
+    "terim": "Fizostigmin",
+    "aciklama": "Tersiyer yapılı, merkezi sinir sistemine geçer."
+   },
+   {
+    "terim": "Pilokarpin",
+    "aciklama": "Tersiyer yapılı, merkezi sinir sistemine geçebilir."
+   }
+  ],
+  "kodlama": "Kuaterner = K-beyne geçemez.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-47382D2B",
+  "anki_guid": "zx&X##k7N~",
+  "upstream_nid": 1793959412086,
+  "status": "raw",
+  "text": "{{c1::İpratropium::İlaç / Reseptör / Etki}} ve {{c2::tiotropium::İlaç / Reseptör / Etki}}, bronkodilatasyon sağlamak amacıyla kullanılan kuaterner amin yapılı antimuskarinik ajanlardır.",
+  "spot": "Sistemik emilimleri düşük olduğu için yan etkileri sınırlıdır ve solunum yollarında M3 reseptörlerini bloke ederler.",
+  "ayirici": [
+   {
+    "terim": "İpratropium",
+    "aciklama": "Kısa etkili."
+   },
+   {
+    "terim": "Tiotropium",
+    "aciklama": "Uzun etkili."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-563C01BA",
+  "anki_guid": "J#>QTR}(ZB",
+  "upstream_nid": 1793959412099,
+  "status": "raw",
+  "text": "Üriner inkontinans tedavisinde kullanılan {{c1::oksibutinin::İlaç / Reseptör / Etki}} ve {{c2::darifenasin::İlaç / Reseptör / Etki}}, mesane detrusor kası üzerindeki muskarinik reseptörleri bloke ederek spazmı azaltır.",
+  "spot": "Muskarinik reseptör blokajı detrusor kası gevşeterek sık idrara çıkma tedavisini sağlar.",
+  "ayirici": [
+   {
+    "terim": "Tolterodin",
+    "aciklama": "Mesane seçiciliği düşük olan yaygın antimuskarinik ajandır."
+   },
+   {
+    "terim": "Solifenasin",
+    "aciklama": "Uzun yarı ömürlü ve M3 selektif inkontinans ilacıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler",
+   "tus_king::10_Kadin_Dogum::02_Ürojinekoloji_ve_Pelvik_Taban_Bozuklukları::01_Üriner_İnkontinans_Tipleri_Stres_Urge_Mikst_Taşma_ve_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-62C3A922",
+  "anki_guid": "qnzba;@*ny",
+  "upstream_nid": 1793959412217,
+  "status": "raw",
+  "text": "{{c1::Biperiden::İlaç / Reseptör / Etki}}, Parkinson hastalığı tedavisinde kullanılan santral etkili bir antimuskarinik ajandır.",
+  "spot": "Bazal ganglionlardaki kolinerjik aktiviteyi azaltarak ekstrapiramidal yan etkileri düzeltir.",
+  "ayirici": [
+   {
+    "terim": "Triheksifenidil",
+    "aciklama": "Benzer endikasyon."
+   },
+   {
+    "terim": "Biperiden",
+    "aciklama": "Parkinson ve ilaç kaynaklı distoni."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler",
+   "tus_king::11_Kucuk_Stajlar::01_Nöroloji::02_Demanslar_Alzheimer_ve_Hareket_Bozuklukları_Parkinson"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-2D8EF844",
+  "anki_guid": "bh,:]V5Fqx",
+  "upstream_nid": 1793959412230,
+  "status": "raw",
+  "text": "Antimuskarinik zehirlenmesinde görülen {{c1::taşikardi::Klinik Bulgular}}, kalpteki {{c2::M2::Reseptör Alt Tipi}} reseptörlerin blokajı sonucu vagal tonusun ortadan kalkmasıyla oluşur.",
+  "spot": "Vagus sinirinin kalp üzerindeki inhibitör etkisi muskarinik blokajla devre dışı kalır.",
+  "ayirici": [
+   {
+    "terim": "M2 reseptör",
+    "aciklama": "Kalp hızını yavaşlatır."
+   },
+   {
+    "terim": "M2 blokajı",
+    "aciklama": "Kalp hızını artırır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-1E174DFA",
+  "anki_guid": "gVh:!]5IeI",
+  "upstream_nid": 1793959492160,
+  "status": "raw",
+  "text": "Otonom gangliyon blokajı sonucunda parasempatik sistemin baskın olduğu organlarda {{c1::midriyazis::Oküler Etki}} ve {{c2::siklopleji::Oküler Etki}} gelişmesi beklenir.",
+  "spot": "Gangliyonik iletimin kesilmesi, hem sempatik hem de parasempatik iletimi durdurur; bu durumda organın otonomik tonusu hangi sistemin baskın olduğuna göre belirlenir.",
+  "ayirici": [
+   {
+    "terim": "Arterler",
+    "aciklama": "Sempatik tonus baskındır, blokaj vazodilatasyon yapar."
+   },
+   {
+    "terim": "Tükürük bezleri",
+    "aciklama": "Parasempatik tonus baskındır, blokaj kserostomi yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-31DBF813",
+  "anki_guid": "owkP(JD0Y4",
+  "upstream_nid": 1793960403254,
+  "status": "raw",
+  "text": "TAD'lar içerisinde antikolinerjik yan etkisi en düşük olan ilaç {{c1::protriptilin::İlaç / Reseptör / Etki}} olarak kabul edilir.",
+  "spot": "Muskarinik reseptörlere olan afinitesi diğer TAD'lara göre daha düşüktür.",
+  "ayirici": [
+   {
+    "terim": "Amitriptilin",
+    "aciklama": "Antikolinerjik yan etkisi en yüksek olanlardandır"
+   },
+   {
+    "terim": "Doksepin",
+    "aciklama": "Sedatif etkisi belirgindir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-11694321",
+  "anki_guid": "F|yLu,Kifd",
+  "upstream_nid": 1793960671749,
+  "status": "raw",
+  "text": "Meperidin diğer opiyatlardan farklı olarak kimyasal yapısındaki atropin özellik nedeniyle {{c1::negatif inotropik::Kardiyak etki}} ve hafif antikolinerjik etkiler gösterir.",
+  "spot": "Taşikardi yapabilmesi ve miyozis yerine midriyazise neden olabilmesi en temel ayırt edici özelliğidir.",
+  "ayirici": [
+   {
+    "terim": "Normeperidin",
+    "aciklama": "Birikimi halinde konvülsiyona neden olur"
+   },
+   {
+    "terim": "Tremor",
+    "aciklama": "Toksik dozlarda santral sinir sistemi uyarısı ile görülür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::05_Kardiyovasküler_Sistem_Fizyolojisi::01_Kalp_Aksiyon_Potansiyeli_İleti_Sistemi_ve_EKG",
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-4A544E61",
+  "anki_guid": "j`Ye_qLV9#",
+  "upstream_nid": 1793961183288,
+  "status": "raw",
+  "text": "{{c1::Adriamisin::İlaç / Reseptör / Etki}}, doz bağımlı {{c2::kardiyomiyopati::Yan etki}} riski nedeniyle kullanımı sınırlanan bir antrasiklin türevidir.",
+  "spot": "Kalp kasında oksidatif stres ve mitokondriyal hasar oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Dekzrazoksan",
+    "aciklama": "Kardiyotoksisiteyi azaltmak için kullanılan ajan"
+   },
+   {
+    "terim": "Antrasiklinler",
+    "aciklama": "DNA interkalasyonu ile etki eder"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-14D1FAA2",
+  "anki_guid": "zH=y&o@302",
+  "upstream_nid": 1793961391849,
+  "status": "raw",
+  "text": "Hareket hastalığı (kinetoz) tedavisinde kullanılan {{c1::Skopolamin::İlaç / Reseptör / Etki}}, {{c2::muskarinik kolinerjik::İlaç / Reseptör / Etki}} reseptörleri bloke eden bir antikolinerjiktir.",
+  "spot": "Vestibüler sistem ile kusma merkezi arasındaki kolinerjik iletimi keserek mide bulantısını engeller.",
+  "ayirici": [
+   {
+    "terim": "Veriliş Yolu",
+    "aciklama": "Genellikle trans dermal flaster şeklinde uygulanır"
+   },
+   {
+    "terim": "Yan Etki",
+    "aciklama": "Ağız kuruluğu, görme bulanıklığı, üriner retansiyon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::01_İstirahat_Zar_Potansiyeli_Aksiyon_Potansiyeli_ve_Sinaptik_İleti",
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-041223BA",
+  "anki_guid": "Ho9gcs=D[}",
+  "upstream_nid": 1793961483279,
+  "status": "raw",
+  "text": "{{c1::Ipratropium::Antikolinerjik}}, muskarinik reseptörleri antagonize ederek asetilkolin kaynaklı bronkokonstriksiyonu önler.",
+  "spot": "Muskarinik reseptörleri antagonize ederek vagal kaynaklı bronkokonstriksiyonu önler.",
+  "ayirici": [
+   {
+    "terim": "Tiotropium",
+    "aciklama": "Günde tek doz kullanılan uzun etkili antikolinerjik ajandır."
+   },
+   {
+    "terim": "Atropin",
+    "aciklama": "Non-selektif sistemik antikolinerjik etkili prototip ajandır."
+   }
+  ],
+  "kodlama": "İpratropium = Kısa etkili antimuskarinik + İnhaler",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-4229CA79",
+  "anki_guid": "N48GIa6}$#",
+  "upstream_nid": 1794004441791,
+  "status": "raw",
+  "text": "Semptomatik bradikardide ilk tercih edilen farmakolojik ajan {{c1::atropin::Klinik tanı / Belirteç / Tedavi}} iken, yanıt alınamayan durumlarda {{c2::pace-maker::Klinik tanı / Belirteç / Tedavi}} uygulanmalıdır.",
+  "spot": "Atropin, parasempatik tonusu azaltarak AV nod iletimini hızlandırır ve kalp hızını artırır.",
+  "ayirici": [
+   {
+    "terim": "İzoproterenol",
+    "aciklama": "Beta-1 agonisti, atropine yanıt vermeyen bradikardilerde kullanılır."
+   },
+   {
+    "terim": "Dopamin",
+    "aciklama": "Yüksek dozlarda beta-1 etkisi ile kalp hızını ve debiyi artırır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-D0CD6E7C",
+  "anki_guid": "d&D?,&sZ5U",
+  "upstream_nid": 1794048861768,
+  "status": "raw",
+  "text": "Klinik pratikte pupillada miyozise yol açan durumlar arasında pons kanaması, organofosfat zehirlenmesi ve {{c1::opioid zehirlenmesi::Toksikolojik Tablo}} yer alırken, midriazi gelişimine neden olan farmakolojik ajan {{c2::atropin::Farmakolojik Ajan}} olarak bilinir.",
+  "spot": "Sempatik aktivite artışı veya parasempatolitik etki midriazi yaparken parasempatik tonus artışı miyozis yapar.",
+  "ayirici": [
+   {
+    "terim": "Pilokarpin",
+    "aciklama": "Miyozis yapan kolinerjik ajandır"
+   },
+   {
+    "terim": "İridosiklit",
+    "aciklama": "Lokal enflamasyon nedeniyle miyozis yapar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-C44686ED",
+  "anki_guid": "hZ`BuoyHL%",
+  "upstream_nid": 1794051832660,
+  "status": "raw",
+  "text": "Cerrahi öncesi sekresyonların azaltılması ve parasepatik kardiyak reflekslerin baskılanması amacıyla kullanılan antikolinerjik ajan {{c1::atropin::Klinik spot kavram}} tersiyer amin yapısındadır.",
+  "spot": "Lipidde çözünen yapısı sayesinde hızla etki gösterir, antisiyalogog etki sağlar.",
+  "ayirici": [
+   {
+    "terim": "Esmolol",
+    "aciklama": "Kısa etkili beta bloker"
+   },
+   {
+    "terim": "Karvedilol",
+    "aciklama": "Alfa ve beta bloker"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-AD9273D1",
+  "anki_guid": "qb`P1x|snG",
+  "upstream_nid": 1794051892767,
+  "status": "raw",
+  "text": "Non-depolarizan kas gevşeticilerin etkilerini geri çevirmek amacıyla kullanılan bir antikolinesteraz olan {{c1::Neostigmin::Klinik spot kavram}}, aşırı kolinerjik yan etkileri önlemek için {{c2::Atropin::Klinik spot kavram}} ile birlikte uygulanır.",
+  "spot": "Asetilkolinesteraz inhibitörleri sinaps paketindeki asetilkolin miktarını artırarak blokajı rekabetçi olarak çözer.",
+  "ayirici": [
+   {
+    "terim": "Sugammadeks",
+    "aciklama": "Aminosteroid yapılı kas gevşeticileri sarmalayan özel bir siklodekstrindir."
+   },
+   {
+    "terim": "Flumazenil",
+    "aciklama": "Benzodiazepin antagonistidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-5B9210BC",
+  "anki_guid": "pDfuQ(R]0f",
+  "upstream_nid": 1794055734340,
+  "status": "raw",
+  "text": "Somatik sinir sisteminde {{c1::tek nöronlu::İlaç / Reseptör / Etki}} bir yolak bulunurken, otonom sinir sisteminde {{c2::iki nöronlu::İlaç / Reseptör / Etki}} bir yolak mevcuttur.",
+  "spot": "Somatik sistemde merkezi sinir sisteminden çıkan lifler doğrudan hedef kasa giderken, otonom sistemde ganglion sinapsı bulunur.",
+  "ayirici": [
+   {
+    "terim": "Somatik",
+    "aciklama": "İskelet kası uyarımı"
+   },
+   {
+    "terim": "Otonom",
+    "aciklama": "Düz kas, kalp ve bez uyarımı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-15EF40FA",
+  "anki_guid": "j67*I@B902",
+  "upstream_nid": 1794055751565,
+  "status": "raw",
+  "text": "{{c1::Betanekol::İlaç / Reseptör / Etki}}, gastrointestinal sistem ve mesane üzerinde {{c2::muskarinik::İlaç / Reseptör / Etki}} etkileri ile bilinen, kolinesteraz enzimlerine dirençli bir kolinerjik ajandır.",
+  "spot": "Betanekol, muskarinik reseptörleri selektif olarak uyararak düz kas tonusunu ve motilitesini artırır, nikotinik etkisi yoktur.",
+  "ayirici": [
+   {
+    "terim": "Karbakol",
+    "aciklama": "Hem muskarinik hem nikotinik etki gösterir."
+   },
+   {
+    "terim": "Asetilkolin",
+    "aciklama": "Kolinesteraz tarafından hızla hidrolize edilir."
+   }
+  ],
+  "kodlama": "Betanekol = Mesane ve bağırsak hareketlerini artırır.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::01_İstirahat_Zar_Potansiyeli_Aksiyon_Potansiyeli_ve_Sinaptik_İleti",
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-72AE0795",
+  "anki_guid": "kLZJ#sPjl7",
+  "upstream_nid": 1794055751750,
+  "status": "raw",
+  "text": "{{c1::Edrofonyum::İlaç / Reseptör / Etki}}, etki süresinin çok kısa olması nedeniyle {{c2::Miyastenia Gravis::İlaç / Reseptör / Etki}} tanısında kullanılan bir antikolinesterazdır.",
+  "spot": "Asetilkolinesteraz enzimini reversibl olarak inhibe ederek sinaptik aralıkta asetilkolin miktarını geçici olarak artırır.",
+  "ayirici": [
+   {
+    "terim": "Neostigmin",
+    "aciklama": "Miyastenia tedavisi ve postoperatif ileus için kullanılır."
+   },
+   {
+    "terim": "Fizostigmin",
+    "aciklama": "Santral sinir sistemine geçebilen antikolinesteraz."
+   }
+  ],
+  "kodlama": "Edrofonyum = Tanısal, çok kısa etkili.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-B963A2CC",
+  "anki_guid": "eXPbu)~iMY",
+  "upstream_nid": 1794055751756,
+  "status": "raw",
+  "text": "{{c1::Fizostigmin::İlaç / Reseptör / Etki}}, santral sinir sistemine geçebilen ve {{c2::antikolinerjik::İlaç grubu}} zehirlenmelerinin tedavisinde kullanılan bir antikolinesterazdır.",
+  "spot": "Tersiyer amin yapısında olduğu için kan-beyin bariyerini geçerek santral etkiler gösterir.",
+  "ayirici": [
+   {
+    "terim": "Neostigmin",
+    "aciklama": "Kuaterner amin, santral sinir sistemine geçemez."
+   },
+   {
+    "terim": "Atropin",
+    "aciklama": "Antikolinerjik zehirlenme etkeni."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-48498D59",
+  "anki_guid": "Ak94/+oJi}",
+  "upstream_nid": 1794055751775,
+  "status": "raw",
+  "text": "{{c1::Neostigmin::İlaç / Reseptör / Etki}}, mesane detrusör kasını kasarak {{c2::postoperatif idrar retansiyonu::İlaç / Reseptör / Etki}} tedavisinde kullanılan bir antikolinesterazdır.",
+  "spot": "Asetilkolin yıkımını engelleyerek mesane düz kas tonusunu artırır.",
+  "ayirici": [
+   {
+    "terim": "İpratropium",
+    "aciklama": "Antikolinerjik, mesane üzerinde gevşetici etki yapar."
+   },
+   {
+    "terim": "Betanekol",
+    "aciklama": "Muskarinik agonist, mesane atonisi tedavisinde kullanılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-08F1B083",
+  "anki_guid": "qCV<;8!+M!",
+  "upstream_nid": 1794055775429,
+  "status": "raw",
+  "text": "{{c1::Fizostigmin::İlaç / Reseptör / Etki}}, santral sinir sistemine geçebilen {{c2::tersiyer amin::Kimyasal Yapı}} yapısında bir antikolinesterazdır.",
+  "spot": "Fizostigmin, kan-beyin bariyerini geçebildiği için santral etkili antikolinerjik zehirlenmelerde antidot olarak kullanılır.",
+  "ayirici": [
+   {
+    "terim": "Neostigmin",
+    "aciklama": "Kuaterner amin, santrale geçemez"
+   },
+   {
+    "terim": "Fizostigmin",
+    "aciklama": "Tersiyer amin, santrale geçer"
+   }
+  ],
+  "kodlama": "Tersiyer = T-beyne geçer.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-8FC7FC5D",
+  "anki_guid": "EkQF^nfi0u",
+  "upstream_nid": 1794055775443,
+  "status": "raw",
+  "text": "{{c1::Hekzametonyum::İlaç / Reseptör / Etki}} ve {{c2::Mekamilamin::İlaç / Reseptör / Etki}}, otonom gangliyonlarda {{c3::nikotinik reseptörleri::İlaç / Reseptör / Etki}} bloke eden ajanlardır.",
+  "spot": "Hekzametonyum ve mekamilamin, gangliyonik nikotinik reseptörleri bloke ederek otonomik iletimi tamamen durdurur.",
+  "ayirici": [
+   {
+    "terim": "Kürar",
+    "aciklama": "İskelet kasındaki nikotinik reseptörleri bloke eden ajandır."
+   },
+   {
+    "terim": "Atropin",
+    "aciklama": "Muskarinik reseptörleri bloke eden antimuskariniktir."
+   }
+  ],
+  "kodlama": "Gangliyon blokörü = Tansiyonu düşürür, refleksleri siler.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::01_İstirahat_Zar_Potansiyeli_Aksiyon_Potansiyeli_ve_Sinaptik_İleti",
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-6AF74F4E",
+  "anki_guid": "d1P31Ix?:{",
+  "upstream_nid": 1794055775460,
+  "status": "raw",
+  "text": "{{c1::Atropin::İlaç / Reseptör / Etki}}, muskarinik reseptörleri bloke ederek {{c2::organofosfat::Zehir}} zehirlenmesindeki muskarinik etkileri (salya, terleme, bradikardi) ortadan kaldırır.",
+  "spot": "Atropin, muskarinik reseptörlere kompetitif bağlanarak aşırı asetilkolin etkilerini bloke eder.",
+  "ayirici": [
+   {
+    "terim": "Skopolamin",
+    "aciklama": "Santral etkileri daha baskın olan antimuskariniktir."
+   },
+   {
+    "terim": "İpratropium",
+    "aciklama": "İnhalasyonla kullanılan, bronkodilatör antimuskariniktir."
+   }
+  ],
+  "kodlama": "Atropin = Organofosfat zehirlenmesinde muskarinik panzehir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-2F332779",
+  "anki_guid": "BfHY|fp{-u",
+  "upstream_nid": 1794055795796,
+  "status": "raw",
+  "text": "{{c1::Tropikamid::Antimuskarinik}} ilacı, oftalmolojik muayenelerde midriyazis ve siklopleji oluşturmak için kullanılan {{c2::en kısa::Etki Süresi}} etkili ajandır.",
+  "spot": "Kısa süreli etki profili, hastanın günlük yaşamına hızlı dönmesini sağladığı için tanısal işlemlerde tercih edilir.",
+  "ayirici": [
+   {
+    "terim": "Tropikamid",
+    "aciklama": "En kısa etkili"
+   },
+   {
+    "terim": "Skopolamin",
+    "aciklama": "En uzun etkili"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-3025D7FE",
+  "anki_guid": "HFzf{f+bVh",
+  "upstream_nid": 1794055795806,
+  "status": "raw",
+  "text": "{{c1::Glikopirolat::Antimuskarinik}} ilacı, tükürük salgısını azaltma etkisi en belirgin olan ve sistemik yan etkileri az olan {{c2::kuaterner amin::Kimyasal Yapı}} yapılı bir ajandır.",
+  "spot": "Glikopirolat, kuaterner yapısı sayesinde kan-beyin bariyerini geçemez ve sistemik yan etkileri düşüktür.",
+  "ayirici": [
+   {
+    "terim": "Atropin",
+    "aciklama": "Tersiyer amin yapılı, kan-beyin bariyerini geçen ajandır."
+   },
+   {
+    "terim": "Skopolamin",
+    "aciklama": "Santral etkisi çok güçlü olan tersiyer amin ajandır."
+   }
+  ],
+  "kodlama": "Kuaterner = Beyne geçmez, yan etki az.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-44FFCA6E",
+  "anki_guid": "d+2J;*ThQ#",
+  "upstream_nid": 1794055795809,
+  "status": "raw",
+  "text": "{{c1::Biperiden::Antimuskarinik}} ve {{c2::benztropin::Antimuskarinik}} ilaçlar, santral etkileri nedeniyle Parkinson hastalığı ve antipsikotiklere bağlı ekstrapiramidal yan etkilerin tedavisinde kullanılır.",
+  "spot": "Biperiden ve benztropin, santral muskarinik blokaj ile dopamin-asetilkolin dengesini düzeltir.",
+  "ayirici": [
+   {
+    "terim": "Levodopa",
+    "aciklama": "Dopamin öncüsü, Parkinson tedavisinde kullanılır."
+   },
+   {
+    "terim": "Bromokriptin",
+    "aciklama": "Dopamin reseptör agonisti, Parkinson tedavisinde kullanılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler",
+   "tus_king::11_Kucuk_Stajlar::01_Nöroloji::02_Demanslar_Alzheimer_ve_Hareket_Bozuklukları_Parkinson"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-19BD7D49",
+  "anki_guid": "jD&dm-URhL",
+  "upstream_nid": 1794055795813,
+  "status": "raw",
+  "text": "{{c1::Skopolamin::Antimuskarinik}} ilacı, taşıt tutması (kinetoz) tedavisinde kullanılan ve {{c2::transdermal::Uygulama Yolu}} yolla uygulanan uzun etkili bir ajandır.",
+  "spot": "Skopolamin, vestibüler sistemdeki muskarinik reseptörleri bloke ederek taşıt tutmasını önler.",
+  "ayirici": [
+   {
+    "terim": "Dimenhidrinat",
+    "aciklama": "H1 reseptör blokörü, taşıt tutmasında kullanılır."
+   },
+   {
+    "terim": "Ondansetron",
+    "aciklama": "5-HT3 reseptör blokörü, kemoterapi bulantısında kullanılır."
+   }
+  ],
+  "kodlama": "Skopolamin = Transdermal yama, kinetoz için.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-4B26DEF9",
+  "anki_guid": "kYkI(xVReM",
+  "upstream_nid": 1794056347526,
+  "status": "raw",
+  "text": "{{c1::Organofosfat::Zehir}} zehirlenmesinde görülen {{c2::kolinerjik::Toksik etki}} krizinde bradikardi ve salgılarda artış izlenir.",
+  "spot": "Asetilkolinesteraz enzimini inhibe ederek sinapslarda aşırı asetilkolin birikimine ve muskarinik bulgulara yol açar.",
+  "ayirici": [
+   {
+    "terim": "Atropin zehirlenmesi",
+    "aciklama": "Midriyazis ve sıcak, kuru cilt görülür; salgılar azalır."
+   },
+   {
+    "terim": "Karbamat zehirlenmesi",
+    "aciklama": "Organofosfattan farklı olarak reversibl inhibisyon yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-A7E3A4E3",
+  "anki_guid": "u>+&D08?N@",
+  "upstream_nid": 1794056403213,
+  "status": "raw",
+  "text": "{{c1::Benztropin::İlaç / Reseptör / Etki}}, {{c2::Antikolinerjik::İlaç Sınıfı}} etkisi sayesinde Parkinson hastalarında görülen aşırı salya (siyalorhe) tedavisinde etkilidir.",
+  "spot": "Merkezi sinir sistemindeki muskarinik reseptörleri bloke ederek aşırı kolinerjik tonusu ve salgıları azaltır.",
+  "ayirici": [
+   {
+    "terim": "Biperiden",
+    "aciklama": "Parkinson hastalarında akut distoni tedavisinde kullanılır."
+   },
+   {
+    "terim": "Glikopirolat",
+    "aciklama": "Periferik etkili antikolinerjik olup kan-beyin bariyerini geçmez."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler",
+   "tus_king::11_Kucuk_Stajlar::01_Nöroloji::02_Demanslar_Alzheimer_ve_Hareket_Bozuklukları_Parkinson"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-704309B0",
+  "anki_guid": "@rkjj:,iB",
+  "upstream_nid": 1794056428898,
+  "status": "raw",
+  "text": "{{c1::Biperiden::İlaç / Reseptör / Etki}}, Parkinson tedavisinde kullanılan bir {{c2::antikolinerjik::Farmakolojik etki}} ajandır.",
+  "spot": "Santral sinir sistemindeki muskarinik reseptörleri bloke ederek kolinerjik-dopaminerjik dengesizliği düzeltir.",
+  "ayirici": [
+   {
+    "terim": "Levodopa",
+    "aciklama": "Dopamin öncülüdür, eksik olan dopamini yerine koyar."
+   },
+   {
+    "terim": "Amantadin",
+    "aciklama": "Dopamin salınımını artırır ve NMDA reseptörünü bloke eder."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler",
+   "tus_king::11_Kucuk_Stajlar::01_Nöroloji::02_Demanslar_Alzheimer_ve_Hareket_Bozuklukları_Parkinson"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-81950FEE",
+  "anki_guid": "rP|30&vKX,",
+  "upstream_nid": 1794658350922,
+  "status": "raw",
+  "text": "Transdermal yolla kullanılan ilaçlar arasında {{c1::skopolamin::İlaç / Reseptör / Etki}} ve {{c2::fentanil::İlaç / Reseptör / Etki}} bulunmakta olup, bu yol etki başlangıcı yavaş ancak etkisi uzun süreli uygulamalardır.",
+  "spot": "Transdermal uygulama, ilacın deri yoluyla sistemik dolaşıma kontrollü ve yavaş salınımını sağlar.",
+  "ayirici": [
+   {
+    "terim": "Buprenorfin",
+    "aciklama": "Sublingual kullanılır"
+   },
+   {
+    "terim": "Piroksikam",
+    "aciklama": "Sublingual kullanılır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-A4551274",
+  "anki_guid": "G)&{xJ}qnj",
+  "upstream_nid": 1794658511098,
+  "status": "raw",
+  "text": "Muskarinik M1 ve M3 reseptörleri uyarlandıklarında {{c1::Gq::G proteini alt tipi}} proteini üzerinden fosfolipaz C'yi aktive ederken, M2 muskarinik reseptörler {{c2::Gi::G proteini alt tipi}} proteini üzerinden adenilil siklazı inhibe eder.",
+  "spot": "Sjögren sendromunda kullanılan sevimelin gibi muskarinik agonistler M1 ve M3 reseptörlerini uyararak sekresyon artışına ve düz kas kontraksiyonuna neden olur.",
+  "ayirici": [
+   {
+    "terim": "M1, M3, M5",
+    "aciklama": "Gq kenetli, IP3 ve DAG artışı sağlayan muskarinik alttip"
+   },
+   {
+    "terim": "M2, M4",
+    "aciklama": "Gi kenetli, adenilat siklazı inhibe eden muskarinik alttip"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-2CB45AD7",
+  "anki_guid": "LIB|{:gWqV",
+  "upstream_nid": 1794658571070,
+  "status": "raw",
+  "text": "Aynı reseptör üzerinden geribildirimli veya doğrudan yarışmalı şekilde etkinin engellenmesi {{c1::Farmakolojik antagonizma::İlaç / Reseptör / Etki}} olarak adlandırılır ve {{c2::Atropin ve Asetilkolin::İlaç çifti}} bunun örneğidir.",
+  "spot": "Agonist ve antagonist tam olarak aynı reseptör bölgesine bağlanmak için yarışır.",
+  "ayirici": [
+   {
+    "terim": "Morfin + Naloksan",
+    "aciklama": "Mü reseptörleri üzerinden kompetitif antagonizma"
+   },
+   {
+    "terim": "Histamin + Difenhidramin",
+    "aciklama": "H1 reseptör blokajı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-148447CC",
+  "anki_guid": "xW2@S{?|/P",
+  "upstream_nid": 1794658631094,
+  "status": "raw",
+  "text": "Kolinerjik sistemde hız kısıtlayıcı basamak olan kolinin presinaptik nörona geri alımı {{c1::hemikolinyum::İlaç / Reseptör / Etki}} tarafından inhibe edilir.",
+  "spot": "Hemikolinyum kolinin presinaptik üniteye alımını bloke ederek asetilkolin sentezini kısıtlar.",
+  "ayirici": [
+   {
+    "terim": "Hemikolinyum",
+    "aciklama": "Kolinin presinaptik nörona alınımını engelleyen hız kısıtlayıcı inhibitördür."
+   },
+   {
+    "terim": "Vezamikol",
+    "aciklama": "Asetilkolinin sinaptik veziküllere alınmasını engelleyen spesifik maddedir."
+   },
+   {
+    "terim": "Botulinum toksini",
+    "aciklama": "Asetilkolin salınımını egzositoz basamağında bloke eden toksindir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::01_İstirahat_Zar_Potansiyeli_Aksiyon_Potansiyeli_ve_Sinaptik_İleti",
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-C7B69355",
+  "anki_guid": "P5Bt8fG9<^",
+  "upstream_nid": 1794658631099,
+  "status": "raw",
+  "text": "Asetilkolini sitoplazmadan vezikül içine taşıyan veziküler pompayı inhibe eden spesifik madde {{c1::vezamikol::İlaç / Reseptör / Etki}}dür.",
+  "spot": "Vezamikol asetilkolinin sitoplazmadan veziküllere taşınmasından sorumlu pompayı bloke eder.",
+  "ayirici": [
+   {
+    "terim": "Vezamikol",
+    "aciklama": "Asetilkolinin veziküler taşınmasını engelleyen inhibitör bileşiktir."
+   },
+   {
+    "terim": "Hemikolinyum",
+    "aciklama": "Kolinin presinaptik hücre içine alımını engelleyen maddedir."
+   },
+   {
+    "terim": "Botulinum toksini",
+    "aciklama": "SNARE proteinlerini parçalayarak asetilkolin salgısını önler."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-88899729",
+  "anki_guid": "y9{n>Tdv@^",
+  "upstream_nid": 1794658651584,
+  "status": "raw",
+  "text": "Asetilkolin sentezinde hız kısıtlayıcı basamak olan kolin alımını engelleyen ajan {{c1::Hemikolinyum::İlaç / Reseptör / Etki}} iken, veziküler taşıyıcıyı inhibe ederek salınımı engelleyen {{c2::Vezamikol::İlaç / Reseptör / Etki}}tür.",
+  "spot": "Hemikolinyum CHT (Kolin Taşıyıcı) üzerinden kolin girişini bloke eder; Vezamikol ise VAT (Vezikül İlişkili Taşıyıcı) üzerinden ACh'nin veziküle girişini engeller.",
+  "ayirici": [
+   {
+    "terim": "Hemikolinyum",
+    "aciklama": "Kolin uptake inhibitörü"
+   },
+   {
+    "terim": "Vezamikol",
+    "aciklama": "Veziküler transporter inhibitörü"
+   },
+   {
+    "terim": "Botulinum Toksini",
+    "aciklama": "SNARE proteinlerini parçalayarak ACh ekzositozunu inhibe eder"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-ECF79F38",
+  "anki_guid": "i]`xT!7%mi",
+  "upstream_nid": 1794658691139,
+  "status": "raw",
+  "text": "Alzheimer hastalığı tedavisinde kullanılan {{c1::Donepezil::İlaç / Reseptör / Etki}} ve {{c2::Rivastigmin::İlaç / Reseptör / Etki}}, asetilkolinesteraz enzimini inhibe eden indirekt etkili parasempatomimetiklerdir.",
+  "spot": "Asetilkolin yıkımını engelleyerek sinaptik seviyesini artırırlar.",
+  "ayirici": [
+   {
+    "terim": "Direkt agonistler",
+    "aciklama": "Betanekol, Pilokarpin"
+   },
+   {
+    "terim": "İndirekt agonistler",
+    "aciklama": "Neostigmin, Donepezil"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler",
+   "tus_king::11_Kucuk_Stajlar::01_Nöroloji::02_Demanslar_Alzheimer_ve_Hareket_Bozuklukları_Parkinson"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-8BBDC39B",
+  "anki_guid": "iQ+M3}-Wr*",
+  "upstream_nid": 1794658691144,
+  "status": "raw",
+  "text": "Betanekol, {{c1::Kolinesteraz::İlaç / Reseptör / Etki}} direncine sahip olup sadece muskarinik etki gösterir ve {{c2::Flask tip nörojenik mesane::İlaç / Reseptör / Etki}} tedavisinde kullanılır.",
+  "spot": "Betanekolün nikotinik etkisi yoktur, mesane ve GİS üzerinde güçlüdür.",
+  "ayirici": [
+   {
+    "terim": "Betanekol",
+    "aciklama": "Sadece muskarinik, kolinesteraz dirençli"
+   },
+   {
+    "terim": "Asetilkolin",
+    "aciklama": "Hem muskarinik hem nikotinik, kolinesteraz duyarlı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::01_İstirahat_Zar_Potansiyeli_Aksiyon_Potansiyeli_ve_Sinaptik_İleti",
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-7D284C23",
+  "anki_guid": "NI*WZ[%t>j",
+  "upstream_nid": 1794658691164,
+  "status": "raw",
+  "text": "Antikolinerjik yapıda olup, kan-beyin bariyerini geçmediği için santral yan etki yapmadan tükürük salgısını baskılayan ajan {{c1::glikopirolat::İlaç / Reseptör / Etki}}tır.",
+  "spot": "Glikopirolat, periferik muskarinik reseptörleri bloke ederek salgıları azaltan ancak santral sinir sistemine geçmeyen bir antikolinerjiktir.",
+  "ayirici": [
+   {
+    "terim": "Atropin",
+    "aciklama": "Santral ve periferik etkili, kan-beyin bariyerini geçer."
+   },
+   {
+    "terim": "Skopolamin",
+    "aciklama": "Santral etkisi atropinden daha güçlüdür, taşıt tutmasında kullanılır."
+   },
+   {
+    "terim": "Glikopirolat",
+    "aciklama": "Kan-beyin bariyerini geçmez, sadece periferik etkilidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-8739EECF",
+  "anki_guid": "k6t_`>f>p)",
+  "upstream_nid": 1794658763036,
+  "status": "raw",
+  "text": "Sjögren sendromu veya radyasyon sonrası gelişen ağız kuruluğunda kullanılan, alkaloid yapılı direkt etkili parasempatomimetik ikili {{c1::Pilokarpin::İlaç / Reseptör / Etki}} ve {{c2::Sevimelin::İlaç / Reseptör / Etki}}'dir.",
+  "spot": "Bu ilaçlar muskarinik reseptörleri doğrudan uyararak glandüler sekresyonu artırırlar.",
+  "ayirici": [
+   {
+    "terim": "Neostigmin",
+    "aciklama": "İndirekt etkili antikolinesteraz"
+   },
+   {
+    "terim": "Amanitin",
+    "aciklama": "RNA polimeraz inhibitörü toksik alkaloid"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler",
+   "tus_king::07_Dahiliye::08_Romatoloji_ve_İmmünoloji::02_Kollajen_Doku_Hastalıkları_SLE_Skleroderma_Sjögren_FMF_Behçet_ve_Vaskülitler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-C82B44CE",
+  "anki_guid": "Q!+jK76J)4",
+  "upstream_nid": 1794658763068,
+  "status": "raw",
+  "text": "Antikolinerjik zehirlenmesinde santral etkileri gidermek için kan-beyin bariyerini geçebilen {{c1::fizostigmin::İlaç / Reseptör / Etki}} tercih edilirken, periferik etkili {{c2::neostigmin::İlaç / Reseptör / Etki}} santral tabloda etkisizdir.",
+  "spot": "Fizostigmin tersiyer amin yapısı sayesinde SSS'ye geçer, neostigmin ise kuaterner yapısı nedeniyle geçemez.",
+  "ayirici": [
+   {
+    "terim": "Fizostigmin",
+    "aciklama": "Tersiyer amin, kan-beyin bariyerini geçer, santral etkili."
+   },
+   {
+    "terim": "Neostigmin",
+    "aciklama": "Kuaterner amonyum, kan-beyin bariyerini geçmez, periferik etkili."
+   },
+   {
+    "terim": "Piridostigmin",
+    "aciklama": "Kuaterner amonyum, periferik etkili, myastenia gravis tedavisinde kullanılır."
+   }
+  ],
+  "kodlama": "Fizostigmin = F-geçer (SSS'ye).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-C4A75299",
+  "anki_guid": "uN|9_bK:n[",
+  "upstream_nid": 1794658763073,
+  "status": "raw",
+  "text": "Nikotinik reseptörleri seçici uyarmak için {{c1::antikolinesteraz::İlaç grubu}} ile {{c2::muskarinik antagonist::İlaç grubu}} kombinasyonu (örneğin Neostigmin + Atropin) kullanılır.",
+  "spot": "Antikolinesterazlar ACh miktarını artırır, muskarinik antagonistler ise muskarinik etkileri bloke ederek nikotinik etkinin izole edilmesini sağlar.",
+  "ayirici": [
+   {
+    "terim": "Lobelin",
+    "aciklama": "Ganglion stimülanı (nikotinik reseptör uyarır)"
+   },
+   {
+    "terim": "Hekzametonyum",
+    "aciklama": "Ganglion blokörü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::01_İstirahat_Zar_Potansiyeli_Aksiyon_Potansiyeli_ve_Sinaptik_İleti",
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-AF47E83C",
+  "anki_guid": "cCg/k/LV@+",
+  "upstream_nid": 1794658763085,
+  "status": "raw",
+  "text": "Nondepolarizan nöromusküler blokörlerin etkisini geri döndürmek için {{c1::Neostigmin::İlaç / Reseptör / Etki}} veya {{c2::Pridostigmin::İlaç / Reseptör / Etki}} kullanılır.",
+  "spot": "Bu ajanlar asetilkolinesterazı inhibe ederek sinaptik aralıkta ACh miktarını artırır ve kompetitif blokajı kırar.",
+  "ayirici": [
+   {
+    "terim": "Edrofonyum",
+    "aciklama": "Çok kısa etkili antikolinesteraz"
+   },
+   {
+    "terim": "Distigmin",
+    "aciklama": "Uzun etkili antikolinesteraz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-2509A8C5",
+  "anki_guid": "HiO;Jh&ZJ/",
+  "upstream_nid": 1794658763108,
+  "status": "raw",
+  "text": "Donepezil, rivastigmin ve galantamin gibi ajanlar {{c1::santral etkili::Lokalizasyon}} antikolinesterazlar olup, {{c2::Alzheimer::İlaç / Reseptör / Etki}} tedavisinde kullanılırlar.",
+  "spot": "Bu ilaçlar lipofilik yapıları sayesinde kan-beyin bariyerini geçerek sinaptik ACh düzeyini artırırlar.",
+  "ayirici": [
+   {
+    "terim": "Takrin",
+    "aciklama": "İlk nesil santral etkili antikolinesteraz"
+   },
+   {
+    "terim": "Fizostigmin",
+    "aciklama": "Santral etkili ancak toksisite nedeniyle Alzheimer'da tercih edilmez"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler",
+   "tus_king::11_Kucuk_Stajlar::01_Nöroloji::02_Demanslar_Alzheimer_ve_Hareket_Bozuklukları_Parkinson"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-A3F0FA4F",
+  "anki_guid": "dhmO.${uV,",
+  "upstream_nid": 1794658763148,
+  "status": "raw",
+  "text": "Neostigmin, diğer antikolinesterazlardan farklı olarak yüksek dozlarda {{c1::nikotinik reseptörleri::Reseptör tipi}} doğrudan {{c2::uyarabilme::İlaç / Reseptör / Etki}} özelliğine sahiptir.",
+  "spot": "Bu özellik, nöromusküler blokajın geri döndürülmesinde ek bir avantaj sağlar.",
+  "ayirici": [
+   {
+    "terim": "Pridostigmin",
+    "aciklama": "Nikotinik direkt etkisi yoktur"
+   },
+   {
+    "terim": "Edrofonyum",
+    "aciklama": "Sadece antikolinesteraz etki"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::01_İstirahat_Zar_Potansiyeli_Aksiyon_Potansiyeli_ve_Sinaptik_İleti",
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-ED94561A",
+  "anki_guid": "uAvx~0jU>t",
+  "upstream_nid": 1794658776681,
+  "status": "raw",
+  "text": "{{c1::Betanekol::İlaç / Reseptör / Etki}} ve {{c2::Metakolin::İlaç / Reseptör / Etki}}, muskarinik etkili olup nikotinik etki göstermeyen {{c3::kolin esteri::İlaç Grubu}} türevleridir.",
+  "spot": "Bu ilaçlar muskarinik reseptörlere selektif agonist etki gösterirler.",
+  "ayirici": [
+   {
+    "terim": "Karbakol",
+    "aciklama": "Hem muskarinik hem nikotinik etki gösterir."
+   },
+   {
+    "terim": "Asetilkolin",
+    "aciklama": "Kolinesterazlara en duyarlı kolin esteridir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::01_İstirahat_Zar_Potansiyeli_Aksiyon_Potansiyeli_ve_Sinaptik_İleti",
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-59E1151D",
+  "anki_guid": "OGnyov12gc",
+  "upstream_nid": 1794658776737,
+  "status": "raw",
+  "text": "{{c1::Hekzametonyum::İlaç / Reseptör / Etki}} ve {{c2::Mekamilamin::İlaç / Reseptör / Etki}}, otonom gangliyonlardaki nikotinik reseptörleri bloke eden {{c3::kompetitif gangliyon blokörü::İlaç Grubu}} ajanlardır.",
+  "spot": "Otonomik sinir sisteminin her iki dalının (sempatik ve parasempatik) iletimini bloke ederler.",
+  "ayirici": [
+   {
+    "terim": "Süksinilkolin",
+    "aciklama": "Nöromusküler kavşakta etkili depolarizan blokördür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::01_İstirahat_Zar_Potansiyeli_Aksiyon_Potansiyeli_ve_Sinaptik_İleti",
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-F09E5358",
+  "anki_guid": "w7F=W.7PmM",
+  "upstream_nid": 1794658776747,
+  "status": "raw",
+  "text": "{{c1::Edrofonyum::İlaç / Reseptör / Etki}}, en kısa etkili {{c2::antikolinesteraz::İlaç Grubu}} olup {{c3::Miyastenia Gravis::İlaç / Reseptör / Etki}} tanısında (tensilon testi) kullanılır.",
+  "spot": "Asetilkolinesteraz enzimini reversibl ve kısa süreli inhibe eder.",
+  "ayirici": [
+   {
+    "terim": "Fizostigmin",
+    "aciklama": "Tersiyer yapılı, santral etkili antikolinesteraz."
+   },
+   {
+    "terim": "Neostigmin",
+    "aciklama": "Kuarterner yapılı, periferik etkili antikolinesteraz."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-9CC2668C",
+  "anki_guid": "npc:=Jot?O",
+  "upstream_nid": 1794658776752,
+  "status": "raw",
+  "text": "{{c1::Ekotiyofat::İlaç / Reseptör / Etki}}, {{c2::irreversibl::İlaç / Reseptör / Etki}} etkili kolinesteraz inhibitörleri arasında en uzun etki süresine sahip olan ajandır.",
+  "spot": "Organofosfat yapısında olup enzimi kovalent bağla inhibe eder.",
+  "ayirici": [
+   {
+    "terim": "Paration, Malation, Sarin",
+    "aciklama": "Diğer irreversibl kolinesteraz inhibitörleri."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-DAEA90C1",
+  "anki_guid": "JN2{=cDa)W",
+  "upstream_nid": 1794658776769,
+  "status": "raw",
+  "text": "Nikotinik etkisi olmayan, sadece muskarinik reseptörleri uyararak gastrointestinal ve mesane atonisi tedavisinde kullanılan ajan {{c1::betanekol::İlaç / Reseptör / Etki}}tur.",
+  "spot": "Betanekol, muskarinik reseptörlere selektif bağlanarak düz kas tonusunu artıran bir kolin esteridir.",
+  "ayirici": [
+   {
+    "terim": "Asetilkolin",
+    "aciklama": "Muskarinik ve nikotinik etkili, kısa etkili."
+   },
+   {
+    "terim": "Metakolin",
+    "aciklama": "Muskarinik etkili, astım tanısında kullanılır."
+   },
+   {
+    "terim": "Betanekol",
+    "aciklama": "Muskarinik etkili, GI ve mesane atonisi tedavisinde kullanılır."
+   },
+   {
+    "terim": "Karbakol",
+    "aciklama": "Muskarinik ve nikotinik etkili, glokom tedavisinde kullanılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::01_İstirahat_Zar_Potansiyeli_Aksiyon_Potansiyeli_ve_Sinaptik_İleti",
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-FB301C6E",
+  "anki_guid": "v=DsfK6=6_",
+  "upstream_nid": 1794658794804,
+  "status": "raw",
+  "text": "Baş ve boyun radyoterapisi sonrası gelişen kserostomi tedavisinde en sık tercih edilen {{c1::alkaloid::İlaç yapısı}} yapısındaki muskarinik agonist {{c2::pilokarpin::İlaç / Reseptör / Etki}}'dir.",
+  "spot": "Pilokarpin, muskarinik reseptörleri uyararak dış salgıları (tükürük, ter) belirgin şekilde artırır.",
+  "ayirici": [
+   {
+    "terim": "Asetilkolin",
+    "aciklama": "Kolin esteri, klinik kullanımı kısıtlıdır."
+   },
+   {
+    "terim": "Betanekol",
+    "aciklama": "Kolin esteri, GI ve üriner sistemde selektif etkilidir."
+   },
+   {
+    "terim": "Metakolin",
+    "aciklama": "Kolin esteri, bronş hiperaktivite testinde kullanılır."
+   },
+   {
+    "terim": "Karbakol",
+    "aciklama": "Kolin esteri, oftalmik solüsyon olarak kullanılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::01_İstirahat_Zar_Potansiyeli_Aksiyon_Potansiyeli_ve_Sinaptik_İleti",
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-B0A20180",
+  "anki_guid": "vKCq%=B6C!",
+  "upstream_nid": 1794658794820,
+  "status": "raw",
+  "text": "Radyoterapi sonrası kserostomi tedavisinde kullanılan {{c1::sevimelin::İlaç / Reseptör / Etki}}, {{c2::M3::İlaç / Reseptör / Etki}} reseptörünü uyararak IP3 ve DAG yolağı üzerinden etki gösterir.",
+  "spot": "M3 reseptörleri Gq proteini ile kenetlidir, fosfolipaz C aktivasyonu ile hücre içi kalsiyumu artırır.",
+  "ayirici": [
+   {
+    "terim": "Pilokarpin",
+    "aciklama": "M3 reseptör agonisti, kserostomi tedavisinde standart."
+   },
+   {
+    "terim": "Betanekol",
+    "aciklama": "M3 reseptör agonisti, üriner retansiyon tedavisinde kullanılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-1E7ECB3B",
+  "anki_guid": "AL6-w/KCc3",
+  "upstream_nid": 1794658794826,
+  "status": "raw",
+  "text": "Alzheimer tedavisinde kullanılan, hem asetilkolinesteraz hem de psödokolinesterazı inhibe eden ilaç {{c1::rivastigmin::İlaç / Reseptör / Etki}}'dir.",
+  "spot": "Merkezi sinir sisteminde asetilkolin düzeyini artırarak kognitif fonksiyonları destekler.",
+  "ayirici": [
+   {
+    "terim": "Takrin",
+    "aciklama": "Hepatotoksik etkili, santral etkili antikolinesteraz."
+   },
+   {
+    "terim": "Donepezil",
+    "aciklama": "Selektif asetilkolinesteraz inhibitörü."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler",
+   "tus_king::11_Kucuk_Stajlar::01_Nöroloji::02_Demanslar_Alzheimer_ve_Hareket_Bozuklukları_Parkinson"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-3718018E",
+  "anki_guid": "qX.xR`^$!z",
+  "upstream_nid": 1794658794834,
+  "status": "raw",
+  "text": "Taşıt tutması (hareket hastalığı) tedavisinde kullanılan antimuskarinik ilaç {{c1::hiyozin::İlaç / Reseptör / Etki}} (skopolamin) olarak adlandırılır.",
+  "spot": "Vestibüler sistemdeki muskarinik reseptörleri bloke ederek bulantı ve kusmayı önler.",
+  "ayirici": [
+   {
+    "terim": "Siklizin",
+    "aciklama": "H1 reseptör antagonisti, hareket hastalığında kullanılır."
+   },
+   {
+    "terim": "Ondansetron",
+    "aciklama": "5-HT3 antagonisti, kemoterapiye bağlı kusmada etkilidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-856944DC",
+  "anki_guid": "tGcoG+aJ68",
+  "upstream_nid": 1794658794843,
+  "status": "raw",
+  "text": "Fundus muayenesi ve sineşi tedavisinde kullanılan kısa etkili midriatik ve sikloplejik ajanlar {{c1::tropikamid::İlaç / Reseptör / Etki}}, {{c2::siklopentolat::İlaç / Reseptör / Etki}} ve homatropin'dir.",
+  "spot": "Sirküler kası gevşeterek midriyazis, silier kası gevşeterek siklopleji oluştururlar.",
+  "ayirici": [
+   {
+    "terim": "Atropin",
+    "aciklama": "Uzun etkili midriatik."
+   },
+   {
+    "terim": "Skopolamin",
+    "aciklama": "Antiemetik etkili antimuskarinik."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-EFC3C4C2",
+  "anki_guid": "zL[q;ykChj",
+  "upstream_nid": 1794658794848,
+  "status": "raw",
+  "text": "Safra kolik ağrısı tedavisinde spazmolitik olarak kullanılan antimuskarinik ilaç {{c1::butilskopolamin::İlaç / Reseptör / Etki}}'dir.",
+  "spot": "Safra yolları düz kaslarında gevşeme sağlayarak spazmı çözer.",
+  "ayirici": [
+   {
+    "terim": "Glikopirolat",
+    "aciklama": "Tükürük bezine selektif antimuskarinik."
+   },
+   {
+    "terim": "Pirenzepin",
+    "aciklama": "Mideye (M1) selektif antimuskarinik."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-1C210873",
+  "anki_guid": "IA.z@9-RR#",
+  "upstream_nid": 1794658794857,
+  "status": "raw",
+  "text": "Atropin uygulaması sonrası gelişen {{c1::ağız kuruluğu::İlaç / Reseptör / Etki}}, atropin intoksikasyonunun en erken klinik bulgularından biridir.",
+  "spot": "Tükürük bezlerindeki muskarinik reseptörlerin blokajı salgıyı inhibe eder.",
+  "ayirici": [
+   {
+    "terim": "Taşikardi",
+    "aciklama": "Vagolizis sonucu gelişir."
+   },
+   {
+    "terim": "Midriyazis",
+    "aciklama": "Sirküler kas gevşemesi sonucu gelişir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-781DFB37",
+  "anki_guid": "t5.7R%UT-]",
+  "upstream_nid": 1794658794865,
+  "status": "raw",
+  "text": "Atropin, {{c1::ekrin::Ter bezi tipi}} ter bezlerini bloke ederek terlemeyi azaltır ancak adrenerjik uyarı alan {{c2::apokrin::Ter bezi tipi}} ter bezlerini etkilemez.",
+  "spot": "Ekrin bezler muskarinik reseptörler aracılığıyla asetilkolin ile uyarılır.",
+  "ayirici": [
+   {
+    "terim": "Hiperhidrozis",
+    "aciklama": "Aşırı terleme durumu, antimuskariniklerle tedavi edilebilir."
+   },
+   {
+    "terim": "Ateş",
+    "aciklama": "Terleme azalması sonucu vücut ısısı artışı (atropin ateşi)."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::03_Epitel_Bağ_Dokusu_Kıkırdak_ve_Kemik_Doku_Histolojisi",
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-3F614442",
+  "anki_guid": "l<&#c<Q9)U",
+  "upstream_nid": 1794658794879,
+  "status": "raw",
+  "text": "Atropin, kalpte {{c1::vagolizis::İlaç / Reseptör / Etki}} yaparak taşikardiye neden olurken, mide peristaltizmini inhibe ederek {{c2::konstipasyon::Yan etki}} gelişmesine yol açar.",
+  "spot": "Parasempatik sistemin baskılanması, sempatik tonusun baskın hale gelmesine neden olur.",
+  "ayirici": [
+   {
+    "terim": "İleus",
+    "aciklama": "Bağırsak atonisi, atropin için kontrendikasyondur."
+   },
+   {
+    "terim": "Sinüs bradikardisi",
+    "aciklama": "Atropin endikasyonudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::01_Kolinerjik_Agonistler_Antikolinesterazlar_ve_Antimuskarinikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-1856F67E",
+  "anki_guid": "A%ulOvJ;mT",
+  "upstream_nid": 1794673428367,
+  "status": "raw",
+  "text": "Üriner inkontinans ve spastik mesane tedavisinde kullanılan M3 selektif antimuskariniklerden biri {{c1::darifenasin::İlaç / Reseptör / Etki}} veya {{c2::solifenasin::İlaç / Reseptör / Etki}}'dir.",
+  "spot": "Mesane detrusor kasındaki M3 reseptörlerini bloke ederek kasılmayı azaltır.",
+  "ayirici": [
+   {
+    "terim": "Oksibutinin",
+    "aciklama": "Üriner spazm tedavisinde kullanılan antimuskarinik."
+   },
+   {
+    "terim": "Tolterodin",
+    "aciklama": "Üriner inkontinans tedavisinde kullanılan M3 selektif ajan."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-019FBAA9",
+  "anki_guid": "D@0@!o3(F",
+  "upstream_nid": 1794673428371,
+  "status": "raw",
+  "text": "{{c1::Donepezil::İlaç / Reseptör / Etki}}, santral sinir sisteminde kolinerjik aktiviteyi artırarak {{c2::Alzheimer::İlaç / Reseptör / Etki}} tedavisinde kullanılan reversibl antikolinesterazdır.",
+  "spot": "Santral etkili antikolinesterazlar bilişsel fonksiyonları destekler.",
+  "ayirici": [
+   {
+    "terim": "Memantin",
+    "aciklama": "NMDA reseptör antagonisti."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-95CAECEC",
+  "anki_guid": "I(UZWa1J9c",
+  "upstream_nid": 1794673428399,
+  "status": "raw",
+  "text": "Miyastenia gravis tanısında kullanılan, çok kısa etkili (5-15 dk) antikolinesteraz {{c1::Edrofonyum::İlaç / Reseptör / Etki}}'dur.",
+  "spot": "Asetilkolinesteraz ile reversibl ve zayıf bağ kurarak etki eder.",
+  "ayirici": [
+   {
+    "terim": "Pridostigmin",
+    "aciklama": "Uzun süreli MG tedavisi"
+   },
+   {
+    "terim": "Neostigmin",
+    "aciklama": "MG tedavisi ve nöromusküler blokaj geri döndürme"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-72E4CF09",
+  "anki_guid": "s0oQRF)dWP",
+  "upstream_nid": 1794673428876,
+  "status": "raw",
+  "text": "{{c1::Atropin::Antimuskarinik}} zehirlenmesinde {{c2::fasikülasyon::Klinik Bulgular}} görülmez, çünkü bu durum nikotinik reseptörlerin uyarılmasıyla ilgilidir ve atropin sadece muskarinik reseptörleri bloke eder.",
+  "spot": "Atropin, nikotinik reseptörler üzerinde etkisizdir; bu nedenle çizgili kaslardaki fasikülasyonları engellemez.",
+  "ayirici": [
+   {
+    "terim": "Atropin",
+    "aciklama": "Muskarinik blokör"
+   },
+   {
+    "terim": "Organofosfat",
+    "aciklama": "Nikotinik ve muskarinik etkili"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-58A917A0",
+  "anki_guid": "En-66;)G<E",
+  "upstream_nid": 1794673428884,
+  "status": "raw",
+  "text": "{{c1::Fizostigmin::Antikolinesteraz}} ilacı, {{c2::atropin::Antimuskarinik}} zehirlenmesinde hem santral hem de periferik etkileri geri çevirmek için kullanılan tersinir bir inhibitördür.",
+  "spot": "Fizostigmin tersiyer amin yapısında olduğu için kan-beyin bariyerini geçer ve santral etkili antikolinerjik semptomları düzeltir.",
+  "ayirici": [
+   {
+    "terim": "Neostigmin",
+    "aciklama": "Periferik etkili"
+   },
+   {
+    "terim": "Fizostigmin",
+    "aciklama": "Santral ve periferik etkili"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-B181E009",
+  "anki_guid": "o6[LvOVuZY",
+  "upstream_nid": 1794673428985,
+  "status": "raw",
+  "text": "{{c1::Trimetafan::İlaç / Reseptör / Etki}}, hem ganglion hem de nöromusküler kavşakta {{c2::nikotinik::İlaç / Reseptör / Etki}} reseptörleri bloke eder.",
+  "spot": "Otonomik ganglion blokajı yaparak vazodilatasyon ve hipotansiyon oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Bungarotoksin",
+    "aciklama": "Nöromusküler kavşak blokörü"
+   },
+   {
+    "terim": "Nikotin",
+    "aciklama": "Nikotinik reseptör stimülanı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-DCAD93B2",
+  "anki_guid": "C=NYe}+Ua.",
+  "upstream_nid": 1794673430011,
+  "status": "raw",
+  "text": "{{c1::Pilokarpin::İlaç / Reseptör / Etki}}, muskarinik reseptörleri uyararak miyozis ve akomodasyon spazmı yapar.",
+  "spot": "Muskarinik agonizm ile siliyer kası kasarak göz içi basıncını düşürür.",
+  "ayirici": [
+   {
+    "terim": "Timolol",
+    "aciklama": "Göz içi sıvısını azaltan beta bloker göz damlasıdır."
+   },
+   {
+    "terim": "Latanoprost",
+    "aciklama": "Üveoskleral dışa akımı artıran prostaglandin analogudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-588E5D42",
+  "anki_guid": "cZAo#l)s+,",
+  "upstream_nid": 1794673430020,
+  "status": "raw",
+  "text": "Katekolaminler, {{c1::kan-beyin bariyeri::İlaç / Reseptör / Etki}} bariyerini geçemedikleri için santral sinir sistemi üzerinde doğrudan etki göstermezler.",
+  "spot": "Polar yapıları nedeniyle kan-beyin bariyerini geçemeyen katekolaminler periferik etkilidir.",
+  "ayirici": [
+   {
+    "terim": "Amfetamin",
+    "aciklama": "Lipofilik yapısıyla SSS'ye kolayca geçebilen sempatomimetiktir."
+   },
+   {
+    "terim": "Dopamin",
+    "aciklama": "Beyin bariyerini geçemez ancak L-DOPA olarak geçebilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-51BCFE57",
+  "anki_guid": "oGM0>7&fIN",
+  "upstream_nid": 1794673430038,
+  "status": "raw",
+  "text": "{{c1::Glikopirolat::İlaç / Reseptör / Etki}}, tükürük salgısını azaltmak için kullanılan ve santral sinir sistemine geçişi olmayan bir antimuskariniktir.",
+  "spot": "Kuaterner yapısı nedeniyle kan-beyin bariyerini geçemez, bu sayede santral yan etkilerden kaçınılır.",
+  "ayirici": [
+   {
+    "terim": "Glikopirolat",
+    "aciklama": "Santral etkisi yok."
+   },
+   {
+    "terim": "Atropin",
+    "aciklama": "Santral etkisi var."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-860A86A6",
+  "anki_guid": "C<nSz-Y2|y",
+  "upstream_nid": 1794673430290,
+  "status": "raw",
+  "text": "Postoperatif ileus ve idrar retansiyonu tedavisinde kullanılan muskarinik agonist {{c1::Betanekol::İlaç / Reseptör / Etki}}'dir.",
+  "spot": "M3 reseptörleri üzerinden düz kas kontraksiyonunu artırma.",
+  "ayirici": [
+   {
+    "terim": "Pilokarpin",
+    "aciklama": "Glokom tedavisi, tükürük artışı"
+   },
+   {
+    "terim": "Metakolin",
+    "aciklama": "Astım tanısında bronş provokasyonu"
+   }
+  ],
+  "kodlama": "Betanekol = Mesane ve bağırsak stimülasyonu",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-68478F41",
+  "anki_guid": "NSXy47Mf?b",
+  "upstream_nid": 1794673430403,
+  "status": "raw",
+  "text": "Alzheimer hastalığının semptomatik tedavisinde kullanılan ve santral etkili asetilkolinesteraz inhibitörü olan ajan {{c1::rivastigmin::İlaç grubu}}dir.",
+  "spot": "Sinaptik aralıkta asetilkolin düzeyini artırarak bilişsel fonksiyonları destekler.",
+  "ayirici": [
+   {
+    "terim": "Neostigmin",
+    "aciklama": "Periferik etkili"
+   },
+   {
+    "terim": "Fizostigmin",
+    "aciklama": "Glokom tedavisi"
+   }
+  ],
+  "kodlama": "Alzheimer = Rivastigmin/Donepezil.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-022EBDD3",
+  "anki_guid": "AA#uIXf[g/",
+  "upstream_nid": 1794673430462,
+  "status": "raw",
+  "text": "Sjögren sendromunda gelişen kserostomi tedavisinde kullanılan, muskarinik reseptörler üzerinde agonist etki gösteren ajan {{c1::Sevimelin::İlaç / Reseptör / Etki}}dir.",
+  "spot": "M3 reseptörlerini uyararak tükürük ve gözyaşı salgısını artırır.",
+  "ayirici": [
+   {
+    "terim": "Vareniklin",
+    "aciklama": "Nikotinik reseptör parsiyel agonisti"
+   },
+   {
+    "terim": "Rivastigmin",
+    "aciklama": "Asetilkolinesteraz inhibitörü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-55E184C3",
+  "anki_guid": "B`wZAZI7v",
+  "upstream_nid": 1794673445323,
+  "status": "raw",
+  "text": "Trisiklik antidepresanların (TAD) en sık görülen antikolinerjik yan etkileri arasında {{c1::ağız kuruluğu::Antikolinerjik yan etki}} ve {{c2::konstipasyon::Antikolinerjik yan etki}} yer alır.",
+  "spot": "TAD'lar muskarinik reseptörleri bloke ederek parasempatik sinir sistemi aktivitesini baskılar.",
+  "ayirici": [
+   {
+    "terim": "Midriyazis",
+    "aciklama": "Göz içi basıncını artırabilir"
+   },
+   {
+    "terim": "İdrar retansiyonu",
+    "aciklama": "Prostat hipertrofisi olanlarda risklidir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-C5E7C4FF",
+  "anki_guid": "wv^fs{>4Tl",
+  "upstream_nid": 1794673445682,
+  "status": "raw",
+  "text": "Rivastigmin, hem {{c1::asetilkolinesteraz::Fizyolojik mekanizma / Yapı}} hem de bütirilkolinesteraz enzimlerini inhibe ederek Alzheimer tedavisinde kullanılır.",
+  "spot": "Santral kolinerjik iletimi artırarak bilişsel fonksiyonları destekler.",
+  "ayirici": [
+   {
+    "terim": "Rivastigmin",
+    "aciklama": "Dual inhibitör"
+   },
+   {
+    "terim": "Donepezil",
+    "aciklama": "Selektif asetilkolinesteraz inhibitörü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::02. Otonom Sinir Sistemi Farmakolojisi::01. Kolinerjik Agonistler, Antikolinesterazlar ve Antimuskarinikler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

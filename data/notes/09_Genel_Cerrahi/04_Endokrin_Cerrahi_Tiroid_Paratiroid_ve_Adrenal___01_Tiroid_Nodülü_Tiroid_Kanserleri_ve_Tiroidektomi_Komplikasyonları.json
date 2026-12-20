@@ -1,0 +1,3713 @@
+[
+ {
+  "id": "TK-DAH-33330ADB",
+  "anki_guid": "eJ?`4:Ng@!",
+  "upstream_nid": 1793889850664,
+  "status": "raw",
+  "text": "Elektif tiroidektomi sonrası erken dönemde gelişen yara yeri kanamalarının en sık karşılaşılan nedeni {{c1::yetersiz cerrahi hemostaz::Klinik tanı / Belirteç / Tedavi}} olarak kabul edilmektedir.",
+  "spot": "Boyun bölgesindeki vasküler yapıların (özellikle venöz pleksuslar) tam olarak bağlanamaması veya koterize edilememesi sonucu gelişir.",
+  "ayirici": [
+   {
+    "terim": "Venöz staz",
+    "aciklama": "Derin ven trombozu riskidir."
+   },
+   {
+    "terim": "Hemodilüsyon",
+    "aciklama": "Masif transfüzyon sonrası görülür."
+   }
+  ],
+  "kodlama": "Tiroidektomi sonrası erken kanama = Hemostaz hatası.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-E4491013",
+  "anki_guid": "OxQ=WUm/YJ",
+  "upstream_nid": 1793891567009,
+  "status": "raw",
+  "text": "Total tiroidektomi sonrası foliküler tiroid kanserli hastalarda, rezidüel doku veya metastaz taraması için kullanılan radyoaktif madde {{c1::İyot-131::İzotop}} ile tüm vücut taraması yapılır.",
+  "spot": "Tiroid foliküler hücrelerinin iyot tutma kapasitesinin radyoaktif izotopla görüntülenmesi prensibine dayanır.",
+  "ayirici": [
+   {
+    "terim": "Teknesyum-99m",
+    "aciklama": "Genellikle tiroid sintigrafisinde fonksiyonel değerlendirme için kullanılır."
+   },
+   {
+    "terim": "Galyum-67",
+    "aciklama": "Lenfoma ve enfeksiyon odaklarında kullanılır."
+   }
+  ],
+  "kodlama": "Foliküler kanser takibi = İyot-131.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-83F538F0",
+  "anki_guid": "w5O;ERe+.(",
+  "upstream_nid": 1793897506135,
+  "status": "raw",
+  "text": "Medüller tiroid karsinomu tanısı alan hastalarda {{c1::MEN 2::Klinik tanı / Belirteç / Tedavi}} sendromu dışlanması için serum kalsiyum ve üriner katekolamin düzeylerine bakılmalıdır.",
+  "spot": "Medüller tiroid karsinomu MEN 2 sendromunun bir parçası olabileceği için sistemik tarama gerektirir.",
+  "ayirici": [
+   {
+    "terim": "MEN 1",
+    "aciklama": "Paratiroid, pankreas ve hipofiz tümörleri ile karakterize sendrom."
+   },
+   {
+    "terim": "MEN 2B",
+    "aciklama": "Medüller tiroid, feokromositoma ve mukozal nöromalarla seyreden tablo."
+   }
+  ],
+  "kodlama": "MEN 2 = Medüller tiroid + Feokromositoma + Paratiroid.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::09_Endokrin_Sistem_Patolojisi::01_Hipofiz_Tiroid_Tiroiditler_Karsinomlar_ve_Paratiroid_Patolojisi",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-08E67964",
+  "anki_guid": "yq^SWb09E<",
+  "upstream_nid": 1793897555270,
+  "status": "raw",
+  "text": "Parafoliküler C hücrelerinden köken alan ve kalsitonin yüksekliği ile karakterize olan tiroid malignitesi {{c1::medüller tiroid kanseri::Endokrin tümör}}dir.",
+  "spot": "Tüm tiroid kanserlerinin küçük bir kısmını oluşturur, MEN 2 sendromları ile ilişkilidir.",
+  "ayirici": [
+   {
+    "terim": "Papiller kanser",
+    "aciklama": "En sık görülen"
+   },
+   {
+    "terim": "Anaplastik kanser",
+    "aciklama": "En kötü prognozlu"
+   }
+  ],
+  "kodlama": "C hücresi = Kalsitonin.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::09_Endokrin_Sistem_Patolojisi::01_Hipofiz_Tiroid_Tiroiditler_Karsinomlar_ve_Paratiroid_Patolojisi",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-5DF0E6B4",
+  "anki_guid": "~fw!u(Zkd",
+  "upstream_nid": 1793897555306,
+  "status": "raw",
+  "text": "Tiroidektomi sonrası kribriform-moruler varyant papiller karsinom tanısı alan hastalarda, altta yatan genetik sendrom {{c1::familiyal adenomatöz polipozis::Genetik sendrom}} olmalıdır.",
+  "spot": "FAP hastalarında tiroidin bu spesifik varyantı sık görülür.",
+  "ayirici": [
+   {
+    "terim": "Cowden sendromu",
+    "aciklama": "Hamartomatöz polipler"
+   },
+   {
+    "terim": "Peutz-Jeghers",
+    "aciklama": "Mukokutanöz pigmentasyon"
+   }
+  ],
+  "kodlama": "Kribriform-moruler = FAP.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-4054563B",
+  "anki_guid": "KQ7N%tTPW4",
+  "upstream_nid": 1793897635152,
+  "status": "raw",
+  "text": "Tiroid bezini çevre dokulara fikse eden ve trakeayı saran fibrozis ile karakterize {{c1::Riedel tiroiditi::Klinik tanı / Belirteç / Tedavi}} durumunda istmustan kama rezeksiyonu yapılabilir.",
+  "spot": "Riedel tiroiditi, tiroid dokusunun tahta sertliğinde fibrozis ile çevre boyun yapılarına yapıştığı IgG4 ilişkili sistemik hastalığın tiroid tutulumudur; havayolu obstrüksiyonunu rahatlatmak için istmusektomi gerekebilir.",
+  "ayirici": [
+   {
+    "terim": "Riedel tiroiditi",
+    "aciklama": "Tiroid bezinin yoğun fibrozis ile çevre dokulara fikse olduğu, ağrısız tahta kıvamında kitle oluşturan ve IgG4 ilişkili hastalıktır."
+   },
+   {
+    "terim": "Subakut granülomatöz (De Quervain) tiroidit",
+    "aciklama": "Viral enfeksiyon sonrası gelişen, tiroid lojunda şiddetli ağrı, hassasiyet ve eritrosit sedimentasyon yüksekliği ile seyreden tablodur."
+   },
+   {
+    "terim": "Hashimoto tiroiditi",
+    "aciklama": "Hücresel ve humoral otoimmünite sonucu gelişen, Hürthle hücreleri ve lenfoid foliküller içeren en sık hipotiroidi nedenidir."
+   }
+  ],
+  "kodlama": "Riedel Tiroiditi = Tahta sertliğinde tiroid, çevre doku invazyonu, IgG4 ilişkisi ve basıyı çözmek için İstmusektomi!",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-F99DAAC0",
+  "anki_guid": "vtrXOl(&^5",
+  "upstream_nid": 1793898097511,
+  "status": "raw",
+  "text": "Tiroidektomi sonrası fasiyal sinir paralizisi gelişmesi, anatomik olarak {{c1::imkansız::Klinik tanı / Belirteç / Tedavi}} denecek kadar nadirdir.",
+  "spot": "Fasiyal sinir yüz bölgesindedir, tiroid cerrahisi boyun bölgesindedir.",
+  "ayirici": [
+   {
+    "terim": "Rekürren Laringeal Sinir",
+    "aciklama": "Ses kısıklığı yapar"
+   },
+   {
+    "terim": "Hipokalsemi",
+    "aciklama": "Paratiroid hasarı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-7B688ECE",
+  "anki_guid": "N#_.;t5H]|",
+  "upstream_nid": 1793898115134,
+  "status": "raw",
+  "text": "Sporadik medüller tiroid kanserlerinde {{c1::RET protoonkogen mutasyonu::genetik belirteç}} hastaların tümünde değil, sadece ailesel formlarda (MEN 2) germline mutasyon olarak bulunur.",
+  "spot": "RET mutasyonu MEN 2 sendromlarında germline olarak bulunurken sporadik vakalarda görülmez.",
+  "ayirici": [
+   {
+    "terim": "MEN 2A",
+    "aciklama": "Medüller tiroid, feokromositoma ve paratiroid hiperplazisi."
+   },
+   {
+    "terim": "MEN 2B",
+    "aciklama": "Medüller tiroid, feokromositoma ve mukozal nöromalar."
+   }
+  ],
+  "kodlama": "RET = RE-T tiroid kanseri (MEN 2).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::09_Endokrin_Sistem_Patolojisi::01_Hipofiz_Tiroid_Tiroiditler_Karsinomlar_ve_Paratiroid_Patolojisi",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-8E3F86BA",
+  "anki_guid": "gIUx&k{?wM",
+  "upstream_nid": 1793898349424,
+  "status": "raw",
+  "text": "Hürthle hücreli tiroid karsinomu, foliküler karsinomun bir varyantı olup genellikle {{c1::Radyoaktif iyot::Tedavi Yöntemi}} tutulumu göstermemesi ile karakterizedir.",
+  "spot": "Hürthle hücreleri, mitokondri zengini onkositik hücrelerdir.",
+  "ayirici": [
+   {
+    "terim": "Multifokalite",
+    "aciklama": "Hürthle hücreli kanserlerde daha sık"
+   },
+   {
+    "terim": "Lenf nodu metastazı",
+    "aciklama": "Papiller kanserde daha sık"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::09_Endokrin_Sistem_Patolojisi::01_Hipofiz_Tiroid_Tiroiditler_Karsinomlar_ve_Paratiroid_Patolojisi",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-842FE4C9",
+  "anki_guid": "COnX8zMb}S",
+  "upstream_nid": 1793898349431,
+  "status": "raw",
+  "text": "Tiroid ultrasonografisinde nodülün benign olduğunu düşündüren en önemli bulgu {{c1::Saf kistik::Ultrason Bulgusu}} yapıda olmasıdır.",
+  "spot": "Solid, hipoekojen, mikrokalsifikasyon içeren nodüller malignite açısından şüphelidir.",
+  "ayirici": [
+   {
+    "terim": "Mikrokalsifikasyon",
+    "aciklama": "Malignite riski yüksek"
+   },
+   {
+    "terim": "Hipoekojenite",
+    "aciklama": "Malignite riski yüksek"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-88463B4C",
+  "anki_guid": "F(r2E:KL`}",
+  "upstream_nid": 1793898582037,
+  "status": "raw",
+  "text": "Multipl endokrin neoplazi (MEN) sendromlarında görülen tiroid kanserleri ile ilişkili en önemli gen mutasyonu {{c1::RET::Klinik tanı / Belirteç / Tedavi}} proto-onkogenidir.",
+  "spot": "RET proto-onkogen mutasyonları, MEN 2 sendromlarında medüller tiroid karsinomu gelişiminden sorumludur.",
+  "ayirici": [
+   {
+    "terim": "BRAF mutasyonu",
+    "aciklama": "Papiller tiroid karsinomu ile ilişkili genetik değişikliktir."
+   },
+   {
+    "terim": "RAS mutasyonu",
+    "aciklama": "Foliküler tiroid karsinomu ile ilişkili genetik değişikliktir."
+   }
+  ],
+  "kodlama": "RET = Medüller tiroid, MEN 2A/2B.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::09_Endokrin_Sistem_Patolojisi::02_Adrenal_Korteks_Feokromositoma_Nöroblastom_Endokrin_Pankreas_ve_MEN",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-6B75D380",
+  "anki_guid": "MAPvHq+UC0",
+  "upstream_nid": 1793898582045,
+  "status": "raw",
+  "text": "İnce iğne aspirasyon biyopsisi sonucu \"foliküler neoplazm\" olarak gelen tiroid nodüllerinde kesin tanı ve tedavi için {{c1::tiroid lobektomi::Cerrahi Prosedür}} yapılması gerekir.",
+  "spot": "Foliküler neoplazm tanısı sitolojik olarak maligniteyi dışlayamadığı için histopatolojik tanı amaçlı lobektomi gerekir.",
+  "ayirici": [
+   {
+    "terim": "Papiller karsinom",
+    "aciklama": "İİAB ile tanı konulabilir, total tiroidektomi yapılır."
+   },
+   {
+    "terim": "Anaplastik karsinom",
+    "aciklama": "İİAB ile tanı konulur, cerrahi genellikle palyatiftir."
+   }
+  ],
+  "kodlama": "Foliküler = Lobektomi (tanısal cerrahi).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-DCA45E05",
+  "anki_guid": "jW**Xub=e`",
+  "upstream_nid": 1793898689185,
+  "status": "raw",
+  "text": "Tiroid kanseri cerrahisinde superior veya anterior mediastinal lenf nodları {{c1::VII::Lenf nodu düzeyi}} düzeyinde yer alır.",
+  "spot": "Boyun lenf nodu diseksiyonu anatomik seviyelendirmesi.",
+  "ayirici": [
+   {
+    "terim": "VI",
+    "aciklama": "Santral kompartman"
+   },
+   {
+    "terim": "V",
+    "aciklama": "Posterior üçgen"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-799BF9BE",
+  "anki_guid": "E84W:NGJ.6",
+  "upstream_nid": 1793898709147,
+  "status": "raw",
+  "text": "Modifiye Duke kriterlerine göre {{c1::majör arteriyel emboli::Klinik Bulgusu}} majör bir tanı kriteri olarak kabul edilmez.",
+  "spot": "Majör kriterler kan kültürü pozitifliği ve ekokardiyografik endokardit bulgularıdır.",
+  "ayirici": [
+   {
+    "terim": "Majör Kriter",
+    "aciklama": "Pozitif kan kültürü"
+   },
+   {
+    "terim": "Minör Kriter",
+    "aciklama": "Vasküler fenomenler"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-E7EE56F6",
+  "anki_guid": "N;X{a42dO/",
+  "upstream_nid": 1794003151598,
+  "status": "raw",
+  "text": "Böbrek kistleri, serebellar hemanjiyoblastom, renal hücreli kanser ve feokromasitoma birlikteliği ile karakterize herediter kanser sendromu {{c1::Von Hippel-Lindau sendromu::Klinik tablo / Hastalık}} olarak adlandırılır ve tablolarda {{c2::medüller tiroid kanseri::Klinik tanı / Belirteç / Tedavi}} görülmez.",
+  "spot": "VHL tümör baskılayıcı genindeki mutasyonlar sonucu berrak hücreli renal kanser ve nöroendokrin tümörler sıklıkla gelişir.",
+  "ayirici": [
+   {
+    "terim": "Medüller tiroid kanseri",
+    "aciklama": "Multiple Endokrin Neoplazi (MEN) sendromlarında izlenir."
+   },
+   {
+    "terim": "Nefronofitizis",
+    "aciklama": "Tümörogenez ile ilişkili olmayan kistik böbrek hastalığıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::09_Endokrin_Sistem_Patolojisi::01_Hipofiz_Tiroid_Tiroiditler_Karsinomlar_ve_Paratiroid_Patolojisi",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-2D5D0433",
+  "anki_guid": "qpYEz(bIK^",
+  "upstream_nid": 1794005251604,
+  "status": "raw",
+  "text": "Total tiroidektomi sonrası gelişen {{c1::hipotiroidi::Klinik tanı / Belirteç / Tedavi}} tablosunda, dokulardaki hidrofilik birikim ve su retansiyonu nedeniyle {{c2::hiponatremi::Elektrolit Bozukluğu}} görülebilir.",
+  "spot": "Tiroid hormonu eksikliği renal serbest su atılımını azaltır ve ADH salınımını tetikleyebilir.",
+  "ayirici": [
+   {
+    "terim": "Adrenal yetmezlik",
+    "aciklama": "Hiponatremiye eşlik eden hiperkalemi ve hipotansiyon ile ayrılır."
+   },
+   {
+    "terim": "SIADH",
+    "aciklama": "Hipotiroidi dışı hiponatremi nedenidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-6ED2A894",
+  "anki_guid": "cgyOBf3Y?a",
+  "upstream_nid": 1794005311590,
+  "status": "raw",
+  "text": "Tiroid nodülü olan hastalarda {{c1::baş-boyun bölgesine radyasyon öyküsü::Risk Faktörü}} ve {{c2::hızlı büyüyen boyun kitlesi::Risk Faktörü}} malignite açısından yüksek risk taşır.",
+  "spot": "İyonize radyasyon tiroid epitelinde mutasyonlara yol açarak karsinogenezi tetikler.",
+  "ayirici": [
+   {
+    "terim": "Vokal kord paralizisi",
+    "aciklama": "Maligniteyi telkin eden fizik muayene bulgusudur."
+   },
+   {
+    "terim": "Fikse nodül",
+    "aciklama": "İnvazyon göstergesidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-054D4042",
+  "anki_guid": "LQrWfJ<HiR",
+  "upstream_nid": 1794005311599,
+  "status": "raw",
+  "text": "İyi diferansiye {{c1::papiller tiroid kanseri::Klinik tanı / Belirteç / Tedavi}} ve {{c2::foliküler tiroid kanseri::Klinik tanı / Belirteç / Tedavi}} cerrahi sonrası radyoaktif iyot ablasyonuna en iyi yanıt veren tiplerdir.",
+  "spot": "İyi diferansiye tümörler iyot tutma kapasitesini korurlar.",
+  "ayirici": [
+   {
+    "terim": "Anaplastik kanser",
+    "aciklama": "Radyoaktif iyot tedavisine yanıt vermez."
+   },
+   {
+    "terim": "Medüller kanser",
+    "aciklama": "İyot tutmaz, cerrahi tedavi esastır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::09_Endokrin_Sistem_Patolojisi::01_Hipofiz_Tiroid_Tiroiditler_Karsinomlar_ve_Paratiroid_Patolojisi",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-EF1F76C8",
+  "anki_guid": "fsT^hK]r-w",
+  "upstream_nid": 1794012211621,
+  "status": "raw",
+  "text": "Hiperglisemi durumunda plazma glikozundaki normal üstü her 100 mg/dl artış için sodyum konsantrasyonunda {{c1::1.6 mEq/L::Konsantrasyon Değişimi}} azalma görülür.",
+  "spot": "Hücre dışı bölgede artan osmolaliteyi dengelemek için su hücre içinden dışarı geçer ve dilüsyonel hiponatremi oluşur.",
+  "ayirici": [
+   {
+    "terim": "0.6 mEq/L",
+    "aciklama": "Yanlış oran"
+   },
+   {
+    "terim": "2.6 mEq/L",
+    "aciklama": "Yanlış oran"
+   },
+   {
+    "terim": "3.6 mEq/L",
+    "aciklama": "Yanlış oran"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-C2A8FA28",
+  "anki_guid": "Jf6uE@xeG7",
+  "upstream_nid": 1794012301764,
+  "status": "raw",
+  "text": "Plazma potasyum konsantrasyonunun {{c1::3.5 mEq/L::Sınır Değer}} seviyesinin altına düşmesi durumu cerrahi hastalarında sık görülen {{c2::hipokalemi::Elektrolit Bozukluğu}} olarak tanımlanır.",
+  "spot": "Potasyum, hücre içi ana katyon olup asit-baz dengesinin sürdürülmesinde ve nöromüsküler iletimde hayati görev üstlenir.",
+  "ayirici": [
+   {
+    "terim": "Hiperkalemi",
+    "aciklama": "Plazma potasyum düzeyinin yüksek olmasıdır."
+   },
+   {
+    "terim": "Normokalemi",
+    "aciklama": "Normal elektrolit sınırlarıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-C93087FF",
+  "anki_guid": "t>Y@Oi[)BF",
+  "upstream_nid": 1794012301784,
+  "status": "raw",
+  "text": "Şiddetli hiperpotasemi tablosunda elektrokardiyografide gözlenen en erken ve tipik bulgu {{c1::sivrileşmiş T dalgaları::EKG Bulgusu}} olarak karşımıza çıkar.",
+  "spot": "Hücre dışı potasyum artışı repolarizasyon fazını hızlandırarak T dalgalarının sivrileşmesine ve QRS kompleksinin genişlemesine neden olur.",
+  "ayirici": [
+   {
+    "terim": "U dalgası",
+    "aciklama": "Hipokaleminin karakteristik EKG bulgusudur."
+   },
+   {
+    "terim": "Kısa QT",
+    "aciklama": "Hiperkalsemide izlenir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-5E4C1FCE",
+  "anki_guid": "D6XwH9LGG,",
+  "upstream_nid": 1794012481807,
+  "status": "raw",
+  "text": "Sağlıklı bireylerde iskelet kası ve akciğerde yoğun şekilde sentezlendiği için {{c1::esansiyel amino asit::Cerrahi patoloji / Yaklaşım}} olarak kabul edilmeyen, lenfosit ve makrofajlar için önemli bir yakıt kaynağı olan molekül {{c2::Glutamin::Cerrahi patoloji / Yaklaşım}} maddesidir.",
+  "spot": "Glutamin, glutatyonun öncülüdür ve özellikle bölünen hücreler ile immünositler için majör bir enerji kaynağıdır.",
+  "ayirici": [
+   {
+    "terim": "Esansiyel Amino Asitler",
+    "aciklama": "Vücutta sentezlenemeyen, diyetle mutlaka alınması gereken amino asitlerdir."
+   },
+   {
+    "terim": "Glutamin",
+    "aciklama": "Non-esansiyel yapıda olmasına rağmen kritik hastalıklarda tükenir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-FB18D084",
+  "anki_guid": "nrrT#8FDiK",
+  "upstream_nid": 1794012481825,
+  "status": "raw",
+  "text": "Ameliyattan 7 gün önce başlanıp 7 gün sonrasına kadar immünonütrisyon önerilen hasta grupları arasında {{c1::kanser nedeniyle boyun cerrahisi geçirenler::Fizyolojik mekanizma / Yapı}} ve şiddetli malnütrisyonu olan olgular yer alır.",
+  "spot": "Erken dönemde başlanan immünonütrisyon perioperatif komplikasyon riskini ve enfeksiyon oranlarını azaltır.",
+  "ayirici": [
+   {
+    "terim": "Hafif Sepsis",
+    "aciklama": "APACHE skoru düşük olanlar farklı kategoridedir."
+   },
+   {
+    "terim": "Elektif Küçük Cerrahiler",
+    "aciklama": "Rutin immünonütrisyon endikasyonu yoktur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-6F9C6324",
+  "anki_guid": "x4PxVVZiMN",
+  "upstream_nid": 1794012481853,
+  "status": "raw",
+  "text": "Şok gelişimini takiben pitüiter bezden adrenal korteksi uyarmak üzere salgılanan ön hipofiz hormonu {{c1::ACTH::Cerrahi patoloji / Yaklaşım}} olarak adlandırılır.",
+  "spot": "Paraventriküler nükleuslardan salınan CRH, ön hipofizi uyararak adrenokortikotropik hormon sekresyonunu tetikler.",
+  "ayirici": [
+   {
+    "terim": "Kortizol",
+    "aciklama": "Adrenal korteks kaynaklı efektör hormondur."
+   },
+   {
+    "terim": "Renin",
+    "aciklama": "Böbrek juxtaglomerüler aygıttan salınır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-C349BE17",
+  "anki_guid": "Ol-:P,zS&%",
+  "upstream_nid": 1794012481895,
+  "status": "raw",
+  "text": "Travma sonrası hipofiz-adrenal aksından bağımsız olarak ilk yükselen hormon {{c1::Adrenalin::Cerrahi patoloji / Yaklaşım}} iken, aksa bağımlı olarak ilk yükselen steroid {{c2::Kortizol::Cerrahi patoloji / Yaklaşım}} maddesidir.",
+  "spot": "Sempatik sinir sisteminin akut uyarısı ile medülla sürrenalden katekolaminler salınırken, kortizol HHA aksı üzerinden salgılanır.",
+  "ayirici": [
+   {
+    "terim": "Katekolaminler",
+    "aciklama": "Sinyal iletimi milisaniyeler içinde gerçekleşir."
+   },
+   {
+    "terim": "Kortizol Yanıtı",
+    "aciklama": "Hipofizer ACTH uyarısına bağımlıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-50963453",
+  "anki_guid": "N!6#t7|g0E",
+  "upstream_nid": 1794012652330,
+  "status": "raw",
+  "text": "Yoğun bakım hastalarında komplikasyon riskini azaltmak amacıyla kan glikoz düzeyinin {{c1::80-110 mg/dL::Kan Glikoz Aralığı}} arasında tutulması mortaliteyi belirgin oranda azaltmaktadır.",
+  "spot": "Sıkı glisemik kontrol, kritik hastalarda hücresel fonksiyonları korur ve inflamatuar yanıtı baskılayarak yaşam şansını artırır.",
+  "ayirici": [
+   {
+    "terim": "Yüksek glisemi",
+    "aciklama": "İmmün fonksiyonları bozar ve infeksiyon riskini artırır."
+   },
+   {
+    "terim": "Liberal kontrol",
+    "aciklama": "Yüksek mortalite ile ilişkilidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-0487CAF9",
+  "anki_guid": "j;yCn=c<Js",
+  "upstream_nid": 1794012781973,
+  "status": "raw",
+  "text": "Kanser invazyonunda plazminojeni plazmine çevirerek hücreler arası matriksi parçalayan iki temel medyatörden biri olan {{c1::ürokinaz::Cerrahi patoloji / Yaklaşım}} sürece katkı sağlar.",
+  "spot": "Ürokinaz türü plazminojen aktivatörleri bazal membranı yıkarak metastaz ve lokal yayılımı kolaylaştırır.",
+  "ayirici": [
+   {
+    "terim": "E-kaderin",
+    "aciklama": "Hücre adezyon molekülüdür."
+   },
+   {
+    "terim": "İntegrin",
+    "aciklama": "Matriks reseptörüdür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-1A5B66A3",
+  "anki_guid": "frkTE!.~gz",
+  "upstream_nid": 1794013171826,
+  "status": "raw",
+  "text": "PTEN mutasyonu ile karakterize {{c1::Cowden sendromu::Klinik tablo / Hastalık}}, hastalarında özellikle {{c2::foliküler tiroid kanseri::Cerrahi patoloji / Yaklaşım}} gelişimi ile birliktelik gösterir.",
+  "spot": "Fosfataz ve tensin homologu kaybı PI3K/AKT yolunu sürekli aktive ederek çoklu organ hamartom ve malignitelerine yol açar.",
+  "ayirici": [
+   {
+    "terim": "Li-Fraumeni",
+    "aciklama": "p53 mutasyonu ile ilişkilidir"
+   },
+   {
+    "terim": "Muir-Torre",
+    "aciklama": "MSH2/MLH1 mutasyonu görülür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::09_Endokrin_Sistem_Patolojisi::01_Hipofiz_Tiroid_Tiroiditler_Karsinomlar_ve_Paratiroid_Patolojisi",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-27034012",
+  "anki_guid": "O<Vg)y#BM<",
+  "upstream_nid": 1794013171834,
+  "status": "raw",
+  "text": "Mutasyonlarıyla gastrointestinal stromal tümörler ve papiller tiroid karsinomu ilişkili olan kinaz geni {{c1::BRAF::Cerrahi patoloji / Yaklaşım}}, melanom olgularının yarısında {{c2::Vemurafenib::Cerrahi patoloji / Yaklaşım}} gibi hedefe yönelik ajanlarla tedavi edilir.",
+  "spot": "MAPK/ERK sinyal yolağını aktive eden mutasyonlar tirozin kinaz inhibitörleri ile bloke edilebilir.",
+  "ayirici": [
+   {
+    "terim": "Tamoksifen",
+    "aciklama": "Hormon reseptör pozitif memede kullanılır"
+   },
+   {
+    "terim": "Trastuzumab",
+    "aciklama": "HER2 pozitif meme kanseri ilacıdır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::04_Solunum_Sistemi_ve_Hematopatoloji::02_Lenfoma_Lösemi_Miyelom_ve_Timus_Dalak_Patolojisi",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-BAE36F68",
+  "anki_guid": "f0%6;*&#nJ",
+  "upstream_nid": 1794013321846,
+  "status": "raw",
+  "text": "Tiroid kanseri cerrahisinde mediastinal nodların yer aldığı bölge boyun lenf nodu gruplarından {{c1::VII::Cerrahi patoloji / Yaklaşım}} düzey lenf nodlarıdır.",
+  "spot": "Yedinci düzey boyun lenf nodları üst mediastende, innominat arter üzerinde yer alan pretrakeal ve paratrakeal nodları kapsar.",
+  "ayirici": [
+   {
+    "terim": "Düzey VI",
+    "aciklama": "Santral boyun kompartmanı, pretrakeal nodlar"
+   },
+   {
+    "terim": "Düzey VII",
+    "aciklama": "Superior mediastinal lenf nodları"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-1EC1A1AB",
+  "anki_guid": "FuF4?eXY#_",
+  "upstream_nid": 1794013321855,
+  "status": "raw",
+  "text": "Tiroid patolojisi düşünülen hastalarda ilk olarak istenecek en güvenilir laboratuvar tetkiki {{c1::TSH::Cerrahi patoloji / Yaklaşım}} değerinin ölçülmesidir.",
+  "spot": "TSH, tiroid hormon düzeylerindeki minimal değişikliklere bile çok hassas yanıt veren en değerli tarama testidir.",
+  "ayirici": [
+   {
+    "terim": "TSH",
+    "aciklama": "İlk bakılması gereken tarama testidir"
+   },
+   {
+    "terim": "Serbest T3-T4",
+    "aciklama": "Subklinik ve klinik ayrımında kullanılır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-9CED89A6",
+  "anki_guid": "Iw63kJ@-EC",
+  "upstream_nid": 1794013351609,
+  "status": "raw",
+  "text": "Toksik multinodüler guatr zeminindeki nodüllerin otonomi kazanması sonucu oluşan hipertiroidi tablosu genellikle {{c1::ileri yaş::Demografi}} grubunda ve {{c2::kadınlarda::Demografi}} daha sık görülür.",
+  "spot": "Uzun süreli multinodüler guatr odakları zamanla TSH bağımsız hormone salgılama kapasitesi kazanır.",
+  "ayirici": [
+   {
+    "terim": "Göz bulguları",
+    "aciklama": "Toksik multinodüler guatrda görülmez."
+   },
+   {
+    "terim": "Tedavi",
+    "aciklama": "Total veya totale yakın tiroidektomidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-B2369F7E",
+  "anki_guid": "ky;:`69yn*",
+  "upstream_nid": 1794013351634,
+  "status": "raw",
+  "text": "Tirotoksikoz tablosunda tiroid sintigrafisinde radyoaktif iyot tutulumunun azaldığı durumlar arasında {{c1::subakut tiroidit::Cerrahi patoloji / Yaklaşım}} ve dışarıdan hormon alımına bağlı {{c2::iyatrojenik tirotoksikoz::Cerrahi patoloji / Yaklaşım}} yer alır.",
+  "spot": "Folikül depolarının yıkılması veya dış kaynaklı hormon varlığı RAI tutulumunu baskılar.",
+  "ayirici": [
+   {
+    "terim": "Graves",
+    "aciklama": "Yüksek RAI tutulumu gösterir."
+   },
+   {
+    "terim": "Toksik adenom",
+    "aciklama": "Nodüler artmış tutulum vardır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-3765E24E",
+  "anki_guid": "drf,w.%w<p",
+  "upstream_nid": 1794013381822,
+  "status": "raw",
+  "text": "Trachea basısı yapan ve tahta sertliğinde tiroid lezyonu varlığında akla gelen inflamatuar patoloji {{c1::Riedel tiroiditi::Cerrahi patoloji / Yaklaşım}}, cerrahi tedavi olarak ise {{c2::istmusa wedge rezeksiyonu::Cerrahi Tedavi}} gerektirir.",
+  "spot": "Riedel tiroiditi, çevre dokulara invaze olan ve hava yolunu daraltan fibrotik bir süreçtir.",
+  "ayirici": [
+   {
+    "terim": "Hashimoto tiroiditi",
+    "aciklama": "Medikal takip edilir"
+   },
+   {
+    "terim": "Subakut tiroidit",
+    "aciklama": "NSAİİ/steroid ile tedavi edilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-6A1C069A",
+  "anki_guid": "N(dg-~;MRa",
+  "upstream_nid": 1794013381827,
+  "status": "raw",
+  "text": "Tiroid nodülü değerlendirmesinde malignite şüphesini artıran en önemli ultrasonografik bulgulardan biri {{c1::mikrokalsifikasyon::USG Bulgusu}} ve {{c2::hipoekoik solid komponent::USG Bulgusu}} varlığıdır.",
+  "spot": "Solid hipoekoik yapılar ve kalsifikasyonlar papiller kanser riskini belirgin şekilde yükseltir.",
+  "ayirici": [
+   {
+    "terim": "Saf kistik nodül",
+    "aciklama": "Malignite riski %1'den düşüktür"
+   },
+   {
+    "terim": "İntranodüler vaskülarite",
+    "aciklama": "Tek başına yetersizdir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-384D931D",
+  "anki_guid": "b=wX$>~(Db",
+  "upstream_nid": 1794013381831,
+  "status": "raw",
+  "text": "Tiroid kanserleri için en güçlü çevresel risk faktörü anamnezde belirtilen {{c1::baş-boyun bölgesine radyasyon öyküsü::Risk Faktörü}}, yaş grubunda ise {{c2::elli yaş üstü erkek cinsiyet::Risk Faktörü}} durumudur.",
+  "spot": "İyonize radyasyon tiroid DNA'sında kırılmalara yol açarak malign transformasyon riskini belirgin artırır.",
+  "ayirici": [
+   {
+    "terim": "İyot eksikliği",
+    "aciklama": "Foliküler karsinom riskini artıran beslenme kaynaklı faktör."
+   },
+   {
+    "terim": "Aile öyküsü",
+    "aciklama": "Medüller karsinom için genetik yatkınlık oluşturan risk faktörü."
+   }
+  ],
+  "kodlama": "Radyasyon = Papiller karsinomun en güçlü çevresel risk faktörüdür.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-F7A44957",
+  "anki_guid": "x=pk)0i>p5",
+  "upstream_nid": 1794013381836,
+  "status": "raw",
+  "text": "Soliter tiroid nodüllerinin başlangıç değerlendirmesinde klinik muayene, USG ve TSH ölçümü rutin yapılırken, nüks takibinde kullanılan {{c1::tiroglobulin::Tümör Belirteci}}, tanı amacıyla {{c2::kesinlikle kullanılmaz::Klinik Yaklaşım}}.",
+  "spot": "Tiroglobulin sadece total tiroidektomi sonrası takip parametresi olarak değer taşır.",
+  "ayirici": [
+   {
+    "terim": "TSH",
+    "aciklama": "Fonksiyonel durumu gösterir"
+   },
+   {
+    "terim": "İİAB",
+    "aciklama": "Morfolojik tanı için şarttır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-F384F63D",
+  "anki_guid": "c:~#%kr(++",
+  "upstream_nid": 1794013381841,
+  "status": "raw",
+  "text": "Tiroid İnce İğne Aspirasyon Biyopsisi (İİAB) sınıflamasında Bethesda 1 sonucu {{c1::nondiyagnostik / yetersiz::Bethesda Sınıflaması}} anlamına gelirken, Bethesda 2 sonucu {{c2::benign lezyon::Bethesda Sınıflaması}} olarak raporlanır.",
+  "spot": "Bethesda sistemi, İİAB sonuçlarını malignite riskine göre standardize ederek cerrahi kararını kolaylaştırır.",
+  "ayirici": [
+   {
+    "terim": "Bethesda 3",
+    "aciklama": "Atipi veya önemi belirsiz foliküler lezyon tanısıdır."
+   },
+   {
+    "terim": "Bethesda 6",
+    "aciklama": "İİAB ile kesin malignite tanısı konulan gruptur."
+   }
+  ],
+  "kodlama": "1=Yetersiz, 2=Benign, 3=Atipi, 4=Foliküler, 5=Şüpheli, 6=Malign.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-A93AE163",
+  "anki_guid": "AmOa6YtC:)",
+  "upstream_nid": 1794013381847,
+  "status": "raw",
+  "text": "Bethesda 4 kategorisinde yer alan ve foliküler neoplazi şüphesi taşıyan nodüllerde kapsül ve damar invazyonunu değerlendirmek için ilk tercih edilen cerrahi yöntem {{c1::tiroid lobektomi::Cerrahi Tedavi}} ve {{c2::istmektomi::Cerrahi Tedavi}} işlemidir.",
+  "spot": "Adenom ile karsinom ayrımı sadece histopatolojik olarak invazyon varlığına bakılarak yapılır.",
+  "ayirici": [
+   {
+    "terim": "Total tiroidektomi",
+    "aciklama": "Kanser kesinleşirse tamamlanır"
+   },
+   {
+    "terim": "Radyoaktif iyot",
+    "aciklama": "Primer tedavi değildir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-C71D0EB2",
+  "anki_guid": "E)pi7BY<43",
+  "upstream_nid": 1794013381852,
+  "status": "raw",
+  "text": "Tiroid İİAB sonucunun Bethesda 5 gelmesi durumunda malignite oranı {{c1::yüzde elli ila yetmiş beş::Malignite Oranı}} arasında değiştiği için yaklaşım olarak {{c2::lobektomi veya total tiroidektomi::Cerrahi Tedavi}} uygulanır.",
+  "spot": "Bethesda 5 papiller karsinom kuşkusu taşır ve cerrahi endikasyon kesinlidir.",
+  "ayirici": [
+   {
+    "terim": "Bethesda 2",
+    "aciklama": "İzlem yeterlidir"
+   },
+   {
+    "terim": "Bethesda 6",
+    "aciklama": "Totale yakın tiroidektomi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-2FBFE745",
+  "anki_guid": "r%gqzOT*1F",
+  "upstream_nid": 1794013381857,
+  "status": "raw",
+  "text": "Tiroid nodülünde rekürren larengeal sinir paralizisi varlığı {{c1::sinir basısı bulgusu::Sinir / Nöral yapı}} olarak kabul edilir ve bu durum doğrudan {{c2::cerrahi tedavi endikasyonu::Fizyolojik mekanizma / Yapı}} oluşturur.",
+  "spot": "Rekürren larengeal sinir tutulumu, tümörün tiroid kapsülünü aşıp çevre dokulara invaze olduğunu gösterir.",
+  "ayirici": [
+   {
+    "terim": "Horner sendromu",
+    "aciklama": "Sempatik zincir tutulumu ile oluşan pitoz ve miyozis."
+   },
+   {
+    "terim": "Disfaji",
+    "aciklama": "Özofagus basısı sonucu oluşan yutma güçlüğü belirtisidir."
+   }
+  ],
+  "kodlama": "Ses kısıklığı = İnvaziv tiroid kanseri için kötü işarettir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-B166D15D",
+  "anki_guid": "eg5my!JiCJ",
+  "upstream_nid": 1794013381862,
+  "status": "raw",
+  "text": "Soliter tiroid nodülü yaklaşımında Bethesda 3 (AUS/FLUS) raporlanan olgularda en uygun güncel yaklaşım {{c1::üç ay sonra biyopsi tekrarı::Klinik Yaklaşım}} veya {{c2::moleküler test yapılması::Tanı Yöntemi}} şeklindedir.",
+  "spot": "AUS/FLUS belirsiz sitoloji grubudur ve genellikle tekrarlayan ince iğne aspirasyonu ile netleştirilir.",
+  "ayirici": [
+   {
+    "terim": "Hemen total tiroidektomi",
+    "aciklama": "Aşırı tedavi olur"
+   },
+   {
+    "terim": "Suppresyon tedavisi",
+    "aciklama": "Artık önerilmemektedir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-3B732F79",
+  "anki_guid": "lWF+/y4lbN",
+  "upstream_nid": 1794013381866,
+  "status": "raw",
+  "text": "Hürthle hücreli neoplazmlar sitolojik olarak foliküler neoplazi grubunda sınıflandırılır ve bu kitlelerde kesin tanı ile tedavi amacıyla {{c1::tiroid lobektomi::Cerrahi Tedavi}} veya {{c2::istenirse total tiroidektomi::Cerrahi Tedavi}} tercih edilir.",
+  "spot": "Hürthle hücreli lezyonlarda kapsül invazyonu ayrımı sitolojik olarak yapılamadığı için cerrahi eksizyon şarttır.",
+  "ayirici": [
+   {
+    "terim": "Foliküler adenom",
+    "aciklama": "Kapsül invazyonu olmayan benign foliküler neoplazidir."
+   },
+   {
+    "terim": "Foliküler karsinom",
+    "aciklama": "Kapsül veya damar invazyonu gösteren malign neoplazidir."
+   }
+  ],
+  "kodlama": "Hürthle hücreli = İİAB ile malign/benign ayrımı yapılamaz.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-E474AF08",
+  "anki_guid": "eO{kTK(_/m",
+  "upstream_nid": 1794013414340,
+  "status": "raw",
+  "text": "Önemi belirsiz atipi veya foliküler lezyon saptanan tiroid nodüllerinde uygun yaklaşım, dört ila altı hafta bekledikten sonra {{c1::ince iğne aspirasyon biyopsisi::İşlem}} işlemini tekrarlamaktır.",
+  "spot": "Sitolojide AUS/FLUS gelen olgularda benign malign ayrımı yapılamadığı için kısa sürede tekrarlayan biyopsi altın standart yaklaşımdır.",
+  "ayirici": [
+   {
+    "terim": "İkinci Biyopside AUS/FLUS",
+    "aciklama": "Lobektomi ve patolojik inceleme"
+   },
+   {
+    "terim": "Doğrudan Cerrahi",
+    "aciklama": "Başlangıçta önerilmez"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-92F04DEB",
+  "anki_guid": "HjL-I_F6R6",
+  "upstream_nid": 1794013414345,
+  "status": "raw",
+  "text": "Tiroid nodülü saptanan bir hastada ilk yapılması gereken tetkik, hastanın ötiroid olup olmadığını anlamak için {{c1::tiroid fonksiyon testleri ve TSH::Cerrahi patoloji / Yaklaşım}} bakmaktır.",
+  "spot": "Tiroid nodüllerinin yönetimine başlamadan önce mutlaka fonksiyonel durum ortaya konulmalı, tirotoksikoz bulgusu varsa sintigrafi öncelik kazanmalıdır.",
+  "ayirici": [
+   {
+    "terim": "Tiroid Sintigrafisi",
+    "aciklama": "Tiroid fonksiyon testleri yapıldıktan sonra düşünülür"
+   },
+   {
+    "terim": "Boyun BT",
+    "aciklama": "Nodül değerlendirmesinde rutin olarak ilk sırada yer almaz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-814FE4F6",
+  "anki_guid": "M5JFvg>P7k",
+  "upstream_nid": 1794013414350,
+  "status": "raw",
+  "text": "Tiroid nodülü olan bir hastada hipertiroidi saptanması durumunda tirotoksikoz nedenini aydınlatmak için öncelikle {{c1::tiroid sintigrafisi::Görüntüleme}} yapılmalıdır.",
+  "spot": "Hipertiroidik nodüllerde sıcak nodül saptanması kanser olasılığını oldukça düşürür ve gereksiz iğne biyopsisi yapılmasını önler.",
+  "ayirici": [
+   {
+    "terim": "Ötiroid Hasta",
+    "aciklama": "Doğrudan USG ve gerekirse İİAB yapılır"
+   },
+   {
+    "terim": "Hipotiroidi",
+    "aciklama": "Hashimoto zemininde lenfoma riski açısından incelenir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-5F3443A9",
+  "anki_guid": "dse:*d;B?k",
+  "upstream_nid": 1794013414354,
+  "status": "raw",
+  "text": "Soliter tiroid nodülü olan bir hastada ince iğne aspirasyon biyopsisi ile kesin tanısı konulamayan karsinom türleri arasında {{c1::foliküler karsinom::Kanser}} ve {{c2::Hürthle hücreli karsinom::Kanser}} yer alır.",
+  "spot": "Bu iki malignite tipinde tanı kapsül veya damar invazyonu ile konulduğundan sitolojik inceleme yetersiz kalır ve histolojik inceleme şarttır.",
+  "ayirici": [
+   {
+    "terim": "Papiller Kanser",
+    "aciklama": "İİAB ile kolaylıkla tanınır"
+   },
+   {
+    "terim": "Medüller Kanser",
+    "aciklama": "İİAB ve kalsitonin yüksekliği ile tanısı konur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::09_Endokrin_Sistem_Patolojisi::01_Hipofiz_Tiroid_Tiroiditler_Karsinomlar_ve_Paratiroid_Patolojisi",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-0BC50340",
+  "anki_guid": "M:S*grs7PT",
+  "upstream_nid": 1794013414359,
+  "status": "raw",
+  "text": "Tiroid nodülü bulunan ötiroid bir hastada nodülün solid yapıda ve hipoaktif karakterde olması durumunda kesin tanı için mutlaka {{c1::ince iğne aspirasyon biyopsisi::İşlem}} yapılmalıdır.",
+  "spot": "Hipoaktif nodüller malignite açısından yüksek risk taşıdığı için sitolojik değerlendirme şarttır.",
+  "ayirici": [
+   {
+    "terim": "Tru-cut biyopsi",
+    "aciklama": "Tiroid nodüllerinde rutin olarak önerilmez"
+   },
+   {
+    "terim": "TSH supresyon tedavisi",
+    "aciklama": "Tanısal amaçlı kullanılmaz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-61A80691",
+  "anki_guid": "e>b8c>urLX",
+  "upstream_nid": 1794013414368,
+  "status": "raw",
+  "text": "Papiller tiroid kanseri gelişiminde en önemli çevresel risk faktörü çocukluk çağında {{c1::radyasyona maruz kalma::Cerrahi patoloji / Yaklaşım}} öyküsüdür.",
+  "spot": "Baş boyun bölgesine düşük doz radyasyon uygulanması, yıllar sonra papiller tiroid kanseri gelişme riskini belirgin şekilde artırır.",
+  "ayirici": [
+   {
+    "terim": "Antitiroid ilaç kullanımı",
+    "aciklama": "Kanser riskini artırmaz"
+   },
+   {
+    "terim": "Levotiroksin kullanımı",
+    "aciklama": "Tedavi ve supresyon amaçlıdır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::09_Endokrin_Sistem_Patolojisi::01_Hipofiz_Tiroid_Tiroiditler_Karsinomlar_ve_Paratiroid_Patolojisi",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-1D56A419",
+  "anki_guid": "nJEjWH&3@|",
+  "upstream_nid": 1794013414373,
+  "status": "raw",
+  "text": "Ailesel adenomatöz polipozis sendromunda tiroid bezinde sıklıkla {{c1::kribriform-moruler::Kanser Varyantı}} patern gösteren {{c2::papiller tiroid karsinomu::Kanser}} gelişmektedir.",
+  "spot": "FAP hastalarında APC gen mutasyonuna eşlik eden benzersiz bir tiroid kanseri histolojisi görülür.",
+  "ayirici": [
+   {
+    "terim": "Cowden sendromu",
+    "aciklama": "PTK ve Hürthle hücreli tümörler görülür"
+   },
+   {
+    "terim": "Werner sendromu",
+    "aciklama": "Erişkin progeroid sendrom ve anaplastik kanser izlenir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::09_Endokrin_Sistem_Patolojisi::01_Hipofiz_Tiroid_Tiroiditler_Karsinomlar_ve_Paratiroid_Patolojisi",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-2C0480F2",
+  "anki_guid": "m74m<IJ+Z9",
+  "upstream_nid": 1794013414378,
+  "status": "raw",
+  "text": "Tiroid kanseri tiplerinin görülme sıklığının en çoktan en aza doğru sıralamasında ilk sırada {{c1::papiller karsinom::Kanser}}, son sırada ise {{c2::anaplastik karsinom::Kanser}} yer alır.",
+  "spot": "Papiller kanser tüm tiroid malignitelerinin yaklaşık yüzde seksenini oluştururken, anaplastik kanser en nadir ancak en agresif olanıdır.",
+  "ayirici": [
+   {
+    "terim": "Foliküler karsinom",
+    "aciklama": "Yaklaşık yüzde on oranında görülür"
+   },
+   {
+    "terim": "Medüller karsinom",
+    "aciklama": "Yaklaşık yüzde beş oranında görülür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-53D66A8E",
+  "anki_guid": "xy!|kQOoU4",
+  "upstream_nid": 1794013414387,
+  "status": "raw",
+  "text": "Tiroid neoplazmları gelişiminde rol oynayan en önemli tirozin kinaz aktiviteli membran reseptör onkogeni {{c1::RET::Cerrahi patoloji / Yaklaşım}} genidir.",
+  "spot": "RET proto-onkojeni, hücre içi sinyal iletimini düzenleyen tirozin kinaz reseptörünü kodlayan gendir.",
+  "ayirici": [
+   {
+    "terim": "BRAF",
+    "aciklama": "Papiller tiroid kanserinde en sık görülen mutasyondur."
+   },
+   {
+    "terim": "RAS",
+    "aciklama": "Foliküler tiroid kanserinde sık görülen mutasyon tipidir."
+   }
+  ],
+  "kodlama": "RET = Medüller karsinomun genetik anahtarıdır.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-FF615231",
+  "anki_guid": "wap3M[{}W=",
+  "upstream_nid": 1794013414391,
+  "status": "raw",
+  "text": "Cowden sendromunda görülen genetik mutasyon {{c1::PTEN::Cerrahi patoloji / Yaklaşım}} iken, FAP sendromunda sorumlu gen {{c2::APC::Cerrahi patoloji / Yaklaşım}} olarak bildirilmiştir.",
+  "spot": "Bu genetik sendromlar multisistemik hamartomatöz lezyonlar ve belirli tiroid kanseri alt tipleri ile karakterizedir.",
+  "ayirici": [
+   {
+    "terim": "WRN gen",
+    "aciklama": "Werner sendromundan sorumludur"
+   },
+   {
+    "terim": "PRKAR1A",
+    "aciklama": "Carney kompleks tip 1 ile ilişkilidir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-70FC281D",
+  "anki_guid": "l]k.uwJap]",
+  "upstream_nid": 1794013414396,
+  "status": "raw",
+  "text": "Carney kompleks tip 1 sendromunda görülen genetik bozukluk {{c1::PRKAR1A::Cerrahi patoloji / Yaklaşım}} mutasyonu olup, McCune-Albright sendromunda ise {{c2::GNAS1::Cerrahi patoloji / Yaklaşım}} mutasyonu rol oynar.",
+  "spot": "Endokrin bezleri etkileyen bu genetik sendromlar kendine özgü deri bulguları ve tiroid tümörleri ile birliktedir.",
+  "ayirici": [
+   {
+    "terim": "DICER1 sendromu",
+    "aciklama": "Multinodüler guatr ve tiroid kanserleri görülür"
+   },
+   {
+    "terim": "GNAS1 mutasyonu",
+    "aciklama": "Polistotik fibröz displazi yapar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-631A3E6B",
+  "anki_guid": "Lpg,V-3*=V",
+  "upstream_nid": 1794013414401,
+  "status": "raw",
+  "text": "Tiroid kanserlerinin gelişiminde rol oynayan {{c1::BRAF::Cerrahi patoloji / Yaklaşım}} mutasyonu özellikle kötü diferansiye ve anaplastik tiroid kanserlerinde sık izlenir.",
+  "spot": "Sinyal iletim yollarında rol alan BRAF mutasyonu agresif tiroid malignitelerinin göstergesidir.",
+  "ayirici": [
+   {
+    "terim": "TSH-R",
+    "aciklama": "Hiperfonksiyone adenomlar ile ilişkilidir"
+   },
+   {
+    "terim": "Gsa",
+    "aciklama": "Foliküler adenom ve hipertiroidi patogenezinde rol alır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::04_Solunum_Sistemi_ve_Hematopatoloji::02_Lenfoma_Lösemi_Miyelom_ve_Timus_Dalak_Patolojisi",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-467430B1",
+  "anki_guid": "xi7aKu/q6:",
+  "upstream_nid": 1794013777037,
+  "status": "raw",
+  "text": "Tiroidin {{c1::Papiller::Kanser tipi}} karsinomu en sık görülen tür olup, yayılımını öncelikle {{c2::lenfatik::Yayılım yolu}} yolla servikal nodlara yapar.",
+  "spot": "Papiller karsinom lenfofilik karakterdedir; uzak organ metastazı (hematojen) nadirdir ve en sık akciğere olur.",
+  "ayirici": [
+   {
+    "terim": "Hematojen yayılım",
+    "aciklama": "Folliküler karsinomda baskındır."
+   },
+   {
+    "terim": "Prognoz",
+    "aciklama": "Papiller karsinomda mükemmeldir (>%95 sağkalım)."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-280F8962",
+  "anki_guid": "O/6N;vY7J:",
+  "upstream_nid": 1794013777044,
+  "status": "raw",
+  "text": "Papiller tiroid kanseri tanısında patognomonik kabul edilen mikroskobik bulgular {{c1::Psammom cisimcikleri::Histolojik bulgu}} ve {{c2::Orphan Annie::Histolojik bulgu}} çekirdek görünümüdür.",
+  "spot": "Papiller karsinomda çekirdek içi inklüzyonlar ve kalsifikasyonlar tanısal histolojik belirteçlerdir.",
+  "ayirici": [
+   {
+    "terim": "Folliküler karsinom",
+    "aciklama": "Psammom cisimciği görülmez, damar invazyonu ile tanınır."
+   },
+   {
+    "terim": "Medüller karsinom",
+    "aciklama": "Amiloid birikimi ile karakterize nöroendokrin tümördür."
+   }
+  ],
+  "kodlama": "Orphan Annie = Boş görünümlü, temiz çekirdekli hücrelerdir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::01_Hücre_Hasarı_İnflamasyon_Onarım_ve_Hemodinamik_Bozukluklar::01_Hücresel_Adaptasyonlar_Hücre_Hasarı_Nekroz_Apoptoz_ve_Birikimler",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-29241490",
+  "anki_guid": "LvLQ{GHwd*",
+  "upstream_nid": 1794013777050,
+  "status": "raw",
+  "text": "Diferansiye tiroid kanseri cerrahisi sonrası nüksü önlemek için {{c1::tiroksin (T4)::Segment / Kranial seviye}} verilerek {{c2::TSH süpresyonu::Cerrahi patoloji / Yaklaşım}} hedeflenmelidir.",
+  "spot": "Papiller ve folliküler hücreler TSH reseptörü içerir; TSH'ın baskılanması tümör büyüme uyarısını ortadan kaldırır.",
+  "ayirici": [
+   {
+    "terim": "Düşük risk hedefi",
+    "aciklama": "TSH 0.1-0.5 mU/L."
+   },
+   {
+    "terim": "Yüksek risk hedefi",
+    "aciklama": "TSH <0.1 mU/L."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-C9D4F7AB",
+  "anki_guid": "H/i!6mKp|;",
+  "upstream_nid": 1794013777055,
+  "status": "raw",
+  "text": "Tiroid malignitelerinden {{c1::Papiller karsinom::Kanser tipi}} radyasyon maruziyeti ile ilişkiliyken, {{c2::Folliküler karsinom::Kanser tipi}} iyot eksikliği olan bölgelerde daha sıktır.",
+  "spot": "Papiller karsinom radyasyonla, foliküler karsinom ise kronik TSH uyarısı ile ilişkilidir.",
+  "ayirici": [
+   {
+    "terim": "Medüller karsinom",
+    "aciklama": "C hücrelerinden köken alan kalsitonin salgılayan tümördür."
+   },
+   {
+    "terim": "Anaplastik karsinom",
+    "aciklama": "İleri yaşta görülen, çok hızlı büyüyen tümördür."
+   }
+  ],
+  "kodlama": "Papiller = Radyasyon, Foliküler = İyot eksikliği.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-B69F390D",
+  "anki_guid": "x18K[Ao8z6",
+  "upstream_nid": 1794013777060,
+  "status": "raw",
+  "text": "Papiller tiroid kanserinde {{c1::servikal lenf nodu metastazı::Klinik durum}} varlığı, diğer birçok kanserin aksine {{c2::sağkalım ve prognoz::Klinik parametre}} üzerinde belirgin bir olumsuz etki yaratmaz.",
+  "spot": "PTC'de lenf nodu tutulumu bölgesel kontrolü zorlaştırsa da mortaliteyi (ölüm oranını) anlamlı düzeyde değiştirmez.",
+  "ayirici": [
+   {
+    "terim": "Uzak metastaz",
+    "aciklama": "Prognozu en çok kötüleştiren faktördür."
+   },
+   {
+    "terim": "Yaş",
+    "aciklama": "Tanı anındaki en önemli prognostik kriterdir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::09_Endokrin_Sistem_Patolojisi::01_Hipofiz_Tiroid_Tiroiditler_Karsinomlar_ve_Paratiroid_Patolojisi",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-52BE6A6C",
+  "anki_guid": "NH#0lCkO+R",
+  "upstream_nid": 1794013777065,
+  "status": "raw",
+  "text": "{{c1::Folliküler tiroid karsinomu::Kanser tipi}} tanısı İİAB ile konulamaz; kesin tanı için {{c2::kapsül veya damar invazyonu::Patolojik kriter}} gösterilmesi şarttır.",
+  "spot": "İnce iğne aspirasyonu sadece hücresel atipiyi görür; folliküler adenom ile karsinom ayrımı ancak histopatolojik kesitte kapsül bütünlüğünün incelenmesiyle yapılır.",
+  "ayirici": [
+   {
+    "terim": "Frozen section",
+    "aciklama": "Genellikle kapsül invazyonunu göstermede yetersiz kalır."
+   },
+   {
+    "terim": "Tedavi yaklaşımı",
+    "aciklama": "Şüpheli İİAB'de önce tanısal lobektomi yapılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-8C2253C6",
+  "anki_guid": "qBu3)ge2Ba",
+  "upstream_nid": 1794013777074,
+  "status": "raw",
+  "text": "{{c1::Hurthle hücreli karsinom::Kanser tipi}}, yüksek multifokalite ve agresif seyri nedeniyle cerrahide {{c2::rutin santral boyun disseksiyonu::Cerrahi işlem}} gerektiren bir tümördür.",
+  "spot": "Hurthle hücreli kanser, folliküler kanserin bir alt tipi sayılsa da lenfatik yayılım ve uzak metastaz potansiyeli çok daha yüksektir.",
+  "ayirici": [
+   {
+    "terim": "RAI tutulumu",
+    "aciklama": "Hurthle hücreli kanserde genellikle çok düşüktür."
+   },
+   {
+    "terim": "Histoloji",
+    "aciklama": "Bol asidofilik granüler sitoplazmalı oksifilik hücreler."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları",
+   "tus_king::11_Kucuk_Stajlar::06_Kulak_Burun_Boğaz_KBB::02_Rinoloji_Farenks_Larenks_ve_Baş_Boyun_Tümörleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-5E61270B",
+  "anki_guid": "C3YlX#S8|(",
+  "upstream_nid": 1794013777084,
+  "status": "raw",
+  "text": "Tiroidin {{c1::Folliküler::Kanser tipi}} karsinomu, maligniteler arasında {{c2::hipertiroidi::Klinik durum}} ile birlikte görülme olasılığı en yüksek olan türdür.",
+  "spot": "Çoğu tiroid kanseri soğuk nodül olarak başvursa da, folliküler kanser nadiren fonksiyonel olup hipertiroidiye yol açabilir.",
+  "ayirici": [
+   {
+    "terim": "Lenf nodu metastazı",
+    "aciklama": "FTC'de %10'un altındadır."
+   },
+   {
+    "terim": "Yayılım",
+    "aciklama": "Kemik ve akciğere hematojen yolla sık metastaz yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-80EA6A2A",
+  "anki_guid": "uMemq|@]5~",
+  "upstream_nid": 1794013777091,
+  "status": "raw",
+  "text": "Diferansiye tiroid kanserlerinde prognozu belirleyen {{c1::MACIS::Skorlama sistemi}} skorlaması; metastaz, yaş, {{c2::rezeksiyonun tamlığı::Kriter}}, invazyon ve boyutu temel alır.",
+  "spot": "MACIS, cerrahi sonrası (postoperatif) verileri de içeren en kapsamlı prognostik sistemlerden biridir.",
+  "ayirici": [
+   {
+    "terim": "AMES",
+    "aciklama": "Metastaz, Yaş, Evre (Boyut/İnvazyon)."
+   },
+   {
+    "terim": "AGES",
+    "aciklama": "Yaş, Grade, Evre, Boyut."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-5D3D0E02",
+  "anki_guid": "ps_RM}(:<$",
+  "upstream_nid": 1794013777099,
+  "status": "raw",
+  "text": "Psammom cisimcikleri görülen dört temel malignite; {{c1::Papiller tiroid karsinomu::Kanser}}, {{c2::Menenjiyom::Kanser}}, over seröz kistadenokarsinomu ve malign mezotelyomadır.",
+  "spot": "Psammom cisimcikleri, tümör hücrelerinin nekrozu sonrası oluşan konsantrik kalsifikasyon odaklarıdır.",
+  "ayirici": [
+   {
+    "terim": "Kazeifikasyon nekrozu",
+    "aciklama": "Tüberkülozda görülen peynirimsi doku yıkımıdır."
+   },
+   {
+    "terim": "Distrofik kalsifikasyon",
+    "aciklama": "Hasarlı dokularda kalsiyum birikimi ile oluşan sertleşmedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::09_Endokrin_Sistem_Patolojisi::01_Hipofiz_Tiroid_Tiroiditler_Karsinomlar_ve_Paratiroid_Patolojisi",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-9BA647BD",
+  "anki_guid": "Kr*9>y:(Ut",
+  "upstream_nid": 1794013777107,
+  "status": "raw",
+  "text": "Papiller tiroid kanserinde {{c1::total tiroidektomi::Cerrahi işlem}} tercih edilmesinin ana nedeni, tümörün yüksek oranda {{c2::multisentrik::Klinik özellik}} (birden fazla odak) göstermesidir.",
+  "spot": "Multisentrik yerleşim, tümörün bezin farklı bölgelerinde eş zamanlı gelişme eğilimini ifade eder.",
+  "ayirici": [
+   {
+    "terim": "Unisentrik",
+    "aciklama": "Sadece tek bir odakta sınırlı kalan tümör yapısıdır."
+   },
+   {
+    "terim": "İnvaziv",
+    "aciklama": "Çevre dokulara yayılan agresif tümör karakteridir."
+   }
+  ],
+  "kodlama": "Multisentrik = Total tiroidektomi gerektirir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-E0E256AD",
+  "anki_guid": "Pcd#Ih442;",
+  "upstream_nid": 1794013777115,
+  "status": "raw",
+  "text": "Tiroid {{c1::lenfoması::Kanser tipi}} ve {{c2::Anaplastik karsinom::Kanser tipi}} genellikle hızlı büyüyen kitle ile başvurur ve her ikisinin tanısı İİAB ile konulabilir.",
+  "spot": "Hızlı büyüyen kitle, tiroidin agresif maligniteleri veya lenfoproliferatif hastalıkları için uyarıcıdır.",
+  "ayirici": [
+   {
+    "terim": "Subakut tiroidit",
+    "aciklama": "Hızlı büyüyen, ağrılı ve sert tiroid kitlesidir."
+   },
+   {
+    "terim": "Tiroid kisti",
+    "aciklama": "Hızlı büyüyen ancak kistik içerikli benign lezyondur."
+   }
+  ],
+  "kodlama": "Hızlı büyüme = Lenfoma veya Anaplastik karsinomdur.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-F5061CB2",
+  "anki_guid": "xldEPvm_*F",
+  "upstream_nid": 1794013811565,
+  "status": "raw",
+  "text": "{{c1::Hürthle hücreli kanser::Cerrahi patoloji / Yaklaşım}} vakaları, foliküler kansere kıyasla daha sık {{c2::multifokal ve bilateral::Klinik özellik}} yerleşim gösterme eğilimindedir.",
+  "spot": "Hürthle hücreli karsinom, foliküler karsinomun bir varyantı olarak kabul edilse de biyolojik davranışı daha agresiftir ve lenfatik yayılım potansiyeli daha yüksektir.",
+  "ayirici": [
+   {
+    "terim": "Foliküler Kanser",
+    "aciklama": "Genellikle unifokal ve hematojen yayılım."
+   },
+   {
+    "terim": "Hürthle Hücreli Kanser",
+    "aciklama": "%30 multifokalite ve daha yüksek mortalite."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::09_Endokrin_Sistem_Patolojisi::01_Hipofiz_Tiroid_Tiroiditler_Karsinomlar_ve_Paratiroid_Patolojisi",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-7B62473A",
+  "anki_guid": "y1>WN>pIhl",
+  "upstream_nid": 1794013811753,
+  "status": "raw",
+  "text": "Diferansiye tiroid kanserlerinin aksine, {{c1::Hürthle hücreli kanser::Cerrahi patoloji / Yaklaşım}} dokusunda {{c2::radyoaktif iyot (RAI)::Cerrahi patoloji / Yaklaşım}} tutulumu oldukça nadirdir.",
+  "spot": "Hürthle hücreleri onkositik değişiklikler içerir ve iyot simporter (NIS) ekspresyonu azaldığı için RAI tedavisine dirençlidir.",
+  "ayirici": [
+   {
+    "terim": "Papiller/Foliküler",
+    "aciklama": "RAI tutulumu yüksek."
+   },
+   {
+    "terim": "Hürthle",
+    "aciklama": "RAI tutulumu düşük, cerrahi ön planda."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::09_Endokrin_Sistem_Patolojisi::01_Hipofiz_Tiroid_Tiroiditler_Karsinomlar_ve_Paratiroid_Patolojisi",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-2ABB0852",
+  "anki_guid": "fXbXvo;K)H",
+  "upstream_nid": 1794013811762,
+  "status": "raw",
+  "text": "Total tiroidektomi sonrası {{c1::diferansiye tiroid kanserli::Cerrahi patoloji / Yaklaşım}} hastaların takibinde en duyarlı tümör belirteci {{c2::tiroglobulin (Tg)::Belirteç}} düzeyidir.",
+  "spot": "Tiroglobulin sadece tiroid folikül hücreleri tarafından üretilir; total tiroidektomi ve ablasyon sonrası saptanması nüks veya metastazı gösterir.",
+  "ayirici": [
+   {
+    "terim": "Medüller Kanser",
+    "aciklama": "Kalsitonin/CEA takibi."
+   },
+   {
+    "terim": "Diferansiye Kanser",
+    "aciklama": "Tg ve Anti-Tg takibi."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-4DAAA7FE",
+  "anki_guid": "zHbd)Zy!x-",
+  "upstream_nid": 1794013811788,
+  "status": "raw",
+  "text": "{{c1::Medüller tiroid kanseri::Cerrahi patoloji / Yaklaşım}}, nöral krest kökenli olan ve kalsitonin salgılayan {{c2::parafoliküler C hücrelerinden::Cerrahi patoloji / Yaklaşım}} köken alır.",
+  "spot": "Parafoliküler C hücreleri, nöral krestten köken alan kalsitonin salgılayan özelleşmiş hücrelerdir.",
+  "ayirici": [
+   {
+    "terim": "Foliküler hücre",
+    "aciklama": "T3 ve T4 hormonu sentezleyen tiroid hücresidir."
+   },
+   {
+    "terim": "Hürthle hücresi",
+    "aciklama": "Hashimoto'da görülen metaplastik tiroid epitelidir."
+   }
+  ],
+  "kodlama": "Medüller = C hücresi = Kalsitonin.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::09_Endokrin_Sistem_Patolojisi::01_Hipofiz_Tiroid_Tiroiditler_Karsinomlar_ve_Paratiroid_Patolojisi",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-6FF07FBF",
+  "anki_guid": "yqJAYefEdS",
+  "upstream_nid": 1794013811793,
+  "status": "raw",
+  "text": "{{c1::Medüller tiroid kanseri::Cerrahi patoloji / Yaklaşım}} tanısında histopatolojik olarak stromada {{c2::amiloid::Patolojik bulgu}} birikiminin gösterilmesi karakteristiktir.",
+  "spot": "Amiloid, medüller karsinom hücrelerinin salgıladığı kalsitonin proteininin ekstraselüler birikimidir.",
+  "ayirici": [
+   {
+    "terim": "Kolloid",
+    "aciklama": "Foliküler tiroid bezinde depolanan tiroglobulin yapısıdır."
+   },
+   {
+    "terim": "Kalsifikasyon",
+    "aciklama": "Papiller karsinomda görülen sert kalsiyum odaklarıdır."
+   }
+  ],
+  "kodlama": "Amiloid = Kongo kırmızısı ile boyanır.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::09_Endokrin_Sistem_Patolojisi::01_Hipofiz_Tiroid_Tiroiditler_Karsinomlar_ve_Paratiroid_Patolojisi",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-79AD6C99",
+  "anki_guid": "dv:]YBz8,_",
+  "upstream_nid": 1794013811802,
+  "status": "raw",
+  "text": "{{c1::MEN 2A (Sipple sendromu)::Klinik tablo / Hastalık}} bileşenleri arasında medüller tiroid kanseri, feokromositoma ve {{c2::paratiroid hiperplazisi::Cerrahi patoloji / Yaklaşım}} bulunur.",
+  "spot": "MEN 2A sendromu, endokrin bezlerin eş zamanlı hiperplazi veya neoplazisi ile karakterizedir.",
+  "ayirici": [
+   {
+    "terim": "MEN 1",
+    "aciklama": "Paratiroid, pankreas ve hipofiz tümörleri ile karakterizedir."
+   },
+   {
+    "terim": "MEN 2B",
+    "aciklama": "Medüller karsinom, feokromositoma ve mukozal nöromalarla seyreder."
+   }
+  ],
+  "kodlama": "Sipple = MEN 2A'nın diğer adıdır.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-35108AC6",
+  "anki_guid": "th_#[+|/2{",
+  "upstream_nid": 1794013811807,
+  "status": "raw",
+  "text": "{{c1::MEN 2B::Cerrahi patoloji / Yaklaşım}} hastalarında medüller tiroid kanseri ve feokromositomaya ek olarak {{c2::mukozal nöromalar ve marfanoid yapı::Cerrahi patoloji / Yaklaşım}} eşlik eder.",
+  "spot": "MEN 2B, MEN 2A'ya göre daha agresif seyreder ve daha erken yaşta (infantil dönemde) MTC gelişimi görülür.",
+  "ayirici": [
+   {
+    "terim": "MEN 2A",
+    "aciklama": "Deride liken amiloidozis görülebilir."
+   },
+   {
+    "terim": "MEN 2B",
+    "aciklama": "Dilde/dudakta nöromalar tipiktir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-A0D442AA",
+  "anki_guid": "n8YM~*}S5E",
+  "upstream_nid": 1794013811812,
+  "status": "raw",
+  "text": "{{c1::Medüller tiroid kanseri::Cerrahi patoloji / Yaklaşım}} cerrahisinde standart başlangıç ameliyatı {{c2::total tiroidektomi ve santral boyun disseksiyonu::Cerrahi yöntem}} olmalıdır.",
+  "spot": "Medüller karsinomda lenfatik yayılım erken olduğu için cerrahi geniş tutulmalıdır.",
+  "ayirici": [
+   {
+    "terim": "Lobektomi",
+    "aciklama": "Düşük riskli papiller karsinomda tercih edilen yöntemdir."
+   },
+   {
+    "terim": "Subtotal tiroidektomi",
+    "aciklama": "Günümüzde nadiren uygulanan cerrahi yöntemdir."
+   }
+  ],
+  "kodlama": "Santral disseksiyon = Medüller karsinomda standarttır.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-1D43DE62",
+  "anki_guid": "y`XdYl:rHC",
+  "upstream_nid": 1794013811817,
+  "status": "raw",
+  "text": "Medüller tiroid kanseri foliküler hücrelerden köken almadığı için {{c1::radyoaktif iyot (RAI)::Cerrahi patoloji / Yaklaşım}} tedavisi bu hastalarda {{c2::endike değildir::Durum}}.",
+  "spot": "C hücreleri iyot yakalama ve tiroid hormonu sentezleme yeteneğine sahip değildir.",
+  "ayirici": [
+   {
+    "terim": "Papiller/Foliküler",
+    "aciklama": "RAI kullanılır."
+   },
+   {
+    "terim": "Medüller/Anaplastik",
+    "aciklama": "RAI kullanılmaz."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::09_Endokrin_Sistem_Patolojisi::01_Hipofiz_Tiroid_Tiroiditler_Karsinomlar_ve_Paratiroid_Patolojisi",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-926A3F8E",
+  "anki_guid": "KV~u=2Ue?*",
+  "upstream_nid": 1794013811821,
+  "status": "raw",
+  "text": "{{c1::Sporadik::Tip}} medüller tiroid kanseri genellikle tek odaklıyken, {{c2::ailesel (MEN ilişkili)::Tip}} formlar sıklıkla çok odaklı ve bilateraldir.",
+  "spot": "Ailesel formlar germline mutasyon içerdiği için bezin tamamında malignite potansiyeli taşır.",
+  "ayirici": [
+   {
+    "terim": "Sporadik",
+    "aciklama": "Tek odaklı ve genellikle tek taraflı gelişen tümörlerdir."
+   },
+   {
+    "terim": "Multisentrik",
+    "aciklama": "Birden fazla odakta eş zamanlı tümör gelişimidir."
+   }
+  ],
+  "kodlama": "Ailesel = Bilateral ve çok odaklıdır.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::09_Endokrin_Sistem_Patolojisi::01_Hipofiz_Tiroid_Tiroiditler_Karsinomlar_ve_Paratiroid_Patolojisi",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-08274D36",
+  "anki_guid": "CgtD|.RWf4",
+  "upstream_nid": 1794013811826,
+  "status": "raw",
+  "text": "Medüller tiroid kanseri tanısı alan bir hastada ameliyat öncesi mutlaka {{c1::feokromositoma::Cerrahi patoloji / Yaklaşım}} ekarte edilmeli, bunun için {{c2::üriner katekolamin/metanefrin::Tetkik}} bakılmalıdır.",
+  "spot": "Eşlik eden feokromositoma tedavi edilmeden tiroid cerrahisine girilmesi intraoperatif hipertansif krize yol açabilir.",
+  "ayirici": [
+   {
+    "terim": "İlk yapılacak",
+    "aciklama": "Feokromositoma taraması."
+   },
+   {
+    "terim": "Sonraki adım",
+    "aciklama": "Adrenalektomi (varsa) ve ardından tiroidektomi."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-885766DB",
+  "anki_guid": "AthsN@}T~=",
+  "upstream_nid": 1794013811830,
+  "status": "raw",
+  "text": "Medüller tiroid kanserinde en sık görülen paraneoplastik bulgu, kalsitonin ve VIP salınımına bağlı gelişen {{c1::diyare::Cerrahi patoloji / Yaklaşım}} tablosudur.",
+  "spot": "Yüksek kalsitonin seviyeleri intestinal motiliteyi artırarak sekretuar diyareye neden olur.",
+  "ayirici": [
+   {
+    "terim": "Cushing Sendromu",
+    "aciklama": "%2-4 oranında (ACTH salınımı)."
+   },
+   {
+    "terim": "Diyare",
+    "aciklama": "En sık paraneoplastik bulgu."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-C8E39CD9",
+  "anki_guid": "rC{4NTZa9>",
+  "upstream_nid": 1794013811835,
+  "status": "raw",
+  "text": "Medüller tiroid kanseri olan bir hastada {{c1::kalsitonin::Belirteç}} düzeyinin {{c2::200 pg/mL::Değer}} üzerinde olması, genellikle lenf nodu metastazı varlığına işaret eder.",
+  "spot": "Kalsitonin düzeyi, tümör yükü ile doğrudan ilişkili olan hassas bir tümör belirtecidir.",
+  "ayirici": [
+   {
+    "terim": "Tiroglobulin",
+    "aciklama": "Papiller ve foliküler karsinom takibinde kullanılan belirteçtir."
+   },
+   {
+    "terim": "CEA",
+    "aciklama": "Medüller karsinomda kalsitonin ile birlikte yükselen belirteçtir."
+   }
+  ],
+  "kodlama": "200 pg/mL = Lenf nodu metastazı için eşik değerdir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::09_Endokrin_Sistem_Patolojisi::01_Hipofiz_Tiroid_Tiroiditler_Karsinomlar_ve_Paratiroid_Patolojisi",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-C2D324EA",
+  "anki_guid": "J>A:]M=*cB",
+  "upstream_nid": 1794013811840,
+  "status": "raw",
+  "text": "Tiroid nodülü olan bir hastada ince iğne aspirasyon biyopsisinde {{c1::amiloid::Cerrahi patoloji / Yaklaşım}} saptanması, öncelikle {{c2::medüller tiroid karsinomu::Klinik tablo / Hastalık}} tanısını düşündürmelidir.",
+  "spot": "Parafolliküler C hücrelerinden köken alan tümörde kalsitonin birikimi amiloid görüntüsüne yol açar.",
+  "ayirici": [
+   {
+    "terim": "Papiller CA",
+    "aciklama": "Mikroskobide psammom cisimcikleri ve buzlu cam çekirdek görülür."
+   },
+   {
+    "terim": "Anaplastik CA",
+    "aciklama": "Yaşlılarda görülen, oldukça agresif ve hızlı büyüyen tümör."
+   }
+  ],
+  "kodlama": "Amiloid + Kalsitonin = Medüller CA",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::09_Endokrin_Sistem_Patolojisi::01_Hipofiz_Tiroid_Tiroiditler_Karsinomlar_ve_Paratiroid_Patolojisi",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-7AA2F793",
+  "anki_guid": "ft:,9Mx1<z",
+  "upstream_nid": 1794013811844,
+  "status": "raw",
+  "text": "Ailesel medüller tiroid kanseri sendromları içinde en kötü prognoza sahip olan tip {{c1::MEN 2B::Cerrahi patoloji / Yaklaşım}} iken, en iyi prognoz {{c2::MEN dışı ailesel MTC::Cerrahi patoloji / Yaklaşım}} tipindedir.",
+  "spot": "Genetik mutasyonun tipi ve ek klinik bulgular tiroid kanserinin saldırganlık düzeyini belirler.",
+  "ayirici": [
+   {
+    "terim": "MEN 2A",
+    "aciklama": "Medüller kanserle birlikte feokromositoma ve paratiroid hiperplazisi görülür."
+   },
+   {
+    "terim": "MEN 2B",
+    "aciklama": "En agresif seyirli olup erken yaşta profilaktik cerrahi gerektirir."
+   }
+  ],
+  "kodlama": "2B = Bad (Kötü) prognoz ve Boy (Marfanoid)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-A5698BE8",
+  "anki_guid": "sU)D!z8&Mk",
+  "upstream_nid": 1794013811849,
+  "status": "raw",
+  "text": "Diferansiye tiroid kanseri takibinde {{c1::tiroglobulin (Tg)::Belirteç}} yüksek ancak {{c2::tüm vücut iyot taraması::Tetkik}} negatifse, metastaz yerini belirlemek için PET/BT veya MRG kullanılmalıdır.",
+  "spot": "Diferansiye hücreler iyot tutma yeteneğini kaybedince metastazlar standart taramada saptanamaz hale gelir.",
+  "ayirici": [
+   {
+    "terim": "Tiroglobulin",
+    "aciklama": "Diferansiye tiroid kanserlerinde nüksü gösteren en spesifik belirteç."
+   },
+   {
+    "terim": "Kalsitonin",
+    "aciklama": "Medüller tiroid kanseri takibinde kullanılan ana tümör belirteci."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-C009B97A",
+  "anki_guid": "zeJc-F[z4%",
+  "upstream_nid": 1794013861768,
+  "status": "raw",
+  "text": "{{c1::RET proto-onkojeni::Cerrahi patoloji / Yaklaşım}} mutasyonu, Multipl Endokrin Neoplazi (MEN) tip 2 sendromlarında {{c2::medüller tiroid karsinomu::Klinik tablo / Hastalık}} gelişiminden sorumlu temel genetik defekttir.",
+  "spot": "RET proto-onkojenindeki mutasyonlar tiroitteki C hücrelerinin kontrolsüz çoğalmasına ve kansere neden olur.",
+  "ayirici": [
+   {
+    "terim": "BRAF",
+    "aciklama": "Papiller tiroid kanserinde en sık görülen somatik mutasyondur."
+   },
+   {
+    "terim": "RAS",
+    "aciklama": "Folliküler neoplazilerde ve papiller kanserin folliküler varyantında görülür."
+   }
+  ],
+  "kodlama": "RET = MedülleR, PhEokromositoma, ParaTiroid",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::02_İmmünopatoloji_ve_Neoplazi::02_Neoplazi_Karsinogenez_Onkojenler_ve_Tümör_Süpresör_Genler",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-FB133D87",
+  "anki_guid": "J=%w=**i@T",
+  "upstream_nid": 1794013861773,
+  "status": "raw",
+  "text": "{{c1::MEN 1::Cerrahi patoloji / Yaklaşım}} sendromu; paratiroid adenomu, hipofiz adenomu ve {{c2::pankreatik nöroendokrin tümörler::Cerrahi patoloji / Yaklaşım}} triadı ile karakterize olup medüller tiroid kanseri ile ilişkisi yoktur.",
+  "spot": "MEN 1 sendromu 3P kuralı ile karakterize olup tiroid dokusunu doğrudan etkilemez.",
+  "ayirici": [
+   {
+    "terim": "MEN 2A",
+    "aciklama": "Medüller kanser, feokromositoma ve paratiroid hiperplazisi triadı görülür."
+   },
+   {
+    "terim": "MEN 2B",
+    "aciklama": "Medüller kanser, feokromositoma ve mukozal nöromalar ile seyreder."
+   }
+  ],
+  "kodlama": "MEN 1 = 3P (Pituitary, Parathyroid, Pancreas)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::09_Endokrin_Sistem_Patolojisi::01_Hipofiz_Tiroid_Tiroiditler_Karsinomlar_ve_Paratiroid_Patolojisi",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-4FC95146",
+  "anki_guid": "M+a0GzLGzI",
+  "upstream_nid": 1794013861783,
+  "status": "raw",
+  "text": "Total tiroidektomi sonrası en sık karşılaşılan komplikasyon {{c1::geçici hipoparatiroidizm::Komplikasyon}} olup, klinik olarak {{c2::hipokalsemi::Biyokimyasal bulgu}} bulgularıyla kendini gösterir.",
+  "spot": "Cerrahi sırasında paratiroid bezlerinin hasarı veya devaskülarizasyonu geçici kalsiyum düşüklüğüne neden olur.",
+  "ayirici": [
+   {
+    "terim": "Kalıcı hipoparatiroidi",
+    "aciklama": "Altı aydan uzun süren düşük kalsiyum ve parathormon seviyeleri."
+   },
+   {
+    "terim": "Aç kemik sendromu",
+    "aciklama": "Tirotoksikoz cerrahisi sonrası kalsiyumun kemiğe hızlı girişi."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-DF0DFC7A",
+  "anki_guid": "dX%M:s7s[:",
+  "upstream_nid": 1794013861787,
+  "status": "raw",
+  "text": "Tiroidektomi sonrası gelişen {{c1::hematom::Komplikasyon}}, solunum yoluna bası yaparak asfiksiye yol açabileceği için acil müdahale olarak {{c2::yara yerinin yatak başında açılması::Müdahale}} gerektirir.",
+  "spot": "Kanamanın boyun fasyaları arasında birikmesi trakeaya bası yaparak hayati solunum sıkıntısı yaratır.",
+  "ayirici": [
+   {
+    "terim": "Trakeomalazi",
+    "aciklama": "Trakea kıkırdağının yumuşaması sonucu gelişen postoperatif trakeal kollaps."
+   },
+   {
+    "terim": "Bilateral RLS hasarı",
+    "aciklama": "Vokal kordların kapanmasıyla oluşan akut havayolu obstrüksiyonu."
+   }
+  ],
+  "kodlama": "Solunum sıkıntısı + Şişlik = Dikişleri hemen aç",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-5F74D795",
+  "anki_guid": "tXGZK6o>)S",
+  "upstream_nid": 1794013861792,
+  "status": "raw",
+  "text": "{{c1::Rekürren laringeal sinir::Sinir / Nöral yapı}}, cerrahi sırasında en sık {{c2::Berry ligamanı::Cerrahi patoloji / Yaklaşım}} diseksiyonu bölgesinde hasar görme riski taşır.",
+  "spot": "Sinirin trakeoözofageal olukta tiroid lobuna en yakın olduğu nokta cerrahi hasar riskini artırır.",
+  "ayirici": [
+   {
+    "terim": "Süperior laringeal sinir",
+    "aciklama": "Üst pol ligasyonu sırasında hasar görme riski taşır."
+   },
+   {
+    "terim": "Spinal aksesuar sinir",
+    "aciklama": "Boyun diseksiyonunda omuz düşüklüğüne yol açan sinir."
+   }
+  ],
+  "kodlama": "Berry ligamanı = Rekürren sinir tehlikesi",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-1E46B60F",
+  "anki_guid": "hO%O?isfIj",
+  "upstream_nid": 1794013861797,
+  "status": "raw",
+  "text": "Rekürren laringeal sinir, larynksteki {{c1::krikotiroid kas::Kas}} hariç tüm intrinsik kasları inerve eder; bu istisna kas ise {{c2::süperior laringeal sinir::Sinir / Nöral yapı}} tarafından uyarılır.",
+  "spot": "Larynksteki çoğu kası rekürren sinir uyarırken, krikotiroid kası üst laringeal sinir kontrol eder.",
+  "ayirici": [
+   {
+    "terim": "Rekürren laringeal sinir",
+    "aciklama": "Vokal kordların abdüksiyon ve addüksiyonunu sağlayan ana sinir."
+   },
+   {
+    "terim": "Eksternal laringeal sinir",
+    "aciklama": "Sesin yüksek frekanslara çıkmasını sağlayan motor daldır."
+   }
+  ],
+  "kodlama": "Krikotiroid = Süperior sinir (K-S uyumu)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-F9218FC7",
+  "anki_guid": "yp!)wkkmy-",
+  "upstream_nid": 1794013861803,
+  "status": "raw",
+  "text": "Süperior tiroid arter ligasyonu sırasında {{c1::eksternal laringeal sinir::Sinir / Nöral yapı}} hasarı gelişebilir ve bu durum özellikle {{c2::sesin tınısında ve kalitesinde bozulmaya::Cerrahi patoloji / Yaklaşım}} yol açar.",
+  "spot": "Üst pol damarlarının bağlanması sırasında sinirin hasarı sesin tizliğini ve kalitesini bozar.",
+  "ayirici": [
+   {
+    "terim": "Rekürren sinir hasarı",
+    "aciklama": "Ses kısıklığı ve kaba bir ses tonuyla sonuçlanır."
+   },
+   {
+    "terim": "Bilateral rekürren hasarı",
+    "aciklama": "Afoni ve ciddi solunum yolu darlığına yol açar."
+   }
+  ],
+  "kodlama": "Üst pol = Sesin tınısı (Şarkıcı siniri)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-7BF7BFBB",
+  "anki_guid": "rbFp5/l!#~",
+  "upstream_nid": 1794013861813,
+  "status": "raw",
+  "text": "{{c1::Glukokortikoidler::İlaç grubu}}, periferik dokularda {{c2::T4'ün T3'e dönüşümünü::Segment / Kranial seviye}} inhibe ederek tiroid fırtınası tedavisinde de kullanılan bir etki gösterirler.",
+  "spot": "Yüksek doz steroidler aktif hormon üretimini azaltarak tirotoksikozun sistemik etkilerini hafifletmeye yardımcı olur.",
+  "ayirici": [
+   {
+    "terim": "Propiltiourasil",
+    "aciklama": "Hem sentezi engeller hem de periferik T4-T3 dönüşümünü durdurur."
+   },
+   {
+    "terim": "Metimazol",
+    "aciklama": "Sadece tiroid bezi içinde yeni hormon sentezini inhibe eder."
+   }
+  ],
+  "kodlama": "Steroid = T4'ten T3'e dönüşümü engeller",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-7FBEE20A",
+  "anki_guid": "CGT=8?4Wru",
+  "upstream_nid": 1794013861818,
+  "status": "raw",
+  "text": "Aşırı iyot alımına bağlı olarak {{c1::iyot organifikasyonunun::Cerrahi patoloji / Yaklaşım}} geçici olarak durması ve tiroid hormon sentezinin baskılanması olayına {{c2::Wolff-Chaikoff etkisi::Fenomen}} denir.",
+  "spot": "Vücuda giren aşırı iyot, koruyucu bir mekanizma olarak tiroid peroksidaz aktivitesini geçici durdurur.",
+  "ayirici": [
+   {
+    "terim": "Jod-Basedow",
+    "aciklama": "İyot alımı sonrası gelişen iyot kaynaklı hipertiroidizm tablosudur."
+   },
+   {
+    "terim": "Graves",
+    "aciklama": "TSH reseptör antikorlarına bağlı gelişen otoimmün hipertiroidi tablosu."
+   }
+  ],
+  "kodlama": "Wolff-Chaikoff = İyotla hormon sentezini kapatmak",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-2934509C",
+  "anki_guid": "A)=[FPpG$v",
+  "upstream_nid": 1794013861822,
+  "status": "raw",
+  "text": "{{c1::Sol rekürren laringeal sinir::Sinir / Nöral yapı}}, anatomik olarak {{c2::arkus aorta::Damar}} altından dolanarak trakeoözofageal olukta yukarı doğru seyreder.",
+  "spot": "Sol sinir göğüs boşluğuna inip aortun altından dönerken sağ sinir subklavyen arterden döner.",
+  "ayirici": [
+   {
+    "terim": "Sağ RLS",
+    "aciklama": "Subklavyen arterin altından geçerek yukarı doğru trakeada seyreder."
+   },
+   {
+    "terim": "Non-rekürren RLS",
+    "aciklama": "Sağda subklavyen arter anomalisiyle birlikte görülen nadir varyasyon."
+   }
+  ],
+  "kodlama": "Sol = Aort; Sağ = Subklavyen",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-9DE54CE6",
+  "anki_guid": "II~VVQm7cC",
+  "upstream_nid": 1794013861827,
+  "status": "raw",
+  "text": "Tiroidektomi sonrası 3. günde ağız çevresinde uyuşma ve {{c1::Chvostek belirtisi::Cerrahi patoloji / Yaklaşım}} saptanan hastada öncelikle {{c2::serum kalsiyum düzeyi::Laboratuvar tetkiki}} bakılmalıdır.",
+  "spot": "Hipokalsemi nöromüsküler irritabiliteyi artırarak yüz kaslarında istemsiz kasılmalara ve uyuşmalara neden olur.",
+  "ayirici": [
+   {
+    "terim": "Trousseau belirtisi",
+    "aciklama": "Tansiyon aleti manşonuyla elde oluşan karpopedal spazm bulgusudur."
+   },
+   {
+    "terim": "Hipomagnezemi",
+    "aciklama": "Refrakter hipokalsemiye neden olan ve mutlaka düzeltilmesi gereken durum."
+   }
+  ],
+  "kodlama": "Chvostek = Cheek (Yanak) kasılması",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-3DE8F881",
+  "anki_guid": "}-T0jvRt/",
+  "upstream_nid": 1794013861831,
+  "status": "raw",
+  "text": "{{c1::Süperior tiroid arter::Arter}}, ana vasküler kökenini {{c2::eksternal karotis arterden::Cerrahi patoloji / Yaklaşım}} alan tiroidin üst polünü besleyen damardır.",
+  "spot": "Tiroidin üst kısmını besleyen bu damar, boyundaki ana arter sisteminin ilk dallarından biridir.",
+  "ayirici": [
+   {
+    "terim": "İnferior tiroid arter",
+    "aciklama": "Tiroservikal trunkustan köken alan ve alt polü besleyen damar."
+   },
+   {
+    "terim": "Tiroidea ima arteri",
+    "aciklama": "Aort arkından direkt çıkan nadir görülen varyasyonel arter."
+   }
+  ],
+  "kodlama": "Üst arter = Eksternal Karotis dalı",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-9B89161C",
+  "anki_guid": "J%JcX;,9!%",
+  "upstream_nid": 1794013861836,
+  "status": "raw",
+  "text": "Büyük guatrlar nedeniyle trakea kıkırdaklarının zayıflaması sonucu tiroidektomi sonrası gelişen trakeal kollapsa {{c1::trakeomalazi::Cerrahi patoloji / Yaklaşım}} denir ve {{c2::trakeostomi::Müdahale}} gerektirebilir.",
+  "spot": "Uzun süreli bası nedeniyle kıkırdak halkaların desteğini kaybetmesi, tiroidektomi sonrası trakeanın çökmesine yol açar.",
+  "ayirici": [
+   {
+    "terim": "Laringospazm",
+    "aciklama": "Ekstübasyon sonrası vokal kordların ani ve geçici kapanması durumudur."
+   },
+   {
+    "terim": "Hematom",
+    "aciklama": "Kan birikimiyle dışarıdan trakeaya bası yapan cerrahi acil durum."
+   }
+  ],
+  "kodlama": "Yumuşak trakea = Trakeomalazi (Trakeostomi gerekebilir)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-07F1983F",
+  "anki_guid": "xPe=g_:e7`",
+  "upstream_nid": 1794013861841,
+  "status": "raw",
+  "text": "Rekürren laringeal sinirin tek taraflı hasarında vokal kord {{c1::paramedyan::Pozisyon}} pozisyonda kalır; bilateral hasarda ise {{c2::hava yolu obstrüksiyonu::Klinik sonuç}} gelişir.",
+  "spot": "Sinir hasarı vokal kordun orta hatta yakın sabitlenmesine ve sesin bozulmasına neden olur.",
+  "ayirici": [
+   {
+    "terim": "Tek taraflı hasar",
+    "aciklama": "Ses kısıklığı ve hafif aspirasyon riski ile karakterizedir."
+   },
+   {
+    "terim": "Çift taraflı hasar",
+    "aciklama": "Acil havayolu yönetimi gerektiren tam tıkanıklık tablosudur."
+   }
+  ],
+  "kodlama": "Tek taraflı = Ses; Çift taraflı = Nefes sorunu",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-BD99606E",
+  "anki_guid": "r/r2ti6xNn",
+  "upstream_nid": 1794013861850,
+  "status": "raw",
+  "text": "Tiroidektomi sonrası gelişen hematom için {{c1::ileri yaş, erkek cinsiyet ve Graves hastalığı::Risk faktörleri}} ile {{c2::antikoagülan kullanımı::İlaç faktörü}} temel risk faktörleri arasındadır.",
+  "spot": "Cerrahi sonrası oluşan kanama, hava yolu basısı yaparak hayati tehlikeye yol açan acil durumdur.",
+  "ayirici": [
+   {
+    "terim": "Seroma",
+    "aciklama": "Berrak sıvı birikimi olup enfeksiyon riski daha düşüktür."
+   },
+   {
+    "terim": "Hematom",
+    "aciklama": "Kan birikimi olup bası semptomları ile acil müdahale gerektirir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-73C34A70",
+  "anki_guid": "qkiyl{g;ai",
+  "upstream_nid": 1794013921782,
+  "status": "raw",
+  "text": "Diferansiye tiroid kanserlerinin prognoz tayininde en kötü prognostik göstergelerden biri tümör boyutunun {{c1::4 cm::Ölçü}} büyük olması ve {{c2::Kapsül invazyonunun::Cerrahi patoloji / Yaklaşım}} bulunmasıdır.",
+  "spot": "İleri evre tümörlerde lokal yayılım ve metastaz riski belirgin şekilde artış gösterir.",
+  "ayirici": [
+   {
+    "terim": "Multifokalite",
+    "aciklama": "Prognozu direkt kötüleştirmez"
+   },
+   {
+    "terim": "Mikrokarinom",
+    "aciklama": "İyi prognostiktir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-ABFB93E0",
+  "anki_guid": "z!ixgw0m#E",
+  "upstream_nid": 1794013921786,
+  "status": "raw",
+  "text": "Papiller tiroid karsinomunda yaşam süresini kısaltan en önemli belirti {{c1::tiroid kapsülünü aşan primer papiller kanser::Cerrahi patoloji / Yaklaşım}} varlığıdır.",
+  "spot": "Ekstratiroidal yayılım lokal agresif seyrin ve kötü sağkalımın göstergesidir.",
+  "ayirici": [
+   {
+    "terim": "Lenf nodu metastazı",
+    "aciklama": "Yaşam süresini nadiren kısaltır"
+   },
+   {
+    "terim": "Kapsüler invazyon",
+    "aciklama": "Tek başına ölümcül değildir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::09_Endokrin_Sistem_Patolojisi::01_Hipofiz_Tiroid_Tiroiditler_Karsinomlar_ve_Paratiroid_Patolojisi",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-75B6BD5E",
+  "anki_guid": "NdIcr8vT)c",
+  "upstream_nid": 1794013921791,
+  "status": "raw",
+  "text": "Hürthle hücreli foliküler tiroid kanseri ile ilgili en önemli prognostik bulgu ve invazyon kriteri {{c1::vasküler::Damar}} veya {{c2::kapsüler invazyon::Cerrahi patoloji / Yaklaşım}} göstermesidir.",
+  "spot": "Hürthle hücreli lezyonlarda benign malign ayrımı ancak tam kapsül ve damar duvarı incelemesiyle yapılır.",
+  "ayirici": [
+   {
+    "terim": "Hücre boyutu",
+    "aciklama": "Malignite kriteri değildir"
+   },
+   {
+    "terim": "Eozinofilik sitoplazma",
+    "aciklama": "Tüm hücrelerde görülür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::09_Endokrin_Sistem_Patolojisi::01_Hipofiz_Tiroid_Tiroiditler_Karsinomlar_ve_Paratiroid_Patolojisi",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-846F025A",
+  "anki_guid": "v.YmS.(i=D",
+  "upstream_nid": 1794013921796,
+  "status": "raw",
+  "text": "Multifokal bilateral medüller tiroid karsinomu tanısı alan, dilde mukozal nöromalar bulunan ve plazma serbest metanefrin düzeyi yüksek olan hastada en olası tanı {{c1::MEN-2B::Cerrahi patoloji / Yaklaşım}} hastalığıdır.",
+  "spot": "MEN-2B tablosunda medüller tiroid kanserine feokromositoma ve mukozal nöromalar eşlik eder.",
+  "ayirici": [
+   {
+    "terim": "MEN-1",
+    "aciklama": "Paratiroid ve pituiter adenomlar görülür"
+   },
+   {
+    "terim": "MEN-2A",
+    "aciklama": "Paratiroid hiperplazisi eşlik eder"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::09_Endokrin_Sistem_Patolojisi::01_Hipofiz_Tiroid_Tiroiditler_Karsinomlar_ve_Paratiroid_Patolojisi",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-34A1E557",
+  "anki_guid": "mY)VS0Mzse",
+  "upstream_nid": 1794013921801,
+  "status": "raw",
+  "text": "Superior laringeal sinirin external dalının yaralanması sonucunda en yüksek tonlu seslerin çıkarılamaması ve uzun konuşmalarda ses yorgunluğu görülmesine neden olan kas {{c1::krikotiroid kas::Kas}} yapısıdır.",
+  "spot": "Bu kasın paralizisi vokal kord gerginliğinin ayarlanamamasına ve ses yüksekliği kaybına yol açar.",
+  "ayirici": [
+   {
+    "terim": "Tiroaritenoid kas",
+    "aciklama": "Rekürren laringeal sinir tarafından innere edilir"
+   },
+   {
+    "terim": "Posterior krikoaritenoid kas",
+    "aciklama": "Abduktör kastır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-FFB75120",
+  "anki_guid": "vgQ`=JUy$*",
+  "upstream_nid": 1794013921805,
+  "status": "raw",
+  "text": "Hastaların büyük bölümünde hem superior hem de inferior paratiroid bezlerinin kanlanmasına en fazla katkıda bulunan damar {{c1::Inferior tiroid arter::Arter}} yapısıdır.",
+  "spot": "Superior ve inferior paratiroid bezlerinin arteriyel beslenmesinin yaklaşık yüzde sekseni bu damarın dallarından sağlanır.",
+  "ayirici": [
+   {
+    "terim": "Superior tiroid arter",
+    "aciklama": "Kanlanmaya yüzde yirmi oranında katkı sunar"
+   },
+   {
+    "terim": "Thyroidea ima arteri",
+    "aciklama": "Nadir varyasyonel bir damardır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-E6A734E7",
+  "anki_guid": "Od5ah_$Uc#",
+  "upstream_nid": 1794013921810,
+  "status": "raw",
+  "text": "Superior paratiroid bezinin lokalizasyonunda cerrahi sırasında cerraha yol gösteren en önemli anatomik işaretleyici {{c1::Zuckerkandl tüberkülü::Cerrahi patoloji / Yaklaşım}} olarak bilinir.",
+  "spot": "Bu embriyolojik kalıntı tiroid lojunda superior bezlerin yerini bulmada güvenilir kılavuzdur.",
+  "ayirici": [
+   {
+    "terim": "Recurrent sinir",
+    "aciklama": "Bezlerin arkasından geçer"
+   },
+   {
+    "terim": "Karotis kılıfı",
+    "aciklama": "Lateral komşuluk oluşturur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-B72194F5",
+  "anki_guid": "N(Rd{Fg#;Q",
+  "upstream_nid": 1794013960060,
+  "status": "raw",
+  "text": "Hipoparatiroidizmin dünya genelinde en sık nedeni {{c1::tiroid cerrahisi::Fizyolojik mekanizma / Yapı}} esnasında bezlerin hasar görmesi veya çıkarılmasıdır.",
+  "spot": "İatrojenik hasar, paratiroidlerin kanlanmasının bozulması veya yanlışlıkla çıkarılmasıyla olur.",
+  "ayirici": [
+   {
+    "terim": "DiGeorge Sendromu",
+    "aciklama": "En sık konjenital nedendir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-CD86DA74",
+  "anki_guid": "sLrA8.LFP}",
+  "upstream_nid": 1794013960079,
+  "status": "raw",
+  "text": "Dolaşımdaki parathormonun (PTH) yarı ömrü oldukça kısa olup yaklaşık {{c1::2-4 dakika::Süre}} kadardır.",
+  "spot": "PTH'nın kısa yarı ömrü, cerrahi sırasında bezin çıkarıldığını doğrulamak için kullanılır.",
+  "ayirici": [
+   {
+    "terim": "İntraoperatif PTH",
+    "aciklama": "10 dakikada %50 düşüş başarıyı gösterir."
+   },
+   {
+    "terim": "PTH yarı ömrü",
+    "aciklama": "2-4 dakika kadar çok kısadır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-A213F3B9",
+  "anki_guid": "A;~7AK%BWj",
+  "upstream_nid": 1794013960089,
+  "status": "raw",
+  "text": "Hipokalsemiye bağlı nöromüsküler eksitabilite artışı, {{c1::mukokutanöz kandidiazis::Enfeksiyon}} ve hipoparatiroidizm üçlüsü {{c2::APS Tip 1::Cerrahi patoloji / Yaklaşım}} için karakteristiktir.",
+  "spot": "APS Tip 1, otoimmün yıkım sonucu gelişen çoklu endokrin yetmezlik tablosudur.",
+  "ayirici": [
+   {
+    "terim": "APS Tip 2",
+    "aciklama": "Addison, tip 1 diyabet ve tiroidit birlikteliğidir."
+   },
+   {
+    "terim": "APS Tip 1",
+    "aciklama": "Kandidiyazis, hipoparatiroidizm ve Addison üçlüsüdür."
+   }
+  ],
+  "kodlama": "Kandidiyazis + Hipoparatiroidizm = APS Tip 1.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-8942C318",
+  "anki_guid": "hdG(}1(1Ss",
+  "upstream_nid": 1794013991821,
+  "status": "raw",
+  "text": "Adrenal bezlerin {{c1::superior adrenal arterler::Damar}} beslenmesi, {{c2::inferior frenik arter::Damar}}'den köken alan dallar aracılığıyla sağlanır.",
+  "spot": "Adrenal bezler, zengin vasküler yapısı nedeniyle birden fazla arterden beslenir.",
+  "ayirici": [
+   {
+    "terim": "Superior Adrenal",
+    "aciklama": "İnferior frenik arterden köken alır."
+   },
+   {
+    "terim": "Orta Adrenal",
+    "aciklama": "Abdominal aortadan doğrudan köken alır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-E5C18D2D",
+  "anki_guid": "c|L+{k0ukg",
+  "upstream_nid": 1794013992029,
+  "status": "raw",
+  "text": "Adrenokortikal kanserler genellikle fonksiyonel olup en sık {{c1::kortizol::Cerrahi patoloji / Yaklaşım}} salgılarlar ve çapı {{c2::6 cm::Boyut}} üzerindeki kitlelerde açık cerrahi önerilir.",
+  "spot": "Büyük kitleler, malignite potansiyeli nedeniyle açık cerrahi ile çıkarılmalıdır.",
+  "ayirici": [
+   {
+    "terim": "Adenom",
+    "aciklama": "Genellikle küçük ve non-fonksiyoneldir."
+   },
+   {
+    "terim": "Adrenokortikal Kanser",
+    "aciklama": "Büyük ve fonksiyonel olma eğilimindedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-52F2C009",
+  "anki_guid": "OD%!UNt!)d",
+  "upstream_nid": 1794013992087,
+  "status": "raw",
+  "text": "Adrenal korteks, hücrelerindeki yoğun {{c1::lipid::İçerik}} içeriği nedeniyle makroskobik incelemede {{c2::sarı::Renk}} renkli bir görünüme sahiptir.",
+  "spot": "Adrenal korteks hücreleri steroid sentezi için yoğun lipid depoladığından sarı renklidir.",
+  "ayirici": [
+   {
+    "terim": "Adrenal Medulla",
+    "aciklama": "Katekolamin içerir, makroskobik olarak gri-kahverengi görünür."
+   },
+   {
+    "terim": "Renal Korteks",
+    "aciklama": "Kanlanma nedeniyle kırmızı-kahverengi görünüm sergiler."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-3F535D35",
+  "anki_guid": "F@e:yl)/?K",
+  "upstream_nid": 1794013992090,
+  "status": "raw",
+  "text": "Bilinen bir primer kanser öyküsü olan hastada saptanan adrenal kitle, aksi kanıtlanana kadar {{c1::metastaz::Cerrahi patoloji / Yaklaşım}} olarak kabul edilmelidir.",
+  "spot": "Akciğer, meme ve böbrek kanserleri adrenal beze sık metastaz yapar; tek taraflı ise cerrahi rezeksiyon düşünülebilir.",
+  "ayirici": [
+   {
+    "terim": "Malignite öyküsü varsa",
+    "aciklama": "Metastaz öncelikli"
+   },
+   {
+    "terim": "Tek kitle",
+    "aciklama": "Adrenalektomi (Metastaz olsa bile)"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-6C648858",
+  "anki_guid": "r,y:u`I0S;",
+  "upstream_nid": 1794014021380,
+  "status": "raw",
+  "text": "Ekstra-adrenal yerleşimli feokromositomaların en sık görüldüğü anatomik bölge {{c1::Zuckerkandl organı::Cerrahi patoloji / Yaklaşım}} olarak bilinen aortik bifürkasyon komşuluğudur.",
+  "spot": "Zuckerkandl organı, sempatik zincirin aortik bifürkasyon seviyesindeki kalıntı dokusudur.",
+  "ayirici": [
+   {
+    "terim": "Adrenal Feo",
+    "aciklama": "En sık yerleşim yeridir, %90 oranında görülür."
+   },
+   {
+    "terim": "Mesane Feosu",
+    "aciklama": "İdrar yaparken hipertansif atakla karakterizedir."
+   }
+  ],
+  "kodlama": "Zuckerkandl = Aortik bifürkasyon, ekstra-adrenal odak.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-3FE56A7A",
+  "anki_guid": "Do{:_4oSJz",
+  "upstream_nid": 1794014071655,
+  "status": "raw",
+  "text": "Siklosporin ilacı hücre sitoplazmasında {{c1::siklofilin::Hücresel Protein}} proteinine bağlanarak {{c2::T-hücre aktivasyon genlerinin ekspresyonunu::Hücre tipi}} engeller.",
+  "spot": "Kalsinörin inhibisyonu yoluyla interlökin-2 sentezini durdurur.",
+  "ayirici": [
+   {
+    "terim": "Takrolimus",
+    "aciklama": "Benzer kalsinörin inhibitör mekanizmasına sahiptir."
+   },
+   {
+    "terim": "Basiliximab",
+    "aciklama": "IL-2 reseptörünü bloke eder."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-C5C9114E",
+  "anki_guid": "obhLW7gtFi",
+  "upstream_nid": 1794014221785,
+  "status": "raw",
+  "text": "Servikal özofagus {{c1::inferior tiroid arter::Arter Beslenmesi}} ile beslenir, trakeanın arkasındadır ve n. vagus dalı olan {{c2::reküren laringeal sinir::Sinir İlişkisi}} komşuluğunda seyreder.",
+  "spot": "Özofagusun anatomik segmentleri farklı arteriyel beslenme özelliklerine sahiptir.",
+  "ayirici": [
+   {
+    "terim": "Servikal Özofagus",
+    "aciklama": "İnferior tiroid arter."
+   },
+   {
+    "terim": "Abdominal Özofagus",
+    "aciklama": "Sol gastrik arter."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-98684787",
+  "anki_guid": "d.o%=NL[M%",
+  "upstream_nid": 1794014651751,
+  "status": "raw",
+  "text": "Gastrik mukoza tarafından salgılanan ve B12 vitamini emilimi için mutlak gerekli olan intrinsik faktör {{c1::paryetal hücre::Cerrahi patoloji / Yaklaşım}} tarafından üretilir.",
+  "spot": "Mide korpusundaki paryetal hücreler hem asit hem de B12 emilimi için faktör üretir.",
+  "ayirici": [
+   {
+    "terim": "Şef hücre",
+    "aciklama": "Pepsinojen salgılar, intrinsik faktörle ilgisi yoktur."
+   },
+   {
+    "terim": "G hücresi",
+    "aciklama": "Gastrin salgılar, asit üretimini uyarır."
+   }
+  ],
+  "kodlama": "Paryetal = Asit + B12 (PAB).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-52C40731",
+  "anki_guid": "PsxXRCpP;6",
+  "upstream_nid": 1794014761813,
+  "status": "raw",
+  "text": "Superior mesenterik arter dalları arasında yer alan {{c1::Orta kolik arter::Vasküler Yapı}} ve {{c2::İleokolik arter::Vasküler Yapı}} mesenterik dolaşımın ana bileşenleridir.",
+  "spot": "SMA ve IMA dalları arasında kurulan kollateral ağlar (Drummond marginal arteri ve Riolan kavsi) iskemiye karşı koruma sağlar.",
+  "ayirici": [
+   {
+    "terim": "SMA Dalı 1",
+    "aciklama": "Orta kolik arter"
+   },
+   {
+    "terim": "SMA Dalı 2",
+    "aciklama": "İleokolik arter"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-F0B1EA7C",
+  "anki_guid": "rM.v?UMkvv",
+  "upstream_nid": 1794015481787,
+  "status": "raw",
+  "text": "Superior mezenterik arter ile inferior mezenterik arter arasındaki önemli viseral anastomoz bağıntısı {{c1::Riolan arkı::Cerrahi patoloji / Yaklaşım}} olarak adlandırılan {{c2::arteriyel yapı::Cerrahi patoloji / Yaklaşım}} ile sağlanır.",
+  "spot": "Mezenterik dolaşımda kollateral akımı sağlayan kritik anastomotik ark üzerindedir.",
+  "ayirici": [
+   {
+    "terim": "Sappey venleri",
+    "aciklama": "Venöz kollateral"
+   },
+   {
+    "terim": "Retzius venleri",
+    "aciklama": "Retroperitoneal venöz ağ"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-6D166F8A",
+  "anki_guid": "D{8d!L,eM4",
+  "upstream_nid": 1794041041535,
+  "status": "raw",
+  "text": "Pankreasın intraduktal papiller müsinöz neoplazmında (IPMN) cerrahi rezeksiyon gerektiren ana invazif malignite kriterlerinden biri, ana pankreatik kanal çapının {{c1::7 mm veya daha büyük::Boyut eşiği}} olmasıdır.",
+  "spot": "Genişlemiş duktus çapı (>7-10 mm), mural nodül varlığı ve sarılık, IPMN lezyonlarında yüksek dereceli displazi veya invazif karsinom riskini belirgin artırır.",
+  "ayirici": [
+   {
+    "terim": "Yan dal IPMN",
+    "aciklama": "Malignite potansiyeli ana kanal IPMN'ye göre daha düşüktür."
+   },
+   {
+    "terim": "Müsinöz kistik neoplaziler",
+    "aciklama": "Kist sıvısında yüksek CEA düzeyi (>192 ng/mL) ile karakterizedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-458AAB74",
+  "anki_guid": "v~v]=yCPBS",
+  "upstream_nid": 1794041041601,
+  "status": "raw",
+  "text": "Adacık beta hücrelerinden insülin ile eş zamanlı salgılanan {{c1::amilin::Cerrahi patoloji / Yaklaşım}}, periferik dokularda insülin salınımını ve fonksiyonlarını {{c2::antagonize eder::Biyolojik etki}}.",
+  "spot": "Amilin aynı zamanda gastrik boşalmayı yavaşlatarak ve tokluk hissini artırarak postprandiyal kan glukoz piklerini dengeler.",
+  "ayirici": [
+   {
+    "terim": "Pankreastatin",
+    "aciklama": "Kromogranin A parçalanma ürünü olup insülin salınımını baskılar, glukagonu artırır."
+   },
+   {
+    "terim": "Glukagon",
+    "aciklama": "Karaciğerde doğrudan hepatik glikojenoliz ve glukoneojenezi uyarır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-C0959035",
+  "anki_guid": "i}TXUx$8RG",
+  "upstream_nid": 1794041223946,
+  "status": "raw",
+  "text": "Spesifik bir hormonal klinik sendrom oluşturmayan, sıklıkla raslantısal kitle veya bası bulgusuyla saptanan nöroendokrin tümör {{c1::Pankreatik Polipeptidoma::Tümör}}'dür ve klinik olarak {{c2::Non-fonksiyone::Klinik Karakter}} adacık tümörü gibi davranır.",
+  "spot": "Pankreatik Polipeptid (PP) salgılayan bu tümörler belirgin bir metabolik/endokrin fırtına oluşturmadığı için non-fonksiyone adacık hücreli tümör kategorisinde değerlendirilir.",
+  "ayirici": [
+   {
+    "terim": "Pankreatik Polipeptidoma",
+    "aciklama": "Spesifik klinik sendromu yoktur (fonksiyon göstermeyen klinik)."
+   },
+   {
+    "terim": "VIPoma",
+    "aciklama": "Ağır sekretuar ishal ve elektrolit bozukluğu yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-405E8B40",
+  "anki_guid": "O*:_Cg2)w0",
+  "upstream_nid": 1794041531253,
+  "status": "raw",
+  "text": "Cerrahi girişimlerden {{c1::mastektomi::Operasyon Türü}} sonrası en sık görülen komplikasyon seroma iken, {{c2::tiroidektomi::Operasyon Türü}} sonrasında en sık geçici hipokalsemi gözlenir.",
+  "spot": "Cerrahi sonrası komplikasyonlar, operasyonun doğasına ve doku hasarına bağlı gelişir.",
+  "ayirici": [
+   {
+    "terim": "Mastektomi",
+    "aciklama": "Seroma ve lenfödem en sık görülen komplikasyonlardır."
+   },
+   {
+    "terim": "Tiroidektomi",
+    "aciklama": "Hipokalsemi ve ses kısıklığı en sık görülen komplikasyonlardır."
+   }
+  ],
+  "kodlama": "Mastektomi = Seroma, Tiroidektomi = Hipokalsemi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-A43255CD",
+  "anki_guid": "Jz$fD{B,H<",
+  "upstream_nid": 1794041531295,
+  "status": "raw",
+  "text": "Asplenik bireylerde opsonizasyon mekanizmasının bozulmasına neden olan, dalağa özgü peptide verilen ad {{c1::tuftsin::Biyokimyasal Molekül}} olup, kaybedilen hücresel tarama fonksiyonu {{c2::retiküloendotelyal sistem::Cerrahi patoloji / Yaklaşım}} kaybıyla ilişkilidir.",
+  "spot": "Dalakta sentezlenen tuftsin ve properdin peptidleri nötrofil ve makrofajların fagositoz yeteneğini uyarır; eksikliği opsono-fagositozu bozar.",
+  "ayirici": [
+   {
+    "terim": "Sentezi Azalan Peptidler",
+    "aciklama": "Tuftsin ve Properdin"
+   },
+   {
+    "terim": "Temizliği Düşen Yapılar",
+    "aciklama": "Kapsüllü bakteriler (Pnömokok, Meningokok, Hib)"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-042C05B0",
+  "anki_guid": "xk:ROMGxn*",
+  "upstream_nid": 1794042634459,
+  "status": "raw",
+  "text": "Magnezyum eksikliği durumunda, hücre içi potasyum tutma kapasitesi azaldığı için standart replasmanlara dirençli {{c1::hipokalemi::Elektrolit Bozukluğu}} tablosu ortaya çıkar.",
+  "spot": "Na-K ATPaz pompası magnezyum bağımlı çalışır; eksikliğinde renal potasyum kaybı devam eder ve magnezyum replase edilmeden potasyum düzelmez.",
+  "ayirici": [
+   {
+    "terim": "İnsülin tedavisi",
+    "aciklama": "Hücre içine potasyum çeker"
+   },
+   {
+    "terim": "Hiperaldosteronizm",
+    "aciklama": "Renal potasyum atılımını artırır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-CD9C2DAF",
+  "anki_guid": "ree]e?39wv",
+  "upstream_nid": 1794042731742,
+  "status": "raw",
+  "text": "Ameliyat sırasında postoperatif pulmoner komplikasyonları önlemek amacıyla uygulanan solunum sonu basınç yöntemi {{c1::pozitif solunum sonu basıncı::Cerrahi patoloji / Yaklaşım}} (PEEP) olarak adlandırılır.",
+  "spot": "PEEP, alveolar kollapsı önleyerek fonksiyonel rezidüel kapasiteyi artırır ve gaz değişimini optimize eder.",
+  "ayirici": [
+   {
+    "terim": "İnspiratuar Basınç",
+    "aciklama": "Havayolu direncini yenmek için uygulanan pik basınçtır."
+   },
+   {
+    "terim": "Ekspiratuar Direnç",
+    "aciklama": "Akciğerlerin kendi elastik geri çekilme kuvvetidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-59959418",
+  "anki_guid": "h-Ht>AC~@5",
+  "upstream_nid": 1794042731748,
+  "status": "raw",
+  "text": "Atelectazi ve pulmoner komplikasyonları önlemek için intraoperatif dönemde ketaminle anestezi uygulanıp havayolu basıncını 7-8 saniye boyunca yüksek seviyede tutarak yapılan manevra {{c1::Sigh::Cerrahi patoloji / Yaklaşım}} manevrasıdır.",
+  "spot": "Sigh manevrası, kapalı alveolleri yeniden havalandırarak şantı azaltır ve hipoksemiyi engeller.",
+  "ayirici": [
+   {
+    "terim": "Valsalva Manevrası",
+    "aciklama": "Glottis kapalı iken zorlu ekspirasyon yapılmasıdır."
+   },
+   {
+    "terim": "Mueller Manevrası",
+    "aciklama": "Kapalı glottise karşı yapılan inspirasyon çabasıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-54A24119",
+  "anki_guid": "D]1{=*4{-.",
+  "upstream_nid": 1794047795879,
+  "status": "raw",
+  "text": "Bethesda sisteminde {{c1::ASC-US::Sitoloji}} raporu, önemi belirlenemeyen atipik {{c2::skuamöz::Hücre Tipi}} hücrelerin varlığını ifade eder.",
+  "spot": "Sitolojik incelemede malignite veya displazi lehine kesin bulgu vermeyen ancak normal de olmayan hücreler.",
+  "ayirici": [
+   {
+    "terim": "ASC-H",
+    "aciklama": "HSIL dışlanamayan atipik skuamöz hücreler"
+   },
+   {
+    "terim": "L-SIL",
+    "aciklama": "Düşük dereceli skuamöz intraepitelyal lezyon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-9883F4AA",
+  "anki_guid": "HwoSL6u)Ik",
+  "upstream_nid": 1794050561859,
+  "status": "raw",
+  "text": "Medüller tiroid kanseri takibinde ve görüntülenmesinde spesifik olarak {{c1::Penta DMSA (V)::Radyofarmasötik}} veya {{c2::I-131 MIBG::Radyofarmasötik}} kullanılabilir.",
+  "spot": "Medüller tiroid kanserinin nöroendokrin kökenli olması nedeniyle bu ajanlar tümör dokusunda tutulur.",
+  "ayirici": [
+   {
+    "terim": "İyot-131",
+    "aciklama": "Sadece diferansiye tiroid kanserlerinde (papiller/foliküler) tutulur."
+   },
+   {
+    "terim": "FDG-PET",
+    "aciklama": "Agresif veya dediferansiye tiroid kanserlerinde tercih edilir."
+   }
+  ],
+  "kodlama": "Medüller = MIBG (M harfleri ortak).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::09_Endokrin_Sistem_Patolojisi::01_Hipofiz_Tiroid_Tiroiditler_Karsinomlar_ve_Paratiroid_Patolojisi",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-3C61F436",
+  "anki_guid": "BW;z@K]D$6",
+  "upstream_nid": 1794052022112,
+  "status": "raw",
+  "text": "Tiroidektomi öyküsü olan hastada yüzde parestezi, karpopedal spazm ve {{c1::Trousseau bulgusu::Fizik Muayene}} saptanması {{c2::hipokalsemi::Elektrolit Bozukluğu}} tablosunu gösterir.",
+  "spot": "Paratiroid bezlerinin hasarı sonucu iyonize kalsiyum düzeyinin düşmesi sinir-kas irritabilitesini artırır.",
+  "ayirici": [
+   {
+    "terim": "Chvostek bulgusu",
+    "aciklama": "Fasiyal sinir üzerine vurularak bakılır."
+   },
+   {
+    "terim": "Ebe eli bulgusu",
+    "aciklama": "Tipik el pozisyonudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-37B294FB",
+  "anki_guid": "o8dn0W+AB,",
+  "upstream_nid": 1794057250810,
+  "status": "raw",
+  "text": "Tiroid nodülü olan hastada {{c1::TRH stimülasyon testi::Klinik tanı / Belirteç / Tedavi}}, hipofizer kaynaklı TSH yanıtını değerlendirmek için {{c2::hasta ötiroid sendromu::Klinik tablo / Hastalık}} ayırıcı tanısında kullanılır.",
+  "spot": "Hasta ötiroid sendromunda hipotalamo-hipofizer aks baskılanmış olabilir, ancak TRH yanıtı genellikle korunmuştur.",
+  "ayirici": [
+   {
+    "terim": "Sheehan sendromu",
+    "aciklama": "Postpartum hipofiz nekrozu, panhipopitüitarizm."
+   },
+   {
+    "terim": "Tiroid hormon direnci",
+    "aciklama": "TSH yanıtı bozulmuştur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-787E598D",
+  "anki_guid": "d2]mM]0R>M",
+  "upstream_nid": 1794673425064,
+  "status": "raw",
+  "text": "Tiroid kanserlerinde {{c1::Hürthle hücreli karsinom::Kanser tipi}}, radyoaktif iyot tedavisine yanıt vermez ve tedavisi primer olarak {{c2::cerrahi::Klinik tanı / Belirteç / Tedavi}} yöntemidir.",
+  "spot": "Bu tümörler diferansiye olmalarına rağmen iyot tutma kapasiteleri çok düşüktür.",
+  "ayirici": [
+   {
+    "terim": "Papiller kanser",
+    "aciklama": "Radyoaktif iyot tedavisine iyi yanıt verir."
+   },
+   {
+    "terim": "Anaplastik kanser",
+    "aciklama": "Çok agresif, cerrahi şansı düşüktür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::01. Tiroid Nodülü, Tiroid Kanserleri ve Tiroidektomi Komplikasyonları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

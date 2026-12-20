@@ -1,0 +1,2663 @@
+[
+ {
+  "id": "TK-DAH-D7F8410D",
+  "anki_guid": "IvYtq%)fpi",
+  "upstream_nid": 1793888434810,
+  "status": "raw",
+  "text": "Bipolar bozukluk tedavisinde kullanılan {{c1::lityum::Klinik tanı / Belirteç / Tedavi}}, böbrek toplayıcı kanallarında ADH reseptörlerine direnç oluşturarak {{c2::nefrojenik diabetes insipidus::Klinik tanı / Belirteç / Tedavi}} tablosuna yol açabilir.",
+  "spot": "Lityum, böbrek toplayıcı kanallarında ADH etkisini bloke ederek idrarı seyreltir.",
+  "ayirici": [
+   {
+    "terim": "Santral DI",
+    "aciklama": "ADH eksikliği vardır, desmopressin ile düzelir."
+   },
+   {
+    "terim": "Nefrojenik DI",
+    "aciklama": "ADH direnci vardır, desmopressin ile düzelmez."
+   }
+  ],
+  "kodlama": "Lityum = Lityum böbreği 'yutar', su atılımını artırır.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları",
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-74A64646",
+  "anki_guid": "rvVl:-I7qj",
+  "upstream_nid": 1793890774939,
+  "status": "raw",
+  "text": "Üst solunum yolu enfeksiyonu sonrası gelişen tirotoksikoz tablosunda, ayırıcı tanıda subakut tiroiditi hipertiroidizm yapan diğer nedenlerden ayırmak için {{c1::radyoaktif iyot tutulum testi::Tanısal Yöntem}} kullanılır.",
+  "spot": "Subakut tiroiditte foliküler hasar nedeniyle iyot tutulumu baskılanır (düşük tutulum).",
+  "ayirici": [
+   {
+    "terim": "Graves",
+    "aciklama": "İyot tutulumu artmıştır."
+   },
+   {
+    "terim": "Toksik Nodül",
+    "aciklama": "Fokal artmış tutulum görülür."
+   }
+  ],
+  "kodlama": "Subakut tiroidit = Düşük RAIU.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::06_Endokrin_Sistem_Farmakolojisi::01_Hipotalamus_Hipofiz_Tiroid_ve_Adrenal_Korteks_İlaçları",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A6C56265",
+  "anki_guid": "97~Oyv*w+",
+  "upstream_nid": 1793891566943,
+  "status": "raw",
+  "text": "Akromegali hastasında ani gelişen şiddetli baş ağrısı ve görme kaybı, {{c1::hipofizer apopleksi::Klinik tanı / Belirteç / Tedavi}} tablosunu düşündürmeli ve acil tedavi olarak yüksek doz {{c1::glukokortikoid::Klinik tanı / Belirteç / Tedavi}} başlanmalıdır.",
+  "spot": "Adenoma içi kanama veya infarkt sonucu gelişen akut kitle etkisi ve adrenal yetmezlik riski.",
+  "ayirici": [
+   {
+    "terim": "İlgili Ayırıcı Kavram 1",
+    "aciklama": "Oktreotid (Kronik tedavi)"
+   },
+   {
+    "terim": "İlgili Ayırıcı Kavram 2",
+    "aciklama": "Pegvisomant (GH reseptör antagonisti)"
+   }
+  ],
+  "kodlama": "Apopleksi = Steroid hayat kurtarır.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-EB7F9BDE",
+  "anki_guid": "Lt1HE))wYu",
+  "upstream_nid": 1793894975143,
+  "status": "raw",
+  "text": "Kritik hastalık durumlarında vücutta gelişen stres yanıtı nedeniyle serum {{c1::total kortizol::Klinik tanı / Belirteç / Tedavi}} düzeyleri fizyolojik olarak artış gösterir.",
+  "spot": "HPA aksının stres altında aktivasyonu ve kortizolün metabolik yanıtı.",
+  "ayirici": [
+   {
+    "terim": "İlgili Ayırıcı Kavram 1",
+    "aciklama": "Etomidat (11-beta hidroksilaz inhibisyonu ile kortizolü düşürür)"
+   },
+   {
+    "terim": "İlgili Ayırıcı Kavram 2",
+    "aciklama": "Albümin düşüklüğü serbest kortizolü etkileyebilir"
+   }
+  ],
+  "kodlama": "Stres = Kortizol artışı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C0D093E5",
+  "anki_guid": "y.QnCn^SK4",
+  "upstream_nid": 1793896175237,
+  "status": "raw",
+  "text": "Graves oftalmopatisi ile başvuran ve aktif inflamasyon bulguları olan hastalarda, tirotoksikozun kontrolü için kullanılan antitiroid ilaçlara ek olarak {{c1::sistemik glukokortikoidler::İlaç grubu}} tedavisi tercih edilir.",
+  "spot": "Graves oftalmopatisi otoimmün bir süreçtir; aktif inflamasyon döneminde immün modülasyon için steroidler endikedir.",
+  "ayirici": [
+   {
+    "terim": "Radyoaktif İyot",
+    "aciklama": "Oftalmopatiyi şiddetlendirebilir."
+   },
+   {
+    "terim": "Selenyum",
+    "aciklama": "Hafif oftalmopatide etkilidir, şiddetli vakalarda steroid önceliklidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::09_Endokrin_Sistem_Patolojisi::01_Hipofiz_Tiroid_Tiroiditler_Karsinomlar_ve_Paratiroid_Patolojisi",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-5BC53CBC",
+  "anki_guid": "j:e`i;f#2X",
+  "upstream_nid": 1793897965438,
+  "status": "raw",
+  "text": "Düşük radyoaktif iyot tutulumu, baskılanmış TSH ve düşük tiroglobulin düzeyi ile seyreden tirotoksikoz tablosunda en olası tanı {{c1::tirotoksikozis faktitisya::Klinik tanı / Belirteç / Tedavi}} durumudur.",
+  "spot": "Dışarıdan ekzojen tiroid hormonu alımı tiroid bezinin endojen üretimini baskılar.",
+  "ayirici": [
+   {
+    "terim": "Graves",
+    "aciklama": "TSH reseptör antikoru pozitif, yüksek iyot tutulumu"
+   },
+   {
+    "terim": "Subakut tiroidit",
+    "aciklama": "Yüksek tiroglobulin, düşük iyot tutulumu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-8E3EF758",
+  "anki_guid": "xQ3/==Qj$J",
+  "upstream_nid": 1793897965445,
+  "status": "raw",
+  "text": "Makroprolaktinoma şüphesi olan hastalarda, serumdaki yüksek molekül ağırlıklı prolaktin komplekslerini ekarte etmek için ilk adım {{c1::serumun dilüe edilerek ölçülmesi::Tanı Yöntemi}} işlemidir.",
+  "spot": "Yüksek prolaktin değerleri bazen 'hook etkisi' nedeniyle yanlış düşük ölçülebilir.",
+  "ayirici": [
+   {
+    "terim": "Prolaktinoma",
+    "aciklama": "Genellikle >200 ng/mL değerler"
+   },
+   {
+    "terim": "İlaç etkisi",
+    "aciklama": "Dopamin antagonistleri"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-E7CCFEF9",
+  "anki_guid": "b|k]8X-$b-",
+  "upstream_nid": 1793898071136,
+  "status": "raw",
+  "text": "Yüksek serbest T4 düzeyine rağmen TSH'nin baskılanmadığı veya normal saptandığı klinik tabloda, hipofiz veya periferik dokularda {{c1::tiroid hormon direnci::Endokrin Patoloji}} düşünülmelidir.",
+  "spot": "Tiroid hormon direnci, reseptör mutasyonu nedeniyle hormonun etkisiz kalmasıdır.",
+  "ayirici": [
+   {
+    "terim": "TSHoma",
+    "aciklama": "TSH yüksek ve T4 yüksektir."
+   },
+   {
+    "terim": "Graves",
+    "aciklama": "TSH baskılı ve T4 yüksektir."
+   }
+  ],
+  "kodlama": "Direnç = TSH da T4 de yüksek.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-B0A888D4",
+  "anki_guid": "HWL!Ys6l7Z",
+  "upstream_nid": 1793898097191,
+  "status": "raw",
+  "text": "İnfrahiyoid bölgede, orta hatta yerleşen ve ultrasonografide anekoik kistik karakterde izlenen lezyonlar için en olası tanı {{c1::Tiroglossal kanal kisti::Delik / Geçit / Kanal}}'dir.",
+  "spot": "Embriyolojik gelişim sırasında tiroid bezinin dil kökünden aşağı göçü sırasında kanalın kapanmaması sonucu oluşur.",
+  "ayirici": [
+   {
+    "terim": "Brankial kleft kisti",
+    "aciklama": "Genellikle lateral yerleşimlidir."
+   },
+   {
+    "terim": "Ranula",
+    "aciklama": "Sublingual bez kaynaklı ağız tabanı kistidir."
+   }
+  ],
+  "kodlama": "Orta hat = Tiroglossal",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-E3DEF9AE",
+  "anki_guid": "v+2.UfpO=z",
+  "upstream_nid": 1793898292007,
+  "status": "raw",
+  "text": "Susuzluk testinde idrar ozmolalitesi artmayan ancak {{c1::dezmopressin::Klinik tanı / Belirteç / Tedavi}} uygulaması sonrası idrar konsantrasyonu düzelen hastalar santral diabetes insipidus tanısı alır.",
+  "spot": "Posterior hipofizden yetersiz ADH salınımı sonucu gelişen su tutamama tablosudur.",
+  "ayirici": [
+   {
+    "terim": "Nefrojenik DI",
+    "aciklama": "Dezmopressine yanıt yok"
+   },
+   {
+    "terim": "Primer Polidipsi",
+    "aciklama": "Susuzluk testinde idrar zaten konsantre olur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-E0C9AB56",
+  "anki_guid": "Ei8U=8!p5[",
+  "upstream_nid": 1793898561683,
+  "status": "raw",
+  "text": "Yüzme havuzu öyküsü, ateş, farenjit ve konjunktivit birlikteliği {{c1::Adenovirus::Etken}} kaynaklı farenjokonjunktival ateşi düşündürür.",
+  "spot": "Adenovirüsler damlacık ve temas yoluyla bulaşan, mukoza tutulumu yapan DNA virüsleridir.",
+  "ayirici": [
+   {
+    "terim": "Acanthamoeba",
+    "aciklama": "Kontakt lens kullananlarda keratit yapar."
+   },
+   {
+    "terim": "Streptococcus pyogenes",
+    "aciklama": "Bakteriyel farenjit etkenidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-2DB3BB9C",
+  "anki_guid": "IuRe>73f01",
+  "upstream_nid": 1793898561806,
+  "status": "raw",
+  "text": "Subakut tiroidit (De Quervain) vakalarını diğer tirotoksikoz nedenlerinden ayıran en spesifik fizik muayene bulgusu tiroid bezindeki {{c1::ağrı::Klinik Belirti}} hissidir.",
+  "spot": "Viral enfeksiyon sonrası gelişen granülomatöz inflamasyon tiroid foliküllerini yıkarak depolanmış hormonun kana salınmasına yol açar.",
+  "ayirici": [
+   {
+    "terim": "Guatr",
+    "aciklama": "Birçok tiroid patolojisinde ortaktır."
+   },
+   {
+    "terim": "Nodül",
+    "aciklama": "Toksik adenomda izlenir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::09_Endokrin_Sistem_Patolojisi::01_Hipofiz_Tiroid_Tiroiditler_Karsinomlar_ve_Paratiroid_Patolojisi",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-050381B3",
+  "anki_guid": "PCAJKlXT)s",
+  "upstream_nid": 1793898581700,
+  "status": "raw",
+  "text": "Graves hastalığında tiroid bezinde radyoaktif iyot tutulumunun artması beklenirken, {{c1::sekonder hipotiroidi::Klinik tanı / Belirteç / Tedavi}} durumunda TSH eksikliğine bağlı olarak tutulumun azalması beklenir.",
+  "spot": "TSH, tiroid folikül hücrelerinde iyot uptake'ini uyaran temel faktördür; sekonder hipotiroidide TSH eksikliği iyot tutulumunu baskılar.",
+  "ayirici": [
+   {
+    "terim": "Antitiroid ilaçlar",
+    "aciklama": "İyot tutulumunu doğrudan inhibe eder."
+   },
+   {
+    "terim": "Subakut tiroidit",
+    "aciklama": "Folikül hasarı nedeniyle tutulum azalır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::09_Endokrin_Sistem_Patolojisi::01_Hipofiz_Tiroid_Tiroiditler_Karsinomlar_ve_Paratiroid_Patolojisi",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-7BA3F212",
+  "anki_guid": "z;5cGB;F{N",
+  "upstream_nid": 1793898581706,
+  "status": "raw",
+  "text": "Primer hiperparatiroidizmde kemik tutulumu olarak subperiostal rezorpsiyon ve Brown tümörü görülebilirken, kalvaryumda {{c1::atılmış pamuk::Radyolojik Bulgular}} görünümü tipik olarak Paget hastalığı ile ilişkilidir.",
+  "spot": "PTH fazlalığı osteoklastik aktiviteyi artırarak kemik yıkımına ve kalsiyum mobilizasyonuna yol açar.",
+  "ayirici": [
+   {
+    "terim": "Brown tümörü",
+    "aciklama": "Osteoklastik dev hücreli lezyonlardır."
+   },
+   {
+    "terim": "Yumuşak doku kalsifikasyonu",
+    "aciklama": "Hiperkalsemiye bağlı metastatik kalsifikasyondur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::10_Kemik_Yumuşak_Doku_Deri_ve_MSS_Patolojisi::01_Kemik_Eklem_Yumuşak_Doku_ve_Deri_Patolojisi",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-3F2EBEC0",
+  "anki_guid": "Fs3nne,-Xu",
+  "upstream_nid": 1793898671064,
+  "status": "raw",
+  "text": "Semptomatik olmayan, görme alanı defekti saptanmayan ve hipofiz adenomu {{c1::10 mm::Boyut}} altındaki mikroprolaktinomalarda ilk tercih edilen tedavi {{c2::dopamin agonistleri::Klinik tanı / Belirteç / Tedavi}} kullanımıdır.",
+  "spot": "Dopamin, prolaktin salgısını inhibe ederek tümör boyutunu küçültür ve hormon seviyelerini normalize eder.",
+  "ayirici": [
+   {
+    "terim": "Cerrahi Endikasyon",
+    "aciklama": "Görme kaybı veya dirençli vakalar"
+   },
+   {
+    "terim": "İlaç Seçimi",
+    "aciklama": "Kabergolin veya bromokriptin"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-5F29DE60",
+  "anki_guid": "bpsJy5W9Po",
+  "upstream_nid": 1793898688728,
+  "status": "raw",
+  "text": "Subakut tiroiditte tiroid foliküllerinin hasarına bağlı olarak depolanmış hormonun dolaşıma salınması sonucu tirotoksikoz gelişir; bu dönemde radyoaktif iyot tutulumu {{c1::azalmış::İyot Tutulumu}} olarak izlenir.",
+  "spot": "Tiroiditlerde foliküler yıkım nedeniyle tiroid bezinin iyot yakalama kapasitesi baskılanır (suprese olur).",
+  "ayirici": [
+   {
+    "terim": "Graves Hastalığı",
+    "aciklama": "Artmış iyot tutulumu"
+   },
+   {
+    "terim": "Subakut Tiroidit",
+    "aciklama": "Azalmış iyot tutulumu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::06_Endokrin_Sistem_Farmakolojisi::01_Hipotalamus_Hipofiz_Tiroid_ve_Adrenal_Korteks_İlaçları",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-AFC074A3",
+  "anki_guid": "B#^f3vC:q[",
+  "upstream_nid": 1793917706355,
+  "status": "raw",
+  "text": "Östrojen, kemik yıkımını baskılayarak {{c1::osteoporoz::Enzim / Metabolit / Molekül}} gelişimine karşı koruyucu etki gösterir.",
+  "spot": "Östrojen osteoklastik aktiviteyi baskılayarak kemik döngüsünü yavaşlatır ve kemik kaybını önler.",
+  "ayirici": [
+   {
+    "terim": "Menopoz",
+    "aciklama": "Östrojen kaybı ile osteoklastik aktivite artar."
+   },
+   {
+    "terim": "Hipertiroidizm",
+    "aciklama": "Artan metabolizma ile kemik döngüsü hızlanır ve kayıp artar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::03_Epitel_Bağ_Dokusu_Kıkırdak_ve_Kemik_Doku_Histolojisi",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-11BB12F8",
+  "anki_guid": "mVKDrE5teG",
+  "upstream_nid": 1793956681844,
+  "status": "raw",
+  "text": "Hipofiz adenomlarında en sık görülen fonksiyonel tip {{c1::prolaktinoma::Adenom tipi}} olup, bu kitleler dopaminerjik inhibisyonun kalkması veya bası etkisiyle {{c2::galaktore::Patolojik bulgu / Gen / Tümör}} ve infertiliteye neden olur.",
+  "spot": "Prolaktin fazlalığı gonadotropin salınımını baskılayarak hipogonadotropik hipogonadizme yol açar.",
+  "ayirici": [
+   {
+    "terim": "Somatotrop adenom",
+    "aciklama": "GH artışı ile akromegali/gigantizm."
+   },
+   {
+    "terim": "Kortikotrop adenom",
+    "aciklama": "ACTH artışı ile Cushing hastalığı."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::01_Hipotalamus_Hipofiz_Aksı_Büyüme_Hormonu_ve_Prolaktin",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-ECB9B931",
+  "anki_guid": "Hz.s]d*^t]",
+  "upstream_nid": 1793960011662,
+  "status": "raw",
+  "text": "Nefrojenik diabetes insipidus tedavisinde kullanılan ve toplayıcı tübüllerde suyun geri emilimini artırarak antidiüretik etki taklit eden sentetik analog {{c1::desmopresin::İlaç / Reseptör / Etki}} olarak adlandırılır.",
+  "spot": "V2 reseptörlerine spesifik bağlanarak akvaporin kanallarının apikal membrana migrasyonunu tetikler.",
+  "ayirici": [
+   {
+    "terim": "Diğer kullanım",
+    "aciklama": "Hemofili A ve von Willebrand hastalığı"
+   },
+   {
+    "terim": "Uygulama",
+    "aciklama": "Nazal, oral, parenteral"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-A1E07E3B",
+  "anki_guid": "qNTax<o:iP",
+  "upstream_nid": 1793961331742,
+  "status": "raw",
+  "text": "Böbrek yetmezliği olan hastalarda kullanılan {{c1::Alüminyum bileşikleri::İlaç grubu}}, gastrointestinal sistemde fosfatı bağlayarak osteomalazi ve proksimal miyopati riski oluşturabilir.",
+  "spot": "Sistemik alüminyum birikimi nörotoksisite ve kemik mineralizasyon bozukluklarına yol açar.",
+  "ayirici": [
+   {
+    "terim": "Magnezyum bileşikleri",
+    "aciklama": "Diyare ve hipermagnezemi yapabilir"
+   },
+   {
+    "terim": "Kalsiyum karbonat",
+    "aciklama": "Hiperkalsemi ve süt-alkali sendromu riski taşır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları",
+   "tus_king::11_Kucuk_Stajlar::01_Nöroloji::03_Demiyelinizan_MS_Nöromüsküler_Kavşak_MG_ve_Periferik_Sinir_GBS_ALS_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-2CD9BAA6",
+  "anki_guid": "vBiAxt%XaC",
+  "upstream_nid": 1793961511608,
+  "status": "raw",
+  "text": "Kronik {{c1::kadmiyum::Ağır Metal}} maruziyeti, proksimal tübül hasarına bağlı olarak osteomalazi ve kemik kırılganlığı ile karakterize olan Itai-itai hastalığına yol açar.",
+  "spot": "Kadmiyum, böbrek korteksinde birikerek tübüler disfonksiyona ve kalsiyum metabolizmasının bozulmasına neden olur.",
+  "ayirici": [
+   {
+    "terim": "Kurşun",
+    "aciklama": "Periferik nöropati ve anemi yapar."
+   },
+   {
+    "terim": "Cıva",
+    "aciklama": "Tremor ve stomatit ile seyreder."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::08_Böbrek_ve_Sıvı_Elektrolit_Fizyolojisi::02_Tübüler_Reabsorpsiyon_Sekresyon_ve_İdrarın_Konsantrasyonu",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-9F6D7A9E",
+  "anki_guid": "AmrZX!;e}9",
+  "upstream_nid": 1794002731599,
+  "status": "raw",
+  "text": "Vitamin B12 eksikliğine bağlı gelişen nörolojik tablolarda sıklıkla {{c1::spinal kordun dorsal ve lateral kolonlarında::Klinik tanı / Belirteç / Tedavi}} miyelin kaybı görülür.",
+  "spot": "Miyelin sentezi için gerekli olan B12 vitamininin eksikliği subakut kombine dejenerasyona yol açar.",
+  "ayirici": [
+   {
+    "terim": "Dorsal Kolon",
+    "aciklama": "Vibrasyon ve pozisyon hissi kaybı"
+   },
+   {
+    "terim": "Lateral Kolon",
+    "aciklama": "Piramidal bulgular ve ataksi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-2DF1377E",
+  "anki_guid": "DljTt)Q@2(",
+  "upstream_nid": 1794003190252,
+  "status": "raw",
+  "text": "Antrasiklin sınıfı kemoterapötiklerin en önemli doz kısıtlayıcı yan etkisi kalıcı {{c1::kardiyotoksisite::Klinik tanı / Belirteç / Tedavi}} iken, alkitleyicilerin en önemli doza bağımlı sorunu {{c2::miyelosupresyon::Klinik tanı / Belirteç / Tedavi}} olmaktadır.",
+  "spot": "Farklı kemoterapi sınıflarının hedef doku dışındaki normal hücreler üzerinde kendine özgü toksik profilleri bulunur.",
+  "ayirici": [
+   {
+    "terim": "Nefrotoksisite",
+    "aciklama": "Sisplatin ile ön plandadır"
+   },
+   {
+    "terim": "Pulmoner fibrozis",
+    "aciklama": "Bleomisin ile görülür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-7FFE9F08",
+  "anki_guid": "K@53),U{D[",
+  "upstream_nid": 1794003301791,
+  "status": "raw",
+  "text": "{{c1::FGF 23::Klinik tanı / Belirteç / Tedavi}}, {{c2::fosfatüri::Patofizyoloji}} etkisi yaparak serum fosfat düzeyini düşüren ve D vitamini aktivasyonunu inhibe eden bir faktördür.",
+  "spot": "FGF 23 fazlalığı hipofosfatemik rikets veya osteomalaziye neden olur.",
+  "ayirici": [
+   {
+    "terim": "PHEX geni",
+    "aciklama": "FGF 23'ü yıkan enzim"
+   },
+   {
+    "terim": "Paraneoplastik",
+    "aciklama": "Onkojenik osteomalazi nedeni"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-3D032EF6",
+  "anki_guid": "nK/D4UaX(x",
+  "upstream_nid": 1794003331612,
+  "status": "raw",
+  "text": "Nefrojenik diabetes insipidus tanısında {{c1::idrar ozmolaritesi::Laboratuvar}} düşük, {{c2::ADH düzeyi::Klinik tanı / Belirteç / Tedavi}} ise yüksek beklenir.",
+  "spot": "Böbrekler ADH'ye yanıt veremediği için idrar konsantre edilemez.",
+  "ayirici": [
+   {
+    "terim": "Santral DI",
+    "aciklama": "ADH eksikliği vardır, dışarıdan ADH ile düzelir."
+   },
+   {
+    "terim": "Psikojenik polidipsi",
+    "aciklama": "İdrar ozmolalitesi düşüktür, ADH düzeyi düşüktür."
+   }
+  ],
+  "kodlama": "Nefrojenik = ADH direnci (ADH düzeyi yüksek).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-9D55BF0C",
+  "anki_guid": "m!{76DV]LB",
+  "upstream_nid": 1794003331626,
+  "status": "raw",
+  "text": "UADHS tedavisinde ilk tercih {{c1::su kısıtlaması::Klinik tanı / Belirteç / Tedavi}} iken, yanıt alınamayan vakalarda {{c2::vazopressin antagonistleri::Klinik tanı / Belirteç / Tedavi}} kullanılabilir.",
+  "spot": "Vazopressin reseptörleri bloke edilerek serbest su atılımı sağlanır.",
+  "ayirici": [
+   {
+    "terim": "Hipertonik salin",
+    "aciklama": "Şiddetli semptomatik hiponatremi tedavisinde kullanılır."
+   },
+   {
+    "terim": "Demeklosiklin",
+    "aciklama": "ADH etkisini antagonize eden bir antibiyotiktir."
+   }
+  ],
+  "kodlama": "Vaptanlar = Vazopressin antagonistleri.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::08_Böbrek_ve_Sıvı_Elektrolit_Fizyolojisi::02_Tübüler_Reabsorpsiyon_Sekresyon_ve_İdrarın_Konsantrasyonu",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-2BD4E53C",
+  "anki_guid": "A:.f_>t3]B",
+  "upstream_nid": 1794003361805,
+  "status": "raw",
+  "text": "Serum kalsiyumu düşük ve fosforu yüksek olan bir hastada öncelikle {{c1::hipoparatiroidizm::Endokrin Patoloji}} veya {{c2::psödohipoparatiroidizm::Endokrin Patoloji}} düşünülmelidir.",
+  "spot": "Paratiroid hormon eksikliği veya direnci, kemikten kalsiyum mobilizasyonunu azaltır ve böbrekten fosfor atılımını engeller.",
+  "ayirici": [
+   {
+    "terim": "Vitamin D eksikliği",
+    "aciklama": "Hem kalsiyum hem fosfor düşüktür"
+   },
+   {
+    "terim": "Metastatik harabiyet",
+    "aciklama": "Hipoparatiroidizm yapar"
+   }
+  ],
+  "kodlama": "Düşük kalsiyum + yüksek fosfor = paratiroid yetmezliği.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C3F1C4A7",
+  "anki_guid": "N-fS7iu!0&",
+  "upstream_nid": 1794004681806,
+  "status": "raw",
+  "text": "Kistik fibrozisli hastalarda kronik pankreatite bağlı yağ malabsorbsiyonu gelişir ve buna bağlı {{c1::A, D, E, K::Klinik tanı / Belirteç / Tedavi}} vitamin eksiklikleri ile {{c2::osteomalazi::Klinik tanı / Belirteç / Tedavi}} görülebilir.",
+  "spot": "Pankreas yetmezliğine bağlı yağ emiliminin bozulması yağda eriyen vitaminlerin eksikliğine ve osteomalaziye yol açar.",
+  "ayirici": [
+   {
+    "terim": "Çölyak hastalığı",
+    "aciklama": "Primer duodenum mukozal hasarına bağlı yağ malabsorbsiyonu yapar."
+   },
+   {
+    "terim": "Kronik pankreatit",
+    "aciklama": "En sık alkole bağlı gelişen malabsorbsiyon nedenidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-876D55F6",
+  "anki_guid": "q0(EE&D48@",
+  "upstream_nid": 1794005161779,
+  "status": "raw",
+  "text": "Postpartum dönemde gelişen {{c1::Sheehan sendromu::Klinik tablo / Hastalık}}, hipofiz bezinin {{c2::iskemik nekrozu::Klinik tanı / Belirteç / Tedavi}} sonucu ortaya çıkan panhipopitüitarizm tablosudur.",
+  "spot": "Gebelik sırasında büyüyen hipofiz bezi, doğum sırasındaki hipotansiyon ve şoka karşı vasküler olarak çok hassastır.",
+  "ayirici": [
+   {
+    "terim": "Nelson sendromu",
+    "aciklama": "Bilateral adrenalektomi sonrası gelişen ACTH salgılayan tümör."
+   },
+   {
+    "terim": "Lenfositik hipofizit",
+    "aciklama": "Otoimmün kaynaklı hipofiz yetmezliği."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-5FB11A80",
+  "anki_guid": "t%G!x@uZ5s",
+  "upstream_nid": 1794005161794,
+  "status": "raw",
+  "text": "Fonksiyonel hipofiz adenomları içerisinde en sık görülen tip {{c1::prolaktinoma::Klinik tanı / Belirteç / Tedavi}} iken, tüm hipofiz adenomları arasında en sık görülen tip {{c2::non-sekretuvar adenomlar::Klinik tanı / Belirteç / Tedavi}} grubudur.",
+  "spot": "Prolaktinomalar, laktotrof hücrelerden köken alır ve serum prolaktin düzeylerinde belirgin artışa neden olur.",
+  "ayirici": [
+   {
+    "terim": "Somatotinoma",
+    "aciklama": "Büyüme hormonu salgılayan adenom."
+   },
+   {
+    "terim": "TSHoma",
+    "aciklama": "TSH salgılayan nadir bir fonksiyonel adenom."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::01_Hipotalamus_Hipofiz_Aksı_Büyüme_Hormonu_ve_Prolaktin",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-5E14D1F7",
+  "anki_guid": "xg+cd@TsmW",
+  "upstream_nid": 1794005161799,
+  "status": "raw",
+  "text": "Çok büyük prolaktinomalarda serum prolaktin düzeyinin laboratuvar ölçümünde düşük çıkması {{c1::hook fenomeni::Klinik tanı / Belirteç / Tedavi}} olarak adlandırılır ve bu durum {{c2::antijen fazlalığı::Laboratuvar Hatası}} nedeniyle oluşur.",
+  "spot": "Antikor bağlama kapasitesinin aşılması sonucu immünolojik testlerde yanlış negatiflik gözlenir.",
+  "ayirici": [
+   {
+    "terim": "Bitemporal hemianopsi",
+    "aciklama": "Optik kiazma basısı sonucu oluşur."
+   },
+   {
+    "terim": "Hipofizer apopleksi",
+    "aciklama": "Tümör içi kanama sonucu gelişen acil tablo."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::01_Hipotalamus_Hipofiz_Aksı_Büyüme_Hormonu_ve_Prolaktin",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-1169CF65",
+  "anki_guid": "gsMz4fYKKx",
+  "upstream_nid": 1794005191854,
+  "status": "raw",
+  "text": "Akromegali tanısını doğrulamada en değerli test {{c1::oral glukoz tolerans testi::Klinik tanı / Belirteç / Tedavi}} olup, normalde {{c2::büyüme hormonu::Klinik tanı / Belirteç / Tedavi}} düzeyinin baskılanması beklenir.",
+  "spot": "Büyüme hormonu kontr-insüliner bir hormondur; sağlıklı bireylerde glukoz yüklemesi GH salgısını baskılarken, akromegalide bu baskılanma gerçekleşmez.",
+  "ayirici": [
+   {
+    "terim": "IGF-1",
+    "aciklama": "Tarama için değerlidir."
+   },
+   {
+    "terim": "OGTT",
+    "aciklama": "Tanıyı doğrulamak için altın standarttır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::01_Hipotalamus_Hipofiz_Aksı_Büyüme_Hormonu_ve_Prolaktin",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-0960AB14",
+  "anki_guid": "NutF8,~;&;",
+  "upstream_nid": 1794005191860,
+  "status": "raw",
+  "text": "Akromegalide görülen {{c1::kardiyomiyopati::Klinik tanı / Belirteç / Tedavi}} hastalıktaki en sık ölüm nedenidir ve genellikle {{c2::hipertansiyon::Kardiyovasküler Bulgular}} ile birliktelik gösterir.",
+  "spot": "GH fazlalığı vasküler tonusu artırarak hipertansiyona, miyokardiyal hipertrofiye ve sonuçta kalp yetmezliğine neden olur.",
+  "ayirici": [
+   {
+    "terim": "Hipertansiyon",
+    "aciklama": "Vasküler tonus artışı ile oluşur."
+   },
+   {
+    "terim": "Kolon polipleri",
+    "aciklama": "Akromegalide malignite riski artmıştır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-CB7B4F20",
+  "anki_guid": "GV<Urw)B*d",
+  "upstream_nid": 1794005191903,
+  "status": "raw",
+  "text": "Akromegalide görülen {{c1::prognatizm::Klinik Bulgular}} alt çenenin aşırı büyümesi sonucu oluşur ve diş diziliminde {{c2::maloklüzyon::Klinik Bulgular}} ile karakterizedir.",
+  "spot": "Büyüme hormonu ve IGF-1, periostal kemik oluşumunu uyararak akral bölgelerde ve çenede büyümeye neden olur.",
+  "ayirici": [
+   {
+    "terim": "Terleme artışı",
+    "aciklama": "En sık görülen semptomdur."
+   },
+   {
+    "terim": "Karpal tünel sendromu",
+    "aciklama": "Yumuşak doku büyümesi ile oluşur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::01_Hipotalamus_Hipofiz_Aksı_Büyüme_Hormonu_ve_Prolaktin",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-E0ABA5BA",
+  "anki_guid": "CXDmi1R=Bv",
+  "upstream_nid": 1794005221770,
+  "status": "raw",
+  "text": "Diabetes insipidus tanısı alan bir hastada {{c1::santral DI::Klinik tanı / Belirteç / Tedavi}} varlığında {{c2::desmopressin::Klinik tanı / Belirteç / Tedavi}} uygulaması sonrası idrar ozmolalitesinde belirgin artış beklenir.",
+  "spot": "Santral DI'da ADH eksikliği varken, nefrojenik DI'da böbreklerin ADH'a yanıtı bozuktur.",
+  "ayirici": [
+   {
+    "terim": "Nefrojenik DI",
+    "aciklama": "Desmopressine yanıt alınamaz."
+   },
+   {
+    "terim": "Primer polidipsi",
+    "aciklama": "Su kısıtlaması ile idrar ozmolalitesi artar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::06_Endokrin_Sistem_Farmakolojisi::01_Hipotalamus_Hipofiz_Tiroid_ve_Adrenal_Korteks_İlaçları",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-856BBD00",
+  "anki_guid": "x3%T&ExAh.",
+  "upstream_nid": 1794005221795,
+  "status": "raw",
+  "text": "Tiroid bezinde 24 saatlik radyoaktif iyot tutulumunun (RAIU) arttığı patolojilerden biri {{c1::Graves hastalığı::Klinik tablo / Hastalık}}, azaldığı patoloji ise {{c2::subakut tiroidit::Klinik tanı / Belirteç / Tedavi}}tir.",
+  "spot": "RAIU, bezin iyot yakalama kapasitesini ve tiroid hormon sentez aktivitesini gösterir.",
+  "ayirici": [
+   {
+    "terim": "Jod-Basedow",
+    "aciklama": "İyot yüklenmesi sonrası hipertiroidi."
+   },
+   {
+    "terim": "Struma ovari",
+    "aciklama": "Ektopik tiroid dokusu nedeniyle RAIU azalır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::09_Endokrin_Sistem_Patolojisi::01_Hipofiz_Tiroid_Tiroiditler_Karsinomlar_ve_Paratiroid_Patolojisi",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-B419DECC",
+  "anki_guid": "b@7VBh1auo",
+  "upstream_nid": 1794005221804,
+  "status": "raw",
+  "text": "Makroadenom kaynaklı prolaktinomalarda serum prolaktin düzeyinin beklenenden düşük saptanmasına {{c1::kanca etkisi (hook effect)::Klinik tanı / Belirteç / Tedavi}} adı verilir.",
+  "spot": "Yüksek antijen konsantrasyonunun immünolojik testlerdeki sandviç yapıyı doyurması sonucu yanlış düşük sonuç alınmasıdır.",
+  "ayirici": [
+   {
+    "terim": "Hipofiz sapı basısı",
+    "aciklama": "Prolaktin düzeyini hafif yükseltir."
+   },
+   {
+    "terim": "Makroprolaktinemi",
+    "aciklama": "Polietilen glikol testi ile dışlanır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::01_Hipotalamus_Hipofiz_Aksı_Büyüme_Hormonu_ve_Prolaktin",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A7349CED",
+  "anki_guid": "eme4j9;{R|",
+  "upstream_nid": 1794005251585,
+  "status": "raw",
+  "text": "{{c1::Subakut granülomatöz tiroidit::Klinik tanı / Belirteç / Tedavi}} tanısında, tiroid bezindeki destrüksiyon nedeniyle {{c2::radyoaktif iyot tutulumunun (RAIU) azalması::Tanısal Bulgular}} beklenir.",
+  "spot": "Foliküler hücre hasarı sonucu depolanmış hormonun kana salınması tirotoksikoz yapar ancak yeni hormon sentezi durduğu için RAIU düşer.",
+  "ayirici": [
+   {
+    "terim": "Akut süpüratif tiroidit",
+    "aciklama": "Apse formasyonu ve sıcaklık artışı ile karakterizedir."
+   },
+   {
+    "terim": "Graves hastalığı",
+    "aciklama": "Endojen hormon sentezi artışı nedeniyle RAIU artmıştır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C5932079",
+  "anki_guid": "s|8Sjo{*TM",
+  "upstream_nid": 1794005251599,
+  "status": "raw",
+  "text": "{{c1::Primer hipotiroidi::Klinik tanı / Belirteç / Tedavi}} tanısında, tiroid bezindeki yetersizlik nedeniyle {{c2::serum TSH düzeyinin yüksek::Tanısal Bulgular}} olması beklenir.",
+  "spot": "Negatif feedback mekanizması gereği düşük tiroid hormonu hipofizden TSH salgısını artırır.",
+  "ayirici": [
+   {
+    "terim": "Sekonder hipotiroidi",
+    "aciklama": "Hipofiz/hipotalamus hasarı nedeniyle TSH düşük veya normaldir."
+   },
+   {
+    "terim": "Subklinik hipotiroidi",
+    "aciklama": "TSH yüksek, T4 normaldir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-ACC714D9",
+  "anki_guid": "d!m??Ukf%$",
+  "upstream_nid": 1794005251614,
+  "status": "raw",
+  "text": "Hipertiroidi hastalarında {{c1::beta reseptör ekspresyonunun artması::Klinik tanı / Belirteç / Tedavi}} nedeniyle, klinik tabloda {{c2::taşikardi::Kardiyak Bulgular}} gelişmesi beklenir.",
+  "spot": "Tiroid hormonları sempatik sinir sistemi duyarlılığını artırarak kalp hızını ve kontraktiliteyi yükseltir.",
+  "ayirici": [
+   {
+    "terim": "Bradikardi",
+    "aciklama": "Hipertiroidide görülmez, hipotiroidinin tipik bulgusudur."
+   },
+   {
+    "terim": "Atriyal fibrilasyon",
+    "aciklama": "Hipertiroidide gelişme sıklığı artmıştır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-CCDA28A9",
+  "anki_guid": "JTA6bS;hx.",
+  "upstream_nid": 1794005251619,
+  "status": "raw",
+  "text": "Graves oftalmopatisi tedavisinde, {{c1::sistemik prednizolon::Klinik tanı / Belirteç / Tedavi}} kullanımı, inflamatuar süreci baskılamak amacıyla {{c2::ilk tercih edilen::Klinik tanı / Belirteç / Tedavi}} yöntemlerden biridir.",
+  "spot": "Oftalmopati otoimmün bir süreç olduğu için immünsüpresif tedaviye yanıt verir.",
+  "ayirici": [
+   {
+    "terim": "Orbital dekompresyon",
+    "aciklama": "İlaç tedavisine yanıt alınamayan ciddi vakalarda uygulanır."
+   },
+   {
+    "terim": "Radyoaktif iyot",
+    "aciklama": "Oftalmopatisi olanlarda hastalığı alevlendirebilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::06_Endokrin_Sistem_Farmakolojisi::01_Hipotalamus_Hipofiz_Tiroid_ve_Adrenal_Korteks_İlaçları",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-36124496",
+  "anki_guid": "Q)jG9]hQ>S",
+  "upstream_nid": 1794005251624,
+  "status": "raw",
+  "text": "{{c1::Hashimoto tiroiditi::Klinik tanı / Belirteç / Tedavi}} zemininde gelişen tirotoksikoz tablosuna {{c2::hashitoksikoz::Klinik Tanım}} adı verilir.",
+  "spot": "Tiroid foliküllerinin otoimmün yıkımı sonucu depolanmış hormonların kana sızması ile oluşur.",
+  "ayirici": [
+   {
+    "terim": "İyatrojenik tirotoksikoz",
+    "aciklama": "Dışarıdan fazla hormon alımıdır."
+   },
+   {
+    "terim": "Subakut tiroidit",
+    "aciklama": "Viral enfeksiyon sonrası gelişen destrüksiyon tiroiditidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::09_Endokrin_Sistem_Patolojisi::01_Hipofiz_Tiroid_Tiroiditler_Karsinomlar_ve_Paratiroid_Patolojisi",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C4D96481",
+  "anki_guid": "l8Vp._(Ap_",
+  "upstream_nid": 1794005281856,
+  "status": "raw",
+  "text": "Graves hastalığında {{c1::TSI (TSH reseptör antikoru)::Otoantikor}} varlığı tanıda oldukça değerlidir, subakut tiroiditte ise {{c2::radyoaktif iyot tutulumu::Tanı yöntemi}} düşüktür.",
+  "spot": "Graves hastalığında TSH reseptör antikorları tiroidi uyarırken, subakut tiroiditte folikül yıkımı görülür.",
+  "ayirici": [
+   {
+    "terim": "Hashimoto",
+    "aciklama": "Anti-TPO pozitif, hipotiroidi ile seyreder."
+   },
+   {
+    "terim": "Toksik adenom",
+    "aciklama": "Tek nodül, sıcak nodül görünümü."
+   }
+  ],
+  "kodlama": "Graves = TSI (+), Subakut = RAIU düşük.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A652A41B",
+  "anki_guid": "EMIZOjvw})",
+  "upstream_nid": 1794005281862,
+  "status": "raw",
+  "text": "Subakut granülomatöz tiroiditte {{c1::ağrı ve hassasiyet::Klinik tanı / Belirteç / Tedavi}} ön plandayken, sessiz tiroiditte (postpartum) tiroid bezi {{c2::ağrısız::Klinik tanı / Belirteç / Tedavi}} olarak palpe edilir.",
+  "spot": "Subakut tiroidit viral bir süreç sonrası granülomatöz inflamasyonla seyrederken, sessiz tiroidit otoimmün kökenlidir.",
+  "ayirici": [
+   {
+    "terim": "Subakut tiroidit",
+    "aciklama": "NSAİİ veya steroid tedavisi."
+   },
+   {
+    "terim": "Sessiz tiroidit",
+    "aciklama": "Genellikle postpartum dönemde görülür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::09_Endokrin_Sistem_Patolojisi::01_Hipofiz_Tiroid_Tiroiditler_Karsinomlar_ve_Paratiroid_Patolojisi",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-267D6275",
+  "anki_guid": "yC4O;TSNb=",
+  "upstream_nid": 1794005281867,
+  "status": "raw",
+  "text": "Graves hastalığında oftalmopati ve dermopati gibi ekstratiroidal tutulumlar görülürken, {{c1::toksik multinodüler guatr::Tiroid hastalığı}} vakalarında {{c2::nodül::Klinik tanı / Belirteç / Tedavi}} palpe edilir.",
+  "spot": "Graves hastalığı otoimmün bir süreçken, toksik multinodüler guatr otonom nodüllerle karakterizedir.",
+  "ayirici": [
+   {
+    "terim": "Hashimoto",
+    "aciklama": "Diffüz guatr, hipotiroidi ile seyreder."
+   },
+   {
+    "terim": "Subakut tiroidit",
+    "aciklama": "Ağrılı tiroid ve hipertiroidi."
+   }
+  ],
+  "kodlama": "Graves = Oftalmopati, Toksik nodül = Nodül.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-6C5216BE",
+  "anki_guid": "dTUVjTUU*{",
+  "upstream_nid": 1794005281882,
+  "status": "raw",
+  "text": "Hashimoto tiroiditi, {{c1::diffüz büyük B hücreli lenfoma::Malignite}} gelişimi açısından risk oluşturur ve tanıda {{c2::anti-TPO::Klinik tanı / Belirteç / Tedavi}} pozitifliği sıktır.",
+  "spot": "Hashimoto tiroiditinde kronik lenfositik infiltrasyon B hücreli lenfoma riskini artırır.",
+  "ayirici": [
+   {
+    "terim": "Graves",
+    "aciklama": "Hipertiroidi ile seyreden otoimmün hastalık."
+   },
+   {
+    "terim": "Riedel tiroiditi",
+    "aciklama": "Fibrozis ile seyreden nadir tiroidit."
+   }
+  ],
+  "kodlama": "Hashimoto = Lenfoma riski, Anti-TPO (+).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::04_Solunum_Sistemi_ve_Hematopatoloji::02_Lenfoma_Lösemi_Miyelom_ve_Timus_Dalak_Patolojisi",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-02C05368",
+  "anki_guid": "QO`[@+A3V%",
+  "upstream_nid": 1794005281910,
+  "status": "raw",
+  "text": "Ötiroid hasta sendromunda, {{c1::ağır sistemik hastalık::Klinik durum}} varlığında T4'ün T3'e dönüşümü azalır ve {{c2::ters T3 (rT3)::Tiroid hormonu}} seviyeleri artar.",
+  "spot": "Vücut, kritik hastalık durumunda metabolik hızı düşürmek için periferik hormon dönüşümünü modüle eder.",
+  "ayirici": [
+   {
+    "terim": "Tip 1",
+    "aciklama": "T4'ten T3 dönüşümü azalmış."
+   },
+   {
+    "terim": "Tip 2",
+    "aciklama": "TSH salınımı da baskılanmış."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::02_Tiroid_Paratiroid_Kalsitonin_ve_D_Vitamini_Fizyolojisi",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-655483EC",
+  "anki_guid": "h::1Au=uCC",
+  "upstream_nid": 1794005281929,
+  "status": "raw",
+  "text": "Subakut tiroiditte başlangıç döneminde {{c1::tirotoksikoz::Klinik tablo}} izlenirken, iyileşme sürecinde {{c2::hipotiroidi::Klinik tablo}} gelişebilir.",
+  "spot": "Subakut tiroidit foliküler hasar sonrası depolanmış hormonun salınımı ve ardından tükenmesi ile seyreder.",
+  "ayirici": [
+   {
+    "terim": "Graves",
+    "aciklama": "Hipertiroidi kalıcıdır, hipotiroidi beklenmez."
+   },
+   {
+    "terim": "Sessiz tiroidit",
+    "aciklama": "Ağrısız, geçici hipertiroidi evresi."
+   }
+  ],
+  "kodlama": "Subakut = Ağrılı, trifazik seyir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-F8EA0D4D",
+  "anki_guid": "k-uN>3wq<^",
+  "upstream_nid": 1794005281934,
+  "status": "raw",
+  "text": "Tiroid hormon rezistansında, {{c1::TSH::Tiroid hormonu}} ve {{c2::serbest T4::Tiroid hormonu}} seviyeleri birlikte yüksek saptanır.",
+  "spot": "Hipofiz ve periferik dokularda hormon duyarsızlığı olduğu için negatif feedback mekanizması çalışmaz.",
+  "ayirici": [
+   {
+    "terim": "Graves",
+    "aciklama": "TSH baskılı, T4 yüksek."
+   },
+   {
+    "terim": "TSH salgılayan adenom",
+    "aciklama": "TSH yüksek, T4 yüksek."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-6ADE40B9",
+  "anki_guid": "w/8.y}EL>x",
+  "upstream_nid": 1794005311585,
+  "status": "raw",
+  "text": "Primer hipotiroidi tanısında en güvenilir laboratuvar bulgusu {{c1::yüksek TSH::Laboratuvar}} ve {{c2::düşük serbest T4::Laboratuvar}} düzeyidir.",
+  "spot": "Hipofiz-tiroid aksının negatif feedback mekanizmasının bozulması sonucu TSH yükselir.",
+  "ayirici": [
+   {
+    "terim": "Sekonder hipotiroidi",
+    "aciklama": "TSH ve T4 birlikte düşüktür."
+   },
+   {
+    "terim": "Hasta ötiroid sendromu",
+    "aciklama": "Akut hastalık sonrası TSH yanıtı bozulabilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-80DF7C97",
+  "anki_guid": "ECNdu|.(Ns",
+  "upstream_nid": 1794005311594,
+  "status": "raw",
+  "text": "Tiroid nodülünde maligniteyi düşündüren en özgül USG bulgusu {{c1::mikrokalsifikasyon::USG Bulgusu}} iken, en duyarlı bulgu {{c2::solid içerik fazlalığı::USG Bulgusu}}dur.",
+  "spot": "Mikrokalsifikasyonlar psammom cisimciklerini temsil eder.",
+  "ayirici": [
+   {
+    "terim": "Halo kaybı",
+    "aciklama": "Malignite lehine bir bulgudur."
+   },
+   {
+    "terim": "Süngerimsi görünüm",
+    "aciklama": "Genellikle benign karakteri destekler."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-6FE12746",
+  "anki_guid": "D[O>}>|e[e",
+  "upstream_nid": 1794005341878,
+  "status": "raw",
+  "text": "{{c1::Primer hiperparatiroidizm::Klinik tanı / Belirteç / Tedavi}} durumunda kemik döngüsü hızlandığı için serumda {{c2::alkalen fosfataz::Enzim}} düzeyi yüksek izlenir.",
+  "spot": "Artan PTH, kemik rezorpsiyonunu ve yapımını stimüle ederek kemik döngüsünü hızlandırır.",
+  "ayirici": [
+   {
+    "terim": "Osteoporoz",
+    "aciklama": "ALP normaldir."
+   },
+   {
+    "terim": "Paget hastalığı",
+    "aciklama": "ALP çok yüksektir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::02_İzoenzimler_ve_Klinik_Tanıda_Enzimler",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A5B44A1A",
+  "anki_guid": "v})WjH;oOS",
+  "upstream_nid": 1794005341883,
+  "status": "raw",
+  "text": "{{c1::Psödohipoparatiroidizm::Klinik tanı / Belirteç / Tedavi}} hastalarında hedef dokularda {{c2::PTH::Klinik tanı / Belirteç / Tedavi}} rezistansı geliştiği için kalsiyum düşük, fosfor yüksek saptanır.",
+  "spot": "Hedef organlarda PTH direnci nedeniyle hipokalsemi ve hiperfosfatemi ile seyreden kalıtsal tablodur.",
+  "ayirici": [
+   {
+    "terim": "Hipoparatiroidi",
+    "aciklama": "PTH eksikliğine bağlı kalsiyum düşüklüğü ve fosfor yüksekliği."
+   },
+   {
+    "terim": "Psödo-psödohipoparatiroidi",
+    "aciklama": "Albright fenotipi var ancak elektrolit düzeyleri tamamen normaldir."
+   }
+  ],
+  "kodlama": "PHP = PTH yüksek ama vücut cevap vermiyor.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::02_Tiroid_Paratiroid_Kalsitonin_ve_D_Vitamini_Fizyolojisi",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-15EFCAEC",
+  "anki_guid": "GHpbaf_XZQ",
+  "upstream_nid": 1794005341892,
+  "status": "raw",
+  "text": "{{c1::Sekonder hiperparatiroidizm::Klinik tanı / Belirteç / Tedavi}} tablosunda kronik böbrek yetmezliğine bağlı {{c2::fosfat::Elektrolit}} retansiyonu ve kalsiyum düşüklüğü görülür.",
+  "spot": "Böbrek yetmezliğinde 1-alfa hidroksilaz aktivitesi azalır, aktif D vitamini sentezi düşer.",
+  "ayirici": [
+   {
+    "terim": "Primer hiperparatiroidizm",
+    "aciklama": "Fosfor düşüktür."
+   },
+   {
+    "terim": "Tersiyer hiperparatiroidizm",
+    "aciklama": "PTH çok yüksektir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::02_Paratiroid_ve_Adrenal_Bez_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-F756B989",
+  "anki_guid": "P)S19.*`t{",
+  "upstream_nid": 1794005341896,
+  "status": "raw",
+  "text": "Primer hiperparatiroidizmde en özgün radyolojik bulgu {{c1::subperiosteal rezorpsiyon::Radyolojik Bulgular}} olup en iyi {{c2::falanksların radyal::Anatomik Bölge}} tarafında izlenir.",
+  "spot": "Artmış osteoklastik aktivite kortikal kemiklerde incelmeye ve rezorpsiyona neden olur.",
+  "ayirici": [
+   {
+    "terim": "Brown tümörü",
+    "aciklama": "Kemik kisti görünümü."
+   },
+   {
+    "terim": "Tuz-biber manzarası",
+    "aciklama": "Osteitis fibrosa sistika."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::02_Paratiroid_ve_Adrenal_Bez_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-5CF0DD86",
+  "anki_guid": "F4:zF4vFlW",
+  "upstream_nid": 1794005341901,
+  "status": "raw",
+  "text": "Primer hiperparatiroidizmde görülen {{c1::osteitis fibrosa sistika::Klinik tanı / Belirteç / Tedavi}}, kemiklerde kanama ve kist oluşumu ile karakterize olup {{c2::Brown tümörü::Patolojik Lezyon}} olarak adlandırılır.",
+  "spot": "Kronik PTH yüksekliğinde artan osteoklastik aktivite sonucu kemikte kistik ve hemorajik alanlar oluşur.",
+  "ayirici": [
+   {
+    "terim": "Dev hücreli kemik tümörü",
+    "aciklama": "Epifiz yerleşimli olup Brown tümörü ile radyolojik karışabilir."
+   },
+   {
+    "terim": "Paget hastalığı",
+    "aciklama": "Kemik yıkım ve yapımının düzensiz arttığı fokal bozukluktur."
+   }
+  ],
+  "kodlama": "Brown tümörü = PTH fazlalığına bağlı kemik erimesi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-F6168791",
+  "anki_guid": "O@VU^OoB&e",
+  "upstream_nid": 1794005341906,
+  "status": "raw",
+  "text": "Hiperkalsemiye bağlı gelişen {{c1::nefrojenik diabetes insipidus::Klinik tanı / Belirteç / Tedavi}}, hastalarda {{c2::poliüri::Klinik Bulgular}} ve ciddi dehidratasyona neden olur.",
+  "spot": "Kalsiyumun böbrek toplama kanallarında ADH etkisini inhibe etmesi sonucu oluşur.",
+  "ayirici": [
+   {
+    "terim": "Hiperkalsemi",
+    "aciklama": "Konstipasyon yapar."
+   },
+   {
+    "terim": "Hiperkalsemi",
+    "aciklama": "Diyare yapmaz."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A4E5C6C8",
+  "anki_guid": "EqZ!klf$=c",
+  "upstream_nid": 1794005371762,
+  "status": "raw",
+  "text": "{{c1::Hipoparatiroidizm::Klinik tanı / Belirteç / Tedavi}} tablosu, koroid pleksustaki adenilat siklaz aktivitesini etkileyerek {{c2::intrakraniyal basınç artışı::Klinik tanı / Belirteç / Tedavi}} ve papil ödeme neden olabilir.",
+  "spot": "Kalsiyum düşüklüğünün beyin omurilik sıvısı dinamikleri üzerindeki etkisiyle oluşur.",
+  "ayirici": [
+   {
+    "terim": "Hipertansiyon",
+    "aciklama": "Papil ödem yapabilir."
+   },
+   {
+    "terim": "Vitamin A toksisitesi",
+    "aciklama": "Psödotümör serebri nedenidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C7AB7B10",
+  "anki_guid": "M}ue~HCl06",
+  "upstream_nid": 1794005371772,
+  "status": "raw",
+  "text": "Osteoporoz etiyolojisinde {{c1::hiperprolaktinemi::Klinik tanı / Belirteç / Tedavi}}, {{c2::gonadotropin::Klinik tanı / Belirteç / Tedavi}} pulsasyonunu bozarak östrojen/androjen eksikliği üzerinden kemik kaybına yol açar.",
+  "spot": "Seks steroidlerinin kemik koruyucu etkisinin ortadan kalkması temel mekanizmadır.",
+  "ayirici": [
+   {
+    "terim": "Cushing sendromu",
+    "aciklama": "Hiperkortizolemi ile kemik rezorpsiyonunu artırır."
+   },
+   {
+    "terim": "Epinefrin",
+    "aciklama": "Osteoporoz etiyolojisinde yer almaz."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A5655A43",
+  "anki_guid": "ktYgfWT<O-",
+  "upstream_nid": 1794005371776,
+  "status": "raw",
+  "text": "Postmenopozal osteoporozda kompresyon kırığı olan hastada, {{c1::bisfosfonat::Klinik tanı / Belirteç / Tedavi}} ve {{c2::kalsiyum/D vitamini::Destek}} tedavisi standart yaklaşımdır.",
+  "spot": "Kemik mineral dansitesini artırmak ve kırık riskini azaltmak hedeflenir.",
+  "ayirici": [
+   {
+    "terim": "Florid",
+    "aciklama": "Osteoporoz tedavisinde yeri yoktur."
+   },
+   {
+    "terim": "Anabolik steroidler",
+    "aciklama": "Rutin tedavide önerilmez."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::06_Endokrin_Sistem_Farmakolojisi::02_Gonadal_Hormonlar_Antidiyabetikler_ve_Kemik_Kalsiyum_İlaçları",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-B0BCF54D",
+  "anki_guid": "jjh#KW~+}F",
+  "upstream_nid": 1794005371781,
+  "status": "raw",
+  "text": "Osteomalazide tanı koydurucu en özgün radyolojik bulgu, {{c1::yalancı kırık::Radyolojik Bulgul}} olarak da bilinen {{c2::Milkman fraktürü::Radyolojik Bulgul}} varlığıdır.",
+  "spot": "Kemik mineralizasyon defekti sonucu kortikal kemikte stres hatları oluşur.",
+  "ayirici": [
+   {
+    "terim": "Osteitis fibrosa sistika",
+    "aciklama": "Primer hiperparatiroidizm bulgusudur."
+   },
+   {
+    "terim": "Nefrokalsinoz",
+    "aciklama": "Hiperkalsemi ile ilişkilidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C3DA78FC",
+  "anki_guid": "q]|ws#chwN",
+  "upstream_nid": 1794005371800,
+  "status": "raw",
+  "text": "Kalsiyum algılayan reseptör (CaSR) mutasyonu sonucu gelişen {{c1::familiyal hipokalsiürik hiperkalsemi::Klinik tanı / Belirteç / Tedavi}}, {{c2::idrar kalsiyum atılımının::Laboratuvar}} düşük olmasıyla karakterizedir.",
+  "spot": "Reseptörün kalsiyumu algılama eşiği yükselmiştir.",
+  "ayirici": [
+   {
+    "terim": "Primer hiperparatiroidizm",
+    "aciklama": "İdrar kalsiyumu genellikle yüksektir."
+   },
+   {
+    "terim": "Lityum",
+    "aciklama": "CaSR duyarlılığını azaltarak hiperkalsemi yapabilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::02_Tiroid_Paratiroid_Kalsitonin_ve_D_Vitamini_Fizyolojisi",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-5286D6BE",
+  "anki_guid": "ie7O$3b=.c",
+  "upstream_nid": 1794005551649,
+  "status": "raw",
+  "text": "Akromegalide {{c1::artralji::Klinik Bulgusu}}, karsinoid sendromda {{c2::serotonin artışı::Biyokimyasal Belirteç}} tipik klinik ve laboratuvar bulgularıdır.",
+  "spot": "Hastalıkların patofizyolojisine bağlı olarak spesifik hormon veya metabolit artışları görülür.",
+  "ayirici": [
+   {
+    "terim": "Akromegali",
+    "aciklama": "Büyüme hormonu fazlalığı"
+   },
+   {
+    "terim": "Karsinoid sendrom",
+    "aciklama": "Serotonin fazlalığı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-AD81B71D",
+  "anki_guid": "L&yWveA9ZK",
+  "upstream_nid": 1794005581771,
+  "status": "raw",
+  "text": "Genç yaşta {{c1::hipertansiyon::Klinik tanı / Belirteç / Tedavi}} ve {{c2::böbrek taşı::Klinik tanı / Belirteç / Tedavi}} öyküsü olan bir hastada {{c3::MEN 1::Klinik tanı / Belirteç / Tedavi}} sendromu açısından paratiroid ve pankreas patolojileri araştırılmalıdır.",
+  "spot": "Hiperparatiroidizme bağlı hiperkalsemi böbrek taşına, prolaktinomaya bağlı hipofiz adenomu ise amenore-galaktoreye yol açabilir.",
+  "ayirici": [
+   {
+    "terim": "Prolaktinoma",
+    "aciklama": "MEN 1'de görülen hipofiz adenomudur."
+   },
+   {
+    "terim": "Gastrinoma",
+    "aciklama": "MEN 1'de görülen pankreatik tümörlerden biridir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları",
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::01_Ürolitiazis_BPH_Ürolojik_Kanserler_ve_Skrotal_Aciller"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-BEA0DA83",
+  "anki_guid": "b3!aF6o-RM",
+  "upstream_nid": 1794005619385,
+  "status": "raw",
+  "text": "{{c1::McCune-Albright sendromu::Genetik Hastalık}} üçlüsü; {{c2::fibroz displazi, cafe-au-lait lekeleri ve otonom endokrin hiperfonksiyon::Klinik Bulgular}} ile karakterizedir.",
+  "spot": "GNAS genindeki mutasyon sonucu cAMP yolağının sürekli aktif kalması, endokrin bezlerin aşırı uyarılmasına ve doku proliferasyonuna neden olur.",
+  "ayirici": [
+   {
+    "terim": "Nörofibromatozis tip 1",
+    "aciklama": "Cafe-au-lait lekeleri görülür ancak fibroz displazi beklenmez."
+   },
+   {
+    "terim": "Von Hippel-Lindau",
+    "aciklama": "Hemanjioblastom ve feokromositoma ile karakterizedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::02_İmmünopatoloji_ve_Neoplazi::02_Neoplazi_Karsinogenez_Onkojenler_ve_Tümör_Süpresör_Genler",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-F6D6CE48",
+  "anki_guid": "J|$psEw,f+",
+  "upstream_nid": 1794006661772,
+  "status": "raw",
+  "text": "Stafilokokal toksik şok sendromu tanısı için {{c1::ateş (≥38.9°C)::kriter}}, {{c2::hipotansiyon::kriter}} ve yaygın eritematöz döküntü ile birlikte deskuamasyon varlığı şarttır.",
+  "spot": "Süperantijenik toksinlerin sistemik inflamatuar yanıtı tetiklemesi sonucu çoklu organ tutulumu ve şok gelişir.",
+  "ayirici": [
+   {
+    "terim": "Majör kriterler",
+    "aciklama": "Ateş, hipotansiyon, döküntü"
+   },
+   {
+    "terim": "Minör kriterler",
+    "aciklama": "Organ disfonksiyonu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-2C047B87",
+  "anki_guid": "dms:>}p;B,",
+  "upstream_nid": 1794006770606,
+  "status": "raw",
+  "text": "Difteri hastalığının en sık görülen nörolojik komplikasyonu {{c1::polinörit::Nörolojik komplikasyon}} olup, genellikle {{c2::yumuşak damak felci::Klinik tanı / Belirteç / Tedavi}} ile kendini gösterir.",
+  "spot": "Difteri toksini, periferik sinirlerin miyelin kılıfına karşı toksik etki gösterir.",
+  "ayirici": [
+   {
+    "terim": "Miyokardit",
+    "aciklama": "Difterinin diğer ciddi komplikasyonu"
+   },
+   {
+    "terim": "Bronkopnömoni",
+    "aciklama": "Difterinin diğer komplikasyonu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-792095BE",
+  "anki_guid": "k)Op^LwYLk",
+  "upstream_nid": 1794009541898,
+  "status": "raw",
+  "text": "Kronik ürtikerde eşlik eden en sık otoimmün hastalık {{c1::Hashimoto tiroiditi::Pediatrik sendrom / Bulgular}} olup, tanıda {{c2::otolog serum deri testi::Pediatrik sendrom / Bulgular}} kullanılabilir.",
+  "spot": "Tiroid otoantikorlarının varlığı, kronik ürtikerin otoimmün kökenli olabileceğini düşündürür.",
+  "ayirici": [
+   {
+    "terim": "Fiziksel ürtiker",
+    "aciklama": "Dış uyaranla tetiklenir"
+   },
+   {
+    "terim": "Ürtikeryal vaskülit",
+    "aciklama": "Basmakla solmaz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::09_Endokrin_Sistem_Patolojisi::01_Hipofiz_Tiroid_Tiroiditler_Karsinomlar_ve_Paratiroid_Patolojisi",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-E7C923E0",
+  "anki_guid": "j,{uiM~}HR",
+  "upstream_nid": 1794013351590,
+  "status": "raw",
+  "text": "Hipertiroidinin en sık nedeni olan ve tiroid bezinde diffüz büyüme ile karakterize otoimmün tablo {{c1::Graves hastalığı::Klinik tablo / Hastalık}} olarak adlandırılır ve patofizyolojisinde {{c2::TSH reseptör antikoru::Cerrahi patoloji / Yaklaşım}} rol oynar.",
+  "spot": "TSH reseptörlerine karşı oluşan stimülan antikorlar bezin aşırı hormon sentezlemesine ve diffüz hiperplazisine neden olur.",
+  "ayirici": [
+   {
+    "terim": "Miksödem",
+    "aciklama": "Hipotiroidi bulgusudur."
+   },
+   {
+    "terim": "Hashimoto",
+    "aciklama": "Hipotiroidinin en sık nedenidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::09_Endokrin_Sistem_Patolojisi::01_Hipofiz_Tiroid_Tiroiditler_Karsinomlar_ve_Paratiroid_Patolojisi",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-3576067D",
+  "anki_guid": "xA@y52V}Qx",
+  "upstream_nid": 1794050561883,
+  "status": "raw",
+  "text": "Tiroid sintigrafisinde {{c1::Graves hastalığı::Klinik tablo / Hastalık}} diffüz artmış tutulumla karakterizeyken, {{c2::Subakut tiroidit::Klinik spot kavram}} evresinde tutulumun tama yakın baskılandığı izlenir.",
+  "spot": "Graves'de tiroid bezi hiperaktifken, subakut tiroiditte folikül hasarı nedeniyle uptake düşer.",
+  "ayirici": [
+   {
+    "terim": "Toksik Nodüler Guatr",
+    "aciklama": "Sintigrafide sadece nodülde artmış tutulum izlenir."
+   },
+   {
+    "terim": "Ekzojen Tirotoksikoz",
+    "aciklama": "Sintigrafide uptake tamamen baskılanmıştır."
+   }
+  ],
+  "kodlama": "Graves = Sıcak (diffüz), Subakut = Soğuk (baskılanmış).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::09_Endokrin_Sistem_Patolojisi::01_Hipofiz_Tiroid_Tiroiditler_Karsinomlar_ve_Paratiroid_Patolojisi",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-56C331DD",
+  "anki_guid": "CxN^zA>T{L",
+  "upstream_nid": 1794051455776,
+  "status": "raw",
+  "text": "Osteoporoz kemik kitlesinde azalma ile giden bir tablo olup mineral ve protein oranları normal iken, {{c1::osteomalazi::Kemik hastalığı}} tablosunda {{c2::kemik matriksinin mineralizasyon kusuru::Patofizyoloji}} mevcuttur.",
+  "spot": "Osteoporozda kantitatif azalma varken, osteomalazide kalitatif mineralizasyon bozukluğu ön plandadır.",
+  "ayirici": [
+   {
+    "terim": "Osteoporoz",
+    "aciklama": "Kemik mineral yoğunluğunda azalmadır."
+   },
+   {
+    "terim": "Osteomalazi",
+    "aciklama": "D vitamini eksikliğine bağlı mineralizasyon bozukluğudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-F74F68C4",
+  "anki_guid": "+MzLFmUzI",
+  "upstream_nid": 1794056061714,
+  "status": "raw",
+  "text": "{{c1::Tiazid grubu diüretikler::İlaç / Reseptör / Etki}}, {{c2::osteoporoz::İlaç / Reseptör / Etki}} hastalarında kalsiyum atılımını azalttıkları için tercih edilebilirler.",
+  "spot": "Distal tübülde kalsiyum reabsorpsiyonunu artırarak idrarla kalsiyum kaybını azaltırlar.",
+  "ayirici": [
+   {
+    "terim": "Furosemid",
+    "aciklama": "Kalsiyum atılımını artırır"
+   },
+   {
+    "terim": "Hidroklorotiyazid",
+    "aciklama": "Kalsiyum atılımını azaltır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-CF22B27B",
+  "anki_guid": "-+/?TYx4,",
+  "upstream_nid": 1794056737711,
+  "status": "raw",
+  "text": "Wilson hastalığında karaciğer tutulumu dışında iskelet sisteminde {{c1::osteoporoz::İskelet bulgusu}} ve {{c2::osteomalazi::İskelet bulgusu}} gibi patolojiler görülebilir.",
+  "spot": "Bakırın doku birikimi metabolik kemik hastalıklarına zemin hazırlar.",
+  "ayirici": [
+   {
+    "terim": "Kardiyomiyopati",
+    "aciklama": "Nadir ancak ciddi komplikasyon"
+   },
+   {
+    "terim": "HCC",
+    "aciklama": "Wilson hastalarında gelişebilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::06_Karaciğer_Safra_Yolları_ve_Pankreas_Patolojisi::01_Hepatitler_Siroz_Metabolik_Hastalıklar_ve_Karaciğer_Tümörleri",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-FCC6DB3A",
+  "anki_guid": "ex<i!sJe).",
+  "upstream_nid": 1794057185237,
+  "status": "raw",
+  "text": "Büyük bir prolaktinomada serum prolaktin düzeyi çok yüksek olmasına rağmen laboratuvar ölçümünde düşük çıkması {{c1::Hook fenomeni::Klinik tanı / Belirteç / Tedavi}} olarak adlandırılır ve bu durum {{c2::dilüsyon::Laboratuvar}} yöntemiyle aşılabilir.",
+  "spot": "Aşırı yüksek hormon seviyeleri antikorları doyurarak sandwich immünassay testini engeller.",
+  "ayirici": [
+   {
+    "terim": "Prolaktinoma",
+    "aciklama": "Hook fenomeninin en sık görüldüğü dev adenomdur."
+   },
+   {
+    "terim": "Makroprolaktinemi",
+    "aciklama": "Polietilen glikol ile çöktürülerek ayırt edilir."
+   }
+  ],
+  "kodlama": "Yüksek hormon düşük çıkarsa = Dilüsyon yap",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::01_Hipotalamus_Hipofiz_Aksı_Büyüme_Hormonu_ve_Prolaktin",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-127A8B05",
+  "anki_guid": "Dn%Bb?lTEW",
+  "upstream_nid": 1794057185248,
+  "status": "raw",
+  "text": "Hipofiz adenomlarında kavernöz sinüs invazyonu sonucu {{c1::3, 4, 5.1, 5.2 ve 6.::Kranial sinir}} kranial sinirlerin basısı ile {{c2::oftalmoloji::Klinik tanı / Belirteç / Tedavi}} semptomları gelişebilir.",
+  "spot": "Kavernöz sinüs duvarından geçen kranial sinirlerin tümör tarafından sıkıştırılması felç yapar.",
+  "ayirici": [
+   {
+    "terim": "Optik kiyazm basısı",
+    "aciklama": "Bitemporal hemianopsi yapar."
+   },
+   {
+    "terim": "Hipofiz apopleksisi",
+    "aciklama": "Ani şiddetli baş ağrısı ve göz bulguları verir."
+   }
+  ],
+  "kodlama": "Kavernöz sinüs = 3, 4, 5, 6. sinir paralizisi",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A2A9FB04",
+  "anki_guid": "Fzh+&#=U9L",
+  "upstream_nid": 1794057185259,
+  "status": "raw",
+  "text": "Prolaktinoma tedavisinde kullanılan {{c1::bromokriptin::Klinik tanı / Belirteç / Tedavi}}, dopamin agonistidir ve prolaktin salınımını inhibe ederek adenom boyutunu {{c2::küçültür::Klinik tanı / Belirteç / Tedavi}}.",
+  "spot": "Dopamin agonistleri adenom hücrelerindeki reseptörlere bağlanarak hormon salgısını ve kitlenin hacmini azaltır.",
+  "ayirici": [
+   {
+    "terim": "Cabergolin",
+    "aciklama": "Haftada iki kez kullanılan etkin dopamin agonistidir."
+   },
+   {
+    "terim": "Somatostatin analoğu",
+    "aciklama": "Akromegali tedavisinde kullanılan ajanlardır."
+   }
+  ],
+  "kodlama": "Dopamin agonisti = Prolaktin düşer, adenom küçülür",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::06_Endokrin_Sistem_Farmakolojisi::01_Hipotalamus_Hipofiz_Tiroid_ve_Adrenal_Korteks_İlaçları",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-4A3B1B4D",
+  "anki_guid": "e9x8|nzpUN",
+  "upstream_nid": 1794057185265,
+  "status": "raw",
+  "text": "Nelson sendromu, {{c1::bilateral adrenalektomi::Klinik tanı / Belirteç / Tedavi}} sonrası gelişen, ACTH sentezleyen hipofiz adenomunun büyümesi ile karakterize {{c2::hiperpigmentasyon::Klinik tanı / Belirteç / Tedavi}} tablosudur.",
+  "spot": "Negatif geri bildirim ortadan kalkınca hipofizdeki kortikotrop hücreler adenomatöz büyüme yapar.",
+  "ayirici": [
+   {
+    "terim": "Cushing hastalığı",
+    "aciklama": "ACTH üreten pitüiter mikroadenomdur."
+   },
+   {
+    "terim": "Addison hastalığı",
+    "aciklama": "Primer adrenal yetmezlik tablosudur."
+   }
+  ],
+  "kodlama": "Nelson = Bilateral adrenalektomi sonrası ACTH artışı",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-5071E23D",
+  "anki_guid": "AbYlf;oFu|",
+  "upstream_nid": 1794057185276,
+  "status": "raw",
+  "text": "Sheehan sendromu, postpartum dönemde gelişen {{c1::hipofiz nekrozu::Klinik tanı / Belirteç / Tedavi}} sonucu ortaya çıkan ve genellikle {{c2::laktasyon yokluğu::Klinik tanı / Belirteç / Tedavi}} ile kendini gösteren bir hipopitüitarizm tablosudur.",
+  "spot": "Doğum sırasında artan hipofiz kan akımının azalması ve şok tablosu iskemik nekroza neden olur.",
+  "ayirici": [
+   {
+    "terim": "Apopleksi",
+    "aciklama": "Adenom içine kanama ile karakterize tablodur."
+   },
+   {
+    "terim": "Lenfositik hipofizit",
+    "aciklama": "Otoimmün zeminli hipofiz yetmezliğidir."
+   }
+  ],
+  "kodlama": "Sheehan = Postpartum hipofiz nekrozu",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-07D90CD4",
+  "anki_guid": "sQ)h/u&kEm",
+  "upstream_nid": 1794057185282,
+  "status": "raw",
+  "text": "Akromegali hastalarında cerrahi sonrası nüks durumunda {{c1::oktreotid::Klinik tanı / Belirteç / Tedavi}} veya {{c2::büyüme hormonu reseptör antagonisti::Klinik tanı / Belirteç / Tedavi}} gibi medikal tedaviler tercih edilebilir.",
+  "spot": "Somatostatin analogları BH salınımını baskılarken, reseptör antagonistleri periferik etkisini bloke eder.",
+  "ayirici": [
+   {
+    "terim": "Oktreotid",
+    "aciklama": "Somatostatin analoğu"
+   },
+   {
+    "terim": "Pegvisomant",
+    "aciklama": "BH reseptör antagonisti"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::01_Hipotalamus_Hipofiz_Aksı_Büyüme_Hormonu_ve_Prolaktin",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-197E6D7B",
+  "anki_guid": "p?f7Y;Q[5&",
+  "upstream_nid": 1794057219483,
+  "status": "raw",
+  "text": "Akromegalide büyüme hormonu fazlalığı, renal {{c1::1-alfa hidroksilaz::Enzim}} aktivitesini artırarak serum {{c2::1,25-dihidroksi D3 vitamini::Metabolit}} konsantrasyonunu yükseltir.",
+  "spot": "Büyüme hormonu, kalsiyum metabolizmasını etkileyerek hiperkalsemi ve hiperkalsiüriye zemin hazırlar.",
+  "ayirici": [
+   {
+    "terim": "1-alfa hidroksilaz",
+    "aciklama": "Böbrekte aktif D vitamini sentezleyen enzim"
+   },
+   {
+    "terim": "1,25-dihidroksi D3",
+    "aciklama": "Aktif D vitamini formu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::01_Hipotalamus_Hipofiz_Aksı_Büyüme_Hormonu_ve_Prolaktin",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-9BE4035E",
+  "anki_guid": "lvfO0e1:St",
+  "upstream_nid": 1794057219488,
+  "status": "raw",
+  "text": "Akromegali hastalarında {{c1::kardiyomiyopati::Klinik tanı / Belirteç / Tedavi}} gelişimi, hastalığın en sık {{c2::ölüm nedeni::Prognoz}} olarak kabul edilen komplikasyonudur.",
+  "spot": "Hipertansiyon, LDL yüksekliği ve hipertrofik kardiyomiyopati birleşerek kalp yetmezliğine yol açar.",
+  "ayirici": [
+   {
+    "terim": "Kardiyomiyopati",
+    "aciklama": "Akromegalide mortalite sebebi"
+   },
+   {
+    "terim": "Hipertansiyon",
+    "aciklama": "Vasküler tonus artışına bağlı gelişir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::03_Kardiyovasküler_Sistem_Patolojisi::02_Kalp_Patolojisi_MI_Romatizmal_Kalp_Endokardit_Kardiyomiyopati",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-1803DB96",
+  "anki_guid": "OCU1-1<U!t",
+  "upstream_nid": 1794057219493,
+  "status": "raw",
+  "text": "Somatostatin analoğu olan {{c1::oktreotid::Klinik tanı / Belirteç / Tedavi}}, akromegali tedavisinde kullanılırken yan etki olarak {{c2::kolelitiazis::Gastrointestinal}} gelişimine neden olabilir.",
+  "spot": "Somatostatin analogları safra kesesi motilitesini bozarak taş oluşumunu kolaylaştırır.",
+  "ayirici": [
+   {
+    "terim": "Akromegali",
+    "aciklama": "Büyüme hormonu fazlalığı ile giden tablodur."
+   },
+   {
+    "terim": "Karsinoid sendrom",
+    "aciklama": "Oktreotid ile semptomları baskılanan tümördür."
+   }
+  ],
+  "kodlama": "Oktreotid = Safra taşı riski",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-99E3A33A",
+  "anki_guid": "mN1+{Y!9}$",
+  "upstream_nid": 1794057219511,
+  "status": "raw",
+  "text": "Akromegali tanısını doğrulamada en değerli test {{c1::oral glukoz tolerans testi (OGTT)::Tanı Yöntemi}} olup, büyüme hormonunun {{c2::baskılanamaması::Patofizyoloji}} ile karakterizedir.",
+  "spot": "Normal bireylerde glukoz yüklemesi GH düzeyini düşürürken, akromegalide düşmez.",
+  "ayirici": [
+   {
+    "terim": "OGTT",
+    "aciklama": "Akromegali doğrulama testi"
+   },
+   {
+    "terim": "GH baskılanması",
+    "aciklama": "Sağlıklı yanıttır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::01_Hipotalamus_Hipofiz_Aksı_Büyüme_Hormonu_ve_Prolaktin",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-1B4CEEE4",
+  "anki_guid": "c>PZ[Ox/4M",
+  "upstream_nid": 1794057250782,
+  "status": "raw",
+  "text": "{{c1::Tiroid hormon direnci::Klinik tanı / Belirteç / Tedavi}}, otozomal dominant geçişli olup {{c2::tiroid hormon reseptör beta geni::Klinik tanı / Belirteç / Tedavi}} mutasyonu sonucu gelişen bir tablodur.",
+  "spot": "Reseptör mutasyonu nedeniyle periferik dokular tiroid hormonuna yanıt veremez, T3/T4 yüksek olmasına rağmen TSH baskılanamaz.",
+  "ayirici": [
+   {
+    "terim": "TSHoma",
+    "aciklama": "TSH yüksek, alfa subünit yüksek, T3 supresyonuna yanıt yok."
+   },
+   {
+    "terim": "Tiroid hormon direnci",
+    "aciklama": "TSH normal/yüksek, alfa subünit normal, T3 supresyonuna yanıt var."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-1295C8EB",
+  "anki_guid": "eXb2hyW2sV",
+  "upstream_nid": 1794057250787,
+  "status": "raw",
+  "text": "Tiroid nodülünde malignite şüphesi uyandıran en özgül ultrasonografik bulgu {{c1::hipoojenite::USG bulgusu}} iken, en duyarlı bulgu {{c2::solid içerik varlığı::USG bulgusu}} olarak kabul edilir.",
+  "spot": "Malign nodüller genellikle çevre dokudan daha hipoekoik, düzensiz sınırlı ve mikrokalsifikasyon içeren yapılardır.",
+  "ayirici": [
+   {
+    "terim": "Benign nodül",
+    "aciklama": "Halo işareti, süngerimsi görünüm."
+   },
+   {
+    "terim": "Malign nodül",
+    "aciklama": "Mikrokalsifikasyon, düzensiz sınır, hipoekoik yapı."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-82433795",
+  "anki_guid": "KZ.+epZauq",
+  "upstream_nid": 1794057456328,
+  "status": "raw",
+  "text": "{{c1::Preoptik alan::Hipotalamus Bölgesi}}, vücut sıcaklığının otokontrolünü sağlayan termoregülasyon merkezidir ve lezyonunda {{c2::hipertermi::Klinik Tablo}} gelişir.",
+  "spot": "Hipotalamusun farklı çekirdekleri otonomik fonksiyonların merkezi olarak çalışır.",
+  "ayirici": [
+   {
+    "terim": "Ventromedial çekirdek",
+    "aciklama": "Tokluk merkezi"
+   },
+   {
+    "terim": "Lateral hipotalamus",
+    "aciklama": "Açlık merkezi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-966A9471",
+  "anki_guid": "I:,={)/*XL",
+  "upstream_nid": 1794057819520,
+  "status": "raw",
+  "text": "Diabetes insipidus tedavisinde kullanılan {{c1::Desmopressin::Klinik tanı / Belirteç / Tedavi}}, V2 reseptörlerine selektif bağlanarak {{c2::antidiüretik::Klinik tanı / Belirteç / Tedavi}} etki gösterir.",
+  "spot": "V2 reseptör aktivasyonu ile böbrek toplayıcı kanallarında akuaporin-2 kanallarının lümene yerleşmesini sağlar.",
+  "ayirici": [
+   {
+    "terim": "İndometazin",
+    "aciklama": "Nefrojenik DI tedavisinde poliüriyi azaltmak için kullanılan bir NSAİİ'dir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::06_Endokrin_Sistem_Farmakolojisi::01_Hipotalamus_Hipofiz_Tiroid_ve_Adrenal_Korteks_İlaçları",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-43C27A8E",
+  "anki_guid": "e2P%uVOpv2",
+  "upstream_nid": 1794057819530,
+  "status": "raw",
+  "text": "Radyoaktif iyot tutulumunun (RAIU) düşük olduğu tek hipertiroidi tablosu {{c1::Jod-Basedow fenomeni::Klinik tanı / Belirteç / Tedavi}} veya {{c2::tirotoksikozis faktitia::Klinik tanı / Belirteç / Tedavi}} durumudur.",
+  "spot": "Dışarıdan alınan iyot veya tiroid hormonu, tiroid bezinin kendi iyot tutulumunu baskılar.",
+  "ayirici": [
+   {
+    "terim": "Graves hastalığı",
+    "aciklama": "RAIU'nun yüksek olduğu en sık hipertiroidi nedenidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-9E696B3F",
+  "anki_guid": "Ov8*dTS%^i",
+  "upstream_nid": 1794058046206,
+  "status": "raw",
+  "text": "Serum osmolaritesi yüksek, idrar osmolaritesi düşük ve ADH düzeyi yüksek olan bir hastada kesin tanı {{c1::nefrojenik diabetes insipidus::Böbrek Hastalığı}} iken, bu tabloda idrar dansitesinin {{c2::<1006::Laboratuvar Eşiği}} olduğu görülür.",
+  "spot": "Böbrek tübüllerinin antidiüretik hormona yanıt vermemesi, vücudun suyu tutamamasına ve konsantre idrar üretememesine neden olur.",
+  "ayirici": [
+   {
+    "terim": "ADH yetersizliği",
+    "aciklama": "Sentral diabetes insipidus yapar."
+   },
+   {
+    "terim": "Diyabetik nefropati",
+    "aciklama": "Bu tablonun etiyolojisinde yer almaz."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C7CC71F9",
+  "anki_guid": "k88B<8(RDL",
+  "upstream_nid": 1794673425760,
+  "status": "raw",
+  "text": "Sporadik primer hiperparatiroidizm vakalarında, çoklu bez tutulumundan ziyade tek bir bezin patolojisi olan {{c1::paratiroid adenomu::Endokrin patoloji}} daha sık görülür.",
+  "spot": "Primer hiperparatiroidizmin en sık nedeni tek bir adenomdur.",
+  "ayirici": [
+   {
+    "terim": "Hiperplazi",
+    "aciklama": "Genellikle MEN sendromlarında"
+   },
+   {
+    "terim": "Böbrek yetmezliği",
+    "aciklama": "Sekonder hiperparatiroidizm"
+   }
+  ],
+  "kodlama": "Sporadik = Adenom.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-92ECB94B",
+  "anki_guid": "F8Ebb?7z!5",
+  "upstream_nid": 1794673427958,
+  "status": "raw",
+  "text": "D vitamini eksikliğinde görülen {{c1::osteomalazi::Enzim / Metabolit / Molekül}} tablosu, kemik matriksinin mineralizasyonundaki bozulmaya bağlı olarak gelişir.",
+  "spot": "D vitamini eksikliği, erişkinlerde yeni oluşan kemik matriksinin kalsiyum ve fosfatla mineralize olmasını engeller.",
+  "ayirici": [
+   {
+    "terim": "Osteomalazi",
+    "aciklama": "Erişkinlerde mineralizasyon bozukluğu ile giden kemik hastalığıdır."
+   },
+   {
+    "terim": "Raşitizm",
+    "aciklama": "Çocuklarda büyüme plaklarının mineralize olamamasıyla karakterize tablodur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-F0ECDC8E",
+  "anki_guid": "PkH5jA=!hJ",
+  "upstream_nid": 1794673428070,
+  "status": "raw",
+  "text": "Graves hastalığında tiroid bezi üzerinde {{c1::TSH reseptör antikoru::Otoantikor}}'nun stimülan etkisi ile diffüz guatr ve hipertiroidi gelişir.",
+  "spot": "TSH reseptörüne bağlanan antikorlar, TSH'yı taklit ederek sürekli hormon sentezini uyarır.",
+  "ayirici": [
+   {
+    "terim": "Hiperplazi",
+    "aciklama": "Sintigrafide diffüz tutulum ile görülür."
+   },
+   {
+    "terim": "Kemozis",
+    "aciklama": "Oftalmopatinin klinik bulgusudur."
+   }
+  ],
+  "kodlama": "Graves = TSH-R stimülan Ab.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-EED4E3C2",
+  "anki_guid": "JAK>xWG)8h",
+  "upstream_nid": 1794673443007,
+  "status": "raw",
+  "text": "Anestezi sırasında gelişen taşikardi ve hipertansiyon ayırıcı tanısında {{c1::hiperkarbi::Fizyolojik mekanizma / Yapı}}, {{c2::hipoksi::Fizyolojik mekanizma / Yapı}}, {{c3::malign hipertermi::Fizyolojik mekanizma / Yapı}} ve {{c4::tiroid fırtınası::Fizyolojik mekanizma / Yapı}} düşünülmelidir.",
+  "spot": "Derin anestezi genellikle hipotansiyon ve bradikardi ile seyreder.",
+  "ayirici": [
+   {
+    "terim": "Hafif anestezi",
+    "aciklama": "Taşikardi ve hipertansiyon yapar."
+   },
+   {
+    "terim": "Derin anestezi",
+    "aciklama": "Hipotansiyon ve bradikardi yapar."
+   }
+  ],
+  "kodlama": "Derin anestezi = Hipotansiyon",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-F438DC21",
+  "anki_guid": "sl*jTl&}Tj",
+  "upstream_nid": 1794673464739,
+  "status": "raw",
+  "text": "Düşük TSH, yüksek tiroid hormonları ve düşük radyoaktif iyot tutulumu ile seyreden tablolarda, tiroid folikül hasarına bağlı {{c1::tirotoksikoz::Patofizyolojik Durum}} gelişimi izlenir.",
+  "spot": "Tiroid bezindeki depolanmış hormonların yıkımı sonucu kana salınması.",
+  "ayirici": [
+   {
+    "terim": "Graves",
+    "aciklama": "Yüksek iyot tutulumu"
+   },
+   {
+    "terim": "Sessiz Tiroidit",
+    "aciklama": "Düşük iyot tutulumu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::01. Hipotalamus-Hipofiz, Tiroid ve Paratiroid-Kalsiyum Hastalıkları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

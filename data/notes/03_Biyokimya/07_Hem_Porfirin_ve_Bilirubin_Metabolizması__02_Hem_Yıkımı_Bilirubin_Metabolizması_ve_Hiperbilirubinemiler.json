@@ -1,0 +1,758 @@
+[
+ {
+  "id": "TK-BIY-1BB8A729",
+  "anki_guid": "gc}gFXS4!1",
+  "upstream_nid": 1793887954838,
+  "status": "raw",
+  "text": "Hem halkasının açılmasını sağlayan ve yan ürün olarak {{c1::karbonmonoksit::Molekül}} açığa çıkaran enzim {{c2::hem oksijenaz::Enzim / Metabolit / Molekül}} sistemidir.",
+  "spot": "Hem oksijenaz, hem yıkımının ilk ve hız kısıtlayıcı basamağında biliverdin ve karbonmonoksit üretir.",
+  "ayirici": [
+   {
+    "terim": "Biliverdin redüktaz",
+    "aciklama": "Biliverdini yeşil renkten sarı renkli bilirubin formuna indirger."
+   },
+   {
+    "terim": "UDP-glukuroniltransferaz",
+    "aciklama": "Karaciğerde bilirubini glukuronik asit ile konjuge ederek suda çözünür yapar."
+   }
+  ],
+  "kodlama": "Hem Oksijenaz = CO çıkışı sağlayan tek fizyolojik reaksiyondur.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::07. Hem, Porfirin ve Bilirubin Metabolizması::02. Hem Yıkımı, Bilirubin Metabolizması ve Hiperbilirubinemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::07_Hem_Porfirin_ve_Bilirubin_Metabolizması::02_Hem_Yıkımı_Bilirubin_Metabolizması_ve_Hiperbilirubinemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-1ED538F1",
+  "anki_guid": "B2;S,:5643",
+  "upstream_nid": 1793898732062,
+  "status": "raw",
+  "text": "Açlık durumunda indirekt bilirübin yüksekliği ile seyreden ve glukuronidasyon defekti olan hastalık {{c1::Gilbert sendromu::Klinik tablo / Hastalık}}'dur.",
+  "spot": "UDP-glukuroniltransferaz enzim aktivitesindeki azalma sonucu konjugasyon bozulur.",
+  "ayirici": [
+   {
+    "terim": "Crigler-Najjar",
+    "aciklama": "Tam enzim eksikliği"
+   },
+   {
+    "terim": "Dubin-Johnson",
+    "aciklama": "Direkt bilirübin yüksekliği"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::07. Hem, Porfirin ve Bilirubin Metabolizması::02. Hem Yıkımı, Bilirubin Metabolizması ve Hiperbilirubinemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::07_Hem_Porfirin_ve_Bilirubin_Metabolizması::02_Hem_Yıkımı_Bilirubin_Metabolizması_ve_Hiperbilirubinemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-B277AB79",
+  "anki_guid": "ikV&z_t=;K",
+  "upstream_nid": 1793916759406,
+  "status": "raw",
+  "text": "Karaciğerde bilirubinin suda çözünürlüğünü artıran konjugasyon işlemi {{c1::UDP-glukuronil transferaz::Enzim}} enzimi tarafından gerçekleştirilir.",
+  "spot": "UDP-glukuronil transferaz, bilirubini glukuronik asit ile konjuge ederek suda çözünür hale getirir.",
+  "ayirici": [
+   {
+    "terim": "Gilbert sendromu",
+    "aciklama": "Enzim aktivitesinin hafif azalması ile oluşur."
+   },
+   {
+    "terim": "Crigler-Najjar",
+    "aciklama": "Enzim aktivitesinin tamamen yokluğu veya ciddi azalmasıdır."
+   }
+  ],
+  "kodlama": "Konjugasyon = Suda çözünürlük = Safra ile atılım.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::07. Hem, Porfirin ve Bilirubin Metabolizması::02. Hem Yıkımı, Bilirubin Metabolizması ve Hiperbilirubinemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::07_Hem_Porfirin_ve_Bilirubin_Metabolizması::02_Hem_Yıkımı_Bilirubin_Metabolizması_ve_Hiperbilirubinemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-969104B1",
+  "anki_guid": "du-_w43W/l",
+  "upstream_nid": 1793916759437,
+  "status": "raw",
+  "text": "Bağırsak lümeninde konjuge bilirubinin bakteriyel enzimlerle işlenmesi sonucu {{c1::ürobilinojen::Molekül}} oluşur.",
+  "spot": "Bakteriyel enzimler konjuge bilirubini dekonjuge ederek ürobilinojene dönüştürür.",
+  "ayirici": [
+   {
+    "terim": "Sterkobilin",
+    "aciklama": "Ürobilinojenin dışkıya rengini veren okside formudur."
+   },
+   {
+    "terim": "Ürobilin",
+    "aciklama": "Ürobilinojenin idrara rengini veren okside formudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::07. Hem, Porfirin ve Bilirubin Metabolizması::02. Hem Yıkımı, Bilirubin Metabolizması ve Hiperbilirubinemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::07_Hem_Porfirin_ve_Bilirubin_Metabolizması::02_Hem_Yıkımı_Bilirubin_Metabolizması_ve_Hiperbilirubinemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-4E6B6799",
+  "anki_guid": "z)&*{em=@P",
+  "upstream_nid": 1793916775394,
+  "status": "raw",
+  "text": "Hem yıkımının ilk aşamasında, {{c1::hem oksijenaz::Enzim / Metabolit / Molekül}} enzimi NADPH ve oksijen kullanarak hem halkasını açar.",
+  "spot": "Hem halkasının açılmasıyla biliverdin, demir ve karbonmonoksit açığa çıkar.",
+  "ayirici": [
+   {
+    "terim": "Biliverdin",
+    "aciklama": "Biliverdin redüktaz ile bilirubine dönüşür."
+   },
+   {
+    "terim": "Karbonmonoksit",
+    "aciklama": "Hem yıkımının yan ürünüdür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::07. Hem, Porfirin ve Bilirubin Metabolizması::02. Hem Yıkımı, Bilirubin Metabolizması ve Hiperbilirubinemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::07_Hem_Porfirin_ve_Bilirubin_Metabolizması::02_Hem_Yıkımı_Bilirubin_Metabolizması_ve_Hiperbilirubinemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-62766EEC",
+  "anki_guid": "!<.;kE8XC",
+  "upstream_nid": 1793916775476,
+  "status": "raw",
+  "text": "Hem yıkımı sonucu oluşan {{c1::biliverdin::Pigment}}, biliverdin redüktaz ile bilirubine çevrilir.",
+  "spot": "Biliverdin yeşil renkli, bilirubin ise sarı-kırmızı renkli bir pigmenttir.",
+  "ayirici": [
+   {
+    "terim": "Hem oksijenaz",
+    "aciklama": "İlk basamak."
+   },
+   {
+    "terim": "Biliverdin redüktaz",
+    "aciklama": "İkinci basamak."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::07. Hem, Porfirin ve Bilirubin Metabolizması::02. Hem Yıkımı, Bilirubin Metabolizması ve Hiperbilirubinemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::07_Hem_Porfirin_ve_Bilirubin_Metabolizması::02_Hem_Yıkımı_Bilirubin_Metabolizması_ve_Hiperbilirubinemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-B51FAE2D",
+  "anki_guid": "F!>}EAWHqp",
+  "upstream_nid": 1793916775507,
+  "status": "raw",
+  "text": "İdrarda bilirubin saptanması, {{c1::konjuge::Molekül}} bilirubin seviyesinin arttığını gösterir.",
+  "spot": "İndirekt bilirubin albümine bağlı olduğu için glomerüllerden süzülemez.",
+  "ayirici": [
+   {
+    "terim": "Direkt bilirubin",
+    "aciklama": "Suda çözünür, idrara geçer."
+   },
+   {
+    "terim": "İndirekt bilirubin",
+    "aciklama": "İdrara geçmez."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::07. Hem, Porfirin ve Bilirubin Metabolizması::02. Hem Yıkımı, Bilirubin Metabolizması ve Hiperbilirubinemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::07_Hem_Porfirin_ve_Bilirubin_Metabolizması::02_Hem_Yıkımı_Bilirubin_Metabolizması_ve_Hiperbilirubinemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A03A9E1D",
+  "anki_guid": "FgV[xSk[W+",
+  "upstream_nid": 1794005919428,
+  "status": "raw",
+  "text": "Dubin-Johnson ve Rotor sendromlarının ayırıcı tanısında kullanılan test {{c1::bromosülfafolein testi::Klinik tanı / Belirteç / Tedavi}} olup, bu test {{c2::konjuge bilirubin::Klinik tanı / Belirteç / Tedavi}} ekskresyon bozukluğunu değerlendirir.",
+  "spot": "Bu sendromlar konjuge hiperbilirubinemi ile seyreder ancak karaciğer enzimleri normaldir.",
+  "ayirici": [
+   {
+    "terim": "Dubin-Johnson",
+    "aciklama": "Karaciğer pigmentasyonu var"
+   },
+   {
+    "terim": "Rotor",
+    "aciklama": "Karaciğer pigmentasyonu yok"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::07. Hem, Porfirin ve Bilirubin Metabolizması::02. Hem Yıkımı, Bilirubin Metabolizması ve Hiperbilirubinemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::07_Hem_Porfirin_ve_Bilirubin_Metabolizması::02_Hem_Yıkımı_Bilirubin_Metabolizması_ve_Hiperbilirubinemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-89750F48",
+  "anki_guid": "Az<s1-Bx.J",
+  "upstream_nid": 1794005941933,
+  "status": "raw",
+  "text": "Gilbert sendromunda {{c1::UDP-glukuronil transferaz::Enzim}} aktivitesinde parsiyel eksiklik mevcuttur ve bu durum {{c2::indirekt hiperbilirubinemi::Laboratuvar}} ile karakterizedir.",
+  "spot": "Bilirubin konjugasyonundaki defekt nedeniyle indirekt bilirubin artar.",
+  "ayirici": [
+   {
+    "terim": "Crigler-Najjar Tip 1",
+    "aciklama": "Enzim aktivitesi tamamen yoktur."
+   },
+   {
+    "terim": "Crigler-Najjar Tip 2",
+    "aciklama": "Enzim aktivitesi ileri derecede azalmıştır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::07. Hem, Porfirin ve Bilirubin Metabolizması::02. Hem Yıkımı, Bilirubin Metabolizması ve Hiperbilirubinemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::07_Hem_Porfirin_ve_Bilirubin_Metabolizması::02_Hem_Yıkımı_Bilirubin_Metabolizması_ve_Hiperbilirubinemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-71C6A551",
+  "anki_guid": "Era,Yz`7@M",
+  "upstream_nid": 1794005941943,
+  "status": "raw",
+  "text": "Dubin-Johnson sendromunda {{c1::ABCC2::Klinik tanı / Belirteç / Tedavi}} mutasyonu sonucu {{c2::MRP2::Protein}} defekti oluşur ve bu durum konjuge bilirubinin safra kanaliküllerine atılımını bozar.",
+  "spot": "Kanaliküler atılım bozukluğu nedeniyle direkt hiperbilirubinemi görülür.",
+  "ayirici": [
+   {
+    "terim": "Rotor sendromu",
+    "aciklama": "Pigmentasyon yapmaz, karaciğer normal görünür."
+   },
+   {
+    "terim": "Gilbert",
+    "aciklama": "İndirekt bilirubin artışı yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::07. Hem, Porfirin ve Bilirubin Metabolizması::02. Hem Yıkımı, Bilirubin Metabolizması ve Hiperbilirubinemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::07_Hem_Porfirin_ve_Bilirubin_Metabolizması::02_Hem_Yıkımı_Bilirubin_Metabolizması_ve_Hiperbilirubinemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-BF56159F",
+  "anki_guid": "sx1=x)ap#h",
+  "upstream_nid": 1794005941948,
+  "status": "raw",
+  "text": "Dubin-Johnson sendromunda karaciğer biyopsisinde {{c1::sentrolobüler::Anatomik Bölge}} hücrelerde {{c2::pigmentasyon::Patolojik Bulgular}} birikimi görülürken, Rotor sendromunda karaciğer makroskopik olarak normaldir.",
+  "spot": "Dubin-Johnson'da karaciğerde pigment birikimi varken, Rotor sendromu histolojik olarak normaldir.",
+  "ayirici": [
+   {
+    "terim": "Gilbert",
+    "aciklama": "Konjugasyon defekti, pigmentasyon yoktur."
+   },
+   {
+    "terim": "Crigler-Najjar",
+    "aciklama": "Glukuronil transferaz eksikliği, pigment yoktur."
+   }
+  ],
+  "kodlama": "Dubin-Johnson = Siyah karaciğer (Pigment).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::07. Hem, Porfirin ve Bilirubin Metabolizması::02. Hem Yıkımı, Bilirubin Metabolizması ve Hiperbilirubinemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::07_Hem_Porfirin_ve_Bilirubin_Metabolizması::02_Hem_Yıkımı_Bilirubin_Metabolizması_ve_Hiperbilirubinemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-78FE5796",
+  "anki_guid": "Ks4WX7S_T7",
+  "upstream_nid": 1794005941958,
+  "status": "raw",
+  "text": "Dubin-Johnson sendromunda {{c1::Bromsülfoftalein (BSP)::Klinik tanı / Belirteç / Tedavi}} testi bozuk iken, {{c2::Rotor sendromu::Klinik tablo / Hastalık}} hastalarında bu test genellikle normal sonuç verir.",
+  "spot": "BSP atılımı Dubin-Johnson'da bozuktur, Rotor'da ise farklı mekanizmalarla korunur.",
+  "ayirici": [
+   {
+    "terim": "Dubin-Johnson",
+    "aciklama": "İdrar koproporfirin düzeyi normaldir."
+   },
+   {
+    "terim": "Rotor",
+    "aciklama": "İdrar koproporfirin düzeyi yüksektir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::07. Hem, Porfirin ve Bilirubin Metabolizması::02. Hem Yıkımı, Bilirubin Metabolizması ve Hiperbilirubinemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::07_Hem_Porfirin_ve_Bilirubin_Metabolizması::02_Hem_Yıkımı_Bilirubin_Metabolizması_ve_Hiperbilirubinemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-0A86C8B6",
+  "anki_guid": "MytvvuCXjr",
+  "upstream_nid": 1794005941963,
+  "status": "raw",
+  "text": "Herediter hiperbilirubinemilerden {{c1::Gilbert sendromu::Klinik tablo / Hastalık}} ve {{c2::Crigler-Najjar Tip 2::Klinik tanı / Belirteç / Tedavi}} fenobarbital tedavisine yanıt verirken, Tip 1 yanıt vermez.",
+  "spot": "Fenobarbital, glukuronil transferaz enzimini indükleyerek konjugasyonu artırır.",
+  "ayirici": [
+   {
+    "terim": "Rotor",
+    "aciklama": "Konjugasyonla ilişkili değildir, tedavi gerektirmez."
+   },
+   {
+    "terim": "Dubin-Johnson",
+    "aciklama": "Atılım defekti, tedavi gerektirmez."
+   }
+  ],
+  "kodlama": "Fenobarbital = Gilbert ve CN Tip 2'de etkili.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::07. Hem, Porfirin ve Bilirubin Metabolizması::02. Hem Yıkımı, Bilirubin Metabolizması ve Hiperbilirubinemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::07_Hem_Porfirin_ve_Bilirubin_Metabolizması::02_Hem_Yıkımı_Bilirubin_Metabolizması_ve_Hiperbilirubinemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-DD823AE3",
+  "anki_guid": "v5#E2l%c8W",
+  "upstream_nid": 1794005941968,
+  "status": "raw",
+  "text": "İdrar koproporfirin düzeyinin yüksek olduğu ve direkt hiperbilirubinemi ile seyreden {{c1::Rotor sendromu::Klinik tablo / Hastalık}}, {{c2::Dubin-Johnson sendromu::Klinik tablo / Hastalık}} ile ayırıcı tanıda kullanılır.",
+  "spot": "Rotor sendromunda idrar koproporfirin düzeyi artarken, Dubin-Johnson'da normaldir.",
+  "ayirici": [
+   {
+    "terim": "Gilbert",
+    "aciklama": "İndirekt hiperbilirubinemi ile seyreder."
+   },
+   {
+    "terim": "Crigler-Najjar",
+    "aciklama": "Şiddetli indirekt hiperbilirubinemi yapar."
+   }
+  ],
+  "kodlama": "Rotor = İdrarda koproporfirin artışı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::07. Hem, Porfirin ve Bilirubin Metabolizması::02. Hem Yıkımı, Bilirubin Metabolizması ve Hiperbilirubinemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::07_Hem_Porfirin_ve_Bilirubin_Metabolizması::02_Hem_Yıkımı_Bilirubin_Metabolizması_ve_Hiperbilirubinemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-3FEDC559",
+  "anki_guid": "mw_CO!M_fw",
+  "upstream_nid": 1794007201835,
+  "status": "raw",
+  "text": "Uridin difosfat glukuronil transferaz enzimindeki doğuştan tam eksiklik veya defekt sonucunda unkonjuge bilirubin in konjuge biluribine dönüştürülemediği tablo {{c1::Crigler-Najjar sendromu tip 1::Genetik Hastalık}} olarak adlandırılır.",
+  "spot": "Enzim aktivitesinin tamamen yokluğu kernikterus riskini en üst düzeye çıkarır.",
+  "ayirici": [
+   {
+    "terim": "Gilbert sendromu",
+    "aciklama": "Hafif enzim yetersizliğidir"
+   },
+   {
+    "terim": "Dubin-Johnson sendromu",
+    "aciklama": "Konjuge artışla seyreder"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::07. Hem, Porfirin ve Bilirubin Metabolizması::02. Hem Yıkımı, Bilirubin Metabolizması ve Hiperbilirubinemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::07_Hem_Porfirin_ve_Bilirubin_Metabolizması::02_Hem_Yıkımı_Bilirubin_Metabolizması_ve_Hiperbilirubinemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-366FDA6A",
+  "anki_guid": "q$/J>~<y*N",
+  "upstream_nid": 1794007201849,
+  "status": "raw",
+  "text": "Gilbert sendromu ve Crigler-Najjar sendromu patogenezinde temel sorun hepatosit membranındaki bilirubin alımı veya {{c1::glukuronidasyon::Enzimatik Süreç}} basamağındaki genetik bozukluklardır.",
+  "spot": "Konjuge olamayan bilirubin kanda birikerek unkonjuge hiperbilirubinemi yapar.",
+  "ayirici": [
+   {
+    "terim": "Dubin-Johnson",
+    "aciklama": "Ekskresyon bozukluğudur"
+   },
+   {
+    "terim": "Rotor sendromu",
+    "aciklama": "Depolama ve taşıma kusurudur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::07. Hem, Porfirin ve Bilirubin Metabolizması::02. Hem Yıkımı, Bilirubin Metabolizması ve Hiperbilirubinemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::07_Hem_Porfirin_ve_Bilirubin_Metabolizması::02_Hem_Yıkımı_Bilirubin_Metabolizması_ve_Hiperbilirubinemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-B2A9BD4F",
+  "anki_guid": "lHK,u@yV^>",
+  "upstream_nid": 1794010561820,
+  "status": "raw",
+  "text": "Hemolitik anemilerde {{c1::indirekt bilirubin::Pediatrik sendrom / Bulgular}} artışı ve {{c2::fecal ürobilinojen::Pediatrik sendrom / Bulgular}} atılımında artış gözlenir.",
+  "spot": "Eritrosit yıkımı sonucu açığa çıkan hem, bilirubin metabolizmasını hızlandırır.",
+  "ayirici": [
+   {
+    "terim": "İndirekt bilirubin",
+    "aciklama": "Hemoliz göstergesi"
+   },
+   {
+    "terim": "Direkt bilirubin",
+    "aciklama": "Karaciğer/safra yolu göstergesi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::07. Hem, Porfirin ve Bilirubin Metabolizması::02. Hem Yıkımı, Bilirubin Metabolizması ve Hiperbilirubinemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::07_Hem_Porfirin_ve_Bilirubin_Metabolizması::02_Hem_Yıkımı_Bilirubin_Metabolizması_ve_Hiperbilirubinemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-45CDC263",
+  "anki_guid": "h?3l+BqY@S",
+  "upstream_nid": 1794673433933,
+  "status": "raw",
+  "text": "Direkt hiperbilirubinemi nedenleri arasında hepatoselüler safraya salınım bozukluğuna bağlı olan {{c1::Dubin-Johnson Sendromu::Klinik tablo / Hastalık}} ve sarılıkla giden diğer bir tablo olan {{c2::Rotor sendromu::Klinik tablo / Hastalık}} yer alır.",
+  "spot": "Konjuge bilirubinüri ve normal KCFT ile karakterize kalıtsal hastalıklardır.",
+  "ayirici": [
+   {
+    "terim": "Gilbert hastalığı",
+    "aciklama": "İndirekt hiperbilirubinemi yapar."
+   },
+   {
+    "terim": "Crigler-Najjar",
+    "aciklama": "İndirekt artışla seyreder."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::07. Hem, Porfirin ve Bilirubin Metabolizması::02. Hem Yıkımı, Bilirubin Metabolizması ve Hiperbilirubinemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::07_Hem_Porfirin_ve_Bilirubin_Metabolizması::02_Hem_Yıkımı_Bilirubin_Metabolizması_ve_Hiperbilirubinemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-6BFA19DC",
+  "anki_guid": "w#PHuLy%qx",
+  "upstream_nid": 1794673434275,
+  "status": "raw",
+  "text": "Yenidoğanda konjuge hiperbilirubinemi yapan nedenler arasında yer alan {{c1::Dubin-Johnson sendromu::Klinik tablo / Hastalık}} ve {{c2::Rotor sendromu::Klinik tablo / Hastalık}} direkt bilirubin yüksekliğine yol açar.",
+  "spot": "Konjuge hiperbilirubinemi tablosunda ekstrahepatik ve intrahepatik kolestaz ile bazı genetik sendromlar ön plandadır.",
+  "ayirici": [
+   {
+    "terim": "Crigler-Najjar",
+    "aciklama": "UDP glukronil transferaz eksikliği ile indirekt hiperbilirubinemi yapar."
+   },
+   {
+    "terim": "Neonatal hepatit",
+    "aciklama": "Direkt bilirubin artışı ile karakterizedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::07. Hem, Porfirin ve Bilirubin Metabolizması::02. Hem Yıkımı, Bilirubin Metabolizması ve Hiperbilirubinemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::07_Hem_Porfirin_ve_Bilirubin_Metabolizması::02_Hem_Yıkımı_Bilirubin_Metabolizması_ve_Hiperbilirubinemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-FBD6EEAE",
+  "anki_guid": "Do=e;3M`|L",
+  "upstream_nid": 1794673434283,
+  "status": "raw",
+  "text": "Crigler-Najjar sendromu tipik olarak karaciğerde bilirubin konjugasyonunu sağlayan {{c1::glukuronil transferaz::Enzim}} enziminin tam veya kısmi eksikliği ile karakterizedir.",
+  "spot": "Enzim eksikliği nedeniyle safra ile atılamayan indirekt bilirubin kanda tehlikeli düzeyde yükselir.",
+  "ayirici": [
+   {
+    "terim": "G-6-PD eksikliği",
+    "aciklama": "Akut hemolitik anemi yapar"
+   },
+   {
+    "terim": "Pyruvat kinaz eksikliği",
+    "aciklama": "Non-sferositik hemoliz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::07. Hem, Porfirin ve Bilirubin Metabolizması::02. Hem Yıkımı, Bilirubin Metabolizması ve Hiperbilirubinemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::07_Hem_Porfirin_ve_Bilirubin_Metabolizması::02_Hem_Yıkımı_Bilirubin_Metabolizması_ve_Hiperbilirubinemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-15096E06",
+  "anki_guid": "k;4_:*m[Iw",
+  "upstream_nid": 1794673434291,
+  "status": "raw",
+  "text": "İzole indirekt hiperbilirubinemi beklenen durumlar arasında {{c1::Gilbert sendromu::Klinik tablo / Hastalık}}, {{c2::hemoliz::Klinik tanı / Belirteç / Tedavi}} ve Crigler-Najjar sendromu yer alır.",
+  "spot": "Konjugasyon defekti veya aşırı yapım indirekt bilirubin artışına neden olur.",
+  "ayirici": [
+   {
+    "terim": "Dubin-Johnson",
+    "aciklama": "Direkt hiperbilirubinemi yapar."
+   },
+   {
+    "terim": "Rotor",
+    "aciklama": "Direkt hiperbilirubinemi yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::07. Hem, Porfirin ve Bilirubin Metabolizması::02. Hem Yıkımı, Bilirubin Metabolizması ve Hiperbilirubinemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::07_Hem_Porfirin_ve_Bilirubin_Metabolizması::02_Hem_Yıkımı_Bilirubin_Metabolizması_ve_Hiperbilirubinemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-8843F89C",
+  "anki_guid": "v0kzc@hzVa",
+  "upstream_nid": 1794673434295,
+  "status": "raw",
+  "text": "Crigler-Najjar sendromu tip 1'de {{c1::UDP-glukuronil transferaz::Enzim}} aktivitesi tamamen yoktur ve bu durum bebeklik çağında {{c2::kernikterus::Komplikasyon}} riski nedeniyle çok kötü prognozludur.",
+  "spot": "Konjugasyonun tamamen yokluğu çok yüksek indirekt bilirubin düzeylerine yol açar.",
+  "ayirici": [
+   {
+    "terim": "Tip 2",
+    "aciklama": "Daha hafif seyreder, fenobarbital tedavisine yanıt verebilir."
+   },
+   {
+    "terim": "Gilbert",
+    "aciklama": "En hafif formdur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::07. Hem, Porfirin ve Bilirubin Metabolizması::02. Hem Yıkımı, Bilirubin Metabolizması ve Hiperbilirubinemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::07_Hem_Porfirin_ve_Bilirubin_Metabolizması::02_Hem_Yıkımı_Bilirubin_Metabolizması_ve_Hiperbilirubinemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-FA9B7F99",
+  "anki_guid": "Nz==c[Rwq+",
+  "upstream_nid": 1794673434676,
+  "status": "raw",
+  "text": "Karaciğerin fonksiyonel kapasitesini değerlendirmek için kullanılan, konjugasyon bozukluklarını yansıtan test {{c1::serum bilirubin::Enzim / Metabolit / Molekül}} düzeyidir.",
+  "spot": "Bilirubin, karaciğerde glukuronik asit ile konjuge edilerek atılır.",
+  "ayirici": [
+   {
+    "terim": "Bromsülfatein",
+    "aciklama": "Karaciğerin atılım kapasitesini ölçer."
+   },
+   {
+    "terim": "Albümin",
+    "aciklama": "Karaciğerin sentez kapasitesini ölçer."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::07. Hem, Porfirin ve Bilirubin Metabolizması::02. Hem Yıkımı, Bilirubin Metabolizması ve Hiperbilirubinemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::07_Hem_Porfirin_ve_Bilirubin_Metabolizması::02_Hem_Yıkımı_Bilirubin_Metabolizması_ve_Hiperbilirubinemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-D02D1EBE",
+  "anki_guid": "tW<(y?&!Nq",
+  "upstream_nid": 1794673434757,
+  "status": "raw",
+  "text": "Yenidoğan sarılığı, {{c1::UDP-glukuronil transferaz::Enzim}} aktivitesinin fizyolojik olarak düşük olması nedeniyle gelişir.",
+  "spot": "Karaciğerin konjugasyon kapasitesinin yetersizliği sonucu kanda indirekt bilirubin birikerek sarılığa yol açar.",
+  "ayirici": [
+   {
+    "terim": "Crigler-Najjar",
+    "aciklama": "Enzimin genetik eksikliği sonucu ağır indirekt hiperbilirubinemi görülür."
+   },
+   {
+    "terim": "Gilbert",
+    "aciklama": "Stresle tetiklenen hafif düzeyde indirekt bilirubin artışı izlenir."
+   }
+  ],
+  "kodlama": "UDP-GT eksikliği = İndirekt (Unkonjuge) bilirubin artışı",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::07. Hem, Porfirin ve Bilirubin Metabolizması::02. Hem Yıkımı, Bilirubin Metabolizması ve Hiperbilirubinemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::07_Hem_Porfirin_ve_Bilirubin_Metabolizması::02_Hem_Yıkımı_Bilirubin_Metabolizması_ve_Hiperbilirubinemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-24FCA001",
+  "anki_guid": "d;!KjHXqCM",
+  "upstream_nid": 1794673434765,
+  "status": "raw",
+  "text": "Dubin-Johnson sendromunda, konjuge bilirubinin safra kanallarına atılımında {{c1::ABCC2::Taşıyıcı}} proteini defektiftir.",
+  "spot": "ABCC2 proteini, konjuge bilirubini hepatositten safra kanallarına aktif olarak pompalar.",
+  "ayirici": [
+   {
+    "terim": "Rotor sendromu",
+    "aciklama": "Bilirubin atılımı bozuktur ama karaciğer pigmentasyonu yoktur."
+   },
+   {
+    "terim": "Gilbert sendromu",
+    "aciklama": "Konjugasyon bozukluğu ile karakterizedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::07. Hem, Porfirin ve Bilirubin Metabolizması::02. Hem Yıkımı, Bilirubin Metabolizması ve Hiperbilirubinemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::07_Hem_Porfirin_ve_Bilirubin_Metabolizması::02_Hem_Yıkımı_Bilirubin_Metabolizması_ve_Hiperbilirubinemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-BE44E84F",
+  "anki_guid": "Q}[:TdG_oI",
+  "upstream_nid": 1794673434769,
+  "status": "raw",
+  "text": "Gilbert sendromunda, {{c1::UDP-glukuronil transferaz::Enzim}} genindeki promotor bölge mutasyonu sonucu hafif konjuge olamama durumu görülür.",
+  "spot": "Stres, açlık veya enfeksiyon gibi durumlarda indirekt bilirubin seviyelerinde hafif artış izlenir.",
+  "ayirici": [
+   {
+    "terim": "Klinik",
+    "aciklama": "Genellikle asemptomatiktir."
+   },
+   {
+    "terim": "Tanı",
+    "aciklama": "Açlık sonrası bilirubin artışı."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::07. Hem, Porfirin ve Bilirubin Metabolizması::02. Hem Yıkımı, Bilirubin Metabolizması ve Hiperbilirubinemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::07_Hem_Porfirin_ve_Bilirubin_Metabolizması::02_Hem_Yıkımı_Bilirubin_Metabolizması_ve_Hiperbilirubinemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-36296AA8",
+  "anki_guid": "x%t7I-LAt(",
+  "upstream_nid": 1794673434773,
+  "status": "raw",
+  "text": "Crigler-Najjar sendromu tip 1, {{c1::UDP-glukuronil transferaz::Enzim}} aktivitesinin tamamen yokluğu ile karakterizedir.",
+  "spot": "UDP-glukuronil transferazın tam yokluğu, ağır indirekt hiperbilirubinemi ve kernikterus yapar.",
+  "ayirici": [
+   {
+    "terim": "Gilbert sendromu",
+    "aciklama": "Enzim aktivitesi %30 civarındadır."
+   },
+   {
+    "terim": "Crigler-Najjar tip 2",
+    "aciklama": "Enzim aktivitesi çok düşüktür ama fenobarbital ile uyarılabilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::07. Hem, Porfirin ve Bilirubin Metabolizması::02. Hem Yıkımı, Bilirubin Metabolizması ve Hiperbilirubinemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::07_Hem_Porfirin_ve_Bilirubin_Metabolizması::02_Hem_Yıkımı_Bilirubin_Metabolizması_ve_Hiperbilirubinemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

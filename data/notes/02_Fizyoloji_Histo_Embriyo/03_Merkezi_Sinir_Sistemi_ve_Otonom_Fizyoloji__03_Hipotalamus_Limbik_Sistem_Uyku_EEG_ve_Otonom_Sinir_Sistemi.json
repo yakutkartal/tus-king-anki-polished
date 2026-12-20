@@ -1,0 +1,959 @@
+[
+ {
+  "id": "TK-FIZ-E393992E",
+  "anki_guid": "bKf-n07<pu",
+  "upstream_nid": 1793892024999,
+  "status": "raw",
+  "text": "EEG kayıtlarında düşük voltajlı, hızlı aktivite ile karakterize olan ve 'desenkronize uyku' olarak tanımlanan evre {{c1::REM::Uyku evresi}}'dir.",
+  "spot": "REM uykusu, rüya görme ve kas atonisi ile karakterize olup beyin metabolizmasının uyanıklık düzeyine yaklaştığı evredir.",
+  "ayirici": [
+   {
+    "terim": "nREM 1-2",
+    "aciklama": "Hafif uyku"
+   },
+   {
+    "terim": "nREM 3-4",
+    "aciklama": "Derin (yavaş dalgalı) uyku"
+   }
+  ],
+  "kodlama": "REM = Hızlı göz hareketleri ve desenkronize EEG.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::03. Merkezi Sinir Sistemi ve Otonom Fizyoloji::03. Hipotalamus, Limbik Sistem, Uyku-EEG ve Otonom Sinir Sistemi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::03_Merkezi_Sinir_Sistemi_ve_Otonom_Fizyoloji::03_Hipotalamus_Limbik_Sistem_Uyku_EEG_ve_Otonom_Sinir_Sistemi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-6D72E66F",
+  "anki_guid": "MP1t`<f]4G",
+  "upstream_nid": 1793893165032,
+  "status": "raw",
+  "text": "İnsanlarda sirkadiyen ritimlerin ve uyku-uyanıklık döngüsünün hipotalamik düzeyde ana düzenleyicisi {{c1::nucleus suprachiasmaticus::Beyin çekirdeği}} bölgesidir.",
+  "spot": "Retinadan gelen ışık sinyallerini alarak pineal bezden melatonin salınımını modüle eder.",
+  "ayirici": [
+   {
+    "terim": "Nucleus subthalamicus",
+    "aciklama": "Motor kontrol ile ilişkilidir."
+   },
+   {
+    "terim": "Nucleus accumbens",
+    "aciklama": "Ödül ve motivasyon merkezidir."
+   }
+  ],
+  "kodlama": "SCN = Biyolojik saat.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::03. Merkezi Sinir Sistemi ve Otonom Fizyoloji::03. Hipotalamus, Limbik Sistem, Uyku-EEG ve Otonom Sinir Sistemi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::08_Nöroanatomi_Merkezi_Sinir_Sistemi::03_Diensefalon_Talamus_Hipotalamus_Epitalamus_ve_Bazal_Ganglionlar",
+   "tus_king::02_Fizyoloji_Histo_Embriyo::03_Merkezi_Sinir_Sistemi_ve_Otonom_Fizyoloji::03_Hipotalamus_Limbik_Sistem_Uyku_EEG_ve_Otonom_Sinir_Sistemi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-2EA43879",
+  "anki_guid": "cf9Ga{@(IO",
+  "upstream_nid": 1793898135104,
+  "status": "raw",
+  "text": "Pineal bez embriyolojik olarak {{c1::diensefalon tavanı::Embriyonik bölge}}nden gelişen bir yapıdır.",
+  "spot": "Diensefalon kökenli pineal bez, sirkadiyen ritmi düzenleyen melatonin hormonunu karanlıkta sentezleyip salgılar.",
+  "ayirici": [
+   {
+    "terim": "Pineal bez",
+    "aciklama": "Diensefalon tavanından gelişen melatonin salgılayıcı yapıdır."
+   },
+   {
+    "terim": "Nörohipofiz",
+    "aciklama": "Diensefalon tabanından gelişen ADH ve oksitosin salgılayan yapıdır."
+   }
+  ],
+  "kodlama": "Pineal = Melatonin = Karanlık = Diensefalon",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::03. Merkezi Sinir Sistemi ve Otonom Fizyoloji::03. Hipotalamus, Limbik Sistem, Uyku-EEG ve Otonom Sinir Sistemi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::03_Merkezi_Sinir_Sistemi_ve_Otonom_Fizyoloji::03_Hipotalamus_Limbik_Sistem_Uyku_EEG_ve_Otonom_Sinir_Sistemi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-AB21D8BF",
+  "anki_guid": "H|P0XGGuF(",
+  "upstream_nid": 1793899256684,
+  "status": "raw",
+  "text": "Thalamus'un en büyük çekirdek grubu olan {{c1::nucleus ventralis posterolateralis::Çekirdek}}, gövdeden gelen somatik duyuların üçüncü nöronlarını barındırır.",
+  "spot": "Nucleus ventralis posterolateralis (VPL), gövdeden gelen ağrı, ısı ve dokunma duyularının üçüncü nöronlarını içerir. Buradan çıkan lifler, capsula interna üzerinden primer somatosensoriyel kortekse gider.",
+  "ayirici": [
+   {
+    "terim": "Nucleus ventralis posteromedialis (VPM)",
+    "aciklama": "Yüzden gelen duyuları (trigeminal) alır."
+   },
+   {
+    "terim": "Nucleus ventralis lateralis (VL)",
+    "aciklama": "Serebellum ve bazal ganglionlardan gelen motor bilgileri alır."
+   }
+  ],
+  "kodlama": "VPL = Gövde duyusu; VPM = Yüz duyusu.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::03. Merkezi Sinir Sistemi ve Otonom Fizyoloji::03. Hipotalamus, Limbik Sistem, Uyku-EEG ve Otonom Sinir Sistemi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::03_Merkezi_Sinir_Sistemi_ve_Otonom_Fizyoloji::03_Hipotalamus_Limbik_Sistem_Uyku_EEG_ve_Otonom_Sinir_Sistemi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-3D23576D",
+  "anki_guid": "i<g)L,.e)K",
+  "upstream_nid": 1793914725595,
+  "status": "raw",
+  "text": "Diensefalondan gelişen {{c1::pineal bez::Endokrin bez}}, sirkadiyen ritmin düzenlenmesinde kritik rol oynayan {{c2::melatonin::Fizyolojik mekanizma / Yapı}} salgısından sorumludur.",
+  "spot": "Diensefalon; talamus, hipotalamus ve epitalamus (pineal bez) yapılarını içerir.",
+  "ayirici": [
+   {
+    "terim": "Pineal bez",
+    "aciklama": "Epitalamus kökenli"
+   },
+   {
+    "terim": "Melatonin",
+    "aciklama": "Işık-karanlık döngüsü ile salınım"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::03. Merkezi Sinir Sistemi ve Otonom Fizyoloji::03. Hipotalamus, Limbik Sistem, Uyku-EEG ve Otonom Sinir Sistemi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::03_Merkezi_Sinir_Sistemi_ve_Otonom_Fizyoloji::03_Hipotalamus_Limbik_Sistem_Uyku_EEG_ve_Otonom_Sinir_Sistemi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-9134AE63",
+  "anki_guid": "EK#!k9NM3/",
+  "upstream_nid": 1793915198558,
+  "status": "raw",
+  "text": "Epifiz bezinden salgılanan {{c1::melatonin::Fizyolojik mekanizma / Yapı}}, karanlıkta artış göstererek sirkadiyen ritmin düzenlenmesinde rol oynar.",
+  "spot": "Işığın azalması suprachiasmatic çekirdek üzerinden epifiz bezini uyararak melatonin salgısını artırır.",
+  "ayirici": [
+   {
+    "terim": "Melatonin",
+    "aciklama": "Karanlıkta sentezlenen uyku ve sirkadiyen hormonu."
+   },
+   {
+    "terim": "Serotonin",
+    "aciklama": "Melatoninin sentezlendiği öncül nörotransmitter madde."
+   }
+  ],
+  "kodlama": "Melatonin = Karanlık hormon",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::03. Merkezi Sinir Sistemi ve Otonom Fizyoloji::03. Hipotalamus, Limbik Sistem, Uyku-EEG ve Otonom Sinir Sistemi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::03_Merkezi_Sinir_Sistemi_ve_Otonom_Fizyoloji::03_Hipotalamus_Limbik_Sistem_Uyku_EEG_ve_Otonom_Sinir_Sistemi",
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::03_Aminoasitlerden_Türeyen_Özel_Ürünler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-A6029293",
+  "anki_guid": "t)dWV`U1Ok",
+  "upstream_nid": 1793915198617,
+  "status": "raw",
+  "text": "Kortizol salgısı, sabah saatlerinde en yüksek seviyeye ulaşan {{c1::sirkadiyen ritim::Biyolojik süreç}} gösterir.",
+  "spot": "Kortizol, ACTH salgısındaki dalgalanmalara bağlı olarak sabah erken saatlerde zirve değerine ulaşır.",
+  "ayirici": [
+   {
+    "terim": "Kortizol",
+    "aciklama": "Sabah zirve yapan, strese yanıt hormonu."
+   },
+   {
+    "terim": "Büyüme hormonu",
+    "aciklama": "Gece derin uykuda zirve yapan hormon."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::03. Merkezi Sinir Sistemi ve Otonom Fizyoloji::03. Hipotalamus, Limbik Sistem, Uyku-EEG ve Otonom Sinir Sistemi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::03_Merkezi_Sinir_Sistemi_ve_Otonom_Fizyoloji::03_Hipotalamus_Limbik_Sistem_Uyku_EEG_ve_Otonom_Sinir_Sistemi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-81ABD4F9",
+  "anki_guid": "hB{GNUzzW5",
+  "upstream_nid": 1793915542287,
+  "status": "raw",
+  "text": "En yavaş iletim hızına sahip olan, miyelinsiz ve otonom sinir sisteminin postganglionik liflerini oluşturan grup {{c1::C::Sinir lifi tipi}} lifleridir.",
+  "spot": "C lifleri miyelinsizdir ve ağrı, ısı ile otonomik iletimde görev alır.",
+  "ayirici": [
+   {
+    "terim": "A-alfa",
+    "aciklama": "En hızlı, motor ve propriyosepsiyon lifleridir."
+   },
+   {
+    "terim": "A-delta",
+    "aciklama": "Hızlı ağrı ve soğuk duyusunu taşıyan miyelinli liflerdir."
+   }
+  ],
+  "kodlama": "C = En yavaş, miyelinsiz, ağrı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::03. Merkezi Sinir Sistemi ve Otonom Fizyoloji::03. Hipotalamus, Limbik Sistem, Uyku-EEG ve Otonom Sinir Sistemi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::03_Merkezi_Sinir_Sistemi_ve_Otonom_Fizyoloji::03_Hipotalamus_Limbik_Sistem_Uyku_EEG_ve_Otonom_Sinir_Sistemi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-1B54AC40",
+  "anki_guid": "rq6iH:g7~J",
+  "upstream_nid": 1793915681988,
+  "status": "raw",
+  "text": "Adrenal medulladaki kromaffin hücreler, sempatik sistemin {{c1::pregangliyonik::Sinir lifi}} lifleri tarafından doğrudan uyarılır ve kana epinefrin salgılar.",
+  "spot": "Adrenal medulla, modifiye bir sempatik ganglion gibi davranarak sinaps yapmadan doğrudan asetilkolin ile uyarılır.",
+  "ayirici": [
+   {
+    "terim": "Epinefrin",
+    "aciklama": "%80 oranında salgılanır"
+   },
+   {
+    "terim": "Norepinefrin",
+    "aciklama": "%20 oranında salgılanır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::03. Merkezi Sinir Sistemi ve Otonom Fizyoloji::03. Hipotalamus, Limbik Sistem, Uyku-EEG ve Otonom Sinir Sistemi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::03_Merkezi_Sinir_Sistemi_ve_Otonom_Fizyoloji::03_Hipotalamus_Limbik_Sistem_Uyku_EEG_ve_Otonom_Sinir_Sistemi",
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::02_Adrenerjik_Agonistler_Sempatomimetikler_ve_Adrenerjik_Blokerler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-54072750",
+  "anki_guid": "l%O{Bv+qoq",
+  "upstream_nid": 1793915738442,
+  "status": "raw",
+  "text": "Hipotalamusun {{c1::lateral::Hipotalamik alan}} bölgesi, beslenme davranışını uyaran ve lezyonunda afaji ile zayıflığa yol açan merkezdir.",
+  "spot": "Lateral hipotalamus, açlık merkezidir ve uyarılması beslenme davranışını, lezyonu ise iştahsızlığı tetikler.",
+  "ayirici": [
+   {
+    "terim": "Ventromedial çekirdek",
+    "aciklama": "Tokluk merkezidir, lezyonu aşırı yeme ve obezite yapar."
+   },
+   {
+    "terim": "Arkuat çekirdek",
+    "aciklama": "İştah düzenleyici hormonların entegre edildiği merkezdir."
+   }
+  ],
+  "kodlama": "Lateral = L aç (Açlık merkezi)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::03. Merkezi Sinir Sistemi ve Otonom Fizyoloji::03. Hipotalamus, Limbik Sistem, Uyku-EEG ve Otonom Sinir Sistemi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::08_Nöroanatomi_Merkezi_Sinir_Sistemi::03_Diensefalon_Talamus_Hipotalamus_Epitalamus_ve_Bazal_Ganglionlar",
+   "tus_king::02_Fizyoloji_Histo_Embriyo::03_Merkezi_Sinir_Sistemi_ve_Otonom_Fizyoloji::03_Hipotalamus_Limbik_Sistem_Uyku_EEG_ve_Otonom_Sinir_Sistemi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-C4CC7660",
+  "anki_guid": "sDx-/E~lB_",
+  "upstream_nid": 1793915738479,
+  "status": "raw",
+  "text": "Hipotalamusun {{c1::ventromedial::Hipotalamik çekirdek}} bölgesi, tokluk hissini düzenler ve bu bölgenin harabiyeti hiperfaji ile obeziteye neden olur.",
+  "spot": "Ventromedial çekirdek, tokluk sinyallerini işleyerek beslenmeyi durduran hipotalamik merkezdir.",
+  "ayirici": [
+   {
+    "terim": "Lateral hipotalamus",
+    "aciklama": "Açlık merkezidir, lezyonu afaji ve kaşeksiye yol açar."
+   },
+   {
+    "terim": "Paraventriküler çekirdek",
+    "aciklama": "İştah baskılayıcı nöronların yoğun olduğu bölgedir."
+   }
+  ],
+  "kodlama": "V-M = Vur Mideye (Tokluk merkezi)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::03. Merkezi Sinir Sistemi ve Otonom Fizyoloji::03. Hipotalamus, Limbik Sistem, Uyku-EEG ve Otonom Sinir Sistemi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::08_Nöroanatomi_Merkezi_Sinir_Sistemi::03_Diensefalon_Talamus_Hipotalamus_Epitalamus_ve_Bazal_Ganglionlar",
+   "tus_king::02_Fizyoloji_Histo_Embriyo::03_Merkezi_Sinir_Sistemi_ve_Otonom_Fizyoloji::03_Hipotalamus_Limbik_Sistem_Uyku_EEG_ve_Otonom_Sinir_Sistemi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-4870F692",
+  "anki_guid": "f:|G)PY:P-",
+  "upstream_nid": 1793915738516,
+  "status": "raw",
+  "text": "Vücut ısısının korunmasında {{c1::posterior::Hipotalamik alan}} bölgesi ısı üretimini ve korunmasını sağlarken, {{c2::anterior::Hipotalamik alan}} bölgesi ısı kaybını düzenler.",
+  "spot": "Posterior hipotalamus ısıyı korur, anterior hipotalamus ise terleme ile ısı kaybını sağlar.",
+  "ayirici": [
+   {
+    "terim": "Preoptik alan",
+    "aciklama": "Vücut ısısının set-point değerini belirleyen termostat merkezidir."
+   },
+   {
+    "terim": "Posterior çekirdek",
+    "aciklama": "Sempatik aktivasyonla ısı üretimini artıran merkezdir."
+   }
+  ],
+  "kodlama": "A = Anterior (Ateş düşürücü/Isı kaybı)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::03. Merkezi Sinir Sistemi ve Otonom Fizyoloji::03. Hipotalamus, Limbik Sistem, Uyku-EEG ve Otonom Sinir Sistemi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::03_Merkezi_Sinir_Sistemi_ve_Otonom_Fizyoloji::03_Hipotalamus_Limbik_Sistem_Uyku_EEG_ve_Otonom_Sinir_Sistemi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-4A0B03C4",
+  "anki_guid": "FmMXbU)Zim",
+  "upstream_nid": 1793915738552,
+  "status": "raw",
+  "text": "Sirkadiyen ritmin merkezi olan {{c1::suprakiazmatik::Hipotalamik çekirdek}}, ışık uyaranlarını retinadan alarak melatonin salgısını düzenler.",
+  "spot": "Suprakiazmatik çekirdek, epifiz bezini kontrol ederek biyolojik saati ayarlar.",
+  "ayirici": [
+   {
+    "terim": "Melatonin",
+    "aciklama": "Epifiz bezi salgısı"
+   },
+   {
+    "terim": "Suprakiazmatik çekirdek",
+    "aciklama": "Sirkadiyen ritim"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::03. Merkezi Sinir Sistemi ve Otonom Fizyoloji::03. Hipotalamus, Limbik Sistem, Uyku-EEG ve Otonom Sinir Sistemi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::03_Merkezi_Sinir_Sistemi_ve_Otonom_Fizyoloji::03_Hipotalamus_Limbik_Sistem_Uyku_EEG_ve_Otonom_Sinir_Sistemi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-04B6A77D",
+  "anki_guid": "}LuG{n:Qx",
+  "upstream_nid": 1793915738661,
+  "status": "raw",
+  "text": "Hipotalamusun {{c1::arkuat::Hipotalamik çekirdek}} çekirdeği, iştahı düzenleyen NPY/AgRP ve POMC/CART nöronlarının bulunduğu ana merkezdir.",
+  "spot": "Arkuat çekirdek, periferik sinyalleri (leptin, ghrelin) alarak beslenme davranışını modüle eder.",
+  "ayirici": [
+   {
+    "terim": "NPY/AgRP",
+    "aciklama": "İştah artırıcı (oreksijenik)"
+   },
+   {
+    "terim": "POMC/CART",
+    "aciklama": "İştah azaltıcı (anoreksijenik)"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::03. Merkezi Sinir Sistemi ve Otonom Fizyoloji::03. Hipotalamus, Limbik Sistem, Uyku-EEG ve Otonom Sinir Sistemi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::08_Nöroanatomi_Merkezi_Sinir_Sistemi::03_Diensefalon_Talamus_Hipotalamus_Epitalamus_ve_Bazal_Ganglionlar",
+   "tus_king::02_Fizyoloji_Histo_Embriyo::03_Merkezi_Sinir_Sistemi_ve_Otonom_Fizyoloji::03_Hipotalamus_Limbik_Sistem_Uyku_EEG_ve_Otonom_Sinir_Sistemi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-4EB84E92",
+  "anki_guid": "qF*C;NFbc>",
+  "upstream_nid": 1793915738696,
+  "status": "raw",
+  "text": "Mide boşken salgılanan {{c1::ghrelin::Fizyolojik mekanizma / Yapı}}, arkuat çekirdekteki NPY nöronlarını uyararak iştahı artırır.",
+  "spot": "Ghrelin, mide boşken salgılanarak iştahı artıran tek periferik oreksijenik hormondur.",
+  "ayirici": [
+   {
+    "terim": "Leptin",
+    "aciklama": "Yağ dokusundan salgılanan ve iştahı baskılayan hormondur."
+   },
+   {
+    "terim": "İnsülin",
+    "aciklama": "Pankreastan salgılanan ve uzun dönem iştah baskılayıcı etkidir."
+   }
+  ],
+  "kodlama": "Ghrelin = Grow (Büyüme hormonu salgılatır, açlık yapar)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::03. Merkezi Sinir Sistemi ve Otonom Fizyoloji::03. Hipotalamus, Limbik Sistem, Uyku-EEG ve Otonom Sinir Sistemi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::02_Mide_İnce_Bağırsaklar_Kolon_Apendiks_ve_Rektum",
+   "tus_king::02_Fizyoloji_Histo_Embriyo::03_Merkezi_Sinir_Sistemi_ve_Otonom_Fizyoloji::03_Hipotalamus_Limbik_Sistem_Uyku_EEG_ve_Otonom_Sinir_Sistemi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-34E7DA49",
+  "anki_guid": "Bk|g*nzv:Z",
+  "upstream_nid": 1793915738731,
+  "status": "raw",
+  "text": "Yağ dokusundan salgılanan {{c1::leptin::Fizyolojik mekanizma / Yapı}}, arkuat çekirdekteki POMC nöronlarını aktive ederek iştahı baskılar.",
+  "spot": "Leptin, adipositlerden salgılanarak hipotalamustaki POMC nöronlarını uyarır ve iştahı azaltır.",
+  "ayirici": [
+   {
+    "terim": "Ghrelin",
+    "aciklama": "Arkuat çekirdekte NPY'yi uyararak iştahı artıran hormondur."
+   },
+   {
+    "terim": "NPY",
+    "aciklama": "İştahı artıran en güçlü oreksijenik nöropeptiddir."
+   }
+  ],
+  "kodlama": "Leptin = Lipit (Yağ dokusu) kaynaklı tokluk",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::03. Merkezi Sinir Sistemi ve Otonom Fizyoloji::03. Hipotalamus, Limbik Sistem, Uyku-EEG ve Otonom Sinir Sistemi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::03_Merkezi_Sinir_Sistemi_ve_Otonom_Fizyoloji::03_Hipotalamus_Limbik_Sistem_Uyku_EEG_ve_Otonom_Sinir_Sistemi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-D7890B38",
+  "anki_guid": "LJ5;-s>-B[",
+  "upstream_nid": 1793915738874,
+  "status": "raw",
+  "text": "Hipotalamusun {{c1::preoptik::Hipotalamik alan}} bölgesi, vücut ısısının set noktasını belirleyen termoregülasyon merkezidir.",
+  "spot": "Bu bölge, kan ısısındaki değişimleri algılayarak ısı kaybı veya üretimi mekanizmalarını başlatır.",
+  "ayirici": [
+   {
+    "terim": "Anterior hipotalamus",
+    "aciklama": "Isı kaybı merkezi"
+   },
+   {
+    "terim": "Posterior hipotalamus",
+    "aciklama": "Isı koruma merkezi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::03. Merkezi Sinir Sistemi ve Otonom Fizyoloji::03. Hipotalamus, Limbik Sistem, Uyku-EEG ve Otonom Sinir Sistemi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::08_Nöroanatomi_Merkezi_Sinir_Sistemi::03_Diensefalon_Talamus_Hipotalamus_Epitalamus_ve_Bazal_Ganglionlar",
+   "tus_king::02_Fizyoloji_Histo_Embriyo::03_Merkezi_Sinir_Sistemi_ve_Otonom_Fizyoloji::03_Hipotalamus_Limbik_Sistem_Uyku_EEG_ve_Otonom_Sinir_Sistemi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-937CB06B",
+  "anki_guid": "SN8{H?#qR",
+  "upstream_nid": 1793915738910,
+  "status": "raw",
+  "text": "Hipotalamusun {{c1::perifornikal::Hipotalamik çekirdek}} bölgesi, sempatik aktiviteyi artırarak kan basıncını yükseltir ve öfke tepkilerini yönetir.",
+  "spot": "Perifornikal alan, otonomik sinir sisteminin sempatik çıkışını modüle eder.",
+  "ayirici": [
+   {
+    "terim": "Sempatik aktivasyon",
+    "aciklama": "Kan basıncı artışı"
+   },
+   {
+    "terim": "Parasempatik aktivasyon",
+    "aciklama": "Kan basıncı düşüşü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::03. Merkezi Sinir Sistemi ve Otonom Fizyoloji::03. Hipotalamus, Limbik Sistem, Uyku-EEG ve Otonom Sinir Sistemi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::03_Merkezi_Sinir_Sistemi_ve_Otonom_Fizyoloji::03_Hipotalamus_Limbik_Sistem_Uyku_EEG_ve_Otonom_Sinir_Sistemi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-3E957B4F",
+  "anki_guid": "uah=B{%=r)",
+  "upstream_nid": 1793915752798,
+  "status": "raw",
+  "text": "REM uykusu sırasında beyin metabolizması uyanıklık düzeyine yakın veya daha yüksek seyrederken, periferik kas tonusu {{c1::atoni::Kas durumu}} düzeyine iner.",
+  "spot": "REM evresinde beyin sapındaki inhibitör mekanizmalar spinal motor nöronları baskılayarak kas atonisi oluşturur.",
+  "ayirici": [
+   {
+    "terim": "REM",
+    "aciklama": "Desenkronize uyku"
+   },
+   {
+    "terim": "non-REM",
+    "aciklama": "Senkronize uyku"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::03. Merkezi Sinir Sistemi ve Otonom Fizyoloji::03. Hipotalamus, Limbik Sistem, Uyku-EEG ve Otonom Sinir Sistemi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::03_Merkezi_Sinir_Sistemi_ve_Otonom_Fizyoloji::03_Hipotalamus_Limbik_Sistem_Uyku_EEG_ve_Otonom_Sinir_Sistemi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-A8CBEF52",
+  "anki_guid": "Pxb{n3HEBc",
+  "upstream_nid": 1793915752810,
+  "status": "raw",
+  "text": "REM uykusunun başlamasından sorumlu olan ve beyin sapında yerleşim gösteren temel nörotransmitter {{c1::asetilkolin::Nörotransmitter}}'dir.",
+  "spot": "Asetilkolin, beyin sapından kortekse yayılarak REM uykusunun başlamasını ve sürdürülmesini sağlar.",
+  "ayirici": [
+   {
+    "terim": "Orexin",
+    "aciklama": "Uyanıklığı sürdüren ve eksikliğinde narkolepsiye yol açan peptiddir."
+   },
+   {
+    "terim": "Serotonin",
+    "aciklama": "Uykuya geçişi kolaylaştıran ancak REM'i baskılayan nörotransmitterdir."
+   }
+  ],
+  "kodlama": "REM = Rüyalı Evre (Asetilkolin ile başlar)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::03. Merkezi Sinir Sistemi ve Otonom Fizyoloji::03. Hipotalamus, Limbik Sistem, Uyku-EEG ve Otonom Sinir Sistemi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::03_Merkezi_Sinir_Sistemi_ve_Otonom_Fizyoloji::03_Hipotalamus_Limbik_Sistem_Uyku_EEG_ve_Otonom_Sinir_Sistemi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-523D6606",
+  "anki_guid": "ogRdAI5rVB",
+  "upstream_nid": 1793915752819,
+  "status": "raw",
+  "text": "EEG kayıtlarında uyanık ve gözleri kapalı dinlenme halindeki sağlıklı bir erişkinde baskın olan dalga formu {{c1::alfa::Beyin dalgası}} ritmidir.",
+  "spot": "Alfa dalgaları, kortikal nöronların senkronize aktivitesini yansıtır ve gözlerin açılmasıyla yerini beta dalgalarına bırakır.",
+  "ayirici": [
+   {
+    "terim": "Beta",
+    "aciklama": "Dikkatli uyanıklık"
+   },
+   {
+    "terim": "Delta",
+    "aciklama": "Derin uyku"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::03. Merkezi Sinir Sistemi ve Otonom Fizyoloji::03. Hipotalamus, Limbik Sistem, Uyku-EEG ve Otonom Sinir Sistemi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::03_Merkezi_Sinir_Sistemi_ve_Otonom_Fizyoloji::03_Hipotalamus_Limbik_Sistem_Uyku_EEG_ve_Otonom_Sinir_Sistemi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-61521EC2",
+  "anki_guid": "ke{h{mjV~$",
+  "upstream_nid": 1793915752830,
+  "status": "raw",
+  "text": "Derin uyku evrelerinde (Evre 3-4) EEG'de gözlenen yüksek amplitüdlü ve düşük frekanslı dalgalar {{c1::delta::Beyin dalgası}} dalgalarıdır.",
+  "spot": "Delta dalgaları, derin uyku evrelerinde görülen en yavaş ve en yüksek voltajlı EEG dalgalarıdır.",
+  "ayirici": [
+   {
+    "terim": "Beta dalgaları",
+    "aciklama": "Uyanık ve aktif zihinsel durumda görülen hızlı dalgalardır."
+   },
+   {
+    "terim": "Alfa dalgaları",
+    "aciklama": "Gözler kapalı dinlenme halindeki uyanıklık dalgalarıdır."
+   }
+  ],
+  "kodlama": "Delta = Derin uyku (D-D)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::03. Merkezi Sinir Sistemi ve Otonom Fizyoloji::03. Hipotalamus, Limbik Sistem, Uyku-EEG ve Otonom Sinir Sistemi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::03_Merkezi_Sinir_Sistemi_ve_Otonom_Fizyoloji::03_Hipotalamus_Limbik_Sistem_Uyku_EEG_ve_Otonom_Sinir_Sistemi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-E7EC7F7F",
+  "anki_guid": "LUP93&EIZ*",
+  "upstream_nid": 1793915752857,
+  "status": "raw",
+  "text": "İştahı baskılayan ve anoreksijenik etki gösteren moleküller arasında {{c1::CART::Peptid}} ve melanokortinler yer alır.",
+  "spot": "CART ve melanokortinler, arkuat çekirdekte iştahı baskılayan anoreksijenik sinyal yolaklarını aktive eder.",
+  "ayirici": [
+   {
+    "terim": "NPY",
+    "aciklama": "İştahı artıran ve enerji depolamayı teşvik eden nöropeptiddir."
+   },
+   {
+    "terim": "AgRP",
+    "aciklama": "NPY ile birlikte iştahı artıran oreksijenik peptiddir."
+   }
+  ],
+  "kodlama": "CART = C (Ciddi) A (Anoreksijenik) R (Regülatör) T (Tokluk)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::03. Merkezi Sinir Sistemi ve Otonom Fizyoloji::03. Hipotalamus, Limbik Sistem, Uyku-EEG ve Otonom Sinir Sistemi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::03_Merkezi_Sinir_Sistemi_ve_Otonom_Fizyoloji::03_Hipotalamus_Limbik_Sistem_Uyku_EEG_ve_Otonom_Sinir_Sistemi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-CEA42692",
+  "anki_guid": "AS-]04qPmv",
+  "upstream_nid": 1793915752914,
+  "status": "raw",
+  "text": "REM uykusu sırasında EEG'de görülen desenkronize aktivite, beynin yüksek metabolik hızı nedeniyle {{c1::paradoksal uyku::Fizyolojik mekanizma / Yapı}} olarak adlandırılır.",
+  "spot": "Kişi uykunun en derin evresinde olmasına rağmen, beyin aktivitesi uyanıklık düzeyindedir.",
+  "ayirici": [
+   {
+    "terim": "non-REM",
+    "aciklama": "Yavaş dalga uykusu"
+   },
+   {
+    "terim": "REM",
+    "aciklama": "Hızlı göz hareketleri"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::03. Merkezi Sinir Sistemi ve Otonom Fizyoloji::03. Hipotalamus, Limbik Sistem, Uyku-EEG ve Otonom Sinir Sistemi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::03_Merkezi_Sinir_Sistemi_ve_Otonom_Fizyoloji::03_Hipotalamus_Limbik_Sistem_Uyku_EEG_ve_Otonom_Sinir_Sistemi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-3B305C55",
+  "anki_guid": "L?){!-ObxM",
+  "upstream_nid": 1793917706278,
+  "status": "raw",
+  "text": "Leptin, {{c1::adipoz doku::Enzim / Metabolit / Molekül}} tarafından salgılanan ve hipotalamusta tokluk merkezini uyaran bir hormondur.",
+  "spot": "Leptin, yağ dokusundan salgılanarak hipotalamusa tokluk sinyali gönderir.",
+  "ayirici": [
+   {
+    "terim": "Ghrelin",
+    "aciklama": "Mideden salgılanır ve açlık hissini uyarır."
+   },
+   {
+    "terim": "İnsülin",
+    "aciklama": "Pankreastan salgılanır, uzun süreli tokluk sinyalidir."
+   }
+  ],
+  "kodlama": "Leptin = Yağdan gelen tokluk sinyali.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::03. Merkezi Sinir Sistemi ve Otonom Fizyoloji::03. Hipotalamus, Limbik Sistem, Uyku-EEG ve Otonom Sinir Sistemi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::08_Nöroanatomi_Merkezi_Sinir_Sistemi::03_Diensefalon_Talamus_Hipotalamus_Epitalamus_ve_Bazal_Ganglionlar",
+   "tus_king::02_Fizyoloji_Histo_Embriyo::03_Merkezi_Sinir_Sistemi_ve_Otonom_Fizyoloji::03_Hipotalamus_Limbik_Sistem_Uyku_EEG_ve_Otonom_Sinir_Sistemi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C21BD083",
+  "anki_guid": "Q|!b%|[0DD",
+  "upstream_nid": 1794006391967,
+  "status": "raw",
+  "text": "Vücut ısısının otokontrolünü sağlayan termoregülasyon merkezi hipotalamustaki {{c1::preoptik alan::Anatomik Bölge}} tarafından yönetilir.",
+  "spot": "Preoptik alan, vücut ısısındaki değişimleri algılayarak ısı kaybı veya ısı üretimi mekanizmalarını aktive eder.",
+  "ayirici": [
+   {
+    "terim": "Ventromedial çekirdek",
+    "aciklama": "Tokluk merkezidir"
+   },
+   {
+    "terim": "Lateral hipotalamus",
+    "aciklama": "Açlık merkezidir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::03. Merkezi Sinir Sistemi ve Otonom Fizyoloji::03. Hipotalamus, Limbik Sistem, Uyku-EEG ve Otonom Sinir Sistemi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::08_Nöroanatomi_Merkezi_Sinir_Sistemi::03_Diensefalon_Talamus_Hipotalamus_Epitalamus_ve_Bazal_Ganglionlar",
+   "tus_king::02_Fizyoloji_Histo_Embriyo::03_Merkezi_Sinir_Sistemi_ve_Otonom_Fizyoloji::03_Hipotalamus_Limbik_Sistem_Uyku_EEG_ve_Otonom_Sinir_Sistemi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-A00DD5C7",
+  "anki_guid": "HD_l[c[z/7",
+  "upstream_nid": 1794048704419,
+  "status": "raw",
+  "text": "{{c1::İletim afazisi::Klinik spot kavram}} olan bir hastada {{c2::arkuat fasikül::Klinik spot kavram}} lezyonu sonucu tekrarlama fonksiyonu bozulur.",
+  "spot": "Broca ve Wernicke alanlarını birbirine bağlayan yolun hasarı, anlama ve konuşma akıcılığı korunmuş olsa bile tekrarlamayı imkansız kılar.",
+  "ayirici": [
+   {
+    "terim": "Transkortikal motor",
+    "aciklama": "Tekrarlama korunmuştur"
+   },
+   {
+    "terim": "Transkortikal duyusal",
+    "aciklama": "Tekrarlama korunmuştur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::03. Merkezi Sinir Sistemi ve Otonom Fizyoloji::03. Hipotalamus, Limbik Sistem, Uyku-EEG ve Otonom Sinir Sistemi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::03_Merkezi_Sinir_Sistemi_ve_Otonom_Fizyoloji::03_Hipotalamus_Limbik_Sistem_Uyku_EEG_ve_Otonom_Sinir_Sistemi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-ADAB637D",
+  "anki_guid": "pb(c~E6qj!",
+  "upstream_nid": 1794052451424,
+  "status": "raw",
+  "text": "Derinin dermis tabakasında bulunan, kıl foliküllerine tutunarak kılın dikleşmesini sağlayan düz kas yapısı {{c1::erektör pili kası::Kas}} olarak adlandırılır ve {{c2::sempatik postgangliyonik lifler::Sinir sistemi}} tarafından uyarılır.",
+  "spot": "Otonom sinir sisteminin sempatik kolu piloereksiyonu tetikleyerek kıl kasılmasını sağlar.",
+  "ayirici": [
+   {
+    "terim": "Ekrin ter bezi",
+    "aciklama": "Termoregülasyonda görevli salgı bezidir."
+   },
+   {
+    "terim": "Meissner corpuscle",
+    "aciklama": "Dermiste yerleşen dokunma reseptörüdür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::03. Merkezi Sinir Sistemi ve Otonom Fizyoloji::03. Hipotalamus, Limbik Sistem, Uyku-EEG ve Otonom Sinir Sistemi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::03_Merkezi_Sinir_Sistemi_ve_Otonom_Fizyoloji::03_Hipotalamus_Limbik_Sistem_Uyku_EEG_ve_Otonom_Sinir_Sistemi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-7DE581A3",
+  "anki_guid": "Frg,+%h;A=",
+  "upstream_nid": 1794052912715,
+  "status": "raw",
+  "text": "Mide fundusunda iştah kontrolünde rol alan ve açlık durumunda salgılanan primer hormon {{c1::ghrelin::Fizyolojik mekanizma / Yapı}} olarak adlandırılırken {{c2::leptin::Fizyolojik mekanizma / Yapı}} tokluk sinyali sağlar.",
+  "spot": "Ghrelin hipotalamustaki NPY/AGRP nöronlarını uyararak besin alımını ve büyüme hormonu salgısını artırır.",
+  "ayirici": [
+   {
+    "terim": "İnsülin",
+    "aciklama": "Tokluk hormonu olarak etki gösterir."
+   },
+   {
+    "terim": "CCK",
+    "aciklama": "Yemek sonrası tokluk hissi yaratır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::03. Merkezi Sinir Sistemi ve Otonom Fizyoloji::03. Hipotalamus, Limbik Sistem, Uyku-EEG ve Otonom Sinir Sistemi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::02_Mide_İnce_Bağırsaklar_Kolon_Apendiks_ve_Rektum",
+   "tus_king::02_Fizyoloji_Histo_Embriyo::03_Merkezi_Sinir_Sistemi_ve_Otonom_Fizyoloji::03_Hipotalamus_Limbik_Sistem_Uyku_EEG_ve_Otonom_Sinir_Sistemi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-B2284FAE",
+  "anki_guid": "luj{)jh[W4",
+  "upstream_nid": 1794056171785,
+  "status": "raw",
+  "text": "Glukokortikoidler, {{c1::REM uykusu::İlaç / Reseptör / Etki}} süresini kısaltır ve hematolojik olarak {{c2::eozinopeni::Hematolojik bulgu}} tablosuna yol açar.",
+  "spot": "Steroidler lenfosit, monosit ve eozinofil sayısını azaltırken, eritrosit ve trombosit sayısını artırabilir.",
+  "ayirici": [
+   {
+    "terim": "Lenfopeni",
+    "aciklama": "Steroidlerin tipik etkisidir."
+   },
+   {
+    "terim": "Nötrofili",
+    "aciklama": "Steroid kullanımı ile artar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::03. Merkezi Sinir Sistemi ve Otonom Fizyoloji::03. Hipotalamus, Limbik Sistem, Uyku-EEG ve Otonom Sinir Sistemi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::03_Merkezi_Sinir_Sistemi_ve_Otonom_Fizyoloji::03_Hipotalamus_Limbik_Sistem_Uyku_EEG_ve_Otonom_Sinir_Sistemi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-8D6750B8",
+  "anki_guid": "hLOk#u=&WB",
+  "upstream_nid": 1794657811613,
+  "status": "raw",
+  "text": "Tokluk merkezi {{c1::nucleus ventromedialis::hipotalamus çekirdeği}} iken, açlık merkezi {{c2::lateral hipotalamik alan::Fizyolojik mekanizma / Yapı}} olarak tanımlanır.",
+  "spot": "Hipotalamus, otonomik ve endokrin fonksiyonların merkezi olup beslenme davranışını bu çekirdeklerle düzenler.",
+  "ayirici": [
+   {
+    "terim": "Nucleus suprachiasmaticus",
+    "aciklama": "Sirkadiyan ritim"
+   },
+   {
+    "terim": "Preoptik alan",
+    "aciklama": "Vücut ısısı regülasyonu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::03. Merkezi Sinir Sistemi ve Otonom Fizyoloji::03. Hipotalamus, Limbik Sistem, Uyku-EEG ve Otonom Sinir Sistemi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::03_Merkezi_Sinir_Sistemi_ve_Otonom_Fizyoloji::03_Hipotalamus_Limbik_Sistem_Uyku_EEG_ve_Otonom_Sinir_Sistemi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-08F53A06",
+  "anki_guid": "o/J8WcBy|#",
+  "upstream_nid": 1794673436667,
+  "status": "raw",
+  "text": "Adipoz dokudan salgılanan {{c1::leptin::Enzim / Metabolit / Molekül}}, hipotalamusta POMC/CART nöronlarını uyararak iştahı baskılar.",
+  "spot": "Leptin, vücut yağ depoları hakkında beyne sinyal gönderen tokluk hormonudur.",
+  "ayirici": [
+   {
+    "terim": "POMC",
+    "aciklama": "İştah baskılayıcı nöron."
+   },
+   {
+    "terim": "Adiponektin",
+    "aciklama": "İnsülin duyarlılığını artırır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::03. Merkezi Sinir Sistemi ve Otonom Fizyoloji::03. Hipotalamus, Limbik Sistem, Uyku-EEG ve Otonom Sinir Sistemi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-055FBE8E",
+  "anki_guid": "CT+j}:xp2q",
+  "upstream_nid": 1794673436874,
+  "status": "raw",
+  "text": "Ekrin ter bezleri, sempatik sinir sistemi tarafından innerve edilmelerine rağmen, postgangliyonik uçlarından {{c1::asetilkolin::Nörotransmitter}} salgılayarak uyarılırlar.",
+  "spot": "Ekrin ter bezleri sempatik innervasyona sahip olmasına rağmen postgangliyonik uçtan asetilkolin salgılar.",
+  "ayirici": [
+   {
+    "terim": "Adrenerjik lifler",
+    "aciklama": "Çoğu sempatik postgangliyonik lifin norepinefrin salgıladığı sistem."
+   },
+   {
+    "terim": "Parasempatik lifler",
+    "aciklama": "Her zaman asetilkolin salgılayan otonom lifler."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::03. Merkezi Sinir Sistemi ve Otonom Fizyoloji::03. Hipotalamus, Limbik Sistem, Uyku-EEG ve Otonom Sinir Sistemi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-D6197864",
+  "anki_guid": "PRO[I8748)",
+  "upstream_nid": 1794673437346,
+  "status": "raw",
+  "text": "Besin alımını azaltan ve enerji tüketimini artıran anoreksijenik faktör {{c1::CART::Nöropeptit}} olarak bilinir.",
+  "spot": "CART ve POMC, hipotalamusta tokluk merkezini uyarır.",
+  "ayirici": [
+   {
+    "terim": "NPY/AGRP",
+    "aciklama": "İştah açıcı (oreksijenik)"
+   },
+   {
+    "terim": "Ghrelin",
+    "aciklama": "İştah açıcı"
+   }
+  ],
+  "kodlama": "CART = Tokluk.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::03. Merkezi Sinir Sistemi ve Otonom Fizyoloji::03. Hipotalamus, Limbik Sistem, Uyku-EEG ve Otonom Sinir Sistemi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

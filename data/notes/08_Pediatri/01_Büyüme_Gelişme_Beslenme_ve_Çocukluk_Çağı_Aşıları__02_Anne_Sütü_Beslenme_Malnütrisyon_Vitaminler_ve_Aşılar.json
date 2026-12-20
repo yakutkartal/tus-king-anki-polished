@@ -1,0 +1,3787 @@
+[
+ {
+  "id": "TK-BIY-5DB178BE",
+  "anki_guid": "LAV!.5{Rml",
+  "upstream_nid": 1793889154859,
+  "status": "raw",
+  "text": "Anne sütü ile geçerek yenidoğanın mukozal bağışıklığını sağlayan temel immünoglobulin {{c1::IgA::İmmünoglobulin}} sınıfıdır.",
+  "spot": "Sekretuvar IgA, mukozal yüzeylerde patojenlerin tutunmasını engeller.",
+  "ayirici": [
+   {
+    "terim": "IgG",
+    "aciklama": "Plasentadan geçer."
+   },
+   {
+    "terim": "IgA",
+    "aciklama": "Süt ve salgılarda bulunur."
+   }
+  ],
+  "kodlama": "Süt = IgA.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::02_İmmünoglobulinler_Aşırı_Duyarlılıklar_ve_İmmün_Yetmezlikler",
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-75FE8FD6",
+  "anki_guid": "L,{/f7/mQ~",
+  "upstream_nid": 1793892705427,
+  "status": "raw",
+  "text": "Nütrisyonel D vitamini eksikliğine bağlı raşitizm tanısında serum kalsiyum, fosfor, parathormon ve 25-hidroksi D vitamini düzeyleri tanısal değer taşırken, {{c1::magnezyum::Mineral}} düzeyi rutin tanısal panelde yer almaz.",
+  "spot": "D vitamini eksikliğinde kalsiyum ve fosfor emilimi azalır, sekonder hiperparatiroidizm gelişir.",
+  "ayirici": [
+   {
+    "terim": "Serum Kalsiyum/Fosfor",
+    "aciklama": "Raşitizmde düşüktür"
+   },
+   {
+    "terim": "PTH",
+    "aciklama": "Sekonder artış gösterir"
+   },
+   {
+    "terim": "25-OH D Vitamini",
+    "aciklama": "Eksikliğin temel göstergesidir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::02_Tiroid_Paratiroid_Kalsitonin_ve_D_Vitamini_Fizyolojisi",
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-EE43FBAF",
+  "anki_guid": "mHI0e]aM|(",
+  "upstream_nid": 1793892705602,
+  "status": "raw",
+  "text": "Sadece anne sütüyle beslenen ve K vitamini profilaksisi almamış 11 haftalık bebekte görülen intrakraniyal kanama, {{c1::geç tip K vitamini eksikliği::Pediatrik sendrom / Bulgular}} tablosunu düşündürmelidir.",
+  "spot": "Anne sütünde K vitamini düşüktür, bağırsak florası henüz tam gelişmemiştir.",
+  "ayirici": [
+   {
+    "terim": "Biliyer atrezi",
+    "aciklama": "Yağda eriyen vitaminlerin emilimini bozar."
+   },
+   {
+    "terim": "Kolestaz",
+    "aciklama": "K vitamini eksikliği için risk faktörüdür."
+   }
+  ],
+  "kodlama": "Anne sütü + K vit eksikliği = İntrakraniyal kanama",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-FC6697CA",
+  "anki_guid": "Bq/ePdO`rW",
+  "upstream_nid": 1793895215189,
+  "status": "raw",
+  "text": "Sağlıklı çocuklarda rutin fizik muayenenin bir parçası olarak kan basıncı ölçümüne {{c1::3::Yaş}} yaşından itibaren başlanması önerilmektedir.",
+  "spot": "Hipertansiyonun erken tespiti ve sekonder nedenlerin dışlanması için bu yaş sınırı standart kabul edilir.",
+  "ayirici": [
+   {
+    "terim": "3 yaş altı",
+    "aciklama": "Sadece riskli gruplarda (prematüre, böbrek hastalığı vb.) ölçüm yapılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-BAA707AB",
+  "anki_guid": "u1,X1B_X@c",
+  "upstream_nid": 1793897670705,
+  "status": "raw",
+  "text": "Altı aylık bebeklerde anne sütüne ek olarak başlanan tamamlayıcı beslenmede {{c1::Demir içeriği yüksek::Besin}} gıdalar önceliklidir.",
+  "spot": "Demir depolarının 6. aydan sonra azalması.",
+  "ayirici": [
+   {
+    "terim": "Öneri",
+    "aciklama": "Tek tek başlama"
+   },
+   {
+    "terim": "Öneri",
+    "aciklama": "Alerjenlerden kaçınma"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-071A3BD2",
+  "anki_guid": "pwW{{cM_mM",
+  "upstream_nid": 1793897881059,
+  "status": "raw",
+  "text": "Sistemik kortikosteroid tedavisi alan hastalarda canlı aşılar, tedavi kesildikten en az {{c1::1 ay::Süre}} sonra uygulanmalıdır.",
+  "spot": "İmmünosupresyonun aşı yanıtını bozması ve enfeksiyon riski.",
+  "ayirici": [
+   {
+    "terim": "Suçiçeği",
+    "aciklama": "Canlı aşıdır"
+   },
+   {
+    "terim": "Prednizon",
+    "aciklama": "Yüksek dozda immünosupresiftir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-5400DB6A",
+  "anki_guid": "ER<v?,Gw3[",
+  "upstream_nid": 1793897881075,
+  "status": "raw",
+  "text": "A vitamini eksikliğinde gece körlüğü, kseroftalmi ve korneal ülserasyon görülürken, {{c1::katarakt::Göz bulgusu}} gelişimi beklenmez.",
+  "spot": "Rodopsin sentezinin bozulması ve epitel keratinizasyonu.",
+  "ayirici": [
+   {
+    "terim": "Bitot lekesi",
+    "aciklama": "Konjunktival keratinizasyon"
+   },
+   {
+    "terim": "Keratomalazi",
+    "aciklama": "Kornea erimesi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-700A1D50",
+  "anki_guid": "ppz,ecq94B",
+  "upstream_nid": 1793898097212,
+  "status": "raw",
+  "text": "Canlı bir aşı olan BCG uygulamasından sonra, inaktif aşılar olan DTaP-IPV-Hib, PCV ve rotavirus aşılarının uygulanması için herhangi bir {{c1::bekleme süresi::Aşı kuralı}} gerekmemektedir.",
+  "spot": "İnaktif aşılar ile canlı aşılar arasında çapraz etkileşim riski yoktur.",
+  "ayirici": [
+   {
+    "terim": "Canlı-Canlı aşılar",
+    "aciklama": "Aralarında en az 4 hafta olmalıdır."
+   },
+   {
+    "terim": "BCG",
+    "aciklama": "Canlı atenüe aşıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::02_Solunum_Döküntü_GİS_ve_Zoonotik_RNA_Virüsleri",
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-2066B0CA",
+  "anki_guid": "IiE1qS<1,z",
+  "upstream_nid": 1793898097363,
+  "status": "raw",
+  "text": "Çölyak hastalığında görülen villöz atrofi ve kript hiperplazisi tablosu, {{c1::Otoimmün enteropati::Pediatrik sendrom / Bulgular}} ve {{c2::İnek sütü alerjisi::Pediatrik sendrom / Bulgular}} gibi durumlarda da izlenebilir.",
+  "spot": "İnce bağırsak mukozasında kronik inflamasyon ve villus yıkımı ile karakterize patolojiler.",
+  "ayirici": [
+   {
+    "terim": "Giardiyazis",
+    "aciklama": "Villöz atrofi yapabilir"
+   },
+   {
+    "terim": "Whipple Hastalığı",
+    "aciklama": "PAS pozitif makrofajlar ile karakterize"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::01_Hücre_Hasarı_İnflamasyon_Onarım_ve_Hemodinamik_Bozukluklar::01_Hücresel_Adaptasyonlar_Hücre_Hasarı_Nekroz_Apoptoz_ve_Birikimler",
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-5889313A",
+  "anki_guid": "o-}&XPm160",
+  "upstream_nid": 1793898191157,
+  "status": "raw",
+  "text": "B12 vitamini eksikliği ve proteinüri birlikteliği olan çocukta en olası tanı {{c1::İmmerslund-Grasbeck sendromu::Klinik tablo / Hastalık}}'dur.",
+  "spot": "İleumda B12 emilimini sağlayan reseptör defekti (kubilin) sonucu gelişir.",
+  "ayirici": [
+   {
+    "terim": "Tiamin cevaplı megaloblastik anemi",
+    "aciklama": "Diyabet ve sağırlık ile birliktelik gösterebilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-453CCB37",
+  "anki_guid": "m|MKZMNPvZ",
+  "upstream_nid": 1793898349112,
+  "status": "raw",
+  "text": "Daha önce eksik doz DTaB aşısı olan çocuklarda, temiz yaralanmalarda {{c1::DTaB::Aşı Türü}} aşısı hemen uygulanmalı ve kalan dozlar uygun aralıklarla tamamlanmalıdır.",
+  "spot": "İmmünolojik hafızanın hatırlatılması ve tetanoz toksinine karşı antikor yanıtının güçlendirilmesi hedeflenir.",
+  "ayirici": [
+   {
+    "terim": "Kirli yara",
+    "aciklama": "Tetanoz immünglobulini eklenir."
+   },
+   {
+    "terim": "Tam aşılılarda",
+    "aciklama": "Son dozdan 5 yıl geçmediyse ek doz gerekmez."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-1625C7AA",
+  "anki_guid": "J|}+QF@=yu",
+  "upstream_nid": 1793898349163,
+  "status": "raw",
+  "text": "Normal kalsiyum, düşük fosfor ve yüksek alkalen fosfataz değerleri ile seyreden, D vitamini ve PTH düzeyleri normal olan rikets tablosunda {{c1::Hipofosfatemik rikets::Metabolik Hastalık}} ön tanıdır.",
+  "spot": "Genellikle renal tübüler fosfat geri emilim bozukluğu (FGF23 artışı) sonucu oluşur.",
+  "ayirici": [
+   {
+    "terim": "Nutrisyonel rikets",
+    "aciklama": "D vitamini düşüktür."
+   },
+   {
+    "terim": "Hipofosfatazya",
+    "aciklama": "Alkalen fosfataz düşüktür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-94617F9F",
+  "anki_guid": "bD@|KoCJvO",
+  "upstream_nid": 1793898479157,
+  "status": "raw",
+  "text": "Kompleman eksikliği tanısı alan süt çocuklarında, immün yetmezliğin tipine bakılmaksızın {{c1::rutin aşılama programı::Pediatrik sendrom / Bulgular}} eksiksiz uygulanmalıdır.",
+  "spot": "Kompleman sistemi eksiklikleri genellikle antikor yanıtını bozmaz, bu nedenle canlı aşılar dahil rutin aşılar kontrendike değildir.",
+  "ayirici": [
+   {
+    "terim": "İstisna",
+    "aciklama": "Ciddi kombine immün yetmezlik (SCID) durumunda canlı aşılar kontrendikedir."
+   },
+   {
+    "terim": "Kompleman Eksikliği",
+    "aciklama": "Özellikle Neisseria enfeksiyonlarına yatkınlık"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-E79C2837",
+  "anki_guid": "d%A}jNFE/N",
+  "upstream_nid": 1793898581720,
+  "status": "raw",
+  "text": "Süt çocukluğu döneminde rutin aşılama programında yer almayan ve genellikle ergenlik döneminde uygulanan aşı {{c1::HPV::Aşı Türü}} aşısıdır.",
+  "spot": "HPV aşısı, servikal kanser ve genital siğil profilaksisi için adolesan dönemde önerilir.",
+  "ayirici": [
+   {
+    "terim": "Rotavirus aşısı",
+    "aciklama": "Süt çocukluğunda oral yolla uygulanır."
+   },
+   {
+    "terim": "Konjuge pnömokok",
+    "aciklama": "Süt çocukluğunda rutin aşıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-CDD2E26B",
+  "anki_guid": "u^~NjxV/ZY",
+  "upstream_nid": 1793898581736,
+  "status": "raw",
+  "text": "Mastit gelişen emziren annede tedavi yaklaşımı olarak emzirmeye devam edilmesi, analjezik kullanımı ve {{c1::24-48 saat::Süre}} içinde iyileşme olmazsa antibiyotik başlanması önerilir.",
+  "spot": "Süt stazının önlenmesi mastit tedavisinin temelidir; emzirmeyi kesmek stazı artırır.",
+  "ayirici": [
+   {
+    "terim": "Bol sıvı alımı",
+    "aciklama": "Laktasyonu destekler."
+   },
+   {
+    "terim": "Antibiyotik",
+    "aciklama": "Enfeksiyon bulguları devam ederse gereklidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-9BD21F14",
+  "anki_guid": "G?-Z]5//0`",
+  "upstream_nid": 1793898581875,
+  "status": "raw",
+  "text": "Yenidoğan döneminde aşırı kilo kaybı ve hipernatremi ile başvuran bebekte en olası neden {{c1::yetersiz anne sütü alımı::Beslenme Bozukluğu}}'dır.",
+  "spot": "Yetersiz süt alımı hem su kaybına hem de besin alımının azalmasına bağlı hipernatremiye yol açar.",
+  "ayirici": [
+   {
+    "terim": "Pilor stenozu",
+    "aciklama": "Genellikle hipokloremik metabolik alkaloz yapar."
+   },
+   {
+    "terim": "Konjenital adrenal hiperplazi",
+    "aciklama": "Hiponatremi ile seyreder."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-39BE2A8C",
+  "anki_guid": "w:%>,zq{Tk",
+  "upstream_nid": 1793898688832,
+  "status": "raw",
+  "text": "Ağır kombine immün yetmezlik (SCID) tanılı hastalarda, replikasyon yeteneğine sahip canlı virüs aşıları olan {{c1::suçiçeği::Aşı Türü}} aşısı gibi uygulamalar ölümcül enfeksiyon riski nedeniyle kontrendikedir.",
+  "spot": "SCID hastalarında hücresel ve humoral bağışıklık eksik olduğu için canlı aşılar enfeksiyona yol açar.",
+  "ayirici": [
+   {
+    "terim": "İmmün Yetmezlik",
+    "aciklama": "Ölü aşılar güvenle uygulanabilir."
+   },
+   {
+    "terim": "HIV Enfeksiyonu",
+    "aciklama": "CD4 düzeyi düşükse canlı aşılar kontrendikedir."
+   }
+  ],
+  "kodlama": "SCID = Canlı aşı yapma, IVIG ver.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::02_İmmünoglobulinler_Aşırı_Duyarlılıklar_ve_İmmün_Yetmezlikler",
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-83B6C9AA",
+  "anki_guid": "quZpDJ]Iw1",
+  "upstream_nid": 1793914805806,
+  "status": "raw",
+  "text": "Karaciğerde sentezlenen pıhtılaşma faktörlerinin fonksiyonel hale gelebilmesi için {{c1::K vitamini::Fizyolojik mekanizma / Yapı}} bağımlı gama-karboksilasyon reaksiyonu gereklidir.",
+  "spot": "K vitamini, pıhtılaşma faktörlerinin kalsiyuma bağlanabilmesi için glutamat kalıntılarının karboksilasyonunu sağlar.",
+  "ayirici": [
+   {
+    "terim": "Kalsiyum (Faktör IV)",
+    "aciklama": "Karboksilenen faktörlerin trombosit membranına bağlanmasını sağlar."
+   },
+   {
+    "terim": "C vitamini",
+    "aciklama": "Kollajen sentezinde prolin ve lizin hidroksilasyonu için gereklidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-97A13493",
+  "anki_guid": "RerI9S!$Ig",
+  "upstream_nid": 1793916290580,
+  "status": "raw",
+  "text": "Protein enerji malnütrisyonunda (Kwashiorkor), karaciğerde {{c1::VLDL::Lipoprotein}} sentezi için gerekli apoproteinlerin eksikliği yağlanmaya neden olur.",
+  "spot": "Kwashiorkor'da apoprotein sentezi azaldığı için karaciğerde üretilen yağlar VLDL olarak dışarı atılamaz ve birikir.",
+  "ayirici": [
+   {
+    "terim": "Marasmus",
+    "aciklama": "Genel kalori eksikliği ile giden, yağlanmanın az olduğu durumdur."
+   },
+   {
+    "terim": "Reye sendromu",
+    "aciklama": "Mitokondriyal hasar ile giden karaciğer yağlanmasıdır."
+   }
+  ],
+  "kodlama": "Kwashiorkor = Apoprotein yokluğu = Karaciğer yağlanması",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-0DEA38AA",
+  "anki_guid": "mFZj-yZ|S~",
+  "upstream_nid": 1793916921283,
+  "status": "raw",
+  "text": "Anne sütü ile geçerek yenidoğanı intestinal enfeksiyonlara karşı koruyan temel immünoglobulin {{c1::IgA::İmmünoglobulin}}'dir.",
+  "spot": "Sekretuar IgA, mukozal yüzeylerdeki savunmanın temelidir.",
+  "ayirici": [
+   {
+    "terim": "IgA",
+    "aciklama": "Sekretuar formda bulunur."
+   },
+   {
+    "terim": "IgM",
+    "aciklama": "Pentamerik yapıda, ilk yanıt immünoglobulini."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::02_İmmünoglobulinler_Aşırı_Duyarlılıklar_ve_İmmün_Yetmezlikler",
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-6FC309EC",
+  "anki_guid": "f1tWo9giEr",
+  "upstream_nid": 1793917706332,
+  "status": "raw",
+  "text": "D vitamini eksikliği, çocuklarda {{c1::raşitizm::Enzim / Metabolit / Molekül}} tablosuna yol açar.",
+  "spot": "D vitamini eksikliği, kalsiyum emilimini azaltarak kemik mineralizasyonunu bozar.",
+  "ayirici": [
+   {
+    "terim": "Osteomalazi",
+    "aciklama": "Erişkinlerde kemik mineralizasyonunun azalmasıdır."
+   },
+   {
+    "terim": "Osteoporoz",
+    "aciklama": "Kemik kütlesinin azalmasıdır, mineralizasyon normaldir."
+   }
+  ],
+  "kodlama": "Raşitizm = D vitamini eksikliği, yumuşak kemik.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-106F5D97",
+  "anki_guid": "h`/}w[{h6X",
+  "upstream_nid": 1793953231714,
+  "status": "raw",
+  "text": "Suçiçeği aşısı, {{c1::gebelere::Hasta Grubu}} ve ağır immün yetmezliği olan bireylere, canlı aşı olması nedeniyle uygulanmamalıdır.",
+  "spot": "Canlı virüsün fetüs veya immün yetmezlikli konakta replikasyon riski.",
+  "ayirici": [
+   {
+    "terim": "Gebelik",
+    "aciklama": "Canlı aşı kontrendike"
+   },
+   {
+    "terim": "İmmünsüpresyon",
+    "aciklama": "Canlı aşı kontrendike"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::01_DNA_Virüsleri_Herpesviridae_Adenovirüs_HPV_Parvovirüs_Poxvirüs",
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-6C4F31D6",
+  "anki_guid": "K]G%Q1q~xm",
+  "upstream_nid": 1793954041905,
+  "status": "raw",
+  "text": "HTLV-1 virüsü, anne sütü ile bulaşabilen ve {{c1::T lenfosit::Hücre tipi}} hücrelerini hedef alan bir retrovirüstür.",
+  "spot": "HTLV-1, dikey geçiş (özellikle emzirme) ile bulaşabilen onkojenik bir virüstür.",
+  "ayirici": [
+   {
+    "terim": "HTLV-1",
+    "aciklama": "Anne sütü ile bulaşır"
+   },
+   {
+    "terim": "HIV",
+    "aciklama": "Anne sütü ile bulaşır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar",
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-5ACABBD4",
+  "anki_guid": "J)ZvnbZykh",
+  "upstream_nid": 1793955295237,
+  "status": "raw",
+  "text": "Marasmus tablosunda temel patofizyolojik mekanizma, uzun süreli {{c1::kalori::Besin öğesi}} eksikliğine bağlı gelişen somatik yağ ve kas dokusu kaybıdır.",
+  "spot": "Negatif enerji dengesi sonucu vücut depolarının tüketilerek bazal metabolizmanın korunmaya çalışılması.",
+  "ayirici": [
+   {
+    "terim": "Kwashiorkor",
+    "aciklama": "Protein eksikliğine bağlı ödem ve hipoalbüminemi"
+   },
+   {
+    "terim": "Marasmus",
+    "aciklama": "Ödem görülmez, deri altı yağ dokusu atrofik"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-BD2B801C",
+  "anki_guid": "Ig){iCT_nL",
+  "upstream_nid": 1794002851653,
+  "status": "raw",
+  "text": "Kemoterapi uygulanan Hodgkin lenfoma hastalarına hücresel immün sistemi baskıladığı için {{c1::canlı aşıların::Klinik tanı / Belirteç / Tedavi}} yapılması kesinlikle kontrendikedir, ancak {{c2::ölü inaktif aşılar::Klinik tanı / Belirteç / Tedavi}} yapılabilir.",
+  "spot": "İmmün sistemi baskılanmış hastalarda canlı aşılar enfeksiyon riskine yol açabileceği için uygulanmaz.",
+  "ayirici": [
+   {
+    "terim": "Suçiçeği aşısı",
+    "aciklama": "Canlı aşı olup kontrendikedir"
+   },
+   {
+    "terim": "Kızamık aşısı",
+    "aciklama": "Canlı aşı olup kontrendikedir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-514BFE48",
+  "anki_guid": "M#ZcUpA]WI",
+  "upstream_nid": 1794006800497,
+  "status": "raw",
+  "text": "Amniyotik bant sendromu, fetüs üzerinde {{c1::mekanik bası::patofizyoloji}} etkisiyle ekstremite amputasyonları ve {{c2::kraniyofasiyal anomaliler::Pediatrik sendrom / Bulgular}} oluşturabilir.",
+  "spot": "Amniyon zarı yırtılması sonucu oluşan bantların fetal yapılara dolanması sonucu gelişir.",
+  "ayirici": [
+   {
+    "terim": "Mongol lekesi",
+    "aciklama": "Patolojik değildir."
+   },
+   {
+    "terim": "Püstüler melanozis",
+    "aciklama": "Patolojik değildir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-9CAF84FA",
+  "anki_guid": "iGP@w1-FD,",
+  "upstream_nid": 1794006800507,
+  "status": "raw",
+  "text": "Yenidoğanda {{c1::port-wine lekesi::vasküler lezyon}} doğumda mevcut olup zamanla kendiliğinden kaybolmaz, aksine genellikle {{c2::büyüme::prognoz}} eğilimi gösterir.",
+  "spot": "Kapiller malformasyon kaynaklı bir hemanjiyomatöz lezyondur.",
+  "ayirici": [
+   {
+    "terim": "Mongol lekesi",
+    "aciklama": "1 yaş civarı kaybolur."
+   },
+   {
+    "terim": "Kutis marmoratus",
+    "aciklama": "Isınmakla kaybolur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-691A3110",
+  "anki_guid": "p*#0psr:9h",
+  "upstream_nid": 1794006816658,
+  "status": "raw",
+  "text": "Yenidoğanda {{c1::kraniotabes::Pediatrik sendrom / Bulgular}} varlığı, {{c2::3. aydan sonra::Zamanlama}} devam etmesi durumunda patolojik kabul edilerek raşitizm, sifiliz veya hidrosefali açısından değerlendirilmelidir.",
+  "spot": "Kraniotabes, oksipital kemiklerin pinpon topu gibi esnemesi olup, kalsifikasyon kusurları veya artmış intrakraniyal basınç ile ilişkilidir.",
+  "ayirici": [
+   {
+    "terim": "Prematüre",
+    "aciklama": "Normalde kraniotabes olabilir"
+   },
+   {
+    "terim": "Marfan Sendromu",
+    "aciklama": "Kraniotabes beklenmez"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-D0EB230F",
+  "anki_guid": "ND0#1K~00|",
+  "upstream_nid": 1794006881724,
+  "status": "raw",
+  "text": "NEK'ten korunmada en etkili yaklaşım {{c1::anne sütü::Pediatrik sendrom / Bulgular}} ile beslenmedir; ayrıca {{c2::prebiyotik::Pediatrik sendrom / Bulgular}} ve probiyotik kullanımı koruyucu kabul edilir.",
+  "spot": "Anne sütü, immünolojik faktörler ve barsak mikrobiyotasını düzenleyici etkisiyle nekroz gelişimini engeller.",
+  "ayirici": [
+   {
+    "terim": "Antibiyotik kullanımı",
+    "aciklama": "Uzun süreli kullanımı NEK riskini artırır"
+   },
+   {
+    "terim": "Asit baskılayıcılar",
+    "aciklama": "NEK riskini artırabilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-4DDC46F1",
+  "anki_guid": "d(S:(_1<_i",
+  "upstream_nid": 1794007141992,
+  "status": "raw",
+  "text": "Anne sütü ile beslenen yenidoğanlarda enterohepatik sirkülasyonun artması nedeniyle sarılık formül mama ile beslenenlere oranla {{c1::3-6 kez daha sık::Epidemiyolojik Veri}} görülmektedir.",
+  "spot": "Anne sütüyle beslenen bebeklerde bilirubin düzeyleri farklı bir kinetik izleyebilir.",
+  "ayirici": [
+   {
+    "terim": "Anne Sütü Sarılığı",
+    "aciklama": "Yaşamın geç döneminde ortaya çıkar."
+   },
+   {
+    "terim": "Mama ile Beslenme",
+    "aciklama": "Erken dönemde bağırsak transitini hızlandırır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-FE071A99",
+  "anki_guid": "c/}#Z~u(w0",
+  "upstream_nid": 1794007142026,
+  "status": "raw",
+  "text": "Yenidoğanda eritrosit yüzeyine in vivo bağlanmış maternal antikorları tespit etmek amacıyla {{c1::direkt Coombs testi::Pediatrik sendrom / Bulgular}} tercih edilirken, anne kanındaki serbest antikorlar için {{c2::indirekt Coombs testi::Pediatrik sendrom / Bulgular}} yapılır.",
+  "spot": "İzoimmün hemolitik anemilerin kesin tanısında eritrosit yüzeyindeki antikorların gösterilmesi gerekir.",
+  "ayirici": [
+   {
+    "terim": "Direkt Coombs",
+    "aciklama": "Bebeğin eritrositlerine yapışmış antikorları gösterir."
+   },
+   {
+    "terim": "İndirekt Coombs",
+    "aciklama": "Annedeki serbest antikorları ölçer."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-1F96DB19",
+  "anki_guid": "uf7go+]!kD",
+  "upstream_nid": 1794007171827,
+  "status": "raw",
+  "text": "Anne sütüyle beslenen bebeklerde görülen uzamış sarılığın en sık temel mekanizması {{c1::enterohepatik dolaşımın artması::Pediatrik sendrom / Bulgular}} ve beta-glukuronidaz aktivitesidir.",
+  "spot": "Anne sütündeki bazı maddeler bağırsaktan bilirubin emilimini artırarak sarılığı uzatır.",
+  "ayirici": [
+   {
+    "terim": "Safra yolu atrezisi",
+    "aciklama": "Direkt hiperbilirubinemi yapar"
+   },
+   {
+    "terim": "Kistik fibrozis",
+    "aciklama": "İlerleyen dönemde bulgu verir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::09_Gastrointestinal_Sistem_Fizyolojisi::02_Tükrük_Mide_Pankreas_Safra_Salgıları_ve_Emilim",
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-07F1707C",
+  "anki_guid": "Q&5O)PfHsF",
+  "upstream_nid": 1794007220721,
+  "status": "raw",
+  "text": "İndirekt hiperbilirubininin en önemli toksik hedefi olan yapı {{c1::8. kraniyal sinir::Nörolojik Yapı}} olup, ilerleyen dönemde {{c2::sensorinöryal işitme kaybı::Klinik Bulgusu}} gelişir.",
+  "spot": "Bilirubin nörotoksisitesi özellikle işitme yollarını ve bazal ganglionları etkiler.",
+  "ayirici": [
+   {
+    "terim": "Optik sinir",
+    "aciklama": "Bilirubinin primer toksik hedefi değildir."
+   },
+   {
+    "terim": "Kortikospinal trakt",
+    "aciklama": "Kronik dönemde etkilenir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-80D60C80",
+  "anki_guid": "Iai$Emqjgg",
+  "upstream_nid": 1794007235705,
+  "status": "raw",
+  "text": "Yenidoğanın klasik hemorajik hastalığı genellikle hayatın {{c1::2-7 günleri::Zaman Aralığı}} arasında ortaya çıkar ve en sık {{c2::gastrointestinal sistem::Kanal Tipi}} kanamalarla kendini gösterir.",
+  "spot": "Anne sütündeki düşük K vitamini içeriği ve steril infant bağırsak florası etiyolojide temel rol oynar.",
+  "ayirici": [
+   {
+    "terim": "Erken Başlangıç",
+    "aciklama": "İlk 24 saat"
+   },
+   {
+    "terim": "Geç Başlangıç",
+    "aciklama": "1-6 ay"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-E1A425B0",
+  "anki_guid": "LfGz>e*yb7",
+  "upstream_nid": 1794007235714,
+  "status": "raw",
+  "text": "Karaciğerde K vitaminine bağımlı olarak sentezlenen pıhtılaşma faktörleri arasında {{c1::Faktör II, VII, IX ve X::Pediatrik sendrom / Bulgular}} yer alırken, {{c2::Faktör V ve VIII::Pediatrik sendrom / Bulgular}} bu grupta yer almaz.",
+  "spot": "K vitamini karaciğerde pıhtılaşma faktörlerinin gama-karboksilasyonu için gereklidir.",
+  "ayirici": [
+   {
+    "terim": "Faktör V",
+    "aciklama": "K vitamininden bağımsızdır, karaciğer yetmezliğinde düşer."
+   },
+   {
+    "terim": "Faktör VIII",
+    "aciklama": "K vitamininden bağımsızdır, hemofili A'da düşer."
+   }
+  ],
+  "kodlama": "1972 = 10, 9, 7, 2 faktörleri.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-18B778AF",
+  "anki_guid": "j<*<1B>a?-",
+  "upstream_nid": 1794007235747,
+  "status": "raw",
+  "text": "Yenidoğan bebeklerde profilaksi amacıyla doğurur doğurmaz rutin olarak uygulanan {{c1::1 mg intramüsküler K vitamini::Profilaksi Uygulaması}} uygulaması klasik hemorajik hastalığı önler.",
+  "spot": "Anne sütündeki düşük K vitamini düzeyleri nedeniyle standart koruyucu bir uygulamadır.",
+  "ayirici": [
+   {
+    "terim": "Oral Uygulama",
+    "aciklama": "Tekrarlayan dozlar gerektirir"
+   },
+   {
+    "terim": "IM Uygulama",
+    "aciklama": "Tek doz yeterlidir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-5A26DFB7",
+  "anki_guid": "riSzt![T]*",
+  "upstream_nid": 1794007235758,
+  "status": "raw",
+  "text": "Anne sütünde bulunan vitaminler incelendiğinde, {{c1::K vitamini::Pediatrik sendrom / Bulgular}} içeriğinin inek sütüne kıyasla çok düşük olması nedeniyle sadece anne sütüyle beslenen bebeklerde hemorajik hastalık riski artar.",
+  "spot": "Anne sütü K vitamini açısından fakirdir ve bebekte yetersizlik riski oluşturur.",
+  "ayirici": [
+   {
+    "terim": "İnek sütü",
+    "aciklama": "K vitamini içeriği daha yüksektir."
+   },
+   {
+    "terim": "Formül mama",
+    "aciklama": "K vitamini ile zenginleştirilmiştir."
+   }
+  ],
+  "kodlama": "Anne sütü = Düşük K vitamini.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-D2D8FA3D",
+  "anki_guid": "i>dc|KB3o(",
+  "upstream_nid": 1794007235772,
+  "status": "raw",
+  "text": "Yenidoğanın hemorajik hastalığında laboratuvar incelemelerinde {{c1::Faktör V ve VIII::Pediatrik sendrom / Bulgular}} düzeylerinin normal sınırlarda kalması, K vitamini bağımlı faktör düşüklüğünden ayırt ettirici özelliktir.",
+  "spot": "K vitamini eksikliğinde sadece II, VII, IX ve X faktörleri etkilenir.",
+  "ayirici": [
+   {
+    "terim": "Etkilenenler",
+    "aciklama": "II, VII, IX, X"
+   },
+   {
+    "terim": "Etkilenmeyenler",
+    "aciklama": "V, VIII"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-F6FD3239",
+  "anki_guid": "fVJ+6`c*O,",
+  "upstream_nid": 1794007269590,
+  "status": "raw",
+  "text": "Hipokalsemide yenidoğanlarda sıklıkla görülmeyen ve tanıda güvenilmeyen bulgu {{c1::Chvostek bulgusu ve bradikardi::Fizyolojik mekanizma / Yapı}} iken, kemik demineralizasyonu sonucunda {{c2::kırıklar ve raşitizm::Pediatrik sendrom / Bulgular}} tablosu gelişebilir.",
+  "spot": "Yenidoğanda kalsiyum düşüklüğü daha çok nöbet ve apne ile kendini gösterir.",
+  "ayirici": [
+   {
+    "terim": "Raşitizm",
+    "aciklama": "Vitamin D eksikliği ile giden kronik kemik mineralizasyon bozukluğudur."
+   },
+   {
+    "terim": "Osteogenezis İmperfekta",
+    "aciklama": "Kolay kırıklar ile seyreden genetik kollajen hastalığıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları",
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-A32E679D",
+  "anki_guid": "Nm_4.jPc?:",
+  "upstream_nid": 1794007296740,
+  "status": "raw",
+  "text": "A vitamini eksikliğinde gözde görülen klasik keratinizasyon bulgusu {{c1::Bitot lekeleri::Göz Bulgusu}} olarak adlandırılır.",
+  "spot": "Konjenital enfeksiyon bulgularından farklı olarak beslenme yetersizliği ve vitamin eksikliğinde ortaya çıkar.",
+  "ayirici": [
+   {
+    "terim": "Koriyoretinit",
+    "aciklama": "Konjenital toksoplazma bulgusudur"
+   },
+   {
+    "terim": "Mikroftalmi",
+    "aciklama": "Konjenital CMV bulgusudur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-B389A847",
+  "anki_guid": "K?O4+-l<p0",
+  "upstream_nid": 1794007351667,
+  "status": "raw",
+  "text": "Vitamin D Bağımlı Rikets Tip I hastalarında {{c1::1alfa-hidroksilaz::Enzim}} enziminde eksiklik bulunurken, Tip II hastalarında hedef organda direnç izlenir.",
+  "spot": "Tip 1 rikets enzim eksikliği, Tip 2 rikets ise reseptör direnci ile oluşur.",
+  "ayirici": [
+   {
+    "terim": "Vitamin D Eksikliği",
+    "aciklama": "Diyetle alım azlığına bağlı gelişen en sık rikets türüdür."
+   },
+   {
+    "terim": "Hipofosfatemik Rikets",
+    "aciklama": "Renal fosfat kaybı ile seyreden dirençli rikets tablosudur."
+   }
+  ],
+  "kodlama": "Tip 1 = Enzim yok, Tip 2 = Reseptör yok.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-DBD9E455",
+  "anki_guid": "J?In44B~k%",
+  "upstream_nid": 1794007433433,
+  "status": "raw",
+  "text": "Filtrumun silik olması, ince üst dudak, mikroensefali ve prenatal büyüme geriliği bulgularına yol açan anne karnında maruz kalınan en sık teratojenik etken {{c1::Fetal alkol sendromu::Klinik tablo / Hastalık}} olarak bilinir.",
+  "spot": "Gebelikte etanol maruziyeti merkezi sinir sistemi gelişimini bozar, tipik yüz dismorfizmine ve bilişsel defisitlere neden olan kalıcı hasarlar bırakır.",
+  "ayirici": [
+   {
+    "terim": "Fetal valproat sendromu",
+    "aciklama": "Nöral tüp defektleri ve yüz anomalileri yapar."
+   },
+   {
+    "terim": "Williams sendromu",
+    "aciklama": "Genetik mikrodelasyonla gelişen kardiyovasküler sendromdur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-67CB5103",
+  "anki_guid": "Qb+1MmYzq9",
+  "upstream_nid": 1794007531625,
+  "status": "raw",
+  "text": "{{c1::Yalnız anne sütüyle::Beslenme}} beslenen bebeklerde eksikliği görülebilen ve tetaniye yol açan vitamin {{c2::D vitamini::Pediatrik sendrom / Bulgular}} eksikliğidir.",
+  "spot": "Anne sütündeki D vitamini miktarının düşük olması hipokalsemik konvülsiyonlara zemin hazırlar, bu nedenle profilaksi şarttır.",
+  "ayirici": [
+   {
+    "terim": "İnek sütü",
+    "aciklama": "Fosfor ve sodyum içeriği daha yüksektir"
+   },
+   {
+    "terim": "Kolostrum",
+    "aciklama": "İmmünoglobulinlerden zengindir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-016C214C",
+  "anki_guid": "s,{7F.Y|aA",
+  "upstream_nid": 1794007531634,
+  "status": "raw",
+  "text": "{{c1::Doğumdan sonraki::Gelişim Süreci}} ilk günlerde salgılanan {{c2::kolostrum::Süt Çeşidi}} protein ve immünoglobulin içeriği açısından olgun anne sütünden zengindir.",
+  "spot": "Kolostrum yağda eriyen vitaminler ve koruyucu antikorlar yönünden oldukça zengin olup yeni doğanı enfeksiyonlardan korur.",
+  "ayirici": [
+   {
+    "terim": "Geçiş sütü",
+    "aciklama": "15. güne kadar devam eden süt formudur"
+   },
+   {
+    "terim": "Olgun süt",
+    "aciklama": "Emzirme süresince salgılanır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-AED7722C",
+  "anki_guid": "DAABH|vL@X",
+  "upstream_nid": 1794007561760,
+  "status": "raw",
+  "text": "Doğumdan sonraki ilk saatlerde salgılanan ilk süt olan kolostrum, yüksek oranda {{c1::protein::Pediatrik sendrom / Bulgular}} ve {{c2::immunoglobulin::Pediatrik sendrom / Bulgular}} içerirken olgun anne sütüne kıyasla karbonhidrat ve yağ oranı daha düşüktür.",
+  "spot": "Kolostrum, yenidoğanın bağışıklık sistemini desteklemek üzere yoğun antikor ve protein barındıran ilk süt formudur.",
+  "ayirici": [
+   {
+    "terim": "Kolostrum",
+    "aciklama": "Yüksek protein ve immünoglobulin"
+   },
+   {
+    "terim": "Olgun süt",
+    "aciklama": "Yüksek laktoz ve yağ içeriği"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-0BC201F6",
+  "anki_guid": "49iH}a$z_",
+  "upstream_nid": 1794007561764,
+  "status": "raw",
+  "text": "Anne sütünde bağışıklığı ve mukozal savunmayı sağlayan temel immünoglobulin {{c1::Salgısal IgA::Pediatrik sendrom / Bulgular}} iken, inek sütünde bulunmayan ve epitel dokuya bakteriyel yapışmayı önleyen oligosakkarit ise {{c2::Bifidus faktörü::Pediatrik sendrom / Bulgular}} dür.",
+  "spot": "Salgısal IgA, mukozal yüzeylerde patojenlerin tutunmasını engelleyerek pasif bağışıklık sağlar.",
+  "ayirici": [
+   {
+    "terim": "IgG",
+    "aciklama": "Plasentadan geçen tek immünoglobulin."
+   },
+   {
+    "terim": "IgM",
+    "aciklama": "Enfeksiyona karşı ilk üretilen antikor."
+   }
+  ],
+  "kodlama": "Salgısal IgA = Anne sütü ile gelen koruma.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::02_İmmünoglobulinler_Aşırı_Duyarlılıklar_ve_İmmün_Yetmezlikler",
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-462874BF",
+  "anki_guid": "EW0Re(G3WJ",
+  "upstream_nid": 1794007561769,
+  "status": "raw",
+  "text": "Anne sütünde bulunan {{c1::Fosfor::Pediatrik sendrom / Bulgular}} minerali bağışıklık sistemi üzerine doğrudan bir etkiye sahip olmayıp, temel olarak {{c2::kalsiyum metabolizması::Pediatrik sendrom / Bulgular}} ve kemik gelişimi için gereklidir.",
+  "spot": "Fosfor, enerji metabolizması ve kemik mineralizasyonu için temel bir yapı taşıdır.",
+  "ayirici": [
+   {
+    "terim": "Kalsiyum",
+    "aciklama": "Kas kasılması ve sinir iletimi."
+   },
+   {
+    "terim": "Magnezyum",
+    "aciklama": "Enzimatik reaksiyonlarda kofaktör."
+   }
+  ],
+  "kodlama": "Fosfor = Kemik yapısı ve ATP sentezi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-40CA9998",
+  "anki_guid": "OfU/x`qbzw",
+  "upstream_nid": 1794007561774,
+  "status": "raw",
+  "text": "Emziren annede görülen {{c1::Mastit::Pediatrik sendrom / Bulgular}} tablosu emzirme için kontrendikasyon oluşturmaz; aksine sık emzirme ve {{c2::memenin boşaltılması::Pediatrik sendrom / Bulgular}} tedavinin en önemli parçasıdır.",
+  "spot": "Mastit durumunda emzirmenin kesilmesi enfeksiyonun şiddetlenmesine ve abse gelişimine zemin hazırlayabilir.",
+  "ayirici": [
+   {
+    "terim": "Mastit",
+    "aciklama": "Emzirme kontrendike değildir"
+   },
+   {
+    "terim": "Meme absesi",
+    "aciklama": "Abse drene olana kadar etkilenen memeden emzirilmez"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-8EE123FF",
+  "anki_guid": "nR~E?IB2!b",
+  "upstream_nid": 1794007561779,
+  "status": "raw",
+  "text": "Gelişmiş ülkelerde anne sütü ile geçiş riski nedeniyle {{c1::HIV pozitifliği::Pediatrik sendrom / Bulgular}} ve {{c2::HTLV pozitifliği::Pediatrik sendrom / Bulgular}} olan annelerin bebeklerini kendi sütleriyle beslemesi kesin olarak kontrendikedir.",
+  "spot": "Retrovirüslerin anne sütüyle geçişi bebekte kalıcı enfeksiyonlara yol açtığı için bu durumlarda formula kullanımı tercih edilir.",
+  "ayirici": [
+   {
+    "terim": "HIV/HTLV",
+    "aciklama": "Gelişmiş ülkelerde kontrendike"
+   },
+   {
+    "terim": "Aktif tüberküloz",
+    "aciklama": "Uygun tedavi altında 2 hafta sonra emzirilebilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar",
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-8ACDE714",
+  "anki_guid": "MuOd14HDSm",
+  "upstream_nid": 1794007561788,
+  "status": "raw",
+  "text": "Anne tarafından kullanılan ilaçlardan {{c1::Antikanser ilaçları::Pediatrik sendrom / Bulgular}}, {{c2::Metimazol::Pediatrik sendrom / Bulgular}}, tetrasiklin ve radyofarmasötikler emzirme döneminde {{c3::kontrendike::Pediatrik sendrom / Bulgular}} olan ajanlardır.",
+  "spot": "Bu ajanlar anne sütüne geçerek bebekte toksisite, tiroid fonksiyon bozukluğu veya kemik gelişimi geriliğine neden olabilir.",
+  "ayirici": [
+   {
+    "terim": "Penisilin grubu",
+    "aciklama": "Güvenle kullanılabilir"
+   },
+   {
+    "terim": "Metimazol",
+    "aciklama": "Süte geçer, kontrendikedir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::06_Endokrin_Sistem_Farmakolojisi::01_Hipotalamus_Hipofiz_Tiroid_ve_Adrenal_Korteks_İlaçları",
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-A19A17CB",
+  "anki_guid": "v:Q(dP58D.",
+  "upstream_nid": 1794007561793,
+  "status": "raw",
+  "text": "Doğum sonrası 3. ve 4. günlerde ortaya çıkan, meme dokusunda şişlik ve ağrı ile karakterize {{c1::Angorjman::Pediatrik sendrom / Bulgular}} tablosunun en etkili tedavisi {{c2::sık sık emzirme::Pediatrik sendrom / Bulgular}} ve kanalların boşaltılmasıdır.",
+  "spot": "Venöz ve lenfatik drenajın bozulmasıyla oluşan fizyolojik dolgunluk, sütün etkin bir şekilde emzirilerek uzaklaştırılmasıyla çözülür.",
+  "ayirici": [
+   {
+    "terim": "Angorjman",
+    "aciklama": "Sık emzirme ile düzelir"
+   },
+   {
+    "terim": "Meme absesi",
+    "aciklama": "Cerrahi drenaj ve antibiyoterapi gerektirir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-F78FF80E",
+  "anki_guid": "M7qeCXmTbq",
+  "upstream_nid": 1794007561798,
+  "status": "raw",
+  "text": "Başarılı emzirme uygulamalarında Dünya Sağlık Örgütü'nün en temel önerilerinden biri, doğumdan hemen sonra anne ile bebeğin {{c1::hiç ayrılmadan aynı odada kalması::Pediatrik sendrom / Bulgular}} yani {{c2::Rooming in::Pediatrik sendrom / Bulgular}} kuralıdır.",
+  "spot": "Oda birlikteliği anne bebek bağlanmasını güçlendirir, erken emzirmeyi teşvik eder ve hipoglisemi riskini azaltır.",
+  "ayirici": [
+   {
+    "terim": "Rooming-in",
+    "aciklama": "Aynı odada kalma"
+   },
+   {
+    "terim": "Ten tene temas",
+    "aciklama": "İlk yarım saatte sağlanmalı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-61630363",
+  "anki_guid": "d(0l{mrT3P",
+  "upstream_nid": 1794007561802,
+  "status": "raw",
+  "text": "Anne sütündeki antimikrobiyal koruma mekanizmaları arasında yer alan {{c1::Lizozim::Pediatrik sendrom / Bulgular}} ve {{c2::Laktoperoksidaz::Pediatrik sendrom / Bulgular}} enzimleri bakteri duvarını hidrolize ederek koruyucu etki gösterir.",
+  "spot": "Lizozim özellikle Gram pozitif bakterilerin peptidoglikan tabakasını parçalayarak antibakteriyel savunma sağlar.",
+  "ayirici": [
+   {
+    "terim": "Lizozim",
+    "aciklama": "Bakteri duvarını yıkar"
+   },
+   {
+    "terim": "Laktoperoksidaz",
+    "aciklama": "Antimikrobiyal aktivite"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::01_Temel_Bakteriyoloji_Genetik_ve_Sterilizasyon::01_Bakteri_Hücre_Yapısı_Spor_Toksinler_ve_Besiyerleri",
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-B9543C99",
+  "anki_guid": "s!u(.QB~6w",
+  "upstream_nid": 1794007561813,
+  "status": "raw",
+  "text": "Yenidoğan döneminde emziğin erken haftalardan itibaren rutin olarak verilmesi {{c1::emzirme başarısını olumsuz etkileyebileceği::Pediatrik sendrom / Bulgular}} için erken dönemde {{c2::önerilmemektedir::Pediatrik sendrom / Bulgular}}.",
+  "spot": "Emzik kullanımı bebekte meme karmaşasına yol açarak anne sütü alım süresini ve sıklığını azaltabilir.",
+  "ayirici": [
+   {
+    "terim": "Erken emzik",
+    "aciklama": "Meme karmaşası riski"
+   },
+   {
+    "terim": "On basamak",
+    "aciklama": "Emzik ve biberon verilmemeli"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-B18176D7",
+  "anki_guid": "nb:?b#eTF&",
+  "upstream_nid": 1794007591870,
+  "status": "raw",
+  "text": "Dünya Sağlık Örgütü başarıklı emzirme önerilerine göre, doğumdan sonraki ilk {{c1::yarım saat::Zaman Dilimi}} içinde anneye bebeğini emzirmesi için yardım edilmelidir.",
+  "spot": "Erken dönemde emzirmenin başlatılması anne sütü üretimini tetikler ve neonatal adaptasyonu kolaylaştırır.",
+  "ayirici": [
+   {
+    "terim": "Doğum sonrası ilk 2 saat",
+    "aciklama": "Yanlış ifadedir, ilk yarım saatte başlanmalıdır."
+   },
+   {
+    "terim": "Bebek düzenli aralıklarla",
+    "aciklama": "Yanlış ifadedir, bebek her istediğinde emzirilmelidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-9BF1DDC9",
+  "anki_guid": "fjEwY9uVMB",
+  "upstream_nid": 1794007591875,
+  "status": "raw",
+  "text": "Dünya Sağlık Örgütü başarılı emzirme ilkelerine göre anne ile bebek doğumdan sonraki {{c1::24 saat::Zaman Dilimi}} boyunca aynı odada kalmalıdır.",
+  "spot": "Oda ringi (rooming-in) uygulaması anne bebek bağlanmasını ve sık emzirmeyi destekler.",
+  "ayirici": [
+   {
+    "terim": "Ayrı odada kalma",
+    "aciklama": "Başarılı emzirme ilkelerine aykırıdır."
+   },
+   {
+    "terim": "Hazır mama kullanımı",
+    "aciklama": "Tıbbi gerekçe olmadıkça önerilmez."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-4933FC92",
+  "anki_guid": "KY_5x}~7|F",
+  "upstream_nid": 1794007591880,
+  "status": "raw",
+  "text": "Hayatının ilk haftasında aşırı dehidrate ve hipernatremik gelen bir yenidoğanda en olası temel neden {{c1::anne sütünün yetersizliği::Hastalık / Durum}} durumudur.",
+  "spot": "Yetersiz anne sütü alımı oral alımın azalmasına, akut kilo kaybına ve hipernatremik dehidrasyona yol açar.",
+  "ayirici": [
+   {
+    "terim": "Konjenital pilor stenozu",
+    "aciklama": "Genellikle yaşamın 2-3. haftasında fışkırma tarzı kusma ile başlar."
+   },
+   {
+    "terim": "Renal tübüler asidoz",
+    "aciklama": "Farklı elektrolit bozuklukları ile seyreder."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-1668E23A",
+  "anki_guid": "OUTa_{>6O#",
+  "upstream_nid": 1794007591906,
+  "status": "raw",
+  "text": "Tamamlayıcı beslenmeye geçiş için ideal zaman {{c1::6. ay civarı::Zaman Dilimi}} olup uygun yaşta biberon yerine {{c2::bardak::Gereç}} tercih edilmelidir.",
+  "spot": "Altıncı aydan sonra sadece anne sütü demir ve enerji açısından yetersiz kalmaya başlar.",
+  "ayirici": [
+   {
+    "terim": "Erken ek gıda",
+    "aciklama": "Sindirim sistemi olgunlaşmadan başlanırsa risk oluşturur."
+   },
+   {
+    "terim": "Biberon kullanımı",
+    "aciklama": "Diş çürüklerine ve otitis mediaya zemin hazırlar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-67E74F74",
+  "anki_guid": "l{Af`G9GNc",
+  "upstream_nid": 1794007591924,
+  "status": "raw",
+  "text": "Su detaylı Waterlow sınıflandırmasında akut malnütrisyon değerlendirmesinde {{c1::boya göre vücut ağırlığı::Antropometrik İndeks}}, kronik malnütrisyon değerlendirmesinde ise {{c2::yaşa göre boy::Antropometrik İndeks}} kullanılır.",
+  "spot": "Boy uzunluğu kronik büyüme geriliğini yansıtırken, ağırlık kısa süreli açlığı gösterir.",
+  "ayirici": [
+   {
+    "terim": "Yaşa göre ağırlık",
+    "aciklama": "Gomez sınıflamasının temel parametresidir."
+   },
+   {
+    "terim": "Üst kol çevresi",
+    "aciklama": "Saha taramalarında hızlı değerlendirme sağlar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-EA9FE002",
+  "anki_guid": "fwA^^B%V:y",
+  "upstream_nid": 1794007591929,
+  "status": "raw",
+  "text": "Protein-enerji malnütrisyonunun ağır tablosu olan kwashiorkor vakalarında belirgin {{c1::ödem::Klinik Bulgusu}} ve {{c2::hipoalbüminemi::Laboratuvar Bulgusu}} saptanır.",
+  "spot": "Protein eksikliği, onkotik basıncı düşürerek damar dışına sıvı kaçışına ve ödeme neden olur.",
+  "ayirici": [
+   {
+    "terim": "Marasmus",
+    "aciklama": "Kalori eksikliği, ödem yok, deri altı yağ dokusu yok."
+   },
+   {
+    "terim": "Nefrotik sendrom",
+    "aciklama": "Proteinüri kaynaklı ödem."
+   }
+  ],
+  "kodlama": "Kwashiorkor = Protein eksikliği, ödemli şiş çocuk.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-3D27D58C",
+  "anki_guid": "sGnV8+C^*;",
+  "upstream_nid": 1794007591935,
+  "status": "raw",
+  "text": "Protein-enerji malnütrisyonunda karaciğerde yağlanma gelişmesinin temel mekanizması trigliseritlerin {{c1::apoproteinlere::Pediatrik sendrom / Bulgular}} bağlanamamasıdır.",
+  "spot": "Yetersiz protein sentezi nedeniyle karaciğerde üretilen yağlar VLDL şeklinde dolaşıma verilemez ve organ içinde birikir.",
+  "ayirici": [
+   {
+    "terim": "Mitokondri hasarı",
+    "aciklama": "Yağlanmanın primer nedeni değildir."
+   },
+   {
+    "terim": "GIS emilimi artışı",
+    "aciklama": "Yağlanma ile ilişkisi yoktur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-81B77594",
+  "anki_guid": "s=;rKY[WAn",
+  "upstream_nid": 1794007591939,
+  "status": "raw",
+  "text": "İnek sütü alerjisi olan çocuklarda sıklıkla kusma, ishal, egzema ve anafilaksi görülürken, rutin tabloda {{c1::hematüri::Klinik Bulgusu}} beklenmez.",
+  "spot": "GİS ve deri bulguları ön plandadır ancak renal tutulum ve hematüri tipik bulgular arasında yer almaz.",
+  "ayirici": [
+   {
+    "terim": "Kanlı ishal",
+    "aciklama": "İnek sütü alerjisinin gastrointestinal bulgularındandır."
+   },
+   {
+    "terim": "Anafilaksi",
+    "aciklama": "Tip I aşırı duyarlılık reaksiyonu olarak görülebilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-7107958C",
+  "anki_guid": "F2g2/16g?i",
+  "upstream_nid": 1794007621794,
+  "status": "raw",
+  "text": "Plazmada spesifik taşıyıcı proteinler olan retinol binding protein ile taşınan vitamin {{c1::A vitamini::Pediatrik sendrom / Bulgular}} iken, D vitamini ise {{c2::plasma-binding globulin::Taşıyıcı Protein}} ile taşınır.",
+  "spot": "Yağda eriyen bu vitaminlerin güvenli dolaşımı için özel taşıyıcılara gereksinimi vardır.",
+  "ayirici": [
+   {
+    "terim": "Vitamin C",
+    "aciklama": "Suda erir, serbest dolaşır."
+   },
+   {
+    "terim": "Biotin",
+    "aciklama": "Koenzim olarak görev yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-ADE00793",
+  "anki_guid": "eV/)2=F8TO",
+  "upstream_nid": 1794007621799,
+  "status": "raw",
+  "text": "Epitel dokuda metaplazi, hiperkeratoz ve renal pelvis ile üretırde epitelyal bütünlüğün bozulmasına neden olan eksiklik {{c1::A vitamini eksikliği::Pediatrik sendrom / Bulgular}} tablosudur.",
+  "spot": "A vitamini epitel hücrelerinin farklılaşması ve müsin üretimi için zorunludur.",
+  "ayirici": [
+   {
+    "terim": "Gece körlüğü",
+    "aciklama": "İlk klinik bulgudur."
+   },
+   {
+    "terim": "Bitot lekeleri",
+    "aciklama": "Konjunktivada gümüşi gri plaklardır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-445032D7",
+  "anki_guid": "GO`D1pH>4N",
+  "upstream_nid": 1794007621827,
+  "status": "raw",
+  "text": "Malnütrisyon tedavisinin stabilizasyon aşamasında hipoglisemi, hipotermi ve enfeksiyonun önlenmesi hedeflenirken, {{c1::1 hafta::Süre}} sonrasında ise {{c2::rehabilitasyon fazı::Tedavi Aşaması}} başlatılır.",
+  "spot": "Stabilizasyon ilk 1 haftayı kapsarken, catch-up büyüme rehabilitasyon fazında hedeflenir.",
+  "ayirici": [
+   {
+    "terim": "Demir desteği",
+    "aciklama": "Rehabilitasyon fazında başlanır."
+   },
+   {
+    "terim": "Sıvı-elektrolit tedavisi",
+    "aciklama": "İlk günlerde başlanır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-240BD692",
+  "anki_guid": "D;__$]Dwy&",
+  "upstream_nid": 1794007651613,
+  "status": "raw",
+  "text": "Riboflavin (B2) eksikliğinde {{c1::ağız köselerinde çatlak::Klinik Bulgusu}} yani keylozis ve {{c2::dil düzleşmesi::Klinik Bulgusu}} yani glossit izlenir.",
+  "spot": "B2 vitamini yetersizliğinde epitel dokularda solukluk, çatlak ve papilla atrofisi sıktır.",
+  "ayirici": [
+   {
+    "terim": "Dermatit",
+    "aciklama": "Niasin eksikliğidir"
+   },
+   {
+    "terim": "Megaloblastik anemi",
+    "aciklama": "Folat eksikliğidir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-14F5BC71",
+  "anki_guid": "t,>=8ziLM[",
+  "upstream_nid": 1794007681781,
+  "status": "raw",
+  "text": "{{c1::Düşük doğum ağırlıklı bebekler::Hasta Grubu}}, {{c2::malabsorpsiyonlu kişiler::Hasta Grubu}} ve keçi sütü ile beslenenlerde folik asit eksikliğinin görülme olasılığı en düşüktür.",
+  "spot": "Düşük doğum ağırlıklı bebekler, malabsorpsiyonlu kişiler ve keçi sütü ile beslenen çocuklarda folik asit eksikliği yerine sıklıkla B12 vitamini veya demir eksikliği gelişir.",
+  "ayirici": [
+   {
+    "terim": "Düşük Doğum Ağırlığı",
+    "aciklama": "B12 eksikliği riski taşır"
+   },
+   {
+    "terim": "Keçi Sütü Beslenmesi",
+    "aciklama": "Süt çocukluğu döneminde tipik olarak demir eksikliği anemisi yapar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-70A72E68",
+  "anki_guid": "L[y;~X)hEw",
+  "upstream_nid": 1794007681813,
+  "status": "raw",
+  "text": "Terminal ileumda vitamin B12 emilim bozukluğu ve proteinüri birlikteliği ile karakterize tablo {{c1::Immerslund Sendromu::Klinik tablo / Hastalık}} olarak adlandırılır.",
+  "spot": "Otozomal resesif geçişli bu sendromda ileal reseptör fonksiyon bozukluğu sonucunda kobalamin malabsorpsiyonu ortaya çıkar.",
+  "ayirici": [
+   {
+    "terim": "Kör Ans Sendromu",
+    "aciklama": "Bakteri aşırı çoğalmasına bağlı B12 eksikliği yapar"
+   },
+   {
+    "terim": "Pernisiyöz Anemi",
+    "aciklama": "Mide mukozası atrofisi ile karakterizedir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-751529DA",
+  "anki_guid": "g`/m9I5a(3",
+  "upstream_nid": 1794007681817,
+  "status": "raw",
+  "text": "Mide rezeksiyonlarını takiben ortaya çıkan {{c1::kör-loop sendromunda::Pediatrik sendrom / Bulgular}}, aşırı bakteri kolonizasyonuna bağlı olarak gelişen {{c2::B12 vitamini eksikliği::Pediatrik sendrom / Bulgular}} megaloblastik anemiye yol açar.",
+  "spot": "Bağırsaktaki bakteriler B12 vitaminini kullanarak konakçıya bırakmaz ve eksikliğe sebep olur.",
+  "ayirici": [
+   {
+    "terim": "Kör Ans",
+    "aciklama": "Bakteri aşırı çoğalması görülür"
+   },
+   {
+    "terim": "Diphyllobothrium latum",
+    "aciklama": "Parazit B12'yi tüketir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-1C75C2D4",
+  "anki_guid": "JsPe&d7BJ<",
+  "upstream_nid": 1794007741947,
+  "status": "raw",
+  "text": "25-hidroksi kolekalsiferol molekülünün 1 pozisyonunda hidroksilasyonu sağlayarak aktif forma dönüştüren ana organ {{c1::böbrek::Pediatrik sendrom / Bulgular}} ve bu reaksiyondan sorumlu ana enzim {{c2::1-hidroksilaz::Enzim}} sistemidir.",
+  "spot": "Böbrekte bulunan 1-alfa-hidroksilaz enzimi, 25(OH)D vitaminini biyolojik olarak aktif 1,25(OH)2D (kalsitriol) formuna çevirir.",
+  "ayirici": [
+   {
+    "terim": "Karaciğer",
+    "aciklama": "25-hidroksilasyon yapar"
+   },
+   {
+    "terim": "Böbrek",
+    "aciklama": "1-alfa-hidroksilasyon yapar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-4032E6F7",
+  "anki_guid": "N5OSQ=yyq-",
+  "upstream_nid": 1794007741957,
+  "status": "raw",
+  "text": "Sadece anne sütü ile beslenen infantlarda D vitamini içeriğinin düşük olması nedeniyle hayatın ilk haftalarında gelişebilecek {{c1::hipokalsemi::Pediatrik sendrom / Bulgular}} ve sekonder {{c2::konvulsiyon::Pediatrik sendrom / Bulgular}} tablosunu önlemek için erken dönemde profilaksi başlanmalıdır.",
+  "spot": "Anne sütündeki yetersiz D vitamini alımı bebeklerde hipokalsemik tetani ve nöbetlere zemin hazırlar.",
+  "ayirici": [
+   {
+    "terim": "A vitamini",
+    "aciklama": "Görme ve epitel bütünlüğü"
+   },
+   {
+    "terim": "D vitamini",
+    "aciklama": "Kalsiyum homeostazı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-20CDC3B5",
+  "anki_guid": "llJVHkSgPc",
+  "upstream_nid": 1794007741973,
+  "status": "raw",
+  "text": "Hayatın ilk 3 ayında fizyolojik bir varyant olarak görülebilen kraniyotabes bulgusunun 3 aydan sonra kalıcı olması {{c1::raşitizm::Pediatrik sendrom / Bulgular}} ve {{c2::hidrosefali::Pediatrik sendrom / Bulgular}} gibi patolojik durumları düşündürmelidir.",
+  "spot": "Erken süt çocukluğu döneminde geçen kraniyotabes tablosu ilerleyen aylarda kemik metabolizma hastalıklarının habercisidir.",
+  "ayirici": [
+   {
+    "terim": "Sifiliz",
+    "aciklama": "Konjenital kemik bulgusu"
+   },
+   {
+    "terim": "Osteogenezis imperfekta",
+    "aciklama": "Kırılgan kemikler"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-49000912",
+  "anki_guid": "C}Zt$EGplM",
+  "upstream_nid": 1794007741977,
+  "status": "raw",
+  "text": "Nutrisyonel raşitizm vakalarında en sık saptanan laboratuvar bulgularından biri serum kalsiyumunun normal veya düşük olması ile birlikte serum {{c1::alkalen fosfataz::Pediatrik sendrom / Bulgular}} düzeyinin belirgin şekilde artmasıdır.",
+  "spot": "Raşitizmde kemik mineralizasyonu bozulduğu için osteoblastik aktivite artar ve ALP enzimi kana salınır.",
+  "ayirici": [
+   {
+    "terim": "Hipofosfatazya",
+    "aciklama": "ALP düzeyinin düşük olduğu genetik raşitizm formudur."
+   },
+   {
+    "terim": "Renal osteodistrofi",
+    "aciklama": "Kronik böbrek yetmezliğine bağlı kemik hastalığıdır."
+   }
+  ],
+  "kodlama": "Raşitizm = Yüksek ALP (Kemik yapımı çabası).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::02_İzoenzimler_ve_Klinik_Tanıda_Enzimler",
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-D33E769F",
+  "anki_guid": "D1[6+H|iD9",
+  "upstream_nid": 1794007741982,
+  "status": "raw",
+  "text": "Nutrisyonel raşitizme eşlik eden laboratuvar parametreleri incelendiğinde serum fosfor düzeyinin düşük, parathormon (PTH) düzeyinin ise {{c1::yüksek::Pediatrik sendrom / Bulgular}} olduğu görülür.",
+  "spot": "D vitamini eksikliği kalsiyum emilimini azaltarak PTH salgısını artırır ve fosfatın böbrekten atılımını hızlandırır.",
+  "ayirici": [
+   {
+    "terim": "Hipoparatiroidizm",
+    "aciklama": "PTH düşüklüğü ile giden hipokalsemi tablosudur."
+   },
+   {
+    "terim": "Psödohipoparatiroidizm",
+    "aciklama": "PTH direnci nedeniyle yüksek PTH ve hipokalsemi görülür."
+   }
+  ],
+  "kodlama": "D vitamini eksik = PTH yüksek (Sekonder hiperparatiroidizm).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::02_Tiroid_Paratiroid_Kalsitonin_ve_D_Vitamini_Fizyolojisi",
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-33B93BCB",
+  "anki_guid": "En-rke^c&n",
+  "upstream_nid": 1794007741991,
+  "status": "raw",
+  "text": "Yüksek dozlarda uzun süre D vitamini kullanımına bağlı gelişen hipervitaminoz tablosunda en erken dönemde görülen gastrointestinal bulgular arasında {{c1::anoreksi::Pediatrik sendrom / Bulgular}} ve {{c2::kabızlık::Pediatrik sendrom / Bulgular}} yer alır.",
+  "spot": "Hiperkalsemi bağırsak motilitesini azaltarak düz kas tonusunda düşüşe ve iştahsızlığa neden olur.",
+  "ayirici": [
+   {
+    "terim": "Poliüri",
+    "aciklama": "Böbrek konsantrasyon defekti"
+   },
+   {
+    "terim": "Hipertansiyon",
+    "aciklama": "Vasküler kalsifikasyon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-ECB7D267",
+  "anki_guid": "pl93u%S*A_",
+  "upstream_nid": 1794007741995,
+  "status": "raw",
+  "text": "D vitamini intoksikasyonuna bağlı gelişen hiperkalsemi tablosunda en sık görülen renal komplikasyonlardan biri {{c1::nefrokalsinozis::Pediatrik sendrom / Bulgular}} ve buna eşlik eden böbrek yetmezliğidir.",
+  "spot": "Aşırı D vitamini kalsiyum emilimini artırarak hiperkalsemiye ve böbreklerde kalsiyum birikimine neden olur.",
+  "ayirici": [
+   {
+    "terim": "Hiperparatiroidizm",
+    "aciklama": "PTH yüksekliğine bağlı hiperkalsemi ve hiperkalsiüri yapar."
+   },
+   {
+    "terim": "Sarkoidoz",
+    "aciklama": "Granülomlarda 1-alfa hidroksilaz aktivitesi ile D vitamini artar."
+   }
+  ],
+  "kodlama": "D vitamini = Kalsiyum zehirlenmesi (Nefrokalsinozis).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-96D7014F",
+  "anki_guid": "Jq4!p`c>ep",
+  "upstream_nid": 1794007742021,
+  "status": "raw",
+  "text": "Prematüre bebeklerde E vitamini eksikliğine bağlı olarak eritrosit membran stabilitesinin bozulması sonucunda ciddi anemiye yol açan {{c1::hemoliz::Pediatrik sendrom / Bulgular}} tablosu gelişebilir.",
+  "spot": "E vitamini eksikliğinde eritrosit membranları okside olarak parçalanır ve hemolitik anemi tablosu gelişir.",
+  "ayirici": [
+   {
+    "terim": "G6PD eksikliği",
+    "aciklama": "Oksidatif stresle tetiklenen hemolitik anemidir."
+   },
+   {
+    "terim": "Herediter sferositoz",
+    "aciklama": "Membran protein defektine bağlı hemolizdir."
+   }
+  ],
+  "kodlama": "Prematüre + Hemoliz = E vitamini eksikliği.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-D06D60B5",
+  "anki_guid": "o(bPOd{e+D",
+  "upstream_nid": 1794007742035,
+  "status": "raw",
+  "text": "Nutrisyonel raşitizm hastalarının fizik muayenesinde kostakondral eklemlerde genişleme ile karakterize {{c1::raşitik rozari::Pediatrik sendrom / Bulgular}} ve diyafragma çekilmesine bağlı {{c2::Harrison oluğu::Pediatrik sendrom / Bulgular}} bulguları saptanır.",
+  "spot": "Yumuşamış kostaların solunum kasları tarafından içeri çekilmesi karakteristik göğüs deformitelerini oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Raşitik rozari",
+    "aciklama": "Kostakondral eklem büyümesi"
+   },
+   {
+    "terim": "Harrison oluğu",
+    "aciklama": "Göğüs alt kenar çöküntüsü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-CEB5D101",
+  "anki_guid": "lp!#Dq209X",
+  "upstream_nid": 1794007742040,
+  "status": "raw",
+  "text": "D vitamini bağımlı raşitizm tip-1 tablosunda serum kalsiyum düzeyi düşük, parathormon yüksek ve 25-OH D vitamini düzeyi {{c1::normal::Pediatrik sendrom / Bulgular}} iken 1,25-(OH)2 D vitamini düzeyi {{c2::düşük::Pediatrik sendrom / Bulgular}} bulunur.",
+  "spot": "Enzim eksikliği nedeniyle aktif D vitamini sentezlenemez, prekürsör düzeyleri normal kalır.",
+  "ayirici": [
+   {
+    "terim": "Tip-1",
+    "aciklama": "1-alfa hidroksilaz eksikliği"
+   },
+   {
+    "terim": "Tip-2",
+    "aciklama": "Reseptör direnci"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::02_Tiroid_Paratiroid_Kalsitonin_ve_D_Vitamini_Fizyolojisi",
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-2D175B36",
+  "anki_guid": "G5:DuuVH1K",
+  "upstream_nid": 1794007801758,
+  "status": "raw",
+  "text": "Pıhtılaşma faktörlerinden {{c1::Faktör II, VII, IX ve X::Pediatrik sendrom / Bulgular}} proteinlerinin karaciğerde posttranslasyonel gama-karboksilasyon işlemi için mutlaka {{c2::K vitamini::Pediatrik sendrom / Bulgular}} gereklidir.",
+  "spot": "K vitamini pıhtılaşma faktörlerinin gama-karboksilasyonunu sağlayarak aktif hale gelmelerini sağlar.",
+  "ayirici": [
+   {
+    "terim": "Warfarin",
+    "aciklama": "K vitamini epoksit redüktazı inhibe ederek etki eder."
+   },
+   {
+    "terim": "Hemofili",
+    "aciklama": "Faktör VIII veya IX eksikliğine bağlı pıhtılaşma bozukluğudur."
+   }
+  ],
+  "kodlama": "1972 = Faktör 10, 9, 7, 2 (K vitamini bağımlı).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-2D9B4357",
+  "anki_guid": "xMz3fJtmVv",
+  "upstream_nid": 1794007801777,
+  "status": "raw",
+  "text": "Vegan annelerin sadece anne sütüyle beslenen bebeklerinde 6. aydan sonra görülen irritabilite, hipotoni ve megaloblastik anemi tablosu {{c1::B12 vitamini::Pediatrik sendrom / Bulgular}} eksikliğini ve {{c2::subakut kombine dejenerasyonu::Nörolojik tablo}} düşündürmelidir.",
+  "spot": "B12 vitamini eksikliği miyelin sentezini bozarak omuriliğin posterior ve lateral kordonlarında dejenerasyona yol açar.",
+  "ayirici": [
+   {
+    "terim": "Folat",
+    "aciklama": "Megaloblastik anemi yapar ancak nörolojik bulgu eşlik etmez."
+   },
+   {
+    "terim": "D vitamini",
+    "aciklama": "Eksikliğinde raşitizm tablosu gelişir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik",
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-7EDFAE9C",
+  "anki_guid": "s3t_;K2^/`",
+  "upstream_nid": 1794007801783,
+  "status": "raw",
+  "text": "Çocukların günlük demir gereksinimi karşılanırken anne sütü dışındaki diyetle alınan demirin ancak {{c1::%10'u::Emilim oranı}} bağırsaklardan emilebildiği unutulmamalıdır.",
+  "spot": "Diyetle alınan demirin biyoyararlanımı düşük olduğundan günlük alımın önerilen miktarlarda olması gerekir.",
+  "ayirici": [
+   {
+    "terim": "%50 emilim",
+    "aciklama": "Diyet demirleri için geçerli değildir."
+   },
+   {
+    "terim": "%90 emilim",
+    "aciklama": "Hiçbir mineral için fizyolojik olarak söz konusu değildir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-2102C544",
+  "anki_guid": "zOewu.7-!q",
+  "upstream_nid": 1794007801802,
+  "status": "raw",
+  "text": "İnek sütü ile beslenen infantlarda görülen hipokalsemiye bağlı en önemli nörolojik bulgu {{c1::konvülsiyon::Pediatrik sendrom / Bulgular}} olup, serum kalsiyum düzeyinin {{c2::<8 mg/dL::Laboratuvar eşiği}} altında olmasıyla tanınır.",
+  "spot": "Yüksek fosfat içeriği inek sütündeki kalsiyumun bağırsaktan emilimini azaltarak hipokalsemiye zemin hazırlar.",
+  "ayirici": [
+   {
+    "terim": "Hiperkalsemi",
+    "aciklama": "Kas güçsüzlüğü ve kabızlık yapar."
+   },
+   {
+    "terim": "Hipernatremi",
+    "aciklama": "Dehidratasyon bulguları ile karakterizedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları",
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-A33EEDC3",
+  "anki_guid": "mQ`)b.@d/#",
+  "upstream_nid": 1794007831591,
+  "status": "raw",
+  "text": "Yenidoğanda yaşamın ilk beş günü içinde görülen fizyolojik tablonun uzaması şeklinde ortaya çıkan erken dönem bulgularında en sık etken {{c1::alım eksikliği::Klinik Durum}}, geç dönemde ise genellikle {{c2::aşırı fosfor yükü::Klinik Durum}} sorumludur.",
+  "spot": "Erken hipokalsemi anne sütü yetersizliğine bağlı görülürken, geç hipokalsemide inek sütündeki yüksek fosfor oranı serum kalsiyum dengesini bozar.",
+  "ayirici": [
+   {
+    "terim": "Erken hipokalsemi",
+    "aciklama": "Alım eksikliği, DAB, perinatal stres, alkaloz, furosemid"
+   },
+   {
+    "terim": "Geç hipokalsemi",
+    "aciklama": "Aşırı fosfor, Mg eksikliği, fototerapi, renal yetmezlik"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-1882CEB2",
+  "anki_guid": "A@)yT}iON2",
+  "upstream_nid": 1794007831643,
+  "status": "raw",
+  "text": "İnek sütündeki yüksek kalsiyum-fosfor oranı nedeniyle, sürekli inek sütüyle beslenen bebeklerde artan mineral yükü sonucunda sık görülen klinik tablo {{c1::geç hipokalsemi::Klinik Durum}} adını alır.",
+  "spot": "İnek sütünde fosfor miktarının fazla olması kalsiyumun bağırsaktan emilimini engeller ve çökelmeye yol açar.",
+  "ayirici": [
+   {
+    "terim": "Erken hipokalsemi",
+    "aciklama": "Hayatın ilk günlerinde görülür"
+   },
+   {
+    "terim": "D vitamini eksikliği",
+    "aciklama": "Raşitizm tablosu yapar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları",
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-919B394F",
+  "anki_guid": "RhK6RPU&`J",
+  "upstream_nid": 1794008011670,
+  "status": "raw",
+  "text": "Yağda eriyen {{c1::A, D, E, K::Vitamin}} vitaminlerinin eksikliği, {{c2::steatore::Klinik Bulgular}} ile seyreden malabsorpsiyon sendromlarında sıkça görülür.",
+  "spot": "Safra tuzu veya pankreas enzimi eksikliği, yağda eriyen vitaminlerin emilimini engelleyerek steatore yapar.",
+  "ayirici": [
+   {
+    "terim": "Abetalipoproteinemi",
+    "aciklama": "Şilomikron oluşum bozukluğu ile yağ malabsorbsiyonu."
+   },
+   {
+    "terim": "İntestinal lenfanjiektazi",
+    "aciklama": "Lenfatik tıkanıklık sonucu protein ve yağ kaybı."
+   }
+  ],
+  "kodlama": "Steatore = Dışkıda yağ artışı + Kötü koku.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-9C7E7843",
+  "anki_guid": "rF1&X~Zwrn",
+  "upstream_nid": 1794008011675,
+  "status": "raw",
+  "text": "Rotavirus enfeksiyonu, çocuklarda {{c1::sekonder laktaz eksikliği::Pediatrik sendrom / Bulgular}} gelişimi için en sık görülen {{c2::viral gastroenterit::Etiyoloji}} nedenidir.",
+  "spot": "Bağırsak villuslarının hasar görmesi, laktaz enziminin bulunduğu fırçamsı kenarın kaybına yol açar.",
+  "ayirici": [
+   {
+    "terim": "Rotavirus",
+    "aciklama": "Sekonder laktaz eksikliği"
+   },
+   {
+    "terim": "Primer hipolaktazya",
+    "aciklama": "Genetik laktaz azalması"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-8797C4BB",
+  "anki_guid": "c.>9b~`TFo",
+  "upstream_nid": 1794008041787,
+  "status": "raw",
+  "text": "Abetalipoproteinemi, {{c1::lipoprotein::Metabolizma}} metabolizması bozukluğu olup, erken çocukluk döneminde şiddetli malabsorbsiyon ve ilerleyen yaşlarda {{c2::spinoserebellar dejenerasyon::Nörolojik Bulgular}} ile seyreder.",
+  "spot": "Şilomikron ve VLDL sentezindeki defekt, yağda eriyen vitaminlerin emilimini engeller.",
+  "ayirici": [
+   {
+    "terim": "Akantositoz",
+    "aciklama": "Eritrosit morfolojik bozukluğu"
+   },
+   {
+    "terim": "Retinitis pigmentosa",
+    "aciklama": "Göz tutulumu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-EA222000",
+  "anki_guid": "m&r_X{XEZz",
+  "upstream_nid": 1794008341960,
+  "status": "raw",
+  "text": "{{c1::Möbius sendromu::Klinik tablo / Hastalık}} hastalarında {{c2::7. kranial sinir::Sinir / Nöral yapı}} paralizisi başta olmak üzere çeşitli kraniyal sinir tutulumları gözlenir.",
+  "spot": "Yüz felci ve göz hareket kısıtlılığı ile karakterize konjenital bir tablodur.",
+  "ayirici": [
+   {
+    "terim": "Ramsay Hunt",
+    "aciklama": "VZV reaktivasyonu"
+   },
+   {
+    "terim": "Aicardi",
+    "aciklama": "Korpus kallozum agenezisi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-2FBAEA18",
+  "anki_guid": "M/Cz=DP#Pc",
+  "upstream_nid": 1794008551644,
+  "status": "raw",
+  "text": "Psödotümör serebri etiyolojisinde {{c1::Tetrasiklin::Pediatrik sendrom / Bulgular}}, {{c2::A vitamini fazlalığı::Metabolik}} ve obezite gibi faktörler rol oynayabilir.",
+  "spot": "BOS emilim bozukluğu veya üretim artışı ile intrakraniyal basınç artışı gelişir.",
+  "ayirici": [
+   {
+    "terim": "Galaktokinaz eksikliği",
+    "aciklama": "Psödotümör nedeni"
+   },
+   {
+    "terim": "Addison hastalığı",
+    "aciklama": "Endokrin ilişki"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-DE83C446",
+  "anki_guid": "x<=2E^jQV=",
+  "upstream_nid": 1794008551649,
+  "status": "raw",
+  "text": "Çocuklarda {{c1::anormal nörolojik bulgular::Görüntüleme endikasyonu}} veya {{c2::fokal nörolojik belirtiler::Görüntüleme endikasyonu}} varlığında kraniyal görüntüleme mutlaka yapılmalıdır.",
+  "spot": "Primer baş ağrısı dışındaki sekonder nedenleri ekarte etmek için görüntüleme şarttır.",
+  "ayirici": [
+   {
+    "terim": "Aile öyküsü olan primer baş ağrısı",
+    "aciklama": "Görüntüleme gerekmez"
+   },
+   {
+    "terim": "Uykudan uyandıran baş ağrısı",
+    "aciklama": "Görüntüleme endikasyonu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-561CCD5F",
+  "anki_guid": "dNg<W$~O9I",
+  "upstream_nid": 1794009151758,
+  "status": "raw",
+  "text": "İnek sütü alerjisi ile ilişkili pulmoner hemosiderozis tablosuna {{c1::Heiner sendromu::Klinik tablo / Hastalık}} adı verilir ve bu tabloda {{c2::diffüz alveolar hemoraji::Pediatrik sendrom / Bulgular}} görülür.",
+  "spot": "İnek sütüne karşı gelişen immün yanıt, akciğerlerdeki alveoler kapillerlerde hasara ve kanamaya neden olur.",
+  "ayirici": [
+   {
+    "terim": "Goodpasture sendromu",
+    "aciklama": "Pulmoner-renal tutulumla giden vaskülittir."
+   },
+   {
+    "terim": "Wegener granülomatozu",
+    "aciklama": "Pulmoner hemosiderozis yapabilen vaskülitlerdendir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-60F1F767",
+  "anki_guid": "b@8~#|&0B3",
+  "upstream_nid": 1794009331622,
+  "status": "raw",
+  "text": "Çocukluk çağı aşı takviminde {{c1::İki canlı aşı::Aşı tipi}} aynı anda yapılmayacaksa aralarında en az {{c2::4 hafta::Süre}} bırakılmalıdır.",
+  "spot": "Canlı aşıların birbirinin immün yanıtını baskılamasını önlemek.",
+  "ayirici": [
+   {
+    "terim": "İnaktif aşılar",
+    "aciklama": "Aynı anda veya herhangi bir aralıkla yapılabilir."
+   },
+   {
+    "terim": "Canlı-İnaktif",
+    "aciklama": "Aynı anda yapılabilir."
+   }
+  ],
+  "kodlama": "Aşılar arası süre kuralı immün yanıtın etkinliği için kritiktir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-CA38EC00",
+  "anki_guid": "gTYat):8#r",
+  "upstream_nid": 1794009361804,
+  "status": "raw",
+  "text": "{{c1::BCG::Aşı}} aşısı uygulandıktan sonra {{c2::MMR veya Varicella::Aşı}} aşılarının yapılması için en az 4 hafta beklenmelidir.",
+  "spot": "Canlı aşılar arasındaki immünolojik etkileşim ve interferans riski nedeniyle belirli bir zaman aralığı bırakılması gereklidir.",
+  "ayirici": [
+   {
+    "terim": "BCG",
+    "aciklama": "Zayıflatılmış canlı bakteri aşısı"
+   },
+   {
+    "terim": "MMR",
+    "aciklama": "Zayıflatılmış canlı virüs aşısı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-5CD3D8DE",
+  "anki_guid": "f,Kn50M~mg",
+  "upstream_nid": 1794009361809,
+  "status": "raw",
+  "text": "{{c1::Kuduz::Aşı}} aşısı, {{c2::inaktif virüs::Aşı tipi}} içeren bir aşıdır.",
+  "spot": "Kuduz aşısı, patojenin inaktive edilmiş formunu içerdiği için immün yanıtı enfeksiyon riski olmadan tetikler.",
+  "ayirici": [
+   {
+    "terim": "Kızamık",
+    "aciklama": "Canlı virüs aşısı"
+   },
+   {
+    "terim": "Sarı humma",
+    "aciklama": "Canlı virüs aşısı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-F50283E0",
+  "anki_guid": "lJx@FsaQTK",
+  "upstream_nid": 1794009361813,
+  "status": "raw",
+  "text": "{{c1::BCG::Aşı}} aşısı {{c2::intradermal (ID)::Uygulama yolu}} yolla uygulanan tek aşıdır.",
+  "spot": "BCG aşısının deri içine uygulanması, lokal immün yanıtı ve tipik nedbe dokusu oluşumunu sağlar.",
+  "ayirici": [
+   {
+    "terim": "İntramüsküler",
+    "aciklama": "DBT, Hepatit B, Kuduz"
+   },
+   {
+    "terim": "Subkutan",
+    "aciklama": "Kızamıkçık, Kabakulak, Su çiçeği"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-49D87A0C",
+  "anki_guid": "GyEZeOBVeV",
+  "upstream_nid": 1794009361818,
+  "status": "raw",
+  "text": "{{c1::BCG::Aşı}} aşısı sonrası en sık görülen komplikasyon {{c2::tek taraflı koltuk altı lenfadeniti::Komplikasyon}} gelişmesidir.",
+  "spot": "BCG aşısı sonrası bölgesel lenf nodu reaksiyonu, aşının immünojenik etkisinin bir parçası olarak ortaya çıkabilir.",
+  "ayirici": [
+   {
+    "terim": "Süpüratif adenit",
+    "aciklama": "%0,1-1 oranında görülür"
+   },
+   {
+    "terim": "Diseminasyon",
+    "aciklama": "İmmün yetmezlikli hastalarda risklidir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-E0944139",
+  "anki_guid": "Gb!O.?.[Wn",
+  "upstream_nid": 1794009361823,
+  "status": "raw",
+  "text": "{{c1::Ağır antikor eksikliği (Bruton vb.)::İmmün yetmezlik}} olan çocuklarda {{c2::tüm canlı aşılar::Aşı tipi}} kontrendikedir.",
+  "spot": "Humoral immün yetmezlikte, canlı aşıların zayıflatılmış suşları kontrolsüz çoğalarak enfeksiyona yol açabilir.",
+  "ayirici": [
+   {
+    "terim": "Hafif IgA eksikliği",
+    "aciklama": "Canlı aşılar uygulanabilir"
+   },
+   {
+    "terim": "Fagositoz defekti",
+    "aciklama": "BCG kontrendikedir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-D5250685",
+  "anki_guid": "BERMUp<g|Y",
+  "upstream_nid": 1794009361837,
+  "status": "raw",
+  "text": "{{c1::Kohlear implant::Risk durumu}} planlanan çocuklarda {{c2::Pnömokok::Aşı}} aşısı mutlaka aşı takviminde yer almalıdır.",
+  "spot": "Kohlear implant, BOS kaçağı riski nedeniyle kapsüllü bakteriyel menenjitlere karşı duyarlılığı artırır.",
+  "ayirici": [
+   {
+    "terim": "Hepatit A",
+    "aciklama": "Rutin aşıdır"
+   },
+   {
+    "terim": "Su çiçeği",
+    "aciklama": "Rutin aşıdır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-FCF7053C",
+  "anki_guid": "bKJQdG:|[N",
+  "upstream_nid": 1794009421820,
+  "status": "raw",
+  "text": "{{c1::Tetanoz profilaksisi::Klinik Yaklaşım}} kapsamında, 3 dozdan az aşılanmış veya aşı durumu bilinmeyen kişilere {{c2::tetanoz aşısı ve tetanoz immünglobulini::Profilaksi}} birlikte uygulanmalıdır.",
+  "spot": "Yara tipi 'kirli veya ezik' olarak sınıflandırıldığında, bağışıklık durumu yetersiz olanlarda pasif ve aktif immünizasyon eş zamanlı yapılmalıdır.",
+  "ayirici": [
+   {
+    "terim": "Temiz yara",
+    "aciklama": "Sadece aşı yeterli olabilir."
+   },
+   {
+    "terim": "3 dozdan fazla aşılanmış",
+    "aciklama": "Son doz üzerinden 5 yıl geçmemişse profilaksi gerekmez."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-AA874A63",
+  "anki_guid": "w6G<!/#eHT",
+  "upstream_nid": 1794009451619,
+  "status": "raw",
+  "text": "Rubella aşısı uygulanan bir kadının, teratojenik risk nedeniyle en az {{c1::1 ay::Süre}} süreyle gebe kalmaması önerilmektedir.",
+  "spot": "Canlı virüs aşılarının gebelikte uygulanması teorik olarak fetüs için risk oluşturabilir.",
+  "ayirici": [
+   {
+    "terim": "Kızamıkçık aşısı sonrası",
+    "aciklama": "1 ay gebe kalınmamalıdır."
+   },
+   {
+    "terim": "Tetanoz aşısı",
+    "aciklama": "Gebelikte güvenle uygulanabilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-758D949D",
+  "anki_guid": "zjJSd(=b]h",
+  "upstream_nid": 1794009451638,
+  "status": "raw",
+  "text": "Kompleman eksikliği olan hastalarda {{c1::tüm aşılar::Bağışıklama}} güvenle uygulanabilirken, {{c2::fagositoz defekti::İmmün Yetmezlik}} olanlarda canlı bakteri aşıları kontrendikedir.",
+  "spot": "Kompleman sistemi aşı yanıtını bozmaz, ancak fagositoz defektleri canlı bakteri aşılarına karşı savunmayı zayıflatır.",
+  "ayirici": [
+   {
+    "terim": "Kompleman eksikliği",
+    "aciklama": "Canlı virüs aşıları dahil yapılabilir."
+   },
+   {
+    "terim": "Fagositoz defekti",
+    "aciklama": "Canlı bakteri aşıları kontrendikedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-C2AD7277",
+  "anki_guid": "B}H8nsyTFZ",
+  "upstream_nid": 1794009451643,
+  "status": "raw",
+  "text": "IVIG tedavisi alan bir çocukta, canlı aşıların etkinliği azalacağı için aşı uygulaması {{c1::11 ay::Süre}} kadar ertelenmelidir.",
+  "spot": "Dışarıdan verilen antikorlar, canlı aşı virüslerini nötralize ederek bağışıklık yanıtını baskılar.",
+  "ayirici": [
+   {
+    "terim": "Tetanoz Ig sonrası",
+    "aciklama": "3 ay beklenir."
+   },
+   {
+    "terim": "Hepatit A/B Ig sonrası",
+    "aciklama": "3 ay beklenir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-491C4E6C",
+  "anki_guid": "A2(l?L#z*+",
+  "upstream_nid": 1794009451647,
+  "status": "raw",
+  "text": "Yüksek doz steroid (>2 mg/kg/gün) kullanan çocuklarda canlı aşılar, tedavi kesildikten en az {{c1::14 gün::Süre}} sonra uygulanmalıdır.",
+  "spot": "Sistemik steroidler hücresel immüniteyi baskılayarak canlı aşıların komplikasyon riskini artırır.",
+  "ayirici": [
+   {
+    "terim": "Düşük doz steroid",
+    "aciklama": "Tedavi sırasında canlı aşı yapılabilir."
+   },
+   {
+    "terim": "Lokal/Aerosol steroid",
+    "aciklama": "Canlı aşı için kontrendikasyon oluşturmaz."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-179DD762",
+  "anki_guid": "r{N+g|O*5w",
+  "upstream_nid": 1794009481836,
+  "status": "raw",
+  "text": "{{c1::Rotavirüs aşısı::Aşı}} canlı bir aşı olup, ilk dozu en geç {{c2::14. hafta::Zaman}} içinde yapılmalıdır.",
+  "spot": "Rotavirüs aşıları oral yolla uygulanır ve 32. haftadan sonra uygulanmamalıdır.",
+  "ayirici": [
+   {
+    "terim": "İnaktif aşılar",
+    "aciklama": "Hepatit B, HPV, Tetanoz, Hepatit A"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::02_Solunum_Döküntü_GİS_ve_Zoonotik_RNA_Virüsleri",
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-31C4DE2F",
+  "anki_guid": "h;X]p0^c%R",
+  "upstream_nid": 1794009481841,
+  "status": "raw",
+  "text": "{{c1::HPV aşısı::Aşı}} virüs partiküller (VLP) içeren, {{c2::non-enfeksiyöz kapsid proteinlerinden::Pediatrik sendrom / Bulgular}} hazırlanan bir aşıdır.",
+  "spot": "L1 ve L2 kapsid proteinleri kullanılarak üretilen inaktif bir aşıdır.",
+  "ayirici": [
+   {
+    "terim": "Canlı aşılar",
+    "aciklama": "BCG, Suçiçeği, Rotavirüs"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-342A2243",
+  "anki_guid": "k^>ioso&gO",
+  "upstream_nid": 1794009512009,
+  "status": "raw",
+  "text": "İmmünosüpresif dozda steroid tedavisi alan bir çocukta, tedavinin kesilmesinden sonra {{c1::1 ay::Pediatrik sendrom / Bulgular}} süre geçmeden {{c2::canlı virüs aşıları::Aşı Türü}} uygulanmamalıdır.",
+  "spot": "Yüksek doz steroidler hücresel bağışıklığı baskılayarak canlı aşıların kontrolsüz replikasyonuna ve ciddi enfeksiyonlara yol açabilir.",
+  "ayirici": [
+   {
+    "terim": "Canlı aşılar",
+    "aciklama": "MMR, Varicella, Oral Polio"
+   },
+   {
+    "terim": "Steroid dozu",
+    "aciklama": ">2 mg/kg/gün veya >20 mg/gün"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-3C55EC9F",
+  "anki_guid": "EE4FT>gRU8",
+  "upstream_nid": 1794009661844,
+  "status": "raw",
+  "text": "Besin proteinine bağlı enterokolit sendromunda (FPIES) görülen {{c1::kanlı ve mukuslu gaita::Klinik Bulgular}} tablosu, genellikle {{c2::inek sütü::Besin}} alımından sonra ortaya çıkar.",
+  "spot": "Besin proteinlerine karşı gelişen gecikmiş tipte hücresel immün yanıt sonucu gastrointestinal sistemde inflamasyon oluşur.",
+  "ayirici": [
+   {
+    "terim": "Oral alerji sendromu",
+    "aciklama": "Dudak ve boğazda kaşıntı"
+   },
+   {
+    "terim": "Çölyak hastalığı",
+    "aciklama": "Malabsorbsiyon ve ishal"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-1A9C27E7",
+  "anki_guid": "mFFa5K>b@X",
+  "upstream_nid": 1794010141821,
+  "status": "raw",
+  "text": "{{c1::Galaktozemi::Pediatrik sendrom / Bulgular}} tanısı alan yenidoğanlarda {{c2::anne sütü::Besin}} alımı kontrendikedir.",
+  "spot": "Galaktoz metabolizmasındaki enzim eksikliği hipoglisemi ve karaciğer hasarına yol açar.",
+  "ayirici": [
+   {
+    "terim": "Galaktozemi",
+    "aciklama": "Anne sütü kontrendike"
+   },
+   {
+    "terim": "Hartnup",
+    "aciklama": "Yüksek proteinli diyet önerilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::04_HMP_Şantı_Pentoz_Fosfat_Fruktoz_ve_Galaktoz_Metabolizması",
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-5317405E",
+  "anki_guid": "gS^ZhlTMZ3",
+  "upstream_nid": 1794010410934,
+  "status": "raw",
+  "text": "Renal {{c1::Fanconi sendromu::Klinik tablo / Hastalık}}, proksimal tübülde jeneralize transport defekti sonucu {{c2::glikozüri, aminoasidüri ve fosfatüri::Laboratuvar Bulgusu}} ile karakterizedir.",
+  "spot": "Bikarbonat reabsorbsiyonunun bozulması sonucu proksimal renal tübüler asidoz ve buna bağlı raşitizm gelişebilir.",
+  "ayirici": [
+   {
+    "terim": "Sistinozis",
+    "aciklama": "Fanconi sendromunun en sık nedenidir."
+   },
+   {
+    "terim": "Bartter sendromu",
+    "aciklama": "Hipokalemik metabolik alkaloz ile seyreder."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-28F6CDEE",
+  "anki_guid": "E4Z9E=nA[x",
+  "upstream_nid": 1794010410955,
+  "status": "raw",
+  "text": "Raşitizm kliniği ile başvuran bir çocukta kalsiyum ve PTH normal, fosfor düşük ise tanı {{c1::hipofosfatemik raşitizm::Pediatrik sendrom / Bulgular}} olarak düşünülmelidir.",
+  "spot": "Fosforun renal geri emilimindeki bozukluk kemik mineralizasyonunu olumsuz etkileyerek raşitik bulgulara yol açar.",
+  "ayirici": [
+   {
+    "terim": "Nutrisyonel raşitizm",
+    "aciklama": "D vitamini eksikliği ile karakterizedir."
+   },
+   {
+    "terim": "Vitamin D bağımlı raşitizm",
+    "aciklama": "PTH yüksekliği ve kalsiyum düşüklüğü beklenir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-F3E5FD70",
+  "anki_guid": "%+h@o|^RZ",
+  "upstream_nid": 1794010501838,
+  "status": "raw",
+  "text": "Çocuklarda makrositik anemi ile birlikte {{c1::nörolojik bulgular::Klinik}} (ataksi, parestezi, babinski pozitifliği) görülüyorsa öncelikle {{c2::B12 vitamini eksikliği::Pediatrik sendrom / Bulgular}} düşünülmelidir.",
+  "spot": "B12 eksikliği metiyonin sentezini bozarak santral ve periferik sinir sisteminde demiyelinizasyona neden olur.",
+  "ayirici": [
+   {
+    "terim": "Demir eksikliği",
+    "aciklama": "Mikrositer anemi yapar."
+   },
+   {
+    "terim": "Çinko eksikliği",
+    "aciklama": "Mikrositer anemi ile karakterizedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-24E4813D",
+  "anki_guid": "I.t:M>Q%)]",
+  "upstream_nid": 1794010501852,
+  "status": "raw",
+  "text": "Çocukluk çağında demir eksikliği anemisi için en önemli risk faktörü {{c1::yetersiz alım::Etiyoloji}} olup, özellikle {{c2::inek sütü::Diyet}} tüketimi ile ilişkilidir.",
+  "spot": "İnek sütü hem demir içeriği düşüktür hem de gastrointestinal mikro kanamalara yol açarak demir kaybını artırır.",
+  "ayirici": [
+   {
+    "terim": "Prematürite",
+    "aciklama": "Demir ihtiyacını artıran bir durumdur."
+   },
+   {
+    "terim": "Siyanotik kalp hastalığı",
+    "aciklama": "Kronik hipoksi nedeniyle eritropoez ihtiyacını artırır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik",
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-B210A708",
+  "anki_guid": "vKh#5PD:6H",
+  "upstream_nid": 1794010771592,
+  "status": "raw",
+  "text": "K vitamini eksikliğinde {{c1::Faktör II, VII, IX, X::Pediatrik sendrom / Bulgular}} ile birlikte {{c2::Protein C ve S::Pediatrik sendrom / Bulgular}} sentezi azalır.",
+  "spot": "Bu faktörlerin karaciğerde gama-karboksilasyonu için K vitamini kofaktör olarak gereklidir.",
+  "ayirici": [
+   {
+    "terim": "Fibrinojen",
+    "aciklama": "K vitamininden bağımsız sentezlenir."
+   },
+   {
+    "terim": "Protein S",
+    "aciklama": "K vitaminine bağımlı antikoagülan proteindir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-EB49E0C6",
+  "anki_guid": "ngbxGcA/GU",
+  "upstream_nid": 1794011021721,
+  "status": "raw",
+  "text": "Çocukluk çağında suprasellar bölgede yerleşen ve {{c1::hormonal eksiklikler::Endokrinoloji}} ile {{c2::görme alanı defekti::Oftalmoloji}} yapan kistik tümör {{c3::kraniyofarenjiyom::SSS Tümörü}} olarak bilinir.",
+  "spot": "Rathke poşu kalıntılarından köken alan bu tümör hipofiz sapına bası yapar.",
+  "ayirici": [
+   {
+    "terim": "Kraniyofarenjiyom",
+    "aciklama": "Hipofiz yetmezliği ve kalsifikasyon"
+   },
+   {
+    "terim": "Optik gliom",
+    "aciklama": "Optik sinir basısı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-BDEAEDC1",
+  "anki_guid": "D_X.aDChEm",
+  "upstream_nid": 1794011351795,
+  "status": "raw",
+  "text": "İdrar pH'sı değişkenlik gösteren ve raşitizm bulguları ile başvuran bir çocukta fosfat atılımına bağlı rikets gelişiminin temel nedeni {{c1::Proksimal RTA::Tübüler hastalık}} veya diğer adıyla {{c2::Fanconi sendromu::Metabolik klinik durum}} varlığıdır.",
+  "spot": "Proksimal tübüldeki fosfat reabsorbsiyon kusuru hipofosfatemiye ve kemik mineralizasyon bozukluğuna (rikets) yol açar.",
+  "ayirici": [
+   {
+    "terim": "Distal RTA",
+    "aciklama": "Sabit alkali idrar (pH > 5.5) ve nefrokalsinozis ile karakterizedir."
+   },
+   {
+    "terim": "Tip 4 RTA",
+    "aciklama": "Hiperkalemi ile seyreder, rikets sıklıkla eşlik etmez."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::03_Glomerülonefritler_Tübülointerstisyel_ve_Vasküler_Böbrek_Hastalıkları",
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-D0D916FD",
+  "anki_guid": "n7[$UwBm~F",
+  "upstream_nid": 1794058312869,
+  "status": "raw",
+  "text": "İnek sütüne karşı gelişen immün reaksiyonla karakterize olan ve pulmoner hemosiderozis tablosuna benzeyen klinik tablo {{c1::Heiner sendromu::Klinik tablo / Hastalık}} olarak adlandırılırken, anti-glomerüler bazal membran antikorlarıyla seyreden tablo {{c2::Goodpasture sendromu::Klinik tablo / Hastalık}} adını alır.",
+  "spot": "Pulmoner hemosiderozis, diffüz alveolar kanama ile karakterize olup Goodpasture sendromu, immünolojik hastalıklar ve inek sütü alerjisi (Heiner sendromu) ile ilişkilendirilebilir.",
+  "ayirici": [
+   {
+    "terim": "Wegener granülomatozu",
+    "aciklama": "Vaskülit zemininde pulmoner kanama yapabilen otoimmün hastalıktır."
+   },
+   {
+    "terim": "Çölyak hastalığı",
+    "aciklama": "Sekonder pulmoner hemosiderozis nedenleri arasında bildirilmektedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar",
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-C3B7CA74",
+  "anki_guid": "DouBh1[q]l",
+  "upstream_nid": 1794058538303,
+  "status": "raw",
+  "text": "Nekrotizan enterokolit gelişimine karşı koruyucu mekanizmalar arasında {{c1::anne sütü::Beslenme Tipi}} en önemlisiyken, prebiyotikler ve {{c2::probiyotikler::Besin Takviyesi}} barsak florasını destekleyerek koruma sağlar.",
+  "spot": "Anne sütü, içerdiği immünolojik faktörler ve florayı düzenleyici etkileri ile NEK riskini belirgin şekilde azaltır.",
+  "ayirici": [
+   {
+    "terim": "Geniş Spektrumlu Antibiyotik",
+    "aciklama": "Uzun süreli kullanımı florayı bozarak riski artırır."
+   },
+   {
+    "terim": "Asit Baskılayıcılar",
+    "aciklama": "Gastrik pH'ı yükselterek patojen çoğolmasını kolaylaştırır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-8D86F77D",
+  "anki_guid": "cB7;U2`_)M",
+  "upstream_nid": 1794058538337,
+  "status": "raw",
+  "text": "Nekrotizan enterokolit patogenezinde en sık nekroz alanları distal ileum ve {{c1::proksimal kolon::Anatomik Bölge}} iken, koruyucu yaklaşımda erken dönemde {{c2::anne sütüyle beslenme::Tedavi Yaklaşımı}} esastır.",
+  "spot": "Barsak mukozasının immatüritesi ve hipoksi, bu bölgelerde iskemi riskini artırır.",
+  "ayirici": [
+   {
+    "terim": "Prolaktin",
+    "aciklama": "NEK korumasında doğrudan rolü yoktur."
+   },
+   {
+    "terim": "Eritrosit Transfüzyonu",
+    "aciklama": "Anemi varlığında skatrisyel iskemiyi önlemek için yapılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-596BECC7",
+  "anki_guid": "JvkfS8EW`y",
+  "upstream_nid": 1794058538345,
+  "status": "raw",
+  "text": "Prebiyotikler sindirilemeyen lifler olup bağırsaktakiler tarafından parçalanarak {{c1::bütirat::Kısa Zincirli Yağ Asidi}} gibi yararlı yağ asitlerini üretirken, {{c2::probiyotikler::Mikroorganizma}} yeterli miktarda alındığında canlı sağlık bileşenleridir.",
+  "spot": "Postbiyotikler ise probiyotiklerin ürettiği metabolik yan ürünlere verilen isimdir.",
+  "ayirici": [
+   {
+    "terim": "Laktoferrin",
+    "aciklama": "Anne sütünde bulunan antimikrobiyal bir proteindir."
+   },
+   {
+    "terim": "Simbiyotik",
+    "aciklama": "Pre ve probiyotiklerin kombinasyonudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-D169C1B2",
+  "anki_guid": "n!6?0ljg3e",
+  "upstream_nid": 1794058579432,
+  "status": "raw",
+  "text": "Fiziksel istismar olgularında baziller kafatası kırığı geliştiğinde bulgular arasında {{c1::periorbital ekimoz::Pediatrik sendrom / Bulgular}} ve {{c2::rinore yani burundan BOS gelmesi::Pediatrik sendrom / Bulgular}} sıklıkla izlenir.",
+  "spot": "Kafa tabanı kırıkları anatomik komşulukları nedeniyle ekimoz, beyin omurilik sıvısı kaçağı ve kranial sinir bulgularına neden olur.",
+  "ayirici": [
+   {
+    "terim": "Baziller Kırık Bulguları",
+    "aciklama": "Panda gözü (periorbital ekimoz), Battle işareti (kulak arkası ekimoz), hemotimpanum"
+   },
+   {
+    "terim": "İstisna",
+    "aciklama": "Anizokori genellikle beyin sapı basısı ile ilişkilidir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-1D97D341",
+  "anki_guid": "yxG.ySFd[z",
+  "upstream_nid": 1794059081946,
+  "status": "raw",
+  "text": "Vitamin D bağımlı raşitizm tip 1, {{c1::1-alfa hidroksilaz::Enzim}} eksikliği nedeniyle aktif {{c2::Vitamin D::Pediatrik sendrom / Bulgular}} sentezlenememesi sonucu oluşur.",
+  "spot": "25-hidroksi vitamin D düzeyleri normal olmasına rağmen 1,25-dihidroksi vitamin D düşüktür.",
+  "ayirici": [
+   {
+    "terim": "Hipofosfatemik raşitizm",
+    "aciklama": "Fosfor düşük, kalsiyum normal."
+   },
+   {
+    "terim": "Nutrisyonel raşitizm",
+    "aciklama": "D vitamini eksikliği ile karakterizedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-BD98F271",
+  "anki_guid": "bY?A>[P2Yd",
+  "upstream_nid": 1794059545454,
+  "status": "raw",
+  "text": "HBsAg negatif anneden doğan {{c1::2000 gram altı::Prematüre}} bebeklerde Hepatit B aşısı, kronolojik yaş {{c2::1 ay::Zamanlama}} olduğunda yapılmalıdır.",
+  "spot": "Düşük doğum ağırlıklı bebeklerde immün yanıtın yeterli olması için bu süre beklenir.",
+  "ayirici": [
+   {
+    "terim": "2000 gram üstü",
+    "aciklama": "Doğumda aşı yapılır."
+   },
+   {
+    "terim": "HBsAg pozitif anne",
+    "aciklama": "Ağırlığa bakılmaksızın hemen aşı yapılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-97C4C897",
+  "anki_guid": "y}P/<#Sjmg",
+  "upstream_nid": 1794059545466,
+  "status": "raw",
+  "text": "Rotavirüs aşısının ilk dozu en geç {{c1::14. hafta::Zamanlama}} ve son dozu en geç {{c2::32. hafta::Zamanlama}} tamamlanmalıdır.",
+  "spot": "İnvajinasyon riski nedeniyle aşının doz aralıkları ve yaş sınırlarına kesinlikle uyulması gerekmektedir.",
+  "ayirici": [
+   {
+    "terim": "BCG aşısı",
+    "aciklama": "İlk dozun doğumdan hemen sonra yapılması gereken canlı aşıdır."
+   },
+   {
+    "terim": "KKK aşısı",
+    "aciklama": "İlk dozu 12. aydan önce yapılmaması gereken canlı aşıdır."
+   }
+  ],
+  "kodlama": "14-32 kuralı: Rotavirüs için zamanlama çok kritiktir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::02_Solunum_Döküntü_GİS_ve_Zoonotik_RNA_Virüsleri",
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-B70334E7",
+  "anki_guid": "u`BYvh#uok",
+  "upstream_nid": 1794059545485,
+  "status": "raw",
+  "text": "Suçiçeği aşısı {{c1::1 yaşından sonra::Zamanlama}} önerilen bir aşı olup, {{c2::canlı atenüe::Aşı tipi}} aşılar grubunda yer alır.",
+  "spot": "Canlı aşı olduğu için maternal antikorların etkisini yitirdiği 1 yaşından sonra uygulanması önerilir.",
+  "ayirici": [
+   {
+    "terim": "Kızamık aşısı",
+    "aciklama": "9. ayda yapılabilen diğer bir canlı aşıdır."
+   },
+   {
+    "terim": "İnaktif Polio",
+    "aciklama": "2. aydan itibaren uygulanabilen ölü aşıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-742982B3",
+  "anki_guid": "bB*85$N9QI",
+  "upstream_nid": 1794059770704,
+  "status": "raw",
+  "text": "{{c1::Abetalipoproteinemi::Lipid metabolizması}} hastalarında {{c2::akantositoz::Hematolojik bulgu}} ve yağda eriyen vitamin eksiklikleri görülür.",
+  "spot": "Apoprotein B içeren lipoproteinlerin sentezlenememesi sonucu yağ emilim bozukluğu.",
+  "ayirici": [
+   {
+    "terim": "Retinitis pigmentosa",
+    "aciklama": "Abetalipoproteinemide görülen geç dönem bulgusudur."
+   },
+   {
+    "terim": "Periferik nöropati",
+    "aciklama": "Abetalipoproteinemide görülen nörolojik bulgudur."
+   }
+  ],
+  "kodlama": "Akantositoz + yağ malabsorbsiyonu",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-183F019A",
+  "anki_guid": "MD,?obNqOi",
+  "upstream_nid": 1794059791634,
+  "status": "raw",
+  "text": "Transkobalamin II eksikliği {{c1::makrositik::Morfoloji}} anemiye yol açarken, {{c2::demir eksikliği::Etiyoloji}} mikrositik anemiye neden olur.",
+  "spot": "Transkobalamin II, B12 vitamininin dokulara taşınmasından sorumlu temel proteindir.",
+  "ayirici": [
+   {
+    "terim": "Transkobalamin II eksikliği",
+    "aciklama": "B12 emilim bozukluğu"
+   },
+   {
+    "terim": "Demir eksikliği",
+    "aciklama": "Hem sentez bozukluğu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-1B799EFD",
+  "anki_guid": "QLLchD[#,W",
+  "upstream_nid": 1794059859605,
+  "status": "raw",
+  "text": "{{c1::İmmerslund-Gräsbeck anemisi::Klinik tablo / Hastalık}}, terminal ileumda {{c2::Vitamin B12::Besin}} emilim bozukluğu ve eşlik eden proteinüri ile seyreden megaloblastik anemidir.",
+  "spot": "İntrinsik faktör-kobalamin kompleksinin ileal reseptörlerindeki defekt sonucu oluşur.",
+  "ayirici": [
+   {
+    "terim": "Fanconi Anemisi",
+    "aciklama": "Pansitopeni ve kromozom kırıkları."
+   },
+   {
+    "terim": "Evans Sendromu",
+    "aciklama": "Otoimmün hemolitik anemi ve trombositopeni."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-E6D488AF",
+  "anki_guid": "pcnmTZHx;{",
+  "upstream_nid": 1794060266786,
+  "status": "raw",
+  "text": "Gebelik döneminde maternal ve neonatal tetanoz enfeksiyonlarını önlemek amacıyla rutin olarak uygulanması önerilen aşı {{c1::tetanoz aşısı::Aşı}} olup canlı aşılar olan {{c2::MMR ve suçiçeği::Kontrendike aşılar}} gebelikte kesinlikle kontrendikedir.",
+  "spot": "Canlı aşılar fetal enfeksiyon riski nedeniyle gebelikte uygulanmaz.",
+  "ayirici": [
+   {
+    "terim": "Hepatit B aşısı",
+    "aciklama": "Endike durumlarda gebelikte yapılabilir."
+   },
+   {
+    "terim": "Kuduz aşısı",
+    "aciklama": "Temas sonrası profilatjik olarak uygulanır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::01_DNA_Virüsleri_Herpesviridae_Adenovirüs_HPV_Parvovirüs_Poxvirüs",
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-49360F63",
+  "anki_guid": "s,;jx$.:%}",
+  "upstream_nid": 1794060266809,
+  "status": "raw",
+  "text": "Aşı takviminde inaktif aşılar ile canlı aşılar aynı anda uygulanabilir ya da farklı zaman aralıklarında yapılabilirken {{c1::iki farklı canlı aşı::Aşı uygulama kuralı}} arasında en az {{c2::dört hafta::Zaman aralığı}} süre bırakılmalıdır.",
+  "spot": "Aynı anda yapılmayan canlı aşılar bağışık yanıtın interferansı nedeniyle aralıklı uygulanır.",
+  "ayirici": [
+   {
+    "terim": "İnaktif aşılar",
+    "aciklama": "Herhangi bir süre kuralı olmadan yapılabilir."
+   },
+   {
+    "terim": "Eşzamanlı uygulama",
+    "aciklama": "İnaktiflerde sorun yaratmaz."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::01_Büyüme_Gelişme_Beslenme_ve_Çocukluk_Çağı_Aşıları::02_Anne_Sütü_Beslenme_Malnütrisyon_Vitaminler_ve_Aşılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-71B183D5",
+  "anki_guid": "AeIu8vp{Zj",
+  "upstream_nid": 1794673426734,
+  "status": "raw",
+  "text": "Kraniyotabes bulgusunun patolojik kabul edildiği durumlar arasında raşitizm, osteogenezis imperfekta, sifiliz ve {{c1::hidrosefali::Pediatrik sendrom / Bulgular}} gibi durumlar yer almaktadır.",
+  "spot": "Kafatası kemiklerinin mineralizasyon kusuru veya basınç artışı ile karakterize patolojiler kraniyotabese yol açar.",
+  "ayirici": [
+   {
+    "terim": "Kretinizm",
+    "aciklama": "Tiroid hormon eksikliği"
+   },
+   {
+    "terim": "Hidrosefali",
+    "aciklama": "Artmış kafa içi basınç"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-5D3AA342",
+  "anki_guid": "yhhY5fwoN}",
+  "upstream_nid": 1794673426738,
+  "status": "raw",
+  "text": "D vitamini diyetle inaktif formda alındıktan veya deride sentezlendikten sonra sırasıyla karaciğerde 25-hidroksilasyon ve böbrekte {{c1::1-alfa hidroksilasyon::Pediatrik sendrom / Bulgular}} basamaklarıyla aktif {{c2::1,25(OH)2 D3::Pediatrik sendrom / Bulgular}} haline getirilir.",
+  "spot": "Böbrekte üretilen aktif kalsitriol, bağırsaklardan kalsiyum emilimini artırarak kalsiyum-fosfor dengesini sağlar.",
+  "ayirici": [
+   {
+    "terim": "Karaciğer",
+    "aciklama": "25-hidroksilaz enzimi bulunur"
+   },
+   {
+    "terim": "Böbrek",
+    "aciklama": "1-alfa hidroksilaz enzimi aktiftir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-15575B8D",
+  "anki_guid": "e$&b,]4>RM",
+  "upstream_nid": 1794673433818,
+  "status": "raw",
+  "text": "Kuduz riski taşıyan bir ısırık vakasında, daha önce aşılanmamış çocukta yara temizliği sonrası {{c1::kuduz aşısı ve kuduz immünoglobulini::Pediatrik sendrom / Bulgular}} eş zamanlı uygulanmalıdır.",
+  "spot": "İmmünoglobulin pasif bağışıklık sağlarken, aşı aktif bağışıklık yanıtını başlatır.",
+  "ayirici": [
+   {
+    "terim": "Kuduz İmmünoglobulini",
+    "aciklama": "Yara çevresine infiltrasyon"
+   },
+   {
+    "terim": "Kuduz Aşısı",
+    "aciklama": "İntramüsküler uygulama"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A654BDDB",
+  "anki_guid": "yNFFy<kIAh",
+  "upstream_nid": 1794673443638,
+  "status": "raw",
+  "text": "Yenidoğan döneminde başarılı emzirme sürecini desteklemek için anne ve bebeğin aynı odada kalması, yani {{c1::rooming-in::Bakım Modeli}} uygulaması esastır.",
+  "spot": "Anne-bebek bağlanması ve erken emzirme başarısının artırılması.",
+  "ayirici": [
+   {
+    "terim": "Emzik kullanımı",
+    "aciklama": "Meme başı şaşkınlığına yol açabilir."
+   },
+   {
+    "terim": "Düzenli aralık",
+    "aciklama": "Bebek istedikçe (on-demand) emzirilmelidir."
+   }
+  ],
+  "kodlama": "Rooming-in = Anne-bebek birlikteliği.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-DCCDD000",
+  "anki_guid": "H)1O(AubKY",
+  "upstream_nid": 1794673464701,
+  "status": "raw",
+  "text": "Vegan anneden beslenen ve sadece anne sütü alan bebeklerde gelişen irritabilite, hipotoni ve gelişimsel gerilik tablosunda öncelikle {{c1::B12 vitamini::Pediatrik sendrom / Bulgular}} eksikliği düşünülmelidir.",
+  "spot": "B12 vitamini eksikliği miyelin sentezini bozarak nörolojik semptomlara yol açar.",
+  "ayirici": [
+   {
+    "terim": "Folik asit",
+    "aciklama": "Megaloblastik anemi yapar ancak nörolojik bulgular B12'de daha belirgindir."
+   },
+   {
+    "terim": "D vitamini",
+    "aciklama": "Rikets bulguları ile seyreder."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::01. Büyüme-Gelişme, Beslenme ve Çocukluk Çağı Aşıları::02. Anne Sütü, Beslenme, Malnütrisyon, Vitaminler ve Aşılar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

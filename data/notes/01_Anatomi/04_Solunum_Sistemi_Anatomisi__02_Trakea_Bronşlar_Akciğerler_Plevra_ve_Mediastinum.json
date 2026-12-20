@@ -1,0 +1,1993 @@
+[
+ {
+  "id": "TK-ANA-80FACC20",
+  "anki_guid": "y{?Ls*3TEy",
+  "upstream_nid": 1793887574962,
+  "status": "raw",
+  "text": "Trachea'nın bifurcatio trachea (carina) seviyesinde sonlandığı ve ana bronşlara ayrıldığı vertebral düzey {{c1::T4::Segment / Kranial seviye}}'tür.",
+  "spot": "Trachea, larinksin cricoid kıkırdağı seviyesinde (C6) başlar ve toraks içinde angulus sterni hizasında (T4 vertebra) carina bölgesinde iki ana bronşa ayrılır.",
+  "ayirici": [
+   {
+    "terim": "T4 vertebra seviyesi (Angulus sterni)",
+    "aciklama": "Trachea bifurkasyonu, arcus aortae başlangıç-bitişi ve ductus thoracicus'un sola geçtiği anatomik düzlemdir."
+   },
+   {
+    "terim": "C6 vertebra seviyesi",
+    "aciklama": "Larynx'in trachea'ya, pharynx'in esophagus'a dönüştüğü ve arteria vertebralis'in foramina transversaria'ya girdiği seviyedir."
+   },
+   {
+    "terim": "T8 vertebra seviyesi",
+    "aciklama": "Vena cava inferior'un diyaframdaki foramen venae cavae'dan geçerek göğüs boşluğuna girdiği düzeydir."
+   }
+  ],
+  "kodlama": "T4 Düzlemi = Bifurcatio trachea (Carina) + Arcus aortae + Angulus sterni (Ludwig açısı).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-43F1DAFF",
+  "anki_guid": "C#[/rI/I5(",
+  "upstream_nid": 1793897881026,
+  "status": "raw",
+  "text": "Akciğer grafisinde vasküler yapıların izlenmediği, akciğerin hilusa doğru çekildiği ve {{c1::plevral çizgi::Radyolojik bulgu}} varlığı pnömotoraksı gösterir.",
+  "spot": "Plevral boşluğa hava girmesi sonucu akciğerin kollabe olmasıyla radyolojik olarak vasküler gölgeler kaybolur.",
+  "ayirici": [
+   {
+    "terim": "Tansiyon Pnömotoraks",
+    "aciklama": "Mediastinal şift ve hemodinamik instabilite ile seyreden acil klinik tablodur."
+   },
+   {
+    "terim": "Spontan Pnömotoraks",
+    "aciklama": "Genellikle uzun boylu genç erkeklerde bül rüptürü sonucu gelişen primer tablodur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-5697A25C",
+  "anki_guid": "dxGLJg*jXZ",
+  "upstream_nid": 1793898215407,
+  "status": "raw",
+  "text": "Bilgisayarlı tomografide mediastinal kesitlerde izlenen ve kalpten çıkan ana damar {{c1::truncus pulmonalis::Arter}}'dir.",
+  "spot": "Truncus pulmonalis, sağ ventrikülün conus arteriosus bölgesinden çıkan ve deoksijene kanı akciğerlere taşıyan ana arteriyel yapıdır. Mediastinal Aksiyel BT kesitlerinde aorta ascendens'in önünde ve solunda yer alarak bifurcation carina seviyesinde sağ ve sol arteria pulmonalis'e ayrılır.",
+  "ayirici": [
+   {
+    "terim": "Truncus pulmonalis",
+    "aciklama": "Sağ ventrikülden çıkar; aorta ascendens'in ön-solunda başlar ve pulmoner arterlere ayrılır."
+   },
+   {
+    "terim": "Aorta ascendens",
+    "aciklama": "Sol ventrikülden çıkar; anterior mediastinde truncus pulmonalis'in sağ ve arkasında izlenir."
+   },
+   {
+    "terim": "Vena cava superior",
+    "aciklama": "Sağ atrium'a dökülür; superior ve anterior mediastinde aorta ascendens'in sağında seyreder."
+   }
+  ],
+  "kodlama": "BT kesitinde önde ve solda görülen kalpten çıkış damarı = TRUNCUS PULMONALIS.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-68A95C97",
+  "anki_guid": "DHU2i.|:0-",
+  "upstream_nid": 1793898599379,
+  "status": "raw",
+  "text": "Bifurcatio tracheae seviyesinde ve trakea alt komşuluğunda yer alan lenf nodları {{c1::nodi lymphoidei tracheobronchiales::Lenf nodu / Lenfatik yapı}} olarak adlandırılır.",
+  "spot": "Akciğer ve trakeal lenfatik drenajın ana merkezidir.",
+  "ayirici": [
+   {
+    "terim": "Paratrakeal",
+    "aciklama": "Trakea yanları"
+   },
+   {
+    "terim": "Bronkopulmoner",
+    "aciklama": "Hilus bölgesi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-5F1070C7",
+  "anki_guid": "K2*x5k]+]W",
+  "upstream_nid": 1793898599436,
+  "status": "raw",
+  "text": "Akciğer orta lobunun yaralanması için delici bıçak yarasının sağ parasternal çizgide {{c1::4. ve 6. kostalar::Anatomik Bölge}} arasında olması en olasıdır.",
+  "spot": "Orta lob sağ akciğerin ön-alt kısmında yer alır.",
+  "ayirici": [
+   {
+    "terim": "Angulus sterni",
+    "aciklama": "T4-T5 seviyesi"
+   },
+   {
+    "terim": "Midaksiller hat",
+    "aciklama": "Plevral boşluk"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-250196A9",
+  "anki_guid": "s?o1tHC?*K",
+  "upstream_nid": 1793899191863,
+  "status": "raw",
+  "text": "Toraks grafisinde bifurcatio tracheae seviyesinde bası oluşturan lenfadenopati, genellikle {{c1::nodi tracheobronchiales inferiores::Lenf nodu / Lenfatik yapı}} lenf düğümlerinin büyümesiyle ilişkilidir.",
+  "spot": "Nodi tracheobronchiales inferiores (subkarinal nodlar), trakea bifurkasyonunun hemen altında yer alır. Büyüdüklerinde trakeaya bası yaparak öksürük ve dispneye neden olabilirler.",
+  "ayirici": [
+   {
+    "terim": "Nodi tracheobronchiales superiores",
+    "aciklama": "Trakea ve bronşların üst kısmından lenf toplar."
+   },
+   {
+    "terim": "Nodi paratracheales",
+    "aciklama": "Trakeanın yanlarında yer alır ve mediastinal lenf drenajında rol oynar."
+   }
+  ],
+  "kodlama": "Subkarinal = Bifurkasyonun altı; akciğer kanserlerinde metastaz için kritik bölgedir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-EC239C35",
+  "anki_guid": "nI<IIWp%(5",
+  "upstream_nid": 1793915128348,
+  "status": "raw",
+  "text": "İleri mitral stenozda sol atriyum basıncının artması, retrograd olarak {{c1::pulmoner::Dolaşım bölgesi}} hipertansiyona ve sağ ventrikül hipertrofisine neden olur.",
+  "spot": "Sol atriyumdaki basınç yükü pulmoner venlere yansır, bu da sağ ventrikülün artmış afterload ile karşılaşmasına yol açar.",
+  "ayirici": [
+   {
+    "terim": "Sağ ventrikül hipertrofisi",
+    "aciklama": "Sağ aks sapması"
+   },
+   {
+    "terim": "Sol ventrikül hipertrofisi",
+    "aciklama": "Sol aks sapması"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-D8D17E56",
+  "anki_guid": "bQrQioFF~m",
+  "upstream_nid": 1793917735638,
+  "status": "raw",
+  "text": "Plevral sıvıda trigliserit düzeyinin artışı, {{c1::şilöz efüzyon::Patolojik Durum}} varlığını gösteren tanısal bir bulgudur.",
+  "spot": "Plevral sıvıda trigliserit artışı duktus torasikus hasarına bağlı şilöz efüzyonu gösterir.",
+  "ayirici": [
+   {
+    "terim": "Psödoşilotoraks",
+    "aciklama": "Kolesterol kristallerinin birikimi ile oluşur."
+   },
+   {
+    "terim": "Eksüda",
+    "aciklama": "Protein ve LDH yüksekliği ile karakterizedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-B5DA6981",
+  "anki_guid": "GB2yOZ_mlp",
+  "upstream_nid": 1793953021892,
+  "status": "raw",
+  "text": "İnsanlarda {{c1::akciğer::Mikroorganizma / Virülans / Tanı}} tutulumu yaparak öksürük ve hemoptiziye yol açan trematod türü {{c2::Paragonimus westermani::Trematod}}'dir.",
+  "spot": "Paragonimus westermani akciğer parankimine yerleşerek kronik öksürük ve hemoptiziye neden olur.",
+  "ayirici": [
+   {
+    "terim": "Ascaris lumbricoides",
+    "aciklama": "Akciğerden geçerken Loeffler sendromuna yol açar."
+   },
+   {
+    "terim": "Strongyloides stercoralis",
+    "aciklama": "Akciğer göçü sırasında öksürük yapabilir."
+   }
+  ],
+  "kodlama": "Paragonimus = Akciğer, paslı balgam ve hemoptizi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-F2C5625D",
+  "anki_guid": "BP$3gDAy@j",
+  "upstream_nid": 1793955362332,
+  "status": "raw",
+  "text": "Asbest maruziyeti sonrası gelişen {{c1::plevral plaklar::Patolojik bulgu / Gen / Tümör}}, en sık diyafram ve plevra yüzeylerinde lokalize fibrotik odaklardır.",
+  "spot": "Asbest liflerinin plevral boşluğa ulaşarak kronik inflamasyon ve fibrozis başlatması.",
+  "ayirici": [
+   {
+    "terim": "Mezotelyoma",
+    "aciklama": "Asbest ile en güçlü ilişkili tümör"
+   },
+   {
+    "terim": "Bronkojenik karsinom",
+    "aciklama": "Asbest maruziyetinde en sık görülen kanser"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-442ECC29",
+  "anki_guid": "k6(hg:1-7:",
+  "upstream_nid": 1793961211741,
+  "status": "raw",
+  "text": "{{c1::Busulfan::İlaç / Reseptör / Etki}}, alkilleyici ajanlar grubunda yer alır ve {{c2::pulmoner fibrozis::İlaç / Reseptör / Etki}} yan etkisi ile bilinir.",
+  "spot": "DNA alkilasyonu ile hücreyi öldürürken akciğer dokusunda fibrotik değişikliklere yol açar.",
+  "ayirici": [
+   {
+    "terim": "Siklofosfamid",
+    "aciklama": "Hemorajik sistit yapan bir diğer alkilleyicidir."
+   },
+   {
+    "terim": "Bleomisin",
+    "aciklama": "Pulmoner fibrozis yapan bir diğer kemoterapötiktir."
+   }
+  ],
+  "kodlama": "Busulfan = B-P-F (Busulfan Pulmoner Fibrozis)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-A1D15554",
+  "anki_guid": "dQLOF;1B>>",
+  "upstream_nid": 1794001209063,
+  "status": "raw",
+  "text": "Akciğerlerde {{c1::parasempatik::Otonomik Sinir}} aktivasyon bronşlarda {{c2::konstrüksiyon::Bronşiyal Yanıt}} oluştururken, sempatik aktivasyon bronşlarda dilatasyona yol açar.",
+  "spot": "Parasempatik lifler n. vagus aracılığıyla akciğerlere ulaşır ve düz kasları kasarak bronşlarda daralmaya (bronkokonstrüksiyon) ve mukus salgısında artışa yol açar.",
+  "ayirici": [
+   {
+    "terim": "Sempatik aktivasyon",
+    "aciklama": "T1-T4 sempatik zincirden gelen liflerle bronş düz kaslarını gevşeterek bronkodilatasyon sağlar ve hava yolu direncini azaltır."
+   },
+   {
+    "terim": "N. vagus uyarımı",
+    "aciklama": "Parasempatik etkiyle asetilkolin salgılatıp M3 reseptörleri üzerinden bronkokonstrüksiyona ve sekresyon artışına neden olur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-648F16F6",
+  "anki_guid": "eu0u95EH<u",
+  "upstream_nid": 1794001209078,
+  "status": "raw",
+  "text": "Plevra parietalis'in istirahat solunumunda alt sınırı, midklaviküler hatta {{c1::6.::Kostalık Seviye}} kaburga, midaksiller hatta {{c2::8.::Kostalık Seviye}} kaburga hizasındadır.",
+  "spot": "Plevra parietalis'in alt sınırı, akciğerlerin kendi alt sınırından her hatta ikişer kosta daha aşağıda seyrederek plevral resesleri (özellikle recessus costodiaphragmaticus) oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Midklaviküler hat",
+    "aciklama": "Plevra parietalis 8. kaburga hizasındayken, akciğer alt sınırı 6. kaburga hizasındadır."
+   },
+   {
+    "terim": "Midaksiller hat",
+    "aciklama": "Plevra parietalis 10. kaburga hizasındayken, akciğer alt sınırı 8. kaburga hizasındadır."
+   },
+   {
+    "terim": "Skapular hat",
+    "aciklama": "Plevra parietalis 12. kaburga hizasındayken, akciğer alt sınırı 10. kaburga hizasındadır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-D4DA3994",
+  "anki_guid": "vw][3f{%0@",
+  "upstream_nid": 1794001209083,
+  "status": "raw",
+  "text": "Akciğerlerin alt sınırı, skapular hatta {{c1::10.::Kostalık Seviye}} kaburga hizasında sonlanırken, plevra parietalis bu hatta {{c2::12.::Kostalık Seviye}} kaburga hizasına kadar iner.",
+  "spot": "Akciğer parankimi ile plevral boşluk sınırları arasındaki bu fark, derin soluk almada akciğerlerin genleşmesi için gerekli olan anatomik rezerv alanları sağlar.",
+  "ayirici": [
+   {
+    "terim": "Akciğer alt sınırı (Skapular hat)",
+    "aciklama": "10. kaburga seviyesinde sonlanarak plevranın daha yukarıda kalmasını sağlar."
+   },
+   {
+    "terim": "Plevra parietalis (Skapular hat)",
+    "aciklama": "En alt seviye olan 12. kaburga hizasına kadar inerek recessus costodiaphragmaticus'u sınırlandırır."
+   }
+  ],
+  "kodlama": "Skapular hatta Akciğer 10, Plevra ise 12. kostadadır (Akciğer + 2 = Plevra).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-D45A780D",
+  "anki_guid": "h4Us:J[3H`",
+  "upstream_nid": 1794001209092,
+  "status": "raw",
+  "text": "Sağ akciğerde {{c1::fissura horizontalis::Delik / Geçit / Kanal}} ve {{c2::fissura obliqua::Delik / Geçit / Kanal}} bulunurken, sol akciğerde sadece fissura obliqua bulunur.",
+  "spot": "Sağ akciğer iki adet yarıkla (fissür) bölünerek üç loba ayrılırken, sol akciğer tek bir eğik yarıkla iki loba bölünmüştür.",
+  "ayirici": [
+   {
+    "terim": "Fissura horizontalis (Yatay yarık)",
+    "aciklama": "Sadece sağ akciğerde bulunur ve üst lob ile orta lobu birbirinden ayırır."
+   },
+   {
+    "terim": "Fissura obliqua (Eğik yarık)",
+    "aciklama": "Her iki akciğerde de bulunur; sağda orta/alt lobları, solda ise üst/alt lobları ayırır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-C0E9D0D2",
+  "anki_guid": "z6>*F6x~o3",
+  "upstream_nid": 1794001209106,
+  "status": "raw",
+  "text": "Akciğer hilumunda yer alan {{c1::v. pulmonalis::Akciğer Yapısı}} en ön kısımda yer alırken, {{c2::bronchus principalis::Akciğer Yapısı}} en arka kısımda bulunur.",
+  "spot": "Akciğer hilumlarında önden arkaya doğru dizilim her iki tarafta da aynıdır; vena pulmonalis superior en önde, arteria pulmonalis ortada ve ana bronş en arkada yer alır.",
+  "ayirici": [
+   {
+    "terim": "Vena pulmonalis",
+    "aciklama": "Hilumda en ön ve en alt kısımlarda yerleşerek kalbe temiz kan taşıyan damar grubunu oluşturur."
+   },
+   {
+    "terim": "Bronchus principalis",
+    "aciklama": "Kıkırdaklı ve sert yapısıyla hilumun en arkasında yer alan, solunum havasını taşıyan ana kanaldır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-03A6A471",
+  "anki_guid": "Dz<^Ij_5>n",
+  "upstream_nid": 1794001259056,
+  "status": "raw",
+  "text": "{{c1::Fissura horizontalis::Delik / Geçit / Kanal}}, sadece {{c2::sağ akciğer::Fizyolojik mekanizma / Yapı}} üzerinde bulunur.",
+  "spot": "Fissura horizontalis (yatay yarık), sadece sağ akciğerde bulunan ve üst lobu orta lobdan ayıran anatomik bir çizgidir; sol akciğerde orta lob olmadığı için bulunmaz.",
+  "ayirici": [
+   {
+    "terim": "Fissura horizontalis (Sağ)",
+    "aciklama": "Yaklaşık 4. kıkırdak kaburga seviyesinde yatay olarak uzanan yarıktır."
+   },
+   {
+    "terim": "Fissura obliqua",
+    "aciklama": "Her iki akciğerde de bulunan, arkadan öne ve yukarıdan aşağıya doğru uzanan büyük yarıktır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-44B4A1FD",
+  "anki_guid": "nlh8DnLtfv",
+  "upstream_nid": 1794001259061,
+  "status": "raw",
+  "text": "{{c1::Lingula pulmonis::Akciğer Yapısı}}, {{c2::sol akciğer::Fizyolojik mekanizma / Yapı}} üst lobunun alt kısmında yer alan dil bir uzantıdır.",
+  "spot": "Lingula pulmonis, sol akciğerin üst lobunun ön-alt kenarında bulunan dil şeklindeki çıkıntıdır ve embriyolojik olarak sağ akciğerdeki orta lobun sol taraftaki karşılığıdır.",
+  "ayirici": [
+   {
+    "terim": "Lingula pulmonis",
+    "aciklama": "Sol akciğerde kalbin yaptığı girinti (incisura cardiaca) nedeniyle oluşmuş dil şeklinde yapıdır."
+   },
+   {
+    "terim": "Lobus medius (Orta lob)",
+    "aciklama": "Sadece sağ akciğerde bulunan ve fissura horizontalis ile fissura obliqua arasında sınırlanan lobdur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-5BA81123",
+  "anki_guid": "mF&4^b]LT/",
+  "upstream_nid": 1794001259066,
+  "status": "raw",
+  "text": "{{c1::Pleura parietalis::Plevra}}, {{c2::n. phrenicus::Fizyolojik mekanizma / Yapı}} tarafından taşınan somatik duyu liflerine sahiptir.",
+  "spot": "Plevra parietalis (özellikle mediastinal ve diyafragmatik kısımları) n. phrenicus ve nn. intercostales tarafından somatik olarak inerve edildiği için ağrıya, basınca ve sıcaklığa son derece hassastır.",
+  "ayirici": [
+   {
+    "terim": "Pleura visceralis",
+    "aciklama": "Akciğer parankimini örter ve otonom (sempatik/parasempatik) liflerle uyarılır; ağrı duyusu taşımaz."
+   },
+   {
+    "terim": "N. phrenicus",
+    "aciklama": "Plevra parietalis'in santral diyafragmatik ve mediastinal bölgelerinin ağrı duyusunu omuz bölgesine (C3-C5 dermatomu) yansıtır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-31B1804D",
+  "anki_guid": "FP43nz:YmB",
+  "upstream_nid": 1794001259089,
+  "status": "raw",
+  "text": "{{c1::Radix pulmonis::Akciğer Yapısı}}, akciğerin hilum bölgesinde yer alan {{c2::bronchus principalis::Akciğer Yapısı}} ve damarları içerir.",
+  "spot": "Radix pulmonis (akciğer kökü), akciğeri mediastinuma bağlayan ve içinden ana bronş, pulmoner arterler, pulmoner venler ile sinir ve lenf damarlarının geçtiği yapısal bütündür.",
+  "ayirici": [
+   {
+    "terim": "Ligamentum pulmonale",
+    "aciklama": "Hilumun altında plevra yapraklarının birleşerek aşağıya doğru uzatmasıyla oluşan, akciğer hareketine izin veren plevral kattır."
+   },
+   {
+    "terim": "Hilum pulmonis",
+    "aciklama": "Radix pulmonis'i oluşturan anatomik yapıların akciğer parankimine girdiği kapı veya oluk bölgesidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-456DE186",
+  "anki_guid": "b3_LMoQv&c",
+  "upstream_nid": 1794001259099,
+  "status": "raw",
+  "text": "{{c1::Pleura visceralis::Plevra}}, akciğerin {{c2::parankim::Doku}} yüzeyini doğrudan örten plevra yaprağıdır.",
+  "spot": "Pleura visceralis, akciğerin tüm loblarını ve fissürlerini sıkıca saran, parankimle bütünleşik plevra yaprağı olup ağrıya duyarsızdır.",
+  "ayirici": [
+   {
+    "terim": "Pleura parietalis",
+    "aciklama": "Göğüs kafesinin iç duvarını, diyaframın üstünü ve mediastinumu kaplayan, ağrıya son derece duyarlı plevra yaprağıdır."
+   },
+   {
+    "terim": "Cavitas pleuralis",
+    "aciklama": "İki plevra yaprağı arasında yer alan ve sürtünmeyi azaltan plevral sıvı ile dolu potansiyel boşluktur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-42DE04AA",
+  "anki_guid": "Q4i6iH[LCH",
+  "upstream_nid": 1794001259104,
+  "status": "raw",
+  "text": "{{c1::Büyük damarların transpozisyonu::Kardiyak Patoloji}}, {{c2::aorta::Arter}} ve pulmoner arterin yer değiştirmesiyle oluşan siyanotik bir hastalıktır.",
+  "spot": "Aort ve trunkus pulmonalisin spiral septumun gelişim kusuru nedeniyle yer değiştirmesi, sistemik ve pulmoner dolaşımların birbirine paralel çalışmasına yol açarak doğum anında ağır siyanoz geliştirir.",
+  "ayirici": [
+   {
+    "terim": "Fallot Tetralojisi (TOF)",
+    "aciklama": "Ventriküler septal defekt, pulmoner stenoz, aortun ata binmesi ve sağ ventrikül hipertrofisi ile karakterize en sık görülen siyanotik konjenital kalp hastalığıdır."
+   },
+   {
+    "terim": "Trunkus Arteriyozus",
+    "aciklama": "Aort ve pulmoner arterin tek bir ortak gövdeden çıktığı, nöral krest hücresi göç kusuru ile ilişkili siyanotik anomalidir."
+   },
+   {
+    "terim": "Persistan Foramen Ovale",
+    "aciklama": "Atriyumlar arası septumun tam kapanmaması nedeniyle sol-sağ şant oluşturan, genellikle siyanotik olmayan veya paradoksal emboliye yol açabilen geçit kusurudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-5101F85C",
+  "anki_guid": "H|(H]e_&?3",
+  "upstream_nid": 1794001531600,
+  "status": "raw",
+  "text": "{{c1::Nodi tracheobronchiales::Lenf nodu / Lenfatik yapı}} grubu, {{c2::trachea bifurcatio::Fizyolojik mekanizma / Yapı}} seviyesinde yerleşerek akciğerlerden gelen lenfi drene eder.",
+  "spot": "Trakeobronşiyal düğümlerin büyümesi, trakea bifurkasyonuna bası yaparak solunum sıkıntısı ve öksürük gibi klinik tablolara yol açabilir.",
+  "ayirici": [
+   {
+    "terim": "Nodi paratracheales",
+    "aciklama": "Trakea yanları"
+   },
+   {
+    "terim": "Nodi intrapulmonales",
+    "aciklama": "Akciğer parankimi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A16F7DED",
+  "anki_guid": "gZ,Ic@p(+b",
+  "upstream_nid": 1794004531617,
+  "status": "raw",
+  "text": "Posterior-anterior akciğer grafisinde hilus opasifikasyonuna en çok katkıda bulunan anatomik yapı {{c1::pulmoner arter::Arter}} iken, diğer katkı sağlayan yapılar {{c2::ana bronşlar::Klinik tanı / Belirteç / Tedavi}} ve {{c3::lenf nodları::Lenf nodu / Lenfatik yapı}}dır.",
+  "spot": "Hilus, akciğerlerin giriş ve çıkış kapısı olup vasküler ve bronşiyal yapıları içerir.",
+  "ayirici": [
+   {
+    "terim": "Pulmoner ven",
+    "aciklama": "Hilus yapısına daha az katkı sağlar"
+   },
+   {
+    "terim": "Lenf nodu",
+    "aciklama": "Hilus yapısında yer alır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-809BED96",
+  "anki_guid": "d;si)RG0Ot",
+  "upstream_nid": 1794004801772,
+  "status": "raw",
+  "text": "Akut kor pulmonalenin en sık nedeni {{c1::pulmoner emboli::Klinik tanı / Belirteç / Tedavi}} iken, kronik kor pulmonalenin en sık nedeni {{c2::kronik obstrüktif akciğer hastalığı::Klinik tablo / Hastalık}} olarak kabul edilir.",
+  "spot": "Akut kor pulmonalenin en sık sebebi ani tıkandığı için tromboemboli iken, kronik neden hipoksiye bağlı KOAH'tır.",
+  "ayirici": [
+   {
+    "terim": "Pulmoner hipertansiyon",
+    "aciklama": "Sağ ventrikül yükünü artırarak kor pulmonale yapar."
+   },
+   {
+    "terim": "Kistik fibrozis",
+    "aciklama": "Kronik parankimal hastalıklara bağlı kor pulmonale nedenidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-03AB8D99",
+  "anki_guid": "J$b*$VbN!b",
+  "upstream_nid": 1794005011619,
+  "status": "raw",
+  "text": "Nötropenik hastalarda akciğer grafisinde {{c1::halo görünümü::Klinik tanı / Belirteç / Tedavi}} izlenmesi {{c2::invaziv pulmoner aspergillozis::Klinik tanı / Belirteç / Tedavi}} tanısını kuvvetle destekler.",
+  "spot": "İnvaziv aspergillozis, immünsüpresif hastalarda mortalitesi yüksek, doku invazyonu ile seyreden bir tablodur.",
+  "ayirici": [
+   {
+    "terim": "Vorikonazol",
+    "aciklama": "İlk tercih tedavi"
+   },
+   {
+    "terim": "CD4 < 50-100",
+    "aciklama": "Yüksek risk"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-DCF8855E",
+  "anki_guid": "d9$|f/N&<T",
+  "upstream_nid": 1794005101772,
+  "status": "raw",
+  "text": "Vena kava süperior sendromunun erişkinlerde en sık nedeni {{c1::küçük hücreli akciğer kanseri::Klinik tanı / Belirteç / Tedavi}} iken, {{c2::yassı hücreli akciğer kanseri::Klinik tanı / Belirteç / Tedavi}} de sık görülen diğer bir nedendir.",
+  "spot": "Mediastinal kitlelerin vasküler basısı sonucu üst ekstremite ve yüzde venöz dönüşün engellenmesiyle oluşur.",
+  "ayirici": [
+   {
+    "terim": "Lenfoma",
+    "aciklama": "Vena kava süperior sendromunun benign olmayan diğer nedenleri arasındadır"
+   },
+   {
+    "terim": "Guatr",
+    "aciklama": "Nadir görülen benign nedenlerdendir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-89B2C29C",
+  "anki_guid": "B/JRv%iKAS",
+  "upstream_nid": 1794005641824,
+  "status": "raw",
+  "text": "{{c1::Pulmoner-renal sendrom::Klinik}}, granülomatöz polianjit veya Goodpasture gibi hastalıklarda {{c2::akciğer kanaması ve glomerulonefrit::Klinik tanı / Belirteç / Tedavi}} birlikteliğidir.",
+  "spot": "Acil tedavi gerektiren, mortalitesi yüksek bir klinik tablodur.",
+  "ayirici": [
+   {
+    "terim": "Pulse steroid",
+    "aciklama": "Acil tedavi"
+   },
+   {
+    "terim": "Plazmaferez",
+    "aciklama": "İmmün kompleks veya antikor uzaklaştırma"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-F29B0025",
+  "anki_guid": "P$9bhw2uG9",
+  "upstream_nid": 1794009021526,
+  "status": "raw",
+  "text": "Akciğerin normal bronşiyal ağaçla bağlantısı olmayan ve sistemik dolaşımdan, yani {{c1::aorttan::Vasküler Beslenme}} ayrılan bir arterle beslenen dokusuna {{c2::pulmoner sekestrasyon::Akciğer Anomalisi}} adı verilir.",
+  "spot": "Sekestre akciğer dokusu fonksiyonel değildir ve tekrarlayan enfeksiyonlara zemin hazırlar.",
+  "ayirici": [
+   {
+    "terim": "İntralober sekestrasyon",
+    "aciklama": "Normal akciğer dokusu içinde"
+   },
+   {
+    "terim": "Ekstralober sekestrasyon",
+    "aciklama": "Ayrı bir plevral zar içinde"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-654C82E0",
+  "anki_guid": "vg%YTi+v)c",
+  "upstream_nid": 1794009241760,
+  "status": "raw",
+  "text": "Travma sonrası gelişen {{c1::hemotoraks::Klinik Tablo}} vakalarında, akciğer grafisinde {{c2::konsolide alan::Radyolojik Bulgular}} izlenirken trakeal deviasyonun olmaması tansiyon pnömotoraksın eşlik etmediğini gösterir.",
+  "spot": "Hemotoraks, plevral boşlukta kan birikmesiyle karakterizedir; tansiyon pnömotoraks ise mediastinal yapıların karşıya itilmesiyle (trakeal deviasyon) ayırt edilir.",
+  "ayirici": [
+   {
+    "terim": "Yelken göğüs",
+    "aciklama": "Kosta kırıkları ile paradoksal hareket"
+   },
+   {
+    "terim": "Kardiyak tamponad",
+    "aciklama": "Boyun venlerinde dolgunluk ve pulsus paradoksus"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-ABB071DB",
+  "anki_guid": "g`)b?^>QrG",
+  "upstream_nid": 1794012622482,
+  "status": "raw",
+  "text": "Septik şoka bağlı gelişen organ disfonksiyonunda erken dönemde görülen solunum sıkıntısının temel nedeni {{c1::pulmoner kapiller geçirgenlik artışı::Cerrahi patoloji / Yaklaşım}} ve buna bağlı {{c2::akciğer ödemi::Cerrahi patoloji / Yaklaşım}} tablosudur.",
+  "spot": "Artmış inflamatuar sitokinler endotel bütünlüğünü bozarak sıvının alveol boşluklarına sızmasına neden olur.",
+  "ayirici": [
+   {
+    "terim": "Kardiyojenik akciğer ödemi",
+    "aciklama": "Artmış hidrostatik basınç nedeniyle sıvı sızar."
+   },
+   {
+    "terim": "Akut respiratuar distres sendromu",
+    "aciklama": "Non-kardiyojenik yüksek geçirgenlik ödemidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum",
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-08FB5D7E",
+  "anki_guid": "s8f9V(7twV",
+  "upstream_nid": 1794042572410,
+  "status": "raw",
+  "text": "Akciğer grafisinde sağ akciğerin kollabe olduğu, trakea havasının sola kaydığı ve plevral boşluktaki havanın arttığı durum {{c1::tansiyon pnömotoraks::Klinik Tablo}} olarak adlandırılır ve acil olarak {{c2::kontrlateral akciğere doğru itilme::Patofizyoloji}} bulgusu gösterir.",
+  "spot": "Tansiyon pnömotoraks, valv mekanizmasıyla plevral boşlukta hava birikmesine ve mediastinal kaymaya yol açarak şok tablosu oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Tansiyon Pnömotoraks",
+    "aciklama": "Trakeal kayma ve solunum seslerinde azalma"
+   },
+   {
+    "terim": "Basit Pnömotoraks",
+    "aciklama": "Mediasten kayması görülmez"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-3DA747CD",
+  "anki_guid": "p30HU.ax0k",
+  "upstream_nid": 1794050661631,
+  "status": "raw",
+  "text": "Posteroanterior akciğer grafisinde sağ hemitoraksta total homojen gölgelenme ve mediastenin sola kayması {{c1::total masif akciğer kollapsı::Atelektazi}} tablosunun tipik bulgusudur.",
+  "spot": "Ana bronşun tıkanması veya total hava resorpsiyonu sonucu tüm akciğer büzüşür ve mediastinal yapılar hastalıklı tarafa çekilir.",
+  "ayirici": [
+   {
+    "terim": "Hidrotoraks",
+    "aciklama": "Sıvı birikimi mediasteni sağlam tarafa iter"
+   },
+   {
+    "terim": "Lober pnömoni",
+    "aciklama": "Mediastinal yer değiştirmeye yol açmaz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-ABABDB0E",
+  "anki_guid": "K8t49}6wK2",
+  "upstream_nid": 1794050661637,
+  "status": "raw",
+  "text": "Mitral darlık hastalarının akciğer grafisinde sol atrium genişlemesi ve {{c1::pulmoner venöz staz::Akciğer Grafisi}} bulguları ön plandadır.",
+  "spot": "Sol atriyoventriküler akım engeline bağlı sol atrium basıncı artar ve pulmoner venlerde dolgunluk ile interstisyel ödem gelişir.",
+  "ayirici": [
+   {
+    "terim": "Normal parankim",
+    "aciklama": "Sadece perikardiyal efüzyonda görülür"
+   },
+   {
+    "terim": "Oligemi bulguları",
+    "aciklama": "Pulmoner stenozda izlenir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-72743AC2",
+  "anki_guid": "JA@6-RO6]B",
+  "upstream_nid": 1794050681736,
+  "status": "raw",
+  "text": "Alt ekstremite derin ven trombozu öyküsü olan ve akut nefes darlığı ile gelen hastada {{c1::pulmoner emboli::Klinik Tanı}} tanısını kesinleştirmek için ilk tercih {{c2::bilgisayarlı tomografi pulmoner anjiyografi::Görüntüleme Yöntemi}}'dir.",
+  "spot": "BT pulmoner anjiyografi, pulmoner arteriyel ağaçtaki tromboembolik odakları doğrudan görselleştirir.",
+  "ayirici": [
+   {
+    "terim": "Akciğer Grafisi",
+    "aciklama": "Çoğunlukla normal veya nonspesifiktir."
+   },
+   {
+    "terim": "Renkli Doppler USG",
+    "aciklama": "Sadece venöz sistemi gösterir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-9FCD925B",
+  "anki_guid": "pg(On)E/rS",
+  "upstream_nid": 1794051638410,
+  "status": "raw",
+  "text": "Gece uykudan uyandıran analjeziklere yanıt vermeyen şiddetli göğüs sırt ağrısı ve asbest maruziyet öyküsü olan hastada en olası plevral malignite {{c1::mezotelyoma::Plevra tümörü}}, kesin tanı için ise mutlaka {{c2::plevra biyopsisi::Tanı yöntemi}} uygulanmalıdır.",
+  "spot": "Mezotelyoma plevral dokuyu infiltre ederek analjeziklere dirençli şiddetli ağrı yapar; tanı plevral kalınlaşma veya efüzyon sahasından biyopsi alınarak konur.",
+  "ayirici": [
+   {
+    "terim": "Akciğer kanseri",
+    "aciklama": "Parankimal kitle eşlik eder."
+   },
+   {
+    "terim": "Timoma",
+    "aciklama": "Anterior mediastinal yerleşimlidir."
+   },
+   {
+    "terim": "Lenfoma",
+    "aciklama": "Ateş, kilo kaybı ve gece terlemesi gibi sistemik bulgular verir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-5AA1A0CD",
+  "anki_guid": "lwn#tM/@</",
+  "upstream_nid": 1794051720947,
+  "status": "raw",
+  "text": "Konjenital diyafragma hernili yenidoğanlarda mortaliteyi belirleyen en kritik prognostik faktör, herniye bağlı gelişen {{c1::pulmoner hipoplazi::Klinik spot kavram}} ve eşlik eden pulmoner hipertansiyondur.",
+  "spot": "Abdominal organların toraksta yer kaplaması, akciğerlerin gelişimini (alveol ve damar sayısı) kritik düzeyde kısıtlar.",
+  "ayirici": [
+   {
+    "terim": "İntestinal malrotasyon",
+    "aciklama": "Sık eşlik eder ama mortalite nedeni değildir."
+   },
+   {
+    "terim": "Kardiyovasküler anomaliler",
+    "aciklama": "%30-40 oranında eşlik edebilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-071BA5EE",
+  "anki_guid": "IB7CzGY{5N",
+  "upstream_nid": 1794051952735,
+  "status": "raw",
+  "text": "Mekanik ventilasyonda hastanın solunum devresiyle uyumsuzluğu sonucu akciğerlerde basınca bağlı gelişen hasar {{c1::pulmoner barotravma::Komplikasyon Türü}} olarak adlandırılır.",
+  "spot": "Yüksek hava yolu basınçları alveol duvarında yırtılmalara ve mediastinal hava kaçağına zemin hazırlar.",
+  "ayirici": [
+   {
+    "terim": "Alveoler büzülme",
+    "aciklama": "Atektazi olarak tanımlanan durum."
+   },
+   {
+    "terim": "Vasküler tromboz",
+    "aciklama": "Pıhtılaşma bozukluğu."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-D72F2D4A",
+  "anki_guid": "k6a;dShifC",
+  "upstream_nid": 1794052991716,
+  "status": "raw",
+  "text": "Fetusta pulmoner arterdeki kanı aorta yönlendiren ve doğum sonrasında ligamentum arteriosum haline gelen yapı {{c1::duktus arteriosus::Fetal Şant}} olarak adlandırılır.",
+  "spot": "Akciğerlerin fonksiyon görmediği fetal dönemde sağ ventrikül çıkışındaki kanı aortaya aktarır.",
+  "ayirici": [
+   {
+    "terim": "Açık kalması",
+    "aciklama": "Duktus arteriosus açıklığı"
+   },
+   {
+    "terim": "Kapanması sonrasında",
+    "aciklama": "Ligamentum arteriosum"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-7FEEC7A9",
+  "anki_guid": "s)kVo%7WSS",
+  "upstream_nid": 1794052991755,
+  "status": "raw",
+  "text": "Doğum sonrasında ani olarak akciğerlerin havalanması ile pulmoner vasküler direnç belirgin şekilde {{c1::düşer::Hemodinamik Değişim}}, buna karşın sistemik direnç artar.",
+  "spot": "Pulmoner damar direncinin düşmesi duktus arteriosusun fonksiyonel kapanmasını ve foramen ovalenin kapanmasını tetikler.",
+  "ayirici": [
+   {
+    "terim": "Pulmoner direnç",
+    "aciklama": "Doğumla azalır"
+   },
+   {
+    "terim": "Sistemik direnç",
+    "aciklama": "Plasentanın ayrılmasıyla artar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-6713D474",
+  "anki_guid": "zEn#0mf=_.",
+  "upstream_nid": 1794056576946,
+  "status": "raw",
+  "text": "Plevral sıvıda {{c1::hyaluronik asit::biyokimyasal parametre}} > 100 mg/dL düzeyi {{c2::malign plevral mezotelyoma::Klinik tanı / Belirteç / Tedavi}} tanısını destekler.",
+  "spot": "Mezotelyoma hücrelerinin yoğun hyaluronik asit üretimi, plevral sıvıda yüksek konsantrasyonlara ulaşmasına neden olur.",
+  "ayirici": [
+   {
+    "terim": "Adenokarsinom",
+    "aciklama": "CEA yüksekliği ve malign hücreler ile karakterizedir."
+   },
+   {
+    "terim": "Tüberküloz plörezi",
+    "aciklama": "ADA yüksekliği ile tanınan eksüdatif sıvıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-2BB4C23D",
+  "anki_guid": "uotod~W`/J",
+  "upstream_nid": 1794057169462,
+  "status": "raw",
+  "text": "Asbest maruziyeti sonrası gelişen {{c1::plevral plak::Radyolojik Bulgular}} en sık görülen lezyon iken, en sık görülen malignite {{c2::akciğer kanseri::Malignite}} türüdür.",
+  "spot": "Asbest lifleri plevrada birikerek kronik inflamasyon ve fibrozise yol açar.",
+  "ayirici": [
+   {
+    "terim": "Mezotelyoma",
+    "aciklama": "Asbest ile ilişkisi en spesifik olan malignite"
+   },
+   {
+    "terim": "Larinks kanseri",
+    "aciklama": "Asbest ilişkili diğer malignite"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-484A72CF",
+  "anki_guid": "r:k:c7^Jo-",
+  "upstream_nid": 1794059458016,
+  "status": "raw",
+  "text": "Akciğerin normal dokudan ayrı, sistemik dolaşımdan (aorttan) beslenen ve fonksiyon görmeyen anormal doku parçasına {{c1::pulmoner sekestrasyon::Akciğer Anomalisi}} denir.",
+  "spot": "Sekestre akciğer dokusu embriyonik dönemde normal akciğerden ayrılır ve pulmoner arter yerine aorttan kan alır.",
+  "ayirici": [
+   {
+    "terim": "İntralober sekestrasyon",
+    "aciklama": "Normal akciğer dokusu içinde yerleşir."
+   },
+   {
+    "terim": "Ekstralober sekestrasyon",
+    "aciklama": "Kendi plevrası içinde ayrı yerleşir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-A1F371EA",
+  "anki_guid": "Qe[q_T?~6-",
+  "upstream_nid": 1794656297470,
+  "status": "raw",
+  "text": "Radix pulmonalis ön ve arkasında yer alan {{c1::plexus pulmonalis::Sinir ağı}} sempatik liflerini torakal truncus sympathicus'tan alırken, abdominal organlara sempatik lifleri {{c2::nervus splanchnicus major::Sinir / Nöral yapı}} taşır.",
+  "spot": "Plexus pulmonalis, vagal parasempatikler ile torakal sempatik liflerin birleşiminden oluşarak akciğer parankimi ve bronşları innerve eder. Preganglionik sempatik lifler içeren splanknik sinirler ise torakstan diyafragmayı geçip abdominal organ ganglionlarına ulaşır.",
+  "ayirici": [
+   {
+    "terim": "Plexus pulmonalis",
+    "aciklama": "N. vagus (parasempatik + ağrı aferenti) ve torakal truncus sympathicus (sempatik) lifleri"
+   },
+   {
+    "terim": "Nervus splanchnicus major",
+    "aciklama": "Abdominal organların preganglionik sempatik siniri"
+   },
+   {
+    "terim": "Nervus laryngeus superior",
+    "aciklama": "Larinks duyusu ve m. cricothyroideus motoru"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-FDCB46AD",
+  "anki_guid": "I}jHPP},R_",
+  "upstream_nid": 1794656297562,
+  "status": "raw",
+  "text": "Arcus aortae'nin önünden, altından ve arkasından dolanarak trakea ile özofagus arasındaki olukta yükselen {{c1::sol nervus laryngeus recurrens::Sinir / Nöral yapı}}, trakeanın hem {{c2::servikal ve torakal::Anatomik bölümler}} bölümleriyle komşuluk yapar.",
+  "spot": "Sol n. laryngeus recurrens, üst mediastinumda arcus aortae altından dönerek torakal trakea yanında yükselmeye başlar ve boyuna geçip servikal trakea ile özofagus arasındaki olukta larinkse kadar devam eder.",
+  "ayirici": [
+   {
+    "terim": "Sol n. laryngeus recurrens",
+    "aciklama": "Trakeanın hem servikal hem torakal parçasıyla komşudur"
+   },
+   {
+    "terim": "Arcus aortae",
+    "aciklama": "Sadece mediastinum superius içinde yer alır"
+   },
+   {
+    "terim": "Isthmus glandulae thyroideae",
+    "aciklama": "Sadece servikal trakea önündedir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-8F5B39E2",
+  "anki_guid": "l!86@_91,/",
+  "upstream_nid": 1794656298710,
+  "status": "raw",
+  "text": "Her iki akciğerin hilumunda önden arkaya dizilim {{c1::vena pulmonalis superior - arteria pulmonalis - bronchus principalis::Arter}} şeklinde olup, sağ akciğerde iz bırakan {{c2::vena azygos::Ven / Venöz sinüs}} radix pulmonis'te yer almaz.",
+  "spot": "Radix pulmonis içerisindeki ana yapıların önden arkaya sıralanışı her iki akciğerde aynıdır ve en arkada bronşiyal damarlar bulunur. V. azygos ise sağ akciğer mediyastinal yüzünde oluk oluşturur ancak kök yapısına katılmaz.",
+  "ayirici": [
+   {
+    "terim": "Radix pulmonis (Önden arkaya)",
+    "aciklama": "V. pulmonalis superior → A. pulmonalis → Bronchus principalis → A./V. bronchialis"
+   },
+   {
+    "terim": "Vena azygos",
+    "aciklama": "Sağ akciğerde izi vardır ancak radix pulmonis'te bulunmaz"
+   }
+  ],
+  "kodlama": "Sağ akciğer = 'Vena' komşulukları = Vena cava superior ve vena azygos izleri belirgindir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-9C065D02",
+  "anki_guid": "dke8U*GC*;",
+  "upstream_nid": 1794656298901,
+  "status": "raw",
+  "text": "Mediastinum superius'tan aşağı uzanarak {{c1::mediastinum anterius::Anatomik bölge}} içine de yerleşen ve her iki kompartmanda birden bulunan temel lenfoid organ {{c2::thymus::Fizyolojik mekanizma / Yapı}} olarak bilinir.",
+  "spot": "Timus bezi esas olarak üst mediastinumda yerleşmekle birlikte alt kutbu ön mediastinuma kadar uzanır; dolayısıyla hem üst hem de ön mediastinumun ortak anatomik yapısıdır.",
+  "ayirici": [
+   {
+    "terim": "Üst + Ön mediastinum",
+    "aciklama": "Thymus"
+   },
+   {
+    "terim": "Üst + Orta mediastinum",
+    "aciklama": "N. phrenicus'lar ve V. cava superior"
+   },
+   {
+    "terim": "Üst + Arka mediastinum",
+    "aciklama": "Oesophagus, Ductus thoracicus, N. vagus'lar"
+   },
+   {
+    "terim": "Orta + Arka mediastinum",
+    "aciklama": "V. azygos"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-6EA20654",
+  "anki_guid": "j+>-1NqKAR",
+  "upstream_nid": 1794656299086,
+  "status": "raw",
+  "text": "Mediastinum superius'ta başlayıp {{c1::mediastinum posterius::Anatomik bölge}} boyunca aşağı inen üç ortak yapı; özofagus, {{c2::ductus thoracicus::Lenfatik kanal}} ve her iki nervus vagus'tur.",
+  "spot": "Özofagus ve vagus sinirleri üst mediastinumdan arka mediastinuma doğru aşağı iner; ters yönde seyreden ductus thoracicus ise arka mediastinumdan yükselip üst mediastinum üzerinden sol angulus venosus'a ulaşır.",
+  "ayirici": [
+   {
+    "terim": "Üst + Arka mediastinum",
+    "aciklama": "Oesophagus, Ductus thoracicus, N. vagus'lar"
+   },
+   {
+    "terim": "Üst + Orta mediastinum",
+    "aciklama": "N. phrenicus'lar, V. cava superior"
+   },
+   {
+    "terim": "Üst + Ön mediastinum",
+    "aciklama": "Thymus"
+   },
+   {
+    "terim": "Orta + Arka mediastinum",
+    "aciklama": "V. azygos"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-E74AFBEE",
+  "anki_guid": "My<G(r<OjW",
+  "upstream_nid": 1794656299376,
+  "status": "raw",
+  "text": "Büyük bölümünü kalbin doldurduğu {{c1::mediastinum medium::Anatomik bölge}}, fibröz perikardiyum ile çevrili kalbin yanı sıra {{c2::truncus pulmonalis::Arter}} ve aorta ascendens'i de içerir.",
+  "spot": "Pericardium fibrosum ile bifurcatio trachea ve pulmoner damarlar arasında kalan orta mediastinumda kalp, büyük damarların başlangıç/sonlanış segmentleri, v. azygos terminali ve n. phrenicus'lar bulunur.",
+  "ayirici": [
+   {
+    "terim": "Mediastinum medium yapıları",
+    "aciklama": "Kalp ve perikardiyum, aorta ascendens, truncus pulmonalis, v. cava superior alt yarısı, v. azygos terminali, n. phrenicus'lar"
+   },
+   {
+    "terim": "Mediastinum posterius yapıları",
+    "aciklama": "Aorta thoracica, ductus thoracicus, oesophagus, n. vagus"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-4AD636C2",
+  "anki_guid": "gt4c+Eu!}`",
+  "upstream_nid": 1794656299470,
+  "status": "raw",
+  "text": "Son sekiz torakal vertebranın önünde uzanan {{c1::mediastinum posterius::Anatomik bölge}}; aorta thoracica, azigos ven sistemi, özofagus, ductus thoracicus, {{c2::splanknik sinirler::Fizyolojik mekanizma / Yapı}} ve truncus sympathicus'u barındırır.",
+  "spot": "Önde perikardiyum arkası ile arkada T5-T12 vertebralar arasında kalan arka mediastinumda inen torasik aorta, azigos/hemiazigos venler, özofagus, duktus torasikus, vagus, sempatik zincir, splanknik sinirler ve posterior lenf düğümleri yer alır.",
+  "ayirici": [
+   {
+    "terim": "Mediastinum posterius'ta bulunanlar",
+    "aciklama": "Aorta thoracica, v. azygos, v. hemiazygos, v. hemiazygos accessoria, oesophagus, ductus thoracicus, n. vagus, truncus sympathicus, splanknik sinirler"
+   },
+   {
+    "terim": "Mediastinum posterius'ta BULUNMAYANLAR",
+    "aciklama": "Kalp, thymus, truncus pulmonalis, arcus aortae"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-182B6B38",
+  "anki_guid": "w*^![21E7X",
+  "upstream_nid": 1794656325529,
+  "status": "raw",
+  "text": "Sol akciğer üst lobunun ön kenarında kalp basısı nedeniyle oluşan çentik {{c1::incisura cardiaca::Kemik yapı / Oluşum}}, bu çentiğin alt ucundaki dilcik şeklindeki uzantı ise {{c2::lingula pulmonis::Akciğer Segmenti}} olarak adlandırılır.",
+  "spot": "Sol akciğerde kalbin yerleşimine bağlı olarak özel morfolojik yapılar gelişmiştir.",
+  "ayirici": [
+   {
+    "terim": "Fissura horizontalis",
+    "aciklama": "Sadece sağ akciğerde bulunur"
+   },
+   {
+    "terim": "Lobus medius",
+    "aciklama": "Sadece sağ akciğerde bulunur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-7C92DFF6",
+  "anki_guid": "E0#[!Q+6Yk",
+  "upstream_nid": 1794656325533,
+  "status": "raw",
+  "text": "Sağ akciğerde lobus inferior'u diğer loblardan ayıran yarık {{c1::fissura obliqua dextri::Delik / Geçit / Kanal}}, üst ve orta lobu birbirinden ayıran yatay yarık ise {{c2::fissura horizontalis pulmonis dextri::Delik / Geçit / Kanal}} adını alır.",
+  "spot": "Sağ akciğer üç loblu olup iki ayrı fissürle bölümlere ayrılır.",
+  "ayirici": [
+   {
+    "terim": "Fissura obliqua",
+    "aciklama": "Her iki akciğerde de alt lobu ayıran yarıktır"
+   },
+   {
+    "terim": "Fissura mediana",
+    "aciklama": "Akciğer anatomisinde bulunmaz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-1B28E93D",
+  "anki_guid": "s-PwLH<F]i",
+  "upstream_nid": 1794656325548,
+  "status": "raw",
+  "text": "Radix pulmonis içinde önden arkaya doğru yapıların sıralaması {{c1::vena pulmonalis superior::Ven / Venöz sinüs}}, ortada {{c2::arteria pulmonalis::Arter}} ve arkada ana bronş şeklindedir.",
+  "spot": "Hilum pulmonis içerisindeki anatomik oluşumların önden arkaya dizilimi VAB kuralı ile ezberlenir.",
+  "ayirici": [
+   {
+    "terim": "Bronchus principalis",
+    "aciklama": "Radix pulmonis'te en arkada yer alır"
+   },
+   {
+    "terim": "N. phrenicus",
+    "aciklama": "Radix'in önünden geçer"
+   }
+  ],
+  "kodlama": "VAB = Vena, Arter, Bronş",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-8172BDC2",
+  "anki_guid": "uH[Kmp;[m<",
+  "upstream_nid": 1794656325556,
+  "status": "raw",
+  "text": "Akciğer fonksiyonel birimi olan acinus yapısına katım sağlamayan ve iletici zonun son üyesi olan yapı {{c1::bronchiolus terminalis::Solunum Yapısı}}, gaz değişiminin başladığı ilk birim ise {{c2::bronchiolus respiratorius::Solunum Yapısı}} olarak bilinir.",
+  "spot": "Terminal bronşiyol iletici zonu sonlandırır ve asinusu oluşturmaz.",
+  "ayirici": [
+   {
+    "terim": "Alveol",
+    "aciklama": "Gaz alışverişinin temel birimidir"
+   },
+   {
+    "terim": "Ductus alveolaris",
+    "aciklama": "Asinus içinde yer alır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-75DC2BB8",
+  "anki_guid": "Qyfv;q.Dxm",
+  "upstream_nid": 1794656342021,
+  "status": "raw",
+  "text": "Sağ ventrikülün conus arteriosus bölümünden yukarı doğru uzanan {{c1::truncus pulmonalis::Arter}}, aorta ascendens'in önünden ve sol yanından geçerek {{c2::a. pulmonalis dextra ve sinistra::Vasküler Anatomi}} olarak iki ana kola ayrılır.",
+  "spot": "Truncus pulmonalis aortaya kıyasla daha düşük basınç altında çalışan ve fibröz perikardiyumla kısmen sarılı olan damardır.",
+  "ayirici": [
+   {
+    "terim": "Conus arteriosus",
+    "aciklama": "Bulbus cordis kalıntısı olup diyastolde pulmonal kapağı destekler"
+   },
+   {
+    "terim": "Aorta",
+    "aciklama": "Pulmonal trunkustan daha yüksek basınca sahiptir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-C6CED6C0",
+  "anki_guid": "r)*GZ2@V9g",
+  "upstream_nid": 1794656353991,
+  "status": "raw",
+  "text": "Sol atrium, sağ atriumdan daha küçük hacimli ve daha kalın duvarlı olup, aurikula hariç düz iç yüzeye ve {{c1::dört adet::Sayı}} {{c2::vena pulmonalis::Ven / Venöz sinüs}} açılışına sahiptir.",
+  "spot": "Sol atrium kalbin en arka bölümünü oluşturur ve oksijenlenmiş kanı doğrudan akciğerlerden alır.",
+  "ayirici": [
+   {
+    "terim": "Sağ Atrium",
+    "aciklama": "Sol atriumdan geniştir, duvarı incedir ve düzensiz musculus pectinati içerir."
+   },
+   {
+    "terim": "Vena Pulmonalis",
+    "aciklama": "İkisi sağdan ikisi soldan olmak üzere toplam 4 tanedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-5FB0F5B7",
+  "anki_guid": "da6<H`C$}z",
+  "upstream_nid": 1794656354013,
+  "status": "raw",
+  "text": "Anteroposterior (AP) grafide {{c1::sol atrium::Kalp boşluğu}}, özofagus ile aynı doğrultuda ve süpoze konumda olduğu için bu ilişkiler {{c2::lateral akciğer grafisi::Görüntüleme yöntemi}} ile net olarak değerlendirilir.",
+  "spot": "Ön-arka grafilerde superpozisyon nedeniyle bazı retrokardiyak yapılar tek başına ayırt edilemez.",
+  "ayirici": [
+   {
+    "terim": "AP Grafik",
+    "aciklama": "Kalp konturlarından sağ ventrikül ve sol atrium arka planda kaldığı için doğrudan izlenemez."
+   },
+   {
+    "terim": "Lateral Grafik",
+    "aciklama": "Özofagus ile sol atrium komşuluğunu ve arkadaki yapıları ayırt etmeyi sağlar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-644171BC",
+  "anki_guid": "q2Q;[u1!8p",
+  "upstream_nid": 1794656390928,
+  "status": "raw",
+  "text": "Sağ ventrikülde pulmoner kapak ile triküspit kapağı birbirinden ayıran kas kabartısı {{c1::crista supraventricularis::Fizyolojik mekanizma / Yapı}} adını alır ve conus arteriosus'u sınırlandırır.",
+  "spot": "Crista supraventricularis, sağ ventrikülün inflow ve outflow bölümlerini ayıran önemli bir iç yapı işaretidir.",
+  "ayirici": [
+   {
+    "terim": "Conus arteriosus",
+    "aciklama": "Sağ ventrikülün çıkış yolu bölümüdür"
+   },
+   {
+    "terim": "Septum interventriculare membranöz parça",
+    "aciklama": "Hiss demetinin bulunduğu üst kısa kısımdır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-CEACDAF8",
+  "anki_guid": "vXh#(HXy+l",
+  "upstream_nid": 1794656405123,
+  "status": "raw",
+  "text": "Sağ ventrikülde pulmonal arterin hemen altında yer alan düz yüzeyli çıkış yolu bölümü {{c1::conus arteriosus::Fizyolojik mekanizma / Yapı}} olarak adlandırılır.",
+  "spot": "Embriyolojik dönemde truncus arteriosus yapısının gelişimiyle şekillenen bu alan conus arteriosus adını alır.",
+  "ayirici": [
+   {
+    "terim": "Truncus arteriosus",
+    "aciklama": "Aorta ascendens ve truncus pulmonalis'in ortak köküdür."
+   },
+   {
+    "terim": "Septum aortikopulmonale",
+    "aciklama": "İki büyük damarı birbirinden ayırır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-9CDAB720",
+  "anki_guid": "j[-T`yH;q%",
+  "upstream_nid": 1794658071042,
+  "status": "raw",
+  "text": "Akciğer apeks tümörlerinde görülen Horner sendromu ve el intrensek kas paralizisi {{c1::T1::Segment / Kranial seviye}} köküne basıyı gösterir.",
+  "spot": "Alt servikal ve üst torakal kök lezyonları üst ekstremitede karakteristik paralizi tabloları oluşturur.",
+  "ayirici": [
+   {
+    "terim": "C5-C6 kökleri",
+    "aciklama": "Erb-Duchenne paralizisi ve omuz kaslarında güçsüzlük görülür."
+   },
+   {
+    "terim": "C8-T1 kökleri",
+    "aciklama": "Klumpke paralizisi ve Horner sendromu ile el içi kaslarında kayıp görülür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-364A0221",
+  "anki_guid": "f6jKxqjA7/",
+  "upstream_nid": 1794658383555,
+  "status": "raw",
+  "text": "Akciğerlerden solunum yoluyla atılan ilaçlar için molekülün {{c1::küçük ve lipofilik::Fizikokimyasal özellik}} yapıda olması gerekir; iyonize moleküller bu yolla kolay atılamaz.",
+  "spot": "Alveol-kapiller membrandan geçiş pasif difüzyonla gerçekleşir.",
+  "ayirici": [
+   {
+    "terim": "Örnekler",
+    "aciklama": "Alkol, genel anestezik gazlar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-432F4353",
+  "anki_guid": "u5_qs75U:`",
+  "upstream_nid": 1794673439265,
+  "status": "raw",
+  "text": "Hem mediastinum superius hem de {{c1::mediastinum medium::Anatomik bölge}} kompartmanlarından geçen başlıca yapılar, diyafragmayı innerve eden {{c2::nervus phrenicus::Sinir / Nöral yapı}} çifti ve vena cava superior'dur.",
+  "spot": "V. cava superior üst mediastinumda oluşup perikardiyumu delerek orta mediastinumdaki sağ atriyuma açılır. N. phrenicus'lar da üst mediastinumdan inerek perikardiyum yan duvarında orta mediastinum boyunca diyafragmaya ulaşır.",
+  "ayirici": [
+   {
+    "terim": "Üst + Orta mediastinum",
+    "aciklama": "N. phrenicus'lar ve V. cava superior"
+   },
+   {
+    "terim": "Üst + Ön mediastinum",
+    "aciklama": "Thymus"
+   },
+   {
+    "terim": "Üst + Arka mediastinum",
+    "aciklama": "Oesophagus, Ductus thoracicus, N. vagus'lar"
+   },
+   {
+    "terim": "Orta + Arka mediastinum",
+    "aciklama": "V. azygos"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-7E1A1E4C",
+  "anki_guid": "i=_0y^O@d&",
+  "upstream_nid": 1794673441547,
+  "status": "raw",
+  "text": "Primer akciğer hastalıkları veya pulmoner vasküler patolojiler sonucu gelişen sağ ventrikül hipertrofisine {{c1::kor pulmonale::Klinik Tanı}} adı verilir.",
+  "spot": "Pulmoner hipertansiyonun sağ ventrikül üzerindeki basınç yükünü artırması ile gelişir.",
+  "ayirici": [
+   {
+    "terim": "KOAH",
+    "aciklama": "En sık nedenlerden biri"
+   },
+   {
+    "terim": "Kifoskolyoz",
+    "aciklama": "Toraks deformitesine bağlı restriktif akciğer hastalığı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-A93094B1",
+  "anki_guid": "Q#@,T&q87?",
+  "upstream_nid": 1794673454073,
+  "status": "raw",
+  "text": "Fetus döneminde ductus arteriosus, {{c1::aorta::Arter}} ile arteria pulmonalis arasında kan akışını sağlayan vasküler köprüdür.",
+  "spot": "Akciğerler devre dışı olduğu için fetal dolaşımda sağ ventrikülden gelen kanın aortaya geçişini sağlar.",
+  "ayirici": [
+   {
+    "terim": "Lig. arteriosum",
+    "aciklama": "Doğum sonrası ductus arteriosus'un kapanmış halidir."
+   },
+   {
+    "terim": "Foramen ovale",
+    "aciklama": "Atriyumlar arası geçişi sağlar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-84C4B353",
+  "anki_guid": "FvLsxRg:`F",
+  "upstream_nid": 1794673454523,
+  "status": "raw",
+  "text": "Kalbin ön yüzünde en önde yer alan ve pulmoner arterin başlangıcını oluşturan yapı {{c1::truncus pulmonalis::Arter}}dır.",
+  "spot": "Sağ ventrikülden çıkan bu damar, kalbin ön-üst kısmında yer alır.",
+  "ayirici": [
+   {
+    "terim": "Aorta ascendens",
+    "aciklama": "Truncus pulmonalis'in arkasında yer alır."
+   },
+   {
+    "terim": "Vena cava superior",
+    "aciklama": "Kalbin sağ üst kısmında yer alır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-8DA0ABC5",
+  "anki_guid": "P*{zB(C)k|",
+  "upstream_nid": 1794673454568,
+  "status": "raw",
+  "text": "Sağ ventrikül içerisinde yer alan ve sağ ventrikülün giriş ve çıkış yollarını birbirinden ayıran kas yapısı {{c1::crista supraventricularis::Kas yapısı}} olarak tanımlanır.",
+  "spot": "Bu yapı, triküspit kapak ile pulmoner kapak arasında yer alan bir kas kabartısıdır.",
+  "ayirici": [
+   {
+    "terim": "Trabecula septomarginalis",
+    "aciklama": "Sağ ventrikülde iletim sistemini taşır."
+   },
+   {
+    "terim": "Conus arteriosus",
+    "aciklama": "Pulmoner kapağın hemen altındaki düz alandır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-913B3458",
+  "anki_guid": "DPngEVKRX6",
+  "upstream_nid": 1794673454584,
+  "status": "raw",
+  "text": "Akciğer loblarını saran ve hilumda birbirine devam eden seröz zar yapısına {{c1::pleura::Fizyolojik mekanizma / Yapı}} denir.",
+  "spot": "Plevra, akciğerleri saran viseral yaprak ve göğüs duvarını döşeyen parietal yaprak olmak üzere iki kısımdan oluşur.",
+  "ayirici": [
+   {
+    "terim": "Cavitas pleuralis",
+    "aciklama": "İki yaprak arasındaki potansiyel boşluk"
+   },
+   {
+    "terim": "Ligamentum pulmonale",
+    "aciklama": "Plevranın hilum altında oluşturduğu yapı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-2532B0EC",
+  "anki_guid": "c&?&W:@zl)",
+  "upstream_nid": 1794673454659,
+  "status": "raw",
+  "text": "Plevra parietalis'in alt sınırı, linea scapularis hizasında {{c1::12. kaburga::Anatomik seviye}} seviyesine kadar uzanır.",
+  "spot": "Plevral boşluk, akciğerin alt sınırından daha aşağıda bir seviyeye kadar iner.",
+  "ayirici": [
+   {
+    "terim": "Linea midclavicularis",
+    "aciklama": "8. kaburga (plevra)"
+   },
+   {
+    "terim": "Linea axillaris media",
+    "aciklama": "10. kaburga (plevra)"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-0C84ACF3",
+  "anki_guid": "xL|2%b*,Nm",
+  "upstream_nid": 1794673454664,
+  "status": "raw",
+  "text": "Akciğerin fissura horizontalis ile ayrılan orta lobu, sağ akciğerde {{c1::4. kaburga::Anatomik seviye}} hizasında yerleşim gösterir.",
+  "spot": "Akciğer loblarının yüzeyel projeksiyonu, travma sonrası akciğer yaralanmalarının lokalizasyonunu belirler.",
+  "ayirici": [
+   {
+    "terim": "Fissura obliqua",
+    "aciklama": "Akciğerleri alt ve üst loblara ayırır"
+   },
+   {
+    "terim": "Sağ akciğer",
+    "aciklama": "3 loblu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-1F338998",
+  "anki_guid": "G+5[Dd`_/}",
+  "upstream_nid": 1794673463109,
+  "status": "raw",
+  "text": "Bifurcatio tracheae, erişkin bir bireyde {{c1::T4::Segment / Kranial seviye}} hizasında gerçekleşen anatomik bir ayrılma noktasıdır.",
+  "spot": "Trakea, bu seviyede sağ ve sol ana bronşlara ayrılarak akciğerlere giriş yapar.",
+  "ayirici": [
+   {
+    "terim": "Bifurcatio aortae",
+    "aciklama": "L4 seviyesi"
+   },
+   {
+    "terim": "Bifurcatio carotidis",
+    "aciklama": "C3-C4 arası"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::01_Anatomi::04. Solunum Sistemi Anatomisi::02. Trakea, Bronşlar, Akciğerler, Plevra ve Mediastinum",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

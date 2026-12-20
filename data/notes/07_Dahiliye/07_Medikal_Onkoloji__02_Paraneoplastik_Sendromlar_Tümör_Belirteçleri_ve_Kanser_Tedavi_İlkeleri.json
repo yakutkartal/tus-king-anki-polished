@@ -1,0 +1,1666 @@
+[
+ {
+  "id": "TK-DAH-EC5B4486",
+  "anki_guid": "x8(XA#K]VY",
+  "upstream_nid": 1793887284952,
+  "status": "raw",
+  "text": "Dinamik kontrastlı BT veya MRG'de arteryel fazda belirgin yıkanma (hyperenhancement) gösterip venöz fazda hızlıca kontrastı kaybetmesi (washout) {{c1::hepatosellüler karsinom::Hastalık / Tanı}} için patognomoniktir.",
+  "spot": "Hepatosellüler karsinom beslenmesini baskın olarak hepatic arterden alır (%80-90). Bu nedenle arteryel fazda parlak kontrastlanır, normal parankimin portal venle kontrastlandığı venöz fazda ise soluk (washout) görünür.",
+  "ayirici": [
+   {
+    "terim": "Arteryel kontrastlanma ve venöz yıkanma (Washout)",
+    "aciklama": "HCC'nin tipik radyolojik imzasıdır."
+   },
+   {
+    "terim": "Hemanjiyom",
+    "aciklama": "Periferik nodüler kontrastlanma ve santrale doğru dolma (centripetal fill-in) gösterir."
+   },
+   {
+    "terim": "Fokal Nodüler Hiperplazi",
+    "aciklama": "Santral skar barındırır ve arteryel fazda homojen kontrastlanır."
+   }
+  ],
+  "kodlama": "Arteryel Tutulum + Venöz Yıkanma (Washout) = HCC",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-731558F3",
+  "anki_guid": "o}aU_zXTjk",
+  "upstream_nid": 1793888434804,
+  "status": "raw",
+  "text": "Anafilaksi yönetiminde hayat kurtarıcı olan ve ilk uygulanması gereken farmakolojik ajan {{c1::adrenalin::Klinik tanı / Belirteç / Tedavi}} olup, antihistaminikler sadece yardımcı tedavi olarak yer alır.",
+  "spot": "Adrenalinin alfa-1 etkisiyle vazokonstrüksiyon, beta-2 etkisiyle bronkodilatasyon ve mast hücresi stabilizasyonu.",
+  "ayirici": [
+   {
+    "terim": "Triptaz",
+    "aciklama": "Mast hücresi degranülasyonunun spesifik göstergesidir."
+   },
+   {
+    "terim": "Antihistaminik",
+    "aciklama": "İlk basamak değildir."
+   }
+  ],
+  "kodlama": "Anafilaksi = Adrenalin (IM).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-53ACB046",
+  "anki_guid": "zP/qF>Qvpq",
+  "upstream_nid": 1793888674936,
+  "status": "raw",
+  "text": "Hepatoselüler karsinom tedavisinde, hem tümörü ortadan kaldıran hem de altta yatan sirotik zemini tedavi eden tek seçenek {{c1::karaciğer transplantasyonu::Tedavi yöntemi}} uygulamasıdır.",
+  "spot": "Transplantasyon, multisentrik odak riskini ve karaciğer yetmezliği zeminini aynı anda çözer.",
+  "ayirici": [
+   {
+    "terim": "Rezeksiyon",
+    "aciklama": "Karaciğer fonksiyonu korunmuş (Child-A) hastalarda tercih edilir"
+   },
+   {
+    "terim": "Evreleme",
+    "aciklama": "Tedavi kararında Child-Pugh veya BCLC sınıflaması hayati önem taşır"
+   }
+  ],
+  "kodlama": "Transplantasyon = Hem tümöre hem siroza çözüm",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-66BB3BE3",
+  "anki_guid": "c!]g<^$!_T",
+  "upstream_nid": 1793889629746,
+  "status": "raw",
+  "text": "HPV ile ilişkili baş-boyun kanserleri, klasik sigara/alkol ilişkili olanlara göre daha iyi prognoza sahiptir ve en sık {{c1::Orofarenks::Anatomik Bölge}} bölgesine yerleşir.",
+  "spot": "HPV-16 onkojenik etkisi ile gelişen, lenf nodu metastazı erken ancak tedavi yanıtı yüksek tümörler.",
+  "ayirici": [
+   {
+    "terim": "Larinks",
+    "aciklama": "HPV ile ilişkisi orofarenkse göre çok daha düşüktür."
+   },
+   {
+    "terim": "HPV-16",
+    "aciklama": "En sık saptanan yüksek riskli suş."
+   }
+  ],
+  "kodlama": "HPV = Orofarenks = İyi prognoz.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-34A7A14B",
+  "anki_guid": "mCl@A1a`D,",
+  "upstream_nid": 1793892484146,
+  "status": "raw",
+  "text": "C-kit (CD117) pozitifliği ile karakterize, metastatik gastrointestinal stromal tümör (GIST) vakalarında ilk basamak sistemik tedavi olarak {{c1::imatinib mesilat::Klinik tanı / Belirteç / Tedavi}} tercih edilmelidir.",
+  "spot": "İmatinib, GIST patogenezinde rol oynayan tirozin kinaz reseptörlerini (c-kit) inhibe eden hedefe yönelik bir ajandır.",
+  "ayirici": [
+   {
+    "terim": "Hedef",
+    "aciklama": "c-kit (CD117)"
+   },
+   {
+    "terim": "Tedavi",
+    "aciklama": "Tirozin kinaz inhibitörü"
+   }
+  ],
+  "kodlama": "GIST = c-kit = İmatinib.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-85DB8D9F",
+  "anki_guid": "ct8htN*:Yo",
+  "upstream_nid": 1793894975131,
+  "status": "raw",
+  "text": "HBsAg negatif, anti-HBc total pozitif olan 'okült HBV' taşıyıcısı hastalarda, rituksimab gibi {{c1::B hücre tüketici::İlaç Grubu}} ajanlar kullanılacaksa HBV reaktivasyonunu önlemek için profilaktik antiviral tedavi şarttır.",
+  "spot": "İmmünsupresyon sonrası baskılanan HBV replikasyonunun kontrolsüz artışı.",
+  "ayirici": [
+   {
+    "terim": "İlgili Ayırıcı Kavram 1",
+    "aciklama": "Anti-HBs pozitifliği tek başına koruyucu kabul edilmez"
+   },
+   {
+    "terim": "İlgili Ayırıcı Kavram 2",
+    "aciklama": "Rituksimab en yüksek riskli ajanlardan biridir"
+   }
+  ],
+  "kodlama": "Anti-HBc (+) + İmmünsupresyon = Antiviral profilaksi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-59CB0A25",
+  "anki_guid": "tsS#u|@Aff",
+  "upstream_nid": 1793894975137,
+  "status": "raw",
+  "text": "Tiroid maligniteleri içerisinde ektopik ACTH salgılayarak paraneoplastik Cushing sendromuna neden olma potansiyeli en yüksek olan histolojik tip {{c1::medüller tiroid kanseri::Klinik tanı / Belirteç / Tedavi}}dür.",
+  "spot": "Nöroendokrin kökenli tümör hücrelerinin hormon sentezleme kapasitesi.",
+  "ayirici": [
+   {
+    "terim": "İlgili Ayırıcı Kavram 1",
+    "aciklama": "Papiller kanser (En sık, iyi prognoz)"
+   },
+   {
+    "terim": "İlgili Ayırıcı Kavram 2",
+    "aciklama": "Hürthle hücreli karsinom (Oksifilik hücreler)"
+   }
+  ],
+  "kodlama": "Medüller = Nöroendokrin = Ektopik hormon.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A802760B",
+  "anki_guid": "A{^<%zB;R_",
+  "upstream_nid": 1793896175263,
+  "status": "raw",
+  "text": "Metastatik kolorektal kanser tedavisinde kullanılan ve 5-florourasilin oral yoldan alınan öncül maddesi olan kemoterapi ajanı {{c1::kapesitabin::Klinik tanı / Belirteç / Tedavi}}'dir.",
+  "spot": "Kapesitabin, tümör dokusunda timidin fosforilaz enzimi ile aktif 5-FU'ya dönüşür.",
+  "ayirici": [
+   {
+    "terim": "Sisplatin",
+    "aciklama": "Genellikle platin bazlı tedavilerde IV kullanılır."
+   },
+   {
+    "terim": "Sitarabin",
+    "aciklama": "Lösemi tedavisinde tercih edilir."
+   }
+  ],
+  "kodlama": "Kapesitabin = Oral 5-FU.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-B669C5F2",
+  "anki_guid": "uITQ5uqRpC",
+  "upstream_nid": 1793897670502,
+  "status": "raw",
+  "text": "Tamoksifen, meme dokusunda östrojen antagonisti iken, {{c1::endometriyum::Doku}} dokusunda parsiyel agonist etki göstererek kanser riskini artırabilir.",
+  "spot": "Selektif östrojen reseptör modülatörüdür (SERM).",
+  "ayirici": [
+   {
+    "terim": "Vazomotor semptomlar",
+    "aciklama": "En sık görülen yan etkilerdendir"
+   },
+   {
+    "terim": "Osteoporoz",
+    "aciklama": "Postmenopozal kadınlarda kemik koruyucu etkisi vardır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-746F7697",
+  "anki_guid": "CNSN`&`%(z",
+  "upstream_nid": 1793897670691,
+  "status": "raw",
+  "text": "Prostat kanserinde kullanılan {{c1::Radyum-226::Klinik tanı / Belirteç / Tedavi}} uygulaması, hastalığa özgü bir tedavi yöntemi değildir; kemik metastazlarında palyatif amaçlı kullanılır.",
+  "spot": "Radyum-226, kemik metastazlı prostat kanserinde ağrıyı azaltan radyofarmasötiktir.",
+  "ayirici": [
+   {
+    "terim": "Stronsiyum-89",
+    "aciklama": "Benzer şekilde kemik ağrısı için kullanılır."
+   },
+   {
+    "terim": "Samaryum-153",
+    "aciklama": "Kemik metastazı palyasyonunda kullanılan diğer ajandır."
+   }
+  ],
+  "kodlama": "Radyum = Radyasyonla kemik ağrısını dindir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-D6687AF4",
+  "anki_guid": "J}cmNjrL)e",
+  "upstream_nid": 1793897735670,
+  "status": "raw",
+  "text": "Triple negatif (ER/PR/HER2 negatif) meme kanserinde hormonal tedavi veya anti-HER2 tedavisi etkisizdir; bu durumda {{c1::Sitotoksik kemoterapi::Klinik tanı / Belirteç / Tedavi}} uygulanır.",
+  "spot": "Reseptör ekspresyonu olmayan tümörlerde hedefe yönelik tedavi seçeneği bulunmaz.",
+  "ayirici": [
+   {
+    "terim": "Trastuzumab",
+    "aciklama": "HER2 pozitiflerde kullanılır"
+   },
+   {
+    "terim": "Tamoksifen",
+    "aciklama": "ER pozitiflerde kullanılır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-6824CBEA",
+  "anki_guid": "Aqgbd+.4d}",
+  "upstream_nid": 1793898175173,
+  "status": "raw",
+  "text": "Mide antrum yerleşimli, Helicobacter pylori pozitif düşük dereceli {{c1::MALT lenfoma::Neoplazm}} vakalarında ilk basamak tedavi, enfeksiyonun eradikasyonudur.",
+  "spot": "H. pylori antijenlerine karşı gelişen kronik inflamasyonun lenfosit proliferasyonunu tetiklemesi.",
+  "ayirici": [
+   {
+    "terim": "Eradikasyon başarısızlığı",
+    "aciklama": "Radyoterapi veya kemoterapi"
+   },
+   {
+    "terim": "İleri evre",
+    "aciklama": "Sistemik tedavi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-7429F406",
+  "anki_guid": "u{&J;=bE6)",
+  "upstream_nid": 1793898175202,
+  "status": "raw",
+  "text": "HER2 pozitif meme kanserinde sistemik kemoterapiye eklenen {{c1::trastuzumab::Monoklonal Antikor}}, tümör hücre yüzeyindeki reseptörleri bloke ederek sağkalımı artırır.",
+  "spot": "HER2 reseptörüne bağlanarak sinyal iletimini inhibe eder.",
+  "ayirici": [
+   {
+    "terim": "Tamoksifen",
+    "aciklama": "ER pozitiflerde"
+   },
+   {
+    "terim": "Letrozol",
+    "aciklama": "Postmenopozal ER pozitiflerde"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-3C6957C9",
+  "anki_guid": "ki&.lUSlH9",
+  "upstream_nid": 1793898191000,
+  "status": "raw",
+  "text": "Hodgkin lenfoma tanısı almış bir hastada evreleme ve tedavi yanıtını değerlendirmek için kullanılan en duyarlı nükleer tıp görüntüleme yöntemi {{c1::F-18 FDG PET-BT::Görüntüleme Yöntemi}}'dir.",
+  "spot": "Lenfoma hücrelerinin yüksek glikoz metabolizması nedeniyle FDG tutulumu artar.",
+  "ayirici": [
+   {
+    "terim": "Ga-68 DOTATATE",
+    "aciklama": "Nöroendokrin tümörler"
+   },
+   {
+    "terim": "I-123 MIBG",
+    "aciklama": "Feokromositoma ve nöroblastom"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-7255CD3C",
+  "anki_guid": "Ql1WVqIp8e",
+  "upstream_nid": 1793898461952,
+  "status": "raw",
+  "text": "Prostat kanserinin kemik metastazlarında, özellikle sklerotik lezyonların varlığında {{c1::PSA::Tümör Belirteci}} düzeyi belirgin olarak yükselir.",
+  "spot": "Prostat epitel hücrelerinden salgılanan serin proteaz.",
+  "ayirici": [
+   {
+    "terim": "CEA",
+    "aciklama": "Kolorektal kanserlerde artar."
+   },
+   {
+    "terim": "AFP",
+    "aciklama": "Hepatosellüler karsinomda artar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-FB216174",
+  "anki_guid": "E4A+WL!G=S",
+  "upstream_nid": 1793898671110,
+  "status": "raw",
+  "text": "Anal kanal kanserleri kadınlarda daha sık izlenir, histopatolojik olarak en sık {{c1::adenokarsinom::Klinik tanı / Belirteç / Tedavi}} görülür ve tedavi protokolünde eş zamanlı kemoradyoterapi yer alır.",
+  "spot": "Anal kanalın alt kısmı skuamöz, üst kısmı kolumnar epitel içerir.",
+  "ayirici": [
+   {
+    "terim": "Skuamöz Hücreli Karsinom",
+    "aciklama": "Anal kanalın en sık görülen kanseridir."
+   },
+   {
+    "terim": "Melanom",
+    "aciklama": "Anal bölgede nadir görülen agresif bir tümördür."
+   }
+  ],
+  "kodlama": "Anal kanal kanseri = Skuamöz hücreli karsinom (en sık).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-349AC53C",
+  "anki_guid": "q#{:v{Zskm",
+  "upstream_nid": 1793917046871,
+  "status": "raw",
+  "text": "Gastrointestinal sistem, akciğer ve meme malignitelerinde yaygın olarak yükselen ancak organ spesifik olmayan karsinoembriyonik antijen {{c1::CEA::Tümör Belirteci}} olarak bilinir.",
+  "spot": "Embriyonik dönemde eksprese edilen ancak erişkin dokularda düzeyi düşük olan bir glikoproteindir.",
+  "ayirici": [
+   {
+    "terim": "CEA",
+    "aciklama": "Kolorektal kanser takibi"
+   },
+   {
+    "terim": "CA 125",
+    "aciklama": "Over kanseri"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-73D3355D",
+  "anki_guid": "Nq{8^X~-",
+  "upstream_nid": 1793960763345,
+  "status": "raw",
+  "text": "Karsinoid sendromda, tümör hücrelerinden aşırı miktarda {{c1::serotonin::Nörotransmitter}} salgılanması sonucu flushing, diyare ve bronkokonstriksiyon görülür.",
+  "spot": "Tümörden aşırı serotonin salınımı, sistemik etkilerle flushing ve diyare tablosuna yol açar.",
+  "ayirici": [
+   {
+    "terim": "Feokromositoma",
+    "aciklama": "Katekolamin artışı ile hipertansiyon ve taşikardi yapan tümördür."
+   },
+   {
+    "terim": "VIPoma",
+    "aciklama": "Vazoaktif intestinal peptid artışı ile sulu diyare yapan tümördür."
+   }
+  ],
+  "kodlama": "Karsinoid = Flushing, Diyare, Bronkokonstriksiyon.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi",
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-05BC9FD4",
+  "anki_guid": "A~a%{h8RUB",
+  "upstream_nid": 1794002851648,
+  "status": "raw",
+  "text": "Hodgkin lenfoma evrelemesinde en duyarlı ve güncel görüntüleme yöntemi {{c1::Pozitif emisyon tomografisi (PET-CT)::Klinik tanı / Belirteç / Tedavi}} olup, tümör yükü belirteçleri olarak {{c2::Beta 2 mikroglobulin ve LDH::Klinik tanı / Belirteç / Tedavi}} kullanılır.",
+  "spot": "Ann-Arbor evreleme sistemi tedavi planlamasında temel oluşturur ve organ tutulumlarının saptanmasında moleküler görüntüleme önem taşır.",
+  "ayirici": [
+   {
+    "terim": "Evre I",
+    "aciklama": "Tek lenf nodu bölgesi tutulumu"
+   },
+   {
+    "terim": "Evre IV",
+    "aciklama": "Yaygın ekstranodal organ tutulumu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-6BC20033",
+  "anki_guid": "Qgr}c_^ZRz",
+  "upstream_nid": 1794002911666,
+  "status": "raw",
+  "text": "Karsinoid sendrom tablosunda seratonin salınımı ve metastazlara bağlı olarak en sık {{c1::karaciğer::Anatomik Bölge}} tutulumu ve flushing gözlenir.",
+  "spot": "Nöroendokrin tümörlerin VCI veya KC metastazı ile sistemik dolaşıma girmesiyle bulgu verir.",
+  "ayirici": [
+   {
+    "terim": "Sağ kalp kapakları",
+    "aciklama": "Uzun süreli maruziyette fibrotik tutulur."
+   },
+   {
+    "terim": "Böbrek",
+    "aciklama": "Karsinoid sendromda direkt hedef değildir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi",
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-2B36DD16",
+  "anki_guid": "cV&l:HQU*?",
+  "upstream_nid": 1794003151593,
+  "status": "raw",
+  "text": "Metastatik kolon kanserinde tedavi planlamasında bakılan önemli prediktif genetik testler arasında {{c1::K-Ras::Klinik tanı / Belirteç / Tedavi}}, N-Ras, BRAF ve {{c2::HER-2::Klinik tanı / Belirteç / Tedavi}} yer almaktadır.",
+  "spot": "Hedefe yönelik tedavilerin seçimi için bu genlerin mutasyon veya ekspresyon durumlarının bilinmesi zorunludur.",
+  "ayirici": [
+   {
+    "terim": "",
+    "aciklama": "MSI yüksek tümörlerde immünoterapi tercih edilir."
+   },
+   {
+    "terim": "",
+    "aciklama": "RAS mutasyonu olanlarda anti-EGFR ajanlar etkisizdir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-ACC18932",
+  "anki_guid": "x:k>Ce<k[~",
+  "upstream_nid": 1794003151613,
+  "status": "raw",
+  "text": "Nöroendokrin tümörlerin tanı ve takibinde en duyarlı genel tümör belirteçlerinden biri olan {{c1::Kromogranin A::Tümör Belirteci}} kullanımı klinik pratikte sıklıkla tercih edilir.",
+  "spot": "Nöroendokrin hücrelerden salgılanan bu protein hormonlarla birlikte granüllerde depolanır.",
+  "ayirici": [
+   {
+    "terim": "AFP",
+    "aciklama": "Hepatosellüler kanser ve germ hücreli tümörlerde yüksektir."
+   },
+   {
+    "terim": "CA-125",
+    "aciklama": "Over kanseri markeridir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::04_Solunum_Sistemi_ve_Hematopatoloji::01_Obstrüktif_Restriktif_Akciğer_Hastalıkları_ve_Akciğer_Tümörleri",
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-85DEFA06",
+  "anki_guid": "hO*lqySGzi",
+  "upstream_nid": 1794003151622,
+  "status": "raw",
+  "text": "Kolon, pankreas ve meme kanserlerinde yaygın olarak eksprese edilen ve prognoz takibinde kullanılan geniş spektrumlu belirteç {{c1::Karsinoembriyonik antijen (CEA)::Tümör Belirteci}} olarak bilinir.",
+  "spot": "CEA, fetal dönemde üretilen ancak erişkinde bazı kanserlerde tekrar eksprese edilen glikoproteindir.",
+  "ayirici": [
+   {
+    "terim": "CA 19-9",
+    "aciklama": "Pankreas kanseri için daha spesifik belirteçtir."
+   },
+   {
+    "terim": "CA 125",
+    "aciklama": "Over kanseri takibinde kullanılan belirteçtir."
+   }
+  ],
+  "kodlama": "CEA = Kolon, Pankreas, Meme kanseri takibi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-CAAB6C68",
+  "anki_guid": "QgPKTaBp;H",
+  "upstream_nid": 1794003151651,
+  "status": "raw",
+  "text": "Metastatik renal hücreli kanser prognostik skorlamalarında (Heng ve MSKCC) kullanılan parametreler arasında düşük hemoglobin, yüksek LDH, yüksek kalsiyum ve {{c1::hipertansiyon::Klinik Parametre}} yer almaz.",
+  "spot": "Sistemik tedavinin etkinliğini öngörmek için performans skoru ve laboratuvar parametreleri derecelendirilir.",
+  "ayirici": [
+   {
+    "terim": "",
+    "aciklama": "Karnofsky performans durumu ve tedaviye kadar geçen süre skorlamaya dahildir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler",
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-E266D0D7",
+  "anki_guid": "vRRg[9V3CJ",
+  "upstream_nid": 1794003151662,
+  "status": "raw",
+  "text": "Meme kanserinde prediktif ve prognostik değerlendirmede kullanılan önemli testler arasında {{c1::Östrojen ve progesteron reseptörü::Klinik tanı / Belirteç / Tedavi}} ile {{c2::HER-2 ekspresyonu::Klinik tanı / Belirteç / Tedavi}} rutin olarak incelenir.",
+  "spot": "Hormon reseptör pozitifliği hormonal tedavi şansı sağlarken, HER-2 pozitifliği anti-HER2 antikor tedavilerine yanıtı belirler.",
+  "ayirici": [
+   {
+    "terim": "",
+    "aciklama": "Kolon kanserinde CEA, küçük hücreli dışı akciğer kanserinde EGFR mutasyonları prediktiftir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-E732CE98",
+  "anki_guid": "ABiH2IK)K$",
+  "upstream_nid": 1794003151666,
+  "status": "raw",
+  "text": "Metastatik renal hücreli kanser hastalarında prognoz belirlenirken {{c1::karnofsky performans durumu::Klinik Skor}}, hemoglobin düzeyi ve tanıdan sistemik tedaviye kadar geçen süre dikkate alınır.",
+  "spot": "Hastalığın agresif seyrini ve hastanın fizyolojik rezervini gösteren bu parametreler sağkalım öngörüsünde temeldir.",
+  "ayirici": [
+   {
+    "terim": "Hipertansiyon varlığı",
+    "aciklama": "RCC prognostik skorlama sistemlerinde yer almaz."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler",
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-BEA34406",
+  "anki_guid": "pAF-v.XuN.",
+  "upstream_nid": 1794003151671,
+  "status": "raw",
+  "text": "İnmemiş testis tanılı hastada gelişebilecek non-seminomatöz germ hücreli testis kanserinin takibinde en sık kullanılan tümör belirteci {{c1::Alfa-fetoprotein (AFP)::Tümör Belirteci}} ve beta-hCG'dir.",
+  "spot": "Germ hücreli tümörlerin evrelenmesi ve tedavi yanıtının izlenmesinde bu serum markerleri altın standarttır.",
+  "ayirici": [
+   {
+    "terim": "PSA",
+    "aciklama": "Prostat kanserine özgüdür."
+   },
+   {
+    "terim": "CA 19-9",
+    "aciklama": "Pankreas kanserinde yükselir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-6ED4E136",
+  "anki_guid": "I:.;WIQ7=?",
+  "upstream_nid": 1794003190243,
+  "status": "raw",
+  "text": "Metastatik küçük hücreli dışı akciğer kanserinde hedefli tedavi seçimi için EGFR mutasyonu, ALK gen yeniden düzenlenmesi ve {{c1::ROS-1 gen füzyonları::Klinik tanı / Belirteç / Tedavi}} taranmalıdır.",
+  "spot": "Sürücü mutasyonların varlığı hedefe yönelik tirozin kinaz inhibitörlerinin birinci basamakta kullanım endikasyonunu belirler.",
+  "ayirici": [
+   {
+    "terim": "PD-L1",
+    "aciklama": "İmmünoterapi yanıtı için bakılır"
+   },
+   {
+    "terim": "P53",
+    "aciklama": "Sürücü hedefli ilaç adayı değildir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-74AF6B04",
+  "anki_guid": "HN^Ma-9$=4",
+  "upstream_nid": 1794003213699,
+  "status": "raw",
+  "text": "Metastatik kolon kanseri tedavisinde MSI yüksekliği saptanan hastalara uygulanabilen ve tedavi başarısını artıran modalite {{c1::immünoterapi::Klinik tanı / Belirteç / Tedavi}} yaklaşımıdır.",
+  "spot": "Mikrosatellit instabilitesi yüksek olan tümörlerde immün kontrol noktası inhibitörleri etkili bir tedavi seçeneğidir.",
+  "ayirici": [
+   {
+    "terim": "Sitotoksik kemoterapi",
+    "aciklama": "Alternatif yaklaşımdır."
+   },
+   {
+    "terim": "Anti-EGFR",
+    "aciklama": "Wild tip gerektirir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-08C672CB",
+  "anki_guid": "uG;1RD;#PP",
+  "upstream_nid": 1794003213754,
+  "status": "raw",
+  "text": "Akciğer skuamöz hücreli kanser vakalarında paraneoplastik hiperkalseminin en sık gelişim mekanizması ve sorumlu mediyatör {{c1::PTH-rP::Klinik tanı / Belirteç / Tedavi}} peptididir.",
+  "spot": "Tümör hücreleri tarafından salgılanan paratiroid hormon peptid sistemik kalsiyum yüksekliğine yol açar.",
+  "ayirici": [
+   {
+    "terim": "1,25-dihidroksi D vitamini",
+    "aciklama": "Lenfomalarda görülür."
+   },
+   {
+    "terim": "Kalsitonin",
+    "aciklama": "Tiroid medüller kanser belirtecidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::02_Tiroid_Paratiroid_Kalsitonin_ve_D_Vitamini_Fizyolojisi",
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-B3FB87EF",
+  "anki_guid": "P>w)H(h;2[",
+  "upstream_nid": 1794003213759,
+  "status": "raw",
+  "text": "Küçük hücreli akciğer kanseri (KHAK) ile en sık ilişkilendirilen paraneoplastik endokrin sendromlar arasında uygunsuz ADH salınımı, Eaton-Lambert sendromu ve {{c1::ektopik ACTH::Klinik tanı / Belirteç / Tedavi}} sendromu yer alır.",
+  "spot": "KHAK nöroendokrin kökenli bir tümör olduğu için çok sayıda ektopik hormon sentezleme kapasitesine sahiptir.",
+  "ayirici": [
+   {
+    "terim": "PTH-rP",
+    "aciklama": "Skuamöz hücreli kanserle birliktedir."
+   },
+   {
+    "terim": "Hiperkalemi",
+    "aciklama": "Paraneoplastik bulgu değildir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::04_Solunum_Sistemi_ve_Hematopatoloji::01_Obstrüktif_Restriktif_Akciğer_Hastalıkları_ve_Akciğer_Tümörleri",
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-B6C3967C",
+  "anki_guid": "hFW#|-S@v?",
+  "upstream_nid": 1794003251762,
+  "status": "raw",
+  "text": "Miyastenia gravis hastalarında en sık ilişkili tümör {{c1::Timoma::Malignite}}, ilişkili otoantikor ise {{c2::postsinaptik asetilkolin reseptörleri::Antikor}} olarak bilinir.",
+  "spot": "Nöromüsküler kavşaktaki reseptörlere karşı gelişen antikorlar iletimi bloke ederek kas güçsüzlüğü yapar.",
+  "ayirici": [
+   {
+    "terim": "Lambert-Eaton",
+    "aciklama": "Presipitik kalsiyum kanal antikorları"
+   },
+   {
+    "terim": "Küçük hücreli akciğer kanseri",
+    "aciklama": "LE sendromu ile ilişkilidir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-69D878E6",
+  "anki_guid": "@AJ+&Sd)+",
+  "upstream_nid": 1794003251767,
+  "status": "raw",
+  "text": "Eritropoetin salgılayarak sekonder polisitemiye yol açan maligniteler arasında renal hücreli kanser ve {{c1::hepatoselüler kanser::Malignite}} ile {{c2::serebellar hemanjioblastom::Malignite}} yer alır.",
+  "spot": "Bu tümörler doğrudan ektopik EPO sentezleyerek kemik iliğinde eritropoezi uyarır.",
+  "ayirici": [
+   {
+    "terim": "Meme kanseri",
+    "aciklama": "Ektopik EPO salgılamaz"
+   },
+   {
+    "terim": "Menenjioma",
+    "aciklama": "EPO salgılamaz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C4D07957",
+  "anki_guid": "s|6!<6qCqC",
+  "upstream_nid": 1794003251788,
+  "status": "raw",
+  "text": "Onkönöral antikorlardan Anti-Hu ile en sık ilişkili paraneoplastik limbik ensefalit nedeni olan malignite {{c1::küçük hücreli akciğer kanseri::Malignite}} olarak saptanır.",
+  "spot": "Nöronal antijenlere karşı çapraz reaksiyon gösteren antikorlar santral sinir sisteminde inflamasyon yapar.",
+  "ayirici": [
+   {
+    "terim": "Meme kanseri",
+    "aciklama": "Farklı paraneoplastik tablolar yapabilir"
+   },
+   {
+    "terim": "Kolon adenokarsinomu",
+    "aciklama": "Limbik ensefalit sık değildir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::04_Solunum_Sistemi_ve_Hematopatoloji::01_Obstrüktif_Restriktif_Akciğer_Hastalıkları_ve_Akciğer_Tümörleri",
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-ABFD3B18",
+  "anki_guid": "G~?itDxP7:",
+  "upstream_nid": 1794003251813,
+  "status": "raw",
+  "text": "İleri yaşta ANA negatif, steroid tedavisine yanıt vermeyen inflamatuvar miyozit varlığında akla ilk olarak {{c1::paraneoplastik miyozit::Malignite}} ve gizli malignite gelmelidir.",
+  "spot": "Dermatomiyozit ve polimiyozit tabloları özellikle yaşlı hastalarda altta yatan solid organ tümörlerinin bulgusu olabilir.",
+  "ayirici": [
+   {
+    "terim": "Sistemik lupus eritematozus",
+    "aciklama": "ANA pozitiftir"
+   },
+   {
+    "terim": "Romatoid artrit",
+    "aciklama": "Eklem tutulumu ön plandadır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::02_İmmünopatoloji_ve_Neoplazi::02_Neoplazi_Karsinogenez_Onkojenler_ve_Tümör_Süpresör_Genler",
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-DD38E352",
+  "anki_guid": "Ga7Zt[_%;y",
+  "upstream_nid": 1794003251827,
+  "status": "raw",
+  "text": "Paraneoplastik hipoglisemiden sorumlu ana mediatör insülin büyüme faktörü-2 olup bu durum en sık {{c1::mezankimal tümörler::Malignite}} ile ilişkilidir.",
+  "spot": "IGF-2'nin büyük formlarının tümörler tarafından aşırı üretimi glukoz kullanımını artırarak açlık hipoglisemisi yapar.",
+  "ayirici": [
+   {
+    "terim": "FGF-23",
+    "aciklama": "Onkojenik osteomalaziden sorumludur"
+   },
+   {
+    "terim": "Parathormon",
+    "aciklama": "Hiperkalsemiye neden olur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::02_İmmünopatoloji_ve_Neoplazi::02_Neoplazi_Karsinogenez_Onkojenler_ve_Tümör_Süpresör_Genler",
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-1B43FD41",
+  "anki_guid": "P2pAi>P>3&",
+  "upstream_nid": 1794003541966,
+  "status": "raw",
+  "text": "Meme kanseri gibi solid tümör zemininde gelişen paraneoplastik nefrotik sendromun en sık nedeni {{c1::membranöz nefropati::Glomerüler hastalık}} iken, lenfomalarda {{c2::minimal lezyon hastalığı::Glomerüler hastalık}} daha sık görülür.",
+  "spot": "Solid tümörler ve lenfomalar farklı glomerüler patolojileri tetikler.",
+  "ayirici": [
+   {
+    "terim": "FSGS",
+    "aciklama": "HIV ve obezite ile ilişkili nefrotik sendromdur."
+   },
+   {
+    "terim": "IgA Nefropatisi",
+    "aciklama": "Üst solunum yolu enfeksiyonu sonrası gelişir."
+   }
+  ],
+  "kodlama": "Solid = Membranöz, Lenfoma = Minimal lezyon.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-5A43A9DB",
+  "anki_guid": "E#?R)q3%2M",
+  "upstream_nid": 1794003721775,
+  "status": "raw",
+  "text": "Kırılganlık (frailty) sendromunun fenotipik kriterleri arasında {{c1::istemsiz kilo kaybı::Kriter}}, {{c2::yorgunluk (tükenmişlik) hissi::Kriter}}, {{c3::düşük yürüme hızı::Kriter}} ve {{c4::fiziksel aktivitede azalma::Kriter}} yer alır.",
+  "spot": "Yaşlılarda fizyolojik rezervlerin azalması, stresörlere karşı yanıt verme kapasitesini düşürerek kırılganlığa yol açar.",
+  "ayirici": [
+   {
+    "terim": "Sarkopeni",
+    "aciklama": "Sadece kas kütlesi ve gücündeki azalmayı ifade eder."
+   },
+   {
+    "terim": "Demans",
+    "aciklama": "Bilişsel fonksiyon kaybıdır, fiziksel kırılganlıktan farklıdır."
+   }
+  ],
+  "kodlama": "Kırılganlık = Kilo kaybı + Yorgunluk + Yavaşlık + Güçsüzlük.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-E104B391",
+  "anki_guid": "wA&<,q7h>.",
+  "upstream_nid": 1794003841778,
+  "status": "raw",
+  "text": "Standart EKG kağıdında {{c1::25 mm/sn::Kağıt hızı}} hızında bir küçük kare {{c2::0.04 saniye::Zaman birimi}} süreye tekabül eder.",
+  "spot": "Standart EKG hızında 1 mm'lik küçük kare 0.04 saniyeye karşılık gelir.",
+  "ayirici": [
+   {
+    "terim": "50 mm/sn",
+    "aciklama": "Hız iki katına çıkarsa küçük kare 0.02 saniye olur."
+   },
+   {
+    "terim": "10 mm/mV",
+    "aciklama": "Standart voltaj kalibrasyonu, 1 büyük kare 0.5 mV'tur."
+   }
+  ],
+  "kodlama": "25 mm/sn = 1 küçük kare 0.04 saniye.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A941F210",
+  "anki_guid": "gnzOzzSg6x",
+  "upstream_nid": 1794003879317,
+  "status": "raw",
+  "text": "Endomiyokardiyal biyopsi bir {{c1::tanı yöntemi::Klinik tanı / Belirteç / Tedavi}} olup, tedavi edici bir {{c2::kateter uygulaması::Klinik tanı / Belirteç / Tedavi}} değildir.",
+  "spot": "Biyopsi doku tanısı için kullanılırken, balon anjiyoplasti veya kapak replasmanı tedavi edici girişimlerdir.",
+  "ayirici": [
+   {
+    "terim": "Aort kapak replasmanı",
+    "aciklama": "Tedavi edici"
+   },
+   {
+    "terim": "Aritmi ablasyonu",
+    "aciklama": "Tedavi edici"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-3BC65D28",
+  "anki_guid": "wiK{~AFG=,",
+  "upstream_nid": 1794004471604,
+  "status": "raw",
+  "text": "Malign ventriküler aritmilerin hem primer hem de sekonder profilaksisinde en etkili tedavi yöntemi {{c1::İmplante edilebilir kardiyoverter defibrilatör::Klinik tanı / Belirteç / Tedavi}} kullanımıdır.",
+  "spot": "ICD cihazları, ölümcül aritmileri anında tespit ederek şok tedavisi ile sinüs ritmini geri döndürür.",
+  "ayirici": [
+   {
+    "terim": "Pacemaker",
+    "aciklama": "Bradikardi tedavisi"
+   },
+   {
+    "terim": "Ablasyon",
+    "aciklama": "Odak aritmi tedavisi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-E2EC2560",
+  "anki_guid": "t*nTDKIdB&",
+  "upstream_nid": 1794004501778,
+  "status": "raw",
+  "text": "{{c1::Karsinoid sendrom::Klinik tablo / Hastalık}} hastalarında salgılanan vazoaktif aminler, özellikle {{c2::sağ kalp kapakçıkları::Anatomik Bölge}} üzerinde fibrozise yol açarak yetmezlik veya darlık yapabilir.",
+  "spot": "Serotonin ve diğer vazoaktif maddeler, akciğerlerde inaktive edilmeden önce sağ kalp boşluklarında fibrotik değişikliklere neden olur.",
+  "ayirici": [
+   {
+    "terim": "Feokromasitoma",
+    "aciklama": "Vazokonstrüksiyon ve hipertansiyon"
+   },
+   {
+    "terim": "Karsinoid sendrom",
+    "aciklama": "Vazodilatasyon ve flushing"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi",
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-516ACD50",
+  "anki_guid": "egp{TZeGHy",
+  "upstream_nid": 1794005131616,
+  "status": "raw",
+  "text": "Venom anafilaksisinden korunmada en etkin yöntem {{c1::immünoterapi::Tedavi Yöntemi}} iken, akut dönemde ilk tercih edilen tedavi {{c2::adrenalin::Tedavi Yöntemi}} uygulamasıdır.",
+  "spot": "İmmünoterapi desensitizasyon sağlayarak uzun vadeli koruma sağlar.",
+  "ayirici": [
+   {
+    "terim": "Adrenalin",
+    "aciklama": "Akut anafilaksi tedavisi"
+   },
+   {
+    "terim": "İmmünoterapi",
+    "aciklama": "Profilaktik tedavi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-8085E02B",
+  "anki_guid": "M?n9,m^wUB",
+  "upstream_nid": 1794006061753,
+  "status": "raw",
+  "text": "Hepatosellüler karsinomun tipik dinamik BT/MR bulgusu {{c1::erken arteriyel fazda kontrast tutulumu::Radyolojik bulgu}} ve {{c2::geç fazda wash-out (temizlenme)::Radyolojik bulgu}} fenomenidir.",
+  "spot": "Tümörün beslenmesinin hepatik arterden sağlanması ve venöz drenajın hızlı olması bu görünümü oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Fokal nodüler hiperplazi",
+    "aciklama": "Arteriyel geç fazda santral skar kontrastlanması"
+   },
+   {
+    "terim": "Hemanjiyom",
+    "aciklama": "Periferik kontrastlanma"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-E744D2B5",
+  "anki_guid": "KtS}BqnM|g",
+  "upstream_nid": 1794006331609,
+  "status": "raw",
+  "text": "Ameliyat edilmiş kolon kanseri hastalarında nüks takibinde en sık kullanılan tümör belirteci {{c1::CEA::Tümör Belirteci}} iken, over kanserlerinde {{c2::CA-125::Tümör Belirteci}} tercih edilir.",
+  "spot": "CEA, adenokarsinomların takibinde duyarlı ancak tarama için spesifik olmayan bir belirteçtir.",
+  "ayirici": [
+   {
+    "terim": "CA 19-9",
+    "aciklama": "Pankreas ve safra yolu kanserlerinde kullanılır."
+   },
+   {
+    "terim": "CA 15-3",
+    "aciklama": "Meme kanseri takibinde kullanılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-069D5AD1",
+  "anki_guid": "tCIviwxpfl",
+  "upstream_nid": 1794006481865,
+  "status": "raw",
+  "text": "Sağlık bakımı ilişkili pnömoni (SBİP) tanımı için son 90 gün içinde {{c1::48 saatten fazla hastanede yatış::Risk faktörü}} veya {{c2::hemodiyaliz merkezinde tedavi::Risk faktörü}} öyküsü bulunması gerekir.",
+  "spot": "Sağlık bakımı ilişkili pnömoni, hastane ortamı ile temas öyküsü olan hastalarda gelişir.",
+  "ayirici": [
+   {
+    "terim": "Toplum Kökenli Pnömoni",
+    "aciklama": "Hastane teması olmayan, günlük yaşamda gelişen pnömonidir."
+   },
+   {
+    "terim": "Hastane Kökenli Pnömoni",
+    "aciklama": "Hastaneye yatıştan 48 saat sonra gelişen pnömonidir."
+   }
+  ],
+  "kodlama": "90 gün kuralı = SBİP.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-92CE6C15",
+  "anki_guid": "M%6QKrPE;R",
+  "upstream_nid": 1794006601782,
+  "status": "raw",
+  "text": "HIV enfeksiyonu tedavisinde tedavi başarısını ve viral yükü izlemek için en güvenilir yöntem {{c1::viral yük (RNA) ölçümü::laboratuvar testi}} yöntemidir.",
+  "spot": "Antiretroviral tedavi takibinde kanda HIV-RNA miktarının baskılanması tedavi başarısının en önemli göstergesidir.",
+  "ayirici": [
+   {
+    "terim": "ELISA",
+    "aciklama": "Tarama testi"
+   },
+   {
+    "terim": "Western Blot",
+    "aciklama": "Doğrulama testi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-D582B511",
+  "anki_guid": "x4z-C/*7d!",
+  "upstream_nid": 1794006751596,
+  "status": "raw",
+  "text": "Enterik ateşin birinci haftasında görülen {{c1::ateş-nabız diskordansı::Klinik Bulgusu}} (Faget belirtisi), nabzın ateşle orantılı yükselmemesi durumudur.",
+  "spot": "Yüksek ateşe rağmen nabzın beklenenden düşük seyretmesi tipik bir klinik bulgudur.",
+  "ayirici": [
+   {
+    "terim": "Lejyonella",
+    "aciklama": "Ateş-nabız diskordansı görülen bir diğer enfeksiyondur."
+   },
+   {
+    "terim": "Sıtma",
+    "aciklama": "Ateşle birlikte nabız artışı beklenen bir durumdur."
+   }
+  ],
+  "kodlama": "Faget = F- ateş, A- nabız, G- et (diskordans)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-769AE956",
+  "anki_guid": "A3D%oH%$Qm",
+  "upstream_nid": 1794006770617,
+  "status": "raw",
+  "text": "Hemodiyaliz hastalarında gelişen metastatik stafilokoksik enfeksiyonlarda tedavi süresi {{c1::dört hafta::Tedavi süresi}} olarak planlanmalı ve {{c2::intravasküler girişim bölgesi::Enfeksiyon odağı}} mutlaka değerlendirilmelidir.",
+  "spot": "İntravasküler cihazlar, stafilokokların biyofilm oluşturarak direnç kazanmasına ve sistemik yayılımına zemin hazırlar.",
+  "ayirici": [
+   {
+    "terim": "Vankomisin",
+    "aciklama": "Hastane kökenli stafilokoklarda ilk tercih"
+   },
+   {
+    "terim": "Sefazolin",
+    "aciklama": "Toplum kökenli stafilokoklarda ilk tercih"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-2247072E",
+  "anki_guid": "OiTYSD|O-X",
+  "upstream_nid": 1794040608584,
+  "status": "raw",
+  "text": "Pankreasın kistik neoplazmlarından {{c1::müsinöz kistik neoplazmda::Cerrahi patoloji / Yaklaşım}} kist içi CEA ve CA 19-9 seviyeleri yüksekken, {{c2::psödokistte::Komplikasyon}} bu tümör belirteçleri normal/düşüktür.",
+  "spot": "Müsinöz kistlerde tümör belirteçleri yüksekken, psödokistlerde bu değerler düşüktür.",
+  "ayirici": [
+   {
+    "terim": "Seröz kistadenom",
+    "aciklama": "CEA düzeyi düşük olan benign kistik lezyondur."
+   },
+   {
+    "terim": "IPMN",
+    "aciklama": "CEA düzeyi yüksek olan ve kanalla ilişkili lezyondur."
+   }
+  ],
+  "kodlama": "Müsinöz = CEA yüksek.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-C6A24EE5",
+  "anki_guid": "L*:g|.+gX)",
+  "upstream_nid": 1794051129900,
+  "status": "raw",
+  "text": "Yolk kesi tümörlerinin tanı ve takibinde kullanılan, vakaların çoğunda saptanan spesifik tümör markerı {{c1::alfa fetoprotein::Tümör Markerı}} molekülüdür.",
+  "spot": "Yolk kesisi tümörleri beta hCG salgılamaz, karakteristik olarak alfa fetoprotein yüksekliği ile seyreder.",
+  "ayirici": [
+   {
+    "terim": "Beta hCG",
+    "aciklama": "Koryokarsinomda yüksek marker"
+   },
+   {
+    "terim": "CA-125",
+    "aciklama": "Epitelyal over tümör markerı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-FF1E220C",
+  "anki_guid": "nKOGxGq_q0",
+  "upstream_nid": 1794057431766,
+  "status": "raw",
+  "text": "Karsinoid tümörlerde {{c1::serotonin::Klinik tanı / Belirteç / Tedavi}} metaboliti olan {{c2::5-hidroksi indol asetik asit::Klinik tanı / Belirteç / Tedavi}} idrarda ölçülerek tanı konulur.",
+  "spot": "Enterokromaffin hücrelerden köken alan tümörler aşırı serotonin salgılayarak karsinoid sendroma yol açar.",
+  "ayirici": [
+   {
+    "terim": "Vanil mandelik asit",
+    "aciklama": "Feokromasitoma tanısında kullanılır."
+   },
+   {
+    "terim": "Kortizol",
+    "aciklama": "Cushing hastalığı tanısında kullanılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-D42A0BD2",
+  "anki_guid": "y2s#e+uO=L",
+  "upstream_nid": 1794057518112,
+  "status": "raw",
+  "text": "Gebelerde asemptomatik bakteriüri saptanması durumunda {{c1::tedavi::Klinik Yaklaşım}} endikasyonu varken, {{c2::nötropenik hastalar::Klinik tanı / Belirteç / Tedavi}} dışında asemptomatik bakteriürinin tedavi edilmesi gerekmez.",
+  "spot": "Gebelik, üriner sistemin anatomik ve fizyolojik değişiklikleri nedeniyle piyelonefrit riskini artırır, bu nedenle asemptomatik bakteriüri bile tedavi edilmelidir.",
+  "ayirici": [
+   {
+    "terim": "Gebelik",
+    "aciklama": "Tedavi şarttır"
+   },
+   {
+    "terim": "Diyabet",
+    "aciklama": "Tedavi şarttır"
+   },
+   {
+    "terim": "Renal transplant",
+    "aciklama": "Tedavi şarttır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-63BF7E30",
+  "anki_guid": "Q+U}t1)4Dt",
+  "upstream_nid": 1794057579427,
+  "status": "raw",
+  "text": "HIV tedavisinde kullanılan {{c1::viral yük::Klinik tanı / Belirteç / Tedavi}} ölçümü, tedavi yanıtını izlemede kullanılan en duyarlı ve güvenilir {{c2::moleküler::Test Yöntemi}} yöntemdir.",
+  "spot": "RT-PCR ile kanda dolaşan HIV RNA miktarının kantitatif ölçümü, antiretroviral tedavinin etkinliğini doğrudan gösterir.",
+  "ayirici": [
+   {
+    "terim": "ELISA",
+    "aciklama": "Tarama testi"
+   },
+   {
+    "terim": "Western Blot",
+    "aciklama": "Doğrulama testi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-496639C2",
+  "anki_guid": "AYCWqA<A5B",
+  "upstream_nid": 1794058001730,
+  "status": "raw",
+  "text": "Ameliyat edilmiş kolon kanserinde cerrahi sonrası hastalık nüksünü erken belirlemede en sık kullanılan tümör belirteci {{c1::CEA::Tümör belirteci}} olarak bilinir.",
+  "spot": "Karsinoembriyojenik antijen, kolorektal adenokarsinomların takibinde ve rekürrenslerin erken saptanmasında değerlidir.",
+  "ayirici": [
+   {
+    "terim": "CA 125",
+    "aciklama": "Over kanseri belirteci"
+   },
+   {
+    "terim": "CA 19-9",
+    "aciklama": "Pankreas ve safra yolları kanserleri"
+   },
+   {
+    "terim": "AFP",
+    "aciklama": "Hepatoselüler karsinom"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-E6339499",
+  "anki_guid": "rpvN$qu^TW",
+  "upstream_nid": 1794673424636,
+  "status": "raw",
+  "text": "Hematüri ile başvuran ve görüntülemede mesane kitlesi saptanan hastalarda ilk basamak tanı ve tedavi yöntemi {{c1::transüretral rezeksiyon::Klinik tanı / Belirteç / Tedavi}} işlemidir.",
+  "spot": "Tümörün hem doku tanısı hem de evrelemesi için rezeke edilmesi.",
+  "ayirici": [
+   {
+    "terim": "TUR-M",
+    "aciklama": "Tanı ve tedavi"
+   },
+   {
+    "terim": "Sistostomi",
+    "aciklama": "İdrar drenajı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-E7D21EC9",
+  "anki_guid": "b1&^g.*T&r",
+  "upstream_nid": 1794673425007,
+  "status": "raw",
+  "text": "Kompleks atipili endometriyal hiperplazi saptanan hastalarda, malignite riski nedeniyle standart tedavi yaklaşımı {{c1::histerektomi::Cerrahi Yöntem}}'dir.",
+  "spot": "Kompleks atipili hiperplazi, endometriyal kanser için prekürsör bir lezyon kabul edilir.",
+  "ayirici": [
+   {
+    "terim": "Basit Hiperplazi",
+    "aciklama": "Progesteron tedavisine iyi yanıt verir."
+   },
+   {
+    "terim": "Endometriyal Kanser",
+    "aciklama": "İnvazyon varlığı ile kesinleşir."
+   }
+  ],
+  "kodlama": "Atipili hiperplazi = Kanser öncüsü, histerektomi şart.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-F4C5F158",
+  "anki_guid": "i[HMS^=h^_",
+  "upstream_nid": 1794673425789,
+  "status": "raw",
+  "text": "Gastrointestinal sistem kaynaklı karsinoid tümörlerde, sistemik karsinoid sendrom gelişimi genellikle {{c1::karaciğer metastazı::Patolojik durum}} varlığına bağlıdır.",
+  "spot": "Tümörün salgıladığı vazoaktif maddelerin (serotonin vb.) portal dolaşımı bypass ederek sistemik dolaşıma geçmesi.",
+  "ayirici": [
+   {
+    "terim": "Rektal karsinoidler",
+    "aciklama": "Genellikle sendrom yapmazlar."
+   },
+   {
+    "terim": "Somatostatin analogları",
+    "aciklama": "Semptomatik tedavide ilk basamaktır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-E76C5AEA",
+  "anki_guid": "z#3x/w=AAN",
+  "upstream_nid": 1794673433754,
+  "status": "raw",
+  "text": "Solid organ nakli sonrası immünosupresif tedavi alan hastalarda {{c1::canlı atenüe::Aşı tipi}} aşıların uygulanması kontrendikedir.",
+  "spot": "İmmün yetmezlik zemininde aşı virüsünün hastalık yapma riski.",
+  "ayirici": [
+   {
+    "terim": "Kontrendike",
+    "aciklama": "Varicella-zoster, MMR"
+   },
+   {
+    "terim": "Güvenli",
+    "aciklama": "İnaktif aşılar (Pnömokok, Hepatit B)"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::07. Medikal Onkoloji::02. Paraneoplastik Sendromlar, Tümör Belirteçleri ve Kanser Tedavi İlkeleri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::07_Medikal_Onkoloji::02_Paraneoplastik_Sendromlar_Tümör_Belirteçleri_ve_Kanser_Tedavi_İlkeleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

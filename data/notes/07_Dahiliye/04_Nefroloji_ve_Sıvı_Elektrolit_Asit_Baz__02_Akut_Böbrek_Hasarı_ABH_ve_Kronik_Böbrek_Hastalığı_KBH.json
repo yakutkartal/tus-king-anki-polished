@@ -1,0 +1,2553 @@
+[
+ {
+  "id": "TK-DAH-E5FD155E",
+  "anki_guid": "Nnfy`To!Yo",
+  "upstream_nid": 1793886787366,
+  "status": "raw",
+  "text": "Akut konfüzyonel durum (deliryum) ayırıcı tanısında elektrolit ve metabolik paneller taranırken, {{c1::B12 vitamini::Klinik tanı / Belirteç / Tedavi}} düzeyi daha çok kronik seyirli demans araştırmasında önceliklidir.",
+  "spot": "Deliryum akut bir metabolik/toksik bozukluğu yansıtırken, B12 eksikliği subakut-kronik nöropsikiyatrik yıkıma yol açar.",
+  "ayirici": [
+   {
+    "terim": "Serum Sodyum",
+    "aciklama": "Hiponatremi akut deliryumun sık bir nedenidir."
+   },
+   {
+    "terim": "TSH",
+    "aciklama": "Tiroid fırtınası veya miksödem koması deliryum yapabilir."
+   }
+  ],
+  "kodlama": "Akut tablo = Elektrolit/Organ yetmezliği; Kronik tablo = Vitamin eksikliği",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH",
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::02_Anksiyete_OKB_Travma_TSSB_Somatoform_Yeme_Uyku_ve_Çocuk_Psikiyatrisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-EC5741F9",
+  "anki_guid": "w8K|K1p@6>",
+  "upstream_nid": 1793886787431,
+  "status": "raw",
+  "text": "Nefrotik düzeyde proteinüri ile başvuran bir hastada hipoalbüminemiye bağlı gelişen en belirgin fizik muayene bulgusu {{c1::yaygın ödem (anasarka)::Klinik Belirti}}'dir.",
+  "spot": "Plazma onkotik basıncının düşmesi sonucu sıvının interstisyel alana kaçması.",
+  "ayirici": [
+   {
+    "terim": "Hiperlipidemi",
+    "aciklama": "Karaciğerin protein kaybına yanıt olarak lipoprotein sentezini artırması."
+   },
+   {
+    "terim": "Hiperkoagülabilite",
+    "aciklama": "Antitrombin III kaybı sonucu tromboz riski."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-289E956B",
+  "anki_guid": "EF:gRyE^nc",
+  "upstream_nid": 1793886787475,
+  "status": "raw",
+  "text": "Diyabetik nefropatide, diğer kronik böbrek yetmezliği nedenlerinin aksine {{c1::böbrek boyutlarının korunması veya artması::Klinik tanı / Belirteç / Tedavi}} tipik bir radyolojik bulgudur.",
+  "spot": "Hiperfiltrasyon ve matriks birikimi nedeniyle böbrekler atrofiye uğramaz, aksine normalden büyük kalabilir.",
+  "ayirici": [
+   {
+    "terim": "Mikroalbüminüri",
+    "aciklama": "Nefropatinin en erken klinik belirtisidir."
+   },
+   {
+    "terim": "Retinopati",
+    "aciklama": "Tip 1 DM'de nefropatiye neredeyse her zaman eşlik eder."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-9A206C0C",
+  "anki_guid": "lkx&^X{AJi",
+  "upstream_nid": 1793886787481,
+  "status": "raw",
+  "text": "Kronik hemodiyaliz hastalarında anemi etiyolojisi araştırılırken, böbrek yetmezliğinde zaten yetersiz olduğu bilindiği için {{c1::eritropoietin düzeyi::Laboratuvar parametresi}} ölçümü rutin değildir.",
+  "spot": "KBY'de anemi temel olarak EPO eksikliğine bağlıdır; ölçüm tanısal ek katkı sağlamaz.",
+  "ayirici": [
+   {
+    "terim": "Ferritin",
+    "aciklama": "Demir depolarını değerlendirir."
+   },
+   {
+    "terim": "PTH",
+    "aciklama": "Sekonder hiperparatiroidizm kemik iliği fibrozisi yaparak anemiye katkıda bulunur."
+   },
+   {
+    "terim": "CRP",
+    "aciklama": "İnflamasyonun EPO direncine etkisini gösterir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-9233AE8C",
+  "anki_guid": "n4Amcz.$eI",
+  "upstream_nid": 1793897590941,
+  "status": "raw",
+  "text": "{{c1::von Hippel-Lindau::Patolojik bulgu / Gen / Tümör}} hastalığında renal hücreli karsinom gelişme riski oldukça yüksektir.",
+  "spot": "VHL gen mutasyonu sonucu HIF-1 alfa birikimi.",
+  "ayirici": [
+   {
+    "terim": "Hemanjioblastom",
+    "aciklama": "SSS tutulumu"
+   },
+   {
+    "terim": "Feokromositoma",
+    "aciklama": "Adrenal tutulum"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-3B7B51C6",
+  "anki_guid": "D#,?C&WD@[",
+  "upstream_nid": 1793897670591,
+  "status": "raw",
+  "text": "İdiyopatik membranöz nefropatili hastaların büyük çoğunluğunda serumda {{c1::M tipi fosfolipaz A2 reseptörü::Antijen}} antikorları saptanır.",
+  "spot": "Podosit yüzeyindeki antijenlere karşı gelişen otoimmün yanıt.",
+  "ayirici": [
+   {
+    "terim": "İlişkili Durum",
+    "aciklama": "Nefrotik sendrom"
+   },
+   {
+    "terim": "Tanı",
+    "aciklama": "Böbrek biyopsisi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-2D7A092C",
+  "anki_guid": "OYaplxJUtb",
+  "upstream_nid": 1793897735656,
+  "status": "raw",
+  "text": "Epidemik keratokonjunktivitin en sık etkeni {{c1::Adenovirus tip 8::Klinik tanı / Belirteç / Tedavi}}'tür.",
+  "spot": "Göz mukozasında epitel hasarı ve şiddetli inflamasyonla karakterizedir.",
+  "ayirici": [
+   {
+    "terim": "Herpesvirus",
+    "aciklama": "Dendritik ülser yapar"
+   },
+   {
+    "terim": "CMV",
+    "aciklama": "İmmün yetmezlikte görülür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-4D4067F9",
+  "anki_guid": "jSM4!D;Bqe",
+  "upstream_nid": 1793897896270,
+  "status": "raw",
+  "text": "Kienböck hastalığı, el bileğinde yer alan {{c1::lunatum::Klinik tanı / Belirteç / Tedavi}} kemiğinin avasküler nekrozu ile karakterizedir.",
+  "spot": "Lunatum kemiğinin kanlanmasının bozulması sonucu kemik dokusunun kollapsı ve ağrı gelişimi.",
+  "ayirici": [
+   {
+    "terim": "Skafoid",
+    "aciklama": "En sık kırılan karpal kemik"
+   },
+   {
+    "terim": "Navikula",
+    "aciklama": "Skafoidin eski adı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-CB36C84D",
+  "anki_guid": "Kn-(>wDRuL",
+  "upstream_nid": 1793898175238,
+  "status": "raw",
+  "text": "Prerenal akut böbrek hasarında böbrek perfüzyonu azaldığı için idrar konsantre edilir ve {{c1::idrar ozmolalitesi::Laboratuvar Parametresi}} genellikle 500 mOsm/kg üzerinde saptanır.",
+  "spot": "Prerenal durumda böbrek, suyu tutarak idrarı konsantre eder.",
+  "ayirici": [
+   {
+    "terim": "Renal ABH",
+    "aciklama": "İdrar konsantre edilemez, ozmolalite düşüktür."
+   },
+   {
+    "terim": "Postrenal ABH",
+    "aciklama": "Obstrüksiyon sonrası değişken ozmolalite görülür."
+   }
+  ],
+  "kodlama": "Prerenal = İdrar 'konsantre' (yoğun).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-6BEDF02C",
+  "anki_guid": "h<<O+kE_PJ",
+  "upstream_nid": 1793898292076,
+  "status": "raw",
+  "text": "Ani başlayan kolik tarzda böğür ağrısı, hematüri ve normal böbrek fonksiyon testleri ile başvuran hastada en olası tanı {{c1::nefrolitiyazis::Klinik tanı / Belirteç / Tedavi}} olarak değerlendirilmelidir.",
+  "spot": "Üreterde taşın yarattığı obstrüksiyon ve spazm ağrıya neden olur.",
+  "ayirici": [
+   {
+    "terim": "Akut piyelonefrit",
+    "aciklama": "Ateş ve lökositoz beklenir"
+   },
+   {
+    "terim": "Renal arter stenozu",
+    "aciklama": "Genellikle kronik hipertansiyon ile seyreder"
+   }
+  ],
+  "kodlama": "Kolik ağrı + hematüri = Taş hastalığı",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-6352204B",
+  "anki_guid": "k5XhEIWa{T",
+  "upstream_nid": 1793898292084,
+  "status": "raw",
+  "text": "Lupus nefriti, vaskülitler ve kriyoglobulinemi glomerülleri tutarak akut böbrek hasarına yol açarken, {{c1::rabdomiyoliz::Klinik tanı / Belirteç / Tedavi}} tübüler nekroz üzerinden hasar yapar.",
+  "spot": "Rabdomiyolizde miyoglobinin tübüllerde çökmesi akut tübüler nekroza (ATN) neden olur.",
+  "ayirici": [
+   {
+    "terim": "Granülomatöz polianjiitis",
+    "aciklama": "Küçük damar vasküliti"
+   },
+   {
+    "terim": "Henoch-Schönlein",
+    "aciklama": "IgA vasküliti"
+   }
+  ],
+  "kodlama": "Glomerüler tutulum = Proteinüri ve hematüri",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::02_Tübülointerstisyel_Kistik_ve_Tümöral_Böbrek_Mesane_Patolojisi",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-1532BEB0",
+  "anki_guid": "IokkkTj(_s",
+  "upstream_nid": 1793898461998,
+  "status": "raw",
+  "text": "Kronik böbrek hastalığında nefron kaybını hızlandıran temel faktörler arasında {{c1::proteinüri::Patolojik Belirti}}, dislipidemi ve asidoz yer alır.",
+  "spot": "Hiperfiltrasyon ve tubulointerstisyel hasar.",
+  "ayirici": [
+   {
+    "terim": "Proteinüri",
+    "aciklama": "Glomerüler hasarın en önemli göstergesi."
+   },
+   {
+    "terim": "Asidoz",
+    "aciklama": "Kemik ve kas metabolizmasını bozar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::08_Böbrek_ve_Sıvı_Elektrolit_Fizyolojisi::01_Glomerüler_Filtrasyon_GFH_Renal_Kan_Akımı_ve_Klirens",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-1862812A",
+  "anki_guid": "qS1ORC()>K",
+  "upstream_nid": 1793898479095,
+  "status": "raw",
+  "text": "Ortostatik proteinüri tanısında 24 saatlik idrar analizi yerine, sabah ilk idrar ile günün ilerleyen saatlerinde alınan idrarın karşılaştırıldığı {{c1::idrar protein/kreatinin oranı::Tanısal Test}} tercih edilir.",
+  "spot": "Ayakta durma ile gelişen lordoz, sol renal venin aort ile SMA arasında sıkışmasına (nutcracker fenomeni) yol açarak geçici proteinüriye neden olur.",
+  "ayirici": [
+   {
+    "terim": "Persistan proteinüri",
+    "aciklama": "Günün her saatinde idrarda protein saptanmasıdır."
+   },
+   {
+    "terim": "Asemptomatik proteinüri",
+    "aciklama": "Genellikle iyi prognozludur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-13C2748D",
+  "anki_guid": "CTEDWQ&;oi",
+  "upstream_nid": 1793898561871,
+  "status": "raw",
+  "text": "Otozomal dominant polikistik böbrek hastalığında (ADPKD) zamanla böbrek parankiminin yerini kistlerin almasıyla {{c1::böbrek boyutlarında artış::Klinik Bulgular}} izlenir.",
+  "spot": "PKD1 veya PKD2 gen mutasyonları epitel hücre proliferasyonunu tetikler.",
+  "ayirici": [
+   {
+    "terim": "İntrakraniyal anevrizma",
+    "aciklama": "En sık ölümcül böbrek dışı bulgudur."
+   },
+   {
+    "terim": "Çocukluk çağı",
+    "aciklama": "Genellikle erişkin yaşta bulgu verir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-4220FB0F",
+  "anki_guid": "JD}2^A*<AV",
+  "upstream_nid": 1793898671160,
+  "status": "raw",
+  "text": "Glomerüler hasarın erken dönemde tespiti ve takibi için idrarda ölçülen en temel protein {{c1::albümin::Protein}} molekülüdür.",
+  "spot": "Glomerüler bazal membran hasarı sonucu albümin idrara sızar ve erken hasarı gösterir.",
+  "ayirici": [
+   {
+    "terim": "Beta-2 Mikroglobülin",
+    "aciklama": "Tübüler hasarın göstergesidir."
+   },
+   {
+    "terim": "N-asetil-glukozaminidaz",
+    "aciklama": "Proksimal tübül hasarını gösterir."
+   }
+  ],
+  "kodlama": "Albüminüri = Glomerüler hasarın ilk göstergesi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-128C64FD",
+  "anki_guid": "P!rC/1Fb=b",
+  "upstream_nid": 1793898688822,
+  "status": "raw",
+  "text": "Hemodinamik olarak stabil olan ancak fizik muayenesi güvenilir olmayan künt batın travmalı hastalarda, intraabdominal serbest sıvı varlığında altın standart görüntüleme yöntemi {{c1::kontrastlı bilgisayarlı tomografi::Görüntüleme Yöntemi}}'dir.",
+  "spot": "BT, solid organ yaralanmalarını ve retroperitoneal alanı değerlendirmede ultrasonografiden üstündür.",
+  "ayirici": [
+   {
+    "terim": "FAST",
+    "aciklama": "Hızlı tarama, sıvı varlığını gösterir"
+   },
+   {
+    "terim": "BT",
+    "aciklama": "Organ hasarını derecelendirir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-979B659D",
+  "anki_guid": "mQOUgo6LuH",
+  "upstream_nid": 1793898688907,
+  "status": "raw",
+  "text": "Çocuklarda intraosseöz yol, damar yolu açılamayan durumlarda acil ilaç ve sıvı uygulaması için kullanılır; bu yol ile {{c1::tüm acil ilaçlar::Uygulama}} verilebilir.",
+  "spot": "Kemik iliği vasküler yapısı, sistemik dolaşıma hızlı geçiş sağlar.",
+  "ayirici": [
+   {
+    "terim": "İntraosseöz",
+    "aciklama": "Hızlı erişim"
+   },
+   {
+    "terim": "İntravenöz",
+    "aciklama": "Standart yol"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-FE9F8921",
+  "anki_guid": "hxV{^[W_%>",
+  "upstream_nid": 1793959955739,
+  "status": "raw",
+  "text": "Kronik böbrek yetmezliğine bağlı gelişen anemilerde, eritropoeitine yanıtı artırmak ve demir kullanım etkinliğini optimize etmek için {{c1::demir::Mineral desteği}} takviyesi eşlik etmelidir.",
+  "spot": "Eritropoez hızlandıkça demir tüketimi artar; ek demir desteği verilmezse fonksiyonel demir eksikliği ortaya çıkar.",
+  "ayirici": [
+   {
+    "terim": "Folik asit",
+    "aciklama": "Megaloblastik anemilerde kullanılır."
+   },
+   {
+    "terim": "B12 vitamini",
+    "aciklama": "Pernisiyöz anemide kullanılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-D867B617",
+  "anki_guid": "Dd.m_b0PJ/",
+  "upstream_nid": 1793960191650,
+  "status": "raw",
+  "text": "Fosfat bağlayıcı ajanlardan biri olan {{c1::Sevelamer::İlaç / Reseptör / Etki}}, gastrointestinal sistemde fosfatı bağlayarak kronik böbrek yetmezliğindeki hiperfosfateminin tedavisinde kullanılır.",
+  "spot": "Gastrointestinal kanalda diyetle alınan fosfatı bağlayarak sistemik emilimini engeller.",
+  "ayirici": [
+   {
+    "terim": "Kalsiyum Asetat",
+    "aciklama": "Fosfat bağlar ancak hiperkalsemi riski taşır."
+   },
+   {
+    "terim": "Alüminyum Hidroksit",
+    "aciklama": "Fosfat bağlar ancak nörotoksisite riski taşır."
+   }
+  ],
+  "kodlama": "Sevelamer = Fosfatı bağla, böbrek hastasında hiperfosfatemiyi önle.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-5083991D",
+  "anki_guid": "za9S_.b!eZ",
+  "upstream_nid": 1794002702066,
+  "status": "raw",
+  "text": "Retikülozitozda ve kemik iliğinde eritrosit üretiminin arttığını gösteren tablo {{c1::polikromazi::Morfolojik bulgu}} olarak adlandırılır.",
+  "spot": "Sitoplazmasında hala ribozom kalıntısı barındıran genç eritrositler yaymada farklı boyanma özelliği gösterir.",
+  "ayirici": [
+   {
+    "terim": "Howell-Jolly",
+    "aciklama": "Nükleer kalıntı"
+   },
+   {
+    "terim": "Heinz cisimciği",
+    "aciklama": "Denatüre hemoglobin"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-AA6358D2",
+  "anki_guid": "A<Y6W-OD.V",
+  "upstream_nid": 1794002702076,
+  "status": "raw",
+  "text": "Kronik böbrek yetmezliği, pirüvat kinaz eksikliği ve malnütrisyonda görülen eritrositler {{c1::ekinosit::Morfolojik bulgu}} adını alır.",
+  "spot": "Hücre membranındaki lipid dengesinin bozulması sonucunda düzenli dikensi çıkıntılar oluşur.",
+  "ayirici": [
+   {
+    "terim": "Akantosit",
+    "aciklama": "Düzensiz dikensi çıkıntılar"
+   },
+   {
+    "terim": "Şistosit",
+    "aciklama": "Miğfer hücre"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-D4FA6521",
+  "anki_guid": "D3u#[XBmQO",
+  "upstream_nid": 1794002881844,
+  "status": "raw",
+  "text": "Lökomoid reaksiyon tablosuna yol açabilen durumlar arasında en sık görülenler arasında şiddetli enfeksiyonlar, akut hemolitik reaksiyonlar ve {{c1::maligniteler::Hastalık grubu}} yer alır.",
+  "spot": "Kemik iliğinin reaktif olarak erken miyeloid elemanları periferik kana salması sonucunda lösemiyi taklit eden kan tablosu oluşur.",
+  "ayirici": [
+   {
+    "terim": "Hipersplenizm",
+    "aciklama": "Genellikle sitopenilere yol açar, lökomoid tablo yapmaz."
+   },
+   {
+    "terim": "Osteomiyelit",
+    "aciklama": "Lokal enfeksiyondur, sistemik reaksiyon tablosu sınırlıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-74D195DF",
+  "anki_guid": "JOjZRmP$y",
+  "upstream_nid": 1794002941941,
+  "status": "raw",
+  "text": "Akut lösemi tanısı için kemik iliğinde blast yüzdesinin en az {{c1::%20::Oran}} olması gerekirken, bazı spesifik sitogenetik anomaliler saptandığında blast oranına bakılmaksızın doğrudan AML tanısı konulabilir.",
+  "spot": "AML patogenezinde rol oynayan t(8;21) veya inv(16) gibi genetik bozukluklar düşük blast sayısında dahi akut lösemi sınıfına girer.",
+  "ayirici": [
+   {
+    "terim": "AML",
+    "aciklama": "Blast oranı >%20 veya spesifik translokasyonlar"
+   },
+   {
+    "terim": "MDS",
+    "aciklama": "Blast oranı <%20"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-12356942",
+  "anki_guid": "ht2KDI?dQK",
+  "upstream_nid": 1794003121794,
+  "status": "raw",
+  "text": "Transfüzyon ilişkili akut akciğer hasarı patofizyolojisinde, multipar donör kanında bulunan {{c1::antinötrofil antikorları::Klinik tanı / Belirteç / Tedavi}} alıcı nötrofillerini aktive eder.",
+  "spot": "Aktive olan nötrofiller pulmoner kapillerlerde birikerek endotel hasarına ve non-kardiyojenik pulmoner ödeme neden olur.",
+  "ayirici": [
+   {
+    "terim": "TACO",
+    "aciklama": "Hidrostatik mekanizma ile oluşur."
+   },
+   {
+    "terim": "Anafilaksi",
+    "aciklama": "Alerjik mekanizma ile gelişir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-478C8F63",
+  "anki_guid": "LM~(?dAq}a",
+  "upstream_nid": 1794003391879,
+  "status": "raw",
+  "text": "Akut respiratuar asidozda her 10 mmHg pCO2 artışı için bikarbonat {{c1::1 mEq/L::Akut kompanzasyon}} artarken, kronik dönemde bu artış {{c2::4 mEq/L::Kronik kompanzasyon}} civarındadır.",
+  "spot": "Böbreklerin bikarbonat tutulumu ile kompanzasyon süreci zaman alır.",
+  "ayirici": [
+   {
+    "terim": "KOAH",
+    "aciklama": "Kronik respiratuar asidoz için tipik bir örnektir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-365B5A2F",
+  "anki_guid": "zaIf#5]8:X",
+  "upstream_nid": 1794003421773,
+  "status": "raw",
+  "text": "Akut tübüler nekroz (ATN) tablosunda idrar sedimentinde tipik olarak {{c1::kahverengi çamursu silindirler::İdrar bulgusu}} ve {{c2::epitelyal silindirler::İdrar bulgusu}} izlenir.",
+  "spot": "ATN'de dökülen nekrotik tübüler epitel hücreleri, lümen içinde birikerek karakteristik çamursu silindirleri oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Hiyalen silindir",
+    "aciklama": "Dehidratasyon veya normal idrar."
+   },
+   {
+    "terim": "Yağ silindiri",
+    "aciklama": "Nefrotik sendrom."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::02_Tübülointerstisyel_Kistik_ve_Tümöral_Böbrek_Mesane_Patolojisi",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-2DC5BE21",
+  "anki_guid": "j8-1,d=!m4",
+  "upstream_nid": 1794003451587,
+  "status": "raw",
+  "text": "Etyolojisi açıklanamayan ve proteinüri miktarı {{c1::1000 mg/gün::Proteinüri miktarı}} üzerinde olan hastalarda {{c2::böbrek biyopsisi::Tanı yöntemi}} endikasyonu mevcuttur.",
+  "spot": "Proteinüri düzeyi 1 gramı aştığında ve altta yatan neden belirsiz olduğunda böbrek parankim hastalığını dışlamak için doku tanısı gereklidir.",
+  "ayirici": [
+   {
+    "terim": "Hematüri + Proteinüri",
+    "aciklama": ">500 mg/gün ise biyopsi endikedir."
+   },
+   {
+    "terim": "Nefrotik sendrom",
+    "aciklama": "Biyopsi endikasyonudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-FA97FABE",
+  "anki_guid": "l>V!V5ryv>",
+  "upstream_nid": 1794003451597,
+  "status": "raw",
+  "text": "Prerenal akut böbrek hasarında idrar dansitesi {{c1::>1020::İdrar parametresi}} iken, renal (akut tübüler nekroz) tipte {{c2::<1010::İdrar parametresi}} olarak saptanır.",
+  "spot": "Prerenal durumda böbrekler suyu tutarak idrarı konsantre eder.",
+  "ayirici": [
+   {
+    "terim": "Renal ABH",
+    "aciklama": "Tübüler hasar nedeniyle idrar konsantre edilemez."
+   },
+   {
+    "terim": "Postrenal ABH",
+    "aciklama": "Obstrüksiyon sonrası gelişen böbrek yetmezliğidir."
+   }
+  ],
+  "kodlama": "Prerenal = İdrar dansitesi > 1020 (Konsantre).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::02_Tübülointerstisyel_Kistik_ve_Tümöral_Böbrek_Mesane_Patolojisi",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C19268EF",
+  "anki_guid": "CED}u|!!^5",
+  "upstream_nid": 1794003451611,
+  "status": "raw",
+  "text": "Rabdomiyoliz tanısında kas hasarını gösteren en duyarlı ve özgül belirteç {{c1::serum kreatin kinaz (CK)::Enzim}} düzeyidir.",
+  "spot": "Kas liflerinin nekrozu sonucu hücre içi enzimler ve miyoglobin dolaşıma salınır, bu da akut tübüler nekroza yol açabilir.",
+  "ayirici": [
+   {
+    "terim": "Miyoglobin",
+    "aciklama": "Kas yıkım ürünüdür."
+   },
+   {
+    "terim": "Hiperkalemi",
+    "aciklama": "Rabdomiyolizin ciddi bir komplikasyonudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::02_İzoenzimler_ve_Klinik_Tanıda_Enzimler",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-2B3AA129",
+  "anki_guid": "f(RjvQ#A]?",
+  "upstream_nid": 1794003451630,
+  "status": "raw",
+  "text": "Akut tübüler nekrozun en sık görülen ilk klinik bulgusu {{c1::idrar miktarında azalma (oligüri/anüri)::Klinik tanı / Belirteç / Tedavi}} olarak karşımıza çıkar.",
+  "spot": "Tübüler epitel hasarı ve obstrüksiyonu, filtrat akışını bozarak idrar çıkışını dramatik şekilde düşürür.",
+  "ayirici": [
+   {
+    "terim": "Non-oligürik ATN",
+    "aciklama": "Aminoglikozid ve radyokontrast kullanımı ile görülebilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::02_Tübülointerstisyel_Kistik_ve_Tümöral_Böbrek_Mesane_Patolojisi",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-2ACBC88A",
+  "anki_guid": "Em&,;#HVa0",
+  "upstream_nid": 1794003482394,
+  "status": "raw",
+  "text": "Aminoglikozidlere bağlı nefrotoksisite genellikle tedavinin {{c1::5-10. günü::Zamanlama}} civarında ortaya çıkar ve sıklıkla {{c2::non-oligürik::Klinik Seyir}} renal yetmezlik şeklinde seyreder.",
+  "spot": "Aminoglikozidler proksimal tübül hücrelerinde birikerek hücre içi toksisiteye ve tübüler nekroza yol açar.",
+  "ayirici": [
+   {
+    "terim": "Risk faktörleri",
+    "aciklama": "İleri yaş, yüksek doz, uzun süreli kullanım, eşlik eden nefrotoksik ilaçlar."
+   },
+   {
+    "terim": "Metabolik etki",
+    "aciklama": "Hipomagnezemi ve hipokalemiye neden olabilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-2C7C89C7",
+  "anki_guid": "B6hvF%7)G0",
+  "upstream_nid": 1794003482924,
+  "status": "raw",
+  "text": "Akut böbrek hasarında medikal tedaviye dirençli {{c1::hiperkalemi (>6.5 mEq/L)::Diyaliz Endikasyonu}} ve {{c2::üremik komplikasyonlar::Diyaliz Endikasyonu}} (perikardit, ensefalopati, kanama diyatezi) acil diyaliz endikasyonudur.",
+  "spot": "Üremik toksinlerin birikimi multisistemik organ hasarına ve yaşamı tehdit eden aritmi veya kanamalara yol açar.",
+  "ayirici": [
+   {
+    "terim": "Hipoalbuminemi",
+    "aciklama": "Diyaliz endikasyonu değildir."
+   },
+   {
+    "terim": "Üremik akciğer",
+    "aciklama": "Acil diyaliz endikasyonudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-B471B6EA",
+  "anki_guid": "u@d{e`S/-W",
+  "upstream_nid": 1794003482930,
+  "status": "raw",
+  "text": "Kronik böbrek hastalığı tanısını akut böbrek hasarından ayıran en güçlü göstergelerden biri {{c1::böbrek boyutlarının küçük olması::Klinik tanı / Belirteç / Tedavi}} ve {{c2::renal osteodistrofi::Klinik tanı / Belirteç / Tedavi}} varlığıdır.",
+  "spot": "Kronik süreçte böbrek parankimi fibrozis ve atrofiye uğrayarak küçülürken, akut hasarda böbrek boyutları genellikle normal veya büyüktür.",
+  "ayirici": [
+   {
+    "terim": "BUN/Kreatinin oranı",
+    "aciklama": "Akut/kronik ayrımında güvenilir bir belirteç değildir."
+   },
+   {
+    "terim": "Band keratopati",
+    "aciklama": "Kronik böbrek hastalığında görülen kalsifikasyon bulgusudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-2045059C",
+  "anki_guid": "fzK(?;}5,;",
+  "upstream_nid": 1794003482936,
+  "status": "raw",
+  "text": "Kronik böbrek hastalığının ilerlemesini yavaşlatmak için uygulanan temel yaklaşımlar {{c1::kan basıncı kontrolü::Klinik tanı / Belirteç / Tedavi}} ve {{c2::ACE inhibitörü/ARB kullanımı::Klinik tanı / Belirteç / Tedavi}}'dir.",
+  "spot": "Renin-anjiyotensin sisteminin blokajı intraglomerüler basıncı düşürerek proteinüriyi azaltır ve nefron kaybını yavaşlatır.",
+  "ayirici": [
+   {
+    "terim": "SGLT2 inhibitörleri",
+    "aciklama": "Diyabetik KBH hastalarında progresyonu yavaşlatır."
+   },
+   {
+    "terim": "Protein kısıtlaması",
+    "aciklama": "Metabolik yükü azaltarak böbrek koruyucu etki gösterir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::08_Böbrek_ve_Sıvı_Elektrolit_Fizyolojisi::01_Glomerüler_Filtrasyon_GFH_Renal_Kan_Akımı_ve_Klirens",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-7F833573",
+  "anki_guid": "tBWv5+3E/K",
+  "upstream_nid": 1794003511588,
+  "status": "raw",
+  "text": "Kronik böbrek hastalığında {{c1::kalsitriol::Klinik tanı / Belirteç / Tedavi}} düzeyindeki azalma, böbrekte {{c2::1-alfa-hidroksilaz::Enzim}} aktivitesinin kaybına bağlı olarak gelişir.",
+  "spot": "Böbrek parankim kaybı, aktif D vitamini sentezini azaltarak hipokalsemi ve sekonder hiperparatiroidizme yol açar.",
+  "ayirici": [
+   {
+    "terim": "Glukagon",
+    "aciklama": "Böbrek yetmezliğinde düzeyi artar."
+   },
+   {
+    "terim": "Prolaktin",
+    "aciklama": "Böbrek yetmezliğinde düzeyi artar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::02_Tiroid_Paratiroid_Kalsitonin_ve_D_Vitamini_Fizyolojisi",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C102F15B",
+  "anki_guid": "cIT(*KM0-?",
+  "upstream_nid": 1794003511592,
+  "status": "raw",
+  "text": "Kronik böbrek yetmezliğinde görülen karbonhidrat intoleransının temel nedeni {{c1::periferik insülin direnci::Patofizyoloji}} ve {{c2::renal insülin klirensinin azalması::Patofizyoloji}} durumudur.",
+  "spot": "İnsülinin böbrekteki yıkımı azaldığı için plazma düzeyi artar ancak periferik dokularda insülin direnci gelişir.",
+  "ayirici": [
+   {
+    "terim": "İnsülin salınımı",
+    "aciklama": "KBH'de genellikle korunmuştur."
+   },
+   {
+    "terim": "Glukagon",
+    "aciklama": "KBH'de düzeyi artar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-100D2B6D",
+  "anki_guid": "I?6XZPPUV>",
+  "upstream_nid": 1794003511597,
+  "status": "raw",
+  "text": "Kronik böbrek hastalığında beklenen metabolik değişikliklerden biri {{c1::trigliserid artışı::Lipid Metabolizması}} iken, {{c2::lipoprotein lipaz aktivitesinde artış::Lipid Metabolizması}} beklenmez.",
+  "spot": "Böbrek yetmezliğinde lipid metabolizması bozulur ve aterojenik profil gelişir.",
+  "ayirici": [
+   {
+    "terim": "Nefrotik sendrom",
+    "aciklama": "Hiperlipidemi ile seyreden glomerüler hastalıktır."
+   },
+   {
+    "terim": "Diyabetik nefropati",
+    "aciklama": "Lipid metabolizmasının bozulduğu bir komplikasyondur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-35173E0B",
+  "anki_guid": "Hts^*t]>RE",
+  "upstream_nid": 1794003511616,
+  "status": "raw",
+  "text": "Renal osteodistrofide {{c1::osteitis fibrosa sistika::Kemik Hastalığı}} yüksek kemik döngüsü ile karakterize iken, {{c2::adinamik kemik hastalığı::Kemik yapı / Oluşum}} düşük kemik döngüsü ile karakterizedir.",
+  "spot": "Osteitis fibrosa sistika hiperparatiroidizme, adinamik kemik hastalığı ise genellikle aşırı baskılanmış PTH'ye bağlıdır.",
+  "ayirici": [
+   {
+    "terim": "Osteomalazi",
+    "aciklama": "Mineralizasyon defekti ile seyreder."
+   },
+   {
+    "terim": "Osteoskleroz",
+    "aciklama": "KBH'de görülen bir diğer kemik bulgusudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-9E13115E",
+  "anki_guid": "De{!([5Em+",
+  "upstream_nid": 1794003541936,
+  "status": "raw",
+  "text": "Böbrek biyopsisinde {{c1::simian virüs 40 (SV40)::Viral etken}} pozitif boyanma saptanması, {{c2::BK virüs::Viral etken}} nefropatisinin kesin tanısını koydurur.",
+  "spot": "BK virüs nefropatisi, özellikle böbrek nakli hastalarında tübüler hücrelerde inklüzyon cisimcikleri ile karakterize bir enfeksiyondur.",
+  "ayirici": [
+   {
+    "terim": "SV40",
+    "aciklama": "BK virüs ile çapraz reaksiyon verir."
+   },
+   {
+    "terim": "BK virüs",
+    "aciklama": "Renal greft kaybının önemli bir nedenidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-2C976D1E",
+  "anki_guid": "lHpq7t@.r]",
+  "upstream_nid": 1794003541941,
+  "status": "raw",
+  "text": "Kalsinörin inhibitörü toksisitesi, akut dönemde {{c1::afferent arteriol::Vasküler yapı}} vazokonstrüksiyonu yaparak, kronik dönemde ise {{c2::interstisyel nefrit::Klinik tablo / Hastalık}} tablosuyla böbrek yetmezliğine yol açar.",
+  "spot": "Kalsinörin inhibitörleri (siklosporin, takrolimus) renal kan akımını azaltarak GFR düşüşüne neden olur.",
+  "ayirici": [
+   {
+    "terim": "Akut etki",
+    "aciklama": "Afferent arteriol vazokonstrüksiyonu."
+   },
+   {
+    "terim": "Kronik etki",
+    "aciklama": "İnterstisyel fibrozis ve tübüler atrofi."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::03_Antifungal_Antiviral_Antiparaziter_Antineoplastik_ve_İmmünsüpresif_İlaçlar",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-7815B3A4",
+  "anki_guid": "mZ9wL{qlz$",
+  "upstream_nid": 1794003541995,
+  "status": "raw",
+  "text": "Kronik böbrek hastalığında görülen renal osteodistrofide {{c1::FGF23::Klinik tanı / Belirteç / Tedavi}} artışı ve {{c2::aktif D vitamini::Klinik tanı / Belirteç / Tedavi}} eksikliği temel patofizyolojik mekanizmalardır.",
+  "spot": "Fosfat atılamadığı için artan FGF23, D vitamini aktivasyonunu baskılayarak kemik yıkımını tetikler.",
+  "ayirici": [
+   {
+    "terim": "Osteomalazi",
+    "aciklama": "D vitamini eksikliğine bağlı kemik mineralizasyon bozukluğudur."
+   },
+   {
+    "terim": "Osteitis fibrosa kistik",
+    "aciklama": "Hiperparatiroidizme bağlı kemik döngüsünün aşırı artışıdır."
+   }
+  ],
+  "kodlama": "FGF23 artışı = Fosfatı at, D vitaminini durdur.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-D0A2C915",
+  "anki_guid": "zQb!GfAv,$",
+  "upstream_nid": 1794003541999,
+  "status": "raw",
+  "text": "İyotlu kontrast madde kullanımı sonrası gelişen {{c1::kontrast nefropatisi::Klinik tanı / Belirteç / Tedavi}} genellikle {{c2::reversibl::Klinik seyir}} bir tablo iken, gadolinyum kullanımı sonrası gelişen nefrojene sistemik fibrozis {{c3::irreversibl::Klinik seyir}} bir tablodur.",
+  "spot": "Kontrast nefropatisi, renal vazokonstrüksiyon ve tübüler toksisite ile oluşur.",
+  "ayirici": [
+   {
+    "terim": "Kontrast nefropatisi",
+    "aciklama": "İyotlu madde ile oluşur."
+   },
+   {
+    "terim": "Nefrojene sistemik fibrozis",
+    "aciklama": "Gadolinyum ile oluşur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH",
+   "tus_king::11_Kucuk_Stajlar::09_Halk_Sağlığı_Biyoistatistik_Radyoloji_Acil_Tıp_ve_Adli_Tıp::02_Radyoloji_Nükleer_Tıp_Acil_Tıp_ve_Adli_Tıp"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-AEA807AF",
+  "anki_guid": "D/U;I#&O4t",
+  "upstream_nid": 1794003542020,
+  "status": "raw",
+  "text": "Renal arter stenozu, kronik böbrek yetmezliği ve {{c1::renovasküler hipertansiyon::Klinik tablo}} ile prezente olurken, nefrotik sendromun tipik bulguları arasında {{c2::hipertansiyon::Klinik tanı / Belirteç / Tedavi}} her zaman yer almaz.",
+  "spot": "Renal arter stenozu, renin-anjiyotensin sistemini aktive ederek dirençli hipertansiyona neden olur.",
+  "ayirici": [
+   {
+    "terim": "Renal arter stenozu",
+    "aciklama": "İskemik böbrek hastalığı."
+   },
+   {
+    "terim": "Nefrotik sendrom",
+    "aciklama": "Proteinüri odaklı tablo."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::08_Böbrek_ve_Sıvı_Elektrolit_Fizyolojisi::01_Glomerüler_Filtrasyon_GFH_Renal_Kan_Akımı_ve_Klirens",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-80D6E7BF",
+  "anki_guid": "g+9rKYQA+P",
+  "upstream_nid": 1794003571830,
+  "status": "raw",
+  "text": "IgA nefropatisi tanısı için altın standart yöntem {{c1::böbrek biyopsisi::Tanı yöntemi}} olup, biyopside {{c2::mezangial IgA::Klinik tanı / Belirteç / Tedavi}} depolanması saptanır.",
+  "spot": "Mezangial bölgede IgA birikimi, inflamatuar yanıtı tetikleyerek glomerüler hasara ve hematüriye neden olur.",
+  "ayirici": [
+   {
+    "terim": "Post-strep GN",
+    "aciklama": "Subepitelyal kambur birikimler izlenir."
+   },
+   {
+    "terim": "Lupus Nefriti",
+    "aciklama": "Full-house immün boyanma paterni izlenir."
+   }
+  ],
+  "kodlama": "IgA = Mezangial bölgede IgA birikimi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A2C005CE",
+  "anki_guid": "O`MP7;>2Vw",
+  "upstream_nid": 1794003601772,
+  "status": "raw",
+  "text": "Akut tübüler nekroz tanısı alan bir hastada idrar sedimentinde {{c1::kahverengi çamurlu::Silindir}} silindirler görülmesi, {{c2::nefrotoksik ilaç::Etiyoloji}} veya iskemi öyküsünü destekler.",
+  "spot": "Dökülen nekrotik tübüler epitel hücrelerinin birikmesi, idrarda karakteristik kahverengi çamurlu silindirleri oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Akut Glomerülonefrit",
+    "aciklama": "Eritrosit silindirleri izlenir."
+   },
+   {
+    "terim": "Akut İnterstisyel Nefrit",
+    "aciklama": "Lökosit silindirleri izlenir."
+   }
+  ],
+  "kodlama": "Çamurlu silindir = ATN.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::02_Tübülointerstisyel_Kistik_ve_Tümöral_Böbrek_Mesane_Patolojisi",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-64018698",
+  "anki_guid": "s1`${shcge",
+  "upstream_nid": 1794003601777,
+  "status": "raw",
+  "text": "Diyabetik nefropatisi olan bir hastada {{c1::büyük böbrek::Morfoloji}} boyutları beklenirken, kronik böbrek yetmezliğinin ileri evrelerinde {{c2::böbrek atrofisi::Morfoloji}} gelişmesi atipik bir durumdur.",
+  "spot": "Diyabetik nefropati başlangıçta hiperfiltrasyon nedeniyle böbrek boyutlarında artışla seyreder.",
+  "ayirici": [
+   {
+    "terim": "Atipik bulgu",
+    "aciklama": "Tanıdan 5 yıl önce proteinüri"
+   },
+   {
+    "terim": "Atipik bulgu",
+    "aciklama": "Eritrosit silindirleri"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::01_Hücre_Hasarı_İnflamasyon_Onarım_ve_Hemodinamik_Bozukluklar::01_Hücresel_Adaptasyonlar_Hücre_Hasarı_Nekroz_Apoptoz_ve_Birikimler",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-3E0A8A91",
+  "anki_guid": "Oq|>jI3~PU",
+  "upstream_nid": 1794003639278,
+  "status": "raw",
+  "text": "Kronik piyelonefritte radyolojik olarak {{c1::pelvis ve kalikslerde::Klinik tanı / Belirteç / Tedavi}} deformite ve {{c2::kortikal incelme::Klinik tanı / Belirteç / Tedavi}} izlenmesi tipiktir.",
+  "spot": "Tekrarlayan enfeksiyonlar ve inflamasyon böbrek parankiminde skarlaşmaya ve kalikslerde yapısal bozulmaya yol açar.",
+  "ayirici": [
+   {
+    "terim": "Renal Tüberküloz",
+    "aciklama": "Kalikslerde düzensizleşme ve infundibulumda darlıklar ile karakterizedir."
+   },
+   {
+    "terim": "Polikistik Böbrek",
+    "aciklama": "Böbrek boyutunda artış ve çok sayıda kistik yapı izlenir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-16580F27",
+  "anki_guid": "bj5VB`|$W+",
+  "upstream_nid": 1794003661252,
+  "status": "raw",
+  "text": "Böbrek medüller piramitleri ve papillaları, {{c1::düşük kan akımı::Fizyolojik özellik}} nedeniyle {{c2::iskemik nekroz::Patolojik süreç}} gelişimine en duyarlı bölgelerdir.",
+  "spot": "Medüller bölgenin vasküler yapısı, hipoksiye karşı diğer renal dokulardan daha hassastır.",
+  "ayirici": [
+   {
+    "terim": "Renal Papiller Nekroz Nedenleri",
+    "aciklama": "Diabetes mellitus, analjezik nefropatisi, orak hücreli anemi, piyelonefrit."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C35A3684",
+  "anki_guid": "N~#mmX]U?>",
+  "upstream_nid": 1794003691596,
+  "status": "raw",
+  "text": "{{c1::İnce bazal membran hastalığı::Benign hastalık}}'nda elektron mikroskobisinde {{c2::bazal membran incelmesi::Patolojik bulgu}} izlenir ve böbrek fonksiyonları genellikle normaldir.",
+  "spot": "Asemptomatik mikroskobik hematüri ile karakterize, prognozu oldukça iyi olan genetik bir hastalıktır.",
+  "ayirici": [
+   {
+    "terim": "Alport Sendromu",
+    "aciklama": "Progresif böbrek yetmezliği"
+   },
+   {
+    "terim": "IgA Nefropatisi",
+    "aciklama": "Farklı immünolojik mekanizma"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C6B651DC",
+  "anki_guid": "H=UJ99?d*e",
+  "upstream_nid": 1794003691606,
+  "status": "raw",
+  "text": "{{c1::Otozomal dominant polikistik böbrek hastalığı::Klinik tanı / Belirteç / Tedavi}}'nda en sık görülen ekstrarenal bulgu {{c2::karaciğer kistleri::Ekstrarenal bulgu}}'dir.",
+  "spot": "Hastalığın progresyonunu yavaşlatmak için ADH reseptör blokerleri (tolvaptan) kullanılabilir.",
+  "ayirici": [
+   {
+    "terim": "Akkiz Kistik Böbrek Hastalığı",
+    "aciklama": "Hemodiyaliz hastalarında gelişir"
+   },
+   {
+    "terim": "Renal Arter Stenozu",
+    "aciklama": "Hipertansiyon nedeni"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-8DE0B1A2",
+  "anki_guid": "Af.jD+`jtk",
+  "upstream_nid": 1794003961800,
+  "status": "raw",
+  "text": "Dopamin infüzyon hızının artırılmasıyla reseptör etkileşimi {{c1::DA::Klinik tanı / Belirteç / Tedavi}} -> {{c2::beta-1::Klinik tanı / Belirteç / Tedavi}} -> {{c3::alfa-1::Klinik tanı / Belirteç / Tedavi}} şeklinde değişir.",
+  "spot": "Düşük dozda renal vazodilatasyon, orta dozda inotropi, yüksek dozda ise vazokonstriksiyon yapar.",
+  "ayirici": [
+   {
+    "terim": "DA",
+    "aciklama": "Düşük dozda etkili."
+   },
+   {
+    "terim": "Alfa-1",
+    "aciklama": "En yüksek dozda etkili."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-1B2C82BC",
+  "anki_guid": "vj]aoeRHo9",
+  "upstream_nid": 1794004111632,
+  "status": "raw",
+  "text": "Miyokard enfarktüsü sonrası gelişen perikarditlerde {{c1::antikoagülan::İlaç grubu}} kullanımı {{c2::hemorajik perikardit::Komplikasyon}} riski nedeniyle kontrendikedir.",
+  "spot": "Antikoagülanlar perikardiyal boşlukta kanamaya ve tamponada yol açarak mortaliteyi artırabilir.",
+  "ayirici": [
+   {
+    "terim": "Atriyal fibrilasyon",
+    "aciklama": "Antikoagülasyon endikedir"
+   },
+   {
+    "terim": "Mural trombüs",
+    "aciklama": "Antikoagülasyon endikedir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-128B3C33",
+  "anki_guid": "oZP7*EF[j^",
+  "upstream_nid": 1794004141915,
+  "status": "raw",
+  "text": "Prasugrel kullanımı; {{c1::serebrovasküler olay öyküsü::Risk faktörü}}, 75 yaş üstü ve 60 kg altı hastalarda {{c2::kontrendike::Klinik durum}} kabul edilir.",
+  "spot": "İlaç kaynaklı kanama riskinin bu hasta gruplarında çok yüksek olmasıdır.",
+  "ayirici": [
+   {
+    "terim": "Tikagrelor",
+    "aciklama": "Prasugrelin aksine yaş kısıtlaması daha esnektir."
+   },
+   {
+    "terim": "Klopidogrel",
+    "aciklama": "Prasugrelin daha az potent bir alternatifidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-ACCABAF7",
+  "anki_guid": "A9^h/C+a}G",
+  "upstream_nid": 1794004321795,
+  "status": "raw",
+  "text": "Akut miyokardit tanısında {{c1::kardiyak belirteçlerin::Laboratuvar}} plato çizmesi, miyokard enfarktüsünde ise bu belirteçlerin {{c2::hızla düşmesi::Laboratuvar}} ile ayırt edici bir fark oluşturur.",
+  "spot": "Miyokardit süreci devamlı bir hasar oluştururken, enfarktüs nekroz sonrası iyileşir.",
+  "ayirici": [
+   {
+    "terim": "Miyokard enfarktüsü",
+    "aciklama": "Belirteçler hızla yükselip hızla düşer."
+   },
+   {
+    "terim": "Miyokardit",
+    "aciklama": "Belirteçler uzun süre yüksek seyreder."
+   }
+  ],
+  "kodlama": "Plato = Miyokardit, Düşüş = Enfarktüs.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-13A3AB6E",
+  "anki_guid": "yQQ])PfgG^",
+  "upstream_nid": 1794004741908,
+  "status": "raw",
+  "text": "Kronik eozinofilik pnömoni, {{c1::bronkoalveolar lavaj::Tanı Yöntemi}} sıvısında eozinofili ve akciğerlerde {{c2::periferik infiltrasyon::Radyolojik Bulgular}} ile karakterizedir.",
+  "spot": "Kadınlarda daha sık görülür ve ciddi solunum yetmezliğine ilerleyebilir.",
+  "ayirici": [
+   {
+    "terim": "Akut eozinofilik pnömoni",
+    "aciklama": "Sigara ile ilişkisiz"
+   },
+   {
+    "terim": "Respiratuar bronşiyolit",
+    "aciklama": "Sigara ile ilişkili"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-00143674",
+  "anki_guid": "grJzZBe*z8",
+  "upstream_nid": 1794005011591,
+  "status": "raw",
+  "text": "Son 90 günde uzun süreli hastane yatışı veya kronik bakım evi öyküsü olan hastalarda gelişen pnömoniler {{c1::sağlık bakımı ilişkili pnömoni::Klinik tablo / Hastalık}} olarak sınıflandırılır ve {{c2::çoklu dirençli bakteriler::Mikroorganizma}} riski taşır.",
+  "spot": "Sağlık bakımı ilişkili pnömoni, hastane dışı kazanılmış olsa da dirençli bakteri riski taşır.",
+  "ayirici": [
+   {
+    "terim": "HAP",
+    "aciklama": "Hastaneye yatıştan 48 saat sonra gelişen pnömoni."
+   },
+   {
+    "terim": "VAP",
+    "aciklama": "Mekanik ventilasyon sonrası 48 saatte gelişen pnömoni."
+   }
+  ],
+  "kodlama": "90 gün kuralı = Sağlık bakımı ilişkili.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-5222CAFF",
+  "anki_guid": "n^.=c/H_;5",
+  "upstream_nid": 1794005671603,
+  "status": "raw",
+  "text": "{{c1::Poliarteritis nodoza::Vaskülit}}, orta çaplı arterleri tutan ve {{c2::segmenter nekrotizan panarterit::Klinik tanı / Belirteç / Tedavi}} ile karakterize bir hastalıktır.",
+  "spot": "Akciğer tutulumu beklenmez, sıklıkla böbrek ve mezenter arterleri tutarak anevrizmalara yol açar.",
+  "ayirici": [
+   {
+    "terim": "HBsAg",
+    "aciklama": "PAN ile ilişkili olabilir"
+   },
+   {
+    "terim": "Mononöritis multipleks",
+    "aciklama": "PAN'da en sık görülen nörolojik bulgu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-1DDD926A",
+  "anki_guid": "Kc}wYU0I(v",
+  "upstream_nid": 1794005851611,
+  "status": "raw",
+  "text": "Osteoartritli hastalarda direkt grafide {{c1::eklem aralığında genişleme::Radyolojik Bulgular}} görülmesi beklenmez.",
+  "spot": "Osteoartritte kıkırdak kaybına bağlı eklem aralığında daralma ve osteofit oluşumu tipiktir.",
+  "ayirici": [
+   {
+    "terim": "Osteofitler",
+    "aciklama": "Osteoartritin karakteristik radyolojik bulgusudur."
+   },
+   {
+    "terim": "Subkondral kistler",
+    "aciklama": "Osteoartritte görülebilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-33F689CB",
+  "anki_guid": "N?#=4xGal|",
+  "upstream_nid": 1794005851648,
+  "status": "raw",
+  "text": "Osteoartritte {{c1::krepitasyon::Fizik Muayene}} en önemli fizik muayene bulgusu olarak kabul edilir.",
+  "spot": "Eklem kıkırdağındaki düzensizlikler ve aşınma, hareket sırasında sürtünme sesine neden olur.",
+  "ayirici": [
+   {
+    "terim": "Sabah tutukluğu",
+    "aciklama": "Osteoartritte 30 dakikadan kısadır."
+   },
+   {
+    "terim": "Sinovit",
+    "aciklama": "Osteoartritte belirgin değildir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-04ACC760",
+  "anki_guid": "P_#1]?2hj$",
+  "upstream_nid": 1794005902134,
+  "status": "raw",
+  "text": "Akut gut atağı sırasında {{c1::ürik asit düşürücü::İlaç Grubu}} tedavinin başlanması veya kesilmesi, mevcut atağı {{c2::tetikleyebilir veya kötüleştirebilir::Klinik Seyir}}.",
+  "spot": "Ürik asit seviyesindeki ani değişimler, eklemdeki kristallerin çözünmesini veya yeniden çökelmesini tetikleyerek inflamasyonu alevlendirir.",
+  "ayirici": [
+   {
+    "terim": "Kolşisin",
+    "aciklama": "Akut atak tedavisi"
+   },
+   {
+    "terim": "Allopürinol",
+    "aciklama": "Kronik ürik asit düşürücü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-9CA87007",
+  "anki_guid": "D;8;86/z*5",
+  "upstream_nid": 1794005941978,
+  "status": "raw",
+  "text": "Kronik karaciğer yetmezliğinde prognoz göstergesi olarak kullanılan ancak akut zedelenmelerde normal bulunabilen laboratuvar bulgusu {{c1::serum albümin::Laboratuvar}} düzeyidir.",
+  "spot": "Albümin yarı ömrü uzundur, karaciğerin kronik fonksiyon kapasitesini yansıtır.",
+  "ayirici": [
+   {
+    "terim": "ALT/AST",
+    "aciklama": "Akut hasarda hızla yükselir."
+   },
+   {
+    "terim": "Bilirubin",
+    "aciklama": "Akut hasarda da yükselebilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-2D83B7E9",
+  "anki_guid": "nEg-oPD;g{",
+  "upstream_nid": 1794005971658,
+  "status": "raw",
+  "text": "Hepatit A maruziyeti sonrası 40 yaş üstü bireylerde profilaksi için {{c1::İmmünoglobülin::Profilaksi}} tercih edilirken, kronik karaciğer hastalarında {{c2::İmmünoglobülin ve aşı kombinasyonu::Profilaksi}} önerilir.",
+  "spot": "İleri yaşta bağışıklık yanıtı zayıf olduğundan Hepatit A için immünglobulin desteği gerekir.",
+  "ayirici": [
+   {
+    "terim": "Hepatit B Profilaksisi",
+    "aciklama": "HBsAg negatif kişilerde aşı ve immünglobulin birlikte uygulanır."
+   },
+   {
+    "terim": "Hepatit C Profilaksisi",
+    "aciklama": "Etkili bir aşı veya immünglobulin tedavisi bulunmamaktadır."
+   }
+  ],
+  "kodlama": "40 yaş üstü = İmmünglobulin + Aşı kombinasyonu daha güvenlidir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-12964D93",
+  "anki_guid": "A)mK{1M1zS",
+  "upstream_nid": 1794006071760,
+  "status": "raw",
+  "text": "Reflü özofajit tanısında mukozal hasarı ve komplikasyonları değerlendirmek için en duyarlı yöntem {{c1::endoskopi ve biyopsi::Tanı Yöntemi}} iken, reflü varlığını kanıtlamak için {{c2::24 saatlik pH izlemi::Tanı Yöntemi}} kullanılır.",
+  "spot": "pH takibi, asit reflüsünün sıklığını ve süresini objektif olarak ölçer.",
+  "ayirici": [
+   {
+    "terim": "Baryumlu grafi",
+    "aciklama": "Anatomik yapıları gösterir"
+   },
+   {
+    "terim": "Manometri",
+    "aciklama": "Motiliteyi ölçer"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-3EEF79E4",
+  "anki_guid": "v(-8r0]v6:",
+  "upstream_nid": 1794006183388,
+  "status": "raw",
+  "text": "Gaita yaymasında lökosit görülmesi, mukozal invazyonu gösteren {{c1::inflamatuvar diyare::Klinik tanı / Belirteç / Tedavi}} lehinedir; lökosit görülmemesi ise {{c2::non-inflamatuvar diyare::Klinik tanı / Belirteç / Tedavi}} ile uyumludur.",
+  "spot": "İnflamatuvar diyarede bağırsak mukozasında hasar ve inflamasyon mevcuttur, bu nedenle gaitada lökosit ve bazen eritrosit görülür.",
+  "ayirici": [
+   {
+    "terim": "Giardiazis",
+    "aciklama": "İnvaziv değildir, lökosit görülmez."
+   },
+   {
+    "terim": "Shigella",
+    "aciklama": "İnvazivdir, lökosit görülür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-1E1C4C67",
+  "anki_guid": "rSEk%.x{{U",
+  "upstream_nid": 1794006211599,
+  "status": "raw",
+  "text": "Akut sulu diyare ile başvuran hastada ilk yapılması gereken yaklaşım {{c1::oral rehidratasyon::Klinik tanı / Belirteç / Tedavi}} sıvısı verilerek {{c2::sıvı replasmanı::Klinik tanı / Belirteç / Tedavi}} sağlamaktır.",
+  "spot": "Akut diyarede mortalitenin en önemli sebebi dehidratasyondur, bu nedenle öncelik hemodinamik stabilizasyondur.",
+  "ayirici": [
+   {
+    "terim": "Ampirik antibiyotik",
+    "aciklama": "İnvaziv olmayan diyarede önerilmez."
+   },
+   {
+    "terim": "Dışkı mikroskopisi",
+    "aciklama": "Etyolojik araştırma için sonraki adımdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-729E1F74",
+  "anki_guid": "d*Erb|C=Sr",
+  "upstream_nid": 1794006241828,
+  "status": "raw",
+  "text": "Kronik ishal ve kilo kaybı ile başvuran hastada gaita incelemesinde {{c1::yağ asidi::Klinik tanı / Belirteç / Tedavi}} ve {{c2::kas lifi::Kas}} saptanması malabsorbsiyonu gösterir.",
+  "spot": "Yağ ve proteinlerin sindirilememesi veya emilememesi, gaitada bu maddelerin artışına neden olur.",
+  "ayirici": [
+   {
+    "terim": "Lenfopeni",
+    "aciklama": "İntestinal lenfanjiektazide görülür."
+   },
+   {
+    "terim": "Asimetrik ödem",
+    "aciklama": "Protein kaybı ile ilişkilidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-78B1F2CB",
+  "anki_guid": "k]!L@+_`R*",
+  "upstream_nid": 1794006751605,
+  "status": "raw",
+  "text": "Enterik ateşin üçüncü haftasında en ciddi komplikasyonlar olan {{c1::bağırsak delinmesi::Komplikasyon}} ve {{c2::bağırsak kanaması::Komplikasyon}} riski artar.",
+  "spot": "Peyer plaklarının nekrozu sonucu bağırsak duvarı bütünlüğü bozulur ve ciddi kanama veya perforasyon gelişir.",
+  "ayirici": [
+   {
+    "terim": "Divertikülit",
+    "aciklama": "Genellikle sol alt kadranda ağrı ve ateşle seyreder."
+   },
+   {
+    "terim": "İBH",
+    "aciklama": "Kronik seyirli, mukozal ülserasyon ve kanlı ishal ile karakterizedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-CC868086",
+  "anki_guid": "Lz@LQ_:8HD",
+  "upstream_nid": 1794006961813,
+  "status": "raw",
+  "text": "Perinatal asfiksiye bağlı gelişen {{c1::akut böbrek yetmezliği::Sistemik bulgu}} tablosunda, idrarda {{c2::miyoglobinüri::Laboratuvar bulgusu}} ve hematüri saptanması, renal tübüler nekrozun göstergesi olabilir.",
+  "spot": "Asfiksi, renal perfüzyonun azalmasıyla akut tübüler nekroza yol açar.",
+  "ayirici": [
+   {
+    "terim": "Miyoglobinüri",
+    "aciklama": "Kas yıkımı sonucu oluşur."
+   },
+   {
+    "terim": "Kortikal nekroz",
+    "aciklama": "Renal tutulumun ağır formudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::02_Tübülointerstisyel_Kistik_ve_Tümöral_Böbrek_Mesane_Patolojisi",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-22DF8F8C",
+  "anki_guid": "dpJdYZ{I,x",
+  "upstream_nid": 1794011371796,
+  "status": "raw",
+  "text": "Kronik böbrek yetmezliğinde gelişen {{c1::sekonder hiperparatiroidi::Pediatrik sendrom / Bulgular}}, {{c2::osteitis fibroza kistika::Kemik Patolojisi}} tablosuna yol açan temel mekanizmadır.",
+  "spot": "Fosfor yüksekliği ve kalsiyum düşüklüğü paratiroid bezini sürekli uyararak kemik yıkımını artırır.",
+  "ayirici": [
+   {
+    "terim": "Renal Osteodistrofi",
+    "aciklama": "KBY'ye bağlı tüm kemik hastalıklarını kapsar."
+   },
+   {
+    "terim": "Osteomalazi",
+    "aciklama": "D vitamini eksikliğine bağlı kemik mineralizasyon bozukluğudur."
+   }
+  ],
+  "kodlama": "Sekonder HiperPTH = Yüksek PTH + Yüksek Fosfor.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-423EC3F6",
+  "anki_guid": "F2PfZ0}_ld",
+  "upstream_nid": 1794011401758,
+  "status": "raw",
+  "text": "Prerenal akut böbrek yetmezliğinde {{c1::fraksiyonel sodyum ekskresyonu (FeNa)::İdrar İndeksi}} değeri genellikle {{c2::%1'in altında::Değer}} saptanır.",
+  "spot": "Böbrek perfüzyonu azaldığında tübüller sodyumu geri emerek idrarda sodyum kaybını azaltır.",
+  "ayirici": [
+   {
+    "terim": "ATN",
+    "aciklama": "Tübüler hasar nedeniyle sodyum geri emilemez, FeNa >%2 olur."
+   },
+   {
+    "terim": "Glomerülonefrit",
+    "aciklama": "İdrar sedimenti ile ayrılan inflamatuar süreçtir."
+   }
+  ],
+  "kodlama": "Prerenal = Sodyumu tut, idrarı konsantre et.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-9C52346E",
+  "anki_guid": "g:JV.a*=`-",
+  "upstream_nid": 1794011401840,
+  "status": "raw",
+  "text": "Akut böbrek yetmezliği olan bir hastada {{c1::fraksiyonel sodyum ekskresyonu (FeNa)::İdrar İndeksi}} akut tübüler nekrozda {{c2::%2'nin üzerinde::Değer}} saptanır.",
+  "spot": "Tübüler epitel hücrelerinin hasarı sodyumun idrarla atılmasına ve FeNa'nın yükselmesine neden olur.",
+  "ayirici": [
+   {
+    "terim": "Prerenal",
+    "aciklama": "Sodyum tutulduğu için FeNa %1'in altındadır."
+   },
+   {
+    "terim": "Glomerülonefrit",
+    "aciklama": "FeNa genellikle %1'in altındadır."
+   }
+  ],
+  "kodlama": "FeNa > %2 = ATN (tübüler yetmezlik).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-11B651B5",
+  "anki_guid": "LW@;/dr>B.",
+  "upstream_nid": 1794011431588,
+  "status": "raw",
+  "text": "Kronik böbrek yetmezliğinde gelişen renal osteodistrofide {{c1::hiperfosfatemi::Elektrolit}} ve buna bağlı {{c2::sekonder hiperparatiroidi::Endokrin}} tablosu izlenir.",
+  "spot": "Fosfat atılamadığı için serum fosforu yükselir, kalsiyum düşer ve paratiroid bezleri sürekli uyarılır.",
+  "ayirici": [
+   {
+    "terim": "Vitamin D3 (1,25)",
+    "aciklama": "KBY'de böbrek aktivasyonu azaldığı için düzeyi düşer."
+   },
+   {
+    "terim": "Alkalen fosfataz",
+    "aciklama": "Kemik döngüsü arttığı için yükselir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-B3835E08",
+  "anki_guid": "A:Ywvx#R_8",
+  "upstream_nid": 1794012241878,
+  "status": "raw",
+  "text": "Kronik böbrek yetmezliği, kalp yetmezliği, siroz ve nefrotik sendrom gibi durumlar vücutta {{c1::ödematöz::Klinik Durum}} tabloya ve {{c2::hipervolemik hiponatremiye::Sıvı Bozukluğu}} yol açar.",
+  "spot": "Sodyum ve su retansiyonu, toplam vücut sodyumunun artışıyla birlikte hipervolemik bir tablo oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Hipovolemik hiponatremi",
+    "aciklama": "Dehidratasyon ve sodyum kaybı ön plandadır."
+   },
+   {
+    "terim": "Övolemik hiponatremi",
+    "aciklama": "SIADH gibi su retansiyonu durumlarıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-FD56EF00",
+  "anki_guid": "Ql|TN$[mQB",
+  "upstream_nid": 1794056515607,
+  "status": "raw",
+  "text": "{{c1::Kontrast nefropatisi::Böbrek Hastalığı}} genellikle {{c2::non-oligürik::Klinik Seyir}} seyreden bir akut böbrek hasarı tablosudur.",
+  "spot": "Kontrast madde tubuluslarda konsantre olarak doğrudan toksik etki gösterir, ancak idrar çıkışı genellikle korunur.",
+  "ayirici": [
+   {
+    "terim": "Anüri",
+    "aciklama": "Genellikle mesane çıkış obstrüksiyonu veya bilateral kortikal nekrozda görülür."
+   },
+   {
+    "terim": "Kontrast Nefropatisi",
+    "aciklama": "Genellikle non-oligürik seyirlidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-3A13E49A",
+  "anki_guid": "l*YE%CAc:A",
+  "upstream_nid": 1794056515615,
+  "status": "raw",
+  "text": "Akut böbrek hasarında {{c1::septik şok::Klinik Durum}} gelişimi, {{c2::akut tübüler nekroz::Klinik tanı / Belirteç / Tedavi}} ve vasküler kollaps ile klinik tabloyu ağırlaştırır.",
+  "spot": "Septik şokta sistemik hipotansiyon ve renal perfüzyon bozukluğu tubuler hücrelerde nekroza yol açar.",
+  "ayirici": [
+   {
+    "terim": "Septik Şok",
+    "aciklama": "Bilinç değişikliği ve metabolik asidoz eşlik eder."
+   },
+   {
+    "terim": "Akut Tübüler Nekroz",
+    "aciklama": "Septik şokun en sık renal komplikasyonudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH",
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-BC8FD51B",
+  "anki_guid": "KP%%tjqSum",
+  "upstream_nid": 1794056515621,
+  "status": "raw",
+  "text": "Akut böbrek hasarında {{c1::üremik perikardit::Klinik Bulgular}} varlığı, {{c2::acil diyaliz::Klinik tanı / Belirteç / Tedavi}} endikasyonu oluşturan hayati bir komplikasyondur.",
+  "spot": "Üremik toksinlerin perikardiyal membran üzerinde inflamasyon oluşturması sonucu gelişir.",
+  "ayirici": [
+   {
+    "terim": "Perikardiyal Frotman",
+    "aciklama": "Acil diyaliz endikasyonudur."
+   },
+   {
+    "terim": "Üremik Sendrom",
+    "aciklama": "Acil diyaliz gerektiren sistemik tablodur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-8C244DCD",
+  "anki_guid": "of&rz>ri]`",
+  "upstream_nid": 1794056515628,
+  "status": "raw",
+  "text": "Akut böbrek hasarı olan hastalarda en sık ölüm nedeni {{c1::enfeksiyonlar::Ölüm Nedeni}} iken, kronik böbrek hastalığında {{c2::kardiyovasküler hastalıklar::Ölüm Nedeni}} ön plandadır.",
+  "spot": "Yoğun bakım hastalarında immünsüpresyon ve invaziv girişimler enfeksiyon riskini artırır.",
+  "ayirici": [
+   {
+    "terim": "ABH",
+    "aciklama": "En sık ölüm nedeni enfeksiyondur."
+   },
+   {
+    "terim": "KBH",
+    "aciklama": "En sık ölüm nedeni kardiyovasküler olaylardır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-74501D98",
+  "anki_guid": "JPZL:EQXwa",
+  "upstream_nid": 1794056515644,
+  "status": "raw",
+  "text": "Kronik böbrek hastalığında böbreklerin büyük izlendiği durumlar arasında {{c1::polikistik böbrek hastalığı::Klinik tablo / Hastalık}} ve {{c2::diyabetik nefropati::Klinik tanı / Belirteç / Tedavi}} yer alır.",
+  "spot": "Böbrek parankiminin infiltrasyonu veya hipertrofisi, kronik böbrek yetmezliğine rağmen böbrek boyutlarının korunmasına neden olur.",
+  "ayirici": [
+   {
+    "terim": "Hipertansif Nefroskleroz",
+    "aciklama": "Böbrekler genellikle küçülmüş ve atrofik izlenir."
+   },
+   {
+    "terim": "Glomerülonefrit",
+    "aciklama": "İleri evrede böbrekler genellikle küçülmüş olarak izlenir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::02_Tübülointerstisyel_Kistik_ve_Tümöral_Böbrek_Mesane_Patolojisi",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-F6850A9C",
+  "anki_guid": "Ivr6i3`+!5",
+  "upstream_nid": 1794056515650,
+  "status": "raw",
+  "text": "İleri evre kronik böbrek hastalığında diyet protein kısıtlaması yapıldığında, {{c1::esansiyel amino asitler::Beslenme}} dışarıdan takviye edilmelidir.",
+  "spot": "Vücutta sentezlenemeyen amino asitlerin dışarıdan alınması protein sentezi için zorunludur.",
+  "ayirici": [
+   {
+    "terim": "Protein Kısıtlaması",
+    "aciklama": "KBH progresyonunu yavaşlatır."
+   },
+   {
+    "terim": "Esansiyel Amino Asit",
+    "aciklama": "Dışarıdan alınması gerekir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C8A23263",
+  "anki_guid": "rsx929FTOx",
+  "upstream_nid": 1794056964972,
+  "status": "raw",
+  "text": "{{c1::Akut tübüler nekroz::Klinik tanı / Belirteç / Tedavi}}, genellikle nefrotoksik ilaç maruziyeti sonrası gelişir ve idrarda {{c2::çamursu kahverengi silindirler::İdrar bulgusu}} görülür.",
+  "spot": "Tübüler epitel hücrelerinin iskemik veya toksik hasarı sonucu gelişen akut böbrek yetmezliği tablosudur.",
+  "ayirici": [
+   {
+    "terim": "Ateroembolik hastalık",
+    "aciklama": "Ayak baş parmağında morarma ve Hollenhorst plakları görülür."
+   },
+   {
+    "terim": "Akut tübüler nekroz",
+    "aciklama": "İdrarda granüler silindirler izlenir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::02_Tübülointerstisyel_Kistik_ve_Tümöral_Böbrek_Mesane_Patolojisi",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-242C6E37",
+  "anki_guid": "t&B0CLr2-*",
+  "upstream_nid": 1794057067198,
+  "status": "raw",
+  "text": "Akut romatizmal ateşte sekonder profilaksi süresi, hastada {{c1::kapak lezyonu::Klinik durum}} varlığına göre 10 yıl veya 40 yaşına kadar uzatılabilir.",
+  "spot": "Kapak lezyonu olmayanlarda profilaksi süresi daha kısa tutulurken, kalıcı hasar varlığında profilaksi ömür boyu veya uzun süreli devam eder.",
+  "ayirici": [
+   {
+    "terim": "Kapak lezyonu yok",
+    "aciklama": "5 yıl veya 21 yaşına kadar"
+   },
+   {
+    "terim": "Kapak lezyonu var",
+    "aciklama": "10 yıl veya 40 yaşına kadar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-50526379",
+  "anki_guid": "fiufwKfM4#",
+  "upstream_nid": 1794057067240,
+  "status": "raw",
+  "text": "Akut romatizmal ateşte {{c1::atrial fibrilasyon::Aritmi}} gelişimi, genellikle {{c2::sol atriyum::Klinik tanı / Belirteç / Tedavi}} genişlemesine bağlı olarak geç dönemde ortaya çıkar.",
+  "spot": "Kronik kapak hastalığının sol atriyumu zorlaması elektriksel instabilite yaratır.",
+  "ayirici": [
+   {
+    "terim": "Ventriküler taşikardi",
+    "aciklama": "Genellikle miyokardit tablosunda akut görülür."
+   },
+   {
+    "terim": "Sinüs bradikardisi",
+    "aciklama": "Akut romatizmal ateşte görülebilen benign ritimdir."
+   }
+  ],
+  "kodlama": "Atrial fibrilasyon = Sol atriyum genişlemesi",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-8610FE22",
+  "anki_guid": "b(_k$FQ-:n",
+  "upstream_nid": 1794057250819,
+  "status": "raw",
+  "text": "Tiroid krizinde {{c1::asetilsalisilik asit::Klinik tanı / Belirteç / Tedavi}}, tiroid hormonlarının proteine bağlanmasını bozduğu için {{c2::kontrendike::Klinik uyarı}} olan bir ajandır.",
+  "spot": "Salisilatlar, T4'ün TBG'den ayrılmasını artırarak serbest hormon düzeyini yükseltir ve kriz tablosunu şiddetlendirir.",
+  "ayirici": [
+   {
+    "terim": "İyot solüsyonları",
+    "aciklama": "Tiroid krizinde tek başına kullanılmaz."
+   },
+   {
+    "terim": "Propiltiourasil",
+    "aciklama": "Tiroid krizinde tercih edilen antitiroid ilaçtır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-7C0D08C0",
+  "anki_guid": "ib&51z0l#2",
+  "upstream_nid": 1794057394645,
+  "status": "raw",
+  "text": "GÖRH komplikasyonu olan {{c1::peptik striktür::Klinik tanı / Belirteç / Tedavi}}, genellikle uzun süreli asit maruziyetine bağlı gelişen {{c2::fibrozis::Patofizyoloji}} sonucu oluşur.",
+  "spot": "Kronik inflamasyon iyileşme sürecinde skar dokusu ve darlık oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Duodenum ülseri",
+    "aciklama": "GÖRH ile doğrudan ilişkili değildir."
+   },
+   {
+    "terim": "Aspirasyon pnömonisi",
+    "aciklama": "GÖRH'ün ekstraözofageal komplikasyonudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-85344353",
+  "anki_guid": "pKU@tcxX0z",
+  "upstream_nid": 1794057985751,
+  "status": "raw",
+  "text": "Kronik tip A gastrit hastalarında fundus ve korpus mukozasında atrofi gelişirken, bu duruma bağlı olarak gelişen asit azlığı sonucunda {{c1::pariyetal hücre kaybı::Klinik tanı / Belirteç / Tedavi}} ve eşlik eden {{c2::hipergastrinemi::Endokrin Durum}} tablosu görülür.",
+  "spot": "Asit salgısının azalması G hücrelerini uyararak gastrin düzeyini belirgin şekilde yükseltir.",
+  "ayirici": [
+   {
+    "terim": "Antrum tutulumu",
+    "aciklama": "Tip B gastritin ana karakteristik özelliğidir."
+   },
+   {
+    "terim": "Karsinoid tümör",
+    "aciklama": "ECL hücre hiperplazisi zemininde tip A gastritte risk oluşturur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-33A224FB",
+  "anki_guid": "gQ`G6<^[-x",
+  "upstream_nid": 1794058046179,
+  "status": "raw",
+  "text": "İlerlemiş dehidratasyon ve sodyum düşüklüğü saptanan bir hastada idrar sodyumunun yüksek bulunması, sorunun kaynağının {{c1::böbrek::Anatomik Kaynak}} olduğunu ve akut tubulus hasarı veya {{c2::kronik böbrek hastalığı::Klinik tanı / Belirteç / Tedavi}} tablosunu düşündürür.",
+  "spot": "Böbrek kökenli tuz kayıplarında, volüm eksikliğine rağmen renal tübüller sodyumu tutamaz ve idrar sodyumu yüksek kalır.",
+  "ayirici": [
+   {
+    "terim": "İleus",
+    "aciklama": "Üçüncü boşluğa sıvı geçişi nedeniyle böbrekler sodyumu tutar."
+   },
+   {
+    "terim": "Siroz",
+    "aciklama": "Prerenal böbrek yetmezliği tablosu oluşturur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-0D3C306E",
+  "anki_guid": "QA#%5z8,1:",
+  "upstream_nid": 1794673424623,
+  "status": "raw",
+  "text": "Palmar fasya kalınlaşması ve parmaklarda fleksiyon kontraktürü ile karakterize durum {{c1::Dupuytren::Klinik tanı / Belirteç / Tedavi}} hastalığıdır.",
+  "spot": "Palmar fasyanın fibrozisi sonucu parmaklarda kalıcı fleksiyon deformitesi gelişir.",
+  "ayirici": [
+   {
+    "terim": "Tetik parmak",
+    "aciklama": "Tendon kılıfı nodülü nedeniyle takılma."
+   },
+   {
+    "terim": "Romatoid artrit",
+    "aciklama": "Eklem destrüksiyonuna bağlı deformite."
+   }
+  ],
+  "kodlama": "Dupuytren = 4. ve 5. parmak fleksiyonu.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-5BDA82FF",
+  "anki_guid": "fE8p9DE.,5",
+  "upstream_nid": 1794673425773,
+  "status": "raw",
+  "text": "Travma sonrası şok tablosundaki hastalarda mortaliteyi artıran ölümcül üçlü; {{c1::asidoz::Metabolik durum}}, hipotermi ve koagülopatiden oluşur.",
+  "spot": "Bu üçlü birbirini tetikleyerek koagülasyon kaskadını bozar ve kanamayı durdurulamaz hale getirir.",
+  "ayirici": [
+   {
+    "terim": "Asidoz",
+    "aciklama": "Doku perfüzyon bozukluğu"
+   },
+   {
+    "terim": "Hipotermi",
+    "aciklama": "Enzim aktivitesinin azalması"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-B2A7FF82",
+  "anki_guid": "Js%wA[X57>",
+  "upstream_nid": 1794673425777,
+  "status": "raw",
+  "text": "Doğum travması, pelvik kırıklar ve pudental sinir hasarı fekal inkontinansın bilinen nedenleri arasındayken, {{c1::psödomembranöz enterokolit::Enfeksiyon}} bu tabloya yol açmaz.",
+  "spot": "İnkontinans genellikle anal sfinkter mekanizmasının veya innervasyonunun bozulmasıyla oluşur.",
+  "ayirici": [
+   {
+    "terim": "Pudental sinir",
+    "aciklama": "Anal sfinkter inervasyonu"
+   },
+   {
+    "terim": "Anorektal cerrahi",
+    "aciklama": "İatrojenik sfinkter hasarı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A71D4321",
+  "anki_guid": "Q#kRyi;V^Y",
+  "upstream_nid": 1794673428022,
+  "status": "raw",
+  "text": "Kronik böbrek yetmezliğine bağlı anemide eritropoietin tedavisi tek başına yeterli değildir; mutlaka {{c1::Demir::Element}} desteği eklenmelidir.",
+  "spot": "Eritropoez için demir depolarının yeterli olması şarttır.",
+  "ayirici": [
+   {
+    "terim": "Normokrom-normositer",
+    "aciklama": "KBY anemisi karakteridir"
+   },
+   {
+    "terim": "Eritrosit ömrü",
+    "aciklama": "Üremik ortamda kısalır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-D33B154B",
+  "anki_guid": "P#,~Gr2wt3",
+  "upstream_nid": 1794673443106,
+  "status": "raw",
+  "text": "Gebeliğin 3. trimesterinde amniyotik sıvı üretimi temel olarak {{c1::fetal idrar::Üretim Kaynağı}} ile sağlanırken, rezorpsiyonu fetal yutma ile gerçekleşir.",
+  "spot": "Fetal böbrek fonksiyonları ve yutma refleksi amniyotik sıvı hacmini dengeler.",
+  "ayirici": [
+   {
+    "terim": "Fetal akciğerler",
+    "aciklama": "Sıvı üretiminde minör rol oynar"
+   },
+   {
+    "terim": "Transmembranöz geçiş",
+    "aciklama": "İkincil rezorpsiyon yolu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::02. Akut Böbrek Hasarı (ABH) ve Kronik Böbrek Hastalığı (KBH)",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

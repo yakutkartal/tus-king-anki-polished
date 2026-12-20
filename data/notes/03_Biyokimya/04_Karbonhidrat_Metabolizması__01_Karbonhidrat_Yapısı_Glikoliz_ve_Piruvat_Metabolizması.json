@@ -1,0 +1,2601 @@
+[
+ {
+  "id": "TK-FIZ-C9DE2720",
+  "anki_guid": "yK5ME;$WwG",
+  "upstream_nid": 1793887954797,
+  "status": "raw",
+  "text": "Galaktokinaz eksikliği olan bireylerde, disakkarit yapısında bulunan {{c1::Laktoz::Karbonhidrat}} alımı, galaktoz birikimine ve katarakt gelişimine neden olur.",
+  "spot": "Laktoz hidroliz edildiğinde glukoz ve galaktoz açığa çıkar; galaktokinaz eksikliğinde galaktoz metabolize edilemez.",
+  "ayirici": [
+   {
+    "terim": "Sükroz",
+    "aciklama": "Glukoz + Fruktoz"
+   },
+   {
+    "terim": "Maltoz",
+    "aciklama": "Glukoz + Glukoz"
+   }
+  ],
+  "kodlama": "Galaktokinaz eksikliği = Galaktozemi (Katarakt).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-6F1B39A7",
+  "anki_guid": "Ds3x4!-<`Q",
+  "upstream_nid": 1793887954948,
+  "status": "raw",
+  "text": "Florürün glikolizi inhibe etme mekanizması, enolaz enziminin ihtiyaç duyduğu {{c1::magnezyum::İyon}} iyonlarını bağlamasına dayanır.",
+  "spot": "Florürlü tüpler, magnezyumu şelatlayarak enolazı bloke eder ve kan örneğinde glikolizi durdurur.",
+  "ayirici": [
+   {
+    "terim": "Arsenat",
+    "aciklama": "Gliseraldehit-3-fosfat dehidrojenaz basamağında fosfat yarışmalı inhibisyonu yapar."
+   },
+   {
+    "terim": "İyodoasetat",
+    "aciklama": "Gliseraldehit-3-fosfat dehidrojenazın sülfhidril gruplarına bağlanarak glikolizi durdurur."
+   }
+  ],
+  "kodlama": "Florür + Magnezyum = Enolaz blokajı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-954F9C51",
+  "anki_guid": "t&2ChCB1[E",
+  "upstream_nid": 1793893165044,
+  "status": "raw",
+  "text": "Glikoliz ve glukoneogenez arasındaki enerji dengesinde, hidrolizi sonucunda en yüksek negatif standart serbest enerji açığa çıkaran bileşik {{c1::fosfoenol pirüvat::Fizyolojik mekanizma / Yapı}} molekülüdür.",
+  "spot": "Yüksek enerjili fosfat bağı sayesinde ATP sentezinde substrat düzeyinde fosforilasyon sağlar.",
+  "ayirici": [
+   {
+    "terim": "3-fosfogliserat",
+    "aciklama": "Düşük enerjili ara üründür."
+   },
+   {
+    "terim": "Glukoz-6-fosfat",
+    "aciklama": "Düşük enerjili fosfat bağına sahiptir."
+   }
+  ],
+  "kodlama": "PEP = En yüksek enerji.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-2A4B99D6",
+  "anki_guid": "Pi)jf?<%$5",
+  "upstream_nid": 1793897531040,
+  "status": "raw",
+  "text": "Glikolizdeki oksidasyon basamağında görev alan gliseraldehit-3-fosfat dehidrojenaz enzimi, koenzim olarak {{c1::NAD+::Koenzim}} kullanır.",
+  "spot": "Bu reaksiyonda üretilen NADH'lar, aerobik koşullarda mekik sistemleriyle mitokondriye taşınır.",
+  "ayirici": [
+   {
+    "terim": "Laktat dehidrojenaz",
+    "aciklama": "Anaerobik koşullarda NADH kullanarak pirüvatı laktata indirger."
+   },
+   {
+    "terim": "Pirüvat dehidrojenaz",
+    "aciklama": "Pirüvatı asetil-KoA'ya dönüştürürken NAD+ ve FAD kullanan kompleks enzimdir."
+   }
+  ],
+  "kodlama": "NAD+ = Gliseraldehit-3-fosfat'ın enerjisini elektron olarak toplar.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-C07CA97F",
+  "anki_guid": "KxLO`i_lIG",
+  "upstream_nid": 1793897531053,
+  "status": "raw",
+  "text": "Hiyalüronik asit, heparin ve kondroitin sülfat tekrarlayan disakkarit ünitelerinden oluşurken, {{c1::sialik asit::Molekül}} bu grupta yer almaz.",
+  "spot": "Sialik asit (N-asetilnöraminik asit), glikoprotein ve glikolipidlerin ucunda bulunan dokuz karbonlu asidik bir şekerdir.",
+  "ayirici": [
+   {
+    "terim": "Glikozaminoglikanlar (GAG)",
+    "aciklama": "Tekrarlayan asidik ve amino şeker disakkarit ünitelerinden oluşan uzun polimerlerdir."
+   },
+   {
+    "terim": "Proteoglikanlar",
+    "aciklama": "Glikozaminoglikanların bir çekirdek proteine kovalent bağlanmasıyla oluşan makromoleküllerdir."
+   }
+  ],
+  "kodlama": "Sialik asit = GAG değildir, zincir sonlarındaki asidik şekerdir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-8768CA79",
+  "anki_guid": "H,8uXa-3_.",
+  "upstream_nid": 1793897919305,
+  "status": "raw",
+  "text": "{{c1::Glikoliz süreci pirüvat kinaz gibi anahtar enzimlerle kontrol edilir, sitrat tarafından inhibe edilir ve florür ile glikolitik enzimler bloke edilerek durdurulabilir.::Enzim / Metabolit / Molekül}}",
+  "spot": "Glikoliz, ATP üretimi için glikozun pirüvata dönüştüğü temel sitoplazmik enerji metabolizması yoludur.",
+  "ayirici": [
+   {
+    "terim": "Glukoneogenez",
+    "aciklama": "Pirüvatın glikoza dönüştüğü ters yönlü enerji üretim sürecidir."
+   },
+   {
+    "terim": "Pentoz Fosfat Yolu",
+    "aciklama": "Glikozdan NADPH ve riboz üreten alternatif metabolik yoldur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-EA3C3A3F",
+  "anki_guid": "f}WHknWP!Q",
+  "upstream_nid": 1793897919431,
+  "status": "raw",
+  "text": "Glikozaminoglikanlar arasında yapısında üronik asit içermeyen tek üye {{c1::Keratan sülfat::Molekül}}'dır.",
+  "spot": "Keratan sülfat, galaktoz ve N-asetilglukozamin birimlerinden oluşur.",
+  "ayirici": [
+   {
+    "terim": "Hiyalüronik asit",
+    "aciklama": "Üronik asit içerir"
+   },
+   {
+    "terim": "Dermatan sülfat",
+    "aciklama": "Üronik asit içerir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-A7A43371",
+  "anki_guid": "J(D~/nTC<Y",
+  "upstream_nid": 1793898025331,
+  "status": "raw",
+  "text": "Kondroitin sülfatın yapısında bulunan amino şeker türevi {{c1::N-asetil-D-galaktozamin::Şeker Türevi}}'dir.",
+  "spot": "Kondroitin sülfat, kıkırdak matrisinde şok emici olarak görev yapan en yaygın glikozaminoglikandır.",
+  "ayirici": [
+   {
+    "terim": "N-asetilglukozamin",
+    "aciklama": "Hyaluronik asit ve heparin yapısındaki amino şekerdir."
+   },
+   {
+    "terim": "N-asetilgalaktozamin",
+    "aciklama": "Kondroitin sülfat ve dermatan sülfatta bulunan amino şekerdir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-F737FA32",
+  "anki_guid": "M=^SqWf<^`",
+  "upstream_nid": 1793898135237,
+  "status": "raw",
+  "text": "Eritrositlerde 2,3-BPG sentezini sağlayan {{c1::Rapoport–Leubering::Siklus}} yolu, glikolizden sapan bir yan yoldur.",
+  "spot": "Eritrositler oksijen afinitesini ayarlamak için bu yolu kullanır.",
+  "ayirici": [
+   {
+    "terim": "2,3-BPG",
+    "aciklama": "Oksijen afinitesini düşürür"
+   },
+   {
+    "terim": "Eritrosit",
+    "aciklama": "Ana enerji kaynağı glikoliz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-A9CDDDC5",
+  "anki_guid": "b=(j|FpLFD",
+  "upstream_nid": 1793898233739,
+  "status": "raw",
+  "text": "Glukokinaz, glukoz-6-fosfat tarafından inhibe edilmez; bu özelliği ile hekzokinazdan {{c1::ayrılır::Enzim Özelliği}}.",
+  "spot": "Glukokinaz, yüksek Km değerine sahiptir ve karaciğerde glukoz tamponu görevi görür.",
+  "ayirici": [
+   {
+    "terim": "Hekzokinaz",
+    "aciklama": "G6P ile inhibe edilir"
+   },
+   {
+    "terim": "Glukokinaz",
+    "aciklama": "İnsülin ile indüklenir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-4337D0A5",
+  "anki_guid": "e?D~2+,b:l",
+  "upstream_nid": 1793900331943,
+  "status": "raw",
+  "text": "Hyalin kıkırdak matrisinde bulunmayan ancak eozinofillerde izlenen kristaloid cisimciklere {{c1::kristallin::Protein}} adı verilir.",
+  "spot": "Kıkırdak matrisi temel olarak agrekan, kondroitin sülfat ve keratan sülfat içerir.",
+  "ayirici": [
+   {
+    "terim": "Agrekan",
+    "aciklama": "Temel proteoglikan • Keratan sülfat: Matris bileşeni"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-83EA933D",
+  "anki_guid": "sb![VxSjOd",
+  "upstream_nid": 1793915289026,
+  "status": "raw",
+  "text": "İnsülin, karaciğerde {{c1::glukokinaz::Fizyolojik mekanizma / Yapı}} aktivitesini indükleyerek glukozun hücre içinde tutulmasını ve metabolize edilmesini sağlar.",
+  "spot": "İnsülin, glikolitik yoldaki hız kısıtlayıcı basamakları indükleyerek glukozun glikojen ve yağ asidi sentezine yönlendirilmesini sağlar.",
+  "ayirici": [
+   {
+    "terim": "Glukokinaz",
+    "aciklama": "Karaciğerde glukozun fosforilasyonu"
+   },
+   {
+    "terim": "Heksokinaz",
+    "aciklama": "Periferik dokularda glukozun fosforilasyonu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas",
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-A018E3A3",
+  "anki_guid": "Q,%gNI@f7q",
+  "upstream_nid": 1793915981968,
+  "status": "raw",
+  "text": "İnce bağırsak mukozasından salgılanan ve laktozu hidroliz ederek galaktoz ve glikoza ayıran enzim {{c1::laktaz::Enzim / Metabolit / Molekül}}'dır.",
+  "spot": "Laktaz enzimi, laktozu glikoz ve galaktoza parçalayarak ince bağırsaktan emilimini mümkün kılar.",
+  "ayirici": [
+   {
+    "terim": "Sükraz",
+    "aciklama": "Sükrozu glikoz ve fruktoza parçalayan fırçamsı kenar enzimidir."
+   },
+   {
+    "terim": "Maltaz",
+    "aciklama": "Maltozu iki glikoz birimine hidroliz eden disakkaridazdır."
+   }
+  ],
+  "kodlama": "Laktaz eksikliği = Laktoz intoleransı (gaz, şişkinlik, diyare).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-E25EA7F3",
+  "anki_guid": "p0E[C]7xGB",
+  "upstream_nid": 1793915981980,
+  "status": "raw",
+  "text": "Nişastanın amilaz enzimi ile sindirimi sonucunda oluşan ve iki glikoz molekülünden meydana gelen disakkarit {{c1::maltoz::Karbonhidrat}}'dır.",
+  "spot": "Amilaz, nişastadaki alfa 1-4 glikozidik bağlarını hidroliz ederek maltoz ve maltotrioz birimleri üretir.",
+  "ayirici": [
+   {
+    "terim": "Maltoz",
+    "aciklama": "Glikoz + Glikoz"
+   },
+   {
+    "terim": "Sükroz",
+    "aciklama": "Glikoz + Fruktoz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-E81097BD",
+  "anki_guid": "y5az<N~r3g",
+  "upstream_nid": 1793916005472,
+  "status": "raw",
+  "text": "Glikolizin en önemli hız kısıtlayıcı basamağı olan {{c1::fosfofruktokinaz-1::Enzim / Metabolit / Molekül}}, fruktoz-2,6-bifosfat tarafından allosterik olarak aktive edilir.",
+  "spot": "PFK-1, fruktoz-2,6-bifosfat tarafından aktive edilerek glikoliz hızını belirleyen ana kontrol noktasıdır.",
+  "ayirici": [
+   {
+    "terim": "Pirüvat kinaz",
+    "aciklama": "Glikolizin son basamağını kontrol eden diğer önemli enzimdir."
+   },
+   {
+    "terim": "Fruktoz-1,6-bifosfataz",
+    "aciklama": "Glukoneogenezde PFK-1'in tersi işlevi gören enzimdir."
+   }
+  ],
+  "kodlama": "PFK-1 = Glikolizin gaz pedalı, F-2,6-BP ise yakıtıdır.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-FFCA6F77",
+  "anki_guid": "g}RSRsEzh}",
+  "upstream_nid": 1793916005511,
+  "status": "raw",
+  "text": "Glikoliz sırasında {{c1::aldolaz::Enzim / Metabolit / Molekül}} enzimi, fruktoz-1,6-bifosfatı dihidroksiaseton fosfat ve gliseraldehit-3-fosfata parçalar.",
+  "spot": "Aldolaz, fruktoz-1,6-bifosfatı iki adet üç karbonlu trioz fosfata parçalayan glikoliz enzimidir.",
+  "ayirici": [
+   {
+    "terim": "Aldolaz B",
+    "aciklama": "Fruktoz metabolizmasında fruktoz-1-fosfatı parçalayan karaciğer izoformudur."
+   },
+   {
+    "terim": "Trioz fosfat izomeraz",
+    "aciklama": "DHAP ve GAP arasındaki dengeyi sağlayan enzimdir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-9BB9ED0B",
+  "anki_guid": "vbDE[6$*KZ",
+  "upstream_nid": 1793916023951,
+  "status": "raw",
+  "text": "Glikoliz sonucunda oluşan pirüvatın anaerobik koşullarda {{c1::laktat::Metabolit}} ürününe dönüşümü, NAD+ rejenerasyonu için gereklidir.",
+  "spot": "Laktat dehidrojenaz, pirüvatı laktata çevirirken NADH'ı NAD+'ya yükseltgeyerek glikolizin devamlılığını sağlar.",
+  "ayirici": [
+   {
+    "terim": "Pirüvat dehidrojenaz",
+    "aciklama": "Pirüvatı asetil-CoA'ya çeviren aerobik enzimdir."
+   },
+   {
+    "terim": "Pirüvat karboksilaz",
+    "aciklama": "Pirüvatı oksaloasetata çeviren glukoneogenez enzimidir."
+   }
+  ],
+  "kodlama": "NAD+ yoksa glikoliz durur, laktat üretimi kurtarıcıdır.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-0C24982D",
+  "anki_guid": "KJojcT_%Qw",
+  "upstream_nid": 1793916023961,
+  "status": "raw",
+  "text": "Hekzokinaz, glikozun hücre içine girişini takiben {{c1::glukoz-6-fosfat::Metabolit}} oluşumunu katalize ederek glikozun hücrede hapsolmasını sağlar.",
+  "spot": "Hekzokinaz, glukozu glukoz-6-fosfata çevirerek hücre içinde tutar ve glikoliz yoluna sokar.",
+  "ayirici": [
+   {
+    "terim": "Glukokinaz",
+    "aciklama": "Sadece karaciğer ve pankreasta bulunan, glukoz sensörü olan izoenzimdir."
+   },
+   {
+    "terim": "Glukoz-6-fosfataz",
+    "aciklama": "Glikoz-6-fosfatı glukoza çeviren, karaciğerde bulunan enzimdir."
+   }
+  ],
+  "kodlama": "Fosforilasyon = Hücrede hapis, glikolize giriş.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-1958C1B5",
+  "anki_guid": "e|m}fc<q%+",
+  "upstream_nid": 1793916023981,
+  "status": "raw",
+  "text": "Glikoliz sırasında net {{c1::2::Sayı}} mol ATP, substrat düzeyinde fosforilasyon ile üretilir.",
+  "spot": "Glikoliz sürecinde 2 ATP harcanır, 4 ATP üretilir; net kazanç 2 ATP'dir.",
+  "ayirici": [
+   {
+    "terim": "TCA döngüsü",
+    "aciklama": "1 GTP (ATP eşdeğeri) üreten metabolik yoldur."
+   },
+   {
+    "terim": "Oksidatif fosforilasyon",
+    "aciklama": "Elektron transport zinciri ile çok miktarda ATP üretir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-A07B1BA7",
+  "anki_guid": "td26iv=T50",
+  "upstream_nid": 1793916041928,
+  "status": "raw",
+  "text": "Mitokondrisi olmayan olgun eritrositler, enerji ihtiyaçlarını tamamen {{c1::anaerobik glikoliz::Metabolik yol}} ile karşılar.",
+  "spot": "Eritrositlerde ATP üretimi sadece sitoplazmik glikoliz üzerinden gerçekleşir.",
+  "ayirici": [
+   {
+    "terim": "Pirüvat kinaz eksikliği",
+    "aciklama": "Eritrositlerde ATP yetersizliğine bağlı hemolitik anemi yapar."
+   },
+   {
+    "terim": "Glikoliz",
+    "aciklama": "Eritrosit membran bütünlüğünü korumak için zorunludur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-D77AE64C",
+  "anki_guid": "G}}(2ja7)(",
+  "upstream_nid": 1793916041941,
+  "status": "raw",
+  "text": "Hipoksik koşullarda dokularda {{c1::laktat::Metabolit}} birikimi artar ve bu durum plazmada {{c1::asidoz::Enzim / Metabolit / Molekül}} tablosuna yol açar.",
+  "spot": "Oksijen yokluğunda pirüvat laktata dönüşür ve biriken laktik asit kan pH'ını düşürür.",
+  "ayirici": [
+   {
+    "terim": "Metabolik Asidoz",
+    "aciklama": "Bikarbonat kaybı veya asit yükü artışıdır."
+   },
+   {
+    "terim": "Respiratuar Asidoz",
+    "aciklama": "CO2 retansiyonuna bağlı gelişen asit tablosudur."
+   }
+  ],
+  "kodlama": "Hipoksi = Laktat artışı = Asidoz.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-04C68D07",
+  "anki_guid": "yqPxHJuSx[",
+  "upstream_nid": 1793916042007,
+  "status": "raw",
+  "text": "Glikoliz reaksiyonlarında {{c1::sitrat::İnhibitör}} ve {{c1::ATP::İnhibitör}}, fosfofruktokinaz-1 enzimini inhibe ederek glikolitik akışı yavaşlatır.",
+  "spot": "Sitrat ve ATP yüksek enerji seviyesini göstererek glikolizin hızını yavaşlatır.",
+  "ayirici": [
+   {
+    "terim": "Fruktoz-2,6-bifosfat",
+    "aciklama": "PFK-1'i en güçlü aktive eden regülatördür."
+   },
+   {
+    "terim": "AMP",
+    "aciklama": "Enerji düşüklüğünde PFK-1'i aktive eden sinyaldir."
+   }
+  ],
+  "kodlama": "Yüksek enerji = Glikoliz durur.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-B367F458",
+  "anki_guid": "jSI^[N;gj6",
+  "upstream_nid": 1793916127973,
+  "status": "raw",
+  "text": "Glikojen depo hastalıklarında, {{c1::glukoz-6-fosfataz::Enzim}} eksikliği (Von Gierke hastalığı) şiddetli hipoglisemi ve {{c2::laktik asidoz::Metabolik Durum}} ile karakterizedir.",
+  "spot": "Glikoz-6-fosfatın serbest glukoza dönüşememesi, glikolize yönelimi artırır.",
+  "ayirici": [
+   {
+    "terim": "Hepatomegali",
+    "aciklama": "Glikojen birikimi sonucu oluşur."
+   },
+   {
+    "terim": "Hiperürisemi",
+    "aciklama": "Glikoz-6-fosfatın pentoz fosfat yoluna kaymasıyla oluşur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması",
+   "tus_king::08_Pediatri::03_Genetik_ve_Kalıtsal_Metabolizma_Hastalıkları::02_Aminoasit_Organik_Asit_Üre_Döngüsü_ve_Karbonhidrat_Metabolizma_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-9E7D5373",
+  "anki_guid": "AU3FU;XIj7",
+  "upstream_nid": 1793916127984,
+  "status": "raw",
+  "text": "Glukoneogenezde pirüvatın fosfoenolpirüvata dönüşümü için {{c1::iki::Sayı}} mol yüksek enerjili fosfat bağı (ATP ve GTP) harcanır.",
+  "spot": "Bu, glikolizdeki tek basamaklı pirüvat kinaz reaksiyonunun tersine çevrilmesi için gereken enerji maliyetidir.",
+  "ayirici": [
+   {
+    "terim": "Pirüvat Karboksilaz",
+    "aciklama": "1 ATP harcar."
+   },
+   {
+    "terim": "PEPCK",
+    "aciklama": "1 GTP harcar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-1FA549B3",
+  "anki_guid": "xRs+|WOz~Z",
+  "upstream_nid": 1793916146945,
+  "status": "raw",
+  "text": "Fanconi-Bickel sendromu, {{c1::GLUT2::Taşıyıcı Protein}} defekti sonucu glikojen depo hastalığı bulgularla seyreder.",
+  "spot": "Glukozun hücre içine ve dışına taşınmasındaki bozukluk, glikojen metabolizmasını sekonder olarak etkiler.",
+  "ayirici": [
+   {
+    "terim": "Klinik",
+    "aciklama": "Hepatomegali ve glikozüri."
+   },
+   {
+    "terim": "Ayırıcı tanı",
+    "aciklama": "Glikojen depo hastalıkları ile karıştırılabilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması",
+   "tus_king::08_Pediatri::03_Genetik_ve_Kalıtsal_Metabolizma_Hastalıkları::02_Aminoasit_Organik_Asit_Üre_Döngüsü_ve_Karbonhidrat_Metabolizma_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-1C2FA7A9",
+  "anki_guid": "qPV.=%:X(r",
+  "upstream_nid": 1793916229194,
+  "status": "raw",
+  "text": "Kıkırdak dokusunda en yoğun bulunan ve agrekan agregatlarının temel bileşeni olan glikozaminoglikan {{c1::Kondroitin sülfat::Glikozaminoglikan}} yapısıdır.",
+  "spot": "Kondroitin sülfat, kıkırdak dokusunun basınca dayanıklılığını sağlayan en yaygın GAG'dır.",
+  "ayirici": [
+   {
+    "terim": "Dermatan sülfat",
+    "aciklama": "Deri ve damar duvarında bulunan GAG'dır."
+   },
+   {
+    "terim": "Heparan sülfat",
+    "aciklama": "Hücre yüzeyinde reseptör etkileşiminde görevli GAG'dır."
+   }
+  ],
+  "kodlama": "Kondroitin = Kıkırdak (K-K).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-6AFB377A",
+  "anki_guid": "rxpxMdaAS;",
+  "upstream_nid": 1793916229204,
+  "status": "raw",
+  "text": "Endotel hücre yüzeyinde bulunan ve lipoprotein lipaz enzimini bağlayarak damar lümenine sabitleyen molekül {{c1::Heparan sülfat::Glikozaminoglikan}} yapısıdır.",
+  "spot": "Heparan sülfat, endotel yüzeyinde lipoprotein lipazı sabitleyerek yağ metabolizmasında görev alır.",
+  "ayirici": [
+   {
+    "terim": "Heparin",
+    "aciklama": "Antikoagülan etkili, yüksek sülfatlı GAG'dır."
+   },
+   {
+    "terim": "Kondroitin sülfat",
+    "aciklama": "Kıkırdak yapısında bulunan GAG'dır."
+   }
+  ],
+  "kodlama": "Heparan = Endotel yüzey, LPL tutucu.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-520835C3",
+  "anki_guid": "ef_Mt:L:.s",
+  "upstream_nid": 1793916229213,
+  "status": "raw",
+  "text": "Hurler sendromunda eksik olan ve dermatan sülfat ile heparan sülfat yıkımını engelleyen enzim {{c1::alfa-L-idüronidaz::Enzim / Metabolit / Molekül}} yapısıdır.",
+  "spot": "Alfa-L-idüronidaz eksikliği, dermatan ve heparan sülfat birikimine yol açarak Hurler sendromuna neden olur.",
+  "ayirici": [
+   {
+    "terim": "Hunter sendromu",
+    "aciklama": "İdünorat-2-sülfataz eksikliği ile giden X'e bağlı hastalıktır."
+   },
+   {
+    "terim": "Sanfilippo sendromu",
+    "aciklama": "Heparan sülfat birikimi ile giden nörolojik hastalıktır."
+   }
+  ],
+  "kodlama": "Hurler = Korneal bulanıklık + İdüronidaz eksikliği.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-0CD4FEA9",
+  "anki_guid": "jG]aW>9jhn",
+  "upstream_nid": 1793916229222,
+  "status": "raw",
+  "text": "Hunter sendromunda eksik olan ve X'e bağlı geçiş gösteren enzim {{c1::İdünorat-2-sülfataz::Enzim / Metabolit / Molekül}} yapısıdır.",
+  "spot": "İdünorat-2-sülfataz eksikliği, Hunter sendromuna yol açan X'e bağlı tek mukopolisakkaridozdur.",
+  "ayirici": [
+   {
+    "terim": "Hurler sendromu",
+    "aciklama": "Otozomal resesif geçişli, idüronidaz eksikliğidir."
+   },
+   {
+    "terim": "Scheie sendromu",
+    "aciklama": "Hurler'in daha hafif klinik formudur."
+   }
+  ],
+  "kodlama": "Hunter = X'e bağlı, kornea temiz, saldırganlık.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması",
+   "tus_king::08_Pediatri::03_Genetik_ve_Kalıtsal_Metabolizma_Hastalıkları::03_Lizozomal_Depo_Peroksizomal_ve_Mitokondriyal_Hastalıklar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-2DCDD393",
+  "anki_guid": "M%N`8srLbX",
+  "upstream_nid": 1793916229261,
+  "status": "raw",
+  "text": "Galaktozemi hastalarında hücre zarı yapımı için gerekli olan galaktoz, UDP-glukozdan {{c1::UDP-heksoz-4-epimeraz::Enzim / Metabolit / Molekül}} enzimi ile sentezlenir.",
+  "spot": "UDP-heksoz-4-epimeraz, galaktozu glukoza veya tersine çevirerek şeker metabolizmasını dengeler.",
+  "ayirici": [
+   {
+    "terim": "Galaktokinaz",
+    "aciklama": "Galaktozu galaktoz-1-fosfata çeviren enzimdir."
+   },
+   {
+    "terim": "GALT",
+    "aciklama": "Galaktoz-1-fosfatı UDP-galaktoza çeviren enzimdir."
+   }
+  ],
+  "kodlama": "Epimeraz = 4. karbonu çevirir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar",
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-F81F29E8",
+  "anki_guid": "wV.PQ(V_Ra",
+  "upstream_nid": 1793916229289,
+  "status": "raw",
+  "text": "Deri ve kalp kapakçıklarında bol miktarda bulunan, dermatan sülfatın yapısında yer alan şeker {{c1::L-idüronik asit::Şeker}} yapısıdır.",
+  "spot": "Dermatan sülfat, bağ dokusunda yapısal bütünlüğü sağlayan glikozaminoglikan zincirlerinin temel bir bileşenidir.",
+  "ayirici": [
+   {
+    "terim": "Heparan sülfat",
+    "aciklama": "Bazal membranlarda bulunur ve hücre dışı matrisin temelidir."
+   },
+   {
+    "terim": "Keratan sülfat",
+    "aciklama": "Kornea ve kıkırdak dokusunda şeffaflığı sağlayan sülfatlı şekerdir."
+   }
+  ],
+  "kodlama": "Dermatan = Deri ve kalp kapakçığı (D-K)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-B6B50126",
+  "anki_guid": "u3@^_^.s;]",
+  "upstream_nid": 1793916249914,
+  "status": "raw",
+  "text": "Yüksek miktarda fruktoz alımı, karaciğerde {{c1::triagliserol::Lipid}} sentezini artırarak hipertrigliseridemiye yol açabilir.",
+  "spot": "Fruktoz, glikoliz basamaklarını by-pass ederek doğrudan asetil-CoA havuzuna girer ve lipogenezi tetikler.",
+  "ayirici": [
+   {
+    "terim": "Ürik asit",
+    "aciklama": "Fruktoz metabolizması sırasında ATP yıkımı artışı ile yükselir."
+   },
+   {
+    "terim": "HDL",
+    "aciklama": "Fruktozdan zengin beslenmede azalma eğilimindedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-86985929",
+  "anki_guid": "Ki%hD.`iMQ",
+  "upstream_nid": 1793916351366,
+  "status": "raw",
+  "text": "Trombosit aktive edici faktör (PAF) yapısı itibariyle bir {{c1::alkil fosfolipid::Enzim / Metabolit / Molekül}} türevidir.",
+  "spot": "PAF, eter bağı içeren ve trombosit agregasyonunu uyaran bir fosfolipiddir.",
+  "ayirici": [
+   {
+    "terim": "Fosfatidilkolin",
+    "aciklama": "Membran yapısındadır, agregasyon yapmaz."
+   },
+   {
+    "terim": "Sfingomiyelin",
+    "aciklama": "Membran yapısındadır, agregasyon yapmaz."
+   }
+  ],
+  "kodlama": "PAF = Trombositleri aktive eden sinyal molekülü.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-C4CD5281",
+  "anki_guid": "O.ik>*}?I(",
+  "upstream_nid": 1793916921334,
+  "status": "raw",
+  "text": "Glukozun hücre içine girişini takiben ilk fosforilasyon basamağını katalizleyen ve ATP tüketen enzim {{c1::hekzokinaz::Enzim / Metabolit / Molekül}}'dir.",
+  "spot": "Hekzokinaz, glukozu glukoz-6-fosfata çevirerek hücre içinde hapseder.",
+  "ayirici": [
+   {
+    "terim": "Transferazlar",
+    "aciklama": "Fonksiyonel grup transferi yapan enzim sınıfı."
+   },
+   {
+    "terim": "Kinazlar",
+    "aciklama": "Fosfat grubu transfer eden enzimler."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-AD18D5C2",
+  "anki_guid": "DZ$T3tPoPa",
+  "upstream_nid": 1793956321872,
+  "status": "raw",
+  "text": "Maturity-onset diabetes of the young (MODY) tip 2, {{c1::glukokinaz::Patolojik bulgu / Gen / Tümör}} enzimini kodlayan gendeki mutasyonlar sonucu gelişir.",
+  "spot": "Bu enzimdeki defekt, glukoz sensörünün bozulmasına ve insülin salınım eşiğinin yükselmesine neden olur.",
+  "ayirici": [
+   {
+    "terim": "Gestasyonel DM",
+    "aciklama": "Gebelikte ortaya çıkan glukoz intoleransıdır."
+   },
+   {
+    "terim": "Tip 1 DM",
+    "aciklama": "Otoimmün yıkım mevcuttur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-1FB9477C",
+  "anki_guid": "bv5Kow.x2L",
+  "upstream_nid": 1793956351659,
+  "status": "raw",
+  "text": "Glomerüler bazal membranın elektriksel bariyerini oluşturan en önemli yapı {{c1::heparan sülfat::Molekül}} proteoglikanlarıdır.",
+  "spot": "Negatif yüklü heparan sülfatlar, proteinlerin glomerülden geçişini elektriksel olarak engeller.",
+  "ayirici": [
+   {
+    "terim": "Tip IV Kollajen",
+    "aciklama": "Glomerüler bazal membranın yapısal bütünlüğünü sağlayan proteindir."
+   },
+   {
+    "terim": "Laminin",
+    "aciklama": "Bazal membranın diğer önemli yapısal glikoproteinidir."
+   }
+  ],
+  "kodlama": "Heparan sülfat = Negatif yük = Elektriksel bariyer.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-EF555BBC",
+  "anki_guid": "hn-91Z]tR<",
+  "upstream_nid": 1794006241790,
+  "status": "raw",
+  "text": "Kısa bağırsak sendromu olan hastalarda karbonhidratların bağırsak bakterileri tarafından fermente edilmesi sonucu {{c1::D-laktik asidoz::Metabolik Bozukluk}} gelişebilir.",
+  "spot": "Emilemeyen karbonhidratlar kolon florasını değiştirerek D-laktat üreten anaerob bakterilerin artışına yol açar.",
+  "ayirici": [
+   {
+    "terim": "Laktik asidoz",
+    "aciklama": "L-laktat artışı ile karakterizedir."
+   },
+   {
+    "terim": "Aklorhidri",
+    "aciklama": "Gastrinoma ile ilişkilidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-7C8F821B",
+  "anki_guid": "q-.mdGo|R/",
+  "upstream_nid": 1794010351628,
+  "status": "raw",
+  "text": "Kas dokusunda glikoliz bozukluğu, egzersiz intoleransı ve hemolitik anemi ile seyreden glikojen depo hastalığı {{c1::Tarui hastalığı::Klinik tablo / Hastalık}} olup, eksik enzim {{c2::fosfofruktokinaz::Enzim / Metabolit / Molekül}}dir.",
+  "spot": "Kas ve eritrositlerde fosfofruktokinaz eksikliği sonucu glikolizin bozulmasıyla seyreden Tip 7 depo hastalığıdır.",
+  "ayirici": [
+   {
+    "terim": "Tip 1 (Von Gierke)",
+    "aciklama": "G6Paz eksikliği, hepatik tutulum."
+   },
+   {
+    "terim": "Tip 5 (McArdle)",
+    "aciklama": "Kas fosforilaz eksikliği, kas tutulumu."
+   },
+   {
+    "terim": "Tip 7 (Tarui)",
+    "aciklama": "Fosfofruktokinaz eksikliği, hemolitik anemi."
+   }
+  ],
+  "kodlama": "Tarui = 'T'arui 'T'ek (Hemolitik anemi ile seyreden tek GSD).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması",
+   "tus_king::08_Pediatri::03_Genetik_ve_Kalıtsal_Metabolizma_Hastalıkları::02_Aminoasit_Organik_Asit_Üre_Döngüsü_ve_Karbonhidrat_Metabolizma_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-C8568C75",
+  "anki_guid": "e3(6i>/Fa*",
+  "upstream_nid": 1794010711648,
+  "status": "raw",
+  "text": "Eritrosit pirüvat kinaz eksikliği, {{c1::G6PD eksikliği::Pediatrik sendrom / Bulgular}} sonrası en sık görülen ikinci eritrosit enzimopatisi olup {{c2::splenomegali::Klinik Bulgular}} ile seyreder.",
+  "spot": "Glikoliz döngüsünde ATP üretiminin azalması sonucu eritrosit ömrü kısalır.",
+  "ayirici": [
+   {
+    "terim": "Parvovirüs B19",
+    "aciklama": "Eritroblastopenik kriz"
+   },
+   {
+    "terim": "Safra taşları",
+    "aciklama": "Kronik hemoliz sonucu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-8F30B5FC",
+  "anki_guid": "P89`P_r2x%",
+  "upstream_nid": 1794052389813,
+  "status": "raw",
+  "text": "Hyalin kıkırdak matriksinde bol miktarda bulunan proteoglikanlardan biri olan kondroitin sülfat ile birlikte önemli bir diğer bileşen {{c1::agrekan::Proteoglikan}} olup, ayrıca matriks içerisinde {{c2::hyalüronik asit::Glikozaminoglikan}} da bulunmaktadır.",
+  "spot": "Agrekan proteoglikanı hyalüronik asit zincirlerine bağlanarak kıkırdağın basınç direncini sağlar.",
+  "ayirici": [
+   {
+    "terim": "Kondroitin sülfat",
+    "aciklama": "Kıkırdak matriksinde basınca direnç sağlayan temel glikozaminoglikandır."
+   },
+   {
+    "terim": "Dermatan sülfat",
+    "aciklama": "Deri ve kan damarlarında bol bulunan bir glikozaminoglikandır."
+   }
+  ],
+  "kodlama": "Agrekan = Su tutarak hacim oluşturan büyük agrege molekül.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::03_Epitel_Bağ_Dokusu_Kıkırdak_ve_Kemik_Doku_Histolojisi",
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-ED2A4B23",
+  "anki_guid": "el8hM3~~Eh",
+  "upstream_nid": 1794052803851,
+  "status": "raw",
+  "text": "Bekleyen kan örneklerinde glikoz tüketimi nedeniyle {{c1::glikoz azalması::Metabolik Değişiklik}} ve anaerobik glikoliz sonucu {{c2::pH düşmesi::Asit-Baz Değişikliği}} görülür.",
+  "spot": "Bekleyen kan örneklerinde canlı hücreler şekeri tüketmeye devam ederken asidik metabolitler ortamın pH'ını düşürür.",
+  "ayirici": [
+   {
+    "terim": "Potasyum",
+    "aciklama": "Bekleyen kanda hücre dışına sızarak yalancı hiperkalemiye neden olan iyondur."
+   },
+   {
+    "terim": "Laktat",
+    "aciklama": "Anaerobik glikoliz sonucu artarak pH'ın düşmesine katkıda bulunan metabolik atıktır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-84954032",
+  "anki_guid": "CCz^{5j&M=",
+  "upstream_nid": 1794053400526,
+  "status": "raw",
+  "text": "Glikoliz yolunda {{c1::fosfofruktokinaz-1::Enzim / Metabolit / Molekül}} enzimi, ATP ve sitrat tarafından inhibe edilirken, {{c2::fruktoz-2,6-bifosfat::Regülatör}} tarafından aktive edilir.",
+  "spot": "Fosfofruktokinaz-1, glikolizin hız kısıtlayıcı basamağını düzenleyerek enerji ihtiyacına göre glikoz yıkımını kontrol eder.",
+  "ayirici": [
+   {
+    "terim": "Glukokinaz",
+    "aciklama": "Karaciğerde glikozu hapseder."
+   },
+   {
+    "terim": "Pirüvat kinaz",
+    "aciklama": "Glikolizin son basamağını düzenler."
+   }
+  ],
+  "kodlama": "PFK-1 = Glikolizin ana şalteri, enerji yoksa açılır.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-7F0080E1",
+  "anki_guid": "D8DwkE.W!z",
+  "upstream_nid": 1794053400530,
+  "status": "raw",
+  "text": "Karaciğerde bulunan {{c1::glukokinaz::Enzim / Metabolit / Molekül}}, yüksek Km değeri sayesinde glikozun kanda yüksek olduğu durumlarda {{c2::glikoz-6-fosfat::Metabolit}} sentezini hızlandırır.",
+  "spot": "Glukokinaz, glikoz-6-fosfat tarafından inhibe edilmez.",
+  "ayirici": [
+   {
+    "terim": "Heksokinaz",
+    "aciklama": "Düşük Km değerine sahiptir."
+   },
+   {
+    "terim": "Glukokinaz",
+    "aciklama": "İnsülin ile indüklenir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-913B2FC5",
+  "anki_guid": "npqper!0S?",
+  "upstream_nid": 1794053400554,
+  "status": "raw",
+  "text": "Glikoliz sırasında {{c1::fosfogliserat mutaz::Enzim / Metabolit / Molekül}} enzimi, 3-fosfogliseratı {{c2::2-fosfogliserat::Metabolit}} yapısına dönüştürür.",
+  "spot": "Bu reaksiyon tersinirdir ve fosfat grubunun yer değiştirmesini sağlar.",
+  "ayirici": [
+   {
+    "terim": "Enolaz",
+    "aciklama": "2-fosfogliseratı fosfoenolpirüvata çevirir."
+   },
+   {
+    "terim": "Pirüvat kinaz",
+    "aciklama": "Fosfoenolpirüvatı pirüvata çevirir."
+   }
+  ],
+  "kodlama": "2,3-BPG = Oksijenin dokuya bırakılmasını sağlar.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-889D0D39",
+  "anki_guid": "D$x)m]Zsrp",
+  "upstream_nid": 1794053400566,
+  "status": "raw",
+  "text": "Glikoliz yolunda {{c1::enolaz::Enzim / Metabolit / Molekül}} enzimi, 2-fosfogliserattan {{c2::fosfoenolpirüvat::Metabolit}} oluşumunu katalizler.",
+  "spot": "Enolaz enzimi, glikoliz yolunda yüksek enerjili fosfoenolpirüvat molekülünün oluşumunu sağlayan dehidrasyon basamağını katalizler.",
+  "ayirici": [
+   {
+    "terim": "Fosfogliserat mutaz",
+    "aciklama": "3-fosfogliseratı 2-fosfogliserata çevirir."
+   },
+   {
+    "terim": "Pirüvat kinaz",
+    "aciklama": "Fosfoenolpirüvatı pirüvata dönüştürür."
+   }
+  ],
+  "kodlama": "Enolaz = Florür ile inhibe olur, glikolizi durdurur.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-185E2270",
+  "anki_guid": "HJQr:0fnJB",
+  "upstream_nid": 1794053400585,
+  "status": "raw",
+  "text": "Glikoliz yolunda {{c1::pirüvat kinaz::Enzim}} enzimi, fosfoenolpirüvatı pirüvata dönüştürürken {{c2::ATP::Enerji Molekülü}} sentezini gerçekleştirir.",
+  "spot": "Bu reaksiyon substrat düzeyinde fosforilasyon örneğidir.",
+  "ayirici": [
+   {
+    "terim": "Fosfogliserat kinaz",
+    "aciklama": "ATP üreten diğer glikoliz enzimidir."
+   },
+   {
+    "terim": "Heksokinaz",
+    "aciklama": "ATP harcar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-F8930CDC",
+  "anki_guid": "cqRcDUoCQ!",
+  "upstream_nid": 1794053411957,
+  "status": "raw",
+  "text": "{{c1::Glukokinaz::Enzim / Metabolit / Molekül}}, karaciğer ve pankreas beta hücrelerinde bulunurken, {{c2::Heksokinaz::Enzim / Metabolit / Molekül}} vücuttaki hemen hemen tüm dokularda eksprese edilir.",
+  "spot": "Glukokinazın Km değeri yüksektir, bu sayede yüksek glukoz konsantrasyonlarında çalışarak kan şekerini regüle eder.",
+  "ayirici": [
+   {
+    "terim": "Glukokinaz",
+    "aciklama": "Yüksek Km, düşük afinite, glukoz ile indüklenir."
+   },
+   {
+    "terim": "Heksokinaz",
+    "aciklama": "Düşük Km, yüksek afinite, glukoz-6-fosfat ile inhibe olur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-0AC230A8",
+  "anki_guid": "I<!8kmQqzS",
+  "upstream_nid": 1794053411972,
+  "status": "raw",
+  "text": "Glikoliz sırasında {{c1::Arsenit::İnhibitör}}, {{c2::1,3-Bifosfogliserat::Molekül}} oluşumunu engelleyerek ATP sentezini durdurur.",
+  "spot": "Arsenit, gliseraldehit-3-fosfat dehidrojenaz enzimini inhibe ederek glikolitik akışı keser.",
+  "ayirici": [
+   {
+    "terim": "İyodoasetat",
+    "aciklama": "GAPDH inhibitörü."
+   },
+   {
+    "terim": "Florür",
+    "aciklama": "Enolaz inhibitörü."
+   }
+  ],
+  "kodlama": "Arsenat = ATP sentezini bozan fosfat taklitçisi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-1BF6F6C9",
+  "anki_guid": "QrbT5tuO=I",
+  "upstream_nid": 1794053411976,
+  "status": "raw",
+  "text": "Kan glukoz ölçümü için alınan örneklerde {{c1::Sodyum florür::İnhibitör}} kullanımı, {{c2::Enolaz::Enzim / Metabolit / Molekül}} aktivitesini durdurarak glikolizi engeller.",
+  "spot": "Florür, glikolizi durdurarak eritrositlerin ortamdaki glukozu tüketmesini önler ve doğru ölçüm sağlar.",
+  "ayirici": [
+   {
+    "terim": "Heparin",
+    "aciklama": "Antikoagülan, glikolizi durdurmaz."
+   },
+   {
+    "terim": "EDTA",
+    "aciklama": "Kalsiyum şelatörü, glikolizi durdurmaz."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-E6772A7F",
+  "anki_guid": "zIk,XE2VgB",
+  "upstream_nid": 1794053411991,
+  "status": "raw",
+  "text": "Glikolizde {{c1::Trioz fosfat izomeraz::Enzim}}, {{c2::Dihidroksiaseton fosfat::Molekül}} ile gliseraldehit-3-fosfat arasında çift yönlü dönüşümü sağlar.",
+  "spot": "Bu reaksiyon glikolizin iki kolunu birleştirerek tek bir yoldan devam etmesini sağlar.",
+  "ayirici": [
+   {
+    "terim": "Aldolaz",
+    "aciklama": "Fruktoz-1,6-bifosfatı parçalar."
+   },
+   {
+    "terim": "Enolaz",
+    "aciklama": "2-fosfogliseratı fosfoenol pirüvata çevirir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-9F662E81",
+  "anki_guid": "Ib*G%%2K$w",
+  "upstream_nid": 1794053426707,
+  "status": "raw",
+  "text": "{{c1::Arsenat::İnhibitör}}, glikoliz basamağında {{c2::inorganik fosfat::Substrat}} ile yarışarak ATP sentezini engeller.",
+  "spot": "Arsenat, gliseraldehit-3-fosfat dehidrojenaz reaksiyonunda inorganik fosfatın yerini alarak 1-arseno-3-fosfogliserat oluşumuna neden olur, bu da substrat düzeyinde fosforilasyonu bozar.",
+  "ayirici": [
+   {
+    "terim": "Arsenat",
+    "aciklama": "ATP sentezini bozar, net ATP kazancını sıfırlar."
+   },
+   {
+    "terim": "Florür",
+    "aciklama": "Enolaz enzimini inhibe ederek glikolizi durdurur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-DA558DFA",
+  "anki_guid": "zJ?Wqg0bF<",
+  "upstream_nid": 1794053426716,
+  "status": "raw",
+  "text": "{{c1::İyodoasetat::İnhibitör}}, glikoliz yolunda {{c2::gliseraldehit-3-fosfat dehidrojenaz::Enzim / Metabolit / Molekül}} enzimini inhibe eder.",
+  "spot": "İyodoasetat, gliseraldehit-3-fosfat dehidrojenazın aktif merkezindeki sülfhidril gruplarını bağlayarak enzimi inaktive eder.",
+  "ayirici": [
+   {
+    "terim": "İyodoasetat",
+    "aciklama": "G3P dehidrojenaz inhibitörü."
+   },
+   {
+    "terim": "Florür",
+    "aciklama": "Enolaz inhibitörü."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-565717EC",
+  "anki_guid": "IoLkVP{nMa",
+  "upstream_nid": 1794053426721,
+  "status": "raw",
+  "text": "Glikolizdeki üç kontrol basamağı {{c1::glukokinaz/hekzokinaz::Enzim / Metabolit / Molekül}}, {{c2::fosfofruktokinaz-1::Enzim / Metabolit / Molekül}} ve {{c3::pirüvat kinaz::Enzim}} enzimleridir.",
+  "spot": "Bu üç enzim, glikoliz yolunun hız kısıtlayıcı ve geri dönüşümsüz basamaklarını katalizler.",
+  "ayirici": [
+   {
+    "terim": "Fosfofruktokinaz-1",
+    "aciklama": "Glikolizin en önemli hız kısıtlayıcı basamağı."
+   },
+   {
+    "terim": "Glukokinaz",
+    "aciklama": "Karaciğerde glikoz homeostazını düzenler."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-D2E49254",
+  "anki_guid": "k,7z7ZW;*P",
+  "upstream_nid": 1794053426742,
+  "status": "raw",
+  "text": "Eritrositlerde {{c1::pirüvat kinaz::Enzim}} eksikliği, {{c2::hemolitik anemi::Klinik tablo / Hastalık}} tablosuna yol açar.",
+  "spot": "Eritrositler mitokondri içermediği için ATP üretimini sadece glikolizle sağlar; pirüvat kinaz eksikliği ATP üretimini durdurarak membran bütünlüğünü bozar.",
+  "ayirici": [
+   {
+    "terim": "Pirüvat kinaz eksikliği",
+    "aciklama": "Eritrositlerde ATP azalması ve hemoliz."
+   },
+   {
+    "terim": "Hekzokinaz eksikliği",
+    "aciklama": "Daha nadir görülen hemolitik anemi nedeni."
+   }
+  ],
+  "kodlama": "PK eksikliği = Eritrositlerde ATP yok, pompa çalışmaz, hemoliz olur.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-6FA5CD80",
+  "anki_guid": "mbtope]!a>",
+  "upstream_nid": 1794053426803,
+  "status": "raw",
+  "text": "Hipoksik şartlarda {{c1::pirüvat::Metabolit}}, {{c2::laktat dehidrojenaz::Enzim / Metabolit / Molekül}} enzimi ile laktata dönüştürülür.",
+  "spot": "Bu reaksiyon, anaerobik ortamda glikolizin devamı için gerekli olan NAD+ rejenerasyonunu sağlar.",
+  "ayirici": [
+   {
+    "terim": "Laktat dehidrojenaz",
+    "aciklama": "NADH'ı NAD+'ya yükseltger."
+   },
+   {
+    "terim": "Pirüvat",
+    "aciklama": "Aerobik koşullarda asetil-KoA'ya dönüşür."
+   }
+  ],
+  "kodlama": "Anaerobik glikolizin amacı NAD+ üretmektir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-899D291C",
+  "anki_guid": "FL}d~qAQ)t",
+  "upstream_nid": 1794053426822,
+  "status": "raw",
+  "text": "Metanol zehirlenmesinde {{c1::alkol dehidrojenaz::Enzim / Metabolit / Molekül}} enzimi, metanolü {{c2::formaldehit::Toksik Ürün}} maddesine dönüştürür.",
+  "spot": "Formaldehit daha sonra formik aside dönüşerek ciddi metabolik asidoz ve optik nöropatiye (körlük) yol açar.",
+  "ayirici": [
+   {
+    "terim": "Fomepizol",
+    "aciklama": "Alkol dehidrojenaz inhibitörü, tedavi edici."
+   },
+   {
+    "terim": "Etanol",
+    "aciklama": "Alkol dehidrojenaz için kompetitif inhibitör."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-88D47B0C",
+  "anki_guid": "piyU.6sCkF",
+  "upstream_nid": 1794053426827,
+  "status": "raw",
+  "text": "Egzersiz sırasında {{c1::laktat::Metabolit}} artışı, dokulardaki {{c2::oksijen açığı::Enzim / Metabolit / Molekül}} durumunun bir göstergesidir.",
+  "spot": "Dokuya yeterli oksijen gitmediğinde hücreler anaerobik glikolize yönelir ve laktat birikir.",
+  "ayirici": [
+   {
+    "terim": "Laktat",
+    "aciklama": "Hipoksi belirteci."
+   },
+   {
+    "terim": "Oksijen açığı",
+    "aciklama": "Aerobik metabolizmanın yetersizliği."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-15EDCC32",
+  "anki_guid": "FC_2g9NzS<",
+  "upstream_nid": 1794053426835,
+  "status": "raw",
+  "text": "Eritrositlerde {{c1::2,3-bifosfogliserat::Metabolit}} sentezi, glikolizin yan yolu olan {{c2::Rapoport-Luebering::Yol}} döngüsü ile gerçekleşir.",
+  "spot": "Bu yol, hemoglobinin oksijen affinitesini düşürerek dokulara oksijen bırakılmasını kolaylaştırır.",
+  "ayirici": [
+   {
+    "terim": "2,3-BPG",
+    "aciklama": "Hemoglobinin oksijen affinitesini azaltır."
+   },
+   {
+    "terim": "Rapoport-Luebering",
+    "aciklama": "Eritrositlere özgü yan yol."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-ABFDCD37",
+  "anki_guid": "A9}Ry<Hc@h",
+  "upstream_nid": 1794053441085,
+  "status": "raw",
+  "text": "Glikoliz sonucu oluşan {{c1::pirüvat::Metabolit}}, mitokondriye girerek {{c2::pirüvat dehidrojenaz::Enzim / Metabolit / Molekül}} kompleksi ile asetil-KoA'ya dönüştürülür.",
+  "spot": "Aerobik koşullarda pirüvatın mitokondriyal matrikste asetil-KoA'ya oksidatif dekarboksilasyonu, TCA döngüsüne girişin ana basamağıdır.",
+  "ayirici": [
+   {
+    "terim": "Pirüvat karboksilaz",
+    "aciklama": "Pirüvatı oksaloasetata çevirir (glukoneogenez)."
+   },
+   {
+    "terim": "Fosfofruktokinaz-1",
+    "aciklama": "Glikolizin hız kısıtlayıcı enzimidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-4C7A7021",
+  "anki_guid": "G/oA8z]B@~",
+  "upstream_nid": 1794053441100,
+  "status": "raw",
+  "text": "Glikolizde {{c1::fosfoenol pirüvat::Metabolit}} substrat düzeyinde fosforilasyon ile {{c2::pirüvat kinaz::Enzim}} tarafından pirüvata dönüştürülür.",
+  "spot": "Bu basamak glikolizin son basamağı olup geri dönüşümsüzdür ve ATP üretimi ile sonuçlanır.",
+  "ayirici": [
+   {
+    "terim": "Pirüvat karboksilaz",
+    "aciklama": "Pirüvatı oksaloasetata çevirir."
+   },
+   {
+    "terim": "Laktat dehidrojenaz",
+    "aciklama": "Pirüvatı laktata çevirir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-D3F18B98",
+  "anki_guid": "nU>u=1ImBR",
+  "upstream_nid": 1794053441112,
+  "status": "raw",
+  "text": "Pirüvat dehidrojenaz kompleksi, yüksek {{c1::asetil-KoA::Metabolit}} ve {{c2::NADH::Koenzim}} seviyeleri ile inhibe edilir.",
+  "spot": "Enerji yükü yüksek olduğunda kompleksin aktivitesi düşürülerek oksidasyon yavaşlatılır.",
+  "ayirici": [
+   {
+    "terim": "ADP",
+    "aciklama": "Kompleksi aktive eder."
+   },
+   {
+    "terim": "Kalsiyum",
+    "aciklama": "Kompleksi aktive eder."
+   }
+  ],
+  "kodlama": "PDH = Pirüvatı Krebs'e bağlayan kapı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-032A50BF",
+  "anki_guid": "Do7.,mmw?R",
+  "upstream_nid": 1794059741668,
+  "status": "raw",
+  "text": "{{c1::Hurler sendromu::Klinik tablo / Hastalık}} tipik olarak {{c2::heparan sülfat ve dermatan sülfat::Biriken Madde}} birikimi ile karakterize, kaba yüz görünümü ve kornea bulanıklığı yapan bir mukopolisakkaridozdur.",
+  "spot": "Lizozomal enzim eksikliği sonucu glikozaminoglikanların yıkılamayarak dokularda birikmesi ve multisistemik tutulum yapması.",
+  "ayirici": [
+   {
+    "terim": "Hurler",
+    "aciklama": "Kornea bulanıklığı var, mental gerilik var."
+   },
+   {
+    "terim": "Hunter",
+    "aciklama": "Kornea bulanıklığı yok, X'e bağlı geçişli."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması",
+   "tus_king::08_Pediatri::03_Genetik_ve_Kalıtsal_Metabolizma_Hastalıkları::03_Lizozomal_Depo_Peroksizomal_ve_Mitokondriyal_Hastalıklar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-5F86BCC7",
+  "anki_guid": "nYx]{YEu:@",
+  "upstream_nid": 1794059741680,
+  "status": "raw",
+  "text": "{{c1::Morquio sendromu::Klinik tablo / Hastalık}} hastalarında {{c2::keratan sülfat::Biriken Madde}} birikimi sonucu iskelet displazisi ve atlantooksiyal sublüksasyon gelişir ancak zeka düzeyi genellikle normaldir.",
+  "spot": "Keratan sülfat birikimi kıkırdak dokusunu bozarak ciddi iskelet deformitelerine neden olur.",
+  "ayirici": [
+   {
+    "terim": "Hurler",
+    "aciklama": "Zeka geriliği ile seyreden mukopolisakkaridoz tipidir."
+   },
+   {
+    "terim": "Morquio",
+    "aciklama": "Zeka düzeyi normal olan iskelet displazisi tipidir."
+   }
+  ],
+  "kodlama": "Morquio = Zeka normal, iskelet tutulumu çok ağır.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::01_Karbonhidrat_Yapısı_Glikoliz_ve_Piruvat_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-10D5D40F",
+  "anki_guid": "zkR#0kuvCN",
+  "upstream_nid": 1794673434049,
+  "status": "raw",
+  "text": "{{c1::Florür::İnhibitör}}, glikoliz yolunda {{c2::enolaz::Enzim / Metabolit / Molekül}} enzimini inhibe ederek glikolizi durdurur.",
+  "spot": "Florür, glikolizdeki enolaz enzimini inhibe ederek 2-fosfogliseratın fosfoenolpirüvata dönüşümünü engeller.",
+  "ayirici": [
+   {
+    "terim": "Florür",
+    "aciklama": "Enolaz inhibitörü, kan tüplerinde glikolizi durdurur."
+   },
+   {
+    "terim": "İyodoasetat",
+    "aciklama": "Gliseraldehit-3-fosfat dehidrojenaz inhibitörü."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-1A354277",
+  "anki_guid": "n%4tQ#Ce?t",
+  "upstream_nid": 1794673434068,
+  "status": "raw",
+  "text": "Glikoneogenezde {{c1::fruktoz-1,6-bifosfataz::Enzim / Metabolit / Molekül}} enzimi, fruktoz-1,6-bifosfatı {{c2::fruktoz-6-fosfat::Metabolit}} yapısına dönüştürerek glikolizin tersi yönünde çalışır.",
+  "spot": "Fruktoz-1,6-bifosfataz, glikoneogenezde glikolizin tersine işleyen kritik bir düzenleyici enzimdir.",
+  "ayirici": [
+   {
+    "terim": "PFK-1",
+    "aciklama": "Glikolizi hızlandırır, glikoneogenezi durdurur."
+   },
+   {
+    "terim": "Pirüvat karboksilaz",
+    "aciklama": "Glikoneogenezin ilk basamağını başlatır."
+   }
+  ],
+  "kodlama": "F-1,6-BPaz = Glikoneogenezin anahtar kapısıdır.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-48D7FE4F",
+  "anki_guid": "wji_KJ7|D%",
+  "upstream_nid": 1794673434072,
+  "status": "raw",
+  "text": "{{c1::Pankreas::Enzim / Metabolit / Molekül}}, {{c2::amilaz::Enzim}} salgılayarak nişastayı maltoz ve glukoz birimlerine parçalar.",
+  "spot": "Pankreas salgıladığı amilaz enzimi ile kompleks karbonhidratları sindirilebilir küçük şeker birimlerine parçalar.",
+  "ayirici": [
+   {
+    "terim": "Pepsin",
+    "aciklama": "Proteinleri midede parçalar."
+   },
+   {
+    "terim": "Lipaz",
+    "aciklama": "Yağları ince bağırsakta sindirir."
+   }
+  ],
+  "kodlama": "Amilaz = Ağızda başlar, pankreasta devam eder.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-2DA0376B",
+  "anki_guid": "wXu.G(0!tn",
+  "upstream_nid": 1794673434462,
+  "status": "raw",
+  "text": "Sodyum florür, glikoliz yolundaki {{c1::enolaz::Enzim / Metabolit / Molekül}} enzimini inhibe ederek kan glikoz düzeyinin korunmasını sağlar.",
+  "spot": "Sodyum florür enolaz enzimini inhibe ederek glikolizi durdurur ve kan glikozunu sabitler.",
+  "ayirici": [
+   {
+    "terim": "Heparin",
+    "aciklama": "Glikolizi durdurmaz, sadece pıhtılaşmayı önler."
+   },
+   {
+    "terim": "EDTA",
+    "aciklama": "Kalsiyumu bağlar, glikoliz üzerine doğrudan etkisi yoktur."
+   }
+  ],
+  "kodlama": "Florür = Glikoliz durdurucu, glikoz koruyucu.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-4DE9FEA6",
+  "anki_guid": "yR07PBCLj?",
+  "upstream_nid": 1794673434498,
+  "status": "raw",
+  "text": "Tokluk durumunda insülin, karaciğerde {{c1::fruktoz-2,6-bifosfat::Molekül}} düzeyini artırarak glikolizi stimüle eder.",
+  "spot": "Fruktoz-2,6-bifosfat, fosfofruktokinaz-1 enziminin en güçlü allosterik aktivatörüdür.",
+  "ayirici": [
+   {
+    "terim": "Glukagon",
+    "aciklama": "Fruktoz-2,6-bifosfat düzeyini azaltır."
+   },
+   {
+    "terim": "İnsülin",
+    "aciklama": "Glukoneogenezi baskılar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-195AD9DF",
+  "anki_guid": "xw7z%qS_);",
+  "upstream_nid": 1794673435129,
+  "status": "raw",
+  "text": "Sitozolün belirteç enzimi {{c1::laktat dehidrojenaz::Enzim / Metabolit / Molekül}} olarak kabul edilir.",
+  "spot": "Laktat dehidrojenaz pirüvatı laktata çevirerek anaerobik glikolizin devamlılığını sağlar.",
+  "ayirici": [
+   {
+    "terim": "Glikoz-6-fosfat dehidrojenaz",
+    "aciklama": "Pentoz fosfat yolunun hız kısıtlayıcı sitozolik enzimidir."
+   },
+   {
+    "terim": "Yağ asidi sentaz",
+    "aciklama": "Sitosolde yağ asidi sentezini gerçekleştiren enzim kompleksidir."
+   }
+  ],
+  "kodlama": "LDH = Sitozolün evrensel enerji metabolizması göstergesi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-1D39FCFA",
+  "anki_guid": "yLz#E]gjM@",
+  "upstream_nid": 1794673435211,
+  "status": "raw",
+  "text": "Eritrositler, {{c1::mitokondri::Organel}} içermedikleri için keton cisimlerini enerji kaynağı olarak kullanamazlar.",
+  "spot": "Eritrositler enerji üretimi için sadece glikoliz yolunu kullanmak zorundadır.",
+  "ayirici": [
+   {
+    "terim": "Hepatosit",
+    "aciklama": "Keton sentezi yapar ancak ketonları yakıt olarak kullanamaz."
+   },
+   {
+    "terim": "Nöron",
+    "aciklama": "Açlıkta ketonları enerji kaynağı olarak verimli şekilde kullanır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-27F04788",
+  "anki_guid": "yA2xn[}3sX",
+  "upstream_nid": 1794673435255,
+  "status": "raw",
+  "text": "Dermatan sülfat ve kondroitin sülfat yapılarında {{c1::üronik asit::Molekül grubu}} içeren glikozaminoglikanlardır.",
+  "spot": "Bu moleküller, bağ dokusunun ekstraselüler matriksinde yapısal destek sağlar.",
+  "ayirici": [
+   {
+    "terim": "Keratan sülfat",
+    "aciklama": "Üronik asit içermez, galaktoz içerir."
+   },
+   {
+    "terim": "Heparan sülfat",
+    "aciklama": "Üronik asit içerir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-C42F8946",
+  "anki_guid": "I792[vfU(}",
+  "upstream_nid": 1794673435259,
+  "status": "raw",
+  "text": "Glikoproteinlerde karbonhidrat zincirleri, {{c1::asparajin::Amino asit}} amino asidinin amid azotuna N-glikozidik bağ ile bağlanabilir.",
+  "spot": "N-glikozilasyon, endoplazmik retikulumda başlar ve proteinin katlanması için kritiktir.",
+  "ayirici": [
+   {
+    "terim": "O-glikozilasyon",
+    "aciklama": "Serin veya treonin hidroksil gruplarına bağlanır."
+   },
+   {
+    "terim": "N-glikozilasyon",
+    "aciklama": "Asparajin yan zincirine bağlanır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-7DC9294A",
+  "anki_guid": "q>_b<P[^J?",
+  "upstream_nid": 1794673435328,
+  "status": "raw",
+  "text": "Arsenik, {{c1::lipoik asit::Koenzim}} yapısındaki sülfhidril gruplarına bağlanarak pirüvat dehidrojenaz kompleksini inaktive eder.",
+  "spot": "Arsenik, lipoik asit ile kompleks yaparak PDH enziminin çalışmasını geri dönüşümsüz olarak durdurur.",
+  "ayirici": [
+   {
+    "terim": "Tiamin Eksikliği",
+    "aciklama": "PDH kompleksinin kofaktör eksikliğine bağlı yetmezliğidir."
+   },
+   {
+    "terim": "Cıva Zehirlenmesi",
+    "aciklama": "Yine sülfhidril gruplarına bağlanarak enzimleri bozar."
+   }
+  ],
+  "kodlama": "Arsenik = Lipoik asit düşmanı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-697E3812",
+  "anki_guid": "Km>OwWcCu;",
+  "upstream_nid": 1794673435372,
+  "status": "raw",
+  "text": "Karaciğerde bulunan {{c1::glukokinaz::Enzim / Metabolit / Molekül}}, yüksek Km değeri sayesinde kan şekeri yükseldiğinde glikozun karaciğer tarafından tutulmasını sağlar.",
+  "spot": "Glukokinazın yüksek Km değeri, karaciğerin sadece yüksek kan şekeri varlığında glukozu tutmasını sağlar.",
+  "ayirici": [
+   {
+    "terim": "Hekzokinaz",
+    "aciklama": "Düşük Km ile düşük kan şekerinde bile glukozu fosforile eder."
+   },
+   {
+    "terim": "GLUT-2",
+    "aciklama": "Karaciğerde glukozun hücre içine girişini sağlayan yüksek kapasiteli taşıyıcıdır."
+   }
+  ],
+  "kodlama": "Yüksek Km = Düşük afinite, yüksek kapasite.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-97F7B444",
+  "anki_guid": "q>eaJ5%dfB",
+  "upstream_nid": 1794673435392,
+  "status": "raw",
+  "text": "Karaciğerde glukozun glukoz-6-fosfata dönüşümünü katalizleyen {{c1::glukokinaz::Enzim / Metabolit / Molekül}}, heksokinazdan farklı olarak glukoz-6-fosfat tarafından inhibe edilmez.",
+  "spot": "Glukokinaz, yüksek Km değeri sayesinde kan glukozu arttığında karaciğerde glukozun tutulmasını sağlar.",
+  "ayirici": [
+   {
+    "terim": "Hekzokinaz",
+    "aciklama": "Düşük Km ile tüm dokularda glukozu hızla fosforile eder."
+   },
+   {
+    "terim": "Glukoz-6-fosfataz",
+    "aciklama": "Glukoz-6-fosfatı glukoza çeviren, glukoneogenez enzimidir."
+   }
+  ],
+  "kodlama": "Glukokinaz = Karaciğerde glukoz sensörü (indüklenebilir).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-391EF943",
+  "anki_guid": "zR3meII|qs",
+  "upstream_nid": 1794673435429,
+  "status": "raw",
+  "text": "Glomerüler filtrasyon bariyerinde negatif yüklü {{c1::heparan sülfat::Molekül}} proteoglikanlar, plazma proteinlerinin idrara geçişini engeller.",
+  "spot": "Negatif yüklü heparan sülfat, elektrostatik itme ile negatif yüklü albümin geçişini engeller.",
+  "ayirici": [
+   {
+    "terim": "Bazal membran",
+    "aciklama": "Tip 4 kollajen ile fiziksel bariyer oluşturur."
+   },
+   {
+    "terim": "Podosit",
+    "aciklama": "Ayak süreçleri ile boyutsal filtrasyon bariyeri sağlar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-5FEE01F1",
+  "anki_guid": "AOV,F5Y@c*",
+  "upstream_nid": 1794673435433,
+  "status": "raw",
+  "text": "Glomerüler bazal membran, tip IV kolajen ve {{c1::heparan sülfat::Glikozaminoglikan}} gibi negatif yüklü glikozaminoglikanlar açısından zengindir.",
+  "spot": "Bu negatif yük, plazma proteinlerinin (negatif yüklü albümin) filtrasyon bariyerinden geçişini elektrostatik olarak engeller.",
+  "ayirici": [
+   {
+    "terim": "Tip IV kolajen",
+    "aciklama": "Yapısal destek sağlar."
+   },
+   {
+    "terim": "Podosin",
+    "aciklama": "Podosit bütünlüğünü korur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-94E81E18",
+  "anki_guid": "pk,V7U/4v>",
+  "upstream_nid": 1794673435623,
+  "status": "raw",
+  "text": "Morquio B sendromunda dokularda biriken temel glikozaminoglikan {{c1::keratan sülfat::Molekül}} olarak bilinir.",
+  "spot": "Galaktozidaz eksikliği sonucu yıkılamayan keratan sülfat birikir.",
+  "ayirici": [
+   {
+    "terim": "Hurler",
+    "aciklama": "Dermatan sülfat birikir"
+   },
+   {
+    "terim": "Sanfilippo",
+    "aciklama": "Heparan sülfat birikir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-2CD41B82",
+  "anki_guid": "h5cX`O^/K#",
+  "upstream_nid": 1794673435699,
+  "status": "raw",
+  "text": "Glikoliz basamağında fruktoz-1,6-bisfosfat tarafından ileri beslemeli (feed-forward) aktivasyona uğrayan enzim {{c1::pirüvat kinaz::Enzim}} enzimidir.",
+  "spot": "Fruktoz-1,6-bisfosfat, glikolizin son basamağını hızlandırarak pirüvat oluşumunu tetikler.",
+  "ayirici": [
+   {
+    "terim": "PFK-1",
+    "aciklama": "Fruktoz-2,6-bisfosfat ile aktive olur"
+   },
+   {
+    "terim": "Pirüvat kinaz",
+    "aciklama": "Fruktoz-1,6-bisfosfat ile aktive olur"
+   }
+  ],
+  "kodlama": "PK = F-1,6-BP aktivasyonu",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-30D10272",
+  "anki_guid": "b1~C9cRud/",
+  "upstream_nid": 1794673442954,
+  "status": "raw",
+  "text": "Kan örneklerinde glukozun glikoliz ile azalmasını engellemek için tüplere {{c1::sodyum florür::Kimyasal}} eklenmelidir.",
+  "spot": "Sodyum florür eritrositlerdeki enolaz enzimini baskılayarak kan örneğinde in vitro glikolizi durdurur.",
+  "ayirici": [
+   {
+    "terim": "Sodyum Florür",
+    "aciklama": "Enolazı bağlayıp glikolizi inhibe eden gri kapaklı tüp katkı maddesi."
+   },
+   {
+    "terim": "K2-EDTA",
+    "aciklama": "Kalsiyum şelatlayarak pıhtılaşmayı önleyen mor kapaklı tüp antikoagülanı."
+   },
+   {
+    "terim": "Lityum Heparin",
+    "aciklama": "Antitrombin-III'ü aktive eden yeşil kapaklı tüp antikoagülanı."
+   },
+   {
+    "terim": "Sodyum Sitrat",
+    "aciklama": "Kalsiyumu bağlayarak koagülasyon testlerinde kullanılan mavi kapaklı antikoagülan."
+   }
+  ],
+  "kodlama": "Florür = Enolaz inhibitörü (Gri kapaklı kan tüpü).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-CF60C769",
+  "anki_guid": "DdQxn!{8^G",
+  "upstream_nid": 1794673444188,
+  "status": "raw",
+  "text": "Glikoliz basamaklarında yer alan {{c1::gliseraldehit 3-fosfat dehidrogenaz::Enzim}} enzimi, iyodoasetat tarafından inhibe edilir.",
+  "spot": "İyodoasetat, enzimin aktif bölgesindeki sistein kalıntısı ile reaksiyona girerek enzimi inaktive eder.",
+  "ayirici": [
+   {
+    "terim": "Enolaz",
+    "aciklama": "Florür tarafından inhibe edilir."
+   },
+   {
+    "terim": "Fosfofruktokinaz-1",
+    "aciklama": "Glikolizin hız kısıtlayıcı basamağıdır."
+   }
+  ],
+  "kodlama": "İyodoasetat = GAPDH inhibitörü.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-9A5AFF02",
+  "anki_guid": "nh6iyLfPp/",
+  "upstream_nid": 1794673444192,
+  "status": "raw",
+  "text": "Glikoliz sırasında ATP üretiminin gerçekleştiği substrat düzeyinde fosforilasyon basamaklarından biri {{c1::fosfogliserat kinaz::Enzim}} tarafından katalizlenir.",
+  "spot": "1,3-bisfosfogliseratın 3-fosfogliserata dönüşümü sırasında ADP, ATP'ye fosforillenir.",
+  "ayirici": [
+   {
+    "terim": "Substrat düzeyinde fosforilasyon",
+    "aciklama": "ATP'nin doğrudan üretimi"
+   },
+   {
+    "terim": "Oksidatif fosforilasyon",
+    "aciklama": "ETC üzerinden üretim"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-AB1B5D9A",
+  "anki_guid": "fMZT+%aDt*",
+  "upstream_nid": 1794673444197,
+  "status": "raw",
+  "text": "Kan glukoz ölçümü için alınan örneklerde glikolizi durdurmak amacıyla kullanılan florür, {{c1::enolaz::Fizyolojik mekanizma / Yapı}} enzimini inhibe eder.",
+  "spot": "Florür iyonları magnezyum ile kompleks oluşturarak glikolizin 2-fosfogliserat basamağındaki enolaz enzimini inhibe eder.",
+  "ayirici": [
+   {
+    "terim": "Enolaz",
+    "aciklama": "Florür ile inhibe olan, 2-fosfogliseratı fosfoenolpirüvata dönüştüren glikoliz enzimi."
+   },
+   {
+    "terim": "Pirüvat Kinaz",
+    "aciklama": "İyodoasetat ile inhibe olabilen, glikolizin son ATP üreten basamak enzimi."
+   },
+   {
+    "terim": "Heksokinaz",
+    "aciklama": "Glukoz-6-fosfat ile allosterik olarak baskılanan ilk glikoliz enzimi."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-BE29382A",
+  "anki_guid": "gEmO-p/vyJ",
+  "upstream_nid": 1794673448718,
+  "status": "raw",
+  "text": "Karaciğerde glukozun glikolize girmesini sağlayan ve insülin ile indüklenen enzim {{c1::glukokinaz::Fizyolojik mekanizma / Yapı}}tir.",
+  "spot": "Glukokinaz, yüksek glukoz konsantrasyonlarında çalışır ve karaciğerin glukoz tamponlama kapasitesini belirler.",
+  "ayirici": [
+   {
+    "terim": "Glukokinaz",
+    "aciklama": "İnsülin ile sentezi artar."
+   },
+   {
+    "terim": "Heksokinaz",
+    "aciklama": "İnsülinden bağımsızdır, çoğu dokuda bulunur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-8325A640",
+  "anki_guid": "vuM25-Jogs",
+  "upstream_nid": 1794673449931,
+  "status": "raw",
+  "text": "Glikoliz yolunun en önemli hız kısıtlayıcı basamağını katalize eden enzim {{c1::fosfofruktokinaz-1::Enzim Adı}} olup, ATP tarafından inhibe edilir.",
+  "spot": "PFK-1 fruktoz-6-fosfatı fruktoz-1,6-bisfosfata çeviren glikolizin ana düzenleyici ve hız kısıtlayıcı enzimidir.",
+  "ayirici": [
+   {
+    "terim": "Fosfofruktokinaz-1 (PFK-1)",
+    "aciklama": "Glikolizin hız kısıtlayıcı enzimidir; F-2,6-BP ve AMP ile aktiflenir, ATP ve Sitrat ile inhibe olur."
+   },
+   {
+    "terim": "Heksokinaz / Glukokinaz",
+    "aciklama": "Glikolizin ilk irreversible basamağını katalizler; Glukoz-6-fosfat ile heksokinaz inhibe olur."
+   },
+   {
+    "terim": "Pirüvat Kinaz",
+    "aciklama": "Glikolizin son irreversible basamağıdır; F-1,6-BP ile beslemeli aktiflenir (feed-forward)."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-CC657102",
+  "anki_guid": "y~8gi6McuW",
+  "upstream_nid": 1794673450245,
+  "status": "raw",
+  "text": "Eritrositlerde glikolizin bir yan ürünü olan {{c1::1,3-bifosfogliserat::Glikoliz ara ürünü}}, mutaz enzimi aracılığıyla 2,3-BPG'ye dönüştürülür.",
+  "spot": "Bu yolak, eritrositlerin oksijen taşıma kapasitesini metabolik ihtiyaçlara göre ayarlamasını sağlayan kritik bir regülasyon mekanizmasıdır.",
+  "ayirici": [
+   {
+    "terim": "Fosfogliserat kinaz",
+    "aciklama": "ATP üretir"
+   },
+   {
+    "terim": "Bisfosfogliserat mutaz",
+    "aciklama": "2,3-BPG üretir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-6BED5784",
+  "anki_guid": "N4:$x$X0Mu",
+  "upstream_nid": 1794673450546,
+  "status": "raw",
+  "text": "Mukopolisakkaridoz türlerinden Morquio sendromu tip A'da eksik olan keratan sülfat yıkım enzimi {{c1::Galaktozamin-6-sülfataz::Fizyolojik mekanizma / Yapı}} iken, tip B'de eksik olan enzim {{c2::beta-galaktozidaz::Fizyolojik mekanizma / Yapı}} dır.",
+  "spot": "Keratan sülfat birikimiyle seyreden Morquio sendromunda farklı sülfataz veya glikozidaz enzimleri eksiktir.",
+  "ayirici": [
+   {
+    "terim": "Morquio Sendromu Tip A",
+    "aciklama": "Galaktozamin-6-sülfataz eksikliğine bağlı keratan sülfat birikir."
+   },
+   {
+    "terim": "Morquio Sendromu Tip B",
+    "aciklama": "Beta-galaktozidaz eksikliği nedeniyle keratan sülfat yıkılamaz."
+   },
+   {
+    "terim": "Hurler Sendromu",
+    "aciklama": "Alfa-L-iduronidaz eksikliği ile karakterize mukopolisakkaridoz tip 1'dir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-D0BC2CAE",
+  "anki_guid": "J$m2o;Kt5`",
+  "upstream_nid": 1794673450605,
+  "status": "raw",
+  "text": "Karaciğerde glukozun fosforilasyonunu sağlayan {{c1::glukokinaz::Fizyolojik mekanizma / Yapı}} enzimi, yüksek Km değerine sahiptir.",
+  "spot": "Bu sayede karaciğer, kan glukoz düzeyi yüksek olduğunda glukozu hızla tutarak glikojen sentezini artırır.",
+  "ayirici": [
+   {
+    "terim": "İnsülin",
+    "aciklama": "Glukokinaz sentezini indükler."
+   },
+   {
+    "terim": "İnhibisyon",
+    "aciklama": "Fruktoz-6-fosfat tarafından düzenlenir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-B049C613",
+  "anki_guid": "vxYp+0);:D",
+  "upstream_nid": 1794673450627,
+  "status": "raw",
+  "text": "Eritrositlerde glikoliz sırasında oluşan {{c1::1,3-bifosfogliserat::Molekül}}, {{c2::2,3-bifosfogliserat::Molekül}} mutaz enzimi ile 2,3-BPG'ye dönüştürülebilir.",
+  "spot": "Bu yan yol, hemoglobinin oksijen afinitesini düzenleyen 2,3-BPG'nin sentezini sağlar.",
+  "ayirici": [
+   {
+    "terim": "2,3-BPG",
+    "aciklama": "Hemoglobinin T-formunu stabilize eder."
+   },
+   {
+    "terim": "Rapoport-Luebering Şantı",
+    "aciklama": "Bu yolun adıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-B1F37BEF",
+  "anki_guid": "B1OR1tbL$c",
+  "upstream_nid": 1794673450649,
+  "status": "raw",
+  "text": "Glukoneogenezde {{c1::fruktoz-1,6-bifosfataz::Fizyolojik mekanizma / Yapı}} enzimi, fruktoz-1,6-bifosfatı fruktoz-6-fosfata hidrolize eder.",
+  "spot": "Bu enzim glikolizdeki fosfofruktokinaz-1'in tersi yönünde çalışan bir düzenleyici enzimdir.",
+  "ayirici": [
+   {
+    "terim": "AMP",
+    "aciklama": "Fruktoz-1,6-bifosfatazı inhibe eder."
+   },
+   {
+    "terim": "Sitrat",
+    "aciklama": "Fruktoz-1,6-bifosfatazı aktive eder."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-860B3A10",
+  "anki_guid": "s8vwgRL+;k",
+  "upstream_nid": 1794673450717,
+  "status": "raw",
+  "text": "Glikoliz hızını sınırlayan en önemli enzim {{c1::fosfofruktokinaz-1::Fizyolojik mekanizma / Yapı}} olup, ATP ve sitrat tarafından inhibe edilir.",
+  "spot": "Bu enzim fruktoz-6-fosfatı fruktoz-1,6-bifosfata dönüştürür.",
+  "ayirici": [
+   {
+    "terim": "AMP",
+    "aciklama": "En güçlü aktivatördür"
+   },
+   {
+    "terim": "Fruktoz-2,6-bifosfat",
+    "aciklama": "En güçlü allosterik aktivatördür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-C62C2991",
+  "anki_guid": "w7b<zFstT$",
+  "upstream_nid": 1794673450733,
+  "status": "raw",
+  "text": "Glikoliz hızını belirleyen en önemli allosterik inhibitör {{c1::fruktoz-2,6-bifosfat::Enzim regülatörü}} yokluğunda glukoneogenez lehine kayar.",
+  "spot": "Fruktoz-2,6-bifosfat, fosfofruktokinaz-1'i aktive ederek glikolizi hızlandırır, fruktoz-1,6-bifosfatazı ise inhibe eder.",
+  "ayirici": [
+   {
+    "terim": "İnsülin",
+    "aciklama": "Fruktoz-2,6-bifosfat düzeyini artırır"
+   },
+   {
+    "terim": "Glukagon",
+    "aciklama": "Fruktoz-2,6-bifosfat düzeyini azaltır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-A03A291B",
+  "anki_guid": "mP7jCX?u6_",
+  "upstream_nid": 1794673450784,
+  "status": "raw",
+  "text": "Glikoliz hızını belirleyen en önemli düzenleyici basamak {{c1::fosfofruktokinaz-1::Fizyolojik mekanizma / Yapı}} tarafından katalize edilir.",
+  "spot": "Bu enzim, ATP ve sitrat tarafından inhibe edilirken, fruktoz-2,6-bifosfat ve AMP tarafından aktive edilir.",
+  "ayirici": [
+   {
+    "terim": "Fruktoz-2,6-bifosfat",
+    "aciklama": "Glikolizin en güçlü allosterik aktivatörüdür."
+   },
+   {
+    "terim": "Sitrat",
+    "aciklama": "Enerji bolluğunu işaret ederek glikolizi yavaşlatır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-9712BA3F",
+  "anki_guid": "E~7TA0BSu,",
+  "upstream_nid": 1794673465172,
+  "status": "raw",
+  "text": "Keratan sülfat birikimi ile karakterize olan ve galaktoz-6-sülfataz eksikliğine bağlı gelişen hastalık {{c1::Morquio B sendromu::Klinik tablo / Hastalık}} olarak adlandırılır.",
+  "spot": "Glikozaminoglikanların yıkılamaması sonucu dokularda birikim ve iskelet deformiteleri oluşur.",
+  "ayirici": [
+   {
+    "terim": "Hurler",
+    "aciklama": "Dermatan sülfat birikir"
+   },
+   {
+    "terim": "Sanfilippo",
+    "aciklama": "Heparan sülfat birikir"
+   }
+  ],
+  "kodlama": "Morquio = Keratan sülfat",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::01. Karbonhidrat Yapısı, Glikoliz ve Piruvat Metabolizması",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

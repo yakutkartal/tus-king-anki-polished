@@ -1,0 +1,5106 @@
+[
+ {
+  "id": "TK-DAH-8771A888",
+  "anki_guid": "bg;^EXZ/@}",
+  "upstream_nid": 1793887285034,
+  "status": "raw",
+  "text": "T hücresi aktivasyonu için gerekli olan CD28-CD80/86 ko-stimülasyon yolunu bloke eden biyolojik ajan {{c1::belatacept::İlaç Sınıfı}}'tir.",
+  "spot": "Belatacept, CTLA-4'ün Fc fragmanıyla birleştirilmiş rekombinant füzyon proteinidir; antijen sunan hücrelerin T hücresine ko-stimülatör sinyal vermesini engeller.",
+  "ayirici": [
+   {
+    "terim": "Belatacept",
+    "aciklama": "Biyolojik ko-stimülasyon blokörüdür."
+   },
+   {
+    "terim": "Rituksimab",
+    "aciklama": "CD20 pozitif B hücrelerini hedefleyen biyolojik antikordur."
+   },
+   {
+    "terim": "Alemtuzumab",
+    "aciklama": "CD52 yönelimli lenfosit tüketici monoklonal antikordur."
+   }
+  ],
+  "kodlama": "Belatacept = Ko-stimülasyon blokajı yapan biyolojik füzyon proteini.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-C11BF4F2",
+  "anki_guid": "A,N0poss5Z",
+  "upstream_nid": 1793891315041,
+  "status": "raw",
+  "text": "Antijen sunucu hücrelerin T lenfositleri aktive edebilmesi için MHC-TCR etkileşiminin yanı sıra, {{c1::B7::Yüzey molekülü}} ile {{c2::CD28::Yüzey molekülü}} arasında gerçekleşen ko-stimülatör sinyale ihtiyaç vardır.",
+  "spot": "İkinci sinyal (ko-stimülasyon) eksikliği, T hücresinin anerjiye girmesine veya apoptoza uğramasına neden olur.",
+  "ayirici": [
+   {
+    "terim": "MHC-TCR",
+    "aciklama": "Birinci sinyal"
+   },
+   {
+    "terim": "B7-CD28",
+    "aciklama": "İkinci sinyal (ko-stimülasyon)"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-7D937DDC",
+  "anki_guid": "eigH~Jp3P]",
+  "upstream_nid": 1793892248966,
+  "status": "raw",
+  "text": "Sitoplazmik (endojen) kaynaklı viral antijenlerin CD8+ T hücrelerine sunulması {{c1::MHC sınıf I::İmmün molekül}} molekülleri aracılığıyla gerçekleşir.",
+  "spot": "Endojen antijenler proteozomda işlenip TAP ile ER'ye taşınır ve MHC-I ile birleşerek yüzeye sunulur.",
+  "ayirici": [
+   {
+    "terim": "MHC Sınıf II",
+    "aciklama": "Eksojen antijen sunumu"
+   },
+   {
+    "terim": "TCR",
+    "aciklama": "Antijen tanıyan reseptör"
+   }
+  ],
+  "kodlama": "Endojen = MHC-I.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-3FC8FB02",
+  "anki_guid": "f:~Ag/&ZVg",
+  "upstream_nid": 1793892248978,
+  "status": "raw",
+  "text": "TH1 hücrelerinin aktivasyonunda kritik rol oynayan ve TH2 hücreleri tarafından üretilmeyen sitokin {{c1::İnterlökin-12::Sitokin}}'dir.",
+  "spot": "İnterlökin-12, antijen sunan hücrelerden salınarak naif T hücrelerini TH1 tipine farklılaştıran temel sitokindir.",
+  "ayirici": [
+   {
+    "terim": "IL-4",
+    "aciklama": "Naif T hücrelerini TH2 tipine yönlendiren temel sitokindir."
+   },
+   {
+    "terim": "IFN-gama",
+    "aciklama": "TH1 hücrelerini aktive eden ancak TH1 farklılaşmasını başlatmayan sitokindir."
+   }
+  ],
+  "kodlama": "IL-12: 1+2=3 (TH1'e dönüşüm için 12 gerekir).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-0BFA46C4",
+  "anki_guid": "m_e7J;b<Tr",
+  "upstream_nid": 1793893391757,
+  "status": "raw",
+  "text": "Kompleman sisteminin klasik yolu, antijen-antikor komplekslerinin {{c1::C1::Kompleman bileşeni}} molekülüne bağlanmasıyla aktive olur.",
+  "spot": "C1q, C1r ve C1s alt birimlerinin antikor Fc bölgesine bağlanması ile kaskadın başlaması.",
+  "ayirici": [
+   {
+    "terim": "Alternatif yol",
+    "aciklama": "Faktör B, D ve Properdin ile başlar"
+   },
+   {
+    "terim": "Lektin yolu",
+    "aciklama": "MBL ile başlar"
+   }
+  ],
+  "kodlama": "Klasik = C1",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-881F6489",
+  "anki_guid": "iu%eOM4pVo",
+  "upstream_nid": 1793893391776,
+  "status": "raw",
+  "text": "CD8+ T lenfositleri, hedef hücreyi perforin ve granzim salgılayarak {{c1::apoptozis::Hücre ölüm tipi}} mekanizması ile ortadan kaldırır.",
+  "spot": "Kaspaz aktivasyonu üzerinden programlanmış hücre ölümü.",
+  "ayirici": [
+   {
+    "terim": "Membran atak kompleksi",
+    "aciklama": "Kompleman sistemine özgü"
+   },
+   {
+    "terim": "Fagositoz",
+    "aciklama": "Makrofaj ve nötrofil fonksiyonu"
+   }
+  ],
+  "kodlama": "CD8 = Apoptozis",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-804A0B62",
+  "anki_guid": "gyGr6ILP$~",
+  "upstream_nid": 1793897715376,
+  "status": "raw",
+  "text": "Antikor-bağımlı hücresel sitotoksisite (ADCC) mekanizmasında hedef hücreyi tanıyan ve yok eden temel immün sistem hücresi {{c1::NK (Doğal Öldürücü) hücre::Mikroorganizma / Virülans / Tanı}} olarak bilinir.",
+  "spot": "NK hücreleri, üzerlerindeki Fc reseptörleri ile antikor kaplı hücrelere bağlanarak sitotoksik granüllerini boşaltır.",
+  "ayirici": [
+   {
+    "terim": "Mast hücresi",
+    "aciklama": "Tip I aşırı duyarlılık"
+   },
+   {
+    "terim": "B lenfosit",
+    "aciklama": "Antikor üretimi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-05BBA743",
+  "anki_guid": "i9EHL%]QIP",
+  "upstream_nid": 1793897938879,
+  "status": "raw",
+  "text": "Helmintlerin yüzeyine bağlanarak eozinofillerin antikor bağımlı hücresel sitotoksisite (ADCC) gerçekleştirmesini sağlayan kompleman faktörü {{c1::C3b::Kompleman}}'dir.",
+  "spot": "C3b opsonizasyon sağlar ve eozinofiller üzerindeki reseptörlere bağlanarak parazit yıkımını başlatır.",
+  "ayirici": [
+   {
+    "terim": "C5a",
+    "aciklama": "Kemotaktik faktör"
+   },
+   {
+    "terim": "C1s",
+    "aciklama": "Klasik yol aktivasyonu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-13F34E67",
+  "anki_guid": "JV%Kggryyo",
+  "upstream_nid": 1793897938886,
+  "status": "raw",
+  "text": "Toll-like reseptörler (TLR) sadece immün hücrelerde değil, aynı zamanda {{c1::epitel::Hücre Tipi}} ve endotel hücreleri gibi non-immün hücrelerde de eksprese edilir.",
+  "spot": "TLR'ler, PAMP'ları tanıyan evrimsel olarak korunmuş patern tanıma reseptörleridir.",
+  "ayirici": [
+   {
+    "terim": "TLR4",
+    "aciklama": "LPS tanır"
+   },
+   {
+    "terim": "TLR3",
+    "aciklama": "Viral RNA tanır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-BD14BD94",
+  "anki_guid": "cig}7BA673",
+  "upstream_nid": 1793898155580,
+  "status": "raw",
+  "text": "Doğal bağışıklığın humoral komponenti olan {{c1::katelisidinler::Antimikrobiyal Peptid}}, akut faz proteini sınıfında yer almaz.",
+  "spot": "Katelisidinler epitel hücreleri ve nötrofiller tarafından üretilen antimikrobiyal peptidlerdir.",
+  "ayirici": [
+   {
+    "terim": "Pentraksinler",
+    "aciklama": "CRP, SAP (Akut faz)"
+   },
+   {
+    "terim": "Fikolinler",
+    "aciklama": "Lektin yolağı"
+   }
+  ],
+  "kodlama": "Akut faz değil = Katelisidin",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-7F44A685",
+  "anki_guid": "y]w]CLs8$D",
+  "upstream_nid": 1793898155594,
+  "status": "raw",
+  "text": "Kompleman sisteminde C3 konvertazın yıkımını engelleyerek aktivasyonu stabilize eden protein {{c1::Properdin::Regülatör Protein}}'dir.",
+  "spot": "Alternatif yolağın pozitif regülatörüdür.",
+  "ayirici": [
+   {
+    "terim": "DAF",
+    "aciklama": "C3 konvertazı yıkar"
+   },
+   {
+    "terim": "CD59",
+    "aciklama": "MAC oluşumunu engeller"
+   }
+  ],
+  "kodlama": "Stabilize eder = Properdin",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-C5BE44CB",
+  "anki_guid": "PrgudTc`n#",
+  "upstream_nid": 1793898265294,
+  "status": "raw",
+  "text": "İleri evre HIV enfeksiyonunda, CD4+ T lenfosit sayısı 200 hücre/µL'nin altına düştüğünde {{c1::Zoster::Aşı Tipi}} aşısının uygulanması kontrendikedir.",
+  "spot": "Canlı atenüe aşılar, ağır immün yetmezlikli hastalarda kontrolsüz replikasyon riski taşır.",
+  "ayirici": [
+   {
+    "terim": "Kontrendike",
+    "aciklama": "Canlı aşılar (Zoster, MMR, Oral Polio)"
+   },
+   {
+    "terim": "Endike",
+    "aciklama": "İnaktif aşılar (Pnömokok, HBV)"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-FB5A6C29",
+  "anki_guid": "Dq^t^:C8`!",
+  "upstream_nid": 1793898265339,
+  "status": "raw",
+  "text": "Kemik iliğinde T lenfositlerin öncül hücrelerden farklılaşmasını ve olgunlaşmasını uyaran temel sitokin {{c1::IL-7::İnterlökin}} olarak tanımlanır.",
+  "spot": "Lenfoid progenitör hücrelerin hayatta kalması ve proliferasyonu için kritik sinyal sağlar.",
+  "ayirici": [
+   {
+    "terim": "IL-5",
+    "aciklama": "Eozinofil aktivasyonu"
+   },
+   {
+    "terim": "IL-2",
+    "aciklama": "T hücre büyüme faktörü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-CEBF84BB",
+  "anki_guid": "G,V+!u/f+P",
+  "upstream_nid": 1793898265346,
+  "status": "raw",
+  "text": "Kompleman kaskadında yer alan {{c1::C3a::Kompleman Komponenti}} anafilatoksin görevi görür ancak proteolitik enzim aktivitesine sahip değildir.",
+  "spot": "C3a, C3'ün parçalanması sonucu oluşan bir yan üründür ve inflamatuvar yanıtı modüle eder.",
+  "ayirici": [
+   {
+    "terim": "C1r/C1s",
+    "aciklama": "Serin proteaz"
+   },
+   {
+    "terim": "Bb",
+    "aciklama": "Proteaz aktivitesi gösterir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-9C5C5ACD",
+  "anki_guid": "OiD^xpq:RV",
+  "upstream_nid": 1793898389188,
+  "status": "raw",
+  "text": "Kemik iliği kültürlerinde bakterilerin üremesini desteklemek ve antikoagülan etki sağlamak için tüplere {{c1::sodyum polianetol sülfonat::Antikoagülan}} eklenir.",
+  "spot": "SPS, kompleman aktivasyonunu ve fagositozu inhibe ederek bakterilerin canlı kalmasını sağlar.",
+  "ayirici": [
+   {
+    "terim": "EDTA",
+    "aciklama": "Bakteriyel üremeyi baskılayabilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-319FAFD1",
+  "anki_guid": "q8=_*%vJ/f",
+  "upstream_nid": 1793898441656,
+  "status": "raw",
+  "text": "Sitozolde bulunan ve pro-interlökin-1β'yı aktif interlökin-1β'ya dönüştüren multiprotein kompleksine {{c1::İnflamazom::İmmünolojik Yapı}} denir.",
+  "spot": "Doğal bağışıklıkta inflamasyonun başlatılmasında kritik rol oynar.",
+  "ayirici": [
+   {
+    "terim": "IL-1β",
+    "aciklama": "Güçlü pro-inflamatuvar sitokin"
+   },
+   {
+    "terim": "Kompleks",
+    "aciklama": "Kaspaz-1 aktivasyonu içerir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-EC1A2907",
+  "anki_guid": "d.}K=)3f;z",
+  "upstream_nid": 1793898441664,
+  "status": "raw",
+  "text": "Fagositozu kolaylaştıran ve opsonin olarak görev yapan en önemli kompleman parçası {{c1::C3b::Kompleman Proteini}}'dir.",
+  "spot": "Patojen yüzeyine bağlanarak fagositik hücrelerin tanımasını sağlar.",
+  "ayirici": [
+   {
+    "terim": "C5a",
+    "aciklama": "Anafilatoksin ve kemotaktik"
+   },
+   {
+    "terim": "C1q",
+    "aciklama": "Klasik yolak başlatıcısı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-B841306E",
+  "anki_guid": "cZ7w)%}d$w",
+  "upstream_nid": 1793898441672,
+  "status": "raw",
+  "text": "Candida enfeksiyonlarında Th17 aktivasyonu sonucu salgılanan IL-17, dokuya {{c1::Nötrofil::Hücre Tipi}} infiltrasyonunu indükler.",
+  "spot": "IL-17, kemokinler aracılığıyla nötrofilleri enfeksiyon bölgesine çeker.",
+  "ayirici": [
+   {
+    "terim": "Th17",
+    "aciklama": "Mukokutanöz savunma"
+   },
+   {
+    "terim": "Nötrofil",
+    "aciklama": "Mantar enfeksiyonlarında ana savunma hücresi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-9D128A97",
+  "anki_guid": "jH>^7|&1o;",
+  "upstream_nid": 1793898538844,
+  "status": "raw",
+  "text": "Bebeklerde bronşiolit tablosuna yol açan, tek zincirli DNA yapısına sahip, çıplak ve ikozahedral kapsidli etken {{c1::Bocavirus::Mikroorganizma / Virülans / Tanı}} olarak tanımlanır.",
+  "spot": "Solunum yolu epitelini enfekte ederek inflamatuar yanıt ve hava yolu obstrüksiyonuna neden olur.",
+  "ayirici": [
+   {
+    "terim": "Adenovirüs",
+    "aciklama": "Çift zincirli DNA"
+   },
+   {
+    "terim": "RSV",
+    "aciklama": "RNA virüsü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-22803AEC",
+  "anki_guid": "hB&-bXh[=~",
+  "upstream_nid": 1793898538908,
+  "status": "raw",
+  "text": "CD4+ T hücrelerinin Th17 yönünde farklılaşmasını sağlayan temel sitokinler {{c1::IL-6 ve TGF-beta::Sitokinler}}'dir.",
+  "spot": "IL-6 ve TGF-beta, naif T hücrelerini inflamatuar yanıtı yöneten Th17 hücrelerine farklılaştırır.",
+  "ayirici": [
+   {
+    "terim": "IL-12 ve IFN-gamma",
+    "aciklama": "Th1 hücre farklılaşmasını sağlayan temel sitokinler."
+   },
+   {
+    "terim": "IL-4",
+    "aciklama": "Th2 hücre farklılaşmasını sağlayan temel sitokin."
+   }
+  ],
+  "kodlama": "Th17 = 6 + TGF ile 17'ye dönüş.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-E4352DE2",
+  "anki_guid": "ktTAb6ZVCb",
+  "upstream_nid": 1793898641792,
+  "status": "raw",
+  "text": "T hücre aktivasyonunu inhibe etmek için CD28 ile yarışan ve dendritik hücrelerdeki B7 moleküllerine bağlanan molekül {{c1::CTLA-4::Molekül}}'dür.",
+  "spot": "CTLA-4, CD28'e göre daha yüksek afiniteyle bağlanarak negatif sinyal iletir.",
+  "ayirici": [
+   {
+    "terim": "CD28",
+    "aciklama": "Ko-stimülatör (pozitif sinyal)."
+   },
+   {
+    "terim": "CD40",
+    "aciklama": "B hücre aktivasyonu."
+   }
+  ],
+  "kodlama": "CTLA-4 = İnhibitör.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-25F123B0",
+  "anki_guid": "SMYiy[!-S",
+  "upstream_nid": 1793898752189,
+  "status": "raw",
+  "text": "Saf T lenfositlerini aktive etmede en başarılı ve profesyonel antijen sunucu hücre tipi {{c1::dendritik hücre::Mikroorganizma / Virülans / Tanı}}'dir.",
+  "spot": "Dendritik hücreler, MHC II molekülleri aracılığıyla antijenleri T hücrelerine sunarak primer immün yanıtı başlatır.",
+  "ayirici": [
+   {
+    "terim": "Makrofaj",
+    "aciklama": "Daha çok efektör fazda rol alır"
+   },
+   {
+    "terim": "B lenfosit",
+    "aciklama": "Antijen sunumu yapabilir ancak primer aktivasyon için dendritik hücre daha etkindir"
+   }
+  ],
+  "kodlama": "Primer aktivasyon = Dendritik hücre.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-37BCC3D0",
+  "anki_guid": "H.}=_^,;-}",
+  "upstream_nid": 1793898752208,
+  "status": "raw",
+  "text": "Kompleman sisteminin alternatif yolağının başlaması için {{c1::C3b::Kompleman Proteini}}'nin mikroorganizma yüzeyine bağlanması temel basamaktır.",
+  "spot": "Alternatif yolak, antikor varlığına ihtiyaç duymadan doğrudan mikrobiyal yüzey yapıları ile tetiklenir.",
+  "ayirici": [
+   {
+    "terim": "Klasik yolak",
+    "aciklama": "C1'in antikor-antijen kompleksine bağlanması"
+   },
+   {
+    "terim": "Lektin yolağı",
+    "aciklama": "Fikolin/MBL bağlanması"
+   }
+  ],
+  "kodlama": "Alternatif = C3b.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-15AE0708",
+  "anki_guid": "k6z8A{qK_[",
+  "upstream_nid": 1793914838963,
+  "status": "raw",
+  "text": "Doğal öldürücü (NK) hücreler, {{c1::MHC::Fizyolojik mekanizma / Yapı}} moleküllerine ihtiyaç duymadan virüsle enfekte veya malign hücreleri doğrudan tanıyıp yok edebilir.",
+  "spot": "NK hücreleri, hedef hücredeki 'eksik self' sinyallerini algılayarak sitotoksik granüllerini boşaltır.",
+  "ayirici": [
+   {
+    "terim": "Perforin/Granzim",
+    "aciklama": "NK hücre sitotoksisite mekanizması."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-C996BF43",
+  "anki_guid": "vb/l3q_nl_",
+  "upstream_nid": 1793914855307,
+  "status": "raw",
+  "text": "Eksojen antijenlerin sunumunda görev alan {{c1::MHC Class II::Fizyolojik mekanizma / Yapı}} molekülleri, sadece profesyonel antijen sunan hücrelerde eksprese edilir.",
+  "spot": "Eksojen kökenli peptitler endozomlarda MHC Sınıf II'ye yüklenerek CD4+ yardımcı T hücrelerine sunulur.",
+  "ayirici": [
+   {
+    "terim": "MHC Class I",
+    "aciklama": "Tüm çekirdekli hücrelerde bulunup antijenleri CD8+ sitotoksik hücrelere sunar."
+   },
+   {
+    "terim": "HLA-B27",
+    "aciklama": "Spondiloartropatiler ve ankilozan spondilit ile ilişkili MHC sınıf I moleküldür."
+   }
+  ],
+  "kodlama": "MHC II x CD4 = 8 (Çarpım kuralı)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-5DFD6A28",
+  "anki_guid": "f4M/1ux`;;",
+  "upstream_nid": 1793914855334,
+  "status": "raw",
+  "text": "Kompleman sisteminde kemotaktik etki göstererek nötrofil ve makrofajları enfeksiyon bölgesine çeken fragman {{c1::C5a::Kompleman}}'dır.",
+  "spot": "C5a, güçlü bir anafilatoksin olmasının yanı sıra lökositler için en potent kemotaktik faktörlerden biridir.",
+  "ayirici": [
+   {
+    "terim": "C3a",
+    "aciklama": "Mast hücresi aktivasyonu"
+   },
+   {
+    "terim": "C5a",
+    "aciklama": "Kemotaksis ve anafilatoksin"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-61B5ADAF",
+  "anki_guid": "B:3ix19]0d",
+  "upstream_nid": 1793914855348,
+  "status": "raw",
+  "text": "Antikorların mikroorganizmaların yüzeyine bağlanarak fagositozu kolaylaştırması işlemine {{c1::opsonizasyon::İşlem}} adı verilir.",
+  "spot": "IgG veya C3b gibi opsoninler hedefe bağlanarak fagositlerin Fc reseptörleriyle kolayca tutunmasını sağlar.",
+  "ayirici": [
+   {
+    "terim": "Nötralizasyon",
+    "aciklama": "Antikorların virüs veya toksinlere bağlanarak hücreye girişini engellemesidir."
+   },
+   {
+    "terim": "Kemotaksis",
+    "aciklama": "Lökositlerin kimyasal uyaran gradyanını takip ederek hasarlı bölgeye göç etmesidir."
+   }
+  ],
+  "kodlama": "Opsonizasyon = Hedefe sos döküp fagositoz için lezzetli kılmak",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-4503642C",
+  "anki_guid": "O{BS84sE$u",
+  "upstream_nid": 1793914855393,
+  "status": "raw",
+  "text": "İnsan lökosit antijenleri (HLA) genleri, {{c1::6. kromozom::Fizyolojik mekanizma / Yapı}} üzerinde yerleşmiştir.",
+  "spot": "MHC molekülleri, doku uyumluluğunu belirleyen ve antijen sunumunda görev alan glikoproteinlerdir.",
+  "ayirici": [
+   {
+    "terim": "MHC I",
+    "aciklama": "HLA-A, B, C"
+   },
+   {
+    "terim": "MHC II",
+    "aciklama": "HLA-DR, DQ, DP"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-182FF7DF",
+  "anki_guid": "i6AP}YSb`@",
+  "upstream_nid": 1793914855405,
+  "status": "raw",
+  "text": "Mast hücrelerinin degranülasyonunu tetikleyerek histamin salınımına neden olan kompleman fragmanı {{c1::C3a::Kompleman}}'dır.",
+  "spot": "C3a ve C5a, anafilotoksin olarak davranıp mast hücrelerinden medyatör salınımını uyararak vazodilatasyon yapar.",
+  "ayirici": [
+   {
+    "terim": "C5a",
+    "aciklama": "Mast degranülasyonu yanında nötrofiller için çok güçlü bir kemotaktik faktördür."
+   },
+   {
+    "terim": "C3b",
+    "aciklama": "Bakteri duvarına bağlanarak opsonizasyon ve fagositozu kolaylaştıran kompleman ürünüdür."
+   }
+  ],
+  "kodlama": "C3a ve C5a = Anafilotoksin (Alerji ve anafilaksi uyarırlar)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-67467F3D",
+  "anki_guid": "gkd_j+.VcH",
+  "upstream_nid": 1793917930024,
+  "status": "raw",
+  "text": "Gram negatif sepsis tablosunda ateş ve hipotansiyon gelişiminden sorumlu ana sitokinler {{c1::TNF-alfa, IL-1 ve IL-6::Sitokinler}} olarak sıralanır.",
+  "spot": "Endotoksinlerin uyardığı makrofajlardan salınarak sistemik inflamatuar yanıt ve şoka yol açarlar.",
+  "ayirici": [
+   {
+    "terim": "Histamin",
+    "aciklama": "Alerjik reaksiyonlarda erken dönemde vazodilatasyon ve bronkospazm yapar."
+   },
+   {
+    "terim": "Bradikinin",
+    "aciklama": "Güçlü vazodilatasyon ve ödem yapan inflamatuar peptid aracıdır."
+   }
+  ],
+  "kodlama": "Sepsis ateş üçlüsü: T-I-IL (TNF, IL-1, IL-6).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-4111084D",
+  "anki_guid": "MI%!IP!8a8",
+  "upstream_nid": 1793917947036,
+  "status": "raw",
+  "text": "Kompleman sisteminin aktivasyonu sonucu açığa çıkan {{c1::C5a::Kompleman fragmanı}}, güçlü bir nötrofil kemotaktik faktörüdür.",
+  "spot": "Nötrofilleri enfeksiyon bölgesine çeken ve inflamatuar yanıtı şiddetlendiren güçlü bir anafilatoksindir.",
+  "ayirici": [
+   {
+    "terim": "C3b",
+    "aciklama": "Kompleman sisteminde opsonizasyon yaparak fagositozu kolaylaştırır."
+   },
+   {
+    "terim": "C5b-9",
+    "aciklama": "Hücre zarında delik açarak hücre lizisine neden olan membran atak kompleksidir."
+   }
+  ],
+  "kodlama": "C5a = A (Amele/Asker çağırıcı kemotaktik faktör).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-681F9BBE",
+  "anki_guid": "trX(;$3rVT",
+  "upstream_nid": 1793918815407,
+  "status": "raw",
+  "text": "Pseudomonas aeruginosa gibi gram negatif bakterilerin dış membran yapısında bulunan endotoksinler (LPS), kompleman sistemini {{c1::alternatif::Yol}} yoldan doğrudan aktive edebilir.",
+  "spot": "Endotoksinin lipid A kısmı, antikor bağımsız şekilde alternatif kompleman yolağını aktive ederek anafilatoksin salınımını tetikler.",
+  "ayirici": [
+   {
+    "terim": "Klasik yolak",
+    "aciklama": "Antikor (IgG/IgM) bağımlı aktivasyon."
+   },
+   {
+    "terim": "Alternatif yolak",
+    "aciklama": "Antikor bağımsız, doğrudan endotoksin/bakteri yüzeyi aktivasyonu."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-47428FDA",
+  "anki_guid": "Ow2*^6)l>)",
+  "upstream_nid": 1793918962659,
+  "status": "raw",
+  "text": "Akciğer alveollerindeki tüberküloz basillerini fagosite edip ilk defa bölgesel lenf bezlerine taşıyarak naif CD4+ T hücrelerine MHC-II ile sunan ana hücreler {{c1::dendritik hücreler::Mikroorganizma / Virülans / Tanı}}dir.",
+  "spot": "Profesyonel antijen sunan dendritik hücreler, antijeni yakaladıktan sonra lenfatiklerle lenf noduna göç eder, burada MHC sınıf II molekülleri aracılığıyla naif CD4+ T hücrelerini aktive eder.",
+  "ayirici": [
+   {
+    "terim": "Dendritik Hücreler",
+    "aciklama": "Naif T hücrelerini aktive eden en güçlü profesyonel antijen sunucu."
+   },
+   {
+    "terim": "Efektör Hücreler",
+    "aciklama": "Antijeni hedef bölgede yok etmeye çalışan aktive makrofaj ve nötrofiller."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler",
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::01_SFT_Astım_KOAH_Bronşiektazi_ve_Solunum_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-F7F759CB",
+  "anki_guid": "z&XQdDyjI+",
+  "upstream_nid": 1793952379213,
+  "status": "raw",
+  "text": "T hücre yetmezliği zemininde gelişen kronik mukokutanöz kandidiyazise (KMKK) eşlik eden, otoimmün poliendokrinopati ve ektodermal distrofi ile karakterize patoloji {{c1::APECED::Mikroorganizma / Virülans / Tanı}} sendromudur.",
+  "spot": "Hücresel immünite (CD4+ T lenfosit) yetersizliği, Candida antijenlerine karşı koruyucu sitokin yanıtının üretilememesine yol açarak yüzeyel enfeksiyonların kronikleşmesine neden olur.",
+  "ayirici": [
+   {
+    "terim": "Kronik Mukokutanöz Kandidiyazis",
+    "aciklama": "Hücresel immünite (T-hücre) defekti, uzun süreli tedavi gerektirir"
+   },
+   {
+    "terim": "Sistemik Kandidiyazis",
+    "aciklama": "Genellikle nötropeni zemininde gelişir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-76F35C60",
+  "anki_guid": "Exm[c1N]n3",
+  "upstream_nid": 1793952701782,
+  "status": "raw",
+  "text": "Gebelikte geçirilen akut Toksoplazma enfeksiyonlarında fötusta hidrosefali, koryoretinit ve {{c1::intrakraniyal kalsifikasyon::Klinik Bulgular}} triadının görülmesi tipiktir.",
+  "spot": "Konjenital toksoplazmozda hidrosefali, koryoretinit ve intrakraniyal kalsifikasyon klasik triad olarak izlenir.",
+  "ayirici": [
+   {
+    "terim": "CMV",
+    "aciklama": "Periventriküler kalsifikasyon ve işitme kaybı ile karakterizedir."
+   },
+   {
+    "terim": "Rubella",
+    "aciklama": "Katarakt, kalp defekti ve sağırlık ile karakterizedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-04150483",
+  "anki_guid": "dog^S65U^K",
+  "upstream_nid": 1793952841830,
+  "status": "raw",
+  "text": "Dışkı mikroskopisinde saptanamayan şüpheli kronik giardiyazis olgularında, safra kesesi ve proksimal ince bağırsak yerleşimli etkeni göstermek için {{c1::duodenal aspirasyon::Tanı yöntemi}} tercih edilen alternatif bir tanı yöntemidir.",
+  "spot": "Trofozoitler duodenum ve jejunuma sıkıca tutunduğundan gaita ile atılımları düzensiz olabilir. Doğrudan lümen sıvısı veya mukus örneği almak tanı değerini artırır.",
+  "ayirici": [
+   {
+    "terim": "Duodenal Aspirasyon / Entero-test",
+    "aciklama": "Kronik, gaita-negatif giardiyaziste trofozoitleri saptamada kullanılır."
+   },
+   {
+    "terim": "Gaita Mikroskopisi",
+    "aciklama": "Akut dönemde armut biçimli kamçılı trofozoitleri görmek için ilk adımdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-E77E2AF2",
+  "anki_guid": "v[8e@0eA,-",
+  "upstream_nid": 1793953300286,
+  "status": "raw",
+  "text": "İnfeksiyöz mononükleoz tablosunda periferik yaymada görülen atipik lenfositler, aslında virüsle enfekte olmuş aktive {{c1::CD8+ T lenfosit::Hücre tipi}} hücreleridir.",
+  "spot": "EBV ile enfekte B hücrelerini kontrol altına almak amacıyla aktive olan sitotoksik T hücreleri, periferik kanda atipik morfoloji sergiler.",
+  "ayirici": [
+   {
+    "terim": "Downey hücreleri",
+    "aciklama": "Atipik lenfositlerin diğer adı"
+   },
+   {
+    "terim": "Morfoloji",
+    "aciklama": "Vaküollü sitoplazma, lobüle çekirdek"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-E69C5604",
+  "anki_guid": "oI58i-LM5a",
+  "upstream_nid": 1793954011667,
+  "status": "raw",
+  "text": "Batı Nil virüsünün doğal rezervuarı {{c1::kuşlar::Rezervuar}}, vektörü ise {{c1::Culex::Vektör}} cinsi sivrisineklerdir.",
+  "spot": "Batı Nil virüsü kuşlarda çoğalır ve Culex sivrisinekleri ile insanlara geçer.",
+  "ayirici": [
+   {
+    "terim": "St. Louis Ensefaliti",
+    "aciklama": "Culex ile bulaşır, klinik olarak benzerdir."
+   },
+   {
+    "terim": "Japon Ensefaliti",
+    "aciklama": "Culex ile bulaşır, aşısı mevcuttur."
+   }
+  ],
+  "kodlama": "Batı Nil = Kuşlar rezervuar, Culex vektör.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-D45E57CF",
+  "anki_guid": "l$u31/@Luy",
+  "upstream_nid": 1793954041891,
+  "status": "raw",
+  "text": "AIDS'te hücresel immünitenin bozulmasının temel nedeni {{c1::CD4+ T lenfosit::Hücre tipi}} sayısındaki progresif azalmadır.",
+  "spot": "HIV, CD4 reseptörüne bağlanarak T lenfositleri tüketir ve hücresel bağışıklığı baskılar.",
+  "ayirici": [
+   {
+    "terim": "HTLV-1",
+    "aciklama": "CD4 hücrelerini transforme ederek lösemiye yol açan retrovirüs."
+   },
+   {
+    "terim": "EBV",
+    "aciklama": "B lenfositlerini enfekte ederek lenfoproliferatif hastalıklara neden olan virüs."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-581CA169",
+  "anki_guid": "pFMN%^ANDe",
+  "upstream_nid": 1793954071682,
+  "status": "raw",
+  "text": "HIV ile enfekte bir hastada CD4+ T lenfosit sayısının {{c1::200/mm³::Hücre sayısı}} altına düşmesi, AIDS tanımlayıcı klinik tabloların gelişme riskini dramatik şekilde artırır.",
+  "spot": "CD4 sayısının 200'ün altına düşmesi, fırsatçı enfeksiyonların geliştiği AIDS evresine geçişi işaret eder.",
+  "ayirici": [
+   {
+    "terim": "P. jirovecii",
+    "aciklama": "CD4 sayısı 200 altındayken en sık görülen pnömonidir."
+   },
+   {
+    "terim": "Toksoplazmoz",
+    "aciklama": "CD4 sayısı 100 altındayken beyin tutulumu yapan parazittir."
+   }
+  ],
+  "kodlama": "200 altı = AIDS tanımlayıcı hastalıklar başlar.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-B791DE1C",
+  "anki_guid": "iV=v5S!Ss`",
+  "upstream_nid": 1793954251593,
+  "status": "raw",
+  "text": "Hücre içi viral nükleik asitleri tanıyan {{c1::TLR-3::Toll-like reseptör}} endozomal membranlarda yerleşerek çift iplikli RNA'yı algılar.",
+  "spot": "Endozomal TLR-3 çift iplikli viral RNA moleküllerini tanıyarak interferon yanıtı başlatır.",
+  "ayirici": [
+   {
+    "terim": "TLR-7/8",
+    "aciklama": "Tek iplikli viral RNA moleküllerini tanır."
+   },
+   {
+    "terim": "TLR-9",
+    "aciklama": "Bakteriyel ve viral CpG DNA motiflerini tanır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-2041B6C8",
+  "anki_guid": "h8l0q^/]EL",
+  "upstream_nid": 1793954251655,
+  "status": "raw",
+  "text": "Bakteriyel flagella proteinlerini tanıyan {{c1::TLR-5::Toll-like reseptör}}, hücre yüzeyinde eksprese edilen bir patern tanıma reseptörüdür.",
+  "spot": "Hücre yüzeyindeki TLR-5 proteini bakteriyel flagellin proteinini tanır.",
+  "ayirici": [
+   {
+    "terim": "TLR-4",
+    "aciklama": "Gram negatif bakteri lipopolisakkarit yapısını tanır."
+   },
+   {
+    "terim": "TLR-2",
+    "aciklama": "Gram pozitif bakteri peptidoglikan yapısını tanır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-F668E099",
+  "anki_guid": "AJGA=p/hzz",
+  "upstream_nid": 1793954251667,
+  "status": "raw",
+  "text": "Viral tek sarmallı RNA'ları tanıyan {{c1::TLR-7 ve TLR-8::Toll-like reseptör}} endozomal bölmede yerleşmiştir.",
+  "spot": "Endozomal TLR-7 ve TLR-8 tek sarmallı viral RNA yapılarını algılar.",
+  "ayirici": [
+   {
+    "terim": "TLR-3",
+    "aciklama": "Çift iplikli RNA moleküllerini endozomda tanır."
+   },
+   {
+    "terim": "TLR-9",
+    "aciklama": "CpG DNA motiflerini endozomda tanır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-416B3FDB",
+  "anki_guid": "zpT]6!CP24",
+  "upstream_nid": 1793954251680,
+  "status": "raw",
+  "text": "Bakteriyel ve viral CpG DNA motiflerini tanıyan {{c1::TLR-9::Toll-like reseptör}}, endozom membranında bulunur.",
+  "spot": "Endozomal TLR-9 mikrobiyal DNA'daki metillenmemiş CpG motiflerini bağlar.",
+  "ayirici": [
+   {
+    "terim": "TLR-3",
+    "aciklama": "Çift iplikli RNA yapılarını tanır."
+   },
+   {
+    "terim": "TLR-4",
+    "aciklama": "Lipopolisakkarit yapılarını hücre yüzeyinde tanır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-0A0E1CFD",
+  "anki_guid": "c0J*bqRi[{",
+  "upstream_nid": 1793954251731,
+  "status": "raw",
+  "text": "Plazmada bulunan {{c1::CRP::Opsonin}}, mikroorganizma yüzeyindeki fosforilkolin yapılarına bağlanarak opsonizasyonu sağlar.",
+  "spot": "Plazma proteini olan CRP patojen yüzeyindeki fosforilkoline bağlanarak komplemanı uyarır.",
+  "ayirici": [
+   {
+    "terim": "Mannoz bağlayan lektin",
+    "aciklama": "Karbonhidrat yapılarına bağlanarak opsonizasyon yapar."
+   },
+   {
+    "terim": "Komplement C3b",
+    "aciklama": "Güçlü bir opsonin olarak fagositozu hızlandırır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-5A6269F8",
+  "anki_guid": "IL,wPH]M#v",
+  "upstream_nid": 1793954251748,
+  "status": "raw",
+  "text": "Endozomal TLR'lerin lokalizasyonundan sorumlu olan {{c1::UNC93B::Protein}}, reseptörlerin endoplazmik retikulumdan endozoma taşınmasını sağlar.",
+  "spot": "UNC93B proteini endozomal TLR'lerin endoplazmik retikulumdan endozoma taşınmasını sağlar.",
+  "ayirici": [
+   {
+    "terim": "MyD88",
+    "aciklama": "TLR sinyal iletiminde ortak kullanılan adaptör moleküldür."
+   },
+   {
+    "terim": "TRIF",
+    "aciklama": "TLR-3 ve TLR-4 sinyalinde rol alan alternatif adaptördür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-FF76E98A",
+  "anki_guid": "&Su7*yH;y",
+  "upstream_nid": 1793954251761,
+  "status": "raw",
+  "text": "Mikroorganizmaların yüzeyindeki mannoz ve fukoz yapılarını tanıyan {{c1::Fikolin::Çözünür reseptör}}, kompleman sistemini aktive eder.",
+  "spot": "Çözünür fikolin molekülleri mikroorganizma yüzeyindeki mannoz ve fukoz şekerlerini tanır.",
+  "ayirici": [
+   {
+    "terim": "MBL",
+    "aciklama": "Karbonhidrat yapılarına bağlanarak lektin yolunu aktive eder."
+   },
+   {
+    "terim": "CRP",
+    "aciklama": "Fosforilkolin yapısına bağlanarak klasik yolu tetikler."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-EC820F3A",
+  "anki_guid": "LVw-ntPBVs",
+  "upstream_nid": 1793954286560,
+  "status": "raw",
+  "text": "Hücre hasarı sonucu açığa çıkan {{c1::DAMP::Moleküler Yapı}}, doğal bağışıklık sistemindeki PRR'ler tarafından tanınarak inflamasyonu başlatır.",
+  "spot": "DAMP'lar (Damage-Associated Molecular Patterns), nekrotik hücrelerden salınan ısı şok proteinleri veya nükleer materyallerdir.",
+  "ayirici": [
+   {
+    "terim": "DAMP",
+    "aciklama": "Hasar ilişkili moleküller"
+   },
+   {
+    "terim": "PAMP",
+    "aciklama": "Patojen ilişkili moleküller"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-B805FC20",
+  "anki_guid": "M_@jELR7tw",
+  "upstream_nid": 1793954286660,
+  "status": "raw",
+  "text": "NOD/CARD reseptörleri, sitoplazmaya penetre olan patojenleri tanıyarak {{c1::İnflamozom::Kompleks}} yapısının aktivasyonuna yol açar.",
+  "spot": "NOD reseptörleri, sitoplazmik patojenleri tanıyarak inflamozom üzerinden IL-1 beta salınımını tetikler.",
+  "ayirici": [
+   {
+    "terim": "TLR",
+    "aciklama": "Hücre dışı veya endozomal patojenleri tanıyan reseptörler."
+   },
+   {
+    "terim": "RIG-I",
+    "aciklama": "Sitoplazmik viral RNA'yı tanıyan sensörler."
+   }
+  ],
+  "kodlama": "NOD = Sitoplazmanın bekçisi, inflamozomun tetikleyicisi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-866B6496",
+  "anki_guid": "oRNn4EY*5Q",
+  "upstream_nid": 1793954286672,
+  "status": "raw",
+  "text": "T lenfositlerin proliferasyonu ve klonal genişlemesi için gerekli olan temel büyüme faktörü {{c1::İnterlökin-2::Sitokin}}'dir.",
+  "spot": "IL-2, aktive olan T hücrelerinin otokrin yolla çoğalmasını sağlayan temel büyüme faktörüdür.",
+  "ayirici": [
+   {
+    "terim": "IL-4",
+    "aciklama": "T hücrelerini Th2 yönünde farklılaştıran sitokin."
+   },
+   {
+    "terim": "IL-12",
+    "aciklama": "T hücrelerini Th1 yönünde farklılaştıran sitokin."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-50E885ED",
+  "anki_guid": "lHFpY$PFj/",
+  "upstream_nid": 1793954311873,
+  "status": "raw",
+  "text": "Treg hücrelerinin gelişimini ve fonksiyonunu belirleyen, CD4+ hücrelerin yüzeyinde eksprese edilen spesifik marker {{c1::CD25::Yüzey Markeri}}'dir.",
+  "spot": "CD25, IL-2 reseptörünün yüksek afiniteli alfa zinciridir ve Treg hücrelerinin hayatta kalması için gereklidir.",
+  "ayirici": [
+   {
+    "terim": "FoxP3",
+    "aciklama": "Treg hücrelerinin transkripsiyon faktörü."
+   },
+   {
+    "terim": "IL-10",
+    "aciklama": "Treg tarafından salgılanan baskılayıcı sitokin."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-E13A96FD",
+  "anki_guid": "hu{o%uRakl",
+  "upstream_nid": 1793954341817,
+  "status": "raw",
+  "text": "T lenfositlerin pozitif seçilimi {{c1::timus korteksi::Anatomik bölge}} içerisinde gerçekleşirken, negatif seçilim süreci {{c2::timus medullası::Anatomik bölge}} içerisinde tamamlanır.",
+  "spot": "Pozitif seçilim MHC uyumunu, negatif seçilim ise otoimmüniteyi engellemek için self-antijen tanımayı denetler.",
+  "ayirici": [
+   {
+    "terim": "Korteks",
+    "aciklama": "MHC kısıtlılığı seçimi"
+   },
+   {
+    "terim": "Medulla",
+    "aciklama": "Self-tolerans seçimi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-F5578872",
+  "anki_guid": "lmZ8/#[1`F",
+  "upstream_nid": 1793954341829,
+  "status": "raw",
+  "text": "Sitotoksik T lenfositlerin hedef hücreyi apoptoza sürüklemesinde kullandığı temel mekanizma {{c1::perforin ve granzim::Moleküler mekanizma}} salınımıdır.",
+  "spot": "Perforin hücre zarında por açar, granzimler ise kaspaz kaskadını aktive ederek apoptozu başlatır.",
+  "ayirici": [
+   {
+    "terim": "Perforin",
+    "aciklama": "Membran bütünlüğünü bozar"
+   },
+   {
+    "terim": "Granzim B",
+    "aciklama": "Kaspaz 3 aktivasyonu sağlar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-A18693A6",
+  "anki_guid": "HOs4L(wZMl",
+  "upstream_nid": 1793954341855,
+  "status": "raw",
+  "text": "T lenfosit aktivasyonunu baskılayan ve immün yanıtı sonlandıran inhibitör reseptör {{c1::CTLA-4::Yüzey molekülü}} olarak adlandırılır.",
+  "spot": "CTLA-4, B7 moleküllerine CD28'den daha yüksek afiniteyle bağlanarak ko-stimülasyonu kompetitif olarak engeller.",
+  "ayirici": [
+   {
+    "terim": "CTLA-4",
+    "aciklama": "İmmün kontrol noktası"
+   },
+   {
+    "terim": "CD28",
+    "aciklama": "İmmün aktivasyon noktası"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-C39E30C5",
+  "anki_guid": "NOevzmRG4?",
+  "upstream_nid": 1793954341880,
+  "status": "raw",
+  "text": "T lenfositlerin yüzeyinde bulunan ve antijen tanıyan reseptör kompleksi {{c1::TCR-CD3::Moleküler yapı}} olarak tanımlanır.",
+  "spot": "TCR antijeni tanırken, CD3 kompleksi sinyalin hücre içine iletilmesinden sorumludur.",
+  "ayirici": [
+   {
+    "terim": "TCR",
+    "aciklama": "Antijen bağlama bölgesi"
+   },
+   {
+    "terim": "CD3",
+    "aciklama": "Sinyal iletim zinciri"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-C663A7FE",
+  "anki_guid": "yMi$IGv6LE",
+  "upstream_nid": 1793954341944,
+  "status": "raw",
+  "text": "T lenfositlerin yüzeyinde bulunan ve tüm T hücrelerinde ortak olarak ifade edilen belirteç {{c1::CD3::Yüzey molekülü}}'dür.",
+  "spot": "CD3, TCR ile birlikte kompleks oluşturarak sinyal iletiminde görev alır.",
+  "ayirici": [
+   {
+    "terim": "CD3",
+    "aciklama": "Tüm T hücrelerinde ortak"
+   },
+   {
+    "terim": "CD4/CD8",
+    "aciklama": "Alt grup belirteçleri"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-EE20B253",
+  "anki_guid": "dLoBe4X.mN",
+  "upstream_nid": 1793954371594,
+  "status": "raw",
+  "text": "Doğal katil (NK) hücrelerinin antikor bağımlı hücresel sitotoksisite (ADCC) gerçekleştirmesini sağlayan yüzey reseptörü {{c1::CD16::Yüzey reseptörü}} molekülüdür.",
+  "spot": "NK hücreleri, IgG'nin Fc kısmına bağlanan CD16 reseptörü aracılığıyla antikorla kaplı hedef hücreleri tanır ve lizis yapar.",
+  "ayirici": [
+   {
+    "terim": "CD16",
+    "aciklama": "FcγRIII reseptörüdür"
+   },
+   {
+    "terim": "ADCC",
+    "aciklama": "Antikor bağımlı hücresel sitotoksisite"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-240726C9",
+  "anki_guid": "bQv}e;m](1",
+  "upstream_nid": 1793954371620,
+  "status": "raw",
+  "text": "T lenfositlerin antijen tanımasını sağlayan ve TCR ile non-kovalent bağlanan sinyal iletim kompleksi {{c1::CD3::Yüzey reseptörü}}'dür.",
+  "spot": "TCR antijeni tanır ancak sinyal iletimi için CD3 kompleksinin sitoplazmik kuyruklarına ihtiyaç duyar.",
+  "ayirici": [
+   {
+    "terim": "CD4",
+    "aciklama": "MHC sınıf II ile etkileşir"
+   },
+   {
+    "terim": "CD8",
+    "aciklama": "MHC sınıf I ile etkileşir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-A5238FCA",
+  "anki_guid": "xw/Ig11[Y[",
+  "upstream_nid": 1793954371683,
+  "status": "raw",
+  "text": "Doğal bağışıklık sisteminin humoral bileşenlerinden olan ve patojenleri opsonize ederek fagositozu kolaylaştıran plazma proteinleri {{c1::kolektinler::Humoral faktör}} ailesidir.",
+  "spot": "Kolektinler (mannoz bağlayıcı lektin gibi), patojen yüzeyindeki şeker yapılarına bağlanarak kompleman sistemini aktive eder.",
+  "ayirici": [
+   {
+    "terim": "Pentraksinler",
+    "aciklama": "CRP ve SAP içerir"
+   },
+   {
+    "terim": "Fikolinler",
+    "aciklama": "Lektin yolunu aktive eder"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-EA47599A",
+  "anki_guid": "zt[==+k8jd",
+  "upstream_nid": 1793954388231,
+  "status": "raw",
+  "text": "T helper hücrelerinin antijen sunumu sırasında MHC sınıf II molekülleri ile etkileşime giren yüzey belirleyicisi {{c1::CD4::Yüzey Belirleyicisi}}tir.",
+  "spot": "MHC sınıf II molekülleri, ekzojen antijenleri CD4+ T hücrelerine sunarak immün yanıtı başlatır.",
+  "ayirici": [
+   {
+    "terim": "MHC sınıf I",
+    "aciklama": "CD8+ T hücrelerine antijen sunar"
+   },
+   {
+    "terim": "MHC sınıf II",
+    "aciklama": "CD4+ T hücrelerine antijen sunar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-1139F7B4",
+  "anki_guid": "oPHOkvqcef",
+  "upstream_nid": 1793954388244,
+  "status": "raw",
+  "text": "Doğal bağışıklık sisteminde yer alan ve mikroorganizmaların yüzeyine bağlanarak fagositozu kolaylaştıran proteinlere {{c1::opsonin::Molekül}} adı verilir.",
+  "spot": "Antijenleri işaretleyerek fagositoz yapacak hücrelerin onları daha hızlı ve kolay tanımasını sağlar.",
+  "ayirici": [
+   {
+    "terim": "Kompleman",
+    "aciklama": "C3b aracılığıyla opsonizasyon yaparak fagositozu tetikler."
+   },
+   {
+    "terim": "Antikor",
+    "aciklama": "IgG'nin Fc bölgesiyle fagositozu kolaylaştıran spesifik opsonindir."
+   }
+  ],
+  "kodlama": "Opsonin = \"Ops\" (Yemek için soslamak) gibi fagositozu iştahlandırır.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-482625E4",
+  "anki_guid": "dKWjgL8uwr",
+  "upstream_nid": 1793954388295,
+  "status": "raw",
+  "text": "İnflamasyon sırasında ortamdaki çinkoyu bağlayarak mikroorganizmaların çoğalmasını kısıtlayan protein {{c1::kalprotektin::Protein}}tir.",
+  "spot": "Nötrofillerden salınarak çinkoyu bağlar ve mikroorganizmaların enzim aktivitelerini durdurarak üremeyi engeller.",
+  "ayirici": [
+   {
+    "terim": "Laktoferrin",
+    "aciklama": "Ortamdaki demiri bağlayarak bakterilerin çoğalmasını engelleyen nötrofil proteini."
+   },
+   {
+    "terim": "Defensin",
+    "aciklama": "Bakteri membranında delikler açarak doğrudan öldürücü etki gösterir."
+   }
+  ],
+  "kodlama": "Kalprotektin = \"Çinko (Zn) koruyucusu\", inflamatuar bağırsak hastalıklarında dışkı belirtecidir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-AFED3A82",
+  "anki_guid": "FKM}~Ch4a[",
+  "upstream_nid": 1793954406302,
+  "status": "raw",
+  "text": "CD4+ T lenfositlerin aktivasyonu için antijen sunan hücre (APC) üzerindeki MHC Class II molekülü ile etkileşime giren T hücresi reseptörü {{c1::TCR::Mikroorganizma / Virülans / Tanı}}dür.",
+  "spot": "TCR-MHC II etkileşimi, T hücresinin antijeni tanımasını sağlayan ilk sinyaldir.",
+  "ayirici": [
+   {
+    "terim": "CD4",
+    "aciklama": "MHC II ile etkileşime giren yardımcı moleküldür."
+   },
+   {
+    "terim": "B7-CD28",
+    "aciklama": "Ko-stimülasyon için gerekli olan ikincil sinyaldir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-BFB3346E",
+  "anki_guid": "c.Ut%n(IA;",
+  "upstream_nid": 1793954406314,
+  "status": "raw",
+  "text": "Kortikosteroidlerin immünsüpresif etkisi, {{c1::IL-2::Sitokin}} sentezini baskılayarak T lenfosit proliferasyonunu engellemesi ile açıklanır.",
+  "spot": "Steroidler, transkripsiyon faktörlerini etkileyerek pro-inflamatuar sitokinlerin üretimini azaltır.",
+  "ayirici": [
+   {
+    "terim": "Fosfolipaz A2 inhibisyonu",
+    "aciklama": "Prostaglandin ve lökotrien sentezini durdurur."
+   },
+   {
+    "terim": "Makrofaj aktivasyonu",
+    "aciklama": "Steroidler tarafından baskılanır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-3C8D1FD2",
+  "anki_guid": "QU8.?5o2BD",
+  "upstream_nid": 1793954406339,
+  "status": "raw",
+  "text": "Antikor molekülünde antijenin bağlandığı değişken bölge, {{c1::Fab::Antikor parçası}} olarak adlandırılır.",
+  "spot": "Fab bölgesi, ağır ve hafif zincirlerin değişken domainlerini içerir ve antijenle spesifik etkileşime girer.",
+  "ayirici": [
+   {
+    "terim": "Fc bölgesi",
+    "aciklama": "Antikorun sabit bölgesidir, kompleman ve hücre reseptörlerine bağlanır."
+   },
+   {
+    "terim": "Menteşe bölgesi",
+    "aciklama": "Antikorun esnekliğini sağlar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-1552140B",
+  "anki_guid": "bQ.!e*6]wt",
+  "upstream_nid": 1793954406352,
+  "status": "raw",
+  "text": "Dendritik hücreler, antijen sunumunda en etkili hücrelerdir ve {{c1::CD4+ T lenfosit::Hücre tipi}} aktivasyonunda makrofajlardan çok daha güçlüdür.",
+  "spot": "Dendritik hücreler, naif T hücrelerini aktive edebilen tek APC tipidir.",
+  "ayirici": [
+   {
+    "terim": "Foliküler dendritik hücreler",
+    "aciklama": "B lenfositlere antijen sunar."
+   },
+   {
+    "terim": "Langerhans hücreleri",
+    "aciklama": "Derideki dendritik hücrelerdir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-A86E6950",
+  "anki_guid": "!_iyE/9MX",
+  "upstream_nid": 1793954406364,
+  "status": "raw",
+  "text": "İmmünglobulinlerin izotipik determinantlarını belirleyen yapısal farklılıklar, {{c1::ağır zincir::Protein yapısı}} üzerindeki sabit bölgelerde bulunur.",
+  "spot": "İzotipler, ağır zincirlerin amino asit dizilimindeki farklılıklarla tanımlanır.",
+  "ayirici": [
+   {
+    "terim": "İdiotip",
+    "aciklama": "Antijen bağlayan bölgedeki değişkenliktir."
+   },
+   {
+    "terim": "Allotip",
+    "aciklama": "Aynı türün farklı bireyleri arasındaki genetik varyasyondur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-18B366C5",
+  "anki_guid": "K!!N9nRV}K",
+  "upstream_nid": 1793954438072,
+  "status": "raw",
+  "text": "Klasik kompleman yolunu en güçlü aktive eden ve pentamerik yapıda bulunan antikor {{c1::IgM::İmmünglobulin}}'dır.",
+  "spot": "Akut enfeksiyonun göstergesi olan ve komplemanı en etkili şekilde aktive eden antikordur.",
+  "ayirici": [
+   {
+    "terim": "IgG",
+    "aciklama": "Kronik enfeksiyonu veya bağışıklığı gösteren, plasentadan geçen küçük antikor."
+   },
+   {
+    "terim": "IgE",
+    "aciklama": "Tip 1 aşırı duyarlılık ve parazit enfeksiyonlarında artan antikor."
+   }
+  ],
+  "kodlama": "IgM = \"M\"uazzam (En büyük) ve \"M\"uhtemelen yeni (Akut).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-0D9621FD",
+  "anki_guid": "c+0{]#x6eR",
+  "upstream_nid": 1793954438110,
+  "status": "raw",
+  "text": "Anafilatoksin olarak adlandırılan ve mast hücrelerinden histamin salınımını tetikleyen kompleman fragmanları {{c1::C3a ve C5a::Kompleman}}'dır.",
+  "spot": "Kompleman aktivasyonuyla oluşan bu parçalar mast hücrelerini uyararak inflamatuar yanıtı başlatır.",
+  "ayirici": [
+   {
+    "terim": "C3b",
+    "aciklama": "Opsonizasyon yaparak fagositozu kolaylaştıran en önemli kompleman parçası."
+   },
+   {
+    "terim": "C5b-9",
+    "aciklama": "Hedef hücre zarında delik açarak lizis yapan membran atak kompleksi."
+   }
+  ],
+  "kodlama": "Anafilatoksin = \"A\" (C3a, C4a, C5a) anafilaksi yanıtı tetikler.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-E61C02C2",
+  "anki_guid": "h=iB@vLqi`",
+  "upstream_nid": 1793954438124,
+  "status": "raw",
+  "text": "Kompleman sisteminde hücre lizisine neden olan ve membran atak kompleksinin (MAC) son basamağını oluşturan bileşen {{c1::C9::Kompleman}}'dır.",
+  "spot": "Membran atak kompleksinin son halkası olarak hücre zarında polimerleşip büyük delikler açar.",
+  "ayirici": [
+   {
+    "terim": "C5b",
+    "aciklama": "Membran atak kompleksinin (MAC) oluşumunu başlatan ilk bileşen."
+   },
+   {
+    "terim": "C1",
+    "aciklama": "Klasik yolu başlatan ve antikor-antijen kompleksine bağlanan protein."
+   }
+  ],
+  "kodlama": "C9 = \"Son vuruş\", zarı delip hücreyi patlatan son parça.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-3A36A08A",
+  "anki_guid": "l$r)k%+yF.",
+  "upstream_nid": 1793954438149,
+  "status": "raw",
+  "text": "Kompleman sisteminin lektin yolunu başlatan ve mannoz bağlayan protein {{c1::MBL::Protein}}'dir.",
+  "spot": "Bakteri yüzeyindeki mannoz şekerlerine bağlanarak kompleman sistemini antikor gerektirmeden aktive eder.",
+  "ayirici": [
+   {
+    "terim": "C1q",
+    "aciklama": "Klasik yolu antikorlara bağlanarak başlatan ilk kompleman proteini."
+   },
+   {
+    "terim": "Properdin",
+    "aciklama": "Alternatif yolda C3 konvertaz enzimini stabilize ederek aktivasyonu artırır."
+   }
+  ],
+  "kodlama": "MBL = \"M\"annoz \"B\"ağlayan \"L\"ektin, lektin yolunun anahtarıdır.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-5DA66ECB",
+  "anki_guid": "j[CV;s&fG1",
+  "upstream_nid": 1793954438161,
+  "status": "raw",
+  "text": "Opsonizasyon sürecinde fagositik hücrelerin yüzeyindeki reseptörler tarafından tanınan temel kompleman fragmanı {{c1::C3b::Kompleman}}'dır.",
+  "spot": "Mikroorganizmaların üzerine yapışarak onları fagositik hücreler için daha çekici ve tanınır kılar.",
+  "ayirici": [
+   {
+    "terim": "C3a",
+    "aciklama": "Kemotaksi ve inflamasyonu tetikleyen küçük kompleman parçası (anafilatoksin)."
+   },
+   {
+    "terim": "C5a",
+    "aciklama": "Nötrofilleri bölgeye çeken en güçlü kemotaktik kompleman fragmanı."
+   }
+  ],
+  "kodlama": "C3b = \"B\"ağlanır (Opsonizasyon), fagositoz için hedefi işaretler.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-95656E8B",
+  "anki_guid": "vfx.|N(1v_",
+  "upstream_nid": 1793954438174,
+  "status": "raw",
+  "text": "Antikorların Fab bölgesi antijen bağlarken, {{c1::Fc::Bölge}} bölgesi ise kompleman aktivasyonu ve hücre reseptörlerine bağlanma görevini üstlenir.",
+  "spot": "Antikorun biyolojik aktivitesini belirleyen ve hücre reseptörlerine bağlanarak efektör fonksiyonları yürüten kısımdır.",
+  "ayirici": [
+   {
+    "terim": "Fab",
+    "aciklama": "Antijenin spesifik olarak bağlandığı antikorun değişken uç bölgesi."
+   },
+   {
+    "terim": "Menteşe (Hinge)",
+    "aciklama": "Antikorun kollarının esnekliğini sağlayarak antijene uyumunu kolaylaştıran bölge."
+   }
+  ],
+  "kodlama": "Fc = \"C\"onstant (Sabit) ve \"C\"omplement (Kompleman bağlayan) bölge.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-F850C940",
+  "anki_guid": "Ca5D$&rx3b",
+  "upstream_nid": 1793954438200,
+  "status": "raw",
+  "text": "Kompleman sisteminin klasik yolunu başlatan ilk bileşen {{c1::C1q::Kompleman}}'dır.",
+  "spot": "Antijen-antikor kompleksini tanıyarak klasik kompleman yolunun kaskadını başlatan ilk proteindir.",
+  "ayirici": [
+   {
+    "terim": "Faktör B",
+    "aciklama": "Alternatif yolun aktivasyonu için gerekli olan temel protein."
+   },
+   {
+    "terim": "C4",
+    "aciklama": "Klasik ve lektin yollarında C3 konvertaz yapısına katılan bileşen."
+   }
+  ],
+  "kodlama": "C1q = \"Q\"uick start, klasik yolun ilk basamağı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-C7F1F021",
+  "anki_guid": "o((H@+D[_6",
+  "upstream_nid": 1793954438212,
+  "status": "raw",
+  "text": "B lenfositlerin T hücresi yardımı olmadan antijenleri tanıması {{c1::T-bağımsız::İmmün yanıt}} antijenler aracılığıyla gerçekleşir.",
+  "spot": "Polisakkarit yapılı antijenlerin T hücresi yardımı olmadan doğrudan B hücrelerini uyarmasıdır.",
+  "ayirici": [
+   {
+    "terim": "T-bağımlı",
+    "aciklama": "Protein antijenlerin T hücresi yardımıyla güçlü ve hafızalı yanıt oluşturması."
+   },
+   {
+    "terim": "Süperantijen",
+    "aciklama": "MHC-II ve TCR'ye dıştan bağlanarak kontrolsüz sitokin fırtınası yaratanlar."
+   }
+  ],
+  "kodlama": "T-bağımsız = \"Hafıza yok\", sadece IgM üretilir, polisakkaritlere özgüdür.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-DDA926A7",
+  "anki_guid": "giMCkR;Onh",
+  "upstream_nid": 1793954461792,
+  "status": "raw",
+  "text": "Kompleman sisteminde {{c1::C3b::protein}} molekülü, opsonizasyon görevini üstlenerek patojenlerin fagositler tarafından tanınmasını ve yutulmasını kolaylaştırır.",
+  "spot": "Patojenlerin yüzeyini kaplayarak makrofaj ve nötrofillerin onları yutmasını sağlayan en güçlü opsonindir.",
+  "ayirici": [
+   {
+    "terim": "C3a",
+    "aciklama": "Damar geçirgenliğini artıran ve mast hücrelerini degranüle eden fragman."
+   },
+   {
+    "terim": "C5b",
+    "aciklama": "Membran atak kompleksinin (MAC) oluşumu için iskelet görevi görür."
+   }
+  ],
+  "kodlama": "C3b = \"B\"üyük işaretleyici, fagositozun en önemli yardımcısıdır.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-936B27E9",
+  "anki_guid": "l):YpJiu0b",
+  "upstream_nid": 1793954461804,
+  "status": "raw",
+  "text": "Herediter anjiyonörotik ödem tablosu, {{c1::C1 inhibitörü::protein}} eksikliği sonucunda kompleman sisteminin kontrolsüz aktivasyonu ile karakterizedir.",
+  "spot": "C1 inhibitörü eksikliği, kompleman kaskadının erken evrelerinin regüle edilememesine ve vazoaktif peptitlerin aşırı üretimine yol açar.",
+  "ayirici": [
+   {
+    "terim": "Klinik",
+    "aciklama": "Laringeal ödem"
+   },
+   {
+    "terim": "Patogenez",
+    "aciklama": "Kontrolsüz kompleman aktivasyonu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-C31DA38E",
+  "anki_guid": "p)s07AzWX5",
+  "upstream_nid": 1793954461853,
+  "status": "raw",
+  "text": "Neisseria türleri gibi kapsüllü bakterilere karşı tekrarlayan enfeksiyonlar, genellikle {{c1::terminal kompleman komponentleri (C5-C9)::protein grubu}} eksiklikleri ile ilişkilidir.",
+  "spot": "Terminal kompleman eksikliği, membran atak kompleksinin oluşumunu engelleyerek kapsüllü bakterilere karşı savunmayı zayıflatır.",
+  "ayirici": [
+   {
+    "terim": "Properdin eksikliği",
+    "aciklama": "Neisseria enfeksiyonlarına yatkınlık yapar."
+   },
+   {
+    "terim": "C3 eksikliği",
+    "aciklama": "Tüm kompleman yolağını bozar, ağır enfeksiyonlara yol açar."
+   }
+  ],
+  "kodlama": "C5-C9 = Neisseria için 'Terminal' savunma hattı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-986BE3F7",
+  "anki_guid": "E~r4R0Ha*u",
+  "upstream_nid": 1793954461891,
+  "status": "raw",
+  "text": "Kompleman sisteminde {{c1::C3a::protein}}, düz kas kontraksiyonu ve vasküler geçirgenlik artışına neden olan anafilatoksinlerden biridir.",
+  "spot": "C3a ve C5a anafilatoksinleri, mast hücrelerini uyararak histamin salınımı ve vasküler geçirgenlik artışı sağlar.",
+  "ayirici": [
+   {
+    "terim": "C3b",
+    "aciklama": "Opsonizasyon yaparak fagositozu kolaylaştırır."
+   },
+   {
+    "terim": "C5a",
+    "aciklama": "Nötrofiller için en güçlü kemotaktik faktördür."
+   }
+  ],
+  "kodlama": "3a ve 5a = 'A'nafilaksi (alerji/geçirgenlik) tetikleyicileri.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-34275B72",
+  "anki_guid": "G?p@;D-}F!",
+  "upstream_nid": 1793954461916,
+  "status": "raw",
+  "text": "GPI (glikozil fosfatidil inozitol) çapası, {{c1::DAF ve CD59::protein}} gibi kompleman düzenleyici proteinlerin hücre yüzeyine tutunmasını sağlar.",
+  "spot": "GPI çapası, kompleman düzenleyici proteinleri hücre zarına bağlayarak otoimmün yıkımı engeller.",
+  "ayirici": [
+   {
+    "terim": "PNH",
+    "aciklama": "GPI çapa sentez bozukluğu sonucu kompleman aracılı hemoliz."
+   },
+   {
+    "terim": "Herediter Anjiyoödem",
+    "aciklama": "C1 esteraz inhibitör eksikliği sonucu ödem."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-030D3A59",
+  "anki_guid": "AS)cpPJwfA",
+  "upstream_nid": 1793954461928,
+  "status": "raw",
+  "text": "Lektin yolağı, mikroorganizma yüzeyindeki {{c1::mannan::karbonhidrat}} yapılarına mannoz bağlayıcı lektinin (MBL) bağlanması ile aktive olur.",
+  "spot": "MBL, patojen yüzeyindeki şeker yapılarına bağlanarak kompleman kaskadını antikor bağımsız şekilde başlatır.",
+  "ayirici": [
+   {
+    "terim": "Klasik yolak",
+    "aciklama": "Antikor-antijen kompleksi ile C1q üzerinden başlar."
+   },
+   {
+    "terim": "Alternatif yolak",
+    "aciklama": "Patolojik yüzeyle doğrudan C3 hidrolizi ile başlar."
+   }
+  ],
+  "kodlama": "MBL = Mannoz Bağlayan Lektin (Doğal bağışıklık).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-A1E1B397",
+  "anki_guid": "IrdNnukc{l",
+  "upstream_nid": 1793954461941,
+  "status": "raw",
+  "text": "Kompleman sisteminde {{c1::Faktör I::protein}}, C3b ve C4b'yi parçalayarak kompleman aktivasyonunu negatif yönde düzenleyen bir proteazdır.",
+  "spot": "Faktör I, C3b ve C4b'yi inaktive ederek kompleman aktivasyonunun kontrolsüz yayılmasını önler.",
+  "ayirici": [
+   {
+    "terim": "Faktör H",
+    "aciklama": "Faktör I'in C3b'yi parçalamasına yardımcı olan kofaktördür."
+   },
+   {
+    "terim": "DAF",
+    "aciklama": "C3 konvertaz oluşumunu engelleyen membran proteinidir."
+   }
+  ],
+  "kodlama": "Faktör I = 'İnhibitör' (Komplemanı durduran fren).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-F8A8BE43",
+  "anki_guid": "m1.P$W1aO0",
+  "upstream_nid": 1793954491681,
+  "status": "raw",
+  "text": "T lenfositlerin APC ile etkileşiminde adezyon molekülü olarak görev yapan {{c1::LFA-1::Molekül}} molekülü, karşı hücredeki ICAM-1'e bağlanır.",
+  "spot": "LFA-1 ve ICAM-1 etkileşimi, T hücresi ile APC arasındaki fiziksel teması güçlendirerek sinyal iletimini optimize eder.",
+  "ayirici": [
+   {
+    "terim": "LFA-1",
+    "aciklama": "T hücresinde bulunur"
+   },
+   {
+    "terim": "ICAM-1",
+    "aciklama": "APC üzerinde bulunur"
+   }
+  ],
+  "kodlama": "ICAM = 'İ'ntegrin (LFA-1) ile 'C'anlı 'A'dezyon 'M'olekülü.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-33E27A0D",
+  "anki_guid": "i0:+E:@J07",
+  "upstream_nid": 1793954491723,
+  "status": "raw",
+  "text": "T lenfositlerin aktivasyonu için gerekli olan ikinci sinyalde rol oynayan B7 molekülü, APC yüzeyinde {{c1::CD80/86::Molekül}} olarak da bilinir.",
+  "spot": "T hücresi aktivasyonu için APC üzerindeki CD80/86, T hücresindeki CD28'e bağlanmalıdır.",
+  "ayirici": [
+   {
+    "terim": "CTLA-4",
+    "aciklama": "CD80/86'ya bağlanarak T hücresini inhibe eder."
+   },
+   {
+    "terim": "PD-1",
+    "aciklama": "T hücresi yorgunluğunu sağlayan inhibitör reseptördür."
+   }
+  ],
+  "kodlama": "CD28 + CD80/86 = İkinci sinyal.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-0F7172E7",
+  "anki_guid": "BrgFvk%:Kt",
+  "upstream_nid": 1793954491740,
+  "status": "raw",
+  "text": "T lenfositlerin APC'ye bağlanmasını sağlayan ve 'immünglobulin süperailesi' üyesi olan {{c1::CD2::Mikroorganizma / Virülans / Tanı}} molekülü, LFA-3 ile etkileşime girer.",
+  "spot": "CD2, T lenfositlerin APC'ye tutunmasını sağlayan bir adezyon molekülüdür.",
+  "ayirici": [
+   {
+    "terim": "LFA-1",
+    "aciklama": "ICAM-1 ile etkileşime girerek hücre göçünü sağlar."
+   },
+   {
+    "terim": "CD4",
+    "aciklama": "MHC-II ile etkileşime giren yardımcı reseptördür."
+   }
+  ],
+  "kodlama": "CD2 = LFA-3 = T hücresi adezyonu.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-622F6A3D",
+  "anki_guid": "g1S60qMC]k",
+  "upstream_nid": 1793954491753,
+  "status": "raw",
+  "text": "CD4+ T lenfositlerinin aktivasyonu için gerekli olan yardımcı sinyallerden biri, T hücresindeki CD40L'nin APC üzerindeki {{c1::CD40::Mikroorganizma / Virülans / Tanı}} molekülüne bağlanmasıdır.",
+  "spot": "CD40-CD40L etkileşimi, B hücrelerinin sınıf değiştirmesi ve makrofaj aktivasyonu için kritiktir.",
+  "ayirici": [
+   {
+    "terim": "CD28-CD80/86",
+    "aciklama": "T hücresi aktivasyonu için gereken sinyaldir."
+   },
+   {
+    "terim": "Fas-FasL",
+    "aciklama": "Apoptoz indükleyen ölüm sinyalidir."
+   }
+  ],
+  "kodlama": "CD40L = T hücresi, CD40 = APC.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-AE1D734A",
+  "anki_guid": "y;.J.clb}-",
+  "upstream_nid": 1793954491765,
+  "status": "raw",
+  "text": "MHC sınıf I molekülleri, yüzeyde {{c1::beta-2 mikroglobulin::Protein}} zinciri ile non-kovalent olarak birleşmiş halde bulunur.",
+  "spot": "MHC-I molekülleri, ağır zincir ve beta-2 mikroglobulin dimerinden oluşur.",
+  "ayirici": [
+   {
+    "terim": "MHC-II",
+    "aciklama": "Alfa ve beta zincirlerinden oluşan heterodimerdir."
+   },
+   {
+    "terim": "HLA-B27",
+    "aciklama": "MHC-I ile ilişkili ankilozan spondilit genidir."
+   }
+  ],
+  "kodlama": "MHC-I = 8 harf (CD8), MHC-II = 8/2 = 4 (CD4).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-4472219B",
+  "anki_guid": "v}P/+t)<P^",
+  "upstream_nid": 1793954551594,
+  "status": "raw",
+  "text": "Enfeksiyon veya doku hasarı gibi inflamatuar süreçlerde serum düzeyi dramatik şekilde artan {{c1::C-reaktif protein::Mikroorganizma / Virülans / Tanı}} opsonizasyon özelliğine sahiptir.",
+  "spot": "Karaciğerde sentezlenen bu protein, patojen yüzeyindeki fosfokolinlere bağlanarak kompleman sistemini aktive eder.",
+  "ayirici": [
+   {
+    "terim": "CRP",
+    "aciklama": "Dramatik artış gösterir"
+   },
+   {
+    "terim": "Albümin",
+    "aciklama": "Negatif akut faz reaktanıdır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-90F0CCD2",
+  "anki_guid": "hzAbO3+~`U",
+  "upstream_nid": 1793954551631,
+  "status": "raw",
+  "text": "Canlı atenüe aşılar, inaktive aşılara kıyasla {{c1::hücresel::İmmün yanıt tipi}} immüniteyi daha güçlü uyarırlar.",
+  "spot": "Canlı aşılar hücre içine girerek MHC-I üzerinden güçlü hücresel immün yanıt oluşturur.",
+  "ayirici": [
+   {
+    "terim": "İnaktive aşılar",
+    "aciklama": "Hücre içine girmez, sadece humoral immüniteyi (antikor) uyarırlar."
+   },
+   {
+    "terim": "Toksoid aşılar",
+    "aciklama": "Sadece bakteriyel toksinlere karşı antikor yanıtı oluştururlar."
+   }
+  ],
+  "kodlama": "Canlı = Hücre içi (Hücresel yanıt).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-5D014EF5",
+  "anki_guid": "jD@$l+y>/X",
+  "upstream_nid": 1793954707116,
+  "status": "raw",
+  "text": "Kompleman sisteminin {{c1::C5a::Kompleman Bileşeni}} parçası, nötrofiller için güçlü bir kemotaktik ajan olmasının yanı sıra mast hücrelerinden histamin salınımını tetikleyerek anafilaktoid etki gösterir.",
+  "spot": "Kompleman sisteminin güçlü kemotaktik ve anafilaktoid etkili parçasıdır.",
+  "ayirici": [
+   {
+    "terim": "C3a",
+    "aciklama": "Mast hücrelerinden histamin salınımını tetikleyen anafilatoksin."
+   },
+   {
+    "terim": "C3b",
+    "aciklama": "Opsonizasyon ve fagositozu kolaylaştıran temel kompleman parçası."
+   }
+  ],
+  "kodlama": "C5a = Nötrofiller için en güçlü kemotaktik ajan.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-0CBA1353",
+  "anki_guid": "nt29<GP~HQ",
+  "upstream_nid": 1793954707182,
+  "status": "raw",
+  "text": "Mikroorganizmaların fagositozunu kolaylaştırmak amacıyla üzerlerini kaplayan ve fagositik hücrelerin reseptörlerine bağlanmasını sağlayan en önemli kompleman parçası {{c1::C3b::Kompleman Bileşeni}}dir.",
+  "spot": "Fagositik hücrelerin reseptörlerine bağlanarak mikroorganizmaların yutulmasını kolaylaştıran opsonin molekülüdür.",
+  "ayirici": [
+   {
+    "terim": "IgG",
+    "aciklama": "Fc reseptörleri üzerinden opsonizasyon yapan antikor."
+   },
+   {
+    "terim": "C-reaktif protein",
+    "aciklama": "Bakteri yüzeyine bağlanarak opsonizasyon yapan akut faz proteini."
+   }
+  ],
+  "kodlama": "C3b = 'B'akteriyi 'B'ağlayıp yutturan opsonin.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-6BE2DF9F",
+  "anki_guid": "vb!VoNO)Ym",
+  "upstream_nid": 1793954761825,
+  "status": "raw",
+  "text": "Bakteriyel ürünler, kompleman sistemi parçaları ve araşidonik asit metabolitleri olan {{c1::LTB4::Kemotaktik Faktör}} lökositler için güçlü kemotaktik ajanlardır.",
+  "spot": "Kemotaktik ajanlar, lökositlerin sitoskeletal reorganizasyonunu tetikleyerek hasar bölgesine yönlenmelerini sağlar.",
+  "ayirici": [
+   {
+    "terim": "C5a",
+    "aciklama": "Kompleman sisteminin en güçlü kemotaktik fragmanıdır."
+   },
+   {
+    "terim": "IL-8",
+    "aciklama": "Nötrofiller için spesifik kemokindir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-F690A872",
+  "anki_guid": "z(%SnUB9ol",
+  "upstream_nid": 1793954821815,
+  "status": "raw",
+  "text": "T helper 2 (TH2) hücrelerinden salgılanan {{c1::IL-4::Sitokin}}, B lenfositlerin plazma hücresine dönüşümünü ve antikor üretimini düzenler.",
+  "spot": "IL-4 sitokini B lenfositlerin plazma hücresine dönüşümünü ve IgE sentezini uyaran temel faktördür.",
+  "ayirici": [
+   {
+    "terim": "IL-5",
+    "aciklama": "Eozinofil aktivasyonu ve IgA sentezini uyaran temel TH2 sitokinidir."
+   },
+   {
+    "terim": "IL-13",
+    "aciklama": "Mukus sekresyonunu artırarak bronkokonstrüksiyona katkıda bulunan TH2 sitokinidir."
+   }
+  ],
+  "kodlama": "IL-4 = B hücresini '4'lü (dört dörtlük) antikor üretimine hazırlar.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-CF9CCBD3",
+  "anki_guid": "Ka(n&t;!SE",
+  "upstream_nid": 1793954821841,
+  "status": "raw",
+  "text": "Doğal öldürücü (NK) hücreler, hedef hücre üzerindeki {{c1::MHC-Class I::Patolojik bulgu / Gen / Tümör}} molekülünün eksikliğini algılayarak 'missing self' mekanizmasıyla sitotoksisite uygular.",
+  "spot": "NK hücreleri MHC-1 eksprese etmeyen hücreleri 'missing self' mekanizmasıyla tanıyıp doğrudan öldürür.",
+  "ayirici": [
+   {
+    "terim": "CD8 T hücre",
+    "aciklama": "MHC-1 sunulan yabancı antijeni tanıyarak sitotoksik yanıt oluşturur."
+   },
+   {
+    "terim": "Makrofaj",
+    "aciklama": "MHC-2 üzerinden antijen sunumu yaparak T hücrelerini aktive eder."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-594C0F73",
+  "anki_guid": "OxnKgN9~cR",
+  "upstream_nid": 1793954911717,
+  "status": "raw",
+  "text": "Hiper IgM sendromu, {{c1::CD40 ligand::Molekül}} mutasyonu nedeniyle T hücrelerinin B hücrelerini aktive edememesi sonucu oluşur.",
+  "spot": "CD40 ligand mutasyonu T hücrelerinin B hücrelerini aktive etmesini engelleyerek IgM dışı antikor üretimini durdurur.",
+  "ayirici": [
+   {
+    "terim": "X-bağlı agamaglobulinemi",
+    "aciklama": "B hücrelerinin hiç gelişmediği antikor eksikliğidir."
+   },
+   {
+    "terim": "IgA eksikliği",
+    "aciklama": "En sık görülen primer immün yetmezliktir."
+   }
+  ],
+  "kodlama": "Hiper IgM = 'CD40' eksikliği, 'IgM' artışı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-FF9B3E02",
+  "anki_guid": "v.4wb-zgrj",
+  "upstream_nid": 1793955362306,
+  "status": "raw",
+  "text": "Hipersensitivite pnömonisinde bronkoalveoler lavaj sıvısında {{c1::CD8+ T lenfosit::Hücre Tipi}} oranında belirgin artış izlenir.",
+  "spot": "İnhale edilen organik antijenlere karşı gelişen tip III ve tip IV aşırı duyarlılık reaksiyonudur.",
+  "ayirici": [
+   {
+    "terim": "Sarkoidoz",
+    "aciklama": "CD4/CD8 oranı artar"
+   },
+   {
+    "terim": "Hipersensitivite pnömonisi",
+    "aciklama": "CD8 artar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler",
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-7D49217F",
+  "anki_guid": "xtlp^%<JAU",
+  "upstream_nid": 1793956627221,
+  "status": "raw",
+  "text": "Multipl skleroz patogenezinde, miyelin antijenlerine karşı gelişen immün yanıtta rol oynayan temel hücre grupları {{c1::Th1 ve Th17::Hücre Tipi}} hücreleridir.",
+  "spot": "Otoimmün süreçte miyelin kılıfın yıkımı ve inflamatuar infiltrasyon.",
+  "ayirici": [
+   {
+    "terim": "Oligoklonal bant",
+    "aciklama": "BOS incelemesinde saptanan immünglobulin artışı"
+   },
+   {
+    "terim": "Periventriküler plak",
+    "aciklama": "MS'in karakteristik radyolojik bulgusu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler",
+   "tus_king::11_Kucuk_Stajlar::01_Nöroloji::03_Demiyelinizan_MS_Nöromüsküler_Kavşak_MG_ve_Periferik_Sinir_GBS_ALS_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-4C3363EF",
+  "anki_guid": "hn{~L27M,F",
+  "upstream_nid": 1793960763158,
+  "status": "raw",
+  "text": "Herediter anjiyoödem ataklarının tedavisinde, bradikinin {{c1::B2 reseptörü::İlaç / Reseptör / Etki}} blokajı yaparak etkisini gösteren ajan {{c2::ikatibant::İlaç / Reseptör / Etki}}tır.",
+  "spot": "Herediter anjiyoödemde C1 esteraz inhibitör eksikliği sonucu bradikinin artışı görülür; B2 reseptör antagonizmi vasküler geçirgenliği azaltır.",
+  "ayirici": [
+   {
+    "terim": "İkatibant",
+    "aciklama": "Selektif B2 reseptör antagonisti"
+   },
+   {
+    "terim": "Ecallantide",
+    "aciklama": "Kallikrein inhibitörü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-5298E506",
+  "anki_guid": "QiTWdUEI:]",
+  "upstream_nid": 1793960851780,
+  "status": "raw",
+  "text": "Rekombinant IL-1 reseptör antagonisti (IL-1Ra) yapısında olup Still hastalığı ve FMF'te kullanılan ajan {{c1::anakinra::Biyolojik İlaç}}, {{c2::interlökin-1 (IL-1)::Sitokin}} reseptör antagonisti olarak görev yapar.",
+  "spot": "Anakinra, IL-1 reseptörünü yarışmalı bloke ederek otoinflamatuar hastalıklarda ve Still hastalığında sistemik inflamasyonu azaltır.",
+  "ayirici": [
+   {
+    "terim": "Anakinra",
+    "aciklama": "Rekombinant IL-1 reseptör antagonisti (IL-1Ra), Still ve FMF'te etkilidir."
+   },
+   {
+    "terim": "Canakinumab",
+    "aciklama": "IL-1 beta sitokinine bağlanan tam insan monoklonal antikordur."
+   },
+   {
+    "terim": "Rilonasept",
+    "aciklama": "IL-1 reseptör ekstraselüler alanından oluşan çözünebilir füzyon proteinidir."
+   },
+   {
+    "terim": "Tocilizumab",
+    "aciklama": "IL-6 reseptör antagonisti olup dev hücreli arteritte ilk tercihtir."
+   }
+  ],
+  "kodlama": "Anakinra = IL-1 Ra (Reseptör Antagonisti)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler",
+   "tus_king::07_Dahiliye::08_Romatoloji_ve_İmmünoloji::02_Kollajen_Doku_Hastalıkları_SLE_Skleroderma_Sjögren_FMF_Behçet_ve_Vaskülitler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-5FA4FDED",
+  "anki_guid": "G=LV%9_nRX",
+  "upstream_nid": 1793960851813,
+  "status": "raw",
+  "text": "Doğrudan IL-17A sitokinini nötralize eden tam insan monoklonal antikoru {{c1::sekukinumab::Biyolojik İlaç}}, {{c2::interlökin-17 (IL-17)::Sitokin}} antagonisti olup psöriyazis ve ankilozan spondilit tedavisinde etkilidir.",
+  "spot": "Sekukinumab, IL-17A'yı nötralize ederek psöriyatik plak oluşumunu ve aksiyel iskeletteki inflamatuar süreçleri engeller.",
+  "ayirici": [
+   {
+    "terim": "Sekukinumab",
+    "aciklama": "Doğrudan IL-17A sitokinini hedefleyen tam insan monoklonal antikorudur."
+   },
+   {
+    "terim": "İksenikizumab",
+    "aciklama": "IL-17A'ya yüksek afiniteyle bağlanan hümanize monoklonal antikordur."
+   },
+   {
+    "terim": "Brodalumab",
+    "aciklama": "IL-17 reseptör subunit A (IL-17RA) reseptörünü bloke eden antikordur."
+   },
+   {
+    "terim": "Ustekinumab",
+    "aciklama": "IL-12 ve IL-23 ortak p40 alt birimini hedefleyen monoklonal antikordur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler",
+   "tus_king::07_Dahiliye::08_Romatoloji_ve_İmmünoloji::01_Romatoid_Artrit_Spondiloartropatiler_ve_Kristal_Artritleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-D93A24CF",
+  "anki_guid": "w{r2c+^;3=",
+  "upstream_nid": 1793961092129,
+  "status": "raw",
+  "text": "Kondiloma akuminata tedavisinde kullanılan {{c1::imikimod::İlaç / Reseptör / Etki}}, {{c2::TLR-7::İlaç / Reseptör / Etki}} reseptörlerini aktive ederek immünomodülatör etki gösterir.",
+  "spot": "İmikimod TLR-7 reseptörlerini aktive ederek sitokin üretimini artırır ve antiviral immün yanıtı güçlendirir.",
+  "ayirici": [
+   {
+    "terim": "Podofilin",
+    "aciklama": "Hücre bölünmesini (mitoz) durdurarak kondilomları yok eder."
+   },
+   {
+    "terim": "İnterferon-alfa",
+    "aciklama": "Viral replikasyonu doğrudan inhibe eden immünomodülatördür."
+   }
+  ],
+  "kodlama": "İmikimod = TLR-7 agonisti + İmmün stimülasyon.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-FEB4C203",
+  "anki_guid": "h=44@6+^yN",
+  "upstream_nid": 1793961331672,
+  "status": "raw",
+  "text": "IL-12 ve IL-23'ün ortak p40 alt birimini hedefleyen {{c1::ustekinumab::Mikroorganizma / Virülans / Tanı}} iken, sadece IL-23'ün p19 alt birimini hedefleyen {{c2::guselkumab::Mikroorganizma / Virülans / Tanı}}tır.",
+  "spot": "Ustekinumab, p40 alt birimine bağlanarak IL-12 ve IL-23'ün reseptör etkileşimini ve sinyal iletimini engeller.",
+  "ayirici": [
+   {
+    "terim": "Ustekinumab",
+    "aciklama": "IL-12 ve IL-23'ü ortak p40 üzerinden bloke eder."
+   },
+   {
+    "terim": "Guselkumab",
+    "aciklama": "IL-23'e özgü p19 alt birimini bloke eder."
+   },
+   {
+    "terim": "Risankizumab",
+    "aciklama": "IL-23'e özgü p19 alt birimini bloke eder."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-2FC15213",
+  "anki_guid": "A3RTqW<#wI",
+  "upstream_nid": 1794003541990,
+  "status": "raw",
+  "text": "Diyalize bağlı amiloidozda biriken protein {{c1::beta-2 mikroglobulin::Protein}} olup, bu durum uzun süreli {{c2::hemodiyaliz::Klinik tanı / Belirteç / Tedavi}} hastalarında görülür.",
+  "spot": "Diyaliz membranından süzülemeyen beta-2 mikroglobulin, dokularda birikerek eklem ve kemik hasarına yol açar.",
+  "ayirici": [
+   {
+    "terim": "AL Amiloidoz",
+    "aciklama": "Plazma hücresi diskrazisi kaynaklı hafif zincir birikimidir."
+   },
+   {
+    "terim": "AA Amiloidoz",
+    "aciklama": "Kronik inflamasyon kaynaklı serum amiloid A proteini birikimidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-876C4A6B",
+  "anki_guid": "r.Tx`$Uu>U",
+  "upstream_nid": 1794004651604,
+  "status": "raw",
+  "text": "B lenfositlerde IgE izotip dönüşümünü destekleyen temel sitokinler {{c1::IL-4::Sitokin}} ve {{c2::IL-13::Sitokin}} olarak tanımlanır.",
+  "spot": "Bu sitokinler Th2 hücrelerinden salınarak tip 1 aşırı duyarlılık reaksiyonlarını tetikler.",
+  "ayirici": [
+   {
+    "terim": "IL-5",
+    "aciklama": "Eozinofilik seriyi uyarır"
+   },
+   {
+    "terim": "IL-12",
+    "aciklama": "Th1 ve NK hücrelerini uyarır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C7C3FC11",
+  "anki_guid": "u>Ma5u3o/K",
+  "upstream_nid": 1794005701770,
+  "status": "raw",
+  "text": "Sistemik lupus eritematozus patogenezinde rol oynayan sitokinler arasında {{c1::IL-2::Sitokin}} düzeyi azalırken, {{c2::IL-6, IL-10, IL-17A::Sitokinler}} düzeyleri artış gösterir.",
+  "spot": "SLE'de immün regülasyon bozukluğu sonucu proinflamatuar sitokinlerin artışı ve immün tolerans kaybı gözlenir.",
+  "ayirici": [
+   {
+    "terim": "IL-17A",
+    "aciklama": "SLE patogenezinde düzeyi artan sitokinlerden biridir."
+   },
+   {
+    "terim": "BlyS/APRIL",
+    "aciklama": "SLE'de düzeyi artan ve B hücre sağkalımını destekleyen faktörlerdir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler",
+   "tus_king::07_Dahiliye::08_Romatoloji_ve_İmmünoloji::02_Kollajen_Doku_Hastalıkları_SLE_Skleroderma_Sjögren_FMF_Behçet_ve_Vaskülitler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-EABB5ACE",
+  "anki_guid": "lgx.k6ae6t",
+  "upstream_nid": 1794009751640,
+  "status": "raw",
+  "text": "{{c1::IL-12/IL-23 reseptör::Pediatrik sendrom / Bulgular}} defektleri, özellikle {{c2::Salmonella ve mikobakteri::Mikroorganizma}} gibi hücre içi patojenlere karşı genetik yatkınlık oluşturur.",
+  "spot": "İnterferon-gama yolağındaki bozukluklar, hücresel immüniteyi zayıflatarak spesifik enfeksiyonlara duyarlılığı artırır.",
+  "ayirici": [
+   {
+    "terim": "MAC-5-9 defektleri",
+    "aciklama": "Neisseria enfeksiyonlarına yatkınlık"
+   },
+   {
+    "terim": "Miyeloperoksidaz eksikliği",
+    "aciklama": "Mantar enfeksiyonlarına yatkınlık"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-BC49112E",
+  "anki_guid": "x<2VGcx6Sf",
+  "upstream_nid": 1794010621762,
+  "status": "raw",
+  "text": "Paroksismal nokturnal hemoglobinüride eritrosit membranındaki {{c1::CD55 ve CD59::Protein}} eksikliği, hücrenin {{c2::kompleman sistemine::Patofizyoloji}} duyarlı hale gelmesine neden olur.",
+  "spot": "GPI çapa proteini eksikliği, kompleman regülasyonunu bozarak eritrositlerin lizizine neden olur.",
+  "ayirici": [
+   {
+    "terim": "Herediter Sferositoz",
+    "aciklama": "Membran protein defekti, komplemandan bağımsızdır."
+   },
+   {
+    "terim": "AIHA",
+    "aciklama": "Antikor aracılı kompleman aktivasyonu ile hemoliz olur."
+   }
+  ],
+  "kodlama": "PNH = CD55/59 eksikliği = Gece idrar rengi koyu.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-C6C79D3C",
+  "anki_guid": "n0{h>#gKN.",
+  "upstream_nid": 1794010681770,
+  "status": "raw",
+  "text": "{{c1::Paroksismal noktürnal hemoglobinüri::Pediatrik sendrom / Bulgular}}, eritrosit membranındaki {{c2::CD55 ve CD59::Protein}} eksikliği nedeniyle kompleman aracılı hemolizle karakterizedir.",
+  "spot": "Membran defekti sonucu eritrositler kompleman sistemine karşı savunmasız kalır ve hemoliz gelişir.",
+  "ayirici": [
+   {
+    "terim": "Klinik",
+    "aciklama": "Tekrarlayan trombozlar ve pansitopeni."
+   },
+   {
+    "terim": "Tanı",
+    "aciklama": "Akış sitometrisi ile membran proteini eksikliği gösterilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler",
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-03A734F7",
+  "anki_guid": "ld/~eJr9)<",
+  "upstream_nid": 1794041474075,
+  "status": "raw",
+  "text": "Dalakta sentezlenen {{c1::Tuftsin::Biyokimyasal Molekül}} mononükleer fagositlerin fagositoz yeteneğini artırırken, {{c2::Properdin (Faktör P)::Biyokimyasal Molekül}} kompleman sisteminin alternatif yolunu aktive eder.",
+  "spot": "Dalağın immünolojik koruma mekanizmasında properdin ve tuftsin opsonizasyon ile fagositoz süreçlerini doğrudan uyarır.",
+  "ayirici": [
+   {
+    "terim": "İmmünglobulin M",
+    "aciklama": "Dalak plazma hücrelerince sentezlenen opsonizan antikordur."
+   },
+   {
+    "terim": "Opsonizasyon eksikliği",
+    "aciklama": "Post-splenektomi kapsüllü bakteri enfeksiyonu riskini artırır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-73483FED",
+  "anki_guid": "KCy4Wi>:rq",
+  "upstream_nid": 1794050279759,
+  "status": "raw",
+  "text": "Behçet hastalığının etiyopatogenezinde ve genetik yatkınlığında önemli rol oynayan HLA alleli {{c1::HLA-B51::Genetik belirteç}} olup, seronegatif spondiloartropatilerde ise {{c2::HLA-B27::Genetik belirteç}} saptanır.",
+  "spot": "MHC sınıf I moleküllerindeki polimorfizmler immün yanıtı modüle eder.",
+  "ayirici": [
+   {
+    "terim": "Anti-Ro",
+    "aciklama": "Sjögren sendromunda görülür."
+   },
+   {
+    "terim": "Anti-dsDNA",
+    "aciklama": "Sistemik lupus eritematozus için özgüldür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler",
+   "tus_king::07_Dahiliye::08_Romatoloji_ve_İmmünoloji::02_Kollajen_Doku_Hastalıkları_SLE_Skleroderma_Sjögren_FMF_Behçet_ve_Vaskülitler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-8A1995EE",
+  "anki_guid": "OAf8UweCGn",
+  "upstream_nid": 1794052825077,
+  "status": "raw",
+  "text": "Proinflamatuvar sitokinler olan {{c1::TNF-alfa::Sitokin}} ve {{c2::IL-1::Sitokin}}, akut inflamasyon sürecinde endotel hücrelerini aktive ederek adhezyon moleküllerinin salınımını uyarır.",
+  "spot": "Bu sitokinler lokal kan akımını artırır ve lökositlerin ekstravazasyon yapabilmesi için damar geçirgenliğini yükseltir.",
+  "ayirici": [
+   {
+    "terim": "TNF-alfa",
+    "aciklama": "Akut faz ve ateş yapıcı sitokin"
+   },
+   {
+    "terim": "IL-1",
+    "aciklama": "İnflamatuvar kaskadın tetikleyicisi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-495A91F4",
+  "anki_guid": "QC/Lsi/fpp",
+  "upstream_nid": 1794052825108,
+  "status": "raw",
+  "text": "T lenfosit alt tiplerinden olan {{c1::sitotoksik T hücreleri::Fizyolojik mekanizma / Yapı}}, enfekte hücreleri veya tümör hücrelerini antijene gerek duymadan yok eden {{c2::doğal öldürücü (NK) hücreler::Fizyolojik mekanizma / Yapı}} ile benzer öldürme mekanizmalarına sahiptir.",
+  "spot": "Sitotoksik T hücreleri spesifik MHC-I antijen tanınması ile çalışırken NK hücreleri ön sensitization olmaksızın perforin/granzim yoluyla lizis yapar.",
+  "ayirici": [
+   {
+    "terim": "Sitotoksik T",
+    "aciklama": "MHC kısıtlı adaptif öldürücü"
+   },
+   {
+    "terim": "NK Hücresi",
+    "aciklama": "Doğal bağışıklık efektör hücresi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-0630389A",
+  "anki_guid": "F#*p}(ea=c",
+  "upstream_nid": 1794052825136,
+  "status": "raw",
+  "text": "Kompleman sisteminin klasik yolunu başlatan en önemli bileşen {{c1::C1q::Kompleman bileşeni}} iken, anafilaktik etki gösteren güçlü fraksiyonlar {{c2::C3a ve C5a::Kompleman bileşeni}} olarak bilinir.",
+  "spot": "C3a ve C5a anafilatoksin görevi görerek mast hücrelerinden histamin degranülasyonunu ve düz kas kasılmasını tetikler.",
+  "ayirici": [
+   {
+    "terim": "C1q",
+    "aciklama": "Klasik yolun antikor tanıyan başı"
+   },
+   {
+    "terim": "C5a",
+    "aciklama": "Güçlü nötrofil kemotaktik ajanı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-E8781601",
+  "anki_guid": "xf[AYk.D5?",
+  "upstream_nid": 1794052825160,
+  "status": "raw",
+  "text": "MHC class I molekülleri çekirdekli tüm hücreler tarafından taşınırken, MHC class II molekülleri yalnızca {{c1::makrofajlar, dendritik hücreler ve B lenfositler::Fizyolojik mekanizma / Yapı}} gibi {{c2::profesyonel antijen sunan hücreler::Fizyolojik mekanizma / Yapı}} üzerinde bulunur.",
+  "spot": "MHC II eksojen antijenleri CD4+ T hücrelerine sunarken, MHC I endojen antijenleri CD8+ T hücrelerine tanıtır.",
+  "ayirici": [
+   {
+    "terim": "MHC Class I",
+    "aciklama": "Tüm çekirdekli hücrelerde var"
+   },
+   {
+    "terim": "MHC Class II",
+    "aciklama": "Sadece APClerde eksprese edilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-3A65F89E",
+  "anki_guid": "bv|%CaI#]}",
+  "upstream_nid": 1794052825168,
+  "status": "raw",
+  "text": "İnsan lökosit antijenleri (HLA) genleri kromozom {{c1::6. kromozomun kısa kolu::Genetik Bölge}} üzerinde yer alır ve {{c2::MHC molekülleri::Protein ailesi}} ile doku uygunluğunu belirler.",
+  "spot": "Bu bölgedeki genler yüksek polimorfizm gösterir ve organ nakillerinde reddin en önemli belirleyicisidir.",
+  "ayirici": [
+   {
+    "terim": "6. Kromozom",
+    "aciklama": "HLA gen lokusu"
+   },
+   {
+    "terim": "Polimorfizm",
+    "aciklama": "Yüksek allel çeşitliliği"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-2DF2D9E0",
+  "anki_guid": "n:p0N$;F1~",
+  "upstream_nid": 1794052825175,
+  "status": "raw",
+  "text": "Opsonizasyon sürecinde mikroorganizmaları işaretleyen en önemli moleküller {{c1::IgG antikorları::Fizyolojik mekanizma / Yapı}} ve kompleman fragmenti olan {{c2::C3b::Kompleman bileşeni}} molekülleridir.",
+  "spot": "Fagositik hücrelerin yüzeyindeki Fc ve C3b reseptörleri bu yapıları tanıyarak fagositoz verimliliğini katlarca artırır.",
+  "ayirici": [
+   {
+    "terim": "IgG",
+    "aciklama": "Fagositozu kolaylaştıran opsonin"
+   },
+   {
+    "terim": "C3b",
+    "aciklama": "Kompleman kaynaklı opsonin"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-7E8BD8EC",
+  "anki_guid": "PWDR38?S_o",
+  "upstream_nid": 1794053632728,
+  "status": "raw",
+  "text": "T lenfositlerin yüzeyinde bulunan ve antijen tanıma kompleksinin sinyal iletiminden sorumlu olan yapı {{c1::CD3::Yüzey reseptörü}} molekülüdür.",
+  "spot": "TCR (T hücre reseptörü) tek başına sinyal iletemez, CD3 kompleksi ile birleşerek hücre içine sinyal iletimini sağlar.",
+  "ayirici": [
+   {
+    "terim": "CD4",
+    "aciklama": "Yardımcı T hücre belirteci"
+   },
+   {
+    "terim": "CD8",
+    "aciklama": "Sitotoksik T hücre belirteci"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-0F6DF2E8",
+  "anki_guid": "A1[;g+H&-4",
+  "upstream_nid": 1794053632739,
+  "status": "raw",
+  "text": "Sitotoksik T lenfositlerin hedef hücreyi apoptoza götürmek için kullandığı ve hücre membranında por açan protein {{c1::Perforin::Sitotoksik protein}} molekülüdür.",
+  "spot": "Perforinler hedef hücre zarında delikler açarak granzimlerin hücre içine girmesine ve kaspaz kaskadının başlamasına olanak tanır.",
+  "ayirici": [
+   {
+    "terim": "Granzim B",
+    "aciklama": "Apoptoz indükleyici enzim"
+   },
+   {
+    "terim": "Fas-FasL",
+    "aciklama": "Ölüm reseptörü yolu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-4BFD26AD",
+  "anki_guid": "I}N87fz:Q]",
+  "upstream_nid": 1794053678168,
+  "status": "raw",
+  "text": "Lober pnömoni ile atipik pnömoninin karşılaştırılmasında, lober pnömonide balgımda bol {{c1::nötrofil::Hücre}} görülürken, atipik pnömonide ise {{c2::lenfositik infiltrasyon::Hücre}} baskındır.",
+  "spot": "Lober pnömoni akut pürülan eksuda oluştururken, atipik etkenler interstisyel alanda mononükleer hücre yanıtı uyandırır.",
+  "ayirici": [
+   {
+    "terim": "",
+    "aciklama": "Lober pnömonide ateş birden yükselir."
+   },
+   {
+    "terim": "",
+    "aciklama": "Atipik pnömonide baş ağrısı ve kuru öksürük ön plandadır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-F812ABC2",
+  "anki_guid": "s6#M3Oo@l*",
+  "upstream_nid": 1794053724724,
+  "status": "raw",
+  "text": "Akut kampilobakteriyozis vakalarının sonrasında en sık gelişen nörolojik komplikasyon olan {{c1::Guillain-Barré sendromu::Nörolojik Hastalık}}, periferik sinirlerde {{c2::moleküler benzerlik::Patofizyoloji}} mekanizmasıyla ortaya çıkar.",
+  "spot": "Bakteriyel lipooligosakkarit yapıları ile insan gangliositleri arasındaki antijenik benzerlik otoimmün aksonal veya demyelinizan hasarı tetikler.",
+  "ayirici": [
+   {
+    "terim": "GBS",
+    "aciklama": "Assendan simetrik paralizi ve arefleksi"
+   },
+   {
+    "terim": "Miller-Fisher",
+    "aciklama": "Oftalmopleji, ataksi ve arefleksi üçlüsü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-33ED1DFD",
+  "anki_guid": "n~Y6Dez%v?",
+  "upstream_nid": 1794053829876,
+  "status": "raw",
+  "text": "Endotoksin maruziyeti sonrasında aktive olan makrofajlar {{c1::IL-1, TNF-alfa ve IL-6::Sitokin}} salgılayarak sistemik ateşe yol açar.",
+  "spot": "Endojen pirojenler hipotalamustaki termoregülasyon merkezini etkileyerek vücut ısısını yükseltir.",
+  "ayirici": [
+   {
+    "terim": "Proinflamatuar sitokinler",
+    "aciklama": "Ateş yanıtı"
+   },
+   {
+    "terim": "IL-1 ve TNF",
+    "aciklama": "Pirojenik etki"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-38DAFEAD",
+  "anki_guid": "A~3GlUnq+?",
+  "upstream_nid": 1794053846401,
+  "status": "raw",
+  "text": "Gram negatif bakterilerin dış zarında yer alan {{c1::lipit-A::Endotoksin Bileşeni}} molekülü, konak makrofajlarında {{c2::Toll-like reseptör 4 (TLR-4)::Mikroorganizma / Virülans / Tanı}} üzerinden sistemik inflamatuvar yanıtı başlatır.",
+  "spot": "Lipit-A fraksiyonu, endotoksin aktivitesinden sorumlu temel toksik yapıdır ve TLR-4 aracılığıyla sitokin fırtınasına yol açar.",
+  "ayirici": [
+   {
+    "terim": "TLR-2",
+    "aciklama": "Peptidoglikan ve lipoteikoik asit tanır"
+   },
+   {
+    "terim": "TLR-3",
+    "aciklama": "Çift sarmallı viral RNA moleküllerini tanır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-28619178",
+  "anki_guid": "JeI[U5mV41",
+  "upstream_nid": 1794053951771,
+  "status": "raw",
+  "text": "{{c1::Sülfonamidler::İlaç grubu}} direnci, bakterinin {{c2::dihidropteroat sentetaz::Enzim grubu}} enziminin yapısını değiştirmesi veya alternatif yolaklar geliştirmesiyle oluşur.",
+  "spot": "Bakteri, hedef enzimini değiştirerek veya alternatif yolaklar kullanarak sülfonamid etkisinden kaçar.",
+  "ayirici": [
+   {
+    "terim": "Trimetoprim",
+    "aciklama": "Dihidrofolat redüktaz mutasyonu ile direnç gelişir."
+   },
+   {
+    "terim": "Rifampin",
+    "aciklama": "RNA polimeraz mutasyonu ile direnç gelişir."
+   }
+  ],
+  "kodlama": "Sülfonamid = Dihidropteroat sentetazı inhibe eder.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-8BF8E810",
+  "anki_guid": "QZ<4ja,gd2",
+  "upstream_nid": 1794053977421,
+  "status": "raw",
+  "text": "{{c1::Enterotoksinler::Mikroorganizma / Virülans / Tanı}}, süperantijen özelliği göstererek {{c2::CD4+ T lenfositlerini::İmmünoloji}} antijen sunumu olmaksızın aktive eder.",
+  "spot": "Süperantijenler, MHC-II ve T-hücre reseptörüne doğrudan bağlanarak sitokin fırtınasına yol açar.",
+  "ayirici": [
+   {
+    "terim": "TSST-1",
+    "aciklama": "Toksik şok sendromu"
+   },
+   {
+    "terim": "Enterotoksin-A",
+    "aciklama": "Besin zehirlenmesi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-E982A756",
+  "anki_guid": "AoKzWoBb~1",
+  "upstream_nid": 1794054399040,
+  "status": "raw",
+  "text": "Tüberküloz enfeksiyonunda {{c1::CD4+ T lenfosit::İmmün hücre}} ve {{c2::makrofaj::İmmün hücre}} etkileşimi ile tip IV aşırı duyarlılık reaksiyonu gelişir.",
+  "spot": "Granülom oluşumu, makrofajların T hücreleri tarafından aktive edilmesiyle gerçekleşen hücresel bağışıklık yanıtıdır.",
+  "ayirici": [
+   {
+    "terim": "Sarkoidoz",
+    "aciklama": "Nekroz içermeyen granülomlar görülür."
+   },
+   {
+    "terim": "Histoplazmoz",
+    "aciklama": "Mantar kaynaklı granülomatöz inflamasyon izlenir."
+   }
+  ],
+  "kodlama": "Tip 4 = T hücresi + Tüberküloz + Temas (Dermatit)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler",
+   "tus_king::11_Kucuk_Stajlar::09_Halk_Sağlığı_Biyoistatistik_Radyoloji_Acil_Tıp_ve_Adli_Tıp::01_Halk_Sağlığı_Epidemiyoloji_ve_Biyoistatistik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-E81DC971",
+  "anki_guid": "kL5yo8VcK{",
+  "upstream_nid": 1794054399044,
+  "status": "raw",
+  "text": "Tüberkülozda {{c1::IFN-gama::Sitokin}} salınımı makrofajları aktive ederken, {{c2::IL-10::Sitokin}} anti-inflamatuvar etki göstererek yanıtı sınırlar.",
+  "spot": "IFN-gama makrofajları öldürücü hale getirirken, IL-10 aşırı doku hasarını önlemek için baskılar.",
+  "ayirici": [
+   {
+    "terim": "IL-12",
+    "aciklama": "Makrofajdan salınır, Th1 farklılaşmasını sağlar."
+   },
+   {
+    "terim": "TNF-alfa",
+    "aciklama": "Granülomun korunması için kritik sitokindir."
+   }
+  ],
+  "kodlama": "IFN-gama = Güçlendirici, IL-10 = İnhibitör (Sakinleştirici)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-70818B0C",
+  "anki_guid": "l65Ct*j23f",
+  "upstream_nid": 1794054399057,
+  "status": "raw",
+  "text": "Latent tüberküloz tanısında kullanılan {{c1::IGRA::Tanı yöntemi}} testi, {{c2::IFN-gama::Sitokin}} salınımının ölçülmesine dayanır.",
+  "spot": "IGRA, sensitize T hücrelerinin M. tuberculosis antijenlerine karşı IFN-gama salınımını ölçen spesifik testtir.",
+  "ayirici": [
+   {
+    "terim": "PPD",
+    "aciklama": "BCG aşısı ile çapraz reaksiyon verir."
+   },
+   {
+    "terim": "IGRA",
+    "aciklama": "BCG aşısından etkilenmez, daha spesifiktir."
+   }
+  ],
+  "kodlama": "IGRA = IFN-Gama Release Assay",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler",
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::01_SFT_Astım_KOAH_Bronşiektazi_ve_Solunum_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-91452A3B",
+  "anki_guid": "Ju,G4.oK(5",
+  "upstream_nid": 1794055211766,
+  "status": "raw",
+  "text": "{{c1::C3b::Kompleman}} opsonizasyon yaparak fagositozu kolaylaştırırken, {{c2::C5a::Kompleman}} nötrofiller için güçlü bir kemotaktik ajandır.",
+  "spot": "Kompleman sistemi aktivasyonu, hem mikroorganizmaların işaretlenmesini hem de lökositlerin inflamasyon bölgesine çekilmesini sağlar.",
+  "ayirici": [
+   {
+    "terim": "C3a ve C5a",
+    "aciklama": "Anafilatoksin etkisi gösterir."
+   },
+   {
+    "terim": "C5b-9",
+    "aciklama": "Membran atak kompleksi (MAC) oluşturur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-16EDA511",
+  "anki_guid": "p+@&`Ozox@",
+  "upstream_nid": 1794055211776,
+  "status": "raw",
+  "text": "{{c1::TGF-beta::Sitokin}} doku onarımı ve fibrozis sürecinde görev alırken, {{c2::IL-10::Sitokin}} inflamasyonu baskılayan anti-inflamatuar bir medyatördür.",
+  "spot": "TGF-beta fibrozisi teşvik ederken, IL-10 inflamasyonu sonlandıran anti-inflamatuar bir sitokindir.",
+  "ayirici": [
+   {
+    "terim": "TNF-alfa",
+    "aciklama": "İnflamasyonu başlatan pro-inflamatuar sitokindir."
+   },
+   {
+    "terim": "IL-1",
+    "aciklama": "Ateş ve akut faz yanıtını başlatan sitokindir."
+   }
+  ],
+  "kodlama": "TGF-beta = Fibrozis, IL-10 = İltihap durdurucu.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-EFF1966E",
+  "anki_guid": "n=8m_2Jt1D",
+  "upstream_nid": 1794055263257,
+  "status": "raw",
+  "text": "{{c1::C1 esteraz inhibitörü::Protein}} eksikliği {{c2::Herediter anjiyonörotik ödem::Patolojik bulgu / Gen / Tümör}} tablosuna yol açarak tekrarlayan ödem ataklarına neden olur.",
+  "spot": "C1 esteraz inhibitörü eksikliği, kompleman sisteminin kontrolsüz aktivasyonu sonucu anjiyoödem ataklarına yol açar.",
+  "ayirici": [
+   {
+    "terim": "ACE inhibitörü ödemi",
+    "aciklama": "Bradikinin birikimi ile oluşan non-alerjik ödemdir."
+   },
+   {
+    "terim": "Ürtiker",
+    "aciklama": "Mast hücre degranülasyonu ile oluşan kaşıntılı döküntüdür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-61EABE8E",
+  "anki_guid": "O2A2;|q=:1",
+  "upstream_nid": 1794055263278,
+  "status": "raw",
+  "text": "{{c1::IL-12::Sitokin}} TH1 hücre farklılaşmasını desteklerken, {{c2::IL-4::Sitokin}} TH2 hücre farklılaşmasını uyarır.",
+  "spot": "Sitokinler, naif T hücrelerinin spesifik yardımcı T hücresi alt gruplarına farklılaşmasını sağlar.",
+  "ayirici": [
+   {
+    "terim": "IL-12",
+    "aciklama": "TH1 hücre farklılaşmasını tetikleyen ana sitokindir."
+   },
+   {
+    "terim": "IL-4",
+    "aciklama": "TH2 hücre farklılaşmasını tetikleyen ana sitokindir."
+   }
+  ],
+  "kodlama": "12 = 1 (TH1), 4 = 2 (TH2).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-F3C3D6A7",
+  "anki_guid": "b4a@=:d_BK",
+  "upstream_nid": 1794055284528,
+  "status": "raw",
+  "text": "Humoral reaksiyonun en önemli göstergesi olan {{c1::C4d::Kompleman Bileşeni}} birikimi, {{c2::klasik yol::Kompleman Yolu}} aktivasyonunu işaret eder.",
+  "spot": "Donör spesifik antikorların graft endoteline bağlanması sonucu kompleman sisteminin klasik yoldan aktivasyonu gerçekleşir.",
+  "ayirici": [
+   {
+    "terim": "C1q",
+    "aciklama": "Dolaşımdaki immün kompleksleri toplar"
+   },
+   {
+    "terim": "C5a",
+    "aciklama": "Güçlü kemotaktik faktör"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-73768C7E",
+  "anki_guid": "tw39z;Kc<4",
+  "upstream_nid": 1794055468573,
+  "status": "raw",
+  "text": "{{c1::İmikimod::İlaç / Reseptör / Etki}}, kondiloma akuminata tedavisinde {{c2::TLR-7::İlaç / Reseptör / Etki}} üzerinden immün modülasyon yaparak etki gösterir.",
+  "spot": "İnterferon ve diğer sitokinlerin üretimini artırarak antiviral yanıtı uyarır.",
+  "ayirici": [
+   {
+    "terim": "Podofilotoksin",
+    "aciklama": "Antineoplastik ajan"
+   },
+   {
+    "terim": "İnterferon alfa",
+    "aciklama": "İmmün modülatör"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-AF60C83D",
+  "anki_guid": "fpdL`p>egs",
+  "upstream_nid": 1794058354315,
+  "status": "raw",
+  "text": "Kompleman sistemi erken bileşenlerinden olan {{c1::C1, C2, C4::Kompleman proteini}} eksikliklerinde en sık {{c2::SLE romatolojik::Klinik tablo}} tablolar ve glomerülonefrit gelişir.",
+  "spot": "Kalsik yolağın erken elemanlarının eksikliği immün kompleks klirensini bozarak otoimmüniteye zemin hazırlar.",
+  "ayirici": [
+   {
+    "terim": "C5-C9 eksikliği",
+    "aciklama": "Yaygın Neisseria enfeksiyonları"
+   },
+   {
+    "terim": "C1 esteraz inhibitör eksikliği",
+    "aciklama": "Herediter anjiyoödem"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler",
+   "tus_king::07_Dahiliye::08_Romatoloji_ve_İmmünoloji::02_Kollajen_Doku_Hastalıkları_SLE_Skleroderma_Sjögren_FMF_Behçet_ve_Vaskülitler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-CA258BFB",
+  "anki_guid": "uA5b)Zg5+C",
+  "upstream_nid": 1794059667891,
+  "status": "raw",
+  "text": "{{c1::IL-12/IFN-gamma::Yolak}} defektleri, özellikle {{c2::Salmonella ve Mikobakteri::Mikroorganizma}} gibi hücre içi patojenlere karşı genetik yatkınlık oluşturur.",
+  "spot": "Hücre içi patojenlerin temizlenmesinde makrofaj-T hücre etkileşimi (IL-12/IFN-g) kritiktir.",
+  "ayirici": [
+   {
+    "terim": "IL-12/IFN-g defekti",
+    "aciklama": "Salmonella ve mikobakteri duyarlılığı"
+   },
+   {
+    "terim": "MAC-5-9 defekti",
+    "aciklama": "Neisseria duyarlılığı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-7AE5385A",
+  "anki_guid": "L/Vyy!2B!W",
+  "upstream_nid": 1794060219650,
+  "status": "raw",
+  "text": "İnfektif endokardit tablosunda laboratuvar bulgusu olarak akut faz aktanları artarken {{c1::Kompleman C3 düzeyi::Laboratuvar Bulgusu}} glomerülonefrit gelişimine bağlı olarak tipik olarak {{c2::Düşer::Kompleman Değişimi}}.",
+  "spot": "İmmün komplekslerin glomerüllerde birikmesi klasik yoldan kompleman tüketimine yol açar.",
+  "ayirici": [
+   {
+    "terim": "Sedimantasyon",
+    "aciklama": "Enfeksiyonda belirgin yükselir."
+   },
+   {
+    "terim": "CRP",
+    "aciklama": "Akut fazda hızla artış gösterir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler",
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-C33295E7",
+  "anki_guid": "f@34bzPV+W",
+  "upstream_nid": 1794658530790,
+  "status": "raw",
+  "text": "Hücre büyüme ve farklılaşmasında kritik rol oynayan {{c1::transforming growth faktör-beta (TGF-beta)::İlaç / Reseptör / Etki}} serin-treonin kinaz aktiviteli bir reseptör üzerinden sinyal verir.",
+  "spot": "TGF-beta reseptörleri dimerize olarak içlerindeki serin-treonin kinaz domaini ile Smad proteinlerini fosforilbe eder.",
+  "ayirici": [
+   {
+    "terim": "TGF-beta Reseptörü",
+    "aciklama": "Serin-treonin kinaz aktivitelidir."
+   },
+   {
+    "terim": "İnsülin / EGF / PDGF Reseptörleri",
+    "aciklama": "Tirozin kinaz aktivitelidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-29C8A261",
+  "anki_guid": "LNEpmCiX*g",
+  "upstream_nid": 1794673431165,
+  "status": "raw",
+  "text": "{{c1::TGF-beta::Sitokin}} güçlü bir anti-inflamatuar ve fibrozis yapıcı etkiye sahipken, {{c2::TNF::Sitokin}} inflamasyonu başlatan ve sürdüren pro-inflamatuar bir medyatördür.",
+  "spot": "TGF-beta fibrozisi tetiklerken, TNF inflamatuar kaskadı başlatarak doku hasarını sürdürür.",
+  "ayirici": [
+   {
+    "terim": "IL-10",
+    "aciklama": "Makrofaj aktivasyonunu baskılayan anti-inflamatuar sitokindir."
+   },
+   {
+    "terim": "IL-1",
+    "aciklama": "TNF ile sinerjik çalışan pro-inflamatuar sitokindir."
+   }
+  ],
+  "kodlama": "TGF-beta = Fibrozis, TNF = İnflamasyon.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-4F246A19",
+  "anki_guid": "gsrA~AN$jd",
+  "upstream_nid": 1794673431169,
+  "status": "raw",
+  "text": "{{c1::IL-13 ve IL-4::Sitokin}} M2 makrofaj aktivasyonunu uyarırken, {{c2::IFN-gama::Sitokin}} M1 makrofaj aktivasyonunu tetikler.",
+  "spot": "Sitokinler makrofajların polarizasyonunu belirleyerek inflamasyonun seyrini ve doku iyileşmesini yönlendirir.",
+  "ayirici": [
+   {
+    "terim": "IFN-gama",
+    "aciklama": "TH1 hücrelerinden salınan M1 aktivatörüdür."
+   },
+   {
+    "terim": "IL-10",
+    "aciklama": "Makrofajları baskılayan anti-inflamatuar sitokindir."
+   }
+  ],
+  "kodlama": "IL-4/13 = M2 (Onarım), IFN-gama = M1 (Savaş).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-F731C71A",
+  "anki_guid": "vbRkV(pFNH",
+  "upstream_nid": 1794673431465,
+  "status": "raw",
+  "text": "Makrofajların aktivasyonunda ve tip 1 yardımcı T (Th1) hücrelerinin yanıtında kritik rol oynayan sitokin {{c1::İnterferon-gama::Sitokin}} molekülüdür.",
+  "spot": "İnterferon-gama, makrofajların mikrobisidal kapasitesini artırarak hücre içi patojenlerin yok edilmesini sağlar.",
+  "ayirici": [
+   {
+    "terim": "IL-12",
+    "aciklama": "Th1 farklılaşmasını uyarır"
+   },
+   {
+    "terim": "TNF-alfa",
+    "aciklama": "İnflamatuar sitokin"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-694B9C9A",
+  "anki_guid": "fyu|C;#qyy",
+  "upstream_nid": 1794673431987,
+  "status": "raw",
+  "text": "CD8 pozitif T lenfositler, antijenleri {{c1::MHC-Class I::Patolojik bulgu / Gen / Tümör}} molekülü üzerinden tanıyarak sitotoksik yanıt oluşturur.",
+  "spot": "CD8 T hücreleri MHC-1 molekülü üzerinden sunulan antijenleri tanıyarak apoptozu tetikler.",
+  "ayirici": [
+   {
+    "terim": "CD4 T hücre",
+    "aciklama": "MHC-2 üzerinden antijen tanıyarak sitokin salgılar."
+   },
+   {
+    "terim": "NK hücre",
+    "aciklama": "MHC kısıtlılığı olmaksızın doğrudan hücre öldürür."
+   }
+  ],
+  "kodlama": "CD8 x 1 = 8 (MHC-1 ile çalışır).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-ABC9AE23",
+  "anki_guid": "pnXszj6Aec",
+  "upstream_nid": 1794673431996,
+  "status": "raw",
+  "text": "MHC sınıf III gen bölgesi, kompleman sisteminin bazı bileşenlerini ve {{c1::TNF-alfa::Sitokin}} gibi inflamatuar sitokinleri kodlar.",
+  "spot": "MHC sınıf III bölgesi, klasik MHC I ve II bölgelerinin arasında yer alır ve immün yanıtla ilişkili proteinleri sentezler.",
+  "ayirici": [
+   {
+    "terim": "MHC I",
+    "aciklama": "HLA-A, B, C"
+   },
+   {
+    "terim": "MHC III",
+    "aciklama": "C2, C4, TNF"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-7EF1F706",
+  "anki_guid": "FWu5C4{E<k",
+  "upstream_nid": 1794673432000,
+  "status": "raw",
+  "text": "Polisakkarit yapılı antijenler, T lenfositlerini aktive edemeyen {{c1::T-bağımsız::Antijen tipi}} antijenler olarak sınıflandırılır.",
+  "spot": "Bu antijenler protein içermedikleri için MHC moleküllerine bağlanıp T hücrelerine sunulamazlar.",
+  "ayirici": [
+   {
+    "terim": "T-bağımsız",
+    "aciklama": "Zayıf immün yanıt"
+   },
+   {
+    "terim": "T-bağımlı",
+    "aciklama": "Güçlü immün yanıt"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-AC8B459C",
+  "anki_guid": "diV/j4^N=R",
+  "upstream_nid": 1794673432003,
+  "status": "raw",
+  "text": "Tüm çekirdekli hücrelerde eksprese edilen ve endojen antijenleri CD8+ T lenfositlerine sunan yapı {{c1::MHC sınıf I::Molekül}} molekülüdür.",
+  "spot": "Endojen proteinler proteazom aracılığıyla işlenir, TAP ile ER lümenine taşınır ve MHC-I ile birleşerek yüzeye sunulur.",
+  "ayirici": [
+   {
+    "terim": "MHC Sınıf I",
+    "aciklama": "Tüm çekirdekli hücreler"
+   },
+   {
+    "terim": "MHC Sınıf II",
+    "aciklama": "Profesyonel APC'ler"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-259FB7A0",
+  "anki_guid": "Ejw8?/bq`D",
+  "upstream_nid": 1794673432007,
+  "status": "raw",
+  "text": "Paroksismal noktürnal hemoglobinüri hastalarında, eritrosit yüzeyindeki {{c1::DAF (CD55)::protein}} ve CD59 eksikliği, kompleman aracılı hemolize neden olur.",
+  "spot": "DAF ve CD59, kompleman sisteminin hücre yüzeyinde kontrolsüz aktivasyonunu engelleyen düzenleyici proteinlerdir.",
+  "ayirici": [
+   {
+    "terim": "DAF",
+    "aciklama": "C3 konvertazı inhibe eder"
+   },
+   {
+    "terim": "CD59",
+    "aciklama": "Membran atak kompleksini engeller"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-776B99D8",
+  "anki_guid": "vDS-.f>kXR",
+  "upstream_nid": 1794673432012,
+  "status": "raw",
+  "text": "Kompleman sisteminin {{c1::alternatif::yol}} yolağı, antikor varlığına ihtiyaç duymadan doğrudan mikroorganizma yüzeyindeki yapılarla etkileşime girerek aktive olur.",
+  "spot": "Antikorlara ihtiyaç duymadan doğrudan mikrop yüzeyindeki yapılarla tetiklenen hızlı savunma yoludur.",
+  "ayirici": [
+   {
+    "terim": "Klasik yol",
+    "aciklama": "Antijen-antikor kompleksleri (IgM veya IgG) tarafından başlatılan yol."
+   },
+   {
+    "terim": "Lektin yolu",
+    "aciklama": "Plazmadaki MBL'nin mikrop yüzeyindeki şekerlere bağlanmasıyla başlar."
+   }
+  ],
+  "kodlama": "Alternatif = \"A\"ntikorsuz, doğal bağışıklığın hızlı kompleman yanıtı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-509BC9EB",
+  "anki_guid": "nu4^uZR]#Z",
+  "upstream_nid": 1794673432015,
+  "status": "raw",
+  "text": "Antijen sunan hücrelerde MHC Class II molekülleri, {{c1::CD4+ T lenfosit::Hücre tipi}} ile etkileşime girerek immün yanıtı başlatır.",
+  "spot": "MHC II, ekzojen antijenleri CD4+ hücrelerine sunar.",
+  "ayirici": [
+   {
+    "terim": "MHC Class I",
+    "aciklama": "CD8+ T hücrelerine antijen sunar."
+   },
+   {
+    "terim": "ICAM-1",
+    "aciklama": "LFA-1 ile etkileşime girerek hücreler arası adezyonu sağlar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-FC6C86C8",
+  "anki_guid": "g`jUdQvf-Q",
+  "upstream_nid": 1794673432028,
+  "status": "raw",
+  "text": "Sitotoksik T lenfositler, hedef hücredeki yabancı antijenleri {{c1::MHC Class I::Molekül sınıfı}} molekülleri aracılığıyla tanır.",
+  "spot": "MHC Class I molekülleri çekirdekli tüm hücrelerde bulunur ve endojen antijenleri sunar.",
+  "ayirici": [
+   {
+    "terim": "MHC I",
+    "aciklama": "CD8+ T hücreleri ile etkileşim"
+   },
+   {
+    "terim": "MHC II",
+    "aciklama": "CD4+ T hücreleri ile etkileşim"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-CA6CE6F3",
+  "anki_guid": "x}gwO]2q|*",
+  "upstream_nid": 1794673432036,
+  "status": "raw",
+  "text": "Hücre içi parazitlere ve alerjenlere karşı savunmada rol alan, Th2 hücrelerinden salgılanan sitokin {{c1::İnterlökin-5::Sitokin}}'dir.",
+  "spot": "IL-5, eozinofillerin kemik iliğinden salınımını ve aktivasyonunu sağlayan Th2 sitokinidir.",
+  "ayirici": [
+   {
+    "terim": "IL-4",
+    "aciklama": "IgE sentezini uyaran Th2 sitokini."
+   },
+   {
+    "terim": "IL-13",
+    "aciklama": "Mukus üretimini artıran Th2 sitokini."
+   }
+  ],
+  "kodlama": "5 = Eozinofil (5 harfli değil ama 5'i eozinofille eşle).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-0D053D73",
+  "anki_guid": "yot:tHuUuk",
+  "upstream_nid": 1794673432045,
+  "status": "raw",
+  "text": "Doku onarımı, fibroblast aktivasyonu ve skar dokusu oluşumunda en güçlü rolü oynayan anti-inflamatuvar sitokin {{c1::TGF-beta::Sitokin}}'dir.",
+  "spot": "TGF-beta, fibroblastları aktive ederek kollajen sentezini artıran en güçlü skar yapıcı sitokindir.",
+  "ayirici": [
+   {
+    "terim": "PDGF",
+    "aciklama": "Fibroblast göçünü ve proliferasyonunu uyaran büyüme faktörü."
+   },
+   {
+    "terim": "VEGF",
+    "aciklama": "Anjiyogenezi ve damarlanmayı uyaran büyüme faktörü."
+   }
+  ],
+  "kodlama": "TGF = Tamir ve Fibrozis.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-200EC140",
+  "anki_guid": "j&tirArbSv",
+  "upstream_nid": 1794673432049,
+  "status": "raw",
+  "text": "İnflamatuvar yanıtın sonlandırılmasında ve doku onarımında etkili olan temel sitokin {{c1::TGF-beta::Sitokin}}'dir.",
+  "spot": "TGF-beta, inflamasyonu baskılayarak doku onarımını ve skar oluşumunu destekleyen sitokindir.",
+  "ayirici": [
+   {
+    "terim": "IL-10",
+    "aciklama": "Makrofaj aktivasyonunu baskılayan ana anti-inflamatuvar sitokin."
+   },
+   {
+    "terim": "IL-4",
+    "aciklama": "B hücrelerinde IgE sentezini uyaran Th2 sitokini."
+   }
+  ],
+  "kodlama": "TGF = Tamir, Gelişim, Fibrozis.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-3A26995B",
+  "anki_guid": "t`Ws@WIxd?",
+  "upstream_nid": 1794673432057,
+  "status": "raw",
+  "text": "Th1 hücrelerinin temel efektör sitokini olan {{c1::İnterferon-gama::Sitokin}}, makrofajların fagositik kapasitesini ve MHC class II ekspresyonunu artırır.",
+  "spot": "Th1 hücrelerinden salınan interferon gama makrofajları aktive ederek fagositik öldürme kapasitesini artırır.",
+  "ayirici": [
+   {
+    "terim": "IL-4",
+    "aciklama": "Alerjik yanıtları ve Th2 hücrelerini aktive eder."
+   },
+   {
+    "terim": "IL-17",
+    "aciklama": "Nötrofilik inflamasyonu ve antimikrobiyalpeptid salınımını tetikler."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-C65B625A",
+  "anki_guid": "I)?9ovbWfv",
+  "upstream_nid": 1794673432065,
+  "status": "raw",
+  "text": "Makrofajlar tarafından salgılanan {{c1::İnterlökin-12::Sitokin}}, naif T hücrelerinin Th1 hücrelerine farklılaşmasını tetikler.",
+  "spot": "Makrofaj kaynaklı IL-12 sitokini naif T hücrelerini hücresel bağışıklık için Th1'e yönlendirir.",
+  "ayirici": [
+   {
+    "terim": "IL-4",
+    "aciklama": "Naif T hücrelerinin Th2 hücresine farklılaşmasını tetikler."
+   },
+   {
+    "terim": "IL-17",
+    "aciklama": "Th17 hücrelerinin farklılaşmasında kilit rol oynar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-D31ABAEE",
+  "anki_guid": "b)@VYsu.H|",
+  "upstream_nid": 1794673432734,
+  "status": "raw",
+  "text": "Tüberküloza karşı gelişen hücresel immünitede makrofajları aktive ederek bakteriyi yok etmesini sağlayan en kritik sitokin, Th1 hücrelerinden salınan {{c1::IFN-gama::Sitokin}}dir.",
+  "spot": "CD4+ Th1 T lenfositleri IFN-gamma salgılayarak makrofajları uyarır, böylece makrofajların fagozom-lizozom birleşimini sağlama ve iNOS ile NO üreterek basili öldürme yeteneği artar.",
+  "ayirici": [
+   {
+    "terim": "IFN-gamma",
+    "aciklama": "Makrofaj aktivasyonundan sorumlu ana hücresel sitokin."
+   },
+   {
+    "terim": "IL-4 & IL-5",
+    "aciklama": "Humoral ve eozinofilik (Th2) yanıtı tetikleyen sitokinler."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-C828C1D4",
+  "anki_guid": "z$4.*da>$!",
+  "upstream_nid": 1794673432821,
+  "status": "raw",
+  "text": "Mikrobiyoloji laboratuvarlarında aerosol oluşturan işlemler sırasında personeli korumak amacıyla biyogüvenlik kabini (BGK) kullanımının zorunlu olduğu başlangıç düzeyi {{c1::Biyogüvenlik Seviyesi 2::Mikroorganizma / Virülans / Tanı}}'dir.",
+  "spot": "BSL-2 laboratuvarlarında aerosol riski taşıyan işlemlerin tamamı koruyucu kabinler içinde gerçekleştirilir.",
+  "ayirici": [
+   {
+    "terim": "BSL-1",
+    "aciklama": "Açık tezgah çalışması"
+   },
+   {
+    "terim": "BSL-2",
+    "aciklama": "Biyogüvenlik kabini kullanımı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-93AB682B",
+  "anki_guid": "Cj^c$r<QpU",
+  "upstream_nid": 1794673433098,
+  "status": "raw",
+  "text": "Fagositoz sürecinde bakterilerin {{c1::IgG::İmmünglobulin}} ve {{c2::C3b::Kompleman}} ile kaplanarak işaretlenmesi olayına {{c3::opsonizasyon::İşlem}} adı verilir.",
+  "spot": "Opsoninler, fagositik hücrelerin yüzeyindeki reseptörlere bağlanarak bakterinin yutulmasını kolaylaştırır.",
+  "ayirici": [
+   {
+    "terim": "IgG",
+    "aciklama": "Fc reseptörü üzerinden bağlanır"
+   },
+   {
+    "terim": "C3b",
+    "aciklama": "Kompleman reseptörü üzerinden bağlanır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-7EFB3395",
+  "anki_guid": "MP,?IW-^G&",
+  "upstream_nid": 1794673433375,
+  "status": "raw",
+  "text": "Mycobacterium tuberculosis'in hücre içi temizlenmesi için makrofajları aktive eden temel sitokin {{c1::IFN-gama::Sitokin}}'dir ve bu sitokin Th1 hücreleri tarafından salgılanır.",
+  "spot": "IFN-gama, makrofajları aktive ederek tüberküloz basillerinin hücre içinde öldürülmesini sağlar.",
+  "ayirici": [
+   {
+    "terim": "TNF-alfa",
+    "aciklama": "Granülom oluşumunu ve devamlılığını sağlar."
+   },
+   {
+    "terim": "IL-12",
+    "aciklama": "Th1 farklılaşmasını tetikleyen temel sitokindir."
+   }
+  ],
+  "kodlama": "IFN-gama = Granülomun koruyucu kalkanı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C5BB3262",
+  "anki_guid": "FUo]e*.BGP",
+  "upstream_nid": 1794673433410,
+  "status": "raw",
+  "text": "T-hücre proliferasyonunu stimüle eden ve immün yanıtın güçlenmesinde kritik rol oynayan temel sitokin {{c1::İnterlökin-2::Sitokin}} molekülüdür.",
+  "spot": "IL-2, özellikle aktive olmuş T lenfositlerin klonal genişlemesini sağlar.",
+  "ayirici": [
+   {
+    "terim": "IL-1",
+    "aciklama": "Ateş ve akut faz yanıtı"
+   },
+   {
+    "terim": "IL-6",
+    "aciklama": "Karaciğerde akut faz protein sentezini indükler"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-28F27A80",
+  "anki_guid": "CW6+A&nLa0",
+  "upstream_nid": 1794673433783,
+  "status": "raw",
+  "text": "Antijen sunan hücreler arasında yer almayan ve MHC sınıf II molekülü eksprese etmeyen hücre tipi {{c1::Foliküler dendritik hücre::Mikroorganizma / Virülans / Tanı}} olarak tanımlanır.",
+  "spot": "Foliküler dendritik hücreler antijen sunumu yapmaz, antijenleri yüzeylerinde tutarak B hücrelerine sunar.",
+  "ayirici": [
+   {
+    "terim": "B lenfosit",
+    "aciklama": "MHC II taşır"
+   },
+   {
+    "terim": "Makrofaj",
+    "aciklama": "MHC II taşır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-F791577E",
+  "anki_guid": "dm&9#r8fVO",
+  "upstream_nid": 1794673433913,
+  "status": "raw",
+  "text": "Kompleman sistemini düzenleyen DAF (CD55) veya CD59 moleküllerinin eksikliği sonucu eritrositlerin kompleman aracılı lizisi ile karakterize tablo {{c1::Paroksismal noktürnal hemoglobinüri::Mikroorganizma / Virülans / Tanı}}'dir.",
+  "spot": "GPI-çapalı proteinlerin eksikliği sonucu kompleman regülasyonunun bozulması.",
+  "ayirici": [
+   {
+    "terim": "CGD",
+    "aciklama": "NADPH oksidaz eksikliği"
+   },
+   {
+    "terim": "PNH",
+    "aciklama": "Kompleman regülatör eksikliği"
+   }
+  ],
+  "kodlama": "PNH = P-rotein (GPI) eksikliği",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-D262CDF0",
+  "anki_guid": "r)_+@@G3gO",
+  "upstream_nid": 1794673444461,
+  "status": "raw",
+  "text": "Akut inflamasyon sürecinde vazodilatasyona neden olan ve mast hücrelerinden salınan temel mediyatör {{c1::Histamin::İnflamatuar mediyatör}} olarak tanımlanır.",
+  "spot": "Histamin, vasküler geçirgenliği artırarak ve düz kasları gevşeterek inflamasyonun erken döneminde rol oynar.",
+  "ayirici": [
+   {
+    "terim": "Lökotrien B4",
+    "aciklama": "Nötrofil kemoatraktanı"
+   },
+   {
+    "terim": "TNF-alfa",
+    "aciklama": "İnflamasyon tetikleyicisi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-444E1C57",
+  "anki_guid": "n+0Fo,VM<^",
+  "upstream_nid": 1794673446610,
+  "status": "raw",
+  "text": "Sarkoidoz, {{c1::non-kazeifiye::Patolojik Özellik}} granülomlarla seyreden, bilateral hiler lenfadenopati ve {{c2::CD4+/CD8+::Hücre Oranı}} oranında artış ile karakterize sistemik bir hastalıktır.",
+  "spot": "Non-kazeifiye granülomlar ve artmış CD4/CD8 oranıyla seyreden sistemik hastalıktır.",
+  "ayirici": [
+   {
+    "terim": "Tüberküloz",
+    "aciklama": "Kazeifiye nekroz yapan granülamatöz bakteriyel hastalıktır."
+   },
+   {
+    "terim": "Sarkoidoz",
+    "aciklama": "Non-kazeifiye granülom ve bilateral hiler adenopati yapar."
+   },
+   {
+    "terim": "Lepra",
+    "aciklama": "Schwann hücrelerini tutan granülamatöz mikobakteriyel enfeksiyondur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-96A84B0A",
+  "anki_guid": "o3i9)=IOM5",
+  "upstream_nid": 1794673446756,
+  "status": "raw",
+  "text": "Mannoz bağlayan protein (MBP), kompleman sistemini {{c1::lektin::Kompleman yolu}} yolu üzerinden aktive eder.",
+  "spot": "Patojen yüzeyindeki mannoz kalıntılarını tanıyarak antikor bağımsız bir şekilde immün yanıtı başlatır.",
+  "ayirici": [
+   {
+    "terim": "MBP",
+    "aciklama": "Lektin yolu aktivatörü"
+   },
+   {
+    "terim": "C1q",
+    "aciklama": "Klasik yol aktivatörü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-65F8529A",
+  "anki_guid": "DEKFpQGCSf",
+  "upstream_nid": 1794673446760,
+  "status": "raw",
+  "text": "Tip IV aşırı duyarlılık reaksiyonlarında, antijen sunumu {{c1::MHC Class II::Molekül}} molekülleri aracılığıyla CD4+ T hücrelerine yapılır.",
+  "spot": "Hücresel bağışıklık yanıtında antijenlerin CD4 T hücrelerine sunumunu sağlar.",
+  "ayirici": [
+   {
+    "terim": "MHC Sınıf I",
+    "aciklama": "Endojen antijenleri CD8 T hücrelerine sunar."
+   },
+   {
+    "terim": "MHC Sınıf II",
+    "aciklama": "Ekzojen antijenleri CD4 T hücrelerine sunar."
+   },
+   {
+    "terim": "CD4 molekülü",
+    "aciklama": "MHC sınıf II reseptörleri ile etkileşime girer."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-91A8E9D6",
+  "anki_guid": "P<uYb4@uio",
+  "upstream_nid": 1794673446768,
+  "status": "raw",
+  "text": "T lenfosit aktivasyonu için gerekli olan ikinci sinyal, APC üzerindeki B7 molekülünün T hücresindeki {{c1::CD28::Fizyolojik mekanizma / Yapı}} molekülüne bağlanmasıyla sağlanır.",
+  "spot": "TCR-MHC etkileşimi birinci sinyali, B7-CD28 etkileşimi ise kostimülatör ikinci sinyali oluşturur.",
+  "ayirici": [
+   {
+    "terim": "CD28",
+    "aciklama": "Aktive edici sinyal"
+   },
+   {
+    "terim": "CTLA-4",
+    "aciklama": "İnhibitör sinyal"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-852F575D",
+  "anki_guid": "AeqNr4PdE9",
+  "upstream_nid": 1794673446772,
+  "status": "raw",
+  "text": "Profesyonel antijen sunan hücreler tarafından ekzojen antijenlerin CD4+ T lenfositlerine sunulmasında {{c1::MHC sınıf II::Molekül}} molekülleri görev alır.",
+  "spot": "Profesyonel antijen sunucu hücrelerin dış kaynaklı peptidleri tanıttığı moleküldür.",
+  "ayirici": [
+   {
+    "terim": "MHC Sınıf I",
+    "aciklama": "Tüm çekirdekli hücrelerde bulunan antijen sunucu moleküldür."
+   },
+   {
+    "terim": "MHC Sınıf II",
+    "aciklama": "Sadece profesyonel antijen sunan hücrelerde eksprese edilir."
+   },
+   {
+    "terim": "CD4+ T Hücresi",
+    "aciklama": "MHC-II moleküllerini tanıyan yardımcı lenfosittir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-9C7378B8",
+  "anki_guid": "y?y(P`|wNb",
+  "upstream_nid": 1794673446776,
+  "status": "raw",
+  "text": "MHC class II molekülleri, {{c1::CD4+ T lenfositlerine::hücre tipi}} ekzojen kaynaklı antijenleri sunmakla görevlidir.",
+  "spot": "Antijen sunan hücreler (APC), fagosite ettikleri antijenleri MHC II üzerinden yardımcı T hücrelerine tanıtır.",
+  "ayirici": [
+   {
+    "terim": "MHC I",
+    "aciklama": "CD8+ T hücreleri"
+   },
+   {
+    "terim": "MHC II",
+    "aciklama": "CD4+ T hücreleri"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-13386A5E",
+  "anki_guid": "u,_lVU8Kg*",
+  "upstream_nid": 1794673446780,
+  "status": "raw",
+  "text": "Klasik kompleman yolağı, antijen-antikor komplekslerinin {{c1::C1q::protein}} molekülüne bağlanması ile tetiklenir.",
+  "spot": "Antikor-antijen komplekslerinin bağlanmasıyla klasik kompleman yolunu başlatan proteindir.",
+  "ayirici": [
+   {
+    "terim": "C1q",
+    "aciklama": "Antikorların Fc bölgesine bağlanarak yolağı başlatır."
+   },
+   {
+    "terim": "C1r",
+    "aciklama": "Kompleksin serin proteaz enzimi bileşenidir."
+   },
+   {
+    "terim": "C1s",
+    "aciklama": "C4 ve C2 moleküllerini keserek aktive eden proteazdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-2653C30F",
+  "anki_guid": "z}!=xYhM.v",
+  "upstream_nid": 1794673446829,
+  "status": "raw",
+  "text": "Eozinofillerin parazit yüzeyine bağlanarak antikor bağımlı hücresel sitotoksisite (ADCC) gerçekleştirmesini sağlayan temel yapı {{c1::Fc reseptörü::Fizyolojik mekanizma / Yapı}} molekülüdür.",
+  "spot": "Eozinofiller, IgE ile kaplı parazitlere Fc reseptörleri aracılığıyla bağlanır ve major bazik protein salgılayarak paraziti öldürür.",
+  "ayirici": [
+   {
+    "terim": "Major bazik protein",
+    "aciklama": "Eozinofil granüllerinde bulunur, parazitler için toksiktir"
+   },
+   {
+    "terim": "ADCC",
+    "aciklama": "Antikor bağımlı hücresel sitotoksisite"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-57160B1A",
+  "anki_guid": "Gzj)5CCweQ",
+  "upstream_nid": 1794673446838,
+  "status": "raw",
+  "text": "T lenfositlerin proliferasyonu ve klonal genişlemesi için en önemli büyüme faktörü {{c1::IL-2::Sitokin}}'dir.",
+  "spot": "Aktive olan T hücreleri tarafından otokrin yolla salgılanır.",
+  "ayirici": [
+   {
+    "terim": "IL-2",
+    "aciklama": "T hücresi büyüme faktörü"
+   },
+   {
+    "terim": "IL-7",
+    "aciklama": "T hücresi öncül farklılaşması"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-0C4D98DE",
+  "anki_guid": "MmQm+iT:F,",
+  "upstream_nid": 1794673446842,
+  "status": "raw",
+  "text": "Yardımcı T lenfositlerin Th17 alt grubuna farklılaşmasında {{c1::IL-6 ve TGF-beta::Sitokinler}} temel rol oynar.",
+  "spot": "Naif T hücrelerinin immün yanıt için Th17 alt grubuna dönüşümünü sağlar.",
+  "ayirici": [
+   {
+    "terim": "IL-6",
+    "aciklama": "Akut faz yanıtını ve Th17 polarizasyonunu uyaran sitokindir."
+   },
+   {
+    "terim": "TGF-beta",
+    "aciklama": "Treg ve Th17 hücre gelişimini birlikte tetikler."
+   },
+   {
+    "terim": "IL-23",
+    "aciklama": "Th17 hücrelerinin yaşamasını ve kalıcılığını sağlar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-D81434C6",
+  "anki_guid": "Wy-w;$cT3",
+  "upstream_nid": 1794673446847,
+  "status": "raw",
+  "text": "T lenfosit aktivasyonunda ikinci sinyal olarak bilinen ko-stimülasyon, APC üzerindeki {{c1::B7 (CD80/86)::Yüzey molekülü}} ile T hücresindeki {{c2::CD28::Yüzey molekülü}} etkileşimiyle sağlanır.",
+  "spot": "Bu etkileşim IL-2 sentezini artırarak T hücresi proliferasyonunu destekler.",
+  "ayirici": [
+   {
+    "terim": "CD28",
+    "aciklama": "Aktive edici sinyal"
+   },
+   {
+    "terim": "CTLA-4",
+    "aciklama": "İnhibitör sinyal"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-029C75D9",
+  "anki_guid": "Om?4yodY`^",
+  "upstream_nid": 1794673446854,
+  "status": "raw",
+  "text": "Th17 hücrelerinin farklılaşmasını sağlayan ve mukokütanöz Candida enfeksiyonlarına karşı koruyucu olan sitokinler {{c1::İnterlökin-6 ve TGF-beta::Sitokin}}'dir.",
+  "spot": "Th17 hücreleri, IL-17 salgılayarak nötrofil alımını ve inflamasyonu tetikler.",
+  "ayirici": [
+   {
+    "terim": "IL-17",
+    "aciklama": "Nötrofil kemotaksisi."
+   },
+   {
+    "terim": "IL-22",
+    "aciklama": "Epitel bariyer bütünlüğü."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-CF48DABE",
+  "anki_guid": "F)$5lvwl?B",
+  "upstream_nid": 1794673446859,
+  "status": "raw",
+  "text": "B lenfositlerin plazma hücresine dönüşümünü ve antikor üretimini destekleyen, özellikle IgE sınıfı değişimi için kritik olan sitokin {{c1::İnterlökin-4::Sitokin}}'dür.",
+  "spot": "IL-4, Th2 hücrelerinden salgılanır ve alerjik yanıtların gelişiminde merkezi rol oynar.",
+  "ayirici": [
+   {
+    "terim": "IL-5",
+    "aciklama": "Eozinofil aktivasyonu."
+   },
+   {
+    "terim": "IL-13",
+    "aciklama": "Mukus üretimi ve alerjik inflamasyon."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-90B84C70",
+  "anki_guid": "ip+FE0J9,#",
+  "upstream_nid": 1794673446862,
+  "status": "raw",
+  "text": "Th1 hücrelerinin temel sitokini olan {{c1::İnterferon-gama::Sitokin}}, makrofajların mikrobisidal aktivitesini artırarak hücre içi patojenlere karşı savunmayı güçlendirir.",
+  "spot": "Makrofajları aktive ederek hücre içi patojenlerin yok edilmesini sağlayan sitokindir.",
+  "ayirici": [
+   {
+    "terim": "İnterferon-gama",
+    "aciklama": "Th1 hücrelerinin salgıladığı ana makrofaj aktivatörüdür."
+   },
+   {
+    "terim": "İnterlökin-4",
+    "aciklama": "Th2 hücrelerinin imzasını oluşturan anti-enflamatuar sitokindir."
+   },
+   {
+    "terim": "İnterlökin-17",
+    "aciklama": "Nötrofil kemotaksisini sağlayan Th17 sitokinidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-578ADC2D",
+  "anki_guid": "HhoOjUEuS`",
+  "upstream_nid": 1794673446866,
+  "status": "raw",
+  "text": "Treg hücrelerinin immün tolerans ve baskılama fonksiyonlarını sürdürmesinde en temel rolü oynayan anti-inflamatuvar sitokin {{c1::İnterlökin-10::Sitokin}}'dur.",
+  "spot": "IL-10, makrofaj ve dendritik hücrelerin antijen sunumunu ve pro-inflamatuvar sitokin üretimini baskılayarak immün yanıtı regüle eder.",
+  "ayirici": [
+   {
+    "terim": "TGF-beta",
+    "aciklama": "Doku onarımı ve skar oluşumunda etkilidir."
+   },
+   {
+    "terim": "IL-10",
+    "aciklama": "Makrofaj aktivasyonunu inhibe eder."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-EE535939",
+  "anki_guid": "P=:7<GbZL^",
+  "upstream_nid": 1794673446870,
+  "status": "raw",
+  "text": "Th17 hücreleri tarafından salgılanan {{c1::İnterlökin-17::Sitokin}}, nötrofilleri aktive ederek özellikle mantar enfeksiyonlarına karşı savunmada rol oynar.",
+  "spot": "Nötrofilleri toplayarak özellikle mantar enfeksiyonlarına karşı savunma yapan sitokindir.",
+  "ayirici": [
+   {
+    "terim": "İnterlökin-17",
+    "aciklama": "Mukozal savunmada nötrofil yanıtını uyarır."
+   },
+   {
+    "terim": "İnterferon-gama",
+    "aciklama": "Hücre içi bakterilere karşı makrofajları aktive eder."
+   },
+   {
+    "terim": "İnterlökin-5",
+    "aciklama": "Eozinofilik paraziter yanıtı tetikler."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-4C422574",
+  "anki_guid": "w{*>k`BBa/",
+  "upstream_nid": 1794673446874,
+  "status": "raw",
+  "text": "Granülom oluşumunda makrofajları aktive ederek hücre içi patojenleri sınırlayan temel sitokin {{c1::İnterferon-gama::Sitokin}}'dir.",
+  "spot": "Makrofaj aktivasyonu ile granülom formasyonunu ve patojen sınırlamasını sağlar.",
+  "ayirici": [
+   {
+    "terim": "İnterferon-gama",
+    "aciklama": "Granülom oluşumunda makrofajları epiteloid hücreye dönüştürür."
+   },
+   {
+    "terim": "TNF-alfa",
+    "aciklama": "Granülom yapısının korunmasında kritik rol oynar."
+   },
+   {
+    "terim": "İnterlökin-12",
+    "aciklama": "Th1 yanıtını ve IFN-gama salınımını artırır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-B4082596",
+  "anki_guid": "PEMx~2;oJh",
+  "upstream_nid": 1794673446878,
+  "status": "raw",
+  "text": "Treg hücreleri tarafından salgılanan {{c1::İnterlökin-10::Sitokin}}, makrofaj ve Th1 hücre fonksiyonlarını baskılayarak immün toleransı sağlar.",
+  "spot": "Bağışıklık yanıtını baskılayarak otoimmüniteyi önleyen düzenleyici sitokindir.",
+  "ayirici": [
+   {
+    "terim": "İnterlökin-10",
+    "aciklama": "Güçlü anti-enflamatuar ve immün süpresif etki gösterir."
+   },
+   {
+    "terim": "TGF-beta",
+    "aciklama": "Doku onarımı ve immün tolerans gelişimini sağlar."
+   },
+   {
+    "terim": "İnterlökin-35",
+    "aciklama": "Düzenleyici T hücrelerince salgılanan baskılayıcı sitokindir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-BEE1FC6C",
+  "anki_guid": "m^A7FrYPyK",
+  "upstream_nid": 1794673446882,
+  "status": "raw",
+  "text": "Th2 hücreleri tarafından salgılanan {{c1::İnterlökin-5::Sitokin}}, eozinofillerin kemik iliğinden salınımını ve aktivasyonunu sağlar.",
+  "spot": "Eozinofillerin kemik iliğinden salınımını ve olgunlaşmasını uyaran sitokindir.",
+  "ayirici": [
+   {
+    "terim": "İnterlökin-5",
+    "aciklama": "Eozinofilik yanıt ve alerjik iltihabın ana mediyatörüdür."
+   },
+   {
+    "terim": "İnterlökin-4",
+    "aciklama": "B hücrelerinde IgE sınıf değişimi sağlar."
+   },
+   {
+    "terim": "İnterlökin-13",
+    "aciklama": "Mukus aşırı üretimini ve bronşiyal hiperaktiviteyi tetikler."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-18D7DC54",
+  "anki_guid": "dK~4KQ#oNK",
+  "upstream_nid": 1794673446886,
+  "status": "raw",
+  "text": "Makrofajlar tarafından salgılanan {{c1::İnterlökin-1::Sitokin}}, hipotalamusu uyararak ateş oluşumunda rol oynayan ana endojen pirojendir.",
+  "spot": "IL-1, IL-6 ve TNF-alfa, hipotalamusta prostaglandin E2 sentezini artırarak vücut ısısını yükseltir.",
+  "ayirici": [
+   {
+    "terim": "IL-1",
+    "aciklama": "Ateş ve inflamasyon"
+   },
+   {
+    "terim": "TNF-alfa",
+    "aciklama": "Endotel aktivasyonu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-9319E13B",
+  "anki_guid": "br8qxPJyL8",
+  "upstream_nid": 1794673446890,
+  "status": "raw",
+  "text": "{{c1::İnterlökin-12::Sitokin}} sitokini, naif T lenfositlerin Th1 hücrelerine farklılaşmasını sağlayan temel uyarıcıdır.",
+  "spot": "Naif T hücrelerini hücresel bağışıklık için Th1 hücrelerine yönlendiren sitokindir.",
+  "ayirici": [
+   {
+    "terim": "İnterlökin-12",
+    "aciklama": "Dendritik hücreler tarafından salgılanan Th1 uyarıcısıdır."
+   },
+   {
+    "terim": "İnterlökin-4",
+    "aciklama": "Naif T hücrelerinin Th2 hücrelerine dönüşümünü sağlar."
+   },
+   {
+    "terim": "İnterlökin-6",
+    "aciklama": "TGF-beta ile birlikte Th17 hücre gelişimini uyarır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-269B1C63",
+  "anki_guid": "ic^cXayX_,",
+  "upstream_nid": 1794673448097,
+  "status": "raw",
+  "text": "Aktif tüberküloz tablosu olmayan ancak latent enfeksiyonu saptamak amacıyla T lenfositlerin in vitro IFN-gama salınım düzeyini ölçen laboratuvar yöntemi {{c1::IGRA::Tanı testi kısaltması}} olarak adlandırılır.",
+  "spot": "Hastanın kanından elde edilen T lenfositleri laboratuvarda M. tuberculosis spesifik antijenleri (ESAT-6, CFP-10) ile uyarılır ve salınan interferon-gama düzeyi ELISA ile ölçülür.",
+  "ayirici": [
+   {
+    "terim": "IGRA",
+    "aciklama": "BCG aşılamasından etkilenmeyen, özgüllüğü yüksek latent tanı testi."
+   },
+   {
+    "terim": "PPD (Cilt testi)",
+    "aciklama": "BCG aşısı veya atipik mikobakterilerle çapraz reaksiyon verebilen test."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::07. İmmünoloji::01. Doğal İmmünite, Kompleman Sistemi, MHC ve Lenfositler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

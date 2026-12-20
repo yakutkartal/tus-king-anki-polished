@@ -1,0 +1,4055 @@
+[
+ {
+  "id": "TK-PED-D849FA32",
+  "anki_guid": "n0!J6^,N_c",
+  "upstream_nid": 1793887284782,
+  "status": "raw",
+  "text": "Krup (laringotrakeobronşit) tanısı alan ve stridor ile solunum sıkıntısı olan çocuklarda ilk basamak tedavi {{c1::kortikosteroid::Pediatrik sendrom / Bulgular}} ve orta-ağır vakalarda {{c2::rasemik epinefrin::Pediatrik sendrom / Bulgular}} uygulamasıdır.",
+  "spot": "Kortikosteroidler ödemi azaltır, epinefrin alfa-adrenerjik etkiyle vazokonstrüksiyon sağlar.",
+  "ayirici": [
+   {
+    "terim": "Salbutamol",
+    "aciklama": "Alt solunum yolu obstrüksiyonunda (astım) etkilidir"
+   },
+   {
+    "terim": "Antibiyotik",
+    "aciklama": "Viral etiyolojide yeri yoktur"
+   }
+  ],
+  "kodlama": "Krup = Havlar öksürük + Stridor",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-E4B44DB2",
+  "anki_guid": "h(m&Zvg?CM",
+  "upstream_nid": 1793887284798,
+  "status": "raw",
+  "text": "Situs inversus, kronik sinüzit ve tekrarlayan alt solunum yolu enfeksiyonları triadı {{c1::Primer siliyer diskinezi::Pediatrik sendrom / Bulgular}} için patognomoniktir.",
+  "spot": "Siliyer hareket bozukluğu mukosiliyer klerensi bozar.",
+  "ayirici": [
+   {
+    "terim": "Humoral immün yetmezlik",
+    "aciklama": "Siliyer yapı normaldir"
+   },
+   {
+    "terim": "Polikistik böbrek",
+    "aciklama": "Kartagener sendromu ile birliktelik gösterebilir"
+   }
+  ],
+  "kodlama": "Kartagener = Situs inversus + Bronşektazi + Sinüzit",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-6421AEED",
+  "anki_guid": "Ix$g#ZOQdJ",
+  "upstream_nid": 1793891799532,
+  "status": "raw",
+  "text": "Beyin ölümü tanısı konulabilmesi için hastanın {{c1::spontan solunum::Fizyolojik Durum}} varlığının olmaması ve apne testinin pozitif sonuçlanması şarttır.",
+  "spot": "Beyin sapı reflekslerinin ve solunum merkezinin geri dönüşümsüz kaybı.",
+  "ayirici": [
+   {
+    "terim": "Hipotermi ve hipotansiyon",
+    "aciklama": "Beyin ölümü testleri öncesi düzeltilmesi gereken metabolik parametrelerdir."
+   }
+  ],
+  "kodlama": "Beyin ölümü = Apneik hasta.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-A00B0ADC",
+  "anki_guid": "NF*`m!rO,=",
+  "upstream_nid": 1793892705642,
+  "status": "raw",
+  "text": "Astımda hava yolu obstrüksiyonu; düz kas spazmı, bronş duvarında {{c1::ödem ve inflamasyon::Patolojik süreç}} ve mukus salgısında artış ile açıklanır.",
+  "spot": "Hava yolu hiperreaktivitesi ve inflamatuar yanıt obstrüksiyona neden olur.",
+  "ayirici": [
+   {
+    "terim": "İnterstisyel fibrozis",
+    "aciklama": "Astımın değil, restriktif hastalıkların bulgusudur."
+   },
+   {
+    "terim": "Alveoler sıvı",
+    "aciklama": "Kalp yetmezliği veya ARDS bulgusudur."
+   }
+  ],
+  "kodlama": "Astım = Spazm + Ödem + Mukus",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-DC7C202E",
+  "anki_guid": "Ma`/@flr%O",
+  "upstream_nid": 1793897555239,
+  "status": "raw",
+  "text": "Tekrarlayan rektal prolapsus, büyüme geriliği ve kabızlık öyküsü olmayan bebekte öncelikle dışlanması gereken genetik hastalık {{c1::kistik fibrozis::Genetik hastalık}}tir.",
+  "spot": "Kistik fibrozis, elektrolit bozukluğu ve malabsorpsiyon nedeniyle rektal prolapsusa yol açabilir.",
+  "ayirici": [
+   {
+    "terim": "Kolonoskopi",
+    "aciklama": "İnflamatuar bağırsak hastalığında"
+   },
+   {
+    "terim": "Ter testi",
+    "aciklama": "Kistik fibrozis tanısı"
+   }
+  ],
+  "kodlama": "Rektal prolapsus = Ter testi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-AFE20B8E",
+  "anki_guid": "m5vt|~8v,O",
+  "upstream_nid": 1793897880915,
+  "status": "raw",
+  "text": "Glasgow Koma Skoru {{c1::12::Skor}} olan bir çocukta, hava yolu koruyucu reflekslerin varlığı ve solunumun yeterliliği göz önüne alındığında endotrakeal entübasyon mutlak bir endikasyon değildir.",
+  "spot": "Glasgow Koma Skoru tek başına entübasyon kararı için yeterli değildir, klinik durum ve hava yolu güvenliği önceliklidir.",
+  "ayirici": [
+   {
+    "terim": "GKS 8 ve altı",
+    "aciklama": "Genellikle hava yolu koruma refleksi kaybolduğu için entübasyon endikedir."
+   },
+   {
+    "terim": "Status epileptikus",
+    "aciklama": "Bilinç kapalı olmasa bile solunum desteği gerekebilir."
+   }
+  ],
+  "kodlama": "GKS 8 = Entübe et, hava yolunu koru.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-6BD92A5F",
+  "anki_guid": "tTRr>,N3U;",
+  "upstream_nid": 1793897985259,
+  "status": "raw",
+  "text": "Üst solunum yolu enfeksiyonu sonrası gelişen akut nörolojik defisit, bilinç değişikliği ve kraniyal MR'da demiyelinizan lezyonlar {{c1::akut dissemine ensefalomiyelit::Pediatrik sendrom / Bulgular}} tanısını düşündürür ve ilk tedavi seçeneği {{c2::yüksek doz steroid::Pediatrik sendrom / Bulgular}} uygulamasıdır.",
+  "spot": "ADEM, viral enfeksiyonlar sonrası otoimmün kökenli, multifokal demiyelinizan MSS tutulumu ile giden inflamatuar bir süreçtir.",
+  "ayirici": [
+   {
+    "terim": "Akut Dissemine Ensefalomiyelit (ADEM)",
+    "aciklama": "Enfeksiyon sonrası multifokal demiyelinizasyon gösteren ve steroid yanıtı iyi olan tablodur."
+   },
+   {
+    "terim": "Multipl Skleroz (MS)",
+    "aciklama": "Zaman ve uzayda yayılım gösteren, kronik tekrarlayıcı demiyelinizan hastalıktır."
+   },
+   {
+    "terim": "Transvers Miyelit",
+    "aciklama": "Omurilikte segmental ve izole inflamatuar demiyelinizasyon ile karakterizedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-B94DB081",
+  "anki_guid": "kw{f?@OD@g",
+  "upstream_nid": 1793897985358,
+  "status": "raw",
+  "text": "Üst solunum yolu enfeksiyonu sonrası gelişen izole trombositopeni ve dev trombositlerin görüldüğü tabloda en olası tanı {{c1::İmmün trombositopenik purpura::Hematolojik tanı}}'dır.",
+  "spot": "Trombositlere karşı gelişen otoantikorlar sonucu periferik yıkım.",
+  "ayirici": [
+   {
+    "terim": "Wiskott-Aldrich",
+    "aciklama": "Egzama, immün yetmezlik ve küçük trombositler"
+   },
+   {
+    "terim": "Hemolitik üremik sendrom",
+    "aciklama": "Anemi, trombositopeni ve böbrek yetmezliği"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-484E6228",
+  "anki_guid": "l}r2uNPbC]",
+  "upstream_nid": 1793898045504,
+  "status": "raw",
+  "text": "Kistik fibrozis hastalarında G551D mutasyonu varlığında klorür kanallarının açılmasını sağlayan potansiyel artırıcı ilaç {{c1::ivakaftor::İlaç grubu}}dur.",
+  "spot": "CFTR proteininin membran yüzeyindeki fonksiyonunu ve klorür kanalı açıklığını artıran spesifik bir ilaçtır.",
+  "ayirici": [
+   {
+    "terim": "Lumakaftor",
+    "aciklama": "CFTR proteininin katlanmasını ve yüzeye taşınmasını sağlayan ilaçtır."
+   },
+   {
+    "terim": "Dornaz Alfa",
+    "aciklama": "Mukusu parçalayan mukolitik bir ajandır."
+   }
+  ],
+  "kodlama": "Ivakaftor = Kapıyı açan (Potentiator) ilaç.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-58E0E58A",
+  "anki_guid": "qMGYtO<j]$",
+  "upstream_nid": 1793898097299,
+  "status": "raw",
+  "text": "Tekrarlayan alt solunum yolu enfeksiyonları ve hipokloremik metabolik alkaloz öyküsü olan çocuklarda ilk yapılması gereken tanısal test {{c1::Ter testi::Pediatrik sendrom / Bulgular}}'dir.",
+  "spot": "Kistik fibroziste ter klor düzeyi yüksektir, bu da kronik klor kaybına ve metabolik alkaloza yol açar.",
+  "ayirici": [
+   {
+    "terim": "Waters grafisi",
+    "aciklama": "Sinüzit tanısında kullanılır."
+   },
+   {
+    "terim": "Bronkoskopi",
+    "aciklama": "İleri tetkiktir."
+   }
+  ],
+  "kodlama": "Hipokloremik alkaloz + Akciğer = Kistik Fibrozis",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-38D49E07",
+  "anki_guid": "jUng2QF{2r",
+  "upstream_nid": 1793898191188,
+  "status": "raw",
+  "text": "İnfektif endokardit şüphesi olan hastada Osler nodülleri, tırnak altı kanamalar ve inflamatuar belirteçlerin yüksekliği {{c1::tanısal kriterler::Klinik Bulgular}} arasındadır.",
+  "spot": "Endokardit tanısı, Duke kriterlerine göre vasküler fenomenler ve immünolojik bulguların varlığı ile konur.",
+  "ayirici": [
+   {
+    "terim": "Romatizmal Ateş",
+    "aciklama": "Jones kriterleri ile tanı alan inflamatuar süreç."
+   },
+   {
+    "terim": "Akut Perikardit",
+    "aciklama": "Göğüs ağrısı ve EKG'de yaygın ST elevasyonu."
+   }
+  ],
+  "kodlama": "Osler (ağrılı), Janeway (ağrısız), Roth lekesi = Endokardit.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-4DE89A3F",
+  "anki_guid": "q.&(TV%M%P",
+  "upstream_nid": 1793898349362,
+  "status": "raw",
+  "text": "Status epileptikus tedavisinde emilim düzensizliği ve yavaşlığı nedeniyle kullanımı önerilmeyen uygulama yolu {{c1::İntramüsküler::Uygulama Yolu}} diazepamdır.",
+  "spot": "Diazepamın intramüsküler emilimi öngörülemez ve yavaştır; bu nedenle IV veya rektal yol tercih edilir.",
+  "ayirici": [
+   {
+    "terim": "IV Midazolam",
+    "aciklama": "Status tedavisinde hızlı etki"
+   },
+   {
+    "terim": "Rektal Diazepam",
+    "aciklama": "Damar yolu açılamayan durumlarda ilk seçeneklerden"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-EDC9BB68",
+  "anki_guid": "nDiD:qpqV,",
+  "upstream_nid": 1793898561935,
+  "status": "raw",
+  "text": "Fasikülasyonlar, alt motor nöron tutulumunun karakteristik bir bulgusu olup {{c1::üst motor nöron::Klinik tanı / Belirteç / Tedavi}} lezyonlarında görülmez.",
+  "spot": "Alt motor nöron kaybı sonucu denervasyona uğrayan kas liflerinin spontan deşarjıdır.",
+  "ayirici": [
+   {
+    "terim": "Spastisite",
+    "aciklama": "Üst motor nöron bulgusudur."
+   },
+   {
+    "terim": "Hoffmann işareti",
+    "aciklama": "Üst motor nöron bulgusudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-B1417377",
+  "anki_guid": "b/]dT:qjo*",
+  "upstream_nid": 1793898688932,
+  "status": "raw",
+  "text": "Kistik fibrozisli hastalarda kronik akciğer kolonizasyonunda Pseudomonas, S. aureus ve Burkholderia türleri sık görülürken, {{c1::Pneumocystis jirovecii::Mikroorganizma}} tipik bir kolonizatör değildir.",
+  "spot": "Kistik fibrozisli akciğerlerde mukus birikimi bakteriyel kolonizasyonu kolaylaştırırken, P. jirovecii tipik bir patojen değildir.",
+  "ayirici": [
+   {
+    "terim": "Burkholderia cepacia",
+    "aciklama": "Kistik fibroziste mortaliteyi artıran, çok dirençli bir gram negatif basildir."
+   },
+   {
+    "terim": "Aspergillus",
+    "aciklama": "Kistik fibroziste alerjik bronkopulmoner aspergillozis tablosuna yol açan mantar etkenidir."
+   }
+  ],
+  "kodlama": "P. jirovecii = İmmünsüpresiflerde görülür, KF'de değil.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-BE1819DB",
+  "anki_guid": "f>fA>!B{|t",
+  "upstream_nid": 1793918657975,
+  "status": "raw",
+  "text": "Akut epiglottit düşünülen bir çocukta laringospazm ve tam solunum yolu obstrüksiyonu riskini önlemek için {{c1::boğaz sürüntüsü::Örnekleme yöntemi}} alınmasından kesinlikle kaçınılmalıdır.",
+  "spot": "İnflame epiglottise yapılacak mekanik müdahale, solunum yolunun ani refleks spazmına (laringospazm) ve tam kapanmasına yol açarak ölümcül asfiksiye neden olabilir.",
+  "ayirici": [
+   {
+    "terim": "Güvenli Yaklaşım",
+    "aciklama": "Doğrudan hava yolu güvenceye alınmalı ve kan kültürü alınmalı"
+   },
+   {
+    "terim": "Riskli Yaklaşım",
+    "aciklama": "Boğaz bakısı veya abeslang/sürüntü kullanımı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-1307B1C1",
+  "anki_guid": "zH6Dz_zVUh",
+  "upstream_nid": 1793918657983,
+  "status": "raw",
+  "text": "Akut epiglottit tanısında sistemik yayılım riski yüksek olduğu için en güvenilir tanısal örnek {{c1::kan kültürü::Klinik örnek}}'dür.",
+  "spot": "Bakteri epiglottis bölgesinde lokalize olsa da yüksek oranda bakteriyemiye yol açar. Lokal manipülasyondan kaçınmak için kan kültürü birincil tanı aracıdır.",
+  "ayirici": [
+   {
+    "terim": "Epiglottit Tanısı",
+    "aciklama": "Kan kültürü önceliklidir"
+   },
+   {
+    "terim": "Menenjit Tanısı",
+    "aciklama": "BOS kültürü ve direkt mikroskopi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-91B6EC50",
+  "anki_guid": "OqpVFzwadl",
+  "upstream_nid": 1793919244462,
+  "status": "raw",
+  "text": "Akut epiglottit şüphesi olan hastalarda, hava yolu obstrüksiyonu ve laringospazm riski nedeniyle {{c1::nazofarenks kültürü::Uygulama}} kontrendikedir.",
+  "spot": "Akut epiglottit şüphesinde nazofarenks kültürü, laringospazm ve hava yolu tıkanıklığı riski nedeniyle kesinlikle yapılmamalıdır.",
+  "ayirici": [
+   {
+    "terim": "Farenjit",
+    "aciklama": "Boğaz kültürü tanı için standarttır."
+   },
+   {
+    "terim": "Larenjit",
+    "aciklama": "Genellikle viral etkenli, kültür gerekmez."
+   }
+  ],
+  "kodlama": "Epiglottit = Dokunma, tıkanır.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-DE6BA5CC",
+  "anki_guid": "h;K*eOB`vX",
+  "upstream_nid": 1793953621935,
+  "status": "raw",
+  "text": "Parvoviridae ailesine mensup olan ve çocuklarda bronşiyolit ile pnömoni gibi alt solunum yolu enfeksiyonlarına yol açan tek zincirli DNA virüsü {{c1::Bocavirüs::Mikroorganizma / Virülans / Tanı}}'dur.",
+  "spot": "Solunum epiteline tropizm gösteren zarfsız ssDNA virüsü olup solunum sekresyonları ile bulaşır.",
+  "ayirici": [
+   {
+    "terim": "Bocavirüs",
+    "aciklama": "Parvoviridae üyesi, tek zincirli DNA, solunum yolu enfeksiyonu etkeni"
+   },
+   {
+    "terim": "RSV",
+    "aciklama": "Paramiyoksovirüs üyesi, RNA virüsü, bebeklerde bronşiyolitin 1 numaralı etkeni"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-083290C4",
+  "anki_guid": "skWQsrlP2r",
+  "upstream_nid": 1793955241895,
+  "status": "raw",
+  "text": "Kistik fibrozis patogenezinde {{c1::CFTR::Patolojik bulgu / Gen / Tümör}} genindeki mutasyon, epitel hücrelerinde {{c2::klor::İyon}} transport bozukluğuna neden olur.",
+  "spot": "CFTR mutasyonu klor kanallarını bozarak mukus viskozitesini artırır ve organ kanallarını tıkar.",
+  "ayirici": [
+   {
+    "terim": "Primer siliyer diskinezi",
+    "aciklama": "Siliyer hareket bozukluğu ile giden, tekrarlayan enfeksiyon tablosudur."
+   },
+   {
+    "terim": "Alfa-1 antitripsin eksikliği",
+    "aciklama": "Akciğer ve karaciğer tutulumu ile giden genetik hastalıktır."
+   }
+  ],
+  "kodlama": "CFTR = Klor kanalı (Ter testi ile tanı konur).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-D1A5700C",
+  "anki_guid": "wyxxyj,0xN",
+  "upstream_nid": 1793961391609,
+  "status": "raw",
+  "text": "Kistik fibrozis tedavisinde {{c1::İvakaftor::İlaç / Reseptör / Etki}}, kusurlu {{c2::CFTR::Kanal}} klor kanalının membran kondüktansını artıran bir protetör aktivatörüdür.",
+  "spot": "G551D mutasyonu gibi kapama kusuru gösteren transmembran konduktans düzenleyicisinin işlevini düzeltir.",
+  "ayirici": [
+   {
+    "terim": "Alternatif İlaç",
+    "aciklama": "Lumakaftor mutasyona uğramış proteini hücre yüzeyine taşır"
+   },
+   {
+    "terim": "Yan Etki",
+    "aciklama": "Öksürük ve üst solunum yolu enfeksiyonu yapabilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-FA14369C",
+  "anki_guid": "s6aRDb57gH",
+  "upstream_nid": 1793961451636,
+  "status": "raw",
+  "text": "Kistik fibrozis hastalarında CFTR proteinindeki mutasyonu düzelten {{c1::İvakaftor::İlaç / Reseptör / Etki}} etken maddesi kullanılır.",
+  "spot": "Kistik fibrozis hastalarında bozulmuş CFTR protein kanalının kapı fonksiyonunu düzeltir.",
+  "ayirici": [
+   {
+    "terim": "Lumakaftor",
+    "aciklama": "CFTR proteininin hücre yüzeyine taşınmasını sağlayan düzeltici ajandır."
+   },
+   {
+    "terim": "Tezakaftor",
+    "aciklama": "CFTR katlanma bozukluğunu düzelten diğer ivakaftor destekleyicisidir."
+   }
+  ],
+  "kodlama": "İvakaftor = CFTR potansiyatörü + Kistik fibrozis",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-7BF706CA",
+  "anki_guid": "AECQhh40!S",
+  "upstream_nid": 1794004681787,
+  "status": "raw",
+  "text": "Yabancı cisim aspirasyonu ve tümörler akciğerde {{c1::fokal::Klinik tanı / Belirteç / Tedavi}} bronşiektaziye yol açarken, kistik fibrozis ve immün yetmezlikler {{c2::diffüz::Klinik tanı / Belirteç / Tedavi}} bronşiektaziye neden olur.",
+  "spot": "Lokal tıkanıklıklar fokal bronşiektaziye yol açarken, sistemik hastalıklar akciğer genelinde diffüz tutulum yapar.",
+  "ayirici": [
+   {
+    "terim": "Yabancı cisim",
+    "aciklama": "Genellikle sağ ana bronşta fokal atelektazi ve bronşiektazi yapar."
+   },
+   {
+    "terim": "Kistik fibrozis",
+    "aciklama": "Ter testi pozitifliği ile karakterize diffüz bronşiektazi nedenidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::04_Solunum_Sistemi_ve_Hematopatoloji::01_Obstrüktif_Restriktif_Akciğer_Hastalıkları_ve_Akciğer_Tümörleri",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-DED6C072",
+  "anki_guid": "k?me3ae>vK",
+  "upstream_nid": 1794004681801,
+  "status": "raw",
+  "text": "Kistik fibroziste CFTR gen mutasyonu sonucu {{c1::ter bezlerinde::Klinik tanı / Belirteç / Tedavi}} klorür geri emilemezken, diğer ekzokrin bezlerde {{c2::klorür sekresyonu::Klinik tanı / Belirteç / Tedavi}} bozulur.",
+  "spot": "CFTR mutasyonu ter bezlerinde klorür emilimini engellerken solunum yollarında klorür ve su sekresyonunu bozar.",
+  "ayirici": [
+   {
+    "terim": "Psödobartter sendromu",
+    "aciklama": "Ter testinde yalancı yüksek klorür saptanan başka bir tablodur."
+   },
+   {
+    "terim": "Nefrojenik diyabet insipitus",
+    "aciklama": "Renal tübüler düzeyde su emilim bozukluğudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-162B5244",
+  "anki_guid": "s/v4uhA^$R",
+  "upstream_nid": 1794004711652,
+  "status": "raw",
+  "text": "Diffüz bronşiektazi gelişimine neden olan genetik hastalıklar arasında {{c1::kistik fibrozis::Klinik tanı / Belirteç / Tedavi}} ve {{c2::alfa-1 antitripsin eksikliği::Klinik tanı / Belirteç / Tedavi}} sayılabilir.",
+  "spot": "Bu hastalıklar mukosiliyer klirensi bozarak veya proteaz-antiproteaz dengesini değiştirerek bronş duvarında kalıcı hasara yol açar.",
+  "ayirici": [
+   {
+    "terim": "Kartagener sendromu",
+    "aciklama": "Genetik neden"
+   },
+   {
+    "terim": "Hipogamaglobulinemi",
+    "aciklama": "İmmün yetmezlik"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::01_SFT_Astım_KOAH_Bronşiektazi_ve_Solunum_Enfeksiyonları",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-D3B94D67",
+  "anki_guid": "iz(ipXb?:a",
+  "upstream_nid": 1794006800481,
+  "status": "raw",
+  "text": "Türkiye'de ulusal yenidoğan tarama programında {{c1::konjenital hipotiroidi::Pediatrik sendrom / Bulgular}}, {{c2::fenilketonüri::Pediatrik sendrom / Bulgular}}, {{c3::biyotinidaz eksikliği::Pediatrik sendrom / Bulgular}} ve {{c4::kistik fibrozis::Pediatrik sendrom / Bulgular}} yer alır.",
+  "spot": "Erken tanı ve tedavi ile önlenebilir zeka geriliği veya mortaliteyi azaltmak hedeflenir.",
+  "ayirici": [
+   {
+    "terim": "Nöroblastom",
+    "aciklama": "Rutin taramada yoktur."
+   },
+   {
+    "terim": "AIDS",
+    "aciklama": "Rutin taramada yoktur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-06E75760",
+  "anki_guid": "w~~xl!SCMn",
+  "upstream_nid": 1794006800486,
+  "status": "raw",
+  "text": "Konjenital hipotiroidi taramasında topuk kanında {{c1::TSH::Pediatrik sendrom / Bulgular}} düzeyi ölçülürken, kistik fibrozis taramasında {{c2::immünreaktif tripsinojen::Pediatrik sendrom / Bulgular}} düzeyi bakılır.",
+  "spot": "TSH yüksekliği hipotiroidiyi, tripsinojen yüksekliği ise pankreas kanallarındaki tıkanıklığı gösterir.",
+  "ayirici": [
+   {
+    "terim": "Fenilketonüri",
+    "aciklama": "Fenilalanin düzeyi ölçülür."
+   },
+   {
+    "terim": "Biyotinidaz eksikliği",
+    "aciklama": "Enzim aktivitesi ölçülür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-246BF231",
+  "anki_guid": "A`nhHNCbn1",
+  "upstream_nid": 1794006991971,
+  "status": "raw",
+  "text": "Kistik fibrozis, {{c1::klor kanalı::Protein}} bozukluğu nedeniyle sekresyonların koyulaşmasıyla karakterizedir, ancak genellikle {{c2::ilk 24 saatte::Zaman}} solunum sıkıntısı yapması beklenmez.",
+  "spot": "Kistik fibrozis kronik bir süreçtir; mukus tıkaçları zamanla oluşur, bu nedenle doğumda RDS gibi akut tablo yapmaz.",
+  "ayirici": [
+   {
+    "terim": "Primer silier diskinezi",
+    "aciklama": "Kartagener sendromu ile ilişkili olabilir."
+   },
+   {
+    "terim": "Konjenital pnömoni",
+    "aciklama": "İlk 24 saatte solunum sıkıntısı yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-730C06A4",
+  "anki_guid": "p{WANgmq2!",
+  "upstream_nid": 1794007171845,
+  "status": "raw",
+  "text": "Rh uyuşmazlığından korunmak amacıyla duyarlanmamış Rh negatif gebelere {{c1::28-32. gestasyon haftasında::Zamanlama}} rutin olarak Anti-D immünglobulin uygulanır.",
+  "spot": "Bu profilaktik yaklaşım maternal immünizasyonu ve fetal eritrosit yıkımını engeller.",
+  "ayirici": [
+   {
+    "terim": "Doğum sonrası",
+    "aciklama": "Bebek Rh pozitifse tekrar yapılır"
+   },
+   {
+    "terim": "Amniyosentez öncesi",
+    "aciklama": "Ek doz gerekebilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-5632210A",
+  "anki_guid": "F>7uN<Xu0+",
+  "upstream_nid": 1794007171860,
+  "status": "raw",
+  "text": "Anti-D immünglobulin uygulamasının temel etki mekanizması annede Rh pozitif eritrositlere karşı {{c1::antikor üretimini engellemek::Pediatrik sendrom / Bulgular}} şeklinde özetlenir.",
+  "spot": "Anti-D antikorları, annenin bağışıklık sistemini fetal eritrositlere karşı duyarsızlaştırır.",
+  "ayirici": [
+   {
+    "terim": "İVİG",
+    "aciklama": "Hemolizi azaltmak için kullanılır, antikor üretimini engellemez."
+   },
+   {
+    "terim": "Fototerapi",
+    "aciklama": "Bilirubini suda çözünür hale getirir."
+   }
+  ],
+  "kodlama": "Anti-D = İmmün tolerans.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-3FE91F5E",
+  "anki_guid": "e)?gap(Xdp",
+  "upstream_nid": 1794007201830,
+  "status": "raw",
+  "text": "Yenidoğan döneminde görülen kistik fibrozis hastalığı erken dönemde bulgu vermezken, ilerleyen süreçte {{c1::direkt hiperbilirubinemi::Komplikasyon}} tablosuna yol açabilen nadir durumlardan biridir.",
+  "spot": "Safra kanallarının mukusla tıkanması sonucu sekonder kolestaz gelişebilir.",
+  "ayirici": [
+   {
+    "terim": "Sepsis",
+    "aciklama": "Hem direkt hem indirek artış yapabilir"
+   },
+   {
+    "terim": "Biliyer atrezi",
+    "aciklama": "Doğrudan direkt artışa neden olur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-4CDA07A3",
+  "anki_guid": "moxgr}Lax-",
+  "upstream_nid": 1794007235709,
+  "status": "raw",
+  "text": "Yenidoğanın geç başlangıçlı hemorajik hastalığı hayatın {{c1::1-6 ay::Zaman Aralığı}} aralığında görülür ve en sık eşlik eden bulgu {{c2::intrakraniyal kanama::Klinik Bulgusu}} tablosudur.",
+  "spot": "Genellikle altta yatan malabsorpsiyon, kistik fibrozis veya kolestatik karaciğer hastalıkları etkendir.",
+  "ayirici": [
+   {
+    "terim": "Risk Faktörleri",
+    "aciklama": "Biliyer atrezi, kistik fibrozis, hepatit"
+   },
+   {
+    "terim": "Sık Bölge",
+    "aciklama": "İntrakraniyal ve kütanöz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-037C7068",
+  "anki_guid": "e6(ZZ!x[a_",
+  "upstream_nid": 1794007419590,
+  "status": "raw",
+  "text": "Pierre Robin sendromunun majör triadı, mikrognatisi, glossopitozu ve bunlara ikincil olarak gelişen {{c1::yarık damak::Anatomi Patolojisi}} bulgusudur.",
+  "spot": "Mandibulanın geride kalması dilin arkaya düşmesine ve üst solunum yolu obstrüksiyonuna yol açar.",
+  "ayirici": [
+   {
+    "terim": "Tracheomalazi",
+    "aciklama": "Üst solunum yolu darlıklarında sekonder gelişebilir."
+   },
+   {
+    "terim": "Potter Sekansı",
+    "aciklama": "Yüz basıklığı ve akciğer hipoplazisi yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-BE34639D",
+  "anki_guid": "wQ~i{Ded/D",
+  "upstream_nid": 1794007471721,
+  "status": "raw",
+  "text": "Ev içinde ailesiyle rahat konuşurken yabancı ortamlarda ve okulda konuşmama durumu {{c1::selektif mutizm::Psikiyatrik Bozukluk}} tanısını düşündürür.",
+  "spot": "Genellikle altta yatan sosyal anksiyete bozukluğunun bir belirtisidir ve en az 1 ay süreyle devam etmelidir.",
+  "ayirici": [
+   {
+    "terim": "Otizm spektrum bozukluğu",
+    "aciklama": "Her ortamda iletişim problemleri ve sosyal etkileşim kusuru vardır."
+   },
+   {
+    "terim": "İşitme azlığı",
+    "aciklama": "Evde de işitme ve konuşma sorunlarına yol açar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-A5FBBD9C",
+  "anki_guid": "C*6%VunhnF",
+  "upstream_nid": 1794007921779,
+  "status": "raw",
+  "text": "İzole H tipi trakeözofageal fistülü olan bebeklerde klinik bulguların geç ve hafif olmasının nedeni, {{c1::özofagus pasajının açık olması::Pediatrik sendrom / Bulgular}} nedeniyle beslenmenin uzun süre tolere edilebilmesidir.",
+  "spot": "Açık pasaj sebebiyle aspire edilen içerik ve tekrarlayan pnömoniler ilerleyen aylarda fark edilir.",
+  "ayirici": [
+   {
+    "terim": "H tipi fistül",
+    "aciklama": "Geç tanı, tekrarlayan akciğer enfeksiyonu"
+   },
+   {
+    "terim": "Klasik atrezi",
+    "aciklama": "Doğum sonrası hemen salya ve siyanoz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-6529D029",
+  "anki_guid": "dP/=.fCzpI",
+  "upstream_nid": 1794007921823,
+  "status": "raw",
+  "text": "İntoksikasyon veya yabancı cisim yutma vakalarında komada olma, konvoklsiyon geçirme ve {{c1::hidrokarbon türevleri yutulmuş olması::Kontrendikasyon}} durumunda hastayı kusturmak kesinlikle kontrendikedir.",
+  "spot": "Hidrokarbon aspirasyonu kimyasal pnömoniye yol açabileceği için kusturma asla yapılmaz.",
+  "ayirici": [
+   {
+    "terim": "Hidrokarbon aspirasyonu",
+    "aciklama": "Kimyasal pnömoni riski"
+   },
+   {
+    "terim": "Kusma refleksi kayıp",
+    "aciklama": "Aspirasyon tehlikesi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-77AD57B1",
+  "anki_guid": "iseNqG[aPE",
+  "upstream_nid": 1794007921846,
+  "status": "raw",
+  "text": "Kistik fibrozis hastalarında görülen akciğer enfeksiyonlarına ek olarak eşlik eden en sık gastrointestinal bulgulardan biri {{c1::kronik ishal ve malnütrisyon::GİS Hastalığı}}dür.",
+  "spot": "Pankreas kanallarının tıkanması enzim salgısını bozarak ciddi malnütrisyona yol açar.",
+  "ayirici": [
+   {
+    "terim": "Çölyak hastalığı",
+    "aciklama": "Gluten duyarlılığına bağlı villus atrofisi ile malabsorpsiyon yapar."
+   },
+   {
+    "terim": "İnek sütü alerjisi",
+    "aciklama": "Genellikle kanlı dışkı ve mukus ile kendini gösterir."
+   }
+  ],
+  "kodlama": "CF = Pankreas yetmezliği + Kronik ishal",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-56F5D8DE",
+  "anki_guid": "OFBHG/pA:+",
+  "upstream_nid": 1794007951604,
+  "status": "raw",
+  "text": "Kistik fibrozisli yenidoğanlarda görülen {{c1::mekonyum ileusu::Pediatrik sendrom / Bulgular}}, terminal ileumun yapışkan mekonyum ile tıkanması sonucu oluşur ve {{c2::baryum lavmanında mikrolon::Radyolojik Bulgusu}} görüntüsü ile karakterizedir.",
+  "spot": "Mekonyumun aşırı viskoz olması distal bağırsaklarda obstrüksiyona yol açar.",
+  "ayirici": [
+   {
+    "terim": "İleal atrezi",
+    "aciklama": "Genellikle daha proksimal tıkanıklık."
+   },
+   {
+    "terim": "Aganglionik megakolon",
+    "aciklama": "Rektal biyopsi ile tanı konur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-83024D8B",
+  "anki_guid": "q2[I!AlBv[",
+  "upstream_nid": 1794008011651,
+  "status": "raw",
+  "text": "Kistik fibrozis hastalarında {{c1::ekzokrin pankreas::Pediatrik sendrom / Bulgular}} yetmezliği nedeniyle yağ ve protein emilimi bozulur, bu da {{c2::hipoproteinemi ve ödem::Klinik Bulgular}} ile sonuçlanabilir.",
+  "spot": "Pankreatik enzim eksikliği yağ sindirimini bozarak malabsorbsiyon ve hipoproteinemik ödeme neden olur.",
+  "ayirici": [
+   {
+    "terim": "Shwachman-Diamond",
+    "aciklama": "Pankreas yetmezliği ile birlikte nötropeni ve iskelet anomalileri."
+   },
+   {
+    "terim": "Johanson-Blizzard",
+    "aciklama": "Pankreas yetmezliği ile birlikte nazal kanat hipoplazisi ve sağırlık."
+   }
+  ],
+  "kodlama": "CFTR mutasyonu = Terde klor yüksekliği + Pankreas yetmezliği.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-98D26C86",
+  "anki_guid": "nmz^yCV8YM",
+  "upstream_nid": 1794008131668,
+  "status": "raw",
+  "text": "Wilson hastalığı ayırıcı tanısında yer alan {{c1::ADEM::Pediatrik sendrom / Bulgular}}, genellikle {{c2::viral enfeksiyon veya aşı::Etiyoloji}} sonrası gelişen akut nörolojik tablodur.",
+  "spot": "ADEM, santral sinir sisteminde enfeksiyon sonrası gelişen akut demiyelinizan bir inflamatuar süreçtir.",
+  "ayirici": [
+   {
+    "terim": "Wilson hastalığı",
+    "aciklama": "Bakır birikimi ile seyreden kronik nörolojik tablo."
+   },
+   {
+    "terim": "ADEM",
+    "aciklama": "Viral enfeksiyon sonrası gelişen akut demiyelinizasyon."
+   }
+  ],
+  "kodlama": "ADEM = Akut + Demiyelinizan + Enfeksiyon sonrası.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-63F1F69F",
+  "anki_guid": "u`KkRZwxjU",
+  "upstream_nid": 1794008521772,
+  "status": "raw",
+  "text": "Üst solunum yolu enfeksiyonu veya aşılama sonrası gelişen {{c1::ADEM::Pediatrik sendrom / Bulgular}}, tedavide {{c2::yüksek doz IV metilprednizolon::Pediatrik sendrom / Bulgular}} yanıtı ile karakterizedir.",
+  "spot": "İmmün aracılı, monofazik, demiyelinizan bir santral sinir sistemi hastalığıdır.",
+  "ayirici": [
+   {
+    "terim": "BOS bulgusu",
+    "aciklama": "Monositik ve lenfositik pleositoz"
+   },
+   {
+    "terim": "MRI bulgusu",
+    "aciklama": "T2'de yaygın beyaz cevher lezyonları"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-5140AF0D",
+  "anki_guid": "cjZp2|KCZt",
+  "upstream_nid": 1794008551590,
+  "status": "raw",
+  "text": "Aseptik menenjitte BOS bulguları; {{c1::lenfositik pleositoz::BOS bulgusu}} ve {{c2::normal glukoz::BOS bulgusu}} düzeyi ile karakterizedir.",
+  "spot": "Bakteriyel menenjitten farklı olarak glukoz düzeyi korunur ve hücre hakimiyeti lenfositlerdedir.",
+  "ayirici": [
+   {
+    "terim": "Bakteriyel menenjit",
+    "aciklama": "Düşük glukoz, yüksek nötrofil"
+   },
+   {
+    "terim": "Tüberküloz menenjit",
+    "aciklama": "Çok düşük glukoz, yüksek protein"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-A70FF298",
+  "anki_guid": "HFF2Jw62QR",
+  "upstream_nid": 1794008851611,
+  "status": "raw",
+  "text": "Enfektif endokardit tanısında {{c1::iki ayrı kültürde::Mikrobiyolojik Kriter}} tipik mikroorganizma üremesi {{c2::majör kriter::Tanı Kriteri}} olarak kabul edilir.",
+  "spot": "Duke kriterlerine göre majör kriterler kan kültürü ve ekokardiyografik bulgulardır.",
+  "ayirici": [
+   {
+    "terim": "Osler nodülü",
+    "aciklama": "Minör kriter"
+   },
+   {
+    "terim": "Roth lekesi",
+    "aciklama": "Minör kriter"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-2CEA921A",
+  "anki_guid": "PzMGLHRy`=",
+  "upstream_nid": 1794008851620,
+  "status": "raw",
+  "text": "Enfektif endokarditte {{c1::kompleman C3::İmmünolojik Parametre}} seviyelerinde düşüş görülmesi {{c2::nefrit::Klinik Tablo}} gelişimi ile ilişkilidir.",
+  "spot": "Enfektif endokarditte immün kompleks birikimi kompleman tüketimine ve glomerülonefrit tablosuna yol açar.",
+  "ayirici": [
+   {
+    "terim": "Post-streptokokal GN",
+    "aciklama": "Boğaz enfeksiyonu sonrası gelişen, C3 düşüklüğü ile seyreden nefrit."
+   },
+   {
+    "terim": "Lupus Nefriti",
+    "aciklama": "C3 ve C4 düşüklüğü ile seyreden sistemik otoimmün hastalık."
+   }
+  ],
+  "kodlama": "Endokardit + C3 düşüklüğü = İmmün kompleks kaynaklı nefrit.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-DCB4AEC4",
+  "anki_guid": "u2f]T?j8KQ",
+  "upstream_nid": 1794009021538,
+  "status": "raw",
+  "text": "Ani gelişen solunum sıkıntısı, etkilenen tarafta solunum seslerinin alınamaması ve trakeal şift ile karakterize klinik tabloda en olası tanı {{c1::tansiyon pnömotoraks::Acil Durum}} olarak değerlendirilmelidir.",
+  "spot": "Plevral boşlukta hava birikimi sonucu mediastinal yapıların karşı tarafa itilmesi ve venöz dönüşün engellenmesi ile şok gelişir.",
+  "ayirici": [
+   {
+    "terim": "Kardiyak tamponad",
+    "aciklama": "Venöz dolgunluk ve kalp seslerinin derinden gelmesi"
+   },
+   {
+    "terim": "Masif hemotoraks",
+    "aciklama": "Matite ile karakterize"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-9E49601B",
+  "anki_guid": "dIJ3>R9:q]",
+  "upstream_nid": 1794009021543,
+  "status": "raw",
+  "text": "Tekrarlayan sinüzit, otit, pnömoni öyküsü olan ve akciğer grafisinde dekstrokardi saptanan bir hastada öncelikle {{c1::primer siliyer diskinezi::Genetik Hastalık}} düşünülmelidir.",
+  "spot": "Siliyer hareket bozukluğu mukosiliyer klirensi bozarak kronik enfeksiyonlara ve situs inversus tablosuna yol açar.",
+  "ayirici": [
+   {
+    "terim": "Kartagener sendromu",
+    "aciklama": "Situs inversus + bronşiektazi + sinüzit"
+   },
+   {
+    "terim": "Kistik fibrozis",
+    "aciklama": "Ter testi ile tanı konur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-30C30ADE",
+  "anki_guid": "Q4]z[N+~}f",
+  "upstream_nid": 1794009051241,
+  "status": "raw",
+  "text": "{{c1::Kartagener sendromu::Klinik tablo / Hastalık}}; situs inversus, kronik sinüzit ve {{c2::bronşektazi::Akciğer Patolojisi}} triadı ile karakterizedir.",
+  "spot": "Siliyer dynein kollarındaki defekt sonucu mukosiliyer klirensin bozulması, tekrarlayan solunum yolu enfeksiyonlarına ve organ yerleşim anomalilerine yol açar.",
+  "ayirici": [
+   {
+    "terim": "Kistik Fibrozis",
+    "aciklama": "Steatore ve nazal polip eşlik eder, situs inversus görülmez."
+   },
+   {
+    "terim": "Primer Silier Diskinezi",
+    "aciklama": "Erkeklerde infertilite (hareketsiz sperm) sıktır."
+   }
+  ],
+  "kodlama": "Situs inversus + sinüzit + bronşektazi",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::02_Hücre_Organelleri_Hücre_İskeleti_ve_Hücre_Döngüsü",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-CC94CE92",
+  "anki_guid": "sH9ey$HIn;",
+  "upstream_nid": 1794009071498,
+  "status": "raw",
+  "text": "Aşılanmamış çocuklarda {{c1::akut epiglottit::Pediatrik sendrom / Bulgular}} tablosunun en sık etkeni {{c2::Haemophilus influenza tip B::Mikroorganizma}} olarak bilinmektedir.",
+  "spot": "İnvaziv H. influenza tip B, aşılanma ile %99 oranında azalmıştır; günümüzde diğer ajanlar daha sık görülmektedir.",
+  "ayirici": [
+   {
+    "terim": "Streptococcus pneumoniae",
+    "aciklama": "Epiglottit etkeni olabilir"
+   },
+   {
+    "terim": "Neisseria meningitidis",
+    "aciklama": "Epiglottit etkeni olabilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::03_Gram_Negatif_Bakteriler_Mikobakteriler_ve_Spiroketler::01_Neisseria_Haemophilus_Bordetella_Brucella_ve_Zoonozlar",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-50310C97",
+  "anki_guid": "C[og<Ju~33",
+  "upstream_nid": 1794009071503,
+  "status": "raw",
+  "text": "Akut epiglottit tanısı alan hastada {{c1::baş parmak::Radyolojik bulgu}} görünümü {{c2::yan boyun grafisi::Tanı yöntemi}} ile saptanır.",
+  "spot": "Epiglottisin şişmesi ve büyümesi, hava yolunu daraltarak tipik parmak bir gölge oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Nazotrakeal entübasyon",
+    "aciklama": "İlk basamak tedavi"
+   },
+   {
+    "terim": "Rasemik epinefrin",
+    "aciklama": "Epiglottitte yeri yoktur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-602D0D7C",
+  "anki_guid": "JZ1]kK2d0L",
+  "upstream_nid": 1794009071518,
+  "status": "raw",
+  "text": "Geceleri aniden başlayan havlar tarzda öksürük ve {{c1::aseptomatik gündüz seyri::Klinik özellik}} {{c2::spazmodik krup::Pediatrik sendrom / Bulgular}} için tipiktir.",
+  "spot": "Enfeksiyon bulgusu olmaması ve tekrarlayıcı ataklar spazmodik krup tanısını destekler.",
+  "ayirici": [
+   {
+    "terim": "Akut laringotrakeit",
+    "aciklama": "Enfeksiyon bulguları belirgindir"
+   },
+   {
+    "terim": "Yabancı cisim aspirasyonu",
+    "aciklama": "Ani başlangıçlıdır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-2AEAFA92",
+  "anki_guid": "O]h>qwWgCg",
+  "upstream_nid": 1794009071533,
+  "status": "raw",
+  "text": "Bronşiolit tedavisinde {{c1::destek tedavisi::Pediatrik sendrom / Bulgular}} esastır; {{c2::kortikosteroid::Pediatrik sendrom / Bulgular}} ve bronkodilatörlerin rutin kullanımı tartışmalıdır.",
+  "spot": "Hava yolu obstrüksiyonu ödem ve inflamasyona bağlıdır, bu nedenle bronkodilatör yanıtı düşüktür.",
+  "ayirici": [
+   {
+    "terim": "Asiklovir",
+    "aciklama": "Bronşiolit tedavisinde yeri yoktur"
+   },
+   {
+    "terim": "IV sıvı",
+    "aciklama": "Hidrasyon için gereklidir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-6EC87C8B",
+  "anki_guid": "EG|Y5[fKdO",
+  "upstream_nid": 1794009071569,
+  "status": "raw",
+  "text": "İnfluenza komplikasyonları açısından {{c1::adölesan gebeler::Risk grubu}} ve {{c2::uzun süreli aspirin kullananlar::Risk grubu}} yüksek riskli kabul edilir.",
+  "spot": "Bu gruplarda influenza enfeksiyonu ağır seyredebilir, oseltamivir tedavisi düşünülmelidir.",
+  "ayirici": [
+   {
+    "terim": "İmmünsüprese hastalar",
+    "aciklama": "Yüksek risk grubu"
+   },
+   {
+    "terim": "Morbid obez hastalar",
+    "aciklama": "Yüksek risk grubu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-A7B0A75B",
+  "anki_guid": "F>|~5uz&qx",
+  "upstream_nid": 1794009071582,
+  "status": "raw",
+  "text": "Grup A beta hemolitik streptokok farenjitinde {{c1::yumuşak damakta peteşi::Fizik muayene}} varlığı tanıyı destekleyen önemli bir bulgudur.",
+  "spot": "Öksürük ve ses kısıklığı varlığı streptokok farenjitinden uzaklaştırır.",
+  "ayirici": [
+   {
+    "terim": "Diyare",
+    "aciklama": "Streptokok farenjitinde beklenmez"
+   },
+   {
+    "terim": "Seröz burun akıntısı",
+    "aciklama": "Viral enfeksiyonu düşündürür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-E2821D70",
+  "anki_guid": "x=m1#$^?cK",
+  "upstream_nid": 1794009071611,
+  "status": "raw",
+  "text": "Akut epiglottitli hastada {{c1::nazotrakeal entübasyon::Pediatrik sendrom / Bulgular}} hava yolu güvenliğini sağlamak için {{c2::ilk basamak::Tedavi aşaması}} olarak uygulanmalıdır.",
+  "spot": "Epiglottit, hızlı ilerleyen hava yolu obstrüksiyonu nedeniyle acil müdahale gerektirir.",
+  "ayirici": [
+   {
+    "terim": "Sefotaksim",
+    "aciklama": "Antibiyotik tedavisi"
+   },
+   {
+    "terim": "Ampisilin-sulbaktam",
+    "aciklama": "Antibiyotik tedavisi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-72788C39",
+  "anki_guid": "hV#B&lqW8!",
+  "upstream_nid": 1794009071622,
+  "status": "raw",
+  "text": "Krup hastalarında {{c1::anteroposterior boyun grafisi::Tanı yöntemi}} ile {{c2::kalem ucu::Radyolojik bulgu}} tarzında subglottik daralma görülebilir.",
+  "spot": "Subglottik ödem, hava yolu darlığına ve stridora neden olur.",
+  "ayirici": [
+   {
+    "terim": "Soğuk buhar",
+    "aciklama": "Semptomatik tedavi"
+   },
+   {
+    "terim": "Deksametazon",
+    "aciklama": "Kortikosteroid tedavisi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-EA804ACD",
+  "anki_guid": "lYf3crE%H2",
+  "upstream_nid": 1794009101679,
+  "status": "raw",
+  "text": "Dört yaş altındaki çocuklarda ani başlangıçlı solunum sıkıntısı ve tek taraflı akciğer bulguları varlığında ilk akla gelmesi gereken tanı {{c1::yabancı cisim aspirasyonu::Pediatrik sendrom / Bulgular}} olmalıdır.",
+  "spot": "Yabancı cisim, bronş lümenini tıkayarak obstrüktif amfizem veya atelektaziye yol açar; sağ ana bronşun trakeanın daha dikey bir uzantısı olması nedeniyle aspirasyon sağ tarafta daha sıktır.",
+  "ayirici": [
+   {
+    "terim": "Epiglottit",
+    "aciklama": "Yüksek ateş ve stridor ile seyreder."
+   },
+   {
+    "terim": "Laringomalazi",
+    "aciklama": "Yenidoğanlarda kronik stridor nedenidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::04_Solunum_Sistemi_ve_Hematopatoloji::01_Obstrüktif_Restriktif_Akciğer_Hastalıkları_ve_Akciğer_Tümörleri",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-A7DFC0A7",
+  "anki_guid": "m~5X6x:T_R",
+  "upstream_nid": 1794009101769,
+  "status": "raw",
+  "text": "Çocukluk çağında atelektazi nedenleri arasında {{c1::plevral efüzyon::Pediatrik sendrom / Bulgular}}, {{c2::pnömotoraks::Pediatrik sendrom / Bulgular}}, {{c3::intratorasik tümörler::Pediatrik sendrom / Bulgular}} ve {{c4::yabancı cisim aspirasyonu::Pediatrik sendrom / Bulgular}} yer alır.",
+  "spot": "Atelektazi, distal hava yollarının yeterince ekspanse olamaması veya hava giriş çıkışının tam tıkanması sonucu gelişen akciğer kollapsıdır.",
+  "ayirici": [
+   {
+    "terim": "Alfa-1 antitripsin eksikliği",
+    "aciklama": "Genellikle panasiner amfizeme yol açar, atelektazi nedeni değildir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-18BC65A5",
+  "anki_guid": "Kj7hF9aMr1",
+  "upstream_nid": 1794009101775,
+  "status": "raw",
+  "text": "Yabancı cisim aspirasyonu şüphesi olan çocuklarda kesin tanı ve tedavi için {{c1::rijid bronkoskopi::İşlem}} uygulanması en uygun yaklaşımdır.",
+  "spot": "Rijid bronkoskopi, havayolunun tam tıkanma riski olan vakalarda hem tanısal hem de terapötik olarak altın standarttır.",
+  "ayirici": [
+   {
+    "terim": "Fleksibl bronkoskopi",
+    "aciklama": "Genellikle elektif durumlarda tercih edilir."
+   },
+   {
+    "terim": "Bilgisayarlı tomografi",
+    "aciklama": "Tanısal amaçlı kullanılabilir ancak tedavi edici değildir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::01_Hücre_Hasarı_İnflamasyon_Onarım_ve_Hemodinamik_Bozukluklar::02_Akut_Kronik_İnflamasyon_Doku_Onarımı_ve_Hemodinamik_Bozukluklar",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-C857E28E",
+  "anki_guid": "h|n^A!ssWh",
+  "upstream_nid": 1794009101780,
+  "status": "raw",
+  "text": "Kistik fibrozis tanısı için ter bezlerindeki {{c1::sodyum::İyon}} ve {{c2::klor::İyon}} emilim bozukluğuna bağlı olarak ter testinde klor konsantrasyonunun yüksek olması beklenir.",
+  "spot": "CFTR proteinindeki mutasyon, klor kanallarının fonksiyonunu bozarak terde tuz kaybına ve ter testinde pozitifliğe yol açar.",
+  "ayirici": [
+   {
+    "terim": "Normal ter klor düzeyi",
+    "aciklama": "30 mmol/lt altı."
+   },
+   {
+    "terim": "Kistik fibrozis şüpheli düzey",
+    "aciklama": "60 mmol/lt üzeri."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-83FC8FA6",
+  "anki_guid": "PRF94Y(tDE",
+  "upstream_nid": 1794009101787,
+  "status": "raw",
+  "text": "Kistik fibrozis tedavisinde kullanılan {{c1::ivakaftor::Pediatrik sendrom / Bulgular}}, {{c2::CFTR modülatörü::Pediatrik sendrom / Bulgular}} olarak görev yaparak mutant proteinin aktivitesini düzeltir.",
+  "spot": "CFTR modülatörleri, genetik mutasyonun tipine göre (class 3, 4 veya F508del) proteinin membran yüzeyindeki fonksiyonunu artırır.",
+  "ayirici": [
+   {
+    "terim": "Pulmozin",
+    "aciklama": "Balgamdaki DNA'yı parçalayan mukolitik ajandır."
+   },
+   {
+    "terim": "Kolistin",
+    "aciklama": "Pseudomonas kolonizasyonu tedavisinde kullanılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-236B3EB4",
+  "anki_guid": "cW*i>)Mu7b",
+  "upstream_nid": 1794009101793,
+  "status": "raw",
+  "text": "Kistik fibrozisli hastalarda görülen {{c1::mekonyum ileusu::Klinik}}, {{c2::rektal prolapsus::Klinik}} ve {{c3::hipokloremik metabolik alkaloz::Klinik}} tipik klinik bulgulardır.",
+  "spot": "Kronik klor kaybı ve ekzokrin pankreas yetmezliği, kistik fibrozisin multisistemik tutulumunun temelini oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Peteşi ve purpuralar",
+    "aciklama": "Kistik fibrozis için tipik bir bulgu değildir."
+   },
+   {
+    "terim": "Bilier siroz",
+    "aciklama": "Safra stazına bağlı gelişebilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-321E8B10",
+  "anki_guid": "FH.;F+TnvS",
+  "upstream_nid": 1794009131650,
+  "status": "raw",
+  "text": "Kistik fibrozis tanısı için {{c1::ter testi::Tanı Yöntemi}} pozitifliği veya {{c2::genetik analiz::Tanı Yöntemi}} ile iki mutasyonun saptanması gereklidir.",
+  "spot": "Kistik fibrozis, CFTR gen mutasyonu sonucu klor kanallarının çalışmamasıyla karakterize otozomal resesif bir hastalıktır.",
+  "ayirici": [
+   {
+    "terim": "Nazal potansiyel fark",
+    "aciklama": "Tanısal yöntemlerden biri"
+   },
+   {
+    "terim": "Ter testi",
+    "aciklama": "En sık kullanılan tarama testi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-DCCE87F5",
+  "anki_guid": "r9cUpPn627",
+  "upstream_nid": 1794009131741,
+  "status": "raw",
+  "text": "Kistik fibrozisli hastalarda {{c1::mekonyum ileusu::Klinik Bulgular}} yenidoğan döneminde en sık görülen gastrointestinal prezentasyondur.",
+  "spot": "İnce bağırsak lümenindeki koyu ve yapışkan mukus tıkanıklığı mekanik obstrüksiyona yol açar.",
+  "ayirici": [
+   {
+    "terim": "Rektal prolapsus",
+    "aciklama": "KF'de görülebilen bir diğer GI bulgu"
+   },
+   {
+    "terim": "İntusepsiyon",
+    "aciklama": "KF'de görülebilen bir diğer GI komplikasyon"
+   }
+  ],
+  "kodlama": "Yenidoğanda mekonyum ileusu = KF.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-6AE56547",
+  "anki_guid": "K63jn]wI&b",
+  "upstream_nid": 1794009131747,
+  "status": "raw",
+  "text": "Kistik fibrozisli çocuklarda {{c1::Staphylococcus aureus::Mikroorganizma}} yaşamın ilk iki yılında balgamda en sık izole edilen patojendir.",
+  "spot": "Erken dönemde hava yollarındaki mukus birikimi stafilokokal kolonizasyon için uygun ortam sağlar.",
+  "ayirici": [
+   {
+    "terim": "Pseudomonas aeruginosa",
+    "aciklama": "İleri yaşlarda en sık etken"
+   },
+   {
+    "terim": "Burkholderia cepacia",
+    "aciklama": "KF'de kötü prognoz göstergesi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::02_Gram_Pozitif_Bakteriler::01_Staphylococcus_ve_Streptococcus_Türleri",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-FE6B2FCD",
+  "anki_guid": "mq,V%%3Tt;",
+  "upstream_nid": 1794009131758,
+  "status": "raw",
+  "text": "Kistik fibrozisli hastalarda {{c1::E vitamini::Pediatrik sendrom / Bulgular}} eksikliği periferik nöropati, hemolitik anemi ve serebellar ataksiye yol açabilir.",
+  "spot": "Pankreas yetmezliğine bağlı yağ malabsorbsiyonu, yağda eriyen vitaminlerin emilimini bozar.",
+  "ayirici": [
+   {
+    "terim": "A vitamini",
+    "aciklama": "Gece körlüğü ve epitel hasarı"
+   },
+   {
+    "terim": "D vitamini",
+    "aciklama": "Raşitizm ve kemik mineralizasyon bozukluğu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-51702235",
+  "anki_guid": "P>OKMn(@*P",
+  "upstream_nid": 1794009131763,
+  "status": "raw",
+  "text": "Kistik fibrozisli hastaların beslenmesinde {{c1::yüksek kalorili::Diyet}} ve {{c2::yağdan zengin::Diyet}} diyet ile birlikte tuz desteği önerilir.",
+  "spot": "Pankreatik enzim yetmezliği nedeniyle malabsorbsiyonu kompanse etmek için yüksek enerji alımı şarttır.",
+  "ayirici": [
+   {
+    "terim": "Protein",
+    "aciklama": "Yüksek oranda verilmelidir"
+   },
+   {
+    "terim": "Tuz",
+    "aciklama": "Terle kayıp nedeniyle eklenmelidir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-677C751D",
+  "anki_guid": "isJ%g7DhH<",
+  "upstream_nid": 1794009131768,
+  "status": "raw",
+  "text": "Kistik fibroziste {{c1::nazal polip::Klinik Bulgular}} ve {{c2::rektal prolapsus::Klinik Bulgular}} varlığı, tanıda mutlaka akla getirilmelidir.",
+  "spot": "Mukus kıvamındaki artış, nazal mukoza ve rektal bölgede yapısal sorunlara neden olur.",
+  "ayirici": [
+   {
+    "terim": "Bronşiektazi",
+    "aciklama": "KF'nin en sık akciğer komplikasyonu"
+   },
+   {
+    "terim": "Ateletazi",
+    "aciklama": "KF'de sık görülen radyolojik bulgu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-EBEAEC0A",
+  "anki_guid": "Qh9GRRfg{6",
+  "upstream_nid": 1794009131774,
+  "status": "raw",
+  "text": "Kistik fibrozis {{c1::otozomal resesif::Kalıtım}} geçişli olup, {{c2::7. kromozom::Genetik}} üzerindeki CFTR genindeki mutasyonla oluşur.",
+  "spot": "Klor kanallarındaki defekt, epitel yüzeylerinde sıvı ve elektrolit dengesizliğine yol açar.",
+  "ayirici": [
+   {
+    "terim": "X'e bağlı resesif",
+    "aciklama": "G6PD eksikliği geçişi"
+   },
+   {
+    "terim": "Multifaktöryel",
+    "aciklama": "Birçok kronik hastalık geçişi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-7248DC66",
+  "anki_guid": "hnvTt>S$Ud",
+  "upstream_nid": 1794009131780,
+  "status": "raw",
+  "text": "Kistik fibrozisli hastalarda {{c1::bronşiektazi::Akciğer Komplikasyonu}} kronik enfeksiyon ve mukus tıkanıklığına bağlı gelişen en sık komplikasyondur.",
+  "spot": "Tekrarlayan enfeksiyonlar hava yolu duvarında kalıcı hasar ve dilatasyon oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Pnömotoraks",
+    "aciklama": "KF'de görülebilen ciddi komplikasyon"
+   },
+   {
+    "terim": "Hemoptizi",
+    "aciklama": "Bronşiektaziye bağlı gelişebilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::01_SFT_Astım_KOAH_Bronşiektazi_ve_Solunum_Enfeksiyonları",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-68908E2C",
+  "anki_guid": ">Cl]*4V}2",
+  "upstream_nid": 1794009131785,
+  "status": "raw",
+  "text": "Kistik fibrozisli hastada {{c1::ter klor konsantrasyonu::Tanı Yöntemi}} artışı, hastalığın tanısında kullanılan en temel biyokimyasal göstergedir.",
+  "spot": "Klor kanallarının çalışmaması ter bezlerinde klorun geri emilimini engeller.",
+  "ayirici": [
+   {
+    "terim": "Nazal potansiyel fark",
+    "aciklama": "Alternatif tanı yöntemi"
+   },
+   {
+    "terim": "Genetik analiz",
+    "aciklama": "Mutasyon tayini"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-B5DEE719",
+  "anki_guid": "e@0;1`7!4=",
+  "upstream_nid": 1794009131790,
+  "status": "raw",
+  "text": "Bronşiolitis obliterans, {{c1::adenovirüs::Etyoloji}} gibi enfeksiyonlar sonrası gelişen, bronkodilatörlere yanıt vermeyen {{c2::sabit hava yolu obstrüksiyonu::Klinik Bulgular}} ile karakterizedir.",
+  "spot": "Terminal hava yollarındaki inflamasyon ve fibrozis lümeni daraltır.",
+  "ayirici": [
+   {
+    "terim": "Mycoplasma",
+    "aciklama": "Bronşiolitis obliterans etkeni olabilir"
+   },
+   {
+    "terim": "JRA",
+    "aciklama": "Bağ dokusu hastalıkları da neden olabilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-3FF48E0E",
+  "anki_guid": "nVcpy}yGFR",
+  "upstream_nid": 1794009131795,
+  "status": "raw",
+  "text": "Kistik fibrozisli çocukta {{c1::yağ malabsorbsiyonu::Klinik Bulgular}} dışkıda yağ artışı ve steatore ile kendini gösterir.",
+  "spot": "Pankreatik lipaz eksikliği yağların sindirilmesini engeller.",
+  "ayirici": [
+   {
+    "terim": "Laktoz intoleransı",
+    "aciklama": "Karbonhidrat malabsorbsiyonu"
+   },
+   {
+    "terim": "Akrodermatitis enteropatika",
+    "aciklama": "Çinko eksikliği"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-6DCABBE7",
+  "anki_guid": "AHGi:WW[!;",
+  "upstream_nid": 1794009131799,
+  "status": "raw",
+  "text": "Kistik fibrozisli hastalarda {{c1::fokal biliyer siroz::Pediatrik sendrom / Bulgular}} görülebilen bir karaciğer tutulumudur.",
+  "spot": "Safra kanallarındaki mukus tıkanıklığı safra stazına ve sekonder hasara yol açar.",
+  "ayirici": [
+   {
+    "terim": "Kolesistit",
+    "aciklama": "KF'de görülebilen safra yolu sorunu"
+   },
+   {
+    "terim": "Portal hipertansiyon",
+    "aciklama": "Siroz komplikasyonu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::06_Karaciğer_Safra_Yolları_ve_Pankreas_Patolojisi::01_Hepatitler_Siroz_Metabolik_Hastalıklar_ve_Karaciğer_Tümörleri",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-493904BA",
+  "anki_guid": "pU.=lCw90j",
+  "upstream_nid": 1794009131804,
+  "status": "raw",
+  "text": "Kistik fibrozisli hastalarda {{c1::hemolitik anemi::Hematolojik Bulgular}} hastalığın beklenen bir bulgusu değildir.",
+  "spot": "KF esas olarak ekzokrin bezleri etkiler, hematolojik seri üzerinde doğrudan bir etkisi yoktur.",
+  "ayirici": [
+   {
+    "terim": "Sitopeni",
+    "aciklama": "KF'nin doğrudan bir bulgusu değildir"
+   },
+   {
+    "terim": "Hipoalbüminemi",
+    "aciklama": "Malnütrisyon sonucu gelişebilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-C8234FBA",
+  "anki_guid": "y{O$W{O%RB",
+  "upstream_nid": 1794009131809,
+  "status": "raw",
+  "text": "Kistik fibrozisli hastalarda {{c1::sodyum ve klor::Elektrolit}} kaybı terle artış gösterdiğinden diyetle tuz takviyesi yapılmalıdır.",
+  "spot": "Klor kanalı defekti ter bezlerinde elektrolitlerin geri emilimini bozar.",
+  "ayirici": [
+   {
+    "terim": "Potasyum",
+    "aciklama": "Terle kaybı KF'de ön planda değildir"
+   },
+   {
+    "terim": "Magnezyum",
+    "aciklama": "Rutin takviye gerekmez"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-34DD9997",
+  "anki_guid": "jxB)=R)?`4",
+  "upstream_nid": 1794009131815,
+  "status": "raw",
+  "text": "Kistik fibrozisli hastalarda {{c1::pankreatik enzim::Enzim}} tedavisi, yağ ve protein sindirimini sağlamak için gereklidir.",
+  "spot": "Pankreas kanallarının mukusla tıkanması enzimlerin duodenuma geçişini engeller.",
+  "ayirici": [
+   {
+    "terim": "Gastrostomi",
+    "aciklama": "Oral alım yetersizliğinde kullanılır"
+   },
+   {
+    "terim": "Bronkodilatör",
+    "aciklama": "Hava yolu obstrüksiyonunda kullanılır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::06_Kan_ve_İmmün_Sistem_Fizyolojisi::02_Trombositler_Hemostaz_Koagülasyon_ve_Fibrinoliz",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-18702408",
+  "anki_guid": "eGq@@QXh`t",
+  "upstream_nid": 1794009131820,
+  "status": "raw",
+  "text": "Kistik fibrozisli hastalarda {{c1::situs inversus::Klinik Bulgular}} ve {{c2::dekstrokardi::Klinik Bulgular}} primer silier diskinezi (Kartagener sendromu) ile ilişkilidir.",
+  "spot": "Silier hareket bozukluğu embriyolojik rotasyonu ve mukosiliyer temizliği bozar.",
+  "ayirici": [
+   {
+    "terim": "Nazal polip",
+    "aciklama": "KF'de daha sıktır"
+   },
+   {
+    "terim": "Bronşiektazi",
+    "aciklama": "Her iki hastalıkta da görülür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-9321DD24",
+  "anki_guid": "vO07etr<J2",
+  "upstream_nid": 1794009151730,
+  "status": "raw",
+  "text": "Yenidoğan döneminde {{c1::mekonyum ileusu::Pediatrik sendrom / Bulgular}} öyküsü ve tekrarlayan solunum yolu enfeksiyonları olan çocuklarda en olası tanı {{c2::kistik fibrozis::Pediatrik sendrom / Bulgular}} düşünülmelidir.",
+  "spot": "Klor kanalı disfonksiyonu sonucu oluşan koyu kıvamlı sekresyonlar, hem intestinal obstrüksiyona hem de akciğerlerde kronik enfeksiyonlara yol açar.",
+  "ayirici": [
+   {
+    "terim": "Primer siliyer diskinezi",
+    "aciklama": "Situs inversus ve dekstrokardi ile karakterizedir."
+   },
+   {
+    "terim": "Gastroözofageal reflü",
+    "aciklama": "Mekonyum ileusu yapmaz."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-A9B1A881",
+  "anki_guid": "h.Yji(09u_",
+  "upstream_nid": 1794009211591,
+  "status": "raw",
+  "text": "Çocukluk çağı bronşiektazi etiyolojisinde {{c1::yabancı cisim aspirasyonu::Etiyoloji}} ve {{c2::primer siliyer diskinezi::Etiyoloji}} gibi havayolu anatomisini bozan durumlar önemli rol oynar.",
+  "spot": "Tekrarlayan enfeksiyonlar ve havayolu obstrüksiyonu bronş duvarında kalıcı hasara yol açar.",
+  "ayirici": [
+   {
+    "terim": "Poland sendromu",
+    "aciklama": "Bronşiektazi etiyolojisinde yer almaz."
+   },
+   {
+    "terim": "Trakeoözofageal fistül",
+    "aciklama": "Tekrarlayan pnömoni ve bronşiektaziye neden olabilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-FA84C1BA",
+  "anki_guid": "fJs}<1b;ZW",
+  "upstream_nid": 1794009211615,
+  "status": "raw",
+  "text": "Tüberküloz plörezi tanısını destekleyen plevral sıvı bulgusu {{c1::lenfosit::Hücre tipi}} hakimiyeti ve {{c2::ADA::Pediatrik sendrom / Bulgular}} yüksekliğidir.",
+  "spot": "Tüberküloz plörezi, eksudatif karakterde olup genellikle saman sarısı renktedir.",
+  "ayirici": [
+   {
+    "terim": "LDH < 200 IU/L",
+    "aciklama": "Tüberküloz plörezi için beklenen bir bulgu değildir."
+   },
+   {
+    "terim": "pH > 7,20",
+    "aciklama": "Tüberküloz plörezide genellikle daha düşüktür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-CFC787D4",
+  "anki_guid": "y{$CU0bBC=",
+  "upstream_nid": 1794009211629,
+  "status": "raw",
+  "text": "Akciğer grafisinde {{c1::bronkovasküler görünümde artma::Radyoloji}} ve {{c2::kistik değişiklikler::Radyoloji}} bronşiektazi tanısını destekleyen bulgulardır.",
+  "spot": "Bronş duvarı kalınlaşması ve dilatasyon, grafide tipik 'ekmek içi' veya 'tramvay rayı' görünümü oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Atelektazi",
+    "aciklama": "Akciğer hacminde azalma ve opasite ile seyreder."
+   },
+   {
+    "terim": "Amfizem",
+    "aciklama": "Radyolüsensi artışı ile karakterizedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-997C92CB",
+  "anki_guid": "G#B}f.esLD",
+  "upstream_nid": 1794009331617,
+  "status": "raw",
+  "text": "Solunum yolu enfeksiyonlarından korunmada {{c1::Sekretuar IgA::İmmünoglobulin}} özellikle {{c2::RSV::Mikroorganizma}} gibi virüslere karşı etkilidir.",
+  "spot": "Mukozal yüzeylerde virüsün epitelyal hücrelere tutunmasını engelleyen temel savunma mekanizması.",
+  "ayirici": [
+   {
+    "terim": "RSV",
+    "aciklama": "Bronşiolit ve pnömoni etkenidir."
+   },
+   {
+    "terim": "IgA",
+    "aciklama": "Mukozal bağışıklığın temelidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-48FA2FE0",
+  "anki_guid": "en,]P)5TXf",
+  "upstream_nid": 1794009571616,
+  "status": "raw",
+  "text": "Deri üzerine sert bir cisimle çizilme sonrası ürtiker plaklarının oluşması {{c1::dermografizm::Fiziksel Ürtiker}} tablosunu işaret eder.",
+  "spot": "Dermografizm, fiziksel ürtikerin en sık karşılaşılan formlarından biridir.",
+  "ayirici": [
+   {
+    "terim": "Soğuk ürtiker",
+    "aciklama": "Soğuk maruziyeti sonrası gelişir."
+   },
+   {
+    "terim": "Kolinerjik ürtiker",
+    "aciklama": "Egzersiz veya sıcak duş sonrası terlemeyle tetiklenir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-A18BDA2B",
+  "anki_guid": "gK[+o&h6*?",
+  "upstream_nid": 1794009601813,
+  "status": "raw",
+  "text": "Bronşiyal astımda tanı koydurucu temel bulgu, {{c1::geri dönüşümlü (reversibl)::Patofizyoloji}} karakterdeki {{c2::solunum yolu obstrüksiyonu::Klinik Bulgular}} tablosudur.",
+  "spot": "Hava yolu hiperiritabilitesi ve inflamasyonu sonucu gelişen obstrüksiyon, beta-2 mimetik inhalasyonu ile düzelme gösterir.",
+  "ayirici": [
+   {
+    "terim": "Solunum yolu rezistansı",
+    "aciklama": "Artış gösterir ancak tanısal değildir."
+   },
+   {
+    "terim": "Ventilasyon-perfüzyon eşitsizliği",
+    "aciklama": "Astımda görülür ancak tanı koydurucu değildir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-A7460AF2",
+  "anki_guid": "qhRs;^p-M!",
+  "upstream_nid": 1794009601827,
+  "status": "raw",
+  "text": "Astımlı hastanın bronş biyopsisinde {{c1::bazal membran kalınlaşması::Pediatrik sendrom / Bulgular}} görülmesi, hastalığın {{c2::patognomonik::Tanısal}} histolojik bulgusudur.",
+  "spot": "Kronik inflamasyon ve kollajen depolanması bazal membranda belirgin kalınlaşmaya yol açar.",
+  "ayirici": [
+   {
+    "terim": "Epitel metaplazisi",
+    "aciklama": "Astımda görülmez."
+   },
+   {
+    "terim": "Eozinofil infiltrasyonu",
+    "aciklama": "Astımda görülür ancak patognomonik değildir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-E4F37842",
+  "anki_guid": "O8~w_xG`;S",
+  "upstream_nid": 1794009601851,
+  "status": "raw",
+  "text": "Astım tanısı şüpheli hastalarda uygulanan {{c1::metakolin inhalasyon::Tanısal Test}} testi, hastadaki {{c2::bronşiyal hiperreaktiviteyi::Patofizyoloji}} göstermek için kullanılır.",
+  "spot": "Metakolin, normal bireylerde bronkokonstrüksiyon yapmazken astımlılarda hava yolu duyarlılığı nedeniyle obstrüksiyona yol açar.",
+  "ayirici": [
+   {
+    "terim": "Difüzyon kapasitesi",
+    "aciklama": "Astımda genellikle normaldir."
+   },
+   {
+    "terim": "Efor kapasitesi",
+    "aciklama": "Astım tanısında kullanılmaz."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-A9FC1693",
+  "anki_guid": "IYK&D/?~l-",
+  "upstream_nid": 1794009601860,
+  "status": "raw",
+  "text": "Astımlı bir çocukta {{c1::stridor::Fizik Muayene}} bulgusu beklenmez; çünkü stridor {{c2::ekstratorasik::Pediatrik sendrom / Bulgular}} hava yolu obstrüksiyonunu gösterir.",
+  "spot": "Astım intratorasik hava yolu obstrüksiyonu yapar ve wheezing ile karakterizedir.",
+  "ayirici": [
+   {
+    "terim": "Wheezing",
+    "aciklama": "Astımın tipik bulgusudur."
+   },
+   {
+    "terim": "Kuru öksürük",
+    "aciklama": "Astımda sık görülür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-5814FE16",
+  "anki_guid": "Ck;0Z~l3^C",
+  "upstream_nid": 1794009751636,
+  "status": "raw",
+  "text": "{{c1::Pürin nükleozid fosforilaz (PNP) eksikliği::Enzim}}, {{c2::T hücre::Pediatrik sendrom / Bulgular}} yetmezliğine yol açarak tekrarlayan enfeksiyonlar ve nörolojik bulgularla seyreder.",
+  "spot": "İmmün yetmezlikler içinde ağır kombine yetmezlik kliniği ile birlikte nörolojik semptomların varlığı bu tanıyı akla getirmelidir.",
+  "ayirici": [
+   {
+    "terim": "Adenozin deaminaz eksikliği",
+    "aciklama": "İskelet anomalileri ile seyretmesi tipik"
+   },
+   {
+    "terim": "Bruton agamaglobulinemi",
+    "aciklama": "B hücre yetmezliği"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-351D6571",
+  "anki_guid": "F6SG4W*,tp",
+  "upstream_nid": 1794010171784,
+  "status": "raw",
+  "text": "Pirüvat dehidrojenaz eksikliği, {{c1::laktik asidoz::Metabolik Durum}} ve beyinde {{c2::kistik lezyonlar::Radyolojik Bulgular}} ile karakterize bir metabolik hastalıktır.",
+  "spot": "Pirüvatın asetil-CoA'ya dönüşememesi sonucu enerji metabolizması bozulur ve laktat birikir.",
+  "ayirici": [
+   {
+    "terim": "Glikojen depo hastalığı",
+    "aciklama": "Hipoglisemi ön planda"
+   },
+   {
+    "terim": "Fruktoz-1,6-bifosfataz eksikliği",
+    "aciklama": "Hipoglisemi ve asidoz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-9F19F6FC",
+  "anki_guid": "iDOPq-upH1",
+  "upstream_nid": 1794010681780,
+  "status": "raw",
+  "text": "Orak hücreli anemili çocuklarda {{c1::S. pneumoniae::Pediatrik sendrom / Bulgular}} ve {{c2::H. influenzae::Pediatrik sendrom / Bulgular}} enfeksiyonlarına karşı tanı anından itibaren profilaktik penisilin başlanmalıdır.",
+  "spot": "Fonksiyonel aspleni nedeniyle kapsüllü bakterilere karşı immün yanıt bozulmuştur.",
+  "ayirici": [
+   {
+    "terim": "Profilaksi",
+    "aciklama": "5 yaşına kadar penisilin V."
+   },
+   {
+    "terim": "Acil durum",
+    "aciklama": "Ateş > 38.5 C ise parenteral seftriakson."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-5DB1EC1B",
+  "anki_guid": "C)pgmA8tdA",
+  "upstream_nid": 1794010711675,
+  "status": "raw",
+  "text": "Paroksismal nokturnal hemoglobinüride {{c1::gece PCO2 yükselmesi::Patofizyoloji}} ve pH düşmesi, {{c2::alternatif kompleman yolu::İmmün Sistem}} aktivasyonunu tetikler.",
+  "spot": "Decay accelerating faktör eksikliği nedeniyle eritrositler komplemana duyarlı hale gelir.",
+  "ayirici": [
+   {
+    "terim": "Flow sitometri",
+    "aciklama": "Tanı yöntemi"
+   },
+   {
+    "terim": "Hemoglobinüri",
+    "aciklama": "Kronik ve devamlı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-6287F173",
+  "anki_guid": "eeTc.mk.6-",
+  "upstream_nid": 1794010744518,
+  "status": "raw",
+  "text": "{{c1::Akut İTP::Pediatrik sendrom / Bulgular}}, genellikle viral enfeksiyon sonrası gelişen ve {{c2::trombositlere karşı oluşan IgG antikorları::Patofizyoloji}} ile karakterize bir tablodur.",
+  "spot": "Trombositler dalak makrofajlarında Fc reseptörleri aracılığıyla yıkılır.",
+  "ayirici": [
+   {
+    "terim": "Akut ITP",
+    "aciklama": "1-4 yaş arası sık"
+   },
+   {
+    "terim": "Kronik ITP",
+    "aciklama": "12 ay üzeri devam eden"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-5BB0730C",
+  "anki_guid": "UsOnW;OQV",
+  "upstream_nid": 1794010871710,
+  "status": "raw",
+  "text": "AML'de {{c1::Auer cismi::Sitoplazmik yapı}} varlığı, lösemik hücrelerin miyeloid kökenli olduğunu gösteren tipik bir bulgudur.",
+  "spot": "Auer cisimleri AML'deki blastların sitoplazmasında bulunan miyeloperoksidaz içeren çubuklardır.",
+  "ayirici": [
+   {
+    "terim": "ALL",
+    "aciklama": "Auer cismi görülmez, lenfoid kökenli blastlar izlenir."
+   },
+   {
+    "terim": "KML",
+    "aciklama": "Auer cismi görülmez, olgunlaşmış miyeloid hücreler baskındır."
+   }
+  ],
+  "kodlama": "Auer cismi = Miyeloid kökenli lösemi kanıtıdır.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-BA805562",
+  "anki_guid": "laWJW%ap2O",
+  "upstream_nid": 1794011021744,
+  "status": "raw",
+  "text": "Juvenil pilositik astrositom, {{c1::posterior fossa::Kemik yapı / Oluşum}} yerleşimli ve sadece {{c2::cerrahi rezeksiyon::Pediatrik sendrom / Bulgular}} ile mükemmel prognoz gösteren bir tümördür.",
+  "spot": "Serebellum kaynaklı bu tümör, kistik yapısı ve iyi huylu seyriyle karakterize edilir.",
+  "ayirici": [
+   {
+    "terim": "Medulloblastoma",
+    "aciklama": "Kötü huylu ve hızlı büyüyen posterior fossa tümörüdür."
+   },
+   {
+    "terim": "Ependimoma",
+    "aciklama": "Ventrikül içi yerleşimli ve BOS akışını engelleyen tümördür."
+   }
+  ],
+  "kodlama": "Pilositik = Pilli (kistik) ve iyi huylu.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-E9035E7E",
+  "anki_guid": "zxg`ceD&Z(",
+  "upstream_nid": 1794011131667,
+  "status": "raw",
+  "text": "İdrar yolu enfeksiyonu geçiren çocuklarda {{c1::kabızlık::Risk Faktörü}} ve {{c2::işeme disfonksiyonu::Risk Faktörü}} mesane boşaltımını bozarak bakteriyel kolonizasyonu kolaylaştıran önemli risk faktörleridir.",
+  "spot": "Mesanenin tam boşaltılamaması, idrar stazına ve bakteriyel üremeye zemin hazırlar.",
+  "ayirici": [
+   {
+    "terim": "Anatomik Obstrüksiyon",
+    "aciklama": "Posterior üretral valv gibi mekanik tıkanıklıklardır."
+   },
+   {
+    "terim": "Nörojenik Mesane",
+    "aciklama": "Mesane kasılma bozukluğu ile seyreden tablodur."
+   }
+  ],
+  "kodlama": "Kabızlık = Mesane basısı = İYE.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-A261EBCA",
+  "anki_guid": "Is0.0gW2p%",
+  "upstream_nid": 1794011251781,
+  "status": "raw",
+  "text": "Gümüş boyama ile glomerüler kapillerlerde {{c1::tramvay yolu::Patolojik Görünüm}} görünümü veren hastalık {{c2::membranoproliferatif glomerülonefrit::Pediatrik sendrom / Bulgular}} olarak bilinir.",
+  "spot": "Mezangial matriksin kapiller kıvrımların içine doğru genişlemesi ve bazal membranın iki katmanlı görünüm almasıyla oluşur.",
+  "ayirici": [
+   {
+    "terim": "Membranöz GN",
+    "aciklama": "Demiryolu görünümü"
+   },
+   {
+    "terim": "Minimal lezyon",
+    "aciklama": "Podosit ayak süreçlerinde füzyon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-8E7C56D1",
+  "anki_guid": "r:98::$_8W",
+  "upstream_nid": 1794011251869,
+  "status": "raw",
+  "text": "Membranöz glomerülonefrit, geç evrede bazal membran kalınlaşması ile {{c1::demiryolu::Patolojik Görünüm}} {{c2::görünümü::Pediatrik sendrom / Bulgular}} sergiler.",
+  "spot": "Subepitelyal immün kompleks birikimi bazal membranda kalınlaşma ve dikenleşmeye neden olur.",
+  "ayirici": [
+   {
+    "terim": "MPGN",
+    "aciklama": "Mezanjiyal interpozisyon ile çift kontur görünümü yapar."
+   },
+   {
+    "terim": "Minimal Değişiklik",
+    "aciklama": "Bazal membran yapısı tamamen normaldir."
+   }
+  ],
+  "kodlama": "Membranöz = Spike (diken) ve Dome (kubbe).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-ED00798D",
+  "anki_guid": "B!AH7ke-X$",
+  "upstream_nid": 1794011351571,
+  "status": "raw",
+  "text": "Nefrotik sendromlu çocuklarda idrarla {{c1::Faktör B::Kompleman bileşeni}} ve {{c2::properdin::Kompleman bileşeni}} kaybı nedeniyle alternatif kompleman yolu bozularak kapsüllü bakteri enfeksiyon riski artar.",
+  "spot": "Alternatif kompleman patikasının bozulması sonucu opsonizasyon engellenir ve encapsulated mikroorganizma duyarlılığı gelişir.",
+  "ayirici": [
+   {
+    "terim": "IgG Kaybı",
+    "aciklama": "Hümoral bağışıklığı zayıflatır."
+   },
+   {
+    "terim": "Streptococcus pneumoniae",
+    "aciklama": "En sık spontan bakteriyel peritonit etkenidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-2D1D8DCB",
+  "anki_guid": "FN~xnv;pcQ",
+  "upstream_nid": 1794011371810,
+  "status": "raw",
+  "text": "Medüller sünger böbrek hastalığında {{c1::toplayıcı kanalların distal bölümleri::Pediatrik sendrom / Bulgular}} kistik dilatasyon gösterir ve sıklıkla {{c2::nefrolitiazis::Klinik}} ile komplike olur.",
+  "spot": "Sporadik bir hastalık olup genellikle asemptomatik seyreder ancak taş oluşumu ile klinik verir.",
+  "ayirici": [
+   {
+    "terim": "Nefronofitizis",
+    "aciklama": "Otozomal resesif geçişlidir."
+   },
+   {
+    "terim": "Oksalozis",
+    "aciklama": "Kalsiyum oksalat depolanmasıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-E6276B0C",
+  "anki_guid": "o~ljvTL;i?",
+  "upstream_nid": 1794011523962,
+  "status": "raw",
+  "text": "Küçük çaplı damar vaskülitlerinden olan granülomatöz poliangiit ({{c1::Wegener::Vaskülit}}), üst solunum yolu ve {{c2::böbrek::Organ sistemi}} tutulumu ile karakterizedir.",
+  "spot": "GPA, ANCA pozitifliği ile giden, necrotizan granülomatöz vaskülit tablosudur.",
+  "ayirici": [
+   {
+    "terim": "Wegener",
+    "aciklama": "Üst solunum yolu ve akciğer tutar."
+   },
+   {
+    "terim": "HSP",
+    "aciklama": "Non-granülomatöz küçük damar vaskülitidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-E3357525",
+  "anki_guid": "n<T|H9uA5_",
+  "upstream_nid": 1794012061814,
+  "status": "raw",
+  "text": "Ağır dehidratasyon tablosundaki bebekte intravenöz damar yolu açılması denemelerinde başarısız olunursa gecikmeden {{c1::intraosseöz girişim::Klinik İşlem}} yapılarak {{c2::vasküler erişim::Klinik Yaklaşım}} sağlanmalıdır.",
+  "spot": "Kritik hastada damar yolu bulanamadığı durumlarda tibia içi yol hayat kurtarıcı bir alternatif vasküler yoldur.",
+  "ayirici": [
+   {
+    "terim": "Oral yol",
+    "aciklama": "Acil şokta asla kullanılmaz"
+   },
+   {
+    "terim": "Juguler yol",
+    "aciklama": "Deneyimli ellerde uzun sürer"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-62E04C53",
+  "anki_guid": "b^ov}{vkrw",
+  "upstream_nid": 1794012061819,
+  "status": "raw",
+  "text": "Bir yaşından küçük bebeklerde yabancı bez solunum yolu tıkanıklığı durumunda sırasıyla {{c1::sırtına 5 kez vurma::Manevra}} ve göğse {{c2::5 kez basma::Manevra}} manevraları uygulanmalıdır.",
+  "spot": "Bebeklerde yerçekimi desteği ve ani intratorasik basınç artışı ile yabancı cismin dışarı atılması sağlanır.",
+  "ayirici": [
+   {
+    "terim": "Heimlich manevrası",
+    "aciklama": "Bir yaş üstü çocuklarda uygulanır"
+   },
+   {
+    "terim": "Kalp masajı",
+    "aciklama": "Yabancı cisimde ilk tercih değildir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-C1A81905",
+  "anki_guid": "s3c;7mGoLZ",
+  "upstream_nid": 1794012061824,
+  "status": "raw",
+  "text": "Bir yaşından büyük çocuklarda yabancı cisme bağlı solunum yolu tıkanıklığında sternum altına yönelik uygulanan bası manevrasının adı {{c1::Heimlich manevrası::Pediatrik sendrom / Bulgular}} olarak adlandırılır.",
+  "spot": "Diyafragmatik yukarı itme hareketiyle akciğerlerde kalan artık hava basınç oluşturarak cismi dışarı fırlatır.",
+  "ayirici": [
+   {
+    "terim": "Sırt vuruşu",
+    "aciklama": "Sadece 1 yaş altı bebekler içindir"
+   },
+   {
+    "terim": "Ağız içi arama",
+    "aciklama": "Körlemesine yapılmamalıdır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-9437829B",
+  "anki_guid": "he&91#|xf+",
+  "upstream_nid": 1794012091647,
+  "status": "raw",
+  "text": "Pediatrik yoğun bakım ünitelerinde minimal solunum depresyonu yapması nedeniyle tercih edilen {{c1::deksmedetomidin::Pediatrik sendrom / Bulgular}}, seçici bir {{c2::alfa-2 agonist::Pediatrik sendrom / Bulgular}} etkili sedatif ajandır.",
+  "spot": "Deksmedetomidin analjezik ve anksiyolitik özellikleri olan, karaciğerde metabolize edilen santral etkili bir ajandır.",
+  "ayirici": [
+   {
+    "terim": "Deksmedetomidin",
+    "aciklama": "Alfa-2 reseptör stimülasyonu"
+   },
+   {
+    "terim": "Yan etki",
+    "aciklama": "Bradikardi ve hipotansiyon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-2CD67F6E",
+  "anki_guid": "Fm+deBvjYO",
+  "upstream_nid": 1794012151839,
+  "status": "raw",
+  "text": "Çocuklarda solunum yoluyla gerçekleşen insensibl sıvı kaybını azaltmak amacıyla klinik uygulamada {{c1::nemlendirilmiş hava yolu desteği::Tedavi yaklaşımı}} veya {{c2::ventilasyon desteği::Tedavi yaklaşımı}} tercih edilmelidir.",
+  "spot": "Solunum mukozasının kurumasını önleyen bu yöntemler havayoluyla atılan sıvı miktarını minimuma indirir.",
+  "ayirici": [
+   {
+    "terim": "Hipertermi",
+    "aciklama": "Metabolizma hızını artırarak insensibl kaybı artırır."
+   },
+   {
+    "terim": "Hiperventilasyon",
+    "aciklama": "Solunum yoluyla sıvı kaybını artıran patolojik bir durumdur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-A048BB82",
+  "anki_guid": "l)>I}eR4rO",
+  "upstream_nid": 1794048282875,
+  "status": "raw",
+  "text": "Kistik fibrozis otosomal resesif kalıtım gösteren, 7q31.2 bölgesindeki {{c1::CFTR::Gen veya Protein}} gen bozukluğuna bağlı gelişen ve beyaz ırkta sık görülen bir {{c2::genetik hastalık::Klinik durum}} türüdür.",
+  "spot": "Transmembran iletim düzenleyicisindeki mutasyonlar mukozal sekresyon bozukluğuna yol açar.",
+  "ayirici": [
+   {
+    "terim": "11. kromozom",
+    "aciklama": "Beta talasemi mutasyon bölgesidir"
+   },
+   {
+    "terim": "X kromozomu",
+    "aciklama": "FMR1 gen lokalizasyonudur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-9DAA64CF",
+  "anki_guid": "QUJdKC5C$h",
+  "upstream_nid": 1794050771470,
+  "status": "raw",
+  "text": "Sinüzit eğilimini artıran sistemik hastalıklar arasında {{c1::Kartagener sendromu::Klinik tablo / Hastalık}}, {{c2::kistik fibrozis::Klinik spot kavram}} ve Wegener granülomatozu yer alır.",
+  "spot": "Siliyer hareket bozukluğu veya mukus vizkozite artışı drenajı bozarak enfeksiyona yol açar.",
+  "ayirici": [
+   {
+    "terim": "IgG3 eksikliği",
+    "aciklama": "Selektif immün yetmezlikler arasında sinüzit riskini artırır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-0C20BBE5",
+  "anki_guid": "Gb{2p[>lz^",
+  "upstream_nid": 1794050885326,
+  "status": "raw",
+  "text": "Çocuklarda havlar tarzda öksürük ve stridorla karakterize {{c1::krup::Klinik spot kavram}} tablosunun en sık viral etkeni {{c2::Parainfluenza tip 1::Klinik spot kavram}}'dir.",
+  "spot": "Parainfluenza virüsü larenks mukozasında ödem yaparak havlar tarzda öksürüğe neden olur.",
+  "ayirici": [
+   {
+    "terim": "Epiglottit",
+    "aciklama": "H. influenzae, ateş ve yutma güçlüğü ön plandadır."
+   },
+   {
+    "terim": "Bakteriyel trakeit",
+    "aciklama": "Yüksek ateş ve pürülan sekresyon ile seyreder."
+   }
+  ],
+  "kodlama": "Krup = Parainfluenza = Havlar öksürük",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::02_Solunum_Döküntü_GİS_ve_Zoonotik_RNA_Virüsleri",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-1E42D54C",
+  "anki_guid": "q[s(rSS%vb",
+  "upstream_nid": 1794051756691,
+  "status": "raw",
+  "text": "Mekonyum ileusu, yenidoğanda intestinal obstrüksiyonun önemli bir sebebi olup sıklıkla {{c1::kistik fibrozis::Altta Yatan Hastalık}} ile birliktelik gösterir.",
+  "spot": "Anormal mukus salgısı terminal ileumda koyulaşmış ve yapışkan mekonyum ile tıkanmaya yol açar.",
+  "ayirici": [
+   {
+    "terim": "Down sendromu",
+    "aciklama": "En sık duodenal atrezi ile birliktedir."
+   },
+   {
+    "terim": "özofagus atrezisi",
+    "aciklama": "VACTERL anomalileri ile ilişkilidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-0729F265",
+  "anki_guid": "Qmv_MV/J/q",
+  "upstream_nid": 1794051756724,
+  "status": "raw",
+  "text": "Kistik fibrozis patogenezinde primer olarak {{c1::disfonksiyonel müsin::Moleküler Patoloji}} salgısı ve {{c2::ekzokrin pankreas yetmezliği::Klinik Komplikasyon}} ön plandadır.",
+  "spot": "CFTR gen mutasyonu solunum ve gastrointestinal sistem salgılarının viskozitesini artırarak obstrüksiyona yol açar.",
+  "ayirici": [
+   {
+    "terim": "Endokrin yetmezlik",
+    "aciklama": "İnsülin eksikliğini ifade eder."
+   },
+   {
+    "terim": "Acalazya",
+    "aciklama": "Özofagus alt sfinkter gevşeme kusurudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-B7EAEA2E",
+  "anki_guid": "FU-9&G(^F6",
+  "upstream_nid": 1794051774849,
+  "status": "raw",
+  "text": "Hastalarda mekonyum ileusu kistik fibrozis olgularının %10-20'sinde yenidoğan döneminde {{c1::ileal obstrüksiyon::Klinik Tablo}} tablosu ile karşımıza çıkar.",
+  "spot": "Koyu mekonyumun terminal ileumda tıkanıklık yapmasıyla ortaya çıkar.",
+  "ayirici": [
+   {
+    "terim": "Distal Obstrüksiyon",
+    "aciklama": "Sağ alt kadran kramp tarzı ağrı yapar."
+   },
+   {
+    "terim": "Rektal Prolapsus",
+    "aciklama": "%20 hastada görülür ve nedeni basınç artışıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-56FF0F0C",
+  "anki_guid": "e.bYpOIT(r",
+  "upstream_nid": 1794058292184,
+  "status": "raw",
+  "text": "Çocukluk çağında ani başlayan solunum sıkıntısı, tek taraflı ses azalması ve havalanma fazlalığı durumunda ilk akla gelmesi gereken tanı {{c1::yabancı cisim aspirasyonu::Solunum Yolu Hastalığı}}, kesin tanı ve tedavi için ise {{c2::rijid bronkoskopi::Girişimsel Yöntem}} uygulanmalıdır.",
+  "spot": "Sağ ana bronşun trakeanın daha doğal uzantısı olması nedeniyle yabancı cisimler sıklıkla sağ akciğere kaçar ve obstrüktif amfizem yaratır.",
+  "ayirici": [
+   {
+    "terim": "Laringomalazi",
+    "aciklama": "Israrcı stridor yapar ancak ani solunum sıkıntısı yapmaz."
+   },
+   {
+    "terim": "Epiglotit",
+    "aciklama": "Yüksek ateş, stridor ve salya akması ile karakterizedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::01_Hücre_Hasarı_İnflamasyon_Onarım_ve_Hemodinamik_Bozukluklar::02_Akut_Kronik_İnflamasyon_Doku_Onarımı_ve_Hemodinamik_Bozukluklar",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-7BB0C532",
+  "anki_guid": "Q+2@ecpFf{",
+  "upstream_nid": 1794058292212,
+  "status": "raw",
+  "text": "Tekrarlayan akciğer enfeksiyonları, ekzokrin pankreas yetmezliğine bağlı yağlı dışkılama ve hipokloremik metabolok alkaloz bulguları ile başvuran hastada kesin tanı için {{c1::ter testi::Tanısal Yöntem}}, genetik düzeyde ise {{c2::CFTR gen mutasyonu::Genetik}} saptanmalıdır.",
+  "spot": "Otozomal resesif geçişli olan kistik fibroziste ter bezlerinde sodyum ve klor emilimi bozulur.",
+  "ayirici": [
+   {
+    "terim": "Ter testi",
+    "aciklama": "Cl konsantrasyonunun 60 mmol/Lt üzerinde olması pozitif kabul edilir."
+   },
+   {
+    "terim": "Kolonoskopi",
+    "aciklama": "Kistik fibrozis tanısında kullanılmaz."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-4BC52852",
+  "anki_guid": "g4FmvV;y10",
+  "upstream_nid": 1794058292218,
+  "status": "raw",
+  "text": "Kistik fibrozis tedavisinde DNA'yı parçalayarak viskoziteyi azaltan mukolitik ajan {{c1::Pulmozim::Pediatrik sendrom / Bulgular}}, pseudomonas kolonizasyonunun tedavisinde kullanılan antibiyotik ise {{c2::Kolistin::Pediatrik sendrom / Bulgular}} olarak bilinir.",
+  "spot": "Pulmozim nebulizatör yoluyla verilerek balgamın mukus yapısını parçalar ve solunumu rahatlatır.",
+  "ayirici": [
+   {
+    "terim": "Kreon",
+    "aciklama": "Oral pankreas enzim preparatıdır."
+   },
+   {
+    "terim": "İvakaftor",
+    "aciklama": "CFTR protein aktivatörü olarak mutasyonda kullanılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::03_Gram_Negatif_Bakteriler_Mikobakteriler_ve_Spiroketler::02_Enterobacterales_Vibrio_Campylobacter_Helicobacter_ve_Pseudomonas",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-82920E07",
+  "anki_guid": "uuVHz^W{d5",
+  "upstream_nid": 1794058292226,
+  "status": "raw",
+  "text": "Yenidoğan döneminde mekonyum ileusu, distal intestinal obstrüksiyon sendromu ve rektal prolapsus bulguları veren otozomal resesif geçişli mukoviszidozis tablosu {{c1::kistik fibrozis::Pediatrik sendrom / Bulgular}}, en sık görülen mutasyonu ise {{c2::F508 mutasyonu::Genetik}}dir.",
+  "spot": "Submukozal glandlarda dilatasyon ve viskoz sekresyon artışı tüm exokrin organlarda tıkanıklıklara yol açar.",
+  "ayirici": [
+   {
+    "terim": "Mekonyum ileusu",
+    "aciklama": "KF hastalarının yaklaşık yüzde onunda görülür."
+   },
+   {
+    "terim": "Rektal prolapsus",
+    "aciklama": "Karın içi basınç artışına bağlı olarak sık gözlenir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-A348238A",
+  "anki_guid": "d%K@h01)-&",
+  "upstream_nid": 1794058292233,
+  "status": "raw",
+  "text": "Kistik fibrozisli çocuklarda ter bezlerinde su ve tuz geri emiliminden sorumlu olan iyon kanalı defekti nedeniyle ter testi sonucunun şüpheli kabul edildiği klor aralığı {{c1::30-60 mmol/Lt::Laboratuvar Değeri}}, pozitif kabul edildiği değer ise {{c2::60 mmol/Lt üzeri::Laboratuvar Değeri}}dir.",
+  "spot": "Ter testinde sodyum ve klor miktarının normalin üzerinde ölçülmesi kanal fonksiyon bozukluğunu kanıtlar.",
+  "ayirici": [
+   {
+    "terim": "30 mmol/Lt altı",
+    "aciklama": "Tanıdan uzaklaştırır."
+   },
+   {
+    "terim": "İki kez pozitif test",
+    "aciklama": "Kesin tanı kriterleri arasındadır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-5EAFC315",
+  "anki_guid": "c$w}tT!_`M",
+  "upstream_nid": 1794058312862,
+  "status": "raw",
+  "text": "Çocuklarda persistan wheezing ve kronik öksürük nedenleri arasında astım bronşiale, kistik fibrozis ve vasküler ringler yer alırken, {{c1::postnazal akıntı (kronik sinüzit)::Klinik Tablo}} sıklıkla irritatif öksürük yapmasına rağmen klasik {{c2::wheezing::Solunum Bulgusu}} tablosuna yol açmaz.",
+  "spot": "Çocukluk çağında persistizan wheezing ve kronik öksürük etiyolojisinde astım, yabancı cisim aspirasyonu, gastroözofageal reflü ve vasküler ringler önemli yer tutar.",
+  "ayirici": [
+   {
+    "terim": "Vasküler ring",
+    "aciklama": "Trakea ve özofagusa bası yaparak hem öksürük hem wheezing oluşturur."
+   },
+   {
+    "terim": "Aspirasyon",
+    "aciklama": "Tekrarlayan solunum yolu enfeksiyonları ve wheezing nedenidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-04CDFB57",
+  "anki_guid": "I[MpTkJPz1",
+  "upstream_nid": 1794058436188,
+  "status": "raw",
+  "text": "İnfant ve çocuklarda her yaş grubunda üriner sistem enfeksiyonlarının en sık etkeni olan gram-negatif bakteri {{c1::Escherichia coli::Pediatrik sendrom / Bulgular}} olarak bilinmektedir.",
+  "spot": "Escherichia coli tüm idrar yolu enfeksiyonlarının yüzde yetmiş beş ila doksanından sorumlu temel etkendir.",
+  "ayirici": [
+   {
+    "terim": "Proteus mirabilis",
+    "aciklama": "Üreyi parçalayarak idrar pH'sını yükseltir ve taşa neden olabilir."
+   },
+   {
+    "terim": "Staphylococcus saprophyticus",
+    "aciklama": "Adölesanlarda daha sık görülen etkendir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-65D99872",
+  "anki_guid": "de1zK^aU-&",
+  "upstream_nid": 1794058451772,
+  "status": "raw",
+  "text": "Nefrotik sendromda opsonizasyon kusuru ve enfeksiyon risk artışının temel sebebi idrarla kaybedilen {{c1::IgG::İmmünoglobulin}} molekülü ile {{c2::Faktör B::Kompleman Bileşeni}} eksikliğidir.",
+  "spot": "Hümoral bağışıklık elemanlarının idrarla kaybı özellikle kapsüllü bakterilere karşı savunmayı ciddi biçimde zayıflatır.",
+  "ayirici": [
+   {
+    "terim": "IgA düzeyleri",
+    "aciklama": "Genellikle normal sınırlardadır"
+   },
+   {
+    "terim": "T hücresi sayısı",
+    "aciklama": "Enfeksiyonlarda primer etkilenmez"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-8EDFB997",
+  "anki_guid": "PzpcnZjK&f",
+  "upstream_nid": 1794058599679,
+  "status": "raw",
+  "text": "Yenidoğan döneminde mekonyumunu çıkaramayan ve kistik fibrozis zemininde gelişen mekonyum ileusu hastalarının baryumlu grafisinde patognomik olarak {{c1::mikrokolon::Radyolojik Bulgucu}} ve batın grafisinde {{c2::ekmek içi (köpük)::Radyolojik Bulgucu}} manzarası izlenir.",
+  "spot": "Koyulaşmış ve yapışkan mekonyum terminal ileumu tıkayarak proksimalde geniş hava-sıvı seviyeleri oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Agangliyonik megakolon",
+    "aciklama": "Genişlemiş kolon segmenti görülür"
+   },
+   {
+    "terim": "Pilor atrezisi",
+    "aciklama": "Normal veya dar kolon kalibreleri izlenir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-D416BFD5",
+  "anki_guid": "p9,&mJdO/N",
+  "upstream_nid": 1794058620244,
+  "status": "raw",
+  "text": "Neonatal dönemde hipotoni ile başlayan, miyofibriller içerisinde ipliksi kalıntılar barındıran ve {{c1::dolikosefali::Pediatrik sendrom / Bulgular}} ile yüksek damak bulgularının eşlik ettiği durum {{c2::Nemalin miyopati::Pediatrik sendrom / Bulgular}} olarak bilinir.",
+  "spot": "Nemalin cisimciklerinin kas liflerinde birikmesi, neonatal hipotoni ve solunum kası güçsüzlüğü yapar.",
+  "ayirici": [
+   {
+    "terim": "Santral kor hastalığı",
+    "aciklama": "Ryanodin reseptör mutasyonu ile seyreden konjenital miyopatidir."
+   },
+   {
+    "terim": "SMA",
+    "aciklama": "Ön boynuz hücre kaybı ile giden alt motor nöron hastalığıdır."
+   }
+  ],
+  "kodlama": "Nemalin = İpliksi kalıntılar + Dolikosefali.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-517B47DE",
+  "anki_guid": "tsLK.G7sF5",
+  "upstream_nid": 1794058770116,
+  "status": "raw",
+  "text": "{{c1::Kartagener sendromu::Klinik tablo / Hastalık}} tanısında {{c2::situs inversus::Anatomik bulgu}}, kronik sinüzit ve bronşektazi triadı görülür.",
+  "spot": "Siliyer dynein kollarındaki yapısal bozukluk nedeniyle mukosiliyer klirensin durması ve buna bağlı tekrarlayan enfeksiyonlar.",
+  "ayirici": [
+   {
+    "terim": "Kistik Fibrozis",
+    "aciklama": "Steatore ve kardiyak bulgu yokluğu ile ayrılır."
+   },
+   {
+    "terim": "Pulmoner Sekestrasyon",
+    "aciklama": "Lokalize havalanma artışı ve tekrarlayan enfeksiyonlar ile karakterizedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::02_Hücre_Organelleri_Hücre_İskeleti_ve_Hücre_Döngüsü",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-8B64EABA",
+  "anki_guid": "OS;7?=q26%",
+  "upstream_nid": 1794058951762,
+  "status": "raw",
+  "text": "Dermografizm, cildin sert bir cisimle {{c1::çizilmesi::Pediatrik sendrom / Bulgular}} sonucu ortaya çıkan bir {{c2::fiziksel ürtiker::Pediatrik sendrom / Bulgular}} türüdür.",
+  "spot": "Mekanik uyarıya karşı mast hücresi degranülasyonu ve histamin salınımı ile karakterizedir.",
+  "ayirici": [
+   {
+    "terim": "Kolinerjik ürtiker",
+    "aciklama": "Egzersiz veya sıcak duş ile tetiklenir."
+   },
+   {
+    "terim": "Soğuk ürtiker",
+    "aciklama": "Soğuk maruziyeti ile tetiklenir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-F5E6AFCA",
+  "anki_guid": "N9V%f#1F(.",
+  "upstream_nid": 1794058951779,
+  "status": "raw",
+  "text": "Astımda patognomonik histopatolojik bulgu {{c1::bazal membran kalınlaşması::Pediatrik sendrom / Bulgular}} iken, havayolu inflamasyonunu gösteren en iyi non-invaziv yöntem {{c2::ekshale nitrik oksit::Pediatrik sendrom / Bulgular}} ölçümüdür.",
+  "spot": "Kronik inflamasyon epitel hasarı ve bazal membranda fibrotik kalınlaşmaya yol açar.",
+  "ayirici": [
+   {
+    "terim": "Bronşiektazi",
+    "aciklama": "Astımda beklenen bir bulgu değildir."
+   },
+   {
+    "terim": "Eozinofilik inflamasyon",
+    "aciklama": "Astımın tipik hücresel bulgusudur."
+   }
+  ],
+  "kodlama": "FeNO = Eozinofilik inflamasyon",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-7C25D3EB",
+  "anki_guid": "qIiTngMR0&",
+  "upstream_nid": 1794059171750,
+  "status": "raw",
+  "text": "Kistik fibrozis, {{c1::CFTR::Pediatrik sendrom / Bulgular}} mutasyonu sonucu oluşan ve yenidoğan döneminde {{c2::solunum sıkıntısı::Pediatrik sendrom / Bulgular}} yapma ihtimali çok düşük olan bir hastalıktır.",
+  "spot": "Kistik fibroziste alveollerde klor transport bozukluğu sonucu sekresyonlar koyulaşır ve zamanla mukus tıkaçları oluşur.",
+  "ayirici": [
+   {
+    "terim": "Primer silyer diskinezi",
+    "aciklama": "Silyer hareket bozukluğu ile seyreder."
+   },
+   {
+    "terim": "Konjenital pnömoni",
+    "aciklama": "İlk 24 saatte solunum sıkıntısı yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-C223B23D",
+  "anki_guid": "mJRjlxWR:Z",
+  "upstream_nid": 1794059197170,
+  "status": "raw",
+  "text": "Ciddi dehidratasyonda beklenen klinik bulgular arasında {{c1::şuur kapalılığı::bilinç durumu}} ve {{c2::hızlı, derin, yüzeyel::solunum tipi}} yer alır.",
+  "spot": "Ağır sıvı kaybı doku perfüzyonunu bozar, metabolik asidoz gelişir ve vücut bunu solunumsal kompansasyonla (Kussmaul solunumu) düzeltmeye çalışır.",
+  "ayirici": [
+   {
+    "terim": "Hafif dehidratasyon",
+    "aciklama": "%5 kilo kaybı"
+   },
+   {
+    "terim": "Ciddi dehidratasyon",
+    "aciklama": "%15 kilo kaybı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-0B2C25BA",
+  "anki_guid": "LvcU^KSwln",
+  "upstream_nid": 1794059218397,
+  "status": "raw",
+  "text": "Hepatit B enfeksiyonunda hastalığın başlangıcından itibaren pozitifleşen ve {{c1::replikasyon::Klinik gösterge}} varlığını kanıtlayan en erken belirteç {{c2::Anti-HBc IgM::Seroloji}} antikorudur.",
+  "spot": "Akut enfeksiyonun erken döneminde immün yanıtın ilk göstergesi.",
+  "ayirici": [
+   {
+    "terim": "HBsAg",
+    "aciklama": "Enfeksiyonun varlığını gösterir."
+   },
+   {
+    "terim": "Anti-HBs",
+    "aciklama": "İyileşme veya aşı sonrası bağışıklığı gösterir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-BE6FA5C4",
+  "anki_guid": "v4gei;e>UC",
+  "upstream_nid": 1794059218403,
+  "status": "raw",
+  "text": "Hepatit B enfeksiyonu seyrinde görülen ekstrahepatik bulgular arasında {{c1::poliarteritis nodosa::Vaskülit}} ve {{c2::papüler akrodermatit::Dermatolojik bulgu}} yer almaktadır.",
+  "spot": "Dolaşımdaki immün komplekslerin damar duvarı ve dokularda birikmesi.",
+  "ayirici": [
+   {
+    "terim": "İridosiklit",
+    "aciklama": "Hepatit B'nin ekstrahepatik bulgusu değildir."
+   },
+   {
+    "terim": "Aplastik anemi",
+    "aciklama": "Hepatit sonrası gelişebilen nadir bir tablodur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-D03A5A8B",
+  "anki_guid": "K3?dlI/Y:[",
+  "upstream_nid": 1794059478959,
+  "status": "raw",
+  "text": "PPD testinin 4-6 hafta süren negatiflik dönemine {{c1::preallerjik dönem::Pediatrik sendrom / Bulgular}} denir; bu süreçte enfeksiyon varlığına rağmen test {{c2::negatif::Pediatrik sendrom / Bulgular}} saptanır.",
+  "spot": "Enfeksiyonun vücutta hücresel bağışıklık yanıtı oluşturması için gereken sürede PPD testi negatif kalır.",
+  "ayirici": [
+   {
+    "terim": "Pencere dönemi",
+    "aciklama": "HIV enfeksiyonunda antikorların henüz oluşmadığı erken dönem."
+   },
+   {
+    "terim": "Anergik dönem",
+    "aciklama": "İmmün yetmezlik nedeniyle PPD'nin negatif çıkması."
+   }
+  ],
+  "kodlama": "Preallerjik dönem = Enfeksiyon var ama test henüz negatif.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-F7344D6B",
+  "anki_guid": "njV&2Lp<Wu",
+  "upstream_nid": 1794059545448,
+  "status": "raw",
+  "text": "Kuduz maruziyeti sonrası {{c1::Human Rabies İmmünglobulini (HRIG)::Pediatrik sendrom / Bulgular}} ilk 24 saat içinde yara bölgesine uygulanmalıdır.",
+  "spot": "Pasif bağışıklama, virüsün sinir sistemine girmeden önce lokalize edilmesini ve nötralize edilmesini sağlar.",
+  "ayirici": [
+   {
+    "terim": "Aşı",
+    "aciklama": "0, 3, 7 ve 14. günlerde deltoid kasa uygulanır."
+   },
+   {
+    "terim": "Yıkama",
+    "aciklama": "Sabunlu su ile iyice temizlenmelidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-0BFE1967",
+  "anki_guid": "H(@ffs@Y]",
+  "upstream_nid": 1794059651791,
+  "status": "raw",
+  "text": "{{c1::Situs inversus::Anatomik Durum}}, {{c2::Kartagener sendromu::Klinik tablo / Hastalık}} için tipiktir ancak Di-George sendromunda beklenmez.",
+  "spot": "Di-George sendromu daha çok kardiyak ve yüz anomalileri ile karakterizedir.",
+  "ayirici": [
+   {
+    "terim": "Hipertelorizm",
+    "aciklama": "Di-George sendromunda görülür."
+   },
+   {
+    "terim": "Neonatal hipokalsemi",
+    "aciklama": "Di-George sendromunda görülür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::02_Hücre_Organelleri_Hücre_İskeleti_ve_Hücre_Döngüsü",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-1C8580DC",
+  "anki_guid": "m/M]t^tUd,",
+  "upstream_nid": 1794059962930,
+  "status": "raw",
+  "text": "Vena kava superior sendromunda {{c1::yüzde ödem::Klinik Bulgular}} ve {{c2::pletorik görünüm::Klinik Bulgular}} ile karakterize venöz dönüş bozukluğu izlenir.",
+  "spot": "Mediastinal kitlelerin trakea ve vena kavaya basısı sonucu acil solunum ve dolaşım desteği gerektiren bir tablodur.",
+  "ayirici": [
+   {
+    "terim": "Trakeal bası",
+    "aciklama": "Solunum sıkıntısı ve stridorun ana nedeni"
+   },
+   {
+    "terim": "Üst ekstremite ödemi",
+    "aciklama": "Venöz dönüşün engellenmesi sonucu oluşur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-AB03D4FE",
+  "anki_guid": "KDntf.Z7on",
+  "upstream_nid": 1794060023535,
+  "status": "raw",
+  "text": "{{c1::IgA nefropatisi::Glomerüler hastalık}}, genellikle {{c2::üst solunum yolu enfeksiyonu::Tetikleyici}} sonrası gelişen, tekrarlayan makroskopik hematüri atakları ile karakterizedir.",
+  "spot": "Üst solunum yolu enfeksiyonu sonrası IgA birikimi ile gelişen tekrarlayan hematüri tablosudur.",
+  "ayirici": [
+   {
+    "terim": "Post-streptokokal GN",
+    "aciklama": "Enfeksiyondan 1-3 hafta sonra gelişir, kompleman düşüktür."
+   },
+   {
+    "terim": "Alport",
+    "aciklama": "Aile öyküsü ve işitme kaybı ile ayrılır."
+   }
+  ],
+  "kodlama": "IgA = Enfeksiyonla eş zamanlı hematüri, kompleman normal.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-3DBF546B",
+  "anki_guid": "bbX4@:l_Z5",
+  "upstream_nid": 1794060063775,
+  "status": "raw",
+  "text": "{{c1::TRAPS::Pediatrik sendrom / Bulgular}}, otozomal dominant geçişli olup en sık görülen klinik bulgusu {{c2::periorbital ödem::Pediatrik sendrom / Bulgular}} ve migratuar eritemdir.",
+  "spot": "Otozomal dominant geçişli, periorbital ödem ve migratuar eritemle seyreden periyodik ateştir.",
+  "ayirici": [
+   {
+    "terim": "FMF",
+    "aciklama": "Karın ağrısı ve serozit ile seyreder, kolşisin yanıtı iyidir."
+   },
+   {
+    "terim": "HIDS",
+    "aciklama": "Lenfadenopati ve gastrointestinal semptomlar ön plandadır."
+   }
+  ],
+  "kodlama": "TRAPS = T (TNF reseptör) + R (Reseptör ilişkili) + A (Ateş) + P (Periorbital ödem).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-B34EC50B",
+  "anki_guid": "CV_oZ;T#!5",
+  "upstream_nid": 1794060083998,
+  "status": "raw",
+  "text": "Hiperbilirubinemili yenidoğanda ilk aşama tetkikler arasında {{c1::Direkt Coombs::Pediatrik sendrom / Bulgular}} yer alırken, {{c2::hemoglobin elektroforezi::Tanısal Test}} ilk aşamada gereksizdir.",
+  "spot": "Direkt Coombs testi, bebek eritrositleri üzerindeki antikor varlığını göstererek immün hemolizi saptar.",
+  "ayirici": [
+   {
+    "terim": "G6PDH ölçümü",
+    "aciklama": "İlk aşama tetkikler arasında yer alır"
+   },
+   {
+    "terim": "Periferik yayma",
+    "aciklama": "İlk aşama tetkikler arasında yer alır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-FD23325C",
+  "anki_guid": "O!}Uc-=S]r",
+  "upstream_nid": 1794060144742,
+  "status": "raw",
+  "text": "Doğuştan hemen sonra başlayan sulu ishal, asitli dışkı ve normal kan şekeri tablosunda solunum havasında {{c1::hidrojen artışı::Tanı testi}} saptanması ve tedavi için {{c2::fruktozlu formalula::Tedavi yaklaşımı}} kullanılması gerekir.",
+  "spot": "Karbonhidrat malabsorpsiyonlarında nefeste hidrojen testi tanısal değer taşır.",
+  "ayirici": [
+   {
+    "terim": "Glukoz-galaktoz malabsorpsiyonu",
+    "aciklama": "Süt çocukluğu dönemi ishalidir."
+   },
+   {
+    "terim": "Fruktoz intoleransı",
+    "aciklama": "Daha geç yaşlarda başlar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-277F97E7",
+  "anki_guid": "ysQN1NJ8O/",
+  "upstream_nid": 1794060161796,
+  "status": "raw",
+  "text": "Dördüncü ventrikülün kistik genişlemesi, serebellar vermis hipoplazisi ve hidrosefali triadıyla karakterize gelişimsel serebellar malformasyon {{c1::Dandy-Walker anomalisi::Pediatrik sendrom / Bulgular}} olarak bilinirken, bazal ganglionlarda bilateral kalsifikasyon ve ekstrapiramidal bulgularla seyreden durum {{c2::Fahr hastalığı::Pediatrik sendrom / Bulgular}} adını alır.",
+  "spot": "Fahr hastalığında kognitif bozukluklar ön planda iken motor bulgular zamanla tabloya eklenir.",
+  "ayirici": [
+   {
+    "terim": "Dandy-Walker",
+    "aciklama": "Yaşamın ilk yılında hidrosefali"
+   },
+   {
+    "terim": "Fahr hastalığı",
+    "aciklama": "Bilateral bazal ganglion kalsifikasyonu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-D2A8177D",
+  "anki_guid": "cpF%U}s]Sn",
+  "upstream_nid": 1794060205479,
+  "status": "raw",
+  "text": "{{c1::Poliarteritis nodosa::Vaskülit}} tanısında önemli klinik bulgulardan biri olan {{c2::Livedoretikülaris::Deri Bulgusu}} ve mikroomerizmalar görülebilir.",
+  "spot": "Orta çaplı damarları tutan, deri bulguları ve anevrizmalarla seyreden sistemik vaskülittir.",
+  "ayirici": [
+   {
+    "terim": "Kawasaki",
+    "aciklama": "Koroner arter anevrizması ve konjonktivit ile ayrılır."
+   },
+   {
+    "terim": "Henoch-Schönlein",
+    "aciklama": "Küçük damar vasküliti, purpura ve artrit yapar."
+   }
+  ],
+  "kodlama": "PAN = Orta çaplı damar, livedo retikülaris, mikroomerizma.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-AA1C15D1",
+  "anki_guid": "L,:D+*wjG=",
+  "upstream_nid": 1794060266796,
+  "status": "raw",
+  "text": "Mukozal yüzeyleri patojenlerden koruyan sekretuar immünoglobulin yapısındaki {{c1::IgA::İmmünoglobulin}} molekülü solunum yolu enfeksiyonlarından etken olan {{c2::Respiratory sinsitiyal virüs::Etken}} ve influenza gibi ajanlara karşı koruyucu rol oynamaktadır.",
+  "spot": "Sekretuar IgA eksikliğinde tekrarlayan solunum yolu enfeksiyonları görülebilir.",
+  "ayirici": [
+   {
+    "terim": "IgG",
+    "aciklama": "Sistemik bağışıklıkta baskındır."
+   },
+   {
+    "terim": "IgE",
+    "aciklama": "Alerjik reaksiyonlarda rol oynar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-A4D782BE",
+  "anki_guid": "P5|oGcUkop",
+  "upstream_nid": 1794658776765,
+  "status": "raw",
+  "text": "{{c1::Pilokarpin::İlaç / Reseptör / Etki}}, ter bezleri üzerinde en belirgin stimüle edici etkiye sahip olan ve {{c2::kistik fibrozis::İlaç / Reseptör / Etki}} tanı testinde kullanılan alkaloiddir.",
+  "spot": "Muskarinik reseptörlere selektif etkili parasempatomimetik alkaloid.",
+  "ayirici": [
+   {
+    "terim": "Pirenzepin",
+    "aciklama": "M1 selektif muskarinik antagonist."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::01_Pediatrik_Solunum_Yolu_Hastalıkları_ve_Kistik_Fibrozis"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-B270AB3A",
+  "anki_guid": "s6Q!Oa;*SW",
+  "upstream_nid": 1794673425910,
+  "status": "raw",
+  "text": "Soğuk hava, {{c1::TRPM8::Pediatrik sendrom / Bulgular}} kanallarını aktive ederek bronş düz kaslarında {{c2::bronkokonstrüksiyon::Pediatrik sendrom / Bulgular}} oluşturur.",
+  "spot": "Soğuk hava, inflamasyondan bağımsız olarak doğrudan düz kas kasılmasına yol açan bir tetikleyicidir.",
+  "ayirici": [
+   {
+    "terim": "TRPM8",
+    "aciklama": "Soğuk algılayıcı reseptör"
+   },
+   {
+    "terim": "Bronkokonstrüksiyon",
+    "aciklama": "Hava yolu daralması"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-7F0157EE",
+  "anki_guid": "jt?tu%*:7R",
+  "upstream_nid": 1794673426156,
+  "status": "raw",
+  "text": "Mekonyum ileusu tanısı konulan yenidoğanlarda en sık altta yatan primer sistemik hastalık {{c1::kistik fibrozis::Sistemik Hastalık}} tablosudur.",
+  "spot": "Kistik fibrozis hastalarında sekresyonların koyulaşması mekonyumun terminal ileumda tıkanmasına yol açar.",
+  "ayirici": [
+   {
+    "terim": "Hirschsprung hastalığı",
+    "aciklama": "Gangliyon yokluğuna bağlı distal bağırsak tıkanıklığıdır."
+   },
+   {
+    "terim": "İntestinal atrezi",
+    "aciklama": "Konjenital bağırsak lümen kapanması tablosudur."
+   }
+  ],
+  "kodlama": "Mekonyum ileusu = Kistik fibrozis",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-777D7761",
+  "anki_guid": "h2I+nE|4t>",
+  "upstream_nid": 1794673426466,
+  "status": "raw",
+  "text": "Pnömoni komplikasyonu olarak gelişen {{c1::ampiyem::Pediatrik sendrom / Bulgular}}, plevral sıvıda {{c2::pH < 7,2::Kriter}} ve glukoz düşüklüğü ile karakterizedir.",
+  "spot": "Plevral boşluktaki bakteriyel enfeksiyon ve lökosit aktivitesi asidoza yol açar.",
+  "ayirici": [
+   {
+    "terim": "Hidrotoraks",
+    "aciklama": "Genellikle transudatif karakterdedir."
+   },
+   {
+    "terim": "Şilotoraks",
+    "aciklama": "Lenfatik drenaj bozukluğu sonucu oluşur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-CAD1D33A",
+  "anki_guid": "d%Cj3;W|-K",
+  "upstream_nid": 1794673426479,
+  "status": "raw",
+  "text": "Viral krup tedavisinde {{c1::oral kortikosteroid::Pediatrik sendrom / Bulgular}} ve {{c2::nebulize rasemik epinefrin::Pediatrik sendrom / Bulgular}} kullanımı en uygun yaklaşımdır.",
+  "spot": "Krup, subglottik bölgedeki inflamasyon ve ödem nedeniyle inspiratuar stridor ile karakterizedir.",
+  "ayirici": [
+   {
+    "terim": "Magnezyum sülfat",
+    "aciklama": "Astım atak tedavisinde kullanılır"
+   },
+   {
+    "terim": "Antibiyotik",
+    "aciklama": "Viral krup tedavisinde yeri yoktur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-714DC18D",
+  "anki_guid": "P>(cso<NIZ",
+  "upstream_nid": 1794673427108,
+  "status": "raw",
+  "text": "Kartagener sendromu, {{c1::primer siliyer diskinezi::Genetik Bozukluk}} sonucu gelişen, bronşiektazi, sinüzit ve situs inversus ile karakterize bir tablodur.",
+  "spot": "Silya yapısındaki dynein kolu eksikliği, mukosiliyer klirensin bozulmasına ve kronik enfeksiyonlara yol açar.",
+  "ayirici": [
+   {
+    "terim": "Situs inversus",
+    "aciklama": "Organların ters yerleşimi"
+   },
+   {
+    "terim": "Bronşiektazi",
+    "aciklama": "Kalıcı dilatasyon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-180C635C",
+  "anki_guid": "t/|f;oqMoA",
+  "upstream_nid": 1794673427116,
+  "status": "raw",
+  "text": "Kistik fibrozis hastalığında, {{c1::CFTR::Enzim / Metabolit / Molekül}} genindeki mutasyonlar sonucu klor kanallarının fonksiyonu bozulur.",
+  "spot": "CFTR gen mutasyonu klor kanallarını bozarak mukus sekresyonunun aşırı koyulaşmasına neden olur.",
+  "ayirici": [
+   {
+    "terim": "Kartagener Sendromu",
+    "aciklama": "Siliyer diskinezi nedeniyle tekrarlayan enfeksiyon ve infertilite yapar."
+   },
+   {
+    "terim": "Alfa-1 Antitripsin",
+    "aciklama": "Akciğerde amfizeme yol açan genetik protein eksikliği hastalığıdır."
+   }
+  ],
+  "kodlama": "CFTR = Chloride Flow Transporter Repair (Klor akışı bozukluğu).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::01. Pediatrik Solunum Yolu Hastalıkları ve Kistik Fibrozis",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

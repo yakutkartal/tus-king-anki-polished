@@ -1,0 +1,2135 @@
+[
+ {
+  "id": "TK-DAH-14B50978",
+  "anki_guid": "hqt|IktV;K",
+  "upstream_nid": 1793886787398,
+  "status": "raw",
+  "text": "Lityum tedavisi alan bipolar hastaların takibinde böbrek ve tiroid fonksiyonları izlenirken, {{c1::karaciğer fonksiyon testleri::Laboratuvar Tetkiki}} rutin izlemde gerekli değildir.",
+  "spot": "Lityum karaciğerde metabolize edilmez, doğrudan böbrek yoluyla atılır; bu nedenle hepatotoksik değildir.",
+  "ayirici": [
+   {
+    "terim": "TSH",
+    "aciklama": "Lityum guatr ve hipotiroidi yapabilir."
+   },
+   {
+    "terim": "Kreatinin",
+    "aciklama": "Lityum nefrotoksik potansiyele sahiptir (Diabetes Insipidus)."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::02_Antipsikotikler_Antidepresanlar_Lityum_ve_Opioid_Analjezikler",
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-9E1EC410",
+  "anki_guid": "nIO9.b{P/Z",
+  "upstream_nid": 1793887574743,
+  "status": "raw",
+  "text": "Opioidlerin yan etkileri arasında sedasyon, bulantı, kaşıntı ve solunum depresyonu yer alırken, gastrointestinal motiliteyi azaltmaları nedeniyle {{c1::konstipasyon::Yan Etki}} beklenir, diyare beklenmez.",
+  "spot": "Opioid reseptörlerinin gastrointestinal sistemdeki düz kas tonusunu artırması ve peristaltizmi yavaşlatması.",
+  "ayirici": [
+   {
+    "terim": "Solunum depresyonu",
+    "aciklama": "Opioidlerin en ciddi yan etkisidir."
+   },
+   {
+    "terim": "Kaşıntı",
+    "aciklama": "Histamin salınımı ile ilişkilidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-E2D9E62B",
+  "anki_guid": "yGW`SZNkXe",
+  "upstream_nid": 1793891566960,
+  "status": "raw",
+  "text": "Bipolar bozukluk, şizoaffektif bozukluk ve agresyon tedavisinde kullanılan {{c1::Lityum::Klinik tanı / Belirteç / Tedavi}}, sanrısal bozukluk tedavisinde ilk basamak seçenek değildir.",
+  "spot": "Lityumun duygudurum düzenleyici etkisi, nörotransmitter modülasyonu ve hücre içi sinyal yolları üzerinden gerçekleşir.",
+  "ayirici": [
+   {
+    "terim": "Majör depresif bozukluk",
+    "aciklama": "Lityumun augmentasyon olarak kullanıldığı durumdur."
+   },
+   {
+    "terim": "Sanrısal bozukluk",
+    "aciklama": "Antipsikotiklerin temel endikasyonudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-5E8A4513",
+  "anki_guid": "foV6W<D,h:",
+  "upstream_nid": 1793897881001,
+  "status": "raw",
+  "text": "Şizofreni tanısında {{c1::enkoherans::Klinik tanı / Belirteç / Tedavi}}, halüsinasyonlar ve affekt küntlüğü gibi pozitif ve negatif semptomların bir arada bulunması tanısal kriterlerdendir.",
+  "spot": "Şizofreni, düşünce süreçlerinde bozulma ve gerçeklik algısının kaybı ile seyreden kronik bir psikotik bozukluktur.",
+  "ayirici": [
+   {
+    "terim": "Şizoaffektif bozukluk",
+    "aciklama": "Şizofreni ile duygudurum bozukluğu semptomlarının birlikteliğidir."
+   },
+   {
+    "terim": "Şizoid kişilik",
+    "aciklama": "Sosyal izolasyon vardır ancak psikotik semptomlar yoktur."
+   }
+  ],
+  "kodlama": "Şizofreni = Enkoherans, halüsinasyon, künt affekt.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-5DF8D628",
+  "anki_guid": "KGx<Z25e[g",
+  "upstream_nid": 1793898071256,
+  "status": "raw",
+  "text": "Bipolar bozukluk nedeniyle ilaç kullanan bir hastada tremor, denge bozukluğu ve kusma gelişmesi {{c1::lityum toksisitesi::İlaç Yan Etkisi}} açısından değerlendirilmelidir.",
+  "spot": "Lityumun dar terapötik aralığı nedeniyle doz aşımı veya birikimi toksisiteye yol açar.",
+  "ayirici": [
+   {
+    "terim": "Tiroid testleri",
+    "aciklama": "Lityum hipotiroidi yapabilir ancak akut toksisite değildir"
+   },
+   {
+    "terim": "Batın USG",
+    "aciklama": "Akut batın için"
+   }
+  ],
+  "kodlama": "Lityum kullanan hastada tremor = Kan düzeyi bak.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::02_Antipsikotikler_Antidepresanlar_Lityum_ve_Opioid_Analjezikler",
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-97290037",
+  "anki_guid": "f^j(lK3>+g",
+  "upstream_nid": 1793898071263,
+  "status": "raw",
+  "text": "Dış dünyadaki olayların (gazete başlıkları, şarkı sözleri) doğrudan kendisine mesaj içerdiğine dair sarsılmaz inanç {{c1::referans sanrısı::Psikiyatrik Belirti}} olarak tanımlanır.",
+  "spot": "Şizofreninin pozitif semptomlarından biridir.",
+  "ayirici": [
+   {
+    "terim": "Perseküsyon",
+    "aciklama": "Takip edilme sanrısı"
+   },
+   {
+    "terim": "Nihilistik",
+    "aciklama": "Kendisinin veya dünyanın yok olduğu sanrısı"
+   }
+  ],
+  "kodlama": "Mesaj içerdiğini düşünme = Referans sanrısı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-510F476E",
+  "anki_guid": "ClhJ_1heh*",
+  "upstream_nid": 1793898175297,
+  "status": "raw",
+  "text": "Majör depresif epizod ile birlikte geçmişte hipomanik dönem öyküsü olan hastalarda {{c1::Bipolar II bozukluk::Psikiyatrik Tanı}} tanısı konulur.",
+  "spot": "En az bir hipomanik dönem ve bir majör depresif epizod varlığı tanıyı koydurur.",
+  "ayirici": [
+   {
+    "terim": "Bipolar I",
+    "aciklama": "En az bir manik epizod varlığı ile karakterizedir."
+   },
+   {
+    "terim": "Siklotimi",
+    "aciklama": "Hipomani ve distimi dönemlerinin iki yıl sürmesidir."
+   }
+  ],
+  "kodlama": "Bipolar II = Majör Depresyon + Hipomani (Mani yok).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-114A0B81",
+  "anki_guid": "NOiTZlkZK/",
+  "upstream_nid": 1793898561951,
+  "status": "raw",
+  "text": "Duyguları tanımlamakta ve ifade etmekte güçlük çekme, içsel yaşantıların farkında olamama durumu {{c1::aleksitimi::Psikiyatrik Terim}} olarak tanımlanır.",
+  "spot": "Duygusal işleme süreçlerindeki bilişsel bir kısıtlılıktır.",
+  "ayirici": [
+   {
+    "terim": "Anhedoni",
+    "aciklama": "Zevk alamama durumudur."
+   },
+   {
+    "terim": "Apati",
+    "aciklama": "Duygusal tepkisizlik ve ilgisizliktir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-00589384",
+  "anki_guid": "F.e=igK]1%",
+  "upstream_nid": 1793898599151,
+  "status": "raw",
+  "text": "Sedatif ve analjezik etkileri olan, parenteral yolla uygulanan selektif {{c1::α2-adrenerjik reseptör agonisti::Klinik tanı / Belirteç / Tedavi}} {{c2::deksmedetomidin::Klinik tanı / Belirteç / Tedavi}}'dir.",
+  "spot": "Deksmedetomidin, sedasyon ve analjezi sağlayan, solunum depresyonu yapmayan selektif alfa-2 adrenerjik reseptör agonistidir.",
+  "ayirici": [
+   {
+    "terim": "Deksmedetomidin",
+    "aciklama": "Selektif alfa-2 agonisti, sedasyon ve analjezi."
+   },
+   {
+    "terim": "Klonidin",
+    "aciklama": "Alfa-2 agonisti, antihipertansif olarak kullanılır."
+   }
+  ],
+  "kodlama": "Deksmedetomidin = Sedasyon + Analjezi (Solunum baskılamaz).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-CA207ECF",
+  "anki_guid": "g?)A_g<R?f",
+  "upstream_nid": 1793898671208,
+  "status": "raw",
+  "text": "Sosyal ilişkilerden uzak durma, duygusal soğukluk ve yalnızlığı tercih etme ile karakterize, şizofreni spektrumunda yer alan ancak psikotik özellik göstermeyen kişilik bozukluğu {{c1::şizoid::Kişilik Bozukluğu}} olarak tanımlanır.",
+  "spot": "Sosyal etkileşim kapasitesinin kısıtlı olması ve içe dönüklük.",
+  "ayirici": [
+   {
+    "terim": "Şizotipal",
+    "aciklama": "Bilişsel çarpıtmalar ve eksantrik davranışlar"
+   },
+   {
+    "terim": "Şizoid",
+    "aciklama": "Sosyal ilgi yoksunluğu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-1E560D40",
+  "anki_guid": "ONZh&Nq<6|",
+  "upstream_nid": 1793915542224,
+  "status": "raw",
+  "text": "Retina, vestibüler sistem ve koklear ganglionlarda bulunan nöronlar, morfolojik olarak {{c1::bipolar::Nöron sınıfı}} sınıflandırmasında yer alır.",
+  "spot": "Bipolar nöronlar, soma gövdesinin zıt kutuplarından çıkan bir akson ve bir dendrit yapısına sahiptir.",
+  "ayirici": [
+   {
+    "terim": "Bipolar",
+    "aciklama": "Özel duyusal iletim"
+   },
+   {
+    "terim": "Psödounipolar",
+    "aciklama": "Genel somatik duyusal iletim"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::10_Duyu_Organları_ve_Endokrin_Anatomi::01_Orbita_Göz_Küresi_Ekstraoküler_Kaslar_ve_Görme_Yolları",
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-1C965652",
+  "anki_guid": "FMua?p|i,C",
+  "upstream_nid": 1794005221775,
+  "status": "raw",
+  "text": "Bipolar bozukluk tedavisinde kullanılan {{c1::lityum::Klinik tanı / Belirteç / Tedavi}}, böbreklerde ADH etkisini engelleyerek {{c2::nefrojenik diabetes insipidus::Klinik tanı / Belirteç / Tedavi}} gelişimine neden olabilir.",
+  "spot": "Lityum, toplayıcı kanallarda akuaporin-2 kanallarının ADH ile regülasyonunu bozar.",
+  "ayirici": [
+   {
+    "terim": "Demeklosiklin",
+    "aciklama": "Nefrojenik DI yapan diğer bir ilaçtır."
+   },
+   {
+    "terim": "Amfoterisin B",
+    "aciklama": "Nefrotoksik etkisiyle DI yapabilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-E8AC268E",
+  "anki_guid": "l[3q^JT@NZ",
+  "upstream_nid": 1794048817336,
+  "status": "raw",
+  "text": "{{c1::Kortikobulber::Sinir Yolu}} yolların bilateral hasarı sonucu gelişen, duygusal labilite ve yutma güçlüğü ile seyreden tabloya {{c2::pseudobulber felç::Klinik Tablo}} denir.",
+  "spot": "Üst motor nöron hasarı nedeniyle yüz ve boğaz kaslarının istemli kontrolünün kaybı, ancak reflekslerin korunması ile karakterizedir.",
+  "ayirici": [
+   {
+    "terim": "Bulber Felç",
+    "aciklama": "Alt motor nöron hasarıdır, atrofi ve fasikülasyon görülür."
+   },
+   {
+    "terim": "Pseudobulber Felç",
+    "aciklama": "Üst motor nöron hasarıdır, duygusal kontrol kaybı görülür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-1772F306",
+  "anki_guid": "N8=m4![]wp",
+  "upstream_nid": 1794048902457,
+  "status": "raw",
+  "text": "Yaşlı bireyde bellek testlerinde performans düşüklüğü saptanan, ancak nörogörüntülemesi normal olan ve depresyon tablosuna eşlik eden duruma {{c1::pseudodemans::Klinik spot kavram}} adı verilir.",
+  "spot": "Depresyon, bilişsel fonksiyonları yavaşlatarak ve dikkati azaltarak yalancı demans tablosuna yol açabilir; tedaviyle düzelir.",
+  "ayirici": [
+   {
+    "terim": "Vasküler demans",
+    "aciklama": "SVO öyküsü ve basamaklı seyir ile karakterizedir"
+   },
+   {
+    "terim": "Alzheimer",
+    "aciklama": "Medyal temporal atrofi ile ilerleyicidir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-3ADBE4CD",
+  "anki_guid": "G4=kRe@K_i",
+  "upstream_nid": 1794049096141,
+  "status": "raw",
+  "text": "Maskeli depresyon hastalarında psikiyatrik yakınmaların arkasında sıklıkla kronik bedensel yakınmalar ön planda olup hastalar sosyal uyumlarını {{c1::kısmen korur::Klinik Seyir}}.",
+  "spot": "Depresyon belirtilerinin doğrudan ifade edilmeyip somatik yakınmalarla maskelenmesi tipik özelliğidir.",
+  "ayirici": [
+   {
+    "terim": "Guillain-Barre",
+    "aciklama": "Akut inflamatuar demiyelinizan polinöropati"
+   },
+   {
+    "terim": "Multipl skleroz",
+    "aciklama": "SSS beyaz madde hastalığı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-6B721B88",
+  "anki_guid": "cV+$oex[&g",
+  "upstream_nid": 1794049280343,
+  "status": "raw",
+  "text": "Gerçeği değerlendirme yetisinin bozulduğu, sanrı ve varsayımların eşlik ettiği grup {{c1::Psikotik bozukluklar::Klinik spot kavram}} olarak adlandırılır.",
+  "spot": "Şizofreni, şizoaffektif bozukluk ve sanrılı bozukluk bu grupta yer alan ana klinik tablolardır.",
+  "ayirici": [
+   {
+    "terim": "Hipokondriyazis",
+    "aciklama": "Somatoform bozukluklar grubunda yer alır."
+   },
+   {
+    "terim": "Nevrotik bozukluklar",
+    "aciklama": "Gerçeği değerlendirme yetisi korunmuştur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-FBFBCEE4",
+  "anki_guid": "vgY=0-N9-q",
+  "upstream_nid": 1794049299071,
+  "status": "raw",
+  "text": "Şizofrenide semptomların süreklilik arz ederek en az {{c1::altı ay::Süre}} boyunca devam etmesi tanı kriterleri arasında yer alır.",
+  "spot": "Şizofreni tanısı koyabilmek için prodromal ve rezidüel evreler dahil toplam süre altı ayı aşmalıdır.",
+  "ayirici": [
+   {
+    "terim": "Şizofreniform Bozukluk",
+    "aciklama": "1-6 ay sürer"
+   },
+   {
+    "terim": "Kısa Psikotik Bozukluk",
+    "aciklama": "1 günden 1 aya kadar sürer"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-ED75FC01",
+  "anki_guid": "NgAcg?MB^P",
+  "upstream_nid": 1794049299079,
+  "status": "raw",
+  "text": "Şizofreni tanılı bir hastada içe kapanma, duygu küntlüğü ve anhedoni gibi bulgular {{c1::negatif belirtiler::Psikiyatri Semptom Grubu}} kategorisinde değerlendirilir.",
+  "spot": "Pozitif belirtiler eklenen fonksiyonları (sanrı, varsanı) gösterirken, negatif belirtiler normal işlevlerin kaybını ifade eder.",
+  "ayirici": [
+   {
+    "terim": "Pozitif belirtiler",
+    "aciklama": "Sanrı ve varsanılar"
+   },
+   {
+    "terim": "Negatif belirtiler",
+    "aciklama": "Küntleşme ve avolisyon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-B3BCDC19",
+  "anki_guid": "L?2+KeS<EG",
+  "upstream_nid": 1794049299097,
+  "status": "raw",
+  "text": "Taşkınlık gösteren ve çevresine zarar verme eğilimi olan psikotik bir hastanın acil kontrolünde sedasyon gücü yüksek olan {{c1::klorpromazin::Klinik spot kavram}} intramüsküler olarak tercih edilebilir.",
+  "spot": "Antisikotik ajanların sedatif özellikleri akut ajitasyon ve taşkınlık durumlarının kontrolünde hızla fayda sağlar.",
+  "ayirici": [
+   {
+    "terim": "İmipramin",
+    "aciklama": "Trisiklik antidepresandandır"
+   },
+   {
+    "terim": "Deksedrin",
+    "aciklama": "Amfetamin türevi uyarıcıdır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-1E5674CD",
+  "anki_guid": "b00G6V<;<l",
+  "upstream_nid": 1794049299133,
+  "status": "raw",
+  "text": "Şizofrenide işitsel varsanıların varlığında {{c1::en sık işitsel::Varsanı Tipi}} işitilen seslerin hastaya yönelik komutlar içermesi sıklıkla izlenir.",
+  "spot": "Şizofreni hastalarında işitsel varsanılar en yaygın algı bozukluğu olup genellikle eleştirel veya yönlendiricidir.",
+  "ayirici": [
+   {
+    "terim": "Görme varsanıları",
+    "aciklama": "Genellikle organik nedenleri düşündürür"
+   },
+   {
+    "terim": "Tat alma varsanıları",
+    "aciklama": "Epileptik odaklarda görülebilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-0815EE45",
+  "anki_guid": "ClU;M}j&5C",
+  "upstream_nid": 1794049299142,
+  "status": "raw",
+  "text": "Paranoid şizofreni tipinde düşünce içeriğinde baskın olan bulgu {{c1::perseküsyon ve büyüklük::Sanrı Tipi}} sanrılarıdır.",
+  "spot": "Paranoid tipte yıkım daha azdır, gerçeği değerlendirme yetisi diğer tiplere kıyasla daha geç bozulur.",
+  "ayirici": [
+   {
+    "terim": "Dezorganize tip",
+    "aciklama": "Dağınıklık ve erken yaşta başlama"
+   },
+   {
+    "terim": "Katatonik tip",
+    "aciklama": "Motor bozukluklar ve negativizm"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-EF469334",
+  "anki_guid": "b;$2$4={4R",
+  "upstream_nid": 1794049324075,
+  "status": "raw",
+  "text": "Şizofrenide algı bozuklukları arasında en sık karşılaşılan bulgu {{c1::işitsel hallüsinasyonlar::Klinik spot kavram}}, manik epizodlarda görülenlerin ise temel olarak {{c2::mizaç ile uyumlu::Klinik spot kavram}} olması beklenir.",
+  "spot": "Şizofrenide işitsel hallüsinasyonlar genellikle olumsuz ve eleştirel karakterdedir; manik tablolarda ise büyüklük içerikli ve duygu durumla uyumlu seyreder.",
+  "ayirici": [
+   {
+    "terim": "Manik epizod",
+    "aciklama": "Mizaçla uyumlu işitsel varsarılar görülür."
+   },
+   {
+    "terim": "Şizofreni",
+    "aciklama": "Çoğunlukla ego-distonik ve küfürlü komutlar izlenir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-C633C72E",
+  "anki_guid": "m-{b`fV020",
+  "upstream_nid": 1794049324080,
+  "status": "raw",
+  "text": "Hafif düzeyde depresyon ile hipomanik tablonun en az iki yıl boyunca bir arada bulunmasıyla karakterize olan kronik durum {{c1::siklotimi::Klinik spot kavram}} olarak adlandırılır.",
+  "spot": "Siklotimi, major depresyon ve mani kriterlerini tam karşılamayan, uzun süreli dalgalanmalarla seyreden bir duygu durum bozukluğudur.",
+  "ayirici": [
+   {
+    "terim": "Distimi",
+    "aciklama": "Daha az şiddetli çökkün durumun en az iki yıl sürmesidir."
+   },
+   {
+    "terim": "Major depresyon",
+    "aciklama": "Akut ve şiddetli çökkünlük tablosudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-D8F9D255",
+  "anki_guid": "sW8-&x%x/-",
+  "upstream_nid": 1794049324084,
+  "status": "raw",
+  "text": "Tipik antipsikotik ajanlar aynı zamanda {{c1::nöroleptik::İlaç Sınıfı}} olarak bilinirken; {{c2::imipramin::Klinik spot kavram}} bir trisiklik antidepresan ajandır.",
+  "spot": "İmpramin depresyon ve enürezis nokturna tedavisinde kullanılırken diğer seçenekler dopamin antagonistidir.",
+  "ayirici": [
+   {
+    "terim": "Haloperidol",
+    "aciklama": "Tipik antipsikotiktir."
+   },
+   {
+    "terim": "Klorpromazin",
+    "aciklama": "Tipik antipsikotik ve sedatif ajandır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-2B8FD249",
+  "anki_guid": "p^7P|*4vT0",
+  "upstream_nid": 1794049324089,
+  "status": "raw",
+  "text": "Gerçekte var olmayan bir uyaranın algılanması durumu {{c1::varsanı::Psikiyatrik Belirti}}, mantıklı açıklamalarla değiştirilemeyen gerçeğe uymayan yanlış inançlar ise {{c2::sanrı::Psikiyatrik Belirti}} olarak tanımlanır.",
+  "spot": "Varsanı (hallüsinasyon) algı bozukluğuyken, sanrı (delüzyon) düşünce içerik bozukluğunun prototipidir.",
+  "ayirici": [
+   {
+    "terim": "Obsesyon",
+    "aciklama": "Kişinin saçma olduğunu bildiği halde zihninden atamadığı düşüncedir."
+   },
+   {
+    "terim": "Referans sanrısı",
+    "aciklama": "Dışarıdaki olayların kendisine atfedilmesidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-0E031711",
+  "anki_guid": "p!cD>r>jlO",
+  "upstream_nid": 1794049324094,
+  "status": "raw",
+  "text": "Şizofreni hastalarında düşünce içeriği ve algı bozuklukları görülürken, zaman yöneliminin bozulması yani {{c1::oryantasyon kaybı::Klinik spot kavram}}, tipik olarak organik bir tablo olan {{c2::demans veya deliryum::Klinik spot kavram}} düşündürmelidir.",
+  "spot": "Şizofreni hastalarında kişi ve yer oryantasyonu korunurken zaman yöneliminde bozulma organik beyin sendromlarına işaret eder.",
+  "ayirici": [
+   {
+    "terim": "Stereotipi",
+    "aciklama": "Yineleyici amaçsız hareketlerdir."
+   },
+   {
+    "terim": "Ekolali",
+    "aciklama": "Başkasının sözlerini papağan gibi tekrarlamadır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-34E228A5",
+  "anki_guid": "ef[EXv7B_3",
+  "upstream_nid": 1794049324098,
+  "status": "raw",
+  "text": "Şizofrenide prognoz değerlendirildiğinde, başlangıç yaşının {{c1::erken::Klinik spot kavram}} olması, cinsiyetin {{c2::erkek::Klinik spot kavram}} olması kötü prognostik faktörler arasında yer alır.",
+  "spot": "Erken başlangıçlı, erkek cinsiyetli, sinsi başlangıçlı ve sosyal desteği zayıf olgularda şizofreni seyri olumsuzdur.",
+  "ayirici": [
+   {
+    "terim": "Kadın cinsiyet",
+    "aciklama": "İyi prognostik faktördür."
+   },
+   {
+    "terim": "Akut başlangıç",
+    "aciklama": "İyi yanıt ve prognoz göstergesidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-187C66AB",
+  "anki_guid": "zOGn:XE9>;",
+  "upstream_nid": 1794049324131,
+  "status": "raw",
+  "text": "Şizofrenide beyin görüntüleme bulguları arasında lateral ve üçüncü ventriküllerde genişleme ile birlikte {{c1::kortikal atrofi / azalmış kortikal volüm::Nöroradyoloji}} en sık saptanan yapısal anomalilerdendir.",
+  "spot": "Frontal lob, limbik sistem ve bazal ganglion yapılarında izlenen bozukluklar şizofreninin nörobiyolojik temelini oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Dorsal talamus",
+    "aciklama": "Yapısal incelemelerde hacim değişiklikleri gösterir."
+   },
+   {
+    "terim": "Hipokampal nöronlar",
+    "aciklama": "Nöronal kayıp ve disorganizasyon izlenebilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::01_Hücre_Hasarı_İnflamasyon_Onarım_ve_Hemodinamik_Bozukluklar::01_Hücresel_Adaptasyonlar_Hücre_Hasarı_Nekroz_Apoptoz_ve_Birikimler",
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-D5632C96",
+  "anki_guid": "Msp.,#g!,b",
+  "upstream_nid": 1794049324138,
+  "status": "raw",
+  "text": "Katatonik tip şizofrenide hareket bozuklukları ön planda olup klasik bulgular arasında {{c1::mutizm::Klinik spot kavram}} ve {{c2::stupor::Klinik spot kavram}} yer alır ancak işitsel varsarılar bu tabloda ön planda değildir.",
+  "spot": "Katatonik şizofreni hastalarında negativizm, postur alma, balmumu katılığı ve ekzersiyon gibi motor belirtiler görülür.",
+  "ayirici": [
+   {
+    "terim": "Paranoid şizofreni",
+    "aciklama": "Sanrılar ve işitsel varsarılar ön plandadır."
+   },
+   {
+    "terim": "Dezorganize şizofreni",
+    "aciklama": "Formal düşünce bozukluğu ve uygunsuz duygulanım izlenir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-226A7EDF",
+  "anki_guid": "Kr])J#~Qu9",
+  "upstream_nid": 1794049324148,
+  "status": "raw",
+  "text": "Nevroz ve psikoz arasındaki en temel ve keskin klinik fark hastanın {{c1::gerçeği değerlendirme yetisi::Klinik spot kavram}} bozulması iken, psikoz tablolarının prototipi {{c2::şizofreni::Klinik spot kavram}} hastalığıdır.",
+  "spot": "Psikotik tablolarda birey dış dünyayı ve iç dünyasını gerçekçi bir süzgeçe tabi tutamaz, sanrı ve varsarılar gelişir.",
+  "ayirici": [
+   {
+    "terim": "Anksiyete",
+    "aciklama": "Nevrotik spektrumun temelidir."
+   },
+   {
+    "terim": "Düşünce içeriği bozukluğu",
+    "aciklama": "Her iki grupta da farklı düzeylerde izlenebilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-10A346F6",
+  "anki_guid": "KOE}oskH4[",
+  "upstream_nid": 1794049324248,
+  "status": "raw",
+  "text": "Negatif tip şizofrenide gözlenen temel ve karakteristik bulgular arasında {{c1::apati::Klinik spot kavram}} ve {{c2::anerji::Klinik spot kavram}} (enerji ve ilgi kaybı) yer alır.",
+  "spot": "Negatif belirtiler sosyal geri çekilme, duygulanımda küntlük ve motivasyon azlığı ile seyreden kalıcı yıkım bulgularıdır.",
+  "ayirici": [
+   {
+    "terim": "Sanrı ve varsarı",
+    "aciklama": "Pozitif tip şizofreni bulgularıdır."
+   },
+   {
+    "terim": "Enkohorans",
+    "aciklama": "Dezorganize düşünce ve konuşma bozukluğudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-3178FB58",
+  "anki_guid": "EH!QW_g_L$",
+  "upstream_nid": 1794049345337,
+  "status": "raw",
+  "text": "Şizofrenide duygu ve düşünce süreçlerindeki bozulmaları tanımlayan bulgulardan {{c1::ankoherans::Psikiyatrik Belirti}}, {{c2::halüsinasyon::Psikiyatrik Belirti}} ve affekt küçülmesi tanı kriterleri arasında yer alır.",
+  "spot": "Şizofreni tanısında düşünce akışının bozulması, algı kusurları ve duygulanım küntleşmesi temel klinik belirtilerdir.",
+  "ayirici": [
+   {
+    "terim": "Mani",
+    "aciklama": "Şizofreni tanısında doğrudan yer almaz."
+   },
+   {
+    "terim": "Depresyon",
+    "aciklama": "Eşlik edebilir ancak temel tanı kriteri değildir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-55FCF87D",
+  "anki_guid": "pYXtgF)K#)",
+  "upstream_nid": 1794049345342,
+  "status": "raw",
+  "text": "Şizofreni tedavisinde en az {{c1::iki farklı antipsikotik::Klinik Kriter}} ilaca rağmen klinik düzelme sağlanamaması durumu {{c2::dirençli şizofreni::Psikiyatrik Hastalık}} olarak tanımlanır.",
+  "spot": "Standart antipsikotik tedavilere yanıt vermeyen olgularda birinci tercih ajan değiştirilmelidir.",
+  "ayirici": [
+   {
+    "terim": "Haloperidol",
+    "aciklama": "Dirençli olgularda ilk tercih değildir."
+   },
+   {
+    "terim": "Risperidon",
+    "aciklama": "Dirençli vakalarda standart dozlarda etkisiz kalabilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-871B5EC7",
+  "anki_guid": "A2)Hw6FTag",
+  "upstream_nid": 1794049345346,
+  "status": "raw",
+  "text": "Dirençli şizofreni hastalarında en etkili tedavi ajanı olan ve agranülositoz riski nedeniyle ilk sırada kullanılmayan ilaç {{c1::klozapin::Klinik spot kavram}} olarak bilinir.",
+  "spot": "Klozapin dopamin reseptör blokajının yanı sıra benzersiz reseptör profiliyle tedavi direncini kırar.",
+  "ayirici": [
+   {
+    "terim": "Olanzapin",
+    "aciklama": "Direnç vakalarında klozapin kadar etkili değildir."
+   },
+   {
+    "terim": "Klorpromazin",
+    "aciklama": "Klasik tipik antipsikotiktir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::02_Antipsikotikler_Antidepresanlar_Lityum_ve_Opioid_Analjezikler",
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-AAF81BCA",
+  "anki_guid": "MglPaHy7H)",
+  "upstream_nid": 1794049345361,
+  "status": "raw",
+  "text": "Hastanın başkalarının kendisi hakkında konuştuğunu, izlendiğini ve kendisine özel mesaj verildiğini düşünmesi {{c1::referans sanrısı::Psikiyatrik Belirti}}, zarar göreceği inancı ise {{c2::perseküsyon sanrısı::Psikiyatrik Belirti}} olarak tanımlanır.",
+  "spot": "Bu tür düşünce içeriği bozuklukları paranoid süreçlerin temelini oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Grandiyöz sanrı",
+    "aciklama": "Büyüklük düşünceleridir."
+   },
+   {
+    "terim": "Somatik sanrı",
+    "aciklama": "Bedenle ilgilidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-9FD655E9",
+  "anki_guid": "ok.!C0)M6m",
+  "upstream_nid": 1794049345366,
+  "status": "raw",
+  "text": "Kişinin kendisinin ölmüş olduğunu veya dünyanın sonunun geldiğini iddia ettiği ağır depresyon bulgusu {{c1::nihilistik sanrı::Psikiyatrik Belirti}}, bedeninin dış güçler tarafından kontrol edildiği inancı ise {{c2::somatik pasivite sanrısı::Psikiyatrik Belirti}} olarak bilinir.",
+  "spot": "Nihilistik sanrılar Cotard sendromunun da temelini oluşturabilir.",
+  "ayirici": [
+   {
+    "terim": "Erotomanik sanrı",
+    "aciklama": "Birinin kendisine aşık olduğu inancıdır."
+   },
+   {
+    "terim": "Kapgras sendromu",
+    "aciklama": "Tanıdık kişilerin ikizleriyle değiştirildiği inancıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-E140BF89",
+  "anki_guid": "qrUSLu#+IG",
+  "upstream_nid": 1794049345375,
+  "status": "raw",
+  "text": "Anoreksiya nervosa ve katatonik şizofreni tablolarında etkili olan, ancak anksiyete bozukluklarında yeri olmayan fizik tedavi yöntemi {{c1::elektrokonvulsif tedavi::Medikal Yöntem}}, temel endikasyonu ise {{c2::major depresyon::Psikiyatrik Hastalık}} olarak kabul edilir.",
+  "spot": "EKT, dirençli major depresyon ve katatonik şizofrenide hızlı yanıt sağlayan somatik bir tedavidir.",
+  "ayirici": [
+   {
+    "terim": "TMS",
+    "aciklama": "Depresyonda kullanılan ancak konvülsiyon oluşturmayan non-invaziv yöntemdir."
+   },
+   {
+    "terim": "Vagus sinir stimülasyonu",
+    "aciklama": "Tedaviye dirençli epilepsi ve depresyonda kullanılan kronik yöntemdir."
+   }
+  ],
+  "kodlama": "EKT = Major depresyon ve katatoni için altın standart.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-730C020D",
+  "anki_guid": "lC6N027,pN",
+  "upstream_nid": 1794049360067,
+  "status": "raw",
+  "text": "Duygulanımda azalma durumunu ifade eden klinik bulgular arasında {{c1::apati::Psikiyatri}} ve {{c2::küntlük::Psikiyatri}} yer alır.",
+  "spot": "Duygulanımın niceliksel azalması ile karakterize belirtilerdir.",
+  "ayirici": [
+   {
+    "terim": "Aşırı sevinç, coşku",
+    "aciklama": "Duygulanımda artış bulgularıdır."
+   },
+   {
+    "terim": "Ambivalans",
+    "aciklama": "Karşıt değerli duygulanım durumudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-5FA24496",
+  "anki_guid": "Qa(bv6n=v|",
+  "upstream_nid": 1794049360100,
+  "status": "raw",
+  "text": "Bipolar bozukluğun {{c1::depresyon::Psikiyatri}} ve {{c2::karma dönem::Psikiyatri}} evrelerinde intihar etme olasılığı en yüksek düzeydedir.",
+  "spot": "Enerji seviyesi düşükken veya karma belirtiler eşliğinde duygulanım dalgalanmaları riski artırır.",
+  "ayirici": [
+   {
+    "terim": "Sosyal fobi",
+    "aciklama": "İntihar riski bipolar bozukluğa kıyasla düşüktür."
+   },
+   {
+    "terim": "Disosiyatif bozukluk",
+    "aciklama": "Farklı klinik seyir gösterir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-BE761721",
+  "anki_guid": "Hf9NFz?&4D",
+  "upstream_nid": 1794049360109,
+  "status": "raw",
+  "text": "Unipolar depresyon tanılı bir çocukta {{c1::psikotik belirtiler::Klinik spot kavram}}, {{c2::psikomotor retardasyon::Klinik spot kavram}} veya erken yaşta başlangıç varlığı bipolar bozukluk olasılığını düşündürür.",
+  "spot": "Bu klinik özellikler unipolar depresyondan ziyade bipolar bozukluk gidişatını işaret eder.",
+  "ayirici": [
+   {
+    "terim": "Somatik yakınmalar",
+    "aciklama": "Bipolar afetif bozukluk için ayırt edici bir risk faktörü oluşturmaz."
+   },
+   {
+    "terim": "Ailede bipolar öyküsü",
+    "aciklama": "En belirgin genetik göstergedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-1E2C4242",
+  "anki_guid": "c#I_&R7cj$",
+  "upstream_nid": 1794049360121,
+  "status": "raw",
+  "text": "Mizaç bozuklukları sınıflandırmasında yer alan {{c1::siklotimik bozukluk::Psikiyatri}} hafif mani ve hafif depresif dönemi, {{c2::distimik bozukluk::Psikiyatri}} ise hafif depresyonu ifade eder.",
+  "spot": "Siklotimi mani ve depresyonun hafif formlarını, distimi ise kronik hafif depresyonu ifade eder.",
+  "ayirici": [
+   {
+    "terim": "Bipolar bozukluk",
+    "aciklama": "Tam mani ve major depresyon atakları ile seyreder."
+   },
+   {
+    "terim": "Major depresyon",
+    "aciklama": "En az iki hafta süren şiddetli çökkünlük tablosudur."
+   }
+  ],
+  "kodlama": "Siklotimi = Bipoların hafif, Distimi = Depresyonun kronik hali.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-79139632",
+  "anki_guid": "FO;Y`Q-))B",
+  "upstream_nid": 1794049360136,
+  "status": "raw",
+  "text": "Majör depresif dönem tanısı koyabilmek için en az iki haftalık dönemde {{c1::ilgi-istek kaybı::Psikiyatri}} veya {{c2::çökünlük duygudurum::Psikiyatri}} bulgularından biri mutlaka bulunmalıdır.",
+  "spot": "DSM tanı kriterlerine göre temel iki çekirdek semptomdan birinin varlığı zorunludur.",
+  "ayirici": [
+   {
+    "terim": "Uykusuzluk",
+    "aciklama": "Eşlik edebilen ancak tek başına tanı zorunluluğu olmayan belirtidir."
+   },
+   {
+    "terim": "Cinsel istekte azalma",
+    "aciklama": "Çekirdek kriterler arasında yer almaz."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-7526C06C",
+  "anki_guid": "HPGSx==exH",
+  "upstream_nid": 1794049360145,
+  "status": "raw",
+  "text": "Majör depresif bozukluk tedavisinde en hızlı etki gösteren ve en etkili somatik yöntem {{c1::elektrokonvülsif tedavi::Psikiyatri}} yani {{c2::EKT::Psikiyatri}} uygulamasıdır.",
+  "spot": "EKT, ilaç tedavisine yanıt vermeyen veya acil müdahale gereken depresyonlarda en etkili yöntemdir.",
+  "ayirici": [
+   {
+    "terim": "Farmakoterapi",
+    "aciklama": "Etki başlangıcı için en az 2-4 hafta beklemek gerekir."
+   },
+   {
+    "terim": "Psikoterapi",
+    "aciklama": "Bilişsel süreçleri hedefleyen ancak somatik yanıtı yavaş olan yöntemdir."
+   }
+  ],
+  "kodlama": "EKT = En hızlı ve en etkili somatik tedavi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-A071DEA9",
+  "anki_guid": "bMS?Is>r]#",
+  "upstream_nid": 1794049360153,
+  "status": "raw",
+  "text": "Parkinson hastalarında en sık görülen psikiyatrik ek tanılardan biri {{c1::depresyon::Psikiyatri}} iken, {{c2::bipolar bozukluk::Psikiyatri}} ise bu hasta grubunda sık görülmesi beklenmeyen durumlardandır.",
+  "spot": "Nörodejeneratif süreçlerin serotonin ve dopamin yollarını etkilemesi depresyon sıklığını artırır.",
+  "ayirici": [
+   {
+    "terim": "Demans",
+    "aciklama": "İlerleyen dönemlerde gelişebilir ancak sıklık açısından depresyon daha öndedir."
+   },
+   {
+    "terim": "Anoreksiya nervoza",
+    "aciklama": "Parkinson hastalarında beklenmez."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-7F018EE0",
+  "anki_guid": "v+jZI[KV(`",
+  "upstream_nid": 1794049360160,
+  "status": "raw",
+  "text": "Sabahları erken uyanma, derin suçluluk hissi ve keyifsizlik bulgularıyla seyreden depresyon tablosu {{c1::melankolik özellikli depresyon::Psikiyatri}} olarak adlandırılırken, olumlu olaylarla iyileşme gösteren tablo {{c2::atipik özellikli depresyon::Psikiyatri}} adını alır.",
+  "spot": "Majör depresyonun klinik alt tipleri farklı seyir ve tedavi yanıtlarına sahiptir.",
+  "ayirici": [
+   {
+    "terim": "Karma özellikli depresyon",
+    "aciklama": "Mani ve depresyon belirtilerinin bir arada bulunmasıdır."
+   },
+   {
+    "terim": "Psikotik özellikli depresyon",
+    "aciklama": "Halüsinasyon veya sanrılar eşlik eder."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-C735BF40",
+  "anki_guid": "I$M/c%^_0R",
+  "upstream_nid": 1794049375823,
+  "status": "raw",
+  "text": "Bipolar bozuklukta hızlı döngülü olgularda ilk tercih edilen duygu durum dengeleyici ajan {{c1::valproik asit::Klinik spot kavram}} iken akut manik nöbette ek olarak {{c2::antipsikotikler::Klinik spot kavram}} kullanılabilir.",
+  "spot": "Hızlı döngülü bipolar vakalarda valproat lityuma göre daha yüksek etkinlik profili sunar.",
+  "ayirici": [
+   {
+    "terim": "Hızlı Döngü",
+    "aciklama": "Valproik asit ilk tercihtir"
+   },
+   {
+    "terim": "Akut Mani",
+    "aciklama": "Antipsikotik eklenmesi uygundur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları",
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-AD6F3DEE",
+  "anki_guid": "K*$mFgE4Pm",
+  "upstream_nid": 1794049375830,
+  "status": "raw",
+  "text": "Bipolar bozukluk tip II tanısı koyabilmek için hastanın geçmişinde en az bir kez majör depresif epizod ve mutlaka {{c1::hipomani::Klinik Tablo}} atağının bulunması gerekir.",
+  "spot": "Tip II bipolar bozuklukta tam manik epizod görülmez, sadece hafif seyirli hipomanik ataklar tabloya eşlik eder.",
+  "ayirici": [
+   {
+    "terim": "Tip I Bipolar",
+    "aciklama": "Tam mani ve depresyon görülür"
+   },
+   {
+    "terim": "Tip II Bipolar",
+    "aciklama": "Hipomani ve majör depresyon görülür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-2E6843E7",
+  "anki_guid": "v]^sGoaw}E",
+  "upstream_nid": 1794049375872,
+  "status": "raw",
+  "text": "Distimik bozukluk tanısı koyabilmek için depresif belirtilerin en az {{c1::iki yıl::Süre}} süresince kesintisiz olarak devam etmesi gereklidir.",
+  "spot": "Distimi, majör depresyona kıyasla daha hafif şiddetli ancak kronik seyirli bir duygu durum bozukluğudur.",
+  "ayirici": [
+   {
+    "terim": "Süre",
+    "aciklama": "En az 2 yıl olmalıdır"
+   },
+   {
+    "terim": "Şiddet",
+    "aciklama": "Majör depresyondan daha hafiftir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-1383347F",
+  "anki_guid": "z3=l~9lfN9",
+  "upstream_nid": 1794049375887,
+  "status": "raw",
+  "text": "Siklotimik bozukluk tablosunda hafif depresif belirtiler ile eşlik eden çok sayıda {{c1::hipomanik dönemler::Klinik Tablo}} dalgalanmaları gözlenir.",
+  "spot": "Duygu durumunda yıllar boyu süren ancak tam epizod kriterlerini doldurmayan dalgalanmalarla karakterize kronik bir bozukluktur.",
+  "ayirici": [
+   {
+    "terim": "İşlevsellik",
+    "aciklama": "Kısmen etkilenebilir"
+   },
+   {
+    "terim": "Psikoz",
+    "aciklama": "Asla eşlik etmez"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-506B3BBC",
+  "anki_guid": "CQn-V27&-(",
+  "upstream_nid": 1794049375894,
+  "status": "raw",
+  "text": "Bipolar bozukluk tedavisinde uzun süreli idame sağlayan {{c1::lityum::Klinik spot kavram}} aynı zamanda hastaların {{c2::suisid girişimi::Klinik Risk}} riskini anlamlı düzeyde azaltır.",
+  "spot": "Lityumun nöroprotektif etkileri ve dürtü kontrolünü sağlaması intihar oranlarını azaltmada benzersiz bir avantaja sahiptir.",
+  "ayirici": [
+   {
+    "terim": "Antidepresan",
+    "aciklama": "Tek başına kullanımda mani tetikleyebilir"
+   },
+   {
+    "terim": "Profilaksi",
+    "aciklama": "Uzun süreli nüksleri önler"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::02_Antipsikotikler_Antidepresanlar_Lityum_ve_Opioid_Analjezikler",
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-16133225",
+  "anki_guid": "rW#=p)3fA/",
+  "upstream_nid": 1794049375902,
+  "status": "raw",
+  "text": "Amantadin bir antiviral ajan olup parkinsonizm tedavisinde kullanılırken {{c1::bipolar bozukluk::Psikiyatrik Hastalık}} tedavisinde endikasyonu yoktur.",
+  "spot": "Dopaminerjik yollar üzerindeki kısmi etkisi nedeniyle nöroleptik kaynaklı ekstrapiramidal yan etkilerde tercih edilir.",
+  "ayirici": [
+   {
+    "terim": "Bipolar Tedavi",
+    "aciklama": "Lityum ve valproat kullanılır"
+   },
+   {
+    "terim": "Antiviral",
+    "aciklama": "İnfluenza tedavisinde de geçmişte kullanılmıştır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları",
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-38FA5976",
+  "anki_guid": "cBd-o}Kn=B",
+  "upstream_nid": 1794049418017,
+  "status": "raw",
+  "text": "Mantıklı olmayan, aksine kanıt gösterilse dahi değiştirilemeyen sabit düşünce bozukluğuna {{c1::delüzyon::Psikiyatrik Belirti}}, bu bulgunun hakim olduğu psikotik tabloya {{c2::sanrısal bozukluk::Klinik spot kavram}} denir.",
+  "spot": "Sanrısal bozuklukta halüsinasyonlar siliktir ve günlük işlevsellik genellikle büyük ölçüde korunmuştur.",
+  "ayirici": [
+   {
+    "terim": "Ambivalans",
+    "aciklama": "Aynı anda iki zıt düşünceyi barındırma durumudur."
+   },
+   {
+    "terim": "Mutizm",
+    "aciklama": "Çeşitli nörolojik ve psikiyatrik durumlarda konuşmama durumudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-F29C6C86",
+  "anki_guid": "D~!OiT1m*%",
+  "upstream_nid": 1794049418121,
+  "status": "raw",
+  "text": "Delirium tanısı koydurabilmek için klinik tabloda mutlaka {{c1::akut başlangıçlı::Klinik Özellik}} ve {{c2::bilinç bulanıklığı / dikkat kusuru::Klinik Özellik}} bulunmalıdır.",
+  "spot": "Emosyonel dalgalanma, halüsinasyonlar ve mantıksız düşünceler eşlik edebilen diğer bulgulardır.",
+  "ayirici": [
+   {
+    "terim": "Amnezi",
+    "aciklama": "Demansın erken dönem bulgusudur."
+   },
+   {
+    "terim": "Apati",
+    "aciklama": "Depresyon veya negatif belirtilerde ön plandadır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-3A97D3D0",
+  "anki_guid": "Q3^JD.4,(P",
+  "upstream_nid": 1794049418156,
+  "status": "raw",
+  "text": "Yaşlı bir hastada geçirdiği operasyon sonrasında ani başlayan görme halüsinasyonları ve kateterleri çekme davranışı {{c1::delirium::Psikiyatrik Sendrom}}, temel patolojisi olan {{c2::organik etiyoloji::Klinik spot kavram}} ile açıklanır.",
+  "spot": "Cerrahi sonrası yaşlı hastalarda en sık görülen postoperatif psikiyatrik komplikasyon deliryumdur.",
+  "ayirici": [
+   {
+    "terim": "Manik atak",
+    "aciklama": "Belirgin duygu durum yükselmesi ve enerji artışı gerektirir."
+   },
+   {
+    "terim": "Paranoid şizofreni",
+    "aciklama": "Genellikle genç yaşlarda başlar ve gün içinde dalgalanmaz."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-A4CE36F8",
+  "anki_guid": "s#@csEukgd",
+  "upstream_nid": 1794049418190,
+  "status": "raw",
+  "text": "Organik hallüsinozis tablosunda genel tıbbi duruma bağlı hallüsinasyonlar görülür ancak bu tablonun deliriumdan temel farkı {{c1::bilinç bulanıklığının olmaması::Klinik Özellik}}, eşlik eden durumun ise {{c2::halüsinasyon varlığı::Klinik Özellik}} olmasıdır.",
+  "spot": "Ateşli medikal durumlarda ortaya çıkan psikiyatrik tablolar öncelikle deliryumu düşündürmelidir.",
+  "ayirici": [
+   {
+    "terim": "Somatizasyon",
+    "aciklama": "Çok sayıda fiziksel yakınma ile karakterizedir."
+   },
+   {
+    "terim": "Bipolar bozukluk",
+    "aciklama": "Duygu durum dalgalanmaları ile seyreder."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-85076ABF",
+  "anki_guid": "Npu4QYj2FY",
+  "upstream_nid": 1794049418260,
+  "status": "raw",
+  "text": "Depresyon tanısı koyabilmek için en az {{c1::iki hafta::Süre Kriteri}} süreyle çökkün duygu durum veya {{c2::ilgi istek kaybı::Klinik Belirti}} bulunmalıdır.",
+  "spot": "Major depresif bozukluk, kişinin günlük işlevselliğinde belirgin bozulmaya yol açan duygudurum bozukluğudur.",
+  "ayirici": [
+   {
+    "terim": "Panik bozukluk",
+    "aciklama": "Genellikle en az 1 ay süreyle beklenmeyen panik atakları içerir."
+   },
+   {
+    "terim": "Travma sonrası stres bozukluğu",
+    "aciklama": "Belirtilerin 1 aydan uzun sürmesi gerekir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-E97B4E5D",
+  "anki_guid": "mF3Nl0l.j",
+  "upstream_nid": 1794049442014,
+  "status": "raw",
+  "text": "Yaşlı bir hastada günler içinde başlayan dalgalı bilinç bulanıklığı, dikkat dağınıklığı ve görme varsanıları ön planda ise en olası tanı {{c1::delirium::Klinik Tablo}} olup, temel yaklaşım {{c2::altta yatan tıbbi durumun::Tedavi Yaklaşımı}} düzeltilmesidir.",
+  "spot": "Deliryum, organik nedenlere bağlı akut gelişen kognitif bozukluk olup en önemli özelliği bulgularda gün içinde dalgalanma olmasıdır.",
+  "ayirici": [
+   {
+    "terim": "Demans",
+    "aciklama": "Aylar yıllar içinde sinsi seyirli kognitif gerilemedir."
+   },
+   {
+    "terim": "Depresyon",
+    "aciklama": "Duygudurum bozukluğudur, akut dalgalanma göstermez."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-09ED88B8",
+  "anki_guid": "vG5cbE>j<(",
+  "upstream_nid": 1794050013466,
+  "status": "raw",
+  "text": "Öfke, kahkaha veya korku gibi emosyonel uyaranlarla tetiklenen ani kas tonusu kaybı atağına {{c1::Katapleksi::Motor belirti}} adı verilir.",
+  "spot": "Katapleksi, narkolepsinin tipik bir bulgusu olup duygusal tetikleyicilerle gelişen kas tonusu kaybıdır.",
+  "ayirici": [
+   {
+    "terim": "Nöbet",
+    "aciklama": "Bilinç kaybı ve istemsiz kasılmalarla seyreden elektriksel deşarjdır."
+   },
+   {
+    "terim": "Senkop",
+    "aciklama": "Hipoperfüzyona bağlı geçici bilinç ve tonus kaybıdır."
+   }
+  ],
+  "kodlama": "Katapleksi = Duygu ile gelen kas gevşemesi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-4555641E",
+  "anki_guid": "GM.cOIIO6n",
+  "upstream_nid": 1794050013493,
+  "status": "raw",
+  "text": "Uyku miktarındaki bozulmalar (insomni, narkolepsi) {{c1::Dissomni::Sınıflandırma}} grubunda yer alırken; uyku sırasındaki davranışsal bozukluklar (uyurgezerlik, kabus) {{c2::Parasomni::Sınıflandırma}} olarak adlandırılır.",
+  "spot": "Dissomniler uyku miktar ve kalitesini, parasomniler ise uyku sırasındaki anormal davranışları tanımlar.",
+  "ayirici": [
+   {
+    "terim": "Narkolepsi",
+    "aciklama": "Bir dissomni türü olup gündüz aşırı uyku halidir."
+   },
+   {
+    "terim": "Uyurgezerlik",
+    "aciklama": "Bir parasomni türü olup NREM uykusunda gerçekleşir."
+   }
+  ],
+  "kodlama": "Dissomni = Miktar, Parasomni = Davranış.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-59A3F6AC",
+  "anki_guid": "ut[Q:3.KA(",
+  "upstream_nid": 1794050013512,
+  "status": "raw",
+  "text": "Doğumdan sonraki ilk iki hafta içinde görülen, en sık rastlanan ve kendiliğinden düzelen hafif emosyonel labilite tablosuna {{c1::Postpartum blues (Bebek hüznü)::Klinik tablo}} denir.",
+  "spot": "Postpartum blues, doğum sonrası hormonal değişimlere bağlı geçici duygusal dalgalanmalardır.",
+  "ayirici": [
+   {
+    "terim": "Postpartum depresyon",
+    "aciklama": "Daha şiddetli ve uzun süren, tedavi gerektiren tablodur."
+   },
+   {
+    "terim": "Postpartum psikoz",
+    "aciklama": "Gerçeklik algısının bozulduğu acil psikiyatrik tablodur."
+   }
+  ],
+  "kodlama": "Blues = 2 hafta içinde kendiliğinden düzelir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-360F1193",
+  "anki_guid": "F<q0_pu#Yi",
+  "upstream_nid": 1794050013519,
+  "status": "raw",
+  "text": "Kronik {{c1::Amfetamin::Madde}} kullanımı, dopaminerjik aktivite artışına bağlı olarak {{c2::Paranoid şizofreni::Psikiyatrik tablo}} bir klinik tabloya yol açabilir.",
+  "spot": "Dopamin artışı mezolimbik yolda pozitif semptomlara yol açarak şizofreni tablo oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Kokain",
+    "aciklama": "Dopamin geri alımını inhibe ederek benzer psikoz tablosu yapar."
+   },
+   {
+    "terim": "Metamfetamin",
+    "aciklama": "Dopamin salınımını artırıp daha şiddetli psikotik ataklara yol açar."
+   }
+  ],
+  "kodlama": "Amfetamin = Dopamin artışı = Paranoya.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::02_Adrenerjik_Agonistler_Sempatomimetikler_ve_Adrenerjik_Blokerler",
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-BBCF449C",
+  "anki_guid": "OgZ!`q~1H*",
+  "upstream_nid": 1794050013538,
+  "status": "raw",
+  "text": "Opioid {{c1::İntoksikasyonunda::Klinik durum}} miyotik (nokta) pupil ve solunum depresyonu görülürken; {{c2::Yoksunluğunda::Klinik durum}} midriyazis, rinore ve lakrimasyon izlenir.",
+  "spot": "Opioidler MSS baskılanmasıyla miyoz yaparken, yoksunlukta sempatik aktivite artışı midriyazise neden olur.",
+  "ayirici": [
+   {
+    "terim": "Kokain",
+    "aciklama": "Sempatomimetik etkiyle her zaman midriyazis yapar."
+   },
+   {
+    "terim": "Organofosfat",
+    "aciklama": "Kolinerjik krizle her zaman miyoz yapar."
+   }
+  ],
+  "kodlama": "Opioid = Nokta pupil (miyoz) = İntoksikasyon.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-B2D7BE65",
+  "anki_guid": "IG8Ljm-z^K",
+  "upstream_nid": 1794050040276,
+  "status": "raw",
+  "text": "Esrarın en güçlü psikoaktif bileşeni {{c1::delta-9-tetrahidrokanabinol (THC)::Etkin madde}} olup, intoksikasyon sırasında {{c2::iştah artışı::Metabolik bulgu}} ve ağız kuruluğu sık görülür.",
+  "spot": "THC, hipotalamik iştah merkezlerini uyararak 'munchies' olarak bilinen açlık hissine yol açar.",
+  "ayirici": [
+   {
+    "terim": "THC",
+    "aciklama": "Ana psikoaktif madde"
+   },
+   {
+    "terim": "Antiemetik etki",
+    "aciklama": "Bazı kanabinoidlerin terapötik özelliğidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-8800022C",
+  "anki_guid": "NF-*Kcu}y|",
+  "upstream_nid": 1794050040320,
+  "status": "raw",
+  "text": "Kişinin kendi duygularını tanıma, tanımlama ve ifade etme konusundaki yetersizliğini tanımlayan klinik terim {{c1::aleksitimi::Psikiyatrik terim}} olarak adlandırılır.",
+  "spot": "Duyguların bilişsel olarak işlenememesi ve sözel ifade edilememesi durumu aleksitimi olarak tanımlanır.",
+  "ayirici": [
+   {
+    "terim": "Anhedoni",
+    "aciklama": "Zevk alamama durumudur, duyguyu tanımlayamama değildir."
+   },
+   {
+    "terim": "Afazi",
+    "aciklama": "Dil bozukluğudur, duygu tanıma bozukluğu değildir."
+   }
+  ],
+  "kodlama": "Aleksitimi = Duygulara sözcük bulamama.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-262F4CC8",
+  "anki_guid": "v8<QQW9ogO",
+  "upstream_nid": 1794050987235,
+  "status": "raw",
+  "text": "Kürt göz travması sonrasında göz içi basıncının geçici olarak düşmesi genellikle {{c1::siliyer cisim depresyonu::Klinik spot kavram}} tablosuna bağlanır.",
+  "spot": "Travmanın etkisiyle siliyer cisimde oluşan geçici fonksiyon kaybı ve aköz hümör yapımının azalmasıdır.",
+  "ayirici": [
+   {
+    "terim": "Hifema",
+    "aciklama": "Ön kamara içerisindeki kan birikimidir."
+   },
+   {
+    "terim": "İridodiyaliz",
+    "aciklama": "İris kökünün siliyer cisimden ayrılmasıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-D58C54D4",
+  "anki_guid": "Oif1:.~=fl",
+  "upstream_nid": 1794051556834,
+  "status": "raw",
+  "text": "Ehlers-Danlos sendromunun kalıtsal formlarında, eklem hipermobilitesi ve doku frajilitesine yol açan bozukluklar sıklıkla {{c1::COL5A1::Klinik spot kavram}}, {{c2::COL5A2::Klinik spot kavram}} ve COL3A1 gen lokasyonlarındaki mutasyonlardan kaynaklanır.",
+  "spot": "Mutasyonlar fibriler kolajen sentezini ve çapraz bağ oluşumunu bozarak bağ dokusu zayıflığına neden olur.",
+  "ayirici": [
+   {
+    "terim": "Osteogenezis Imperfekta",
+    "aciklama": "Tip I kolajen yapısındaki kusurlarla seyreder."
+   },
+   {
+    "terim": "Marfan Sendromu",
+    "aciklama": "Fibrillin-1 proteinini kodlayan gen bozukluğudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-8ABA5B87",
+  "anki_guid": "LPCK9BZOm7",
+  "upstream_nid": 1794051873037,
+  "status": "raw",
+  "text": "Santral sinir sisteminde {{c1::alfa-2 adrenerjik reseptörler::Klinik spot kavram}} üzerinde agonist etki göstererek minimal solunum depresyonu ile sedasyon sağlayan ajan {{c2::deksmedetomidin::Klinik spot kavram}} ajanıdır.",
+  "spot": "24 saatten uzun süreli sürekli infüzyonunda rebound hipertansiyon ve ajitasyon tablosu gelişebilmektedir.",
+  "ayirici": [
+   {
+    "terim": "Clonidine",
+    "aciklama": "Benzer mekanizmalı oral ajandır"
+   },
+   {
+    "terim": "Midazolam",
+    "aciklama": "Benzodiazepin sınıfı sedatiftir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-7E6E2DED",
+  "anki_guid": "N/E`IIHlW0",
+  "upstream_nid": 1794051873065,
+  "status": "raw",
+  "text": "Çok kısa etkili barbitüratlar sınıfında yer alan {{c1::metoheksital::Klinik spot kavram}}, özellikle {{c2::konvülsiyon::Nörolojik durum}} eşiğini düşürerek epileptik odak lokalizasyonunda kullanılabilen bir ajandır.",
+  "spot": "Anestezi indüksiyonunda hızlı başlangıçlı etkisi ile bilinir ancak solunum depresyonu yapabilir.",
+  "ayirici": [
+   {
+    "terim": "Fenobarbital",
+    "aciklama": "Antiepileptik olarak kullanılır"
+   },
+   {
+    "terim": "Tiyopental",
+    "aciklama": "IV yolla verilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-E628360D",
+  "anki_guid": "KO&{mJUOwe",
+  "upstream_nid": 1794051892629,
+  "status": "raw",
+  "text": "Saf opioid antagonist etkisine sahip olan ve özellikle opioid intoksikasyonlarında solunum depresyonunu ortadan kaldırmak için kullanılan molekül {{c1::Nalokson::Klinik spot kavram}} olarak bilinir.",
+  "spot": "Mü ve Kappa reseptörleri üzerinde tam antagonist etki göstererek opioidlerin etkisini bloke eder.",
+  "ayirici": [
+   {
+    "terim": "Nalorfin",
+    "aciklama": "Parsiyel agonist ve antagonist etkiye sahiptir."
+   },
+   {
+    "terim": "Metadon",
+    "aciklama": "Kronik opioid bağımlılığı tedavisinde kullanılan uzun etkili sentetik bir opioiddir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::01_Genel_Farmakoloji_ve_Toksikoloji::02_Farmakodinamik_ve_Toksikoloji_Zehirlenmeler_ve_Antidotlar",
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-2BD65FAE",
+  "anki_guid": "e<]2`UBn&;",
+  "upstream_nid": 1794051931075,
+  "status": "raw",
+  "text": "Lokal anesteziklerin sistemik toksisitesinde ilk olarak {{c1::merkezi sinir sistemi::Sinir / Nöral yapı}} etkilenerek perioral uyuşma ve konvülsiyonlar görülürken ileri evrede {{c2::kardiyovasküler sistem::Klinik spot kavram}} kollapsı gelişir.",
+  "spot": "Plazma konsantrasyonu arttıkça önce nöronal membran depresyonu, ardından miyokardiyal iletim ve kontraktilite bozukluğu baş gösterir.",
+  "ayirici": [
+   {
+    "terim": "Perioral uyuşma",
+    "aciklama": "Erken SSS toksisitesi bulgusudur."
+   },
+   {
+    "terim": "Aritmi",
+    "aciklama": "Yüksek dozda miyokard depresyonu yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-9374608F",
+  "anki_guid": "m$MMY^J~|l",
+  "upstream_nid": 1794051971781,
+  "status": "raw",
+  "text": "{{c1::Halofajen / Halusinojen::Zehirlenme Tipi}} zehirlenmelerde canlı görsel halüsinasyonlar ile birlikte {{c2::duygudurum ve anksiyete::Psikiyatrik Bulguluk}} belirtileri ön plandadır.",
+  "spot": "Serotonerjik reseptör agonist etkisiyle algı kusurları ve psikiyatrik dalgalanmalar tetiklenir.",
+  "ayirici": [
+   {
+    "terim": "Tedavi",
+    "aciklama": "Sakin ortam ve destekleyici yaklaşım"
+   },
+   {
+    "terim": "Ayırıcı tanı",
+    "aciklama": "Antikolinerjik deliryum"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-8B4DCE6D",
+  "anki_guid": "duHUH)LGO,",
+  "upstream_nid": 1794053127891,
+  "status": "raw",
+  "text": "Lityum, bipolar bozukluk tedavisinde {{c1::inositol trifosfat::İkincil Haberci}} döngüsünü inhibe ederek inositol-1-fosfat birikimine ve nörojenik {{c2::nefrojenik diyabet insipitus::Enzim / Metabolit / Molekül}} tablosuna neden olur.",
+  "spot": "Böbrek tübüllerinde vazopressin yanıtını bozarak idrar konsantrasyon yeteneğini azaltır.",
+  "ayirici": [
+   {
+    "terim": "Protein kinaz A",
+    "aciklama": "cAMP ile çalışır"
+   },
+   {
+    "terim": "Guanilat siklaz",
+    "aciklama": "cGMP üretir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::02_Antipsikotikler_Antidepresanlar_Lityum_ve_Opioid_Analjezikler",
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-C86CD4F7",
+  "anki_guid": "I{]F-RF0pD",
+  "upstream_nid": 1794056262314,
+  "status": "raw",
+  "text": "{{c1::Barbitüratlar::İlaç Grubu}}, yüksek dozlarda {{c2::solunum depresyonu::Yan Etki}} yaparak doğrudan santral sinir sistemi baskılanmasına yol açabilir.",
+  "spot": "GABA'dan bağımsız olarak da klor kanallarını açabilme yetenekleri vardır.",
+  "ayirici": [
+   {
+    "terim": "Barbitürat",
+    "aciklama": "Solunum depresyonu riski yüksek"
+   },
+   {
+    "terim": "BZD",
+    "aciklama": "Solunum depresyonu riski düşük"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-38AEA0CD",
+  "anki_guid": "rFI0/eDSJT",
+  "upstream_nid": 1794673424487,
+  "status": "raw",
+  "text": "Mantıklı tartışmalarla değiştirilemeyen ve ortak kültürel inançlarla açıklanamayan yanlış inançlar bütünü {{c1::sanrı::Psikiyatrik Kavram}} olarak tanımlanır.",
+  "spot": "Sanrı (delüzyon), düşünce içerik bozuklukları arasında yer alan ve gerçeği değerlendirme yetisinin bozulduğunu gösteren temel bulgudur.",
+  "ayirici": [
+   {
+    "terim": "Obsesyon",
+    "aciklama": "Saçma olduğunu bilinen sıkıntı verici düşünce"
+   },
+   {
+    "terim": "Fobi",
+    "aciklama": "Belirli bir nesneye karşı duyulan aşırı bunaltı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-F6A50E37",
+  "anki_guid": "GNCp(!9Ol*",
+  "upstream_nid": 1794673424494,
+  "status": "raw",
+  "text": "Şizofreni tedavisinde dirençli olgularda veya katatoni tablosunda {{c1::elektrokonvulsif tedavi::Klinik spot kavram}} etkili bir seçenek olarak uygulanabilir.",
+  "spot": "EKT, ilaçlara yanıt vermeyen veya ağır katatoni tablosu gösteren şizofreni hastalarında önemli bir tedavi alternatifidir.",
+  "ayirici": [
+   {
+    "terim": "Davranışçı psikoterapi",
+    "aciklama": "Şizofreni tedavisindeincelenmez"
+   },
+   {
+    "terim": "Destekleyici psikoterapi",
+    "aciklama": "Tek başına akut psikozda yetersizdir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-6352F554",
+  "anki_guid": "E7:P^pQ}k,",
+  "upstream_nid": 1794673430505,
+  "status": "raw",
+  "text": "En az iki farklı antipsikotik ilaca yeterli süre ve dozda yanıt vermeyen tedaviye dirençli şizofreni vakalarında ilk tercih edilecek ajan {{c1::klozapin::Klinik tanı / Belirteç / Tedavi}} olmalıdır.",
+  "spot": "Dopamin D2 reseptör blokajının yanı sıra serotonin reseptörleri üzerindeki etkileri ile dirençli olgularda etkilidir.",
+  "ayirici": [
+   {
+    "terim": "Risperidon",
+    "aciklama": "Birinci basamakta kullanılır."
+   },
+   {
+    "terim": "Aripiprazol",
+    "aciklama": "Parsiyel agonisttir."
+   }
+  ],
+  "kodlama": "Dirençli şizofreni = Klozapin.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::03. Psikiyatri::01. Şizofreni, Psikotik Bozukluklar ve Duygudurum Bozuklukları (Depresyon, Bipolar)",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

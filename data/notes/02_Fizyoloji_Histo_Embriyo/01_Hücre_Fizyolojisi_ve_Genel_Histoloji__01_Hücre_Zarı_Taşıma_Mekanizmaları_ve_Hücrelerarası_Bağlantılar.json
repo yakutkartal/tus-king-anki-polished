@@ -1,0 +1,3961 @@
+[
+ {
+  "id": "TK-FIZ-C266D14A",
+  "anki_guid": "Ina]y`vB_!",
+  "upstream_nid": 1793887574831,
+  "status": "raw",
+  "text": "Kan-hava bariyerinin bütünlüğünü korumak ve sızıntıyı önlemek amacıyla {{c1::akciğer::Fizyolojik mekanizma / Yapı}} kapillerleri pencereli değil, sürekli (kontinü) tipte endotel yapısına sahiptir.",
+  "spot": "Sürekli kapillerlerde endotel hücreleri arasında sıkı bağlantılar (tight junctions) bulunur ve bazal lamina kesintisizdir.",
+  "ayirici": [
+   {
+    "terim": "Böbrek Glomerülü",
+    "aciklama": "Filtrasyon için pencereli"
+   },
+   {
+    "terim": "Endokrin Bezler",
+    "aciklama": "Hormon geçişi için pencereli"
+   },
+   {
+    "terim": "İnce Bağırsak",
+    "aciklama": "Emilim için pencereli"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-2EE42D46",
+  "anki_guid": "F%T]VYY{Z>",
+  "upstream_nid": 1793887574874,
+  "status": "raw",
+  "text": "Hücre zarındaki klatrin kaplı çukurlar aracılığıyla belirli makromoleküllerin seçici olarak içeri alınması sürecine {{c1::reseptör aracılı endositoz::Taşıma mekanizması}} denir.",
+  "spot": "LDL ve demir (transferrin) gibi maddelerin hücre içine alınmasında kullanılan temel spesifik mekanizmadır.",
+  "ayirici": [
+   {
+    "terim": "Klatrin",
+    "aciklama": "Vezikül oluşumunu sağlayan protein kılıfı"
+   },
+   {
+    "terim": "Dinamin",
+    "aciklama": "Vezikülün zardan kopmasını sağlayan GTPaz"
+   }
+  ],
+  "kodlama": "Klatrin = Kafes (seçici alım).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-F201EB98",
+  "anki_guid": "KW<H:7c@=j",
+  "upstream_nid": 1793887954910,
+  "status": "raw",
+  "text": "Gq proteinine bağlı sinyal yolunda, efektör enzim olan fosfolipaz C'nin aktivasyonu için öncelikle Gq-alfa alt birimine {{c1::GTP::Nükleotit}} bağlanması gerekir.",
+  "spot": "G proteinleri GDP bağlıyken inaktif, GTP bağlıyken aktiftir. Ligand bağlanması GDP-GTP değişimini tetikler.",
+  "ayirici": [
+   {
+    "terim": "Gq-GTP",
+    "aciklama": "Sinyal başlangıcı"
+   },
+   {
+    "terim": "PLC",
+    "aciklama": "PIP2'yi IP3 ve DAG'a parçalar"
+   },
+   {
+    "terim": "IP3",
+    "aciklama": "Kalsiyum salınımını tetikler"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-E080B4E1",
+  "anki_guid": "MmBgXII8]c",
+  "upstream_nid": 1793893165153,
+  "status": "raw",
+  "text": "pH 7.35, HCO3 16 mEq/L ve PCO2 30 mmHg olan bir hastada {{c1::metabolik asidoz::Asit-baz bozukluğu}} ve buna eşlik eden solunumsal kompansasyon mevcuttur.",
+  "spot": "HCO3 düşüklüğü primer metabolik asidozu, PCO2 düşüklüğü ise solunumsal kompanzasyonu gösterir.",
+  "ayirici": [
+   {
+    "terim": "Winter formülü",
+    "aciklama": "Beklenen PCO2 = (1.5 x HCO3) + 8 ± 2."
+   },
+   {
+    "terim": "Hesaplama",
+    "aciklama": "(1.5 x 16) + 8 = 32."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-648D9DFB",
+  "anki_guid": "AlVEH_Wmm^",
+  "upstream_nid": 1793897491046,
+  "status": "raw",
+  "text": "İntestinal lümenden emilimi sodyuma bağımlı olmayan temel şeker {{c1::fruktoz::Şeker}} olup, kolaylaştırılmış difüzyon ile emilir.",
+  "spot": "Glukoz ve galaktoz ise SGLT-1 taşıyıcısı ile sodyum eşliğinde emilir.",
+  "ayirici": [
+   {
+    "terim": "Glukoz",
+    "aciklama": "Sodyum bağımlı aktif transport"
+   },
+   {
+    "terim": "Amino asitler",
+    "aciklama": "Çoğunluğu sodyum bağımlıdır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-D2AD1D60",
+  "anki_guid": "eP]57/>b*!",
+  "upstream_nid": 1793897491065,
+  "status": "raw",
+  "text": "{{c1::Tümör lizis sendromu::Klinik tablo / Hastalık}}, ağır egzersiz, {{c2::yanık::yaralanma biçimi}}&nbsp;ve metabolik {{c3::asidoz::Fizyolojik mekanizma / Yapı}}&nbsp;hiperkalemiye yol açar, hipoozmolarite doğrudan hiperkalemi nedeni olamaz.",
+  "spot": "Hücre içi yıkım veya asidoz, potasyumun hücre dışına çıkışını tetikler.",
+  "ayirici": [
+   {
+    "terim": "Metabolik asidoz",
+    "aciklama": "H+ iyonu hücre içine girerken K+ dışarı çıkar"
+   },
+   {
+    "terim": "Tümör lizis",
+    "aciklama": "Hücre içi içerik kana karışır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-30566CD2",
+  "anki_guid": "Ge9MK$B?n*",
+  "upstream_nid": 1793897715088,
+  "status": "raw",
+  "text": "İntermediyer filamanları sitoplazmik plağa bağlayan ve mekanik strese karşı direnç sağlayan hücre-hücre bağlantısı {{c1::Desmozom::Bağlantı}} olarak tanımlanır.",
+  "spot": "Desmozomlar (macula adherens), epitel hücrelerini birbirine sıkıca kenetler.",
+  "ayirici": [
+   {
+    "terim": "Hemidesmozom",
+    "aciklama": "Hücreyi bazal membrana bağlar"
+   },
+   {
+    "terim": "Zonula occludens",
+    "aciklama": "Sıkı bağlantı (bariyer) sağlar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-90E3BF5D",
+  "anki_guid": "J[]<:OQ;dU",
+  "upstream_nid": 1793897715134,
+  "status": "raw",
+  "text": "Hipertonik bir ortam olan %3 NaCl solüsyonuna konulan eritrositlerde hücre içi su kaybı nedeniyle {{c1::Ortalama eritrosit hacmi::Parametre}} azalır.",
+  "spot": "Ozmotik basınç farkı nedeniyle su hücre dışına çıkar (krenasyon).",
+  "ayirici": [
+   {
+    "terim": "%5 Dekstroz",
+    "aciklama": "İzotonik/Hipotonik etki"
+   },
+   {
+    "terim": "Ringer laktat",
+    "aciklama": "İzotonik solüsyon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-EDF4316A",
+  "anki_guid": "y$VU[QvBqT",
+  "upstream_nid": 1793897854347,
+  "status": "raw",
+  "text": "Anjiyotensin II, hücre içi sinyal iletiminde cAMP yerine {{c1::fosfolipaz C::Enzim / Molekül}} yolunu kullanır.",
+  "spot": "Anjiyotensin II hücre içinde cAMP yerine fosfolipaz C yolağını kullanır.",
+  "ayirici": [
+   {
+    "terim": "ANP",
+    "aciklama": "cGMP yolağı üzerinden etki gösterir."
+   },
+   {
+    "terim": "Beta adrenerjikler",
+    "aciklama": "Gs üzerinden cAMP artırır."
+   }
+  ],
+  "kodlama": "Angio II = IP3/DAG yani PLC yolunun favorisidir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-7FA3E414",
+  "anki_guid": "d8bb`/)jn4",
+  "upstream_nid": 1793897919189,
+  "status": "raw",
+  "text": "Orta bağırsak gelişiminde fizyolojik fıtıklaşma, rotasyon ve geri çekilme süreçleri yaşanırken, {{c1::omental bursa::Anatomik yapı / Boşluk}} oluşumu bu sürece dahil değildir.",
+  "spot": "Orta bağırsak gelişimi, bağırsakların göbek kordonuna doğru fıtıklaşması ve ardından 270 derecelik rotasyonla karın içine geri dönmesini içerir.",
+  "ayirici": [
+   {
+    "terim": "Fizyolojik umbilikal fıtıklaşma",
+    "aciklama": "Orta bağırsak gelişiminin parçasıdır."
+   },
+   {
+    "terim": "İntestinal loop rotasyonu",
+    "aciklama": "Orta bağırsak gelişiminin parçasıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-7356E983",
+  "anki_guid": "Mu<M-=u*?y",
+  "upstream_nid": 1793897919230,
+  "status": "raw",
+  "text": "Östrojen ve retinoik asit reseptörleri gibi steroid ve tiroid hormon reseptörleri {{c1::hücre içi::Lokalizasyon}} yerleşimlidir.",
+  "spot": "Lipofilik hormonlar hücre zarını geçerek sitoplazmik veya nükleer reseptörlere bağlanır.",
+  "ayirici": [
+   {
+    "terim": "Noradrenalin reseptörü",
+    "aciklama": "Hücre zarı."
+   },
+   {
+    "terim": "Glisin reseptörü",
+    "aciklama": "Hücre zarı."
+   }
+  ],
+  "kodlama": "Steroidler = Hücre içi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar",
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::01_Suda_ve_Yağda_Çözünen_Vitaminler_ile_Mineraller"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-2EC469E5",
+  "anki_guid": "dy>O/t[~9%",
+  "upstream_nid": 1793898025116,
+  "status": "raw",
+  "text": "Prostat bezinin lümeninde biriken, kalsifiye hücresel fragmanlardan oluşan yapıya {{c1::Corpora amylacea::Histolojik Yapı}} denir.",
+  "spot": "Corpora amylacea, prostat bezinin lümeninde biriken glikoprotein yapıda, fizyolojik ve kalsifiye yuvarlak cisimciklerdir.",
+  "ayirici": [
+   {
+    "terim": "Psammom cisimciği",
+    "aciklama": "Papiller tiroid ve over kanserinde izlenen lamelli kalsifikasyonlardır."
+   },
+   {
+    "terim": "Michaelis-Gutmann cisimciği",
+    "aciklama": "Malakoplakide görülen, hedef tahtası görünümlü kalsifiye yapılardır."
+   }
+  ],
+  "kodlama": "Corpora amylacea = Prostat asinuslarındaki kalsifiye birikimler",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-164B33DA",
+  "anki_guid": "pVoBF/j}Um",
+  "upstream_nid": 1793898135187,
+  "status": "raw",
+  "text": "Anjiyotensin II, kan-beyin bariyerinin olmadığı {{c1::subfornikal organ::Beyin bölgesi}}ndeki reseptörlerine bağlanarak susama merkezini aktive eder.",
+  "spot": "Anjiyotensin II, subfornikal organ üzerinden susama hissini tetikleyerek vücut sıvı hacmini artırmayı amaçlar.",
+  "ayirici": [
+   {
+    "terim": "Subfornikal organ",
+    "aciklama": "Anjiyotensin II duyarlı, kan-beyin bariyeri olmayan susama merkezidir."
+   },
+   {
+    "terim": "Area postrema",
+    "aciklama": "Kemoreseptör tetik bölgesi olup kusmayı başlatan sirkumventriküler organdır."
+   }
+  ],
+  "kodlama": "SFO = Susama",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-95D2E6E9",
+  "anki_guid": "lsG[:Z_kRx",
+  "upstream_nid": 1793898233172,
+  "status": "raw",
+  "text": "Periferik sinirlerde kan-sinir bariyerini oluşturan ve endonöryal ortamın iyonik dengesini koruyan yapı {{c1::perinöriyum::Fizyolojik mekanizma / Yapı}} tabakasıdır.",
+  "spot": "Perinöryal hücreler arasındaki sıkı bağlantılar (tight junctions) bariyer fonksiyonunu sağlar.",
+  "ayirici": [
+   {
+    "terim": "Epinöriyum",
+    "aciklama": "En dıştaki bağ dokusu"
+   },
+   {
+    "terim": "Endonöriyum",
+    "aciklama": "Aksonları saran gevşek bağ dokusu"
+   }
+  ],
+  "kodlama": "Bariyer = Perinöriyum.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-6858CC93",
+  "anki_guid": "gDL)*<}WQ]",
+  "upstream_nid": 1793898233356,
+  "status": "raw",
+  "text": "Na+-K+-ATPaz pompasının ouabain ile inhibisyonu sonucunda hücre içi Na+ artar, ancak hücre içi {{c1::K+::İyon}} düzeyi azalır.",
+  "spot": "Pompa, 3 Na+ dışarı atarken 2 K+ içeri alır; inhibisyonu K+ birikimini değil, kaybını tetikler.",
+  "ayirici": [
+   {
+    "terim": "Na+ artışı",
+    "aciklama": "İkincil aktif transportu bozar"
+   },
+   {
+    "terim": "Hücre içi hacim",
+    "aciklama": "Ozmotik basınç artışı ile artar"
+   }
+  ],
+  "kodlama": "Pompa durursa K+ hücreden kaçar.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-D6C856EC",
+  "anki_guid": "uUKy+*oI0&",
+  "upstream_nid": 1793898499414,
+  "status": "raw",
+  "text": "Gap junctionlar, hücreler arası doğrudan iletişimi sağlayan kanallar olup herhangi bir {{c1::hücre iskeleti::Komponent}} ile bağlantılı değildir.",
+  "spot": "İyon ve küçük molekül geçişine izin verir.",
+  "ayirici": [
+   {
+    "terim": "Zonula adherens",
+    "aciklama": "Aktin ile bağlantılı"
+   },
+   {
+    "terim": "Desmozom",
+    "aciklama": "İntermediate filament ile bağlantılı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-5DDD3D96",
+  "anki_guid": "lihBlM`>LD",
+  "upstream_nid": 1793898521720,
+  "status": "raw",
+  "text": "Beyin gelişimi sırasında pons ve serebellumun köken aldığı sekonder beyin vezikülü {{c1::metensefalon::Embriyolojik Yapı}} olarak adlandırılır.",
+  "spot": "Rombensefalon, metensefalon ve miyelensefalon olmak üzere ikiye ayrılır.",
+  "ayirici": [
+   {
+    "terim": "Telensefalon",
+    "aciklama": "Serebral hemisferler"
+   },
+   {
+    "terim": "Diensefalon",
+    "aciklama": "Talamus ve hipotalamus"
+   }
+  ],
+  "kodlama": "Pons = Metensefalon",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-92ECE11B",
+  "anki_guid": "u8#w]DR*M6",
+  "upstream_nid": 1793898521779,
+  "status": "raw",
+  "text": "Glukozun hücre içine taşınması, taşıyıcı proteinler aracılığıyla gerçekleşen {{c1::kolaylaştırılmış difüzyon::Taşıma Mekanizması}} ile olur ve konsantrasyon gradyanına bağımlıdır.",
+  "spot": "Taşıyıcı doygunluğa ulaşabilir ve spesifiktir.",
+  "ayirici": [
+   {
+    "terim": "İnsülin bağımlı",
+    "aciklama": "GLUT4 (Kas ve yağ)"
+   },
+   {
+    "terim": "İnsülin bağımsız",
+    "aciklama": "GLUT1, 2, 3"
+   }
+  ],
+  "kodlama": "Taşıyıcı proteinler = Doygunluk kinetiği",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-8B9318B1",
+  "anki_guid": "zZ$eUO5(U@",
+  "upstream_nid": 1793898522020,
+  "status": "raw",
+  "text": "Pıhtılaşma faktörlerinden {{c1::Faktör VIII::Fizyolojik mekanizma / Yapı}}, K vitaminine bağımlı olmayan bir protein olup karaciğer dışı dokularda da sentezlenebilir.",
+  "spot": "Faktör VIII, karaciğer dışı endotel hücrelerinde sentezlenen ve K vitamininden bağımsız bir pıhtılaşma faktörüdür.",
+  "ayirici": [
+   {
+    "terim": "Faktör II, VII, IX, X",
+    "aciklama": "Karaciğerde sentezlenen K vitaminine bağımlı faktörlerdir."
+   },
+   {
+    "terim": "Faktör V",
+    "aciklama": "Karaciğerde sentezlenen, K vitamininden bağımsız diğer faktördür."
+   }
+  ],
+  "kodlama": "Faktör VIII = Hemofili A = K vitamini ile ilgisiz.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-3AF714CC",
+  "anki_guid": "Q%`(~#IeY)",
+  "upstream_nid": 1793898599476,
+  "status": "raw",
+  "text": "Hücre siklusunun erken G1 fazında siklin D aktivasyonu, {{c1::Rb proteini::Fizyolojik mekanizma / Yapı}}'nin fosforillenmesini sağlayarak hücrenin S fazına geçişini tetikler.",
+  "spot": "Rb proteini E2F transkripsiyon faktörünü inhibe eder.",
+  "ayirici": [
+   {
+    "terim": "Siklin D-CDK4/6",
+    "aciklama": "G1 kontrol noktası"
+   },
+   {
+    "terim": "E2F",
+    "aciklama": "DNA sentezi için gerekli"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-C10E988B",
+  "anki_guid": "Itgc@oB=Vw",
+  "upstream_nid": 1793898732019,
+  "status": "raw",
+  "text": "Hücre içi sinyal iletiminde ikinci haberci olarak görev yapan fosfolipid {{c1::fosfatidilinozitol::Molekül}} türevleridir.",
+  "spot": "Hücre zarı membran fosfolipidi olan PIP2 fosfolipaz C ile yıkılarak IP3 ve DAG ikincil habercilerini oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Fosfatidilinozitol (PIP2)",
+    "aciklama": "PLC etkisiyle IP3 ve DAG ikincil habercilerine ayrışan zar lipididir."
+   },
+   {
+    "terim": "Fosfatidilkolin",
+    "aciklama": "Hücre zarının ve sürfaktanın ana yapısını oluşturan nötral fosfolipiddir."
+   },
+   {
+    "terim": "Fosfatidilserin",
+    "aciklama": "Apoptoz sırasında hücre zarının dış yaprağına geçen sinyal lipididir."
+   }
+  ],
+  "kodlama": "PIP2 + PLC = IP3 (Kalsiyum) + DAG (PKC)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar",
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::02_Fosfolipidler_Sfingolipidler_Sfingolipidozlar_ve_Eikozanoidler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-CCAD8877",
+  "anki_guid": "ftUpatUyAX",
+  "upstream_nid": 1793900051865,
+  "status": "raw",
+  "text": "Hücre zarında hem primer hem sekonder tüm {{c1::aktif taşıma::Taşıma Mekanizması}} mekanizmaları maddeleri konsantrasyon gradyanına karşı taşırken, doğrudan ATP hidrolizi (ATPaz pompası) kullanan alt tip {{c2::primer aktif taşıma::Taşıma mekanizması}} olarak adlandırılır.",
+  "spot": "Hem primer hem de sekonder aktif taşıma enerji harcayarak maddeleri konsantrasyon gradyanına karşı taşır; primer aktif taşıma doğrudan ATP hidrolizi (Na+/K+-ATPaz, SERCA) kullanırken sekonder aktif taşıma iyon gradyan enerjisini kullanır.",
+  "ayirici": [
+   {
+    "terim": "Primer aktif taşıma",
+    "aciklama": "Na+/K+-ATPaz, SERCA ve H+/K+-ATPaz pompalarıyla doğrudan ATP hidrolizi kullanarak gradyana karşı taşıma yapar."
+   },
+   {
+    "terim": "Sekonder aktif taşıma (SGLT-1, Na+/Ca2+ değiştokuşçusu)",
+    "aciklama": "Doğrudan ATP yıkmaz; Na+ elektrokimyasal gradyan enerjisini kullanarak diğer maddeyi gradyana karşı taşır."
+   },
+   {
+    "terim": "Kolaylaştırılmış difüzyon (GLUT)",
+    "aciklama": "Taşıyıcı protein kullanır ancak enerji harcamaz ve konsantrasyon gradyanı yönünde taşır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-47B572D8",
+  "anki_guid": "cm:G^f8,5,",
+  "upstream_nid": 1793900051874,
+  "status": "raw",
+  "text": "İnce bağırsak lümeninden glukozun enterosite girişi {{c1::SGLT-1::Taşıyıcı}} aracılığıyla sodyum ile birlikte gerçekleşen bir {{c2::sekonder aktif::Taşıma tipi}} taşıma örneğidir.",
+  "spot": "Sodyumun elektrokimyasal gradyanı, glukozun hücre içine taşınması için gerekli enerjiyi sağlar.",
+  "ayirici": [
+   {
+    "terim": "SGLT-1",
+    "aciklama": "Sodyum-glukoz kotransportu"
+   },
+   {
+    "terim": "GLUT-5",
+    "aciklama": "Fruktoz için kolaylaştırılmış difüzyon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-F452464C",
+  "anki_guid": "il-}wX2oNW",
+  "upstream_nid": 1793900051902,
+  "status": "raw",
+  "text": "G proteinleri, hücre zarının {{c1::iç yüzünde::Lokalizasyon}} yerleşmiş, yedi transmembran segmenti içeren reseptörlerle etkileşen heterotrimerik yapılardır.",
+  "spot": "Reseptör aktivasyonu sonucu alfa alt birimi GDP'yi bırakıp GTP bağlar.",
+  "ayirici": [
+   {
+    "terim": "Gs",
+    "aciklama": "Adenilat siklazı aktive eder"
+   },
+   {
+    "terim": "Gq",
+    "aciklama": "Fosfolipaz C'yi aktive eder"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-B5CCFA94",
+  "anki_guid": "CZM_Y-gk5I",
+  "upstream_nid": 1793900051938,
+  "status": "raw",
+  "text": "Steroid hormonlar ve tiroid hormonları, hücre içinde {{c1::sitoplazma veya çekirdek::Reseptör lokalizasyonu}} yerleşen reseptörlere bağlanarak doğrudan gen transkripsiyonunu etkiler.",
+  "spot": "Steroid hormonlar lipofilik oldukları için hücre içine girip nükleer reseptörlere bağlanırlar.",
+  "ayirici": [
+   {
+    "terim": "Peptid Hormonlar",
+    "aciklama": "Hücre yüzeyindeki reseptörlere bağlanarak ikinci haberci kullanırlar."
+   },
+   {
+    "terim": "Katekolaminler",
+    "aciklama": "Hücre yüzeyindeki G-protein kenetli reseptörleri kullanırlar."
+   }
+  ],
+  "kodlama": "Steroid = Çekirdek reseptörü = Gen transkripsiyonu.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-A506234F",
+  "anki_guid": "z?wV`k6QzZ",
+  "upstream_nid": 1793900052049,
+  "status": "raw",
+  "text": "Desmozomlar, hücreler arasında mekanik dayanıklılık sağlayan ve {{c1::intermediate filamanlar::İskelet elemanı}} ile bağlantılı olan yapılardır.",
+  "spot": "Desmozomlar cadherin ailesi proteinler aracılığıyla hücreleri birbirine bağlayıp intermediate filamanlara tutunur.",
+  "ayirici": [
+   {
+    "terim": "Zonula adherens",
+    "aciklama": "Aktin filamentlerine bağlanarak mekanik birlik sağlar."
+   },
+   {
+    "terim": "Hemidesmozom",
+    "aciklama": "Hücreyi hücre dışı matrikse integrinler ile bağlar."
+   }
+  ],
+  "kodlama": "Desmozom = Intermediate filaman (Keratin) köprüsü",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-474F2BA1",
+  "anki_guid": "G(V53&`hUu",
+  "upstream_nid": 1793900052087,
+  "status": "raw",
+  "text": "G protein kenetli reseptörlerde {{c1::G-alfa-s::Alt birim}} alt birimi, adenilat siklazı aktive ederek hücre içi cAMP düzeyini yükseltir.",
+  "spot": "Gs alt birimi adenilat siklaz enzimini uyararak hücre içi cAMP konsantrasyonunu ve PKA aktivitesini artırır.",
+  "ayirici": [
+   {
+    "terim": "Gi alt birimi",
+    "aciklama": "Adenilat siklazı inhibe ederek cAMP seviyesini düşürür."
+   },
+   {
+    "terim": "Gq alt birimi",
+    "aciklama": "Fosfolipaz C'yi aktive ederek IP3 ve DAG üretir."
+   }
+  ],
+  "kodlama": "Gs = Stimüle eder (cAMP artar)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-2C6148A3",
+  "anki_guid": "x}+e[!SeN#",
+  "upstream_nid": 1793900332393,
+  "status": "raw",
+  "text": "Epidermiste su bariyeri oluşturan ve granülozum tabakasından ekzositoz ile salınan yapılar {{c1::lamellar granüller::Fizyolojik mekanizma / Yapı}}dir.",
+  "spot": "Lamellar granüller ekzositozla salınarak hücreler arası boşlukta su geçirmez bariyer oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Keratohyalin",
+    "aciklama": "Keratinleşmeyi sağlayan granüllerdir."
+   },
+   {
+    "terim": "Melanozom",
+    "aciklama": "Melanin pigmenti içeren granüllerdir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-E46799B3",
+  "anki_guid": "eZz1RvOiB!",
+  "upstream_nid": 1793900332513,
+  "status": "raw",
+  "text": "İskelet kasında miyozin başlarının fosforillenmesi, {{c1::ATPaz::Enzim}} aktivitesini artırarak kasılmayı hızlandırır.",
+  "spot": "ATP'nin parçalanma hızı, çapraz köprü döngüsünün süratini ve dolayısıyla kasılma gücünü belirler.",
+  "ayirici": [
+   {
+    "terim": "Tip 1 lifler",
+    "aciklama": "Düşük ATPaz aktivitesi ile yavaş kasılırlar."
+   },
+   {
+    "terim": "Tip 2 lifler",
+    "aciklama": "Yüksek ATPaz aktivitesi ile hızlı kasılırlar."
+   }
+  ],
+  "kodlama": "ATPaz hızı = Kasın kasılma hızı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-3152D444",
+  "anki_guid": "lC58M~8iiO",
+  "upstream_nid": 1793903035733,
+  "status": "raw",
+  "text": "Primordial germ hücrelerinin ilk farklılaştığı ve saptandığı yapı {{c1::yolk kesesi::Embriyonik Yapı}} duvarıdır.",
+  "spot": "Bu hücreler daha sonra gonadlara göç ederek gametogenez sürecini başlatırlar.",
+  "ayirici": [
+   {
+    "terim": "Göç süresi",
+    "aciklama": "4-5. haftada gonadlara ulaşırlar."
+   },
+   {
+    "terim": "Köken",
+    "aciklama": "Epiblast kaynaklıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-785C3453",
+  "anki_guid": "f@xcr?@O7_",
+  "upstream_nid": 1793914826143,
+  "status": "raw",
+  "text": "Kalsiyum iyonları, pıhtılaşma kaskadında özellikle {{c1::Faktör X::Fizyolojik mekanizma / Yapı}} ve protrombinin fosfolipid yüzeylere bağlanması için gereklidir.",
+  "spot": "Kalsiyum, pıhtılaşma faktörlerinin negatif yüklü fosfolipid membranlara tutunmasına aracılık eder.",
+  "ayirici": [
+   {
+    "terim": "Faktör IV",
+    "aciklama": "Kalsiyumun diğer adıdır"
+   },
+   {
+    "terim": "K Vitamini",
+    "aciklama": "Faktör II, VII, IX, X'in gama-karboksilasyonu için gereklidir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-ED6B18E5",
+  "anki_guid": "o&X8$XPAZI",
+  "upstream_nid": 1793914826155,
+  "status": "raw",
+  "text": "Faktör XIII'ün temel görevi, fibrin monomerleri arasında {{c1::çapraz bağ::Moleküler Bağ}} oluşturarak pıhtıyı stabilize etmektir.",
+  "spot": "Fibrin stabilize edici faktör, pıhtının mekanik direncini artırır.",
+  "ayirici": [
+   {
+    "terim": "Fibrin",
+    "aciklama": "Çözünmez polimer"
+   },
+   {
+    "terim": "Trombin",
+    "aciklama": "XIII. faktörü aktive eder"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-6A883776",
+  "anki_guid": "LoBH,tPp*L",
+  "upstream_nid": 1793914838915,
+  "status": "raw",
+  "text": "Mononükleer fagosit sistemin bir parçası olan {{c1::Kupffer::Makrofaj Tipi}} hücreleri, karaciğer sinüzoidlerinde yerleşik halde bulunur.",
+  "spot": "Kupffer hücreleri, portal dolaşımla gelen yabancı partikülleri ve yaşlı eritrositleri fagosite eder.",
+  "ayirici": [
+   {
+    "terim": "Alveoler Makrofaj",
+    "aciklama": "Akciğer alveollerindeki yabancı partikülleri temizleyen fagositik hücrelerdir."
+   },
+   {
+    "terim": "Mikroglia",
+    "aciklama": "Merkezi sinir sisteminde yerleşik olarak bulunan immün savunma hücreleridir."
+   }
+  ],
+  "kodlama": "Kupffer = Karaciğerin koruyucu kalkanı",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-60875861",
+  "anki_guid": "I/#xtd%rd7",
+  "upstream_nid": 1793914874460,
+  "status": "raw",
+  "text": "T lenfositlerinin son olgunlaşma ve seçilim süreçlerinin gerçekleştiği primer lenfoid organ {{c1::timus::Fizyolojik mekanizma / Yapı}} bezidir.",
+  "spot": "Timusta kendi antijenlerini tanıyan T hücreleri elenir, yabancı antijenleri tanıyacak olanlar seçilir.",
+  "ayirici": [
+   {
+    "terim": "Kemik İliği",
+    "aciklama": "B lenfositlerin olgunlaştığı ve tüm kan hücrelerinin üretildiği primer organdır."
+   },
+   {
+    "terim": "Dalak",
+    "aciklama": "Kan yoluyla gelen antijenlere karşı immün yanıtın başlatıldığı sekonder lenfoid organdır."
+   }
+  ],
+  "kodlama": "T hücresi = T'si Timus'tan gelir",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-3D4BF801",
+  "anki_guid": "tRe}N^hAua",
+  "upstream_nid": 1793914915385,
+  "status": "raw",
+  "text": "Histamin, parietal hücrelerdeki {{c1::H2 reseptörü::Fizyolojik mekanizma / Yapı}} üzerinden adenilat siklaz yolunu aktive ederek asit salgısını artırır.",
+  "spot": "Histamin, H2 reseptörü üzerinden cAMP miktarını artırarak asit salgılanmasını güçlü şekilde uyarır.",
+  "ayirici": [
+   {
+    "terim": "Asetilkolin",
+    "aciklama": "M3 reseptörü üzerinden hücre içi kalsiyumu artırarak asit salgılatır."
+   },
+   {
+    "terim": "Gastrin",
+    "aciklama": "CCK2 reseptörü üzerinden kalsiyum yolağını kullanarak asit salgılatır."
+   }
+  ],
+  "kodlama": "Histamin = H2 = cAMP yolağı (H2 blokerleri asidi keser).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-C6170C33",
+  "anki_guid": "iESwbotC:?",
+  "upstream_nid": 1793915001311,
+  "status": "raw",
+  "text": "Fetal dönemde pulmoner arter ile aortayı birbirine bağlayan ve doğum sonrası ligamentum arteriosuma dönüşen yapı {{c1::ductus arteriosus::Damar yapısı}}'dur.",
+  "spot": "Bu yapı, sağ ventrikülden çıkan kanın akciğerleri by-pass ederek doğrudan aortaya geçişini sağlar.",
+  "ayirici": [
+   {
+    "terim": "Pulmoner arter",
+    "aciklama": "Yüksek dirençli"
+   },
+   {
+    "terim": "Aorta",
+    "aciklama": "Sistemik dolaşım"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-647E27ED",
+  "anki_guid": "m&8EE~5h`m",
+  "upstream_nid": 1793915198501,
+  "status": "raw",
+  "text": "Steroid yapılı hormonlar, sentezlendikleri anda hücre zarından difüzyonla geçtikleri için {{c1::depolanamazlar::Hücresel süreç}}.",
+  "spot": "Lipofilik yapıları nedeniyle membranlarda tutulamazlar, ihtiyaç anında de novo sentezlenirler.",
+  "ayirici": [
+   {
+    "terim": "Steroidler",
+    "aciklama": "Progesteron, östrojen, aldosteron, kortizol"
+   },
+   {
+    "terim": "Peptidler",
+    "aciklama": "Depolanabilir, ekzositozla salınır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-F6AEC28F",
+  "anki_guid": "jh1x^}p]K;",
+  "upstream_nid": 1793915198538,
+  "status": "raw",
+  "text": "Peptid yapılı hormonlar, sentezlendikten sonra {{c1::veziküllerde::Hücresel yapı}} depolanır ve ekzositoz ile salınırlar.",
+  "spot": "Suda çözünürler, plazmada serbest taşınırlar ve hücre yüzey reseptörleri üzerinden etki ederler.",
+  "ayirici": [
+   {
+    "terim": "Peptidler",
+    "aciklama": "GH, ACTH, İnsülin, Glukagon"
+   },
+   {
+    "terim": "Steroidler",
+    "aciklama": "Depolanamaz, taşıyıcı proteinle taşınır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-1C9F995E",
+  "anki_guid": "A:mD<)[+l*",
+  "upstream_nid": 1793915241623,
+  "status": "raw",
+  "text": "Vazopressin (ADH) salınımını tetikleyen en güçlü osmotik uyaran, plazma {{c1::ozmolaritesindeki artış::Fizyolojik parametre}}'tır.",
+  "spot": "Hipotalamustaki ozmoreseptörler, plazma ozmolaritesindeki küçük değişimleri algılayarak ADH sekresyonunu modüle eder.",
+  "ayirici": [
+   {
+    "terim": "Hipovolemi",
+    "aciklama": "ADH salınımını artıran non-ozmotik uyaran"
+   },
+   {
+    "terim": "Alkol",
+    "aciklama": "ADH salınımını inhibe eder"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-E8E2CF86",
+  "anki_guid": "b3:.2-S:TD",
+  "upstream_nid": 1793915258928,
+  "status": "raw",
+  "text": "Steroid hormonlar, hücre içine girdikten sonra sitoplazmik veya nükleer {{c1::reseptör::Reseptör tipi}} ile birleşerek doğrudan {{c2::DNA::Molekül}} üzerindeki spesifik bölgelere bağlanır.",
+  "spot": "Steroid-reseptör kompleksi transkripsiyon faktörü gibi davranarak gen ekspresyonunu düzenler.",
+  "ayirici": [
+   {
+    "terim": "Steroid hormonlar",
+    "aciklama": "Yavaş etki"
+   },
+   {
+    "terim": "Peptit hormonlar",
+    "aciklama": "Hızlı etki"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-D016ADAB",
+  "anki_guid": "c90wj<[[ls",
+  "upstream_nid": 1793915273088,
+  "status": "raw",
+  "text": "Pankreas beta hücrelerinde insülinin ekzositoz ile salınımı, voltaj kapılı {{c1::kalsiyum::İyon}} kanallarının açılması sonucu hücre içi konsantrasyonunun artmasıyla gerçekleşir.",
+  "spot": "Hücre içi kalsiyum artışı, insülin yüklü veziküllerin hücre zarıyla birleşip salınmasını tetikler.",
+  "ayirici": [
+   {
+    "terim": "Sülfonilüre",
+    "aciklama": "ATP-duyarlı K+ kanallarını kapatarak kalsiyum girişini tetikler."
+   },
+   {
+    "terim": "Diazoksit",
+    "aciklama": "K+ kanallarını açarak insülin salgısını inhibe eder."
+   }
+  ],
+  "kodlama": "Kalsiyum = Salgı tetikleyicisi (Ekzositoz anahtarı).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-C11F3391",
+  "anki_guid": "LEA0m3`mJK",
+  "upstream_nid": 1793915273097,
+  "status": "raw",
+  "text": "Böbrek proksimal tübüllerinde glukozun lümenden hücre içine geri emilimi, {{c1::SGLT-1 ve SGLT-2::Taşıyıcı Protein}} adı verilen sodyum bağımlı kotransport mekanizmalarıyla sağlanır.",
+  "spot": "Glukoz, sodyumun elektrokimyasal gradyanını kullanarak sekonder aktif transport ile hücre içine alınır.",
+  "ayirici": [
+   {
+    "terim": "SGLT-2",
+    "aciklama": "Proksimal tübülün erken kısmında yüksek kapasiteli emilim"
+   },
+   {
+    "terim": "SGLT-1",
+    "aciklama": "Proksimal tübülün geç kısmında yüksek afiniteli emilim"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-EE10AFE0",
+  "anki_guid": "K}8uI{Z:Xa",
+  "upstream_nid": 1793915306832,
+  "status": "raw",
+  "text": "Tiroid hormonları, hücre içine girdikten sonra {{c1::nükleer::Reseptör Tipi}} reseptörlerine bağlanarak gen transkripsiyonunu modüle eder.",
+  "spot": "Tiroid hormonları nükleer reseptörlere bağlanarak spesifik genlerin transkripsiyonunu artırır.",
+  "ayirici": [
+   {
+    "terim": "Katekolaminler",
+    "aciklama": "Hücre yüzeyindeki G-protein kenetli reseptörlere bağlanır."
+   },
+   {
+    "terim": "Steroidler",
+    "aciklama": "Sitoplazmik veya nükleer reseptörlere bağlanır."
+   }
+  ],
+  "kodlama": "Tiroid = Genetik etki (Yavaş ama kalıcı).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-A434129F",
+  "anki_guid": "QGWpH3q?!}",
+  "upstream_nid": 1793915345420,
+  "status": "raw",
+  "text": "Gaz değişiminin gerçekleştiği bölümler: {{c1::respiratuar bronşiyoller::Fizyolojik mekanizma / Yapı}}, {{c2::alveolar duktuslar::Fizyolojik mekanizma / Yapı}}&nbsp;ve {{c3::alveoller::Fizyolojik mekanizma / Yapı}}dir.",
+  "spot": "İletici bölümden farklı olarak bu bölgede gaz difüzyonu için gerekli ince membran yapısı bulunur.",
+  "ayirici": [
+   {
+    "terim": "İletici bölüm",
+    "aciklama": "Gaz değişimi olmaz"
+   },
+   {
+    "terim": "Terminal bronşiyol",
+    "aciklama": "İletici bölümün son kısmıdır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-B3694E5E",
+  "anki_guid": "E#>$A4(6tk",
+  "upstream_nid": 1793915379787,
+  "status": "raw",
+  "text": "Karotid cisimlerden gelen afferent uyarılar {{c1::glossofaringeal::Kranial Sinir}} siniri aracılığıyla beyin sapına iletilirken, aortik cisimlerden gelenler {{c2::vagus::Kranial Sinir}} siniri ile taşınır.",
+  "spot": "Karotid cisim glossofaringeal sinirle, aortik cisim ise vagus siniriyle beyne iletilir.",
+  "ayirici": [
+   {
+    "terim": "Karotid Sinüs",
+    "aciklama": "Baroreseptör içerir, kan basıncını izler (CN IX)."
+   },
+   {
+    "terim": "Aortik Ark",
+    "aciklama": "Baroreseptör içerir, kan basıncını izler (CN X)."
+   }
+  ],
+  "kodlama": "Karotid = 9, Aortik = 10.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-68793BE2",
+  "anki_guid": "qenKL`5_TJ",
+  "upstream_nid": 1793915395433,
+  "status": "raw",
+  "text": "Akciğerlerde gaz değişim hızı, membranın {{c1::yüzey alanı::Fiziksel Parametre}} ile doğru orantılıdır.",
+  "spot": "Amfizem gibi yüzey alanının azaldığı durumlarda difüzyon kapasitesi ciddi oranda düşer.",
+  "ayirici": [
+   {
+    "terim": "Difüzyon Katsayısı",
+    "aciklama": "Gazın çözünürlüğü ile ilişkili"
+   },
+   {
+    "terim": "Membran Kalınlığı",
+    "aciklama": "Difüzyon hızı ile ters orantılı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-6912BC0E",
+  "anki_guid": "jXnLu8-+`L",
+  "upstream_nid": 1793915542337,
+  "status": "raw",
+  "text": "Anaksonik nöronlar, belirgin bir akson yapısına sahip olmayan ve genellikle {{c1::elektriksel::İletişim tipi}} sinyallerle komşu nöronları etkileyen hücrelerdir.",
+  "spot": "Belirgin aksonu olmayan bu nöronlar, komşu hücrelerle elektriksel sinyaller üzerinden iletişim kurar.",
+  "ayirici": [
+   {
+    "terim": "İdiodendritik",
+    "aciklama": "Dendritleri sadece kendi hücresine ait olan nöronlar."
+   },
+   {
+    "terim": "İzo-dendritik",
+    "aciklama": "Dendritleri geniş bir alana yayılan nöronlar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-882C129B",
+  "anki_guid": "EdJ/;Fc2PK",
+  "upstream_nid": 1793915542345,
+  "status": "raw",
+  "text": "A-delta lifleri, {{c1::hızlı ağrı::Duyu tipi}} ve sıcaklık duyusunun iletiminden sorumlu, ince miyelinli liflerdir.",
+  "spot": "İnce miyelinli A-delta lifleri, hızlı ağrı ve sıcaklık duyusunu MSS'ye iletir.",
+  "ayirici": [
+   {
+    "terim": "C lifleri",
+    "aciklama": "Miyelinsiz, yavaş ağrı ve kaşıntı duyusunu ileten lifler."
+   },
+   {
+    "terim": "A-beta lifleri",
+    "aciklama": "Kalın miyelinli, dokunma ve basınç duyusunu ileten lifler."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-D2D2E4B2",
+  "anki_guid": "G.1=KlH,|(",
+  "upstream_nid": 1793915573855,
+  "status": "raw",
+  "text": "Nöronlarda {{c1::elektrotonik iletim::Fizyolojik mekanizma / Yapı}} mesafesini belirleyen en önemli faktör, membran direncinin aksoplazma direncine oranıdır.",
+  "spot": "Akson çapı arttıkça aksoplazmik direnç düşer, bu da elektriksel sinyalin daha uzağa yayılmasını sağlar.",
+  "ayirici": [
+   {
+    "terim": "Uzun mesafe iletimi",
+    "aciklama": "Yüksek membran direnci gerektirir."
+   },
+   {
+    "terim": "Kısa mesafe iletimi",
+    "aciklama": "Düşük aksoplazmik direnç gerektirir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-4710C500",
+  "anki_guid": "Q^oO4@UKru",
+  "upstream_nid": 1793915764492,
+  "status": "raw",
+  "text": "Hızlı iletim gösteren ve lokalize edilebilen keskin ağrı duyusu, {{c1::A-delta::Sinir lifi tipi}} lifleri aracılığıyla taşınır.",
+  "spot": "Miyelinli A-delta lifleri, hızlı iletim hızları sayesinde ağrının kaynağının tam olarak saptanmasına olanak tanır.",
+  "ayirici": [
+   {
+    "terim": "A-delta",
+    "aciklama": "Hızlı, lokalize, miyelinli"
+   },
+   {
+    "terim": "C lifleri",
+    "aciklama": "Yavaş, yaygın, miyelinsiz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-591EC7F0",
+  "anki_guid": "u%8{(/*pN?",
+  "upstream_nid": 1793915764504,
+  "status": "raw",
+  "text": "Yavaş iletilen, künt ve lokalize edilemeyen ağrı duyusunun iletiminden {{c1::C::Sinir lifi tipi}} lifleri sorumludur.",
+  "spot": "Miyelinsiz C lifleri, yavaş iletim hızları nedeniyle ağrının tam yerinin belirlenmesini güçleştirir.",
+  "ayirici": [
+   {
+    "terim": "C lifleri",
+    "aciklama": "Yavaş, künt, miyelinsiz"
+   },
+   {
+    "terim": "A-delta",
+    "aciklama": "Hızlı, keskin, miyelinli"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-09FDB058",
+  "anki_guid": "Nd8|Y-p8|&",
+  "upstream_nid": 1793915808811,
+  "status": "raw",
+  "text": "Hücre dışı sıvıda en yüksek konsantrasyona sahip katyon {{c1::sodyum::İyon}} iken, en yüksek anyon {{c1::klor::İyon}}'dur.",
+  "spot": "Ekstrasellüler sıvı, hücrenin dış çevresini oluşturan yüksek sodyum içerikli bir ortamdır.",
+  "ayirici": [
+   {
+    "terim": "İntrasellüler sıvı",
+    "aciklama": "Potasyum ve magnezyum iyonları baskındır."
+   },
+   {
+    "terim": "Plazma",
+    "aciklama": "Protein içeriği interstisyel sıvıdan daha yüksektir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-A94B7F2A",
+  "anki_guid": "=V[,R$$EA",
+  "upstream_nid": 1793915808825,
+  "status": "raw",
+  "text": "Plazma ozmolaritesini belirleyen en önemli molekül {{c1::sodyum::İyon}}'dur.",
+  "spot": "Sodyum, ekstrasellüler sıvıda en bol bulunan iyon olduğu için ozmolariteyi belirler.",
+  "ayirici": [
+   {
+    "terim": "Glukoz",
+    "aciklama": "Ozmolariteye katkısı normalde düşüktür."
+   },
+   {
+    "terim": "Üre",
+    "aciklama": "Hücre zarından geçtiği için etkili ozmol değildir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-48094923",
+  "anki_guid": "P:/y=i8^Un",
+  "upstream_nid": 1793915808883,
+  "status": "raw",
+  "text": "Serum ozmolaritesinde ani artışa neden olan en yaygın klinik durum {{c1::hiperglisemi::Fizyolojik mekanizma / Yapı}}'dir.",
+  "spot": "Kanda biriken glukoz, suyu hücre dışına çekerek serum ozmolaritesini hızla yükseltir.",
+  "ayirici": [
+   {
+    "terim": "Hipernatremi",
+    "aciklama": "Sodyum fazlalığına bağlı ozmolarite artışıdır."
+   },
+   {
+    "terim": "Üremi",
+    "aciklama": "Böbrek yetmezliğinde üre birikimine bağlı artıştır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-0C59E59E",
+  "anki_guid": "bjQM7:dBJ3",
+  "upstream_nid": 1793915825444,
+  "status": "raw",
+  "text": "Böbrekler, eritrosit yapımını uyaran {{c1::eritropoetin::Fizyolojik mekanizma / Yapı}} hormonunu sentezleyerek sistemik oksijen taşıma kapasitesinin düzenlenmesinde rol oynar.",
+  "spot": "Eritropoetin, hipoksi durumunda peritübüler interstisyel hücrelerden salgılanarak kemik iliğini uyarır.",
+  "ayirici": [
+   {
+    "terim": "Renin",
+    "aciklama": "Kan basıncı regülasyonu."
+   },
+   {
+    "terim": "Vitamin D",
+    "aciklama": "Kalsiyum metabolizması."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-B6DC515E",
+  "anki_guid": "v5FlKyA!&h",
+  "upstream_nid": 1793915825492,
+  "status": "raw",
+  "text": "Böbreklerdeki {{c1::mezangial hücreler::Fizyolojik mekanizma / Yapı}}, glomerüler kapillerlerin dış yüzeyini destekleyen ve fagositoz yapabilen kontraktil hücrelerdir.",
+  "spot": "Bu hücreler, glomerüler yüzey alanını değiştirerek filtrasyon hızını modüle edebilir ve bazal membran artıklarını temizler.",
+  "ayirici": [
+   {
+    "terim": "Endotel hücreleri",
+    "aciklama": "Filtrasyon bariyerinin iç katmanı."
+   },
+   {
+    "terim": "Podositler",
+    "aciklama": "Filtrasyon bariyerinin dış katmanı."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::07_Ürogenital_Sistem_ve_Pelvis_Tabanı_Anatomisi::01_Böbrekler_Üreter_Mesane_ve_Üretra",
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-1F852661",
+  "anki_guid": "p14D*ca+|g",
+  "upstream_nid": 1793915885533,
+  "status": "raw",
+  "text": "Plazma ozmolaritesi arttığında, hipotalamustaki ozmoreseptörler uyarılarak {{c1::ADH::Fizyolojik mekanizma / Yapı}} salınımı artırılır.",
+  "spot": "Ozmolarite artışı hipotalamustaki reseptörleri uyararak ADH salgısını artırır ve böbrekten su geri emilimini tetikler.",
+  "ayirici": [
+   {
+    "terim": "Aldosteron",
+    "aciklama": "Distal tübül ve toplayıcı kanallardan sodyum emilimini artırır."
+   },
+   {
+    "terim": "ANP",
+    "aciklama": "Kan hacmi arttığında sodyum ve su atılımını uyarır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::08_Nöroanatomi_Merkezi_Sinir_Sistemi::03_Diensefalon_Talamus_Hipotalamus_Epitalamus_ve_Bazal_Ganglionlar",
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-4BAAB215",
+  "anki_guid": "GlXEnGyW>X",
+  "upstream_nid": 1793916472825,
+  "status": "raw",
+  "text": "Eritrosit membranında bulunan ve hücre dışı matris bileşenlerine bağlanmayı sağlayan integral protein {{c1::İntegrin::Protein}} proteinidir.",
+  "spot": "İntegrinler, hücre dışı matristeki RGD dizilerini tanıyarak hücrenin dokuya tutunmasını ve sinyal iletimini sağlar.",
+  "ayirici": [
+   {
+    "terim": "Fibronektin",
+    "aciklama": "Hücre dışı matris proteini"
+   },
+   {
+    "terim": "Laminin",
+    "aciklama": "Bazal membran proteini"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-037AC7E1",
+  "anki_guid": "wDm`%ja*i<",
+  "upstream_nid": 1793916486847,
+  "status": "raw",
+  "text": "Plazma membranında bulunan {{c1::kaveolin::Protein}} proteinleri, kaveola adı verilen invajinasyonların oluşumunda ve sinyal iletiminde görev alır.",
+  "spot": "Kaveolin proteinleri membran invajinasyonları oluşturarak hücre içi sinyal iletimini düzenleyen yapısal proteinlerdir.",
+  "ayirici": [
+   {
+    "terim": "Klathrin",
+    "aciklama": "Reseptör aracılı endositozda vezikül oluşumunu sağlayan protein yapısıdır."
+   },
+   {
+    "terim": "COP I/II",
+    "aciklama": "ER ve Golgi arası veziküler taşıma trafiğini yönetir."
+   }
+  ],
+  "kodlama": "Kaveolin = Küçük mağara (cave) membran çukurları oluşturur.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-131EAEAA",
+  "anki_guid": "npG=`Y.y~7",
+  "upstream_nid": 1793916516287,
+  "status": "raw",
+  "text": "İnsan vücudunda hücre içi sıvıda en yüksek konsantrasyona sahip olan katyon {{c1::potasyum::Katyon}} iken, hücre dışı sıvıda en yüksek konsantrasyona sahip olan katyon {{c2::sodyum::Katyon}}dur.",
+  "spot": "Na+/K+ ATPaz pompası, sodyumu hücre dışına, potasyumu ise hücre içine aktif olarak taşıyarak bu gradyanı korur.",
+  "ayirici": [
+   {
+    "terim": "Hücre içi",
+    "aciklama": "Potasyum, Magnezyum, Fosfat yüksek"
+   },
+   {
+    "terim": "Hücre dışı",
+    "aciklama": "Sodyum, Klor, Bikarbonat yüksek"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-7E8B6EAA",
+  "anki_guid": "zV7~LsG&5d",
+  "upstream_nid": 1793916554465,
+  "status": "raw",
+  "text": "Hücre dışı matrikste bulunan ve hücrelerin matrikse tutunmasında (adezyon) kritik rol oynayan büyük glikoprotein {{c1::fibronektin::Protein}}tir.",
+  "spot": "Fibronektin, hücre yüzey reseptörleri ile matriks bileşenlerini bağlayarak hücrenin matrikse tutunmasını sağlar.",
+  "ayirici": [
+   {
+    "terim": "Laminin",
+    "aciklama": "Bazal membranda hücrelerin tutunmasını sağlayan ana glikoproteindir."
+   },
+   {
+    "terim": "İntegrin",
+    "aciklama": "Hücre yüzeyinde fibronektine bağlanan reseptör proteinidir."
+   }
+  ],
+  "kodlama": "Fibronektin = Hücreyi matrikse yapıştıran tutkal.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-EF19CF7A",
+  "anki_guid": "x<0j(%]oDU",
+  "upstream_nid": 1793917046944,
+  "status": "raw",
+  "text": "Hücre membranında sodyum ve potasyum konsantrasyon gradyanını koruyan ve aktif taşıma yapan enzim {{c1::Na+-K+ ATPaz::Enzim}} olarak bilinir.",
+  "spot": "Bu pompa, her döngüde ATP harcayarak 3 sodyumu dışarı atarken 2 potasyumu hücre içine alır.",
+  "ayirici": [
+   {
+    "terim": "Ca2+ ATPaz",
+    "aciklama": "Hücre içi kalsiyumu dışarıya veya sarkoplazmik retikuluma pompalayan enzim."
+   },
+   {
+    "terim": "SGLT-1",
+    "aciklama": "Sodyum gradyanını kullanarak glukozu bağırsaktan ikincil aktif taşıyan protein."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-2BCE7458",
+  "anki_guid": "xJjkP`$.1/",
+  "upstream_nid": 1793917592461,
+  "status": "raw",
+  "text": "Adrenal medulladan katekolamin salınımı, sempatik sinir sisteminden gelen {{c1::asetilkolin::Nörotransmitter}} uyarısı ile tetiklenen {{c2::kalsiyum::İyon}} girişi sonucu ekzositozla gerçekleşir.",
+  "spot": "Adrenal medulla sempatik uyarı ile kalsiyum girişini tetikleyerek katekolaminleri ekzositozla salgılar.",
+  "ayirici": [
+   {
+    "terim": "Nörotransmitter salınımı",
+    "aciklama": "Sinaptik aralıkta kalsiyum bağımlı veziküler füzyonla olur."
+   },
+   {
+    "terim": "Hormon salınımı",
+    "aciklama": "Adrenal medullada sempatik sinir uçları doğrudan uyarır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-AA52E6A8",
+  "anki_guid": "AQpX)4$1D,",
+  "upstream_nid": 1793953951761,
+  "status": "raw",
+  "text": "Ekovirüsler, hücre yüzeyindeki {{c1::integrin (VLA-2)::Moleküler yapı / Protein}} moleküllerini kullanarak konak hücreye giriş yapar.",
+  "spot": "Ekovirüsler VLA-2 integrin reseptörlerini kullanarak hücre içine giriş yapar.",
+  "ayirici": [
+   {
+    "terim": "Coxsackie",
+    "aciklama": "DAF (CD55) reseptörünü kullanarak hücreye giriş yapar."
+   },
+   {
+    "terim": "Poliovirüs",
+    "aciklama": "CD155 (PVR) reseptörünü kullanarak hücreye giriş yapar."
+   }
+  ],
+  "kodlama": "Eko = VLA-2 (Eko-VLA).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::08_Nöroanatomi_Merkezi_Sinir_Sistemi::03_Diensefalon_Talamus_Hipotalamus_Epitalamus_ve_Bazal_Ganglionlar",
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-A371B3F2",
+  "anki_guid": "nRs}C`;[gg",
+  "upstream_nid": 1793961363197,
+  "status": "raw",
+  "text": "Mide parietal hücrelerinde asit salgılanmasının en son ortak basamağı olan {{c1::H+/K+ ATPaz::Enzim}} enzimini kovalent olmayan reversibl mekanizma ile inhibe eden potasyum rekabetçi asit blokerleri sınıfına örnek ilaç {{c2::Revaprazan::İlaç / Reseptör / Etki}} grubudur.",
+  "spot": "P-CAB grubu ilaçlar, potasyum yarışmalı olarak proton pompasını doğrudan ve hızlı bir şekilde bloke eder.",
+  "ayirici": [
+   {
+    "terim": "Omeprazol",
+    "aciklama": "İrreversibl PPI"
+   },
+   {
+    "terim": "Lansoprazol",
+    "aciklama": "İrreversibl PPI"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-EB98B0AD",
+  "anki_guid": "N^QD4#!Jp0",
+  "upstream_nid": 1794042934022,
+  "status": "raw",
+  "text": "Follikül hücreleri tarafından salınan oosit maturasyon inhibitörü olan {{c1::OMI::Mekanizma faktörü}}, oosit içine {{c2::gap junction::İletişim yolu}} üzerinden ulaşarak mayoz duraklamasını sağlar.",
+  "spot": "OMI faktörü, birinci mayoz bölünmenin profaz (diploten) evresinde duraklamasını sürdürmesini temin eder.",
+  "ayirici": [
+   {
+    "terim": "Zona pellucida",
+    "aciklama": "Oosit dışı glikoprotein tabaka"
+   },
+   {
+    "terim": "Corona radiata",
+    "aciklama": "Granüloza uzantıları"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-7B15B904",
+  "anki_guid": "gK={P{DQMb",
+  "upstream_nid": 1794043087007,
+  "status": "raw",
+  "text": "Endometriyal hücreler arasında hücresel bağlantıyı sağlayan ve eksikliği doku yıkımına yol açan transmembrane protein {{c1::kadherin::Protein}} adını alır.",
+  "spot": "Kadherin kaybı endometriyal hücrelerin birbirine tutunmasını engeller ve deskuamasyon sürecinde doku yıkımını kolaylaştırır.",
+  "ayirici": [
+   {
+    "terim": "Kollajenaz",
+    "aciklama": "Bağ dokusunu yıkan enzim"
+   },
+   {
+    "terim": "Progesteron",
+    "aciklama": "Endometriyal stromayı destekleyen hormon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-A2C628DD",
+  "anki_guid": "QMlfX;x/1N",
+  "upstream_nid": 1794048163990,
+  "status": "raw",
+  "text": "Glikoz molekülünün plasentadan fetusa geçişi başlıca {{c1::kolaylaştırılmış difüzyon::Taşıma Mekanizması}} yoluyla ve {{c2::GLUT-1 ve GLUT-3::Taşıyıcı Protein}} taşıyıcıları aracılığıyla sağlanır.",
+  "spot": "Fetal enerji ihtiyacını karşılayan glikoz, taşıyıcı proteinler aracılığıyla enerji harcanmadan hızlıca transfer edilir.",
+  "ayirici": [
+   {
+    "terim": "Aktif Transport",
+    "aciklama": "Amino asitler ve mineraller için geçerlidir"
+   },
+   {
+    "terim": "Pinositoz",
+    "aciklama": "LDL ve immünoglobulinler için kullanılır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-172FF892",
+  "anki_guid": "xpke#jZf}V",
+  "upstream_nid": 1794048367304,
+  "status": "raw",
+  "text": "Parturisyon sürecinde myometriyal kontraksiyonları artıran gap junction oluşumunu hızlandıran temel protein {{c1::Connexin 43::Protein}} olarak bilinmektedir.",
+  "spot": "Östrojen etkisiyle myometriyumda artan connexin 43 proteinleri hücreler arası elektriksel ve kimyasal iletişimi sağlayarak eş zamanlı uterin kontraksiyonları tetikler.",
+  "ayirici": [
+   {
+    "terim": "Oksitosin Reseptörü",
+    "aciklama": "Östrojen ile artar"
+   },
+   {
+    "terim": "Progesteron",
+    "aciklama": "Kontraksiyonları inhibe eder"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-74B1A037",
+  "anki_guid": "f;8NVmRr%#",
+  "upstream_nid": 1794052262327,
+  "status": "raw",
+  "text": "Hücrenin kendi organellerini kendi lizozomları aracılığıyla sindirmesi ve ortadan kaldırması süreci {{c1::otofaji::Hücre Mekanizması}} olarak adlandırılırken, dışarıdan alınan büyük partiküllerin yutulması {{c2::fagositoz::Hücre Mekanizması}} adını alır.",
+  "spot": "Otofaji, yaşlanmış organellerin geri dönüşümünü sağlarken, fagositoz yabancı maddelerin ortadan kaldırılmasında görevlidir.",
+  "ayirici": [
+   {
+    "terim": "Pinositoz",
+    "aciklama": "Sıvı alımıdır."
+   },
+   {
+    "terim": "Ekzositoz",
+    "aciklama": "Madde dışarı atılmasıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-B88CBFDA",
+  "anki_guid": "r<Q}6V|p!^",
+  "upstream_nid": 1794052262365,
+  "status": "raw",
+  "text": "Hücre membranının dış yüzeyinde yer alan ve glikoprotein ile glikolipidlerin oluşturduğu karbonhidrat açısından zengin tabaka {{c1::glikokaliks::Membran Yapısı}} olarak adlandırılır ve hücre tanınmasında etkilidir.",
+  "spot": "Glikokaliks tabakası hücrelerin birbirini tanımasını, etkileşmesini ve yüzey korumasını sağlayan önemli bir yapısal örtüdür.",
+  "ayirici": [
+   {
+    "terim": "Coatomer",
+    "aciklama": "Vezikül taşıma kılıfıdır."
+   },
+   {
+    "terim": "Fagozom",
+    "aciklama": "Fagositoz vezikülüdür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-3DE0FB7B",
+  "anki_guid": "rlu][89<}K",
+  "upstream_nid": 1794052299312,
+  "status": "raw",
+  "text": "Reseptör aracılı endositoz olayında kargo moleküllerini membran içi veziküllerde toplayan temel örtü proteinine {{c1::klatrin::Örtü Proteini}} denir.",
+  "spot": "Klatrin, reseptör aracılı endositozda vezikül oluşumunu sağlayan kafes yapılı proteindir.",
+  "ayirici": [
+   {
+    "terim": "Kaveolin",
+    "aciklama": "Lipid raft bölgelerinde endositoz yapan protein."
+   },
+   {
+    "terim": "COP proteinleri",
+    "aciklama": "ER ve Golgi arası vezikül taşınımı."
+   }
+  ],
+  "kodlama": "Klatrin = Kafes (Clathrate) yapısı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-306936CA",
+  "anki_guid": "qxTD8B548B",
+  "upstream_nid": 1794052299514,
+  "status": "raw",
+  "text": "Yarı geçirgen membranlarda ozmotik basınç yaratarak su geçişini kontrol eden, hücre zarından geçemeyen moleküllere {{c1::ozmotik aktif tanecik::Partikül Tipi}} denir.",
+  "spot": "Ozmotik aktif tanecikler, suyun geçiş yönünü belirleyen çözünmüş partiküllerdir.",
+  "ayirici": [
+   {
+    "terim": "Onkotik basınç",
+    "aciklama": "Proteinlerin yarattığı özel ozmotik basınç."
+   },
+   {
+    "terim": "Hidrostatik basınç",
+    "aciklama": "Sıvının damar duvarına uyguladığı mekanik basınç."
+   }
+  ],
+  "kodlama": "Ozmotik aktif = Suyu çeken tanecik.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-81C36CC5",
+  "anki_guid": "Fbg@X//tZx",
+  "upstream_nid": 1794052299535,
+  "status": "raw",
+  "text": "Hücre membranında bulunan G proteinleri, yapısı gereği hücre zarının iç yüzeyine yerleşmiş olan {{c1::periferik::Protein Konumu}} özellik gösteren bir proteindir.",
+  "spot": "G proteinleri heterotrimerik yapıda olup yedi kez membranı geçen serpentin reseptörlerle çalışır.",
+  "ayirici": [
+   {
+    "terim": "G Protein",
+    "aciklama": "Periferik membran proteini"
+   },
+   {
+    "terim": "Serpentin Reseptör",
+    "aciklama": "Transmembran domain"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-9ACF8DB6",
+  "anki_guid": "xqfedoU?dX",
+  "upstream_nid": 1794052328809,
+  "status": "raw",
+  "text": "Hücre zarını geçmeyen peptid yapılı hormonlar etkilerini hücre yüzeyindeki {{c1::membran reseptörleri::Reseptör Tipi}} aracılığıyla gösterirken, steroid hormonlar {{c2::nükleer reseptörler::Reseptör Tipi}} üzerinden etki eder.",
+  "spot": "Peptid hormonlar ikincil haberciler kullanır; lipofilik steroid hormonlar ise doğrudan DNA'ya bağlanarak transkripsiyonu regüle eder.",
+  "ayirici": [
+   {
+    "terim": "Peptid hormonlar",
+    "aciklama": "İkincil haberci yolağı"
+   },
+   {
+    "terim": "Steroid hormonlar",
+    "aciklama": "Hücre içi reseptör"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-C8F84D67",
+  "anki_guid": "Q|3O|!Qpb:",
+  "upstream_nid": 1794052328923,
+  "status": "raw",
+  "text": "Sitoplazmik yüzeyde ara filamentlere (keratin) tutunarak mekanik dayanıklılık sağlayan disk şeklindeki mekanik bağlantı {{c1::desmozom (makula adherens)::Hücrelerarası Bağlantı}} olarak bilinir.",
+  "spot": "Epidermis ve kardiyak interkalat disklerde hücrelerin birbirine sıkıca tutunmasını sağlar.",
+  "ayirici": [
+   {
+    "terim": "Gap junction",
+    "aciklama": "İletişim sağlar"
+   },
+   {
+    "terim": "Zonula okludens",
+    "aciklama": "Bariyer oluşturur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-148A7ACC",
+  "anki_guid": "Ka=?6plR!u",
+  "upstream_nid": 1794052342070,
+  "status": "raw",
+  "text": "Plazma membranında komşu hücreler arasında doğrudan iyon ve küçük molekül geçişine izin veren {{c1::gap junction::Hücre bağlantısı}} kanallarını oluşturan temel protein alt birimleri {{c2::konneksin::Protein}} molekülleridir.",
+  "spot": "Konneksin proteinlerinin oligomerleşmesiyle oluşan konneksonlar, hücreler arası elektriksel ve metabolik iletişimi sağlar.",
+  "ayirici": [
+   {
+    "terim": "Oklin",
+    "aciklama": "Tight junction proteini"
+   },
+   {
+    "terim": "Kadherin",
+    "aciklama": "Adherens junction proteini"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-071C5972",
+  "anki_guid": "MEv)Cy8=3Z",
+  "upstream_nid": 1794052342079,
+  "status": "raw",
+  "text": "Kardiyak kas hücrelerinde (kardiyomiyosit) hücreleri birbirine bağlayan ve elektriksel iletimi sağlayan interkalat disklerde transvers bileşen olarak {{c1::fasia adherens::Hücre bağlantısı}} bulunurken, mekanik tutunmayı güçlendiren en uç nokta bileşeni {{c2::desmozom::Hücre bağlantısı}} yapısıdır.",
+  "spot": "İnterkalat diskler, kalbin kasılma dalgasının tüm miyokard boyunca eş zamanlı yayılmasında kritik rol oynar.",
+  "ayirici": [
+   {
+    "terim": "Gap junction",
+    "aciklama": "İyon geçişi sağlar"
+   },
+   {
+    "terim": "Zonula occludens",
+    "aciklama": "Sızdırmazlık sağlar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-978B8B58",
+  "anki_guid": "Nv{+yIsaX#",
+  "upstream_nid": 1794052342087,
+  "status": "raw",
+  "text": "Epitel hücrelerini hücre dışı matrikse ve bazal laminaya bağlayan transmembran reseptör protein ailesi {{c1::integrin::Moleküler yapı / Protein}}, hücrelerin kendi aralarındaki tutunmayı sağlayan homofilik moleküller ise {{c2::kadherin::Adhezyon molekülü}} grubudur.",
+  "spot": "İntegrinler hücre-matris etkileşimlerini yönetirken, kadherinler kalsiyuma bağımlı hücre-hücre adezyonunu sağlar.",
+  "ayirici": [
+   {
+    "terim": "Selektin",
+    "aciklama": "Lökosit-endotel etkileşimi"
+   },
+   {
+    "terim": "İmmünoglobulin süperailesi",
+    "aciklama": "Çeşitli adezyonlar"
+   }
+  ],
+  "kodlama": "İntegrin = Hemidesmozom",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-C7FF4021",
+  "anki_guid": "vv9MCS@8@h",
+  "upstream_nid": 1794052389798,
+  "status": "raw",
+  "text": "Hemidesmozom yapısında bulunan integrinin bağlandığı, hücre adezyonunda görevli ekstrasellüler glikoprotein {{c1::fibronektin::Protein}} iken, bağ dokusu lif proteinlerini sentezleyen temel hücre {{c2::fibroblast::Hücre}} olarak bilinir.",
+  "spot": "Fibronektin hücrelerin ekstrasellüler matriks proteinlerine tutunmasını sağlayan kritik bir glikoproteindir.",
+  "ayirici": [
+   {
+    "terim": "Laminin",
+    "aciklama": "Bazal laminada hücrelerin tutunmasını sağlayan temel glikoproteindir."
+   },
+   {
+    "terim": "Vitronektin",
+    "aciklama": "Serumda bulunan ve hücre adezyonuna katılan diğer bir adezyon molekülüdür."
+   }
+  ],
+  "kodlama": "Fibronektin = Fibril bağlantısı sağlayan adezyon proteini.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-C568BB19",
+  "anki_guid": "KS]-T!b5jK",
+  "upstream_nid": 1794052451415,
+  "status": "raw",
+  "text": "Epidermiste mekanik etkilere ve gerilmeye karşı en dayanıklı katman olan {{c1::stratum spinosum::Deri katmanı}}, hücreleri birbirine bağlayan bol miktarda {{c2::desmozom::Hücre bağlantısı}} yapısı içerir.",
+  "spot": "Stratum spinosum, epidermal hücreler arası yapışmayı artıran desmozom yoğunluğu sayesinde mekanik gerilmelere direnç gösterir.",
+  "ayirici": [
+   {
+    "terim": "Stratum corneum",
+    "aciklama": "En üst koruyucu keratin tabakasıdır."
+   },
+   {
+    "terim": "Stratum basale",
+    "aciklama": "Mitozla yenilenmenin başladığı en alt tabakadır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-EC6B1551",
+  "anki_guid": "EY8pZ)lrj!",
+  "upstream_nid": 1794052451455,
+  "status": "raw",
+  "text": "İskelet kası hücre zarının (sararkolemma) transvers yönde içeriye doğru invajinasyonuyla oluşan yapı {{c1::T-tübül::Membran yapısı}}, aksiyon potansiyelini hızlıca hücre içine ileterek {{c2::DHP kanalına::Kalsiyum kanal}} sinyal taşır.",
+  "spot": "T-tübüller depolarizasyon dalgasını sarkoplazmik retikuluma ulaştırarak kasılmayı senkronize eder.",
+  "ayirici": [
+   {
+    "terim": "Sarkoplazmik retikulum",
+    "aciklama": "Kalsiyum iyonlarının depolandığı organeldir."
+   },
+   {
+    "terim": "Sarkomer",
+    "aciklama": "Kasılan en küçük fonksiyonel birimdir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar",
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::01_Konjenital_GİS_Anomalileri_Pilor_Stenozu_İnvajinasyon_ve_Meckel"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-6F52CE85",
+  "anki_guid": "b(z^z;,m/d",
+  "upstream_nid": 1794052451492,
+  "status": "raw",
+  "text": "Kardiyomiyositlerin birbirine mekanik olarak bağlanmasını sağlayarak güçlü tutunma oluşturan özel disk yapısı {{c1::diskus interkalaris::Hücre bağlantısı}} adını alır ve yapısında bol miktarda {{c2::desmozom::Hücre bağlantısı}} ile gap junction bulunur.",
+  "spot": "Diskus interkalaris hem mekanik tutunmayı hem de elektriksel uyarı iletimini sağlayan intersellüler birleşme yeridir.",
+  "ayirici": [
+   {
+    "terim": "Z çizgisi",
+    "aciklama": "Sarkomerlerin uç sınırını belirleyen protein çizgidir."
+   },
+   {
+    "terim": "I bandı",
+    "aciklama": "Sadece ince filament içeren açık banttır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-8BFB147F",
+  "anki_guid": "x?i2p_Y.[C",
+  "upstream_nid": 1794052492382,
+  "status": "raw",
+  "text": "Botulinum toksini nöromüsküler kavşakta asetilkolin {{c1::ekzositozunu::Fizyolojik mekanizma / Yapı}} engelleyerek kasların {{c2::gevşemesine::Fizyolojik mekanizma / Yapı}} yani felcine yol açar.",
+  "spot": "Botulinum toksini asetilkolin salınımını bloke ederek iskelet kaslarında gevşeme ve flaksit felç oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Tetanoz toksini",
+    "aciklama": "Inhibitor nöronları bloke ederek spastik kasılmalara yol açar."
+   },
+   {
+    "terim": "Curare",
+    "aciklama": "Postsinaptik reseptörleri yarışmalı inhibe ederek kas felci yapar."
+   }
+  ],
+  "kodlama": "Botulinum = Salınım engeli = Gevşek (flaksit) felç.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-17C8C5F9",
+  "anki_guid": "nNC}qQVWwp",
+  "upstream_nid": 1794052533642,
+  "status": "raw",
+  "text": "Vajina mukozasının düşük pH değerine sahip olması, {{c1::Döderlein bakterileri::Mikroorganizma}} tarafından {{c2::glikojen::Metabolit}} maddesinin laktik aside dönüştürülmesiyle sağlanır.",
+  "spot": "Vajina epitel hücrelerinde biriken glikojen, lokal laktobasiller tarafından fermente edilerek laktik asit üretimine ve asidik ortamın korunmasına neden olur.",
+  "ayirici": [
+   {
+    "terim": "Laktik asit",
+    "aciklama": "Vajinal floranın asiditesini sağlayan metabolit."
+   },
+   {
+    "terim": "Glikojen",
+    "aciklama": "Vajina epitelinde biriken enerji deposu."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-19B8F4FC",
+  "anki_guid": "AY32k.,2EM",
+  "upstream_nid": 1794052747963,
+  "status": "raw",
+  "text": "Yüzün orta hattındaki üst dudak filtrumu ve primer damak yapısını oluşturan intermaksiller segment, {{c1::Medial nazal çıkıntılar::Fizyolojik mekanizma / Yapı}} yapılarının birbirleriyle kaynaşması sonucunda {{c2::Intermaksiller segment::Embriyonik Yapı}} olarak gelişir.",
+  "spot": "Intermaksiller segment ve yüz orta hattı oluşumu.",
+  "ayirici": [
+   {
+    "terim": "",
+    "aciklama": "Medial nazal çıkıntılar kaynaşarak intermaksiller segmenti oluşturur."
+   },
+   {
+    "terim": "",
+    "aciklama": "Filtrum ve primer damak bu segmentten gelişir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-BEC56C69",
+  "anki_guid": "QM{N|8/;dy",
+  "upstream_nid": 1794052770620,
+  "status": "raw",
+  "text": "Granülopoez evrelerinde primer granüllerin sentezinin başladığı ilk hücre {{c1::promiyelosit::Hücre Evresi}} iken, spesifik granüllerin ilk kez görüldüğü evre {{c2::miyelosit::Hücre Evresi}} aşamasıdır.",
+  "spot": "Myeloid seride olgunlaşma sırasında granül içerikleri sırasıyla azurofilik (primer) ve ardından spesifik (sekonder) olarak sentezlenir.",
+  "ayirici": [
+   {
+    "terim": "Miyeloblast",
+    "aciklama": "Granülsüz, erken immatür hücre."
+   },
+   {
+    "terim": "Promiyelosit",
+    "aciklama": "Azurofilik granüllerin ilk görüldüğü evre."
+   }
+  ],
+  "kodlama": "Miyelosit = Spesifik granüller başlar",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-79D069CD",
+  "anki_guid": "w]QxI,376v",
+  "upstream_nid": 1794052825127,
+  "status": "raw",
+  "text": "Antikor moleküllerine ait antijen bağlayan değişken bölgeler hem {{c1::H zincirinin VH::Protein Bölgesi}} hem de {{c2::L zincirinin VL::Protein Bölgesi}} alanlarının ortak katlanmasıyla oluşur.",
+  "spot": "Antikor molekülünün Fab parçası üzerindeki hipervariabl bölgeler yabancı epitopları yüksek afiniteyle yakalar.",
+  "ayirici": [
+   {
+    "terim": "VH",
+    "aciklama": "Ağır zincir değişken bölgesi"
+   },
+   {
+    "terim": "VL",
+    "aciklama": "Hafif zincir değişken bölgesi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-13AD4AE9",
+  "anki_guid": "vnbC^(a9Y3",
+  "upstream_nid": 1794052825145,
+  "status": "raw",
+  "text": "Kompleman kaskadında hücre zarına delikler açarak lizis sağlayan membran atak kompleksinin temel elemanı {{c1::C5b6789::Kompleman kompleksi}} yapısıdır.",
+  "spot": "C5b ile başlayan polimerizasyon süreci ardışık proteinlerin hücre zarını delmesiyle hedef hücrenin ozmotik lizisine yol açar.",
+  "ayirici": [
+   {
+    "terim": "C5b67",
+    "aciklama": "Membrana tutunma kompleksi"
+   },
+   {
+    "terim": "C9",
+    "aciklama": "Transmembran kanal oluşturan polimer"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-F6CA3CB1",
+  "anki_guid": "Lg=fsj)Mlu",
+  "upstream_nid": 1794052889548,
+  "status": "raw",
+  "text": "Parietal hücrelerde H+ iyonu hücre içine alınırken {{c1::potasyum::İyon}} iyonu dışarı pompalanır; bazal membran üzerinden ise {{c2::bikarbonat::İyon}} iyonu intersellüler aralığa geçer.",
+  "spot": "H+-K+ ATPaz pompası aktif olarak hidrojeni lümene atarken potasyumu hücre içine alır ve klor ile birleşerek HCl oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Sodyum iyonu",
+    "aciklama": "Aktif taşınmada doğrudan rol almaz"
+   },
+   {
+    "terim": "Kalsiyum iyonu",
+    "aciklama": "İkinci haberci olarak görev yapar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-95A3E077",
+  "anki_guid": "B(b]{^W119",
+  "upstream_nid": 1794052912733,
+  "status": "raw",
+  "text": "Orta bağırsak gelişim sürecinde embriyonik dönemde göbek kordonu içine doğru fizyolojik olarak fıtıklaşan yapı {{c1::umblikal herni::Gelişim}} olarak bilinir ve döngü tamamlanınca {{c2::karın boşluğu::Boşluk}} içine geri döner.",
+  "spot": "10. haftada orta bağırsak rotasyonunu tamamlayarak batın içine geri çekilir ve fiksasyon gerçekleşir.",
+  "ayirici": [
+   {
+    "terim": "Meckel divertikülü",
+    "aciklama": "Vitellus kanal kalıntısıdır."
+   },
+   {
+    "terim": "Omfalosel",
+    "aciklama": "Karın duvarı kapanma kusurudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-FD43388A",
+  "anki_guid": "jCVH[7&scd",
+  "upstream_nid": 1794052931037,
+  "status": "raw",
+  "text": "İnce bağırsak kriptalarında yerleşip {{c1::lizozim ve defensin (kriptidin)::Fizyolojik mekanizma / Yapı}} salgılayarak mikroorganizmaları kontrol eden ve fagositoz yapan yapılar {{c2::Paneth hücreleri::Fizyolojik mekanizma / Yapı}} olarak adlandırılır.",
+  "spot": "Paneth hücreleri, Lieberkühn kriptalarının tabanında bulunur ve antimikrobiyal peptidler salgılayarak bağırsak florasını düzenler.",
+  "ayirici": [
+   {
+    "terim": "Goblet hücresi",
+    "aciklama": "Mukus salgılar."
+   },
+   {
+    "terim": "Enteroendokrin hücre",
+    "aciklama": "Hormon salgılar."
+   },
+   {
+    "terim": "M hücresi",
+    "aciklama": "Antijen sunar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-B4EFB18D",
+  "anki_guid": "GOO]OaYlCi",
+  "upstream_nid": 1794052931080,
+  "status": "raw",
+  "text": "Glikoz ve galaktoz, enterosit apikal membranından sodyum bağımlı sekonder aktif transport yapan {{c1::SGLT-1::Taşıyıcı Protein}} ile taşınırken, bazal membrandan interkisyuma geçişi {{c2::GLUT-2::Taşıyıcı Protein}} ile gerçekleşir.",
+  "spot": "Glikoz bağırsaktan sodyumla içeri alınır (SGLT-1) ve pasif olarak kana verilir (GLUT-2).",
+  "ayirici": [
+   {
+    "terim": "GLUT-4",
+    "aciklama": "İnsülin bağımlı olarak kas ve yağ dokusunda glikoz alımını sağlayan taşıyıcıdır."
+   },
+   {
+    "terim": "GLUT-5",
+    "aciklama": "İnce bağırsak apikal membranında fruktozun kolaylaştırılmış difüzyonla emilimini sağlayan taşıyıcıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-CEF4DC2B",
+  "anki_guid": "o~+Lg*1:fg",
+  "upstream_nid": 1794052951461,
+  "status": "raw",
+  "text": "Karaciğerin temel fizyolojik görevleri arasında {{c1::pıhtılaşma proteinlerinin sentezi::Metabolik Görev}}, {{c2::amonyağın üreye çevrilmesi::Metabolik Görev}} ve karbonhidrat metabolizmasının düzenlenmesi yer alır.",
+  "spot": "Karaciğer vücudun ana metabolik ve detoksifikasyon merkezidir.",
+  "ayirici": [
+   {
+    "terim": "Demir depolama",
+    "aciklama": "Karaciğerin temel görevlerindendir."
+   },
+   {
+    "terim": "Glukojen depolama",
+    "aciklama": "Karaciğer tarafından gerçekleştirilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-35D50110",
+  "anki_guid": "z+X%}mrT^_",
+  "upstream_nid": 1794053017333,
+  "status": "raw",
+  "text": "Kalp kası hücreleri arasındaki diskus interkalarislerde en çok bulunan mekanik bağlantı tipi {{c1::Desmosom::Bağlantı Tipi}} iken iyon geçişini sağlayan ise {{c2::Neksus (Gap junction)::Bağlantı Tipi}} türüdür.",
+  "spot": "Mekanik dayanıklılık desmozomlarla sağlanırken, neksuslar (gap junction) hücreler arası hızlı iyon geçişini sağlar.",
+  "ayirici": [
+   {
+    "terim": "Desmozom (Macula adherens)",
+    "aciklama": "Hücreleri mekanik olarak birbirine bağlar, ayrılmayı önler."
+   },
+   {
+    "terim": "Neksus (Gap Junction)",
+    "aciklama": "İyon geçişine izin vererek fonksiyonel sinsityum sağlar."
+   }
+  ],
+  "kodlama": "Mekanik bağ = Desmozom, Hızlı elektriksel iletim = Neksus (Gap junction).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-4E004DB5",
+  "anki_guid": "Q?Evsaqqlw",
+  "upstream_nid": 1794053400560,
+  "status": "raw",
+  "text": "İntestinal epitel hücrelerinde glikozun apikal membrandan geçişi {{c1::SGLT-1::Taşıyıcı}} ile {{c2::sodyum bağımlı::Enzim / Metabolit / Molekül}} olarak gerçekleşir.",
+  "spot": "Bu süreç sekonder aktif taşımadır ve sodyum gradyenti kullanılır.",
+  "ayirici": [
+   {
+    "terim": "GLUT-2",
+    "aciklama": "Bazolateral membranda bulunur."
+   },
+   {
+    "terim": "GLUT-5",
+    "aciklama": "Fruktoz taşır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-B29F5347",
+  "anki_guid": "e$w.`h0c~.",
+  "upstream_nid": 1794055386448,
+  "status": "raw",
+  "text": "{{c1::Dijitaller::İlaç / Reseptör / Etki}}, hücre içi {{c2::Na+/K+ ATPaz::Enzim}} pompasını inhibe ederek pozitif inotropik etki oluşturur.",
+  "spot": "Sodyum pompasının inhibisyonu, hücre içi sodyum artışına ve Na-Ca değiştiricisi üzerinden kalsiyum birikimine yol açar.",
+  "ayirici": [
+   {
+    "terim": "Pozitif inotropi",
+    "aciklama": "Kasılma gücünü artırır"
+   },
+   {
+    "terim": "Negatif dromotropi",
+    "aciklama": "İleti hızını yavaşlatır"
+   }
+  ],
+  "kodlama": "Dijital = Kalsiyumu artırır, kasılmayı güçlendirir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-BCB0491B",
+  "anki_guid": "ob>jhO{VWe",
+  "upstream_nid": 1794055386454,
+  "status": "raw",
+  "text": "{{c1::Hipokalemi::Elektrolit bozukluğu}}, dijitalin {{c2::Na+/K+ ATPaz::Enzim}} üzerindeki inhibisyonunu kolaylaştırarak toksisite riskini artırır.",
+  "spot": "Potasyum düzeyi düşük olduğunda dijital, reseptör bağlanma bölgesinde potasyum ile yarışamaz ve daha güçlü bağlanır.",
+  "ayirici": [
+   {
+    "terim": "Hiperkalsemi",
+    "aciklama": "Dijital toksisitesini artırır"
+   },
+   {
+    "terim": "Hipomagnezemi",
+    "aciklama": "Dijital toksisitesini artırır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-DA844344",
+  "anki_guid": "ZeOhHU/L[",
+  "upstream_nid": 1794055570554,
+  "status": "raw",
+  "text": "{{c1::OCT (Organik Katyon Taşıyıcı)::İlaç / Reseptör / Etki}} ve {{c2::OAT (Organik Anyon Taşıyıcı)::İlaç / Reseptör / Etki}}, böbrek tübüllerinde aktif sekresyonu sağlar.",
+  "spot": "Bu taşıyıcılar enerji gerektiren (ATP) veya sodyum gradyanı ile çalışan sekonder aktif taşıma sistemleridir.",
+  "ayirici": [
+   {
+    "terim": "OCT1",
+    "aciklama": "Hepatositlerde bulunur"
+   },
+   {
+    "terim": "OCT2",
+    "aciklama": "Böbrek tübüllerinde bulunur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-3E5624F7",
+  "anki_guid": "eB=b5yuiH8",
+  "upstream_nid": 1794055713068,
+  "status": "raw",
+  "text": "Presinaptik veziküllerin membranla füzyonunda rol oynayan {{c1::SNARE::Protein Kompleksi}} proteinleri arasında {{c2::sinaptobrevin::Protein}} ve SNAP-25 bulunur.",
+  "spot": "Nörotransmitter dolu veziküllerin hücre zarına kenetlenmesini sağlayarak ekzositoz olayını gerçekleştirir.",
+  "ayirici": [
+   {
+    "terim": "Botulinum Toksini",
+    "aciklama": "SNARE proteinlerini parçalayarak asetilkolin salınımını ve kasılmayı engeller."
+   },
+   {
+    "terim": "Latrotoksin",
+    "aciklama": "Veziküllerin kontrolsüz boşalmasına neden olan karadul örümceği zehri."
+   }
+  ],
+  "kodlama": "SNARE = Vezikülü zara kenetleyen moleküler kanca sistemi",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-A7108304",
+  "anki_guid": "my[GIDB7>q",
+  "upstream_nid": 1794056245540,
+  "status": "raw",
+  "text": "{{c1::SGLT-2::Transporter}} inhibitörleri, proksimal tübülde glukoz reabsorbsiyonunu azaltarak {{c2::glikozüri::Klinik Bulgusu}} ve buna bağlı ozmotik diürez oluşturur.",
+  "spot": "Proksimal tübülde glukoz geri emilimini engelleyerek idrarla glukoz atılımını ve ozmotik diürezi artırır.",
+  "ayirici": [
+   {
+    "terim": "Tiazidler",
+    "aciklama": "Distal tübülde etkilidir, kalsiyumu tutarlar."
+   },
+   {
+    "terim": "Loop diüretikleri",
+    "aciklama": "Henle kulbunda etkilidir, kalsiyum atılımını artırırlar."
+   }
+  ],
+  "kodlama": "Flozinler = Glukoz idrarda, idrar yolu enfeksiyonu riski artar.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-553E6CE8",
+  "anki_guid": "Ja(UoMGyGp",
+  "upstream_nid": 1794658511078,
+  "status": "raw",
+  "text": "Sitoplazmada ısı-şok proteinlerine (HSP 70/90) bağlı inaktif halde bulunan ve lipofilik yapısıyla nükleusta gen ekspresyonunu düzenleyen hormon grubu {{c1::Glukokortikoidler::Lipofilik hormon}} iken, hücre içi reseptörleri nükleusta yerleşen diğer önemli molekül {{c2::Tiroid hormonları (T3 ve T4)::Nükleer hormon}} grubudur.",
+  "spot": "Lipofilik yapılı moleküller hücre zarını doğrudan geçerek sitoplazmik veya nükleer reseptörlerine bağlanır ve yeni protein sentezi yoluyla etkilerini saatler sonra gösterir.",
+  "ayirici": [
+   {
+    "terim": "Glukokortikoidler",
+    "aciklama": "Sitoplazmik reseptör, HSP bağımlı inaktivasyon"
+   },
+   {
+    "terim": "Tiroid Hormonları",
+    "aciklama": "Doğrudan nükleer yerleşimli reseptörler"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-F0C27C22",
+  "anki_guid": "oyZ_5<nT~o",
+  "upstream_nid": 1794673435818,
+  "status": "raw",
+  "text": "Fruktozun enterosit lümeninden içeriye alınması sodyumdan bağımsız olarak {{c1::GLUT-5::Taşıyıcı Protein}} aracılığıyla kolaylaştırılmış difüzyonla gerçekleşir.",
+  "spot": "Fruktoz hücre içine girdikten sonra bazal membrandan yine GLUT-2 yardımıyla intersitisyuma geçer.",
+  "ayirici": [
+   {
+    "terim": "SGLT-1",
+    "aciklama": "Glikoz ve galaktoz taşır."
+   },
+   {
+    "terim": "GLUT-1",
+    "aciklama": "Çeşitli dokularda bulunur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-A5A0227B",
+  "anki_guid": "lXVjc/LCRX",
+  "upstream_nid": 1794673435876,
+  "status": "raw",
+  "text": "Midenin parietal hücrelerinde hidroklorik asit yapımını uyaran en önemli reseptörler {{c1::Histamin H2::Fizyolojik mekanizma / Yapı}}, {{c2::Asetilkolin M3::Fizyolojik mekanizma / Yapı}} ve CCK2 reseptörleridir.",
+  "spot": "Parietal hücreler doğrudan asit salgılarken, enterokromafin (ECL) hücreler histamin salgılayarak bu süreci tetikler.",
+  "ayirici": [
+   {
+    "terim": "Somatostatin",
+    "aciklama": "Asit sekresyonunu inhibe eder"
+   },
+   {
+    "terim": "Prostaglandinler",
+    "aciklama": "Mide mukozasını korur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-E9FE886F",
+  "anki_guid": "z*bxq_:SYR",
+  "upstream_nid": 1794673436032,
+  "status": "raw",
+  "text": "Ekstraselüler matrikste yer alan {{c1::fibronektin::Matriks Proteini}}, farklı hücre tiplerini hücre dışı matrikse bağlayan ve hücre yapışmasında rol oynayan {{c2::integrin::Moleküler yapı / Protein}} molekülleri ile etkileşir.",
+  "spot": "Fibronektin hücre yapışmasını sağlayan glikoproteindir.",
+  "ayirici": [
+   {
+    "terim": "Fibronektin",
+    "aciklama": "Matriks yapışma proteini"
+   },
+   {
+    "terim": "Kollajen",
+    "aciklama": "Lifli matriks elemanı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-82E917AB",
+  "anki_guid": "oLbV29~dj(",
+  "upstream_nid": 1794673436043,
+  "status": "raw",
+  "text": "Deri epidermisinin stratum spinosum tabakasında hücreleri birbirine sımsıkı bağlayan ve tonofilamentlerin bağlandığı yapı {{c1::desmozom::Hücre bağlantısı}} iken, hücreyi bazal membrana sabitleyen yapı {{c2::hemidesmozom::Hücre bağlantısı}} olarak adlandırılır.",
+  "spot": "Bu bağlantıların hasarı pemfigus veya büllöz pemfigoid gibi otoimmün deri hastalıklarına yol açabilir.",
+  "ayirici": [
+   {
+    "terim": "Zonula occludens",
+    "aciklama": "En üst yerleşimli bağlantı"
+   },
+   {
+    "terim": "Gap junction",
+    "aciklama": "Madde alışverişi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-335CF33E",
+  "anki_guid": "p*Sac3w-nz",
+  "upstream_nid": 1794673436047,
+  "status": "raw",
+  "text": "Hücreler arası mekanik tutunmayı ve sağlamlığı sağlayan {{c1::zonula adherens::Hücre bağlantısı}} yapısı, aktin filamentlerine bağlanırken; hücreyi bazal lamina tabakasına bağlayan {{c2::hemidesmozom::Hücre bağlantısı}} yapısı intermediyer filamentlere tutunur.",
+  "spot": "Hücre bağlantı komplekslerinin yapısal bileşenleri, sitoskeletal elemanlar ile etkileşerek dokuların mekanik direncini ve epitel bütünlüğünü sağlar.",
+  "ayirici": [
+   {
+    "terim": "Zonula occludens",
+    "aciklama": "Sıkı bağlantı"
+   },
+   {
+    "terim": "Gap junction",
+    "aciklama": "Geçit bağlantı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-E27F0AE0",
+  "anki_guid": "dvEa+jP4fC",
+  "upstream_nid": 1794673436135,
+  "status": "raw",
+  "text": "Fruktozun bağırsak lümeninden enterosit içine girerken kullandığı taşıyıcı sistem {{c1::GLUT-5::Taşıyıcı Protein}} olarak adlandırılır.",
+  "spot": "GLUT-5, fruktozun bağırsak lümeninden enterosite kolaylaştırılmış difüzyonla geçişini sağlar.",
+  "ayirici": [
+   {
+    "terim": "SGLT-1",
+    "aciklama": "Glikoz ve galaktozu sodyum ile ortak taşır."
+   },
+   {
+    "terim": "GLUT-2",
+    "aciklama": "Glikozun enterositten kana geçişini sağlar."
+   }
+  ],
+  "kodlama": "GLUT-5 = Fruktoz taşıyıcısı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-B0935ED8",
+  "anki_guid": "x-;/}RmeB$",
+  "upstream_nid": 1794673436150,
+  "status": "raw",
+  "text": "Glikozun enterositler tarafından sodyum eşliğinde ve elektrokimyasal gradyan yardımıyla emilimini sağlayan taşıyıcı {{c1::SGLT-1::Taşıyıcı Protein}}'dir.",
+  "spot": "SGLT-1 glikoz ve galaktozu sodyum ile birlikte sekonder aktif olarak enterosit içine taşır.",
+  "ayirici": [
+   {
+    "terim": "SGLT-1",
+    "aciklama": "Sodyum bağımlı glikoz taşıyıcısı"
+   },
+   {
+    "terim": "GLUT-2",
+    "aciklama": "Kolaylaştırılmış difüzyon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C10E82B4",
+  "anki_guid": "G7.7`fg7mb",
+  "upstream_nid": 1794673436260,
+  "status": "raw",
+  "text": "Digoksin, {{c1::Na-K ATPaz::Enzim}} pompasını inhibe ederek hücre içi {{c2::kalsiyum::İyon}} konsantrasyonunu artırır ve pozitif inotropik etki sağlar.",
+  "spot": "Hücre içi sodyum artışı, Na-Ca değiştiricisini çalıştırarak kalsiyumun hücre içine girişini tetikler.",
+  "ayirici": [
+   {
+    "terim": "Negatif kronotropik etki",
+    "aciklama": "Kalp hızını düşürür."
+   },
+   {
+    "terim": "Negatif dromotropik etki",
+    "aciklama": "AV iletimi yavaşlatır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-7F90CCF3",
+  "anki_guid": "A~~$$6UOf!",
+  "upstream_nid": 1794673436599,
+  "status": "raw",
+  "text": "Presinaptik veziküllerin ekzositoz ile nörotransmitter salgılamasında {{c1::SNARE::Protein Kompleksi}} protein kompleksi kritik rol oynar.",
+  "spot": "Sinaptobrevin, SNAP-25 ve Sintaksin proteinleri vezikül füzyonunu yönetir.",
+  "ayirici": [
+   {
+    "terim": "Botulinum toksini",
+    "aciklama": "SNARE proteinlerini parçalar"
+   },
+   {
+    "terim": "Kalsiyum",
+    "aciklama": "Ekzositozu tetikleyen iyon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-4175F775",
+  "anki_guid": "vSPFKa$Do(",
+  "upstream_nid": 1794673436766,
+  "status": "raw",
+  "text": "Botulinum toksini, sinaptik vezikül füzyonunda görevli {{c1::SNARE::Protein}} proteinlerini parçalayarak nörotransmitter salınımını inhibe eder.",
+  "spot": "Botulinum toksini SNARE proteinlerini parçalayarak asetilkolin salınımını bloke eder ve felç yapar.",
+  "ayirici": [
+   {
+    "terim": "Tetanoz toksini",
+    "aciklama": "İnhibitör nöronlarda SNARE parçalayarak spastik felce neden olur."
+   },
+   {
+    "terim": "Alfa-latrotoksin",
+    "aciklama": "Vezikül füzyonunu aşırı uyararak nörotransmitter boşalmasına yol açar."
+   }
+  ],
+  "kodlama": "Botulinum = Boşalmayan vezikül, gevşek felç (flaksid).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-380E89D9",
+  "anki_guid": "H?1/k-F2F6",
+  "upstream_nid": 1794673436782,
+  "status": "raw",
+  "text": "Fruktozun bağırsak epitelinden emilimini sağlayan taşıyıcı {{c1::GLUT-5::Taşıyıcı Protein}} olup, bu taşıma kolaylaştırılmış difüzyon ile gerçekleşir.",
+  "spot": "GLUT-5, fruktozun bağırsak epitelinden kolaylaştırılmış difüzyon ile emilmesini sağlayan spesifik taşıyıcıdır.",
+  "ayirici": [
+   {
+    "terim": "SGLT-1",
+    "aciklama": "Glikoz ve galaktozu sodyum ile birlikte aktif taşır."
+   },
+   {
+    "terim": "GLUT-2",
+    "aciklama": "Glikoz, galaktoz ve fruktozu bağırsaktan kana taşıyan bazolateral taşıyıcıdır."
+   }
+  ],
+  "kodlama": "GLUT-5 = Fruktoz için 5 numara.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-1B24E6C3",
+  "anki_guid": "H0h*V}Wbud",
+  "upstream_nid": 1794673436827,
+  "status": "raw",
+  "text": "Hücre içi ve hücre dışı sıvı arasındaki iyon farkını koruyan temel mekanizma {{c1::Na-K ATPaz pompası::Enzim}}'dır.",
+  "spot": "Na-K ATPaz, sodyumu dışarı atıp potasyumu içeri alarak iyon gradyanını korur.",
+  "ayirici": [
+   {
+    "terim": "Na-Ca değiştirici",
+    "aciklama": "Kalsiyumu hücre dışına atan ikincil taşıyıcıdır."
+   },
+   {
+    "terim": "H-K ATPaz",
+    "aciklama": "Mide asidi salgılanmasında görevli pompadır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-43A8745A",
+  "anki_guid": "M9~t[U2)Ai",
+  "upstream_nid": 1794673436927,
+  "status": "raw",
+  "text": "Tiroid hormonlarının kardiyovasküler etkileri, kalp kasındaki {{c1::Na+-K+ ATPaz::Enzim}} aktivitesinin artırılması ve beta-adrenerjik reseptör duyarlılığının yükseltilmesi ile gerçekleşir.",
+  "spot": "Tiroid hormonları, kalp kasında Na-K ATPaz ve beta reseptörlerini artırarak inotropik etki yapar.",
+  "ayirici": [
+   {
+    "terim": "Katekolaminler",
+    "aciklama": "Beta reseptörleri üzerinden hızlı inotropik etki yapar."
+   },
+   {
+    "terim": "Digoksin",
+    "aciklama": "Na-K ATPaz'ı inhibe ederek inotropik etki yapar."
+   }
+  ],
+  "kodlama": "Tiroid = Kalbi hızlandırır (Taşikardi).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-3325C4BE",
+  "anki_guid": "IYD17eT5^V",
+  "upstream_nid": 1794673436931,
+  "status": "raw",
+  "text": "Tiroid hormonları, bazal metabolizma hızını artırarak dokularda {{c1::oksijen::Gaz}} tüketimini ve ATP kullanımını yükseltir.",
+  "spot": "Na-K ATPaz pompasının aktivitesini artırarak ısı üretimini (kalorijenik etki) stimüle ederler.",
+  "ayirici": [
+   {
+    "terim": "Hipertiroidi",
+    "aciklama": "Metabolik hız artışı"
+   },
+   {
+    "terim": "Hipotiroidi",
+    "aciklama": "Metabolik hız düşüşü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-310D37E7",
+  "anki_guid": "LF&^nu/:_Y",
+  "upstream_nid": 1794673436978,
+  "status": "raw",
+  "text": "Hormonlar, hedef hücrelerdeki {{c1::reseptörler::Moleküler yapı}} ile etkileşerek biyolojik yanıtı başlatırlar.",
+  "spot": "Hormonun etkisi, hedef hücrenin reseptör varlığına ve tipine bağlıdır.",
+  "ayirici": [
+   {
+    "terim": "Endokrin",
+    "aciklama": "Kan yoluyla"
+   },
+   {
+    "terim": "Parakrin",
+    "aciklama": "Komşu hücreye"
+   },
+   {
+    "terim": "Otokrin",
+    "aciklama": "Aynı hücreye"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-8A08B305",
+  "anki_guid": "kfA<Bx4R@0",
+  "upstream_nid": 1794673437022,
+  "status": "raw",
+  "text": "Kalp glikozitleri, miyokard hücre zarındaki {{c1::Na+-K+ ATPaz::Enzim}} pompasını inhibe ederek hücre içi kalsiyum birikimini sağlar.",
+  "spot": "Sodyum pompasının durması, sodyum-kalsiyum değiştiricisinin (NCX) kalsiyumu dışarı atmasını engeller ve sitozolik kalsiyumu artırır.",
+  "ayirici": [
+   {
+    "terim": "Pozitif inotropik etki",
+    "aciklama": "Kasılma gücü artışı"
+   },
+   {
+    "terim": "Toksisite",
+    "aciklama": "Aritmi riski"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-9604CFD4",
+  "anki_guid": "Lu{9.m$[j?",
+  "upstream_nid": 1794673437045,
+  "status": "raw",
+  "text": "Glikoz ve galaktozun enterosit içine alınması, apikal membrandaki {{c1::SGLT-1::Taşıyıcı Protein}} üzerinden sodyum ile birlikte kotransport mekanizmasıyla gerçekleşir.",
+  "spot": "İkincil aktif taşıma ile sodyum gradyanı kullanılarak glikoz hücre içine alınır.",
+  "ayirici": [
+   {
+    "terim": "SGLT-1",
+    "aciklama": "Sodyum bağımlı glikoz taşıyıcısı"
+   },
+   {
+    "terim": "GLUT-2",
+    "aciklama": "Bazolateral membran taşıyıcısı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-9030A76C",
+  "anki_guid": "rjhU$(ud9<",
+  "upstream_nid": 1794673437049,
+  "status": "raw",
+  "text": "İnce bağırsak lümenindeki fruktoz, enterositlerin apikal membranından {{c1::GLUT-5::Taşıyıcı Protein}} aracılığıyla kolaylaştırılmış difüzyonla geçer.",
+  "spot": "Fruktozun bağırsak lümeninden apikal membrana sodyumdan bağımsız kolaylaştırılmış difüzyonudur.",
+  "ayirici": [
+   {
+    "terim": "SGLT-1",
+    "aciklama": "Glikoz ve galaktozu sodyumla birlikte aktif taşır."
+   },
+   {
+    "terim": "GLUT-2",
+    "aciklama": "Monosakkaritleri enterositten kana kolaylaştırılmış difüzyonla geçirir."
+   }
+  ],
+  "kodlama": "GLUT-Five = Fruktoz taşıyıcısı",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-0F242737",
+  "anki_guid": "c{Bk6bSB]>",
+  "upstream_nid": 1794673437069,
+  "status": "raw",
+  "text": "Mide parietal hücrelerinde {{c1::H+/K+ ATPaz::Enzim}} pompası, hidrojen iyonlarını lümene aktif olarak taşırken potasyumu hücre içine alır.",
+  "spot": "H+/K+ ATPaz pompası, mide lümenine karşı hidrojen pompalayan primer aktif taşıma mekanizmasıdır.",
+  "ayirici": [
+   {
+    "terim": "Na+/K+ ATPaz",
+    "aciklama": "Bazolateral membran üzerinde sodyum ve potasyum dengesini kurar."
+   },
+   {
+    "terim": "HCO3-/Cl- Değiştirici",
+    "aciklama": "Asit salgısı sırasında bazolateral membrandan bikarbonatı kana verir."
+   }
+  ],
+  "kodlama": "H+/K+ ATPaz = Proton pompası (Omeprazolün hedefidir).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-564A1B73",
+  "anki_guid": "tr_DP/tF@i",
+  "upstream_nid": 1794673437263,
+  "status": "raw",
+  "text": "Hücre yüzeyindeki {{c1::reseptör aracılı endositoz::Taşıma tipi}} mekanizması, transferrin gibi spesifik moleküllerin hücre içine alınmasını sağlar.",
+  "spot": "Reseptör aracılı endositoz özgül ligandların clathrin çukurları yardımıyla hücre içine seçici alınmasını sağlar.",
+  "ayirici": [
+   {
+    "terim": "Pinositoz",
+    "aciklama": "Hücre dışı sıvının ve çözünenlerin içe alınmasıdır."
+   },
+   {
+    "terim": "Fagositoz",
+    "aciklama": "Büyük partiküllerin ve bakterilerin hücrelerce yutulmasıdır."
+   }
+  ],
+  "kodlama": "Reseptör aracılı = Transferrin ve LDL alımı",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-FBBEB562",
+  "anki_guid": "Mc|!=ZW_dV",
+  "upstream_nid": 1794673437267,
+  "status": "raw",
+  "text": "Hücre zarında {{c1::Na-K ATPaz::Pompa}} pompası, 3 sodyumu hücre dışına atarken 2 potasyumu hücre içine alarak elektrojenik bir etki yaratır.",
+  "spot": "Na-K ATPaz pompası üç sodyumu dışarı atıp iki potasyumu içeri alarak zar potansiyelini korur.",
+  "ayirici": [
+   {
+    "terim": "SGLT2",
+    "aciklama": "Sodyum ile glukozu ortak olarak hücre içine taşır."
+   },
+   {
+    "terim": "Ca-ATPaz",
+    "aciklama": "Kalsiyumu sitoplazmadan SR veya hücre dışına pompalar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-92F06800",
+  "anki_guid": "C>3{mzAS)W",
+  "upstream_nid": 1794673437301,
+  "status": "raw",
+  "text": "E-kaderin-katenin kompleksi, epitel hücrelerini birbirine bağlayan {{c1::zonula adherens::Hücre Bağlantısı}} yapısında bulunur.",
+  "spot": "Zonula adherens, aktin filamentlerini birbirine bağlayarak epitel bütünlüğünü sağlayan mekanik bağlantıdır.",
+  "ayirici": [
+   {
+    "terim": "Desmozom",
+    "aciklama": "İntermediyer filamentleri bağlayan, daha güçlü mekanik bağlantıdır."
+   },
+   {
+    "terim": "Zonula Okludens",
+    "aciklama": "Hücreler arası geçişi engelleyen sıkı bağlantıdır."
+   }
+  ],
+  "kodlama": "E-kaderin = Epitel hücre yapıştırıcısı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-4379E28F",
+  "anki_guid": "rVOb[Rhm-L",
+  "upstream_nid": 1794673437313,
+  "status": "raw",
+  "text": "{{c1::Sempatik sistemin yağ dokusundaki lipoliz etkisi, hem alfa hem de beta reseptörler aracılığıyla modüle edilebilir.::Fizyolojik mekanizma / Yapı}}",
+  "spot": "Beta reseptörler lipolizi stimüle ederken, alfa reseptörler baskılayıcı etki gösterebilir.",
+  "ayirici": [
+   {
+    "terim": "Kalp",
+    "aciklama": "Sadece beta-1"
+   },
+   {
+    "terim": "Bronş",
+    "aciklama": "Sadece beta-2"
+   }
+  ],
+  "kodlama": "Yağ dokusu = Alfa ve Beta",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-BEBE81CC",
+  "anki_guid": "K6&6Cf/YjC",
+  "upstream_nid": 1794673437351,
+  "status": "raw",
+  "text": "Mide asit salgısını baskılamak için parietal hücrelerdeki {{c1::H+-K+ ATPaz::Enzim}} pompasının inhibe edilmesi gerekir.",
+  "spot": "Proton pompası, asit salgısının son basamağıdır.",
+  "ayirici": [
+   {
+    "terim": "Histamin",
+    "aciklama": "Asit salgısını artırır"
+   },
+   {
+    "terim": "Sekretin",
+    "aciklama": "Asit salgısını azaltır"
+   }
+  ],
+  "kodlama": "En güçlü baskılayıcı = Proton pompası inhibitörü.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-C2A9ED4F",
+  "anki_guid": "ip{=(za9$5",
+  "upstream_nid": 1794673437416,
+  "status": "raw",
+  "text": "Kalp kası hücrelerini birbirine bağlayan diskus interkalarislerin longitudinal kısımlarında elektriksel iletimi sağlayan {{c1::gap junction::Fizyolojik mekanizma / Yapı}} bulunur.",
+  "spot": "Diskus interkalarislerin longitudinal kısımlarındaki gap junctionlar elektriksel iletim sağlar.",
+  "ayirici": [
+   {
+    "terim": "Desmozom",
+    "aciklama": "Mekanik tutunmayı sağlar."
+   },
+   {
+    "terim": "Fascia adherens",
+    "aciklama": "Aktin filamentlerinin tutunma bölgesidir."
+   }
+  ],
+  "kodlama": "Gap = Geçiş kapısı, elektriği hızla geçirir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-BBB7A814",
+  "anki_guid": "poo3?PSvR!",
+  "upstream_nid": 1794673437484,
+  "status": "raw",
+  "text": "İnce bağırsak epitelinde ve sperm hücrelerinde fruktozun kolaylaştırılmış difüzyon ile taşınmasından sorumlu olan protein {{c1::GLUT-5::Taşıyıcı protein}} olarak tanımlanır.",
+  "spot": "GLUT-5, glukozdan bağımsız olarak fruktoz için spesifik bir taşıyıcıdır.",
+  "ayirici": [
+   {
+    "terim": "GLUT-1",
+    "aciklama": "Bazal glukoz alımı"
+   },
+   {
+    "terim": "SGLT-2",
+    "aciklama": "Renal glukoz geri emilimi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-A27BF872",
+  "anki_guid": "hAB*:&G#Q%",
+  "upstream_nid": 1794673442900,
+  "status": "raw",
+  "text": "Hücre içi ve dışı sıvı arasındaki ozmotik dengeyi sağlayan en önemli iyon {{c1::potasyum::İyon}}'dur.",
+  "spot": "Potasyum, hücre içi ozmotik basıncı dengeleyerek hücre hacminin korunmasını sağlar.",
+  "ayirici": [
+   {
+    "terim": "Sodyum",
+    "aciklama": "Ekstrasellüler sıvı hacminin ana belirleyicisidir."
+   },
+   {
+    "terim": "Proteinler",
+    "aciklama": "Hücre içi onkotik basıncı belirleyen moleküllerdir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-BE11E988",
+  "anki_guid": "c/$Jz21(J!",
+  "upstream_nid": 1794673444160,
+  "status": "raw",
+  "text": "İnce bağırsak epitel hücrelerinde glukozun apikal membrandan geçişi, hücre içi ve dışı arasındaki {{c1::Sodyum gradiyenti::İyon Konsantrasyonu}} ile sağlanan sekonder aktif taşıma ile gerçekleşir.",
+  "spot": "SGLT1 taşıyıcısı sodyumun elektrokimyasal gradyanını kullanır.",
+  "ayirici": [
+   {
+    "terim": "SGLT1",
+    "aciklama": "Sodyum-glukoz kotransportu"
+   },
+   {
+    "terim": "GLUT2",
+    "aciklama": "Bazolateral difüzyon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-CE297A33",
+  "anki_guid": "QbX-ae`L@G",
+  "upstream_nid": 1794673445250,
+  "status": "raw",
+  "text": "Lokal anestezik ajanlar hücre zarındaki {{c1::sodyum::İyon kanalı}} kanallarını bloke ederek sinir iletimini engellerler.",
+  "spot": "Aksiyon potansiyelinin yayılımı voltaj bağımlı sodyum kanallarının blokajı ile durdurulur.",
+  "ayirici": [
+   {
+    "terim": "Asit ortam",
+    "aciklama": "Lokal anesteziklerin iyonizasyonunu artırarak etkisini azaltır"
+   },
+   {
+    "terim": "Vazokonstriktör",
+    "aciklama": "Kan akımını azaltarak etki süresini uzatır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-31983EE0",
+  "anki_guid": "CPagb~TL<]",
+  "upstream_nid": 1794673445430,
+  "status": "raw",
+  "text": "Tip 2 diabetes mellitus tedavisinde kullanılan {{c1::SGLT-2 inhibitörleri::İlaç grubu}}, proksimal tübülde glukoz emilimini engelleyerek glikozüri oluşturur ve dehidrasyon riskini artırır.",
+  "spot": "Bu ilaç grubunun en sık görülen yan etkileri arasında üriner sistem enfeksiyonları ve genital mantar enfeksiyonları bulunur.",
+  "ayirici": [
+   {
+    "terim": "SGLT-2 İnhibitörleri",
+    "aciklama": "Kilo kaybı sağlar"
+   },
+   {
+    "terim": "Sulfonilüreler",
+    "aciklama": "Hipoglisemi riski taşır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-92EFDD6B",
+  "anki_guid": "nx-X+EPD}3",
+  "upstream_nid": 1794673445718,
+  "status": "raw",
+  "text": "Bülloz pemfigoid patolojisinde antikorlar keratinositleri bazal membrana bağlayan {{c1::hemidesmozom::Hücresel bağlantı kompleksi}} yapısındaki BP180 ve BP230 proteinlerine karşı gelişir.",
+  "spot": "Dermoepidermal bileşkedeki hemidesmozomların yıkılması tüm epidermal tabakanın bütün halinde dermisten ayrılmasına neden olur.",
+  "ayirici": [
+   {
+    "terim": "Pemfigus Grubu",
+    "aciklama": "Desmozom harabiyeti (intraepidermal)"
+   },
+   {
+    "terim": "Bülloz Pemfigoid",
+    "aciklama": "Hemidesmozom harabiyeti (subepidermal)"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-7FC060FB",
+  "anki_guid": "P:sy&)i<c,",
+  "upstream_nid": 1794673450857,
+  "status": "raw",
+  "text": "Ekstraselüler sıvıdaki {{c1::bikarbonat::Tampon sistemi}} tampon sistemi, vücuttaki en hızlı ve temel pH dengeleyici mekanizmadır.",
+  "spot": "Bikarbonat tampon sistemi, hidrojen iyonlarını bağlayarak veya serbest bırakarak pH değişimlerini minimize eder.",
+  "ayirici": [
+   {
+    "terim": "Karbonik Anhidraz",
+    "aciklama": "CO2 ve suyun karbonik aside dönüşümünü katalizler."
+   },
+   {
+    "terim": "Renal Düzenleme",
+    "aciklama": "Bikarbonatın geri emilimi ve hidrojen sekresyonu ile uzun süreli denge sağlar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-0B775E64",
+  "anki_guid": "g()zdhPy=4",
+  "upstream_nid": 1794673450954,
+  "status": "raw",
+  "text": "Termal duyuların algılanmasında, 43°C üzerindeki sıcaklıkları tespit eden iyon kanalı {{c1::TRPV1::Fizyolojik mekanizma / Yapı}} reseptörüdür.",
+  "spot": "TRPV1 reseptörü nonselektif katyon kanalı yapısında olup zararlı yüksek ısı ve kapsaisinle C liflerini depolarize eder.",
+  "ayirici": [
+   {
+    "terim": "TRPV1 Reseptörü",
+    "aciklama": "43°C üzerindeki zararlı yüksek sıcaklık, kapsaisin ve asit maruziyetiyle açılan nosiseptif katyon kanalıdır."
+   },
+   {
+    "terim": "TRPM8 Reseptörü",
+    "aciklama": "25°C altındaki soğuk duyusu ve mentol ile aktive olan katyon kanalıdır."
+   },
+   {
+    "terim": "TRPA1 Reseptörü",
+    "aciklama": "17°C altındaki dondurucu zararlı soğuk, kimyasal irritanlar ve mekanik hasarla aktive olan kanaldır."
+   },
+   {
+    "terim": "TRPV3 / TRPV4 Kanalları",
+    "aciklama": "30-40°C arasındaki fizyolojik sıcak ve ılık termal duyuları algılayan termoreseptörlerdir."
+   }
+  ],
+  "kodlama": "TRPV1 = Vanilloid / Very hot (>43°C), TRPM8 = Mentol / Mavi soğuk.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-2641AA05",
+  "anki_guid": "l9lKH@t&Sf",
+  "upstream_nid": 1794673452044,
+  "status": "raw",
+  "text": "Karaciğerde safra kanalikülleri ile safra duktusları arasındaki bağlantıyı sağlayan ve kök hücre potansiyeli taşıyan yapıya {{c1::Hering kanalı::Kanal yapısı}} denir.",
+  "spot": "Hepatositlerin ürettiği safranın duktal sisteme aktarılmasında köprü görevi görür.",
+  "ayirici": [
+   {
+    "terim": "Hering kanalı",
+    "aciklama": "Safra iletimi ve kök hücre kaynağı."
+   },
+   {
+    "terim": "Safra kanalikülü",
+    "aciklama": "Hepatositler arası ilk safra yolu."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-F540DFEF",
+  "anki_guid": "if-n?CarGY",
+  "upstream_nid": 1794673452059,
+  "status": "raw",
+  "text": "Enterositlerin bazolateral membranından kana monosakkarit geçişi, {{c1::GLUT-2::Taşıyıcı Protein}} aracılığıyla kolaylaştırılmış difüzyonla sağlanır.",
+  "spot": "Tüm monosakkaritler (glikoz, galaktoz, fruktoz) hücreyi terk ederken aynı taşıyıcıyı kullanır.",
+  "ayirici": [
+   {
+    "terim": "GLUT-2",
+    "aciklama": "Bazolateral çıkış kapısı"
+   },
+   {
+    "terim": "GLUT-5",
+    "aciklama": "Apikal fruktoz girişi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-923D7DD1",
+  "anki_guid": "J6sw8mUgqh",
+  "upstream_nid": 1794673452105,
+  "status": "raw",
+  "text": "Parietal hücrelerdeki {{c1::M3 reseptörü::Fizyolojik mekanizma / Yapı}}, asetilkolin tarafından uyarılarak kalsiyum sinyal yolağı üzerinden asit salgısını artırır.",
+  "spot": "Vagal asetilkolin Gq kenetli M3 reseptörüne bağlanarak IP3/Ca2+ üzerinden parietal hücre membranına H+/K+ ATPaz pompalarını yerleştirir.",
+  "ayirici": [
+   {
+    "terim": "M3 Reseptörü",
+    "aciklama": "Vagal asetilkolin ile uyarılır; Gq/kalsiyum yolağıyla parietal hücreden asit sekresyonunu artırır."
+   },
+   {
+    "terim": "H2 Reseptörü",
+    "aciklama": "ECL hücrelerinden gelen histaminle uyarılır; Gs/cAMP yolağı üzerinden en güçlü asit sekresyonunu sağlar."
+   },
+   {
+    "terim": "CCK-B Reseptörü",
+    "aciklama": "Antral G hücre kaynaklı gastrinle uyarılır; Gq/kalsiyum kaskadıyla asit sekresyonunu uyarır."
+   },
+   {
+    "terim": "EP3 Reseptörü",
+    "aciklama": "Mukozal prostaglandin E2 ile aktive olur; Gi/cAMP inhibisyonuyla asit üretimini doğrudan baskılar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-D2090F3D",
+  "anki_guid": "BY0h|@EhJ]",
+  "upstream_nid": 1794673452117,
+  "status": "raw",
+  "text": "Mide asit salgılanmasında görevli {{c1::H+/K+ ATPaz::Enzim}} pompası, parietal hücrelerin apikal membranında yer alır.",
+  "spot": "Bu pompa, potasyumu hücre içine alırken hidrojeni lümene aktif olarak pompalar.",
+  "ayirici": [
+   {
+    "terim": "H+ sekresyonu",
+    "aciklama": "Aktif transport"
+   },
+   {
+    "terim": "K+ geri alımı",
+    "aciklama": "Aktif transport"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-B18A44D4",
+  "anki_guid": "q|^(AMw6hG",
+  "upstream_nid": 1794673463970,
+  "status": "raw",
+  "text": "Adrenalin, {{c1::alfa-1::Fizyolojik mekanizma / Yapı}} reseptörleri üzerinden Gq proteini ile kenetlenerek hücre içi kalsiyumu artırır.",
+  "spot": "Alfa-1 reseptör uyarısı Gq-fosfolipaz C yolunu aktifleştirip IP3 ve DAG üzerinden düz kas kasılmasına yol açar.",
+  "ayirici": [
+   {
+    "terim": "Alfa-1 Reseptör",
+    "aciklama": "Gq proteini ile IP3/DAG yolunu kullanır; vazokonstriksiyon ve düz kas kasılması yapar."
+   },
+   {
+    "terim": "Alfa-2 Reseptör",
+    "aciklama": "Gi proteini ile adenilat siklazi inhibe eder; sempatik deşarjı ve insülin salgısını azaltır."
+   },
+   {
+    "terim": "Beta-1 Reseptör",
+    "aciklama": "Gs proteini ile cAMP'yi artırır; kardiyak kronotropi ve inotropiyi sağlar."
+   },
+   {
+    "terim": "Beta-2 Reseptör",
+    "aciklama": "Gs proteini ile cAMP'yi artırır; bronkodilatasyon ve vazodilatasyona neden olur."
+   }
+  ],
+  "kodlama": "QISS IQQ (Alfa1=Gq, Alfa2=Gi, Beta1=Gs, Beta2=Gs).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-EEC065C0",
+  "anki_guid": "F=Z.BPj/}]",
+  "upstream_nid": 1794673463981,
+  "status": "raw",
+  "text": "Epitel hücrelerini bazal laminaya bağlayan ve integrin proteinleri içeren yapıya {{c1::hemidesmozom::Bağlantı tipi}} denir.",
+  "spot": "Hemidesmozomlar hücre içi ara filamentleri integrinler aracılığıyla bazal lamina ekstraselüler matrisine tutturan yapılardır.",
+  "ayirici": [
+   {
+    "terim": "Hemidesmozom",
+    "aciklama": "İntegrinler ile komşu epitel hücresini bazal laminaya (ECM) bağlayan yarı desmozom yapısıdır."
+   },
+   {
+    "terim": "Desmozom (Macula Adherens)",
+    "aciklama": "Kadherinler (desmoglein) ile iki komşu hücrenin ara filamentlerini birbirine bağlar."
+   },
+   {
+    "terim": "Sıkı Bağlantı (Zonula Occludens)",
+    "aciklama": "Klodin ve okludinler ile hücreler arası geçişi engelleyen sızdırmazlık kuşağıdır."
+   },
+   {
+    "terim": "Tutunucu Bağlantı (Zonula Adherens)",
+    "aciklama": "E-kadherinler ile komşu hücrelerin aktin mikrofilamentlerini birbirine bağlar."
+   }
+  ],
+  "kodlama": "Hemi = Yarım desmozom (hücreyi tabana tutturur).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-36F61BF4",
+  "anki_guid": "w!~`Ek(UB|",
+  "upstream_nid": 1794673465198,
+  "status": "raw",
+  "text": "Orta şiddette uzun süreli egzersiz sırasında, sistemik vasküler yatakta vazodilatasyonun baskın olması nedeniyle {{c1::toplam periferik direnç::Hemodinamik değişken}} değerinde azalma gözlenir.",
+  "spot": "Aktif kaslardaki metabolit birikimi arteriyollerde genişlemeye yol açarak direnci düşürür.",
+  "ayirici": [
+   {
+    "terim": "Diyastol sonu hacim",
+    "aciklama": "Egzersizde artar"
+   },
+   {
+    "terim": "Arteriovenöz oksijen farkı",
+    "aciklama": "Egzersizde artar"
+   }
+  ],
+  "kodlama": "Egzersiz = Periferik direnç düşüşü",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::01. Hücre Fizyolojisi ve Genel Histoloji::01. Hücre Zarı, Taşıma Mekanizmaları ve Hücrelerarası Bağlantılar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

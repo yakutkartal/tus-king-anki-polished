@@ -1,0 +1,1253 @@
+[
+ {
+  "id": "TK-BIY-85E32C9F",
+  "anki_guid": "qdZZJ0*lco",
+  "upstream_nid": 1793894461850,
+  "status": "raw",
+  "text": "Aspartat amino asidi, transaminasyon reaksiyonu sonucunda amino grubunu kaybederek {{c1::okzaloasetat::Keto asit}} bileşiğine dönüşür.",
+  "spot": "Transaminasyon reaksiyonlarında amino asit, alfa-ketoglutarat ile etkileşerek kendi keto asidine dönüşür.",
+  "ayirici": [
+   {
+    "terim": "Pirüvat",
+    "aciklama": "Alanin transaminasyonu ürünüdür."
+   },
+   {
+    "terim": "Alfa-ketoglutarat",
+    "aciklama": "Glutamatın keto asididir."
+   }
+  ],
+  "kodlama": "Aspartat -> Okzaloasetat (4 karbonlu).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::01. Transaminasyon, Amonyak Taşınması ve Üre Döngüsü",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::01_Transaminasyon_Amonyak_Taşınması_ve_Üre_Döngüsü"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-82FF5FD5",
+  "anki_guid": "gR3C_T>-ty",
+  "upstream_nid": 1793895695151,
+  "status": "raw",
+  "text": "Amino asitlerin alfa-amino grubunun keto asitlere aktarılmasını sağlayan transaminasyon tepkimelerinde {{c1::Piridoksal fosfat::Koenzim}} kofaktör olarak görev alır.",
+  "spot": "B6 vitamini türevi olan PLP, Schiff bazı oluşturarak amino grubu transferini katalize eder.",
+  "ayirici": [
+   {
+    "terim": "Karboksilasyon",
+    "aciklama": "Biyotin gerektirir"
+   },
+   {
+    "terim": "Hidroksilasyon",
+    "aciklama": "C vitamini veya metal iyonları gerektirir"
+   },
+   {
+    "terim": "Metilasyon",
+    "aciklama": "B12 ve Folat gerektirir"
+   }
+  ],
+  "kodlama": "Transaminasyon = B6 vitamini.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::01. Transaminasyon, Amonyak Taşınması ve Üre Döngüsü",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::01_Transaminasyon_Amonyak_Taşınması_ve_Üre_Döngüsü"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-212B6437",
+  "anki_guid": "wfU>0I!7Lr",
+  "upstream_nid": 1793895695216,
+  "status": "raw",
+  "text": "Mitokondriyal yerleşimli {{c1::karbamoil fosfat sentetaz I::Enzim}}, üre döngüsünün hız kısıtlayıcı basamağını oluşturur ve substrat olarak amonyak kullanır.",
+  "spot": "CPS-I üre döngüsü için, CPS-II ise pirimidin sentezi için (sitozolde) görev yapar.",
+  "ayirici": [
+   {
+    "terim": "CPS-II",
+    "aciklama": "Sitozoliktir, glutamin kullanır."
+   },
+   {
+    "terim": "CPS-I",
+    "aciklama": "Mitokondriyeldir, amonyak kullanır."
+   }
+  ],
+  "kodlama": "CPS-I = Üre (Mitokondri), CPS-II = Pirimidin (Sitozol).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::01. Transaminasyon, Amonyak Taşınması ve Üre Döngüsü",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::01_Transaminasyon_Amonyak_Taşınması_ve_Üre_Döngüsü"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-5D645C5A",
+  "anki_guid": "e~$?}TM2Oj",
+  "upstream_nid": 1793897854353,
+  "status": "raw",
+  "text": "Konjenital hiperamonemiye yol açan en yaygın üre döngüsü defekti {{c1::ornitin transkarbamoilaz::Enzim / Metabolit / Molekül}} eksikliğidir.",
+  "spot": "Amonyak, üre döngüsüne giremediği için kanda birikir.",
+  "ayirici": [
+   {
+    "terim": "Karbamoil fosfat sentetaz I",
+    "aciklama": "Eksikliği hiperamonemi yapar"
+   },
+   {
+    "terim": "Arjininosüksinat sentaz",
+    "aciklama": "Eksikliği sitrülinemi yapar"
+   }
+  ],
+  "kodlama": "OTC eksikliği = Hiperamonemi",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::01. Transaminasyon, Amonyak Taşınması ve Üre Döngüsü",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::01_Transaminasyon_Amonyak_Taşınması_ve_Üre_Döngüsü",
+   "tus_king::08_Pediatri::03_Genetik_ve_Kalıtsal_Metabolizma_Hastalıkları::02_Aminoasit_Organik_Asit_Üre_Döngüsü_ve_Karbonhidrat_Metabolizma_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-1224FD8D",
+  "anki_guid": "H$=~=Z<Q7d",
+  "upstream_nid": 1793897919366,
+  "status": "raw",
+  "text": "Piridoksal fosfat (B6 vitamini), {{c1::transaminasyon::Reaksiyon Tipi}} reaksiyonlarında görev alan aminotransferazlar için temel koenzimdir.",
+  "spot": "B6 vitamini, amino grubunun alfa-keto aside transferini sağlayan aminotransferazların kofaktörüdür.",
+  "ayirici": [
+   {
+    "terim": "Dekarboksilasyon",
+    "aciklama": "B6 vitamini gerektiren diğer önemli enzimatik reaksiyon tipidir."
+   },
+   {
+    "terim": "Hidroksilasyon",
+    "aciklama": "C vitamini gerektiren kollajen sentezi reaksiyonudur."
+   }
+  ],
+  "kodlama": "Transaminasyon = B6 (Piridoksal fosfat) şarttır.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::01. Transaminasyon, Amonyak Taşınması ve Üre Döngüsü",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::01_Transaminasyon_Amonyak_Taşınması_ve_Üre_Döngüsü"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-483AE82D",
+  "anki_guid": "E$e^.kP5)=",
+  "upstream_nid": 1793898135273,
+  "status": "raw",
+  "text": "Üre döngüsünde arjininosüksinatın parçalanmasıyla oluşan {{c1::fumarat::Molekül}}, sitrik asit döngüsüne katılarak bağlantı sağlar.",
+  "spot": "Arjininosüksinat liyaz enzimi fumarat açığa çıkarır.",
+  "ayirici": [
+   {
+    "terim": "Arjininosüksinat liyaz",
+    "aciklama": "Fumarat üretir"
+   },
+   {
+    "terim": "Üre döngüsü",
+    "aciklama": "Sitrik asit döngüsü ile bağlantılı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::01. Transaminasyon, Amonyak Taşınması ve Üre Döngüsü",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::01_Transaminasyon_Amonyak_Taşınması_ve_Üre_Döngüsü"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-AD4A916E",
+  "anki_guid": "tHSVVW`CB#",
+  "upstream_nid": 1793898389116,
+  "status": "raw",
+  "text": "Eritrositlerde enerji üretimi ve redoks dengesi için birçok enzim bulunmasına rağmen, {{c1::glutamat dehidrogenaz::Enzim}} bulunmaz.",
+  "spot": "Eritrositler mitokondri içermediği için mitokondriyal metabolik yolların çoğu bu hücrelerde aktif değildir.",
+  "ayirici": [
+   {
+    "terim": "Laktat dehidrogenaz",
+    "aciklama": "Glikoliz için zorunludur."
+   },
+   {
+    "terim": "Karbonik anhidraz",
+    "aciklama": "CO2 taşınımı için kritiktir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::01. Transaminasyon, Amonyak Taşınması ve Üre Döngüsü",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::01_İstirahat_Zar_Potansiyeli_Aksiyon_Potansiyeli_ve_Sinaptik_İleti",
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::01_Transaminasyon_Amonyak_Taşınması_ve_Üre_Döngüsü"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-2AFC5AF7",
+  "anki_guid": "BxP*O=x%F<",
+  "upstream_nid": 1793898522092,
+  "status": "raw",
+  "text": "Astrositlerde amonyak detoksifikasyonunu sağlayan ve yüksek amonyak düzeylerinde aşırı aktivite göstererek ozmotik ödeme yol açan enzim {{c1::Glutamin sentetaz::Enzim}}'dir.",
+  "spot": "Amonyak, glutamat ile birleşerek glutamin oluşturur; bu süreçte oluşan glutamin ozmotik olarak aktiftir.",
+  "ayirici": [
+   {
+    "terim": "Glutaminaz",
+    "aciklama": "Glutamini glutamata çevirir"
+   },
+   {
+    "terim": "Astrosit",
+    "aciklama": "Amonyak detoksifikasyonunun ana merkezi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::01. Transaminasyon, Amonyak Taşınması ve Üre Döngüsü",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::01_İstirahat_Zar_Potansiyeli_Aksiyon_Potansiyeli_ve_Sinaptik_İleti",
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::01_Transaminasyon_Amonyak_Taşınması_ve_Üre_Döngüsü"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-049AE1C8",
+  "anki_guid": "eSmm$-6)4&",
+  "upstream_nid": 1793914982942,
+  "status": "raw",
+  "text": "Karaciğerde amonyak, üre döngüsü ile {{c1::Üre::Metabolik ürün}} haline getirilerek vücuttan uzaklaştırılır.",
+  "spot": "Amonyağın karaciğerde üre döngüsü ile daha az toksik hale getirilmiş boşaltım formudur.",
+  "ayirici": [
+   {
+    "terim": "Ürik asit",
+    "aciklama": "Pürin metabolizmasının son ürünüdür."
+   },
+   {
+    "terim": "Kreatinin",
+    "aciklama": "Kas metabolizması sonucu oluşan glomerüler filtrasyon göstergesidir."
+   }
+  ],
+  "kodlama": "Üre = Amonyağın karaciğerdeki güvenli ve çözünür dönüşüm ürünü",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::01. Transaminasyon, Amonyak Taşınması ve Üre Döngüsü",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::01_Transaminasyon_Amonyak_Taşınması_ve_Üre_Döngüsü"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-A7AB8221",
+  "anki_guid": "E;or@]rMc7",
+  "upstream_nid": 1793916042052,
+  "status": "raw",
+  "text": "Glukoz-alanin döngüsünde, kas dokusunda oluşan {{c1::pirüvat::Metabolit}}, transaminasyon ile {{c1::alanin::Amino asit}} yapısına dönüştürülerek karaciğere taşınır.",
+  "spot": "Kaslarda pirüvat, alanin aminotransferaz ile alanine dönüşerek karaciğere azot taşınmasını sağlar.",
+  "ayirici": [
+   {
+    "terim": "Cori Döngüsü",
+    "aciklama": "Laktat üzerinden glukoz geri kazanımıdır."
+   },
+   {
+    "terim": "Üre Döngüsü",
+    "aciklama": "Karaciğerde amonyağın üreye dönüştürülmesidir."
+   }
+  ],
+  "kodlama": "Alanin = Kasın karaciğere gönderdiği azot taşıyıcısı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::01. Transaminasyon, Amonyak Taşınması ve Üre Döngüsü",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::01_Transaminasyon_Amonyak_Taşınması_ve_Üre_Döngüsü"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-2C409BDC",
+  "anki_guid": "uY|0,uMZk0",
+  "upstream_nid": 1793916596171,
+  "status": "raw",
+  "text": "İnsan vücudunda üre döngüsünde yer almayan ancak protein yapısında bulunan amino asit {{c1::treonin::Amino asit}}tir.",
+  "spot": "Üre döngüsü; ornitin, sitrülin, arjininosüksinat ve arjinin ara ürünlerini içerir.",
+  "ayirici": [
+   {
+    "terim": "Ornitin",
+    "aciklama": "Üre döngüsü taşıyıcısı"
+   },
+   {
+    "terim": "Treonin",
+    "aciklama": "Esansiyel amino asit"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::01. Transaminasyon, Amonyak Taşınması ve Üre Döngüsü",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::01_Transaminasyon_Amonyak_Taşınması_ve_Üre_Döngüsü"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-AD9C50B6",
+  "anki_guid": "c.yQ)i&R=`",
+  "upstream_nid": 1793916608977,
+  "status": "raw",
+  "text": "Üre döngüsü bozukluklarında beyin hücrelerinde {{c1::ozmotik::Fiziksel süreç}} stres artışı, glutamin birikimine bağlı olarak gelişen ödemle ilişkilidir.",
+  "spot": "Üre döngüsü bozukluklarında artan amonyak, beyinde glutamin birikimine ve ozmotik ödeme yol açar.",
+  "ayirici": [
+   {
+    "terim": "Hepatik ensefalopati",
+    "aciklama": "Karaciğer yetmezliğine bağlı toksin birikimi tablosudur."
+   },
+   {
+    "terim": "Reye sendromu",
+    "aciklama": "Viral enfeksiyon sonrası gelişen akut karaciğer ve beyin ödemidir."
+   }
+  ],
+  "kodlama": "Amonyak artışı = Glutamin artışı = Beyin ödemi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::01. Transaminasyon, Amonyak Taşınması ve Üre Döngüsü",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::01_Transaminasyon_Amonyak_Taşınması_ve_Üre_Döngüsü"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-4AA6897C",
+  "anki_guid": "LDjgs>&Q!R",
+  "upstream_nid": 1793916609021,
+  "status": "raw",
+  "text": "Üre döngüsü bozukluklarında kanda {{c1::BUN::Biyokimyasal parametre}} düzeyleri düşük, amonyak düzeyleri ise yüksektir.",
+  "spot": "Üre döngüsü bozukluklarında üre sentezi yapılamadığı için BUN düşük, amonyak ise yüksektir.",
+  "ayirici": [
+   {
+    "terim": "Prerenal azotemi",
+    "aciklama": "Böbrek perfüzyon azalması sonucu BUN artar."
+   },
+   {
+    "terim": "Renal yetmezlik",
+    "aciklama": "Böbrek atılımı bozulduğu için BUN artar."
+   }
+  ],
+  "kodlama": "Üre döngüsü bozuk = Düşük BUN, Yüksek NH3.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::01. Transaminasyon, Amonyak Taşınması ve Üre Döngüsü",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::01_Transaminasyon_Amonyak_Taşınması_ve_Üre_Döngüsü"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-275BFE5E",
+  "anki_guid": "iKc[KgD,}W",
+  "upstream_nid": 1793916624179,
+  "status": "raw",
+  "text": "Hiperamonyemili hastalarda azot yükünü azaltmak amacıyla kullanılan {{c1::sodyum benzoat::Enzim / Metabolit / Molekül}}, glisin ile konjuge olarak {{c2::hippürik asit::Metabolit}} şeklinde idrarla atılır.",
+  "spot": "Sodyum benzoat, glisin ile birleşerek vücuttan azot atılımını artıran bir tedavi yöntemidir.",
+  "ayirici": [
+   {
+    "terim": "Fenilbütirat",
+    "aciklama": "Glutamin ile birleşerek fenilasetilglutamin şeklinde atılır."
+   },
+   {
+    "terim": "Laktüloz",
+    "aciklama": "Bağırsakta amonyak emilimini azaltan bir laksatiftir."
+   }
+  ],
+  "kodlama": "Benzoat = Glisin ile atılır.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::01. Transaminasyon, Amonyak Taşınması ve Üre Döngüsü",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::01_Transaminasyon_Amonyak_Taşınması_ve_Üre_Döngüsü",
+   "tus_king::08_Pediatri::03_Genetik_ve_Kalıtsal_Metabolizma_Hastalıkları::02_Aminoasit_Organik_Asit_Üre_Döngüsü_ve_Karbonhidrat_Metabolizma_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-BF998C23",
+  "anki_guid": "gUWH0KA?]C",
+  "upstream_nid": 1793916624234,
+  "status": "raw",
+  "text": "Arjininosüksinat liyaz eksikliğinde, döngüde biriken {{c1::arjininosüksinat::Metabolit}} idrarla atılır ve bu durum hastalığın tanısında ayırt edicidir.",
+  "spot": "Arjininosüksinat liyaz eksikliğinde, arjininosüksinat birikimi idrarda tanısal olarak saptanır.",
+  "ayirici": [
+   {
+    "terim": "OTC eksikliği",
+    "aciklama": "Orotik asitüri ile seyreden en sık üre döngüsü bozukluğudur."
+   },
+   {
+    "terim": "Karbamoil fosfat sentetaz I eksikliği",
+    "aciklama": "En ağır seyreden üre döngüsü bozukluğudur."
+   }
+  ],
+  "kodlama": "Arjininosüksinat = İdrarda birikir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::01. Transaminasyon, Amonyak Taşınması ve Üre Döngüsü",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::01_Transaminasyon_Amonyak_Taşınması_ve_Üre_Döngüsü"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-63C09D6D",
+  "anki_guid": "gBVUwh&<fz",
+  "upstream_nid": 1793916624249,
+  "status": "raw",
+  "text": "Üre döngüsü bozukluklarında hiperamonyemiye bağlı gelişen nörolojik tablonun temel nedeni, beyinde {{c1::glutamin::Amino Asit}} birikimi sonucu oluşan ozmotik ödemdir.",
+  "spot": "Beyinde glutamin birikimi, astrositlerde ozmotik basıncı artırarak serebral ödeme neden olur.",
+  "ayirici": [
+   {
+    "terim": "Sitotoksik ödem",
+    "aciklama": "Hücre içi su artışı ile karakterize ödemdir."
+   },
+   {
+    "terim": "Vazojenik ödem",
+    "aciklama": "Kan-beyin bariyeri bozulması ile gelişen ödemdir."
+   }
+  ],
+  "kodlama": "Glutamin = Ozmotik aktif = Beyin ödemi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::01. Transaminasyon, Amonyak Taşınması ve Üre Döngüsü",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::01_Transaminasyon_Amonyak_Taşınması_ve_Üre_Döngüsü",
+   "tus_king::08_Pediatri::03_Genetik_ve_Kalıtsal_Metabolizma_Hastalıkları::02_Aminoasit_Organik_Asit_Üre_Döngüsü_ve_Karbonhidrat_Metabolizma_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-910EA1B8",
+  "anki_guid": "iXfdg&**lK",
+  "upstream_nid": 1793916624264,
+  "status": "raw",
+  "text": "Arjinin, üre döngüsünde {{c1::ornitin::Amino Asit}} molekülünün rejenerasyonu için kritik bir ara üründür.",
+  "spot": "Arjinin, üre döngüsünün devamlılığı için ornitin rejenerasyonunu sağlayan kritik bir ara üründür.",
+  "ayirici": [
+   {
+    "terim": "Sitrülin",
+    "aciklama": "Üre döngüsünde ornitin ve karbamoil fosfattan sentezlenir."
+   },
+   {
+    "terim": "Arjininosüksinat",
+    "aciklama": "Sitrülin ve aspartattan sentezlenen ara üründür."
+   }
+  ],
+  "kodlama": "Arjinin -> Ornitin + Üre.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::01. Transaminasyon, Amonyak Taşınması ve Üre Döngüsü",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::01_Transaminasyon_Amonyak_Taşınması_ve_Üre_Döngüsü"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-537BBCD6",
+  "anki_guid": "wB*`Lx`yv=",
+  "upstream_nid": 1793916638397,
+  "status": "raw",
+  "text": "Transaminasyon reaksiyonlarında piridoksal fosfatın (B6 vitamini) görev almadığı tek amino asit {{c1::Lizin::Amino Asit}}tir.",
+  "spot": "Lizin, transaminasyon yerine farklı katabolik yollarla yıkılır.",
+  "ayirici": [
+   {
+    "terim": "B6 Vitamini",
+    "aciklama": "Transaminasyon reaksiyonlarının temel kofaktörüdür."
+   },
+   {
+    "terim": "Lizin",
+    "aciklama": "Transaminasyon enzimleri tarafından substrat olarak kullanılmaz."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::01. Transaminasyon, Amonyak Taşınması ve Üre Döngüsü",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::01_Transaminasyon_Amonyak_Taşınması_ve_Üre_Döngüsü"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-84122AFA",
+  "anki_guid": "g]<@x2FOfR",
+  "upstream_nid": 1793917061766,
+  "status": "raw",
+  "text": "Arjinin sentezi sırasında oluşan {{c1::Sitrülin::Amino Asit}}, üre döngüsünün de önemli bir ara maddesidir.",
+  "spot": "Arjinin, ornitin ve sitrülin üzerinden üre döngüsü ile metabolik ilişki içerisindedir.",
+  "ayirici": [
+   {
+    "terim": "Arjinin",
+    "aciklama": "Bazik amino asit"
+   },
+   {
+    "terim": "Ornitin",
+    "aciklama": "Üre döngüsü ara maddesi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::01. Transaminasyon, Amonyak Taşınması ve Üre Döngüsü",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::01_Transaminasyon_Amonyak_Taşınması_ve_Üre_Döngüsü"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-0B55D3A3",
+  "anki_guid": "oKAdcr21_C",
+  "upstream_nid": 1793917091824,
+  "status": "raw",
+  "text": "Ornitin transkarbamoilaz eksikliğinde, {{c1::Orotik asit::Metabolit}} birikimi ve idrarla atılımı gözlenir.",
+  "spot": "Karbamoil fosfatın üre döngüsüne girememesi, sitoplazmaya geçerek pirimidin sentez yoluna girmesine neden olur.",
+  "ayirici": [
+   {
+    "terim": "Klinik",
+    "aciklama": "Hiperammonemi, letarji, koma"
+   },
+   {
+    "terim": "Ayırıcı tanı",
+    "aciklama": "Orotik asidüri (pirimidin sentez defekti)"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::01. Transaminasyon, Amonyak Taşınması ve Üre Döngüsü",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::01_Transaminasyon_Amonyak_Taşınması_ve_Üre_Döngüsü",
+   "tus_king::08_Pediatri::03_Genetik_ve_Kalıtsal_Metabolizma_Hastalıkları::02_Aminoasit_Organik_Asit_Üre_Döngüsü_ve_Karbonhidrat_Metabolizma_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-C7FE8DA9",
+  "anki_guid": "nhkkw@d*-k",
+  "upstream_nid": 1793917121715,
+  "status": "raw",
+  "text": "Karbamoil fosfat sentaz-2 enzimi, {{c1::pirimidin::Molekül}} sentezinin hız kısıtlayıcı basamağını katalizler ve {{c2::sitoplazma::Hücre Bölümü}} yerleşimlidir.",
+  "spot": "Üre döngüsünde görev alan Karbamoil fosfat sentaz-1 ise mitokondriyaldir ve amonyak kullanır.",
+  "ayirici": [
+   {
+    "terim": "CPS-2",
+    "aciklama": "Glutamin ve bikarbonat kullanır."
+   },
+   {
+    "terim": "CPS-1",
+    "aciklama": "Amonyak ve bikarbonat kullanır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::01. Transaminasyon, Amonyak Taşınması ve Üre Döngüsü",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::01_Transaminasyon_Amonyak_Taşınması_ve_Üre_Döngüsü"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-BE9C7AF8",
+  "anki_guid": "E6sC~:VlJ0",
+  "upstream_nid": 1793917175490,
+  "status": "raw",
+  "text": "DNA'da spontan deaminasyon sonucu sitozinin dönüşebileceği baz {{c1::urasil::Baz}}dir.",
+  "spot": "Sitozinin amino grubunu kaybetmesiyle oluşan urasil, DNA tamir mekanizmaları tarafından tanınarak uzaklaştırılır.",
+  "ayirici": [
+   {
+    "terim": "Baz Eksizyon Tamiri",
+    "aciklama": "Hatalı bazların uzaklaştırılmasında görevlidir."
+   },
+   {
+    "terim": "Deaminasyon",
+    "aciklama": "DNA'da en sık görülen spontan mutasyon nedenlerinden biridir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::01. Transaminasyon, Amonyak Taşınması ve Üre Döngüsü",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::01_Transaminasyon_Amonyak_Taşınması_ve_Üre_Döngüsü"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-33BF0BDB",
+  "anki_guid": "DUyHczRJmz",
+  "upstream_nid": 1793917420466,
+  "status": "raw",
+  "text": "Sistationin sentaz ve sistationin beta-sentaz enzimleri, homosisteini sisteine dönüştürürken {{c1::piridoksal fosfat::Koenzim}} kullanır.",
+  "spot": "Homosistein metabolizmasında B6 eksikliği, homosistein birikimine ve hiperhomosisteinemiye yol açar.",
+  "ayirici": [
+   {
+    "terim": "Homosistein",
+    "aciklama": "Metiyonin yıkım ürünü."
+   },
+   {
+    "terim": "Sistein",
+    "aciklama": "Sistationin yıkım ürünü."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::01. Transaminasyon, Amonyak Taşınması ve Üre Döngüsü",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::01_Transaminasyon_Amonyak_Taşınması_ve_Üre_Döngüsü"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-BF1E37BA",
+  "anki_guid": "P:sQplY*r#",
+  "upstream_nid": 1793917721763,
+  "status": "raw",
+  "text": "Metabolik asidoz durumunda vücudun kompanzasyon mekanizması olarak {{c1::hiperventilasyon::Fizyolojik Yanıt}} gelişir.",
+  "spot": "Artan H+ iyonları, solunum merkezini uyararak CO2 atılımını artırır ve kan pH'ını yükseltmeye çalışır.",
+  "ayirici": [
+   {
+    "terim": "Respiratuar Asidoz",
+    "aciklama": "CO2 retansiyonu ile karakterizedir."
+   },
+   {
+    "terim": "Metabolik Alkaloz",
+    "aciklama": "Kompanzasyon için hipoventilasyon görülür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::01. Transaminasyon, Amonyak Taşınması ve Üre Döngüsü",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::01_Transaminasyon_Amonyak_Taşınması_ve_Üre_Döngüsü"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-258F04BB",
+  "anki_guid": "CnD]6.~X|>",
+  "upstream_nid": 1794010201797,
+  "status": "raw",
+  "text": "{{c1::Üre döngüsü::Metabolik Yol}}, amonyağı üreye çevirerek vücuttan uzaklaştıran {{c2::karbamoil fosfat sentetaz-I::Enzim}} gibi beş temel enzimin görev aldığı bir süreçtir.",
+  "spot": "Bu döngüdeki enzim eksiklikleri hiperamonyemiye yol açarak MSS toksisitesine neden olur.",
+  "ayirici": [
+   {
+    "terim": "Arjinin",
+    "aciklama": "Üre döngüsünde yer alan bir aminoasittir."
+   },
+   {
+    "terim": "Hiperamonyemi",
+    "aciklama": "Üre döngüsü defektlerinin ortak sonucudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::01. Transaminasyon, Amonyak Taşınması ve Üre Döngüsü",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::01_Transaminasyon_Amonyak_Taşınması_ve_Üre_Döngüsü",
+   "tus_king::08_Pediatri::03_Genetik_ve_Kalıtsal_Metabolizma_Hastalıkları::02_Aminoasit_Organik_Asit_Üre_Döngüsü_ve_Karbonhidrat_Metabolizma_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-35AD430B",
+  "anki_guid": "uDon0I~JvX",
+  "upstream_nid": 1794010231586,
+  "status": "raw",
+  "text": "Üre döngüsünün hız kısıtlayıcı enzimi olan {{c1::CPS::Pediatrik sendrom / Bulgular}} aktivitesini başlatan kofaktör {{c2::N-asetilglutamat::Molekül}} eksikliğinde, dışarıdan verilen karbamil glutamat ile tedavi sağlanabilir.",
+  "spot": "N-asetilglutamat, CPS enziminin allosterik aktivatörüdür; eksikliği üre sentezini durdurur.",
+  "ayirici": [
+   {
+    "terim": "CPS",
+    "aciklama": "Karbamoil fosfat sentetaz"
+   },
+   {
+    "terim": "NAG",
+    "aciklama": "N-asetilglutamat sentetaz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::01. Transaminasyon, Amonyak Taşınması ve Üre Döngüsü",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::01_Transaminasyon_Amonyak_Taşınması_ve_Üre_Döngüsü"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-868062C6",
+  "anki_guid": "uSjhYzGX(Q",
+  "upstream_nid": 1794010231596,
+  "status": "raw",
+  "text": "Üre döngüsü bozukluklarında {{c1::arginaz eksikliği::Pediatrik sendrom / Bulgular}} dışında tüm enzim defektlerinde plazma {{c2::arginin::Amino asit}} düzeyi düşüktür.",
+  "spot": "Arginaz eksikliği dışındaki üre döngüsü defektlerinde, döngüsel blokaj nedeniyle plazma arginin düzeyi düşüktür.",
+  "ayirici": [
+   {
+    "terim": "Arginaz eksikliği",
+    "aciklama": "Arginin düzeyinin yüksek olduğu tek üre döngüsü bozukluğu."
+   },
+   {
+    "terim": "Sitrülinemi",
+    "aciklama": "Sitrülin düzeyinin çok yüksek olduğu hastalık."
+   }
+  ],
+  "kodlama": "Arginaz hariç = Arginin düşük.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::01. Transaminasyon, Amonyak Taşınması ve Üre Döngüsü",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::01_Transaminasyon_Amonyak_Taşınması_ve_Üre_Döngüsü"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-3C9A911C",
+  "anki_guid": "otzo00rD+;",
+  "upstream_nid": 1794010231616,
+  "status": "raw",
+  "text": "Üre döngüsü bozukluklarında plazma amonyak düzeyi genellikle {{c1::>200 µmol/L::Laboratuvar değeri}} üzerinde saptanır ve bu durum nörolojik disfonksiyona yol açar.",
+  "spot": "Plazma amonyak düzeyinin 200 µmol/L üzerine çıkması, beyin ödemi ve ciddi nörolojik disfonksiyona neden olur.",
+  "ayirici": [
+   {
+    "terim": "Reye sendromu",
+    "aciklama": "Viral enfeksiyon sonrası gelişen hiperamonyemik ensefalopati."
+   },
+   {
+    "terim": "Valproik asit toksisitesi",
+    "aciklama": "İlaç kaynaklı hiperamonyemi."
+   }
+  ],
+  "kodlama": "Amonyak > 200 = Acil müdahale gerektiren nörotoksisite.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::01. Transaminasyon, Amonyak Taşınması ve Üre Döngüsü",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::01_Transaminasyon_Amonyak_Taşınması_ve_Üre_Döngüsü"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-C53B6434",
+  "anki_guid": "j4t}H%/%!r",
+  "upstream_nid": 1794673434176,
+  "status": "raw",
+  "text": "Karbamoil fosfat sentetaz I enzimi {{c1::Üre döngüsü::Metabolik Yol}} için mitokondride görev alırken, karbamoil fosfat sentetaz II ise {{c2::Pirimidin sentezi::Metabolik Yol}} için sitoplazmada yer alır.",
+  "spot": "CPS-I üre döngüsünde mitokondride, CPS-II ise pirimidin sentezinde sitoplazmada görev alır.",
+  "ayirici": [
+   {
+    "terim": "CPS-I",
+    "aciklama": "Amonyak ve bikarbonatı kullanarak üre döngüsünü başlatır."
+   },
+   {
+    "terim": "CPS-II",
+    "aciklama": "Glutamin ve bikarbonatı kullanarak pirimidin sentezini başlatır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::01. Transaminasyon, Amonyak Taşınması ve Üre Döngüsü",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::01_Transaminasyon_Amonyak_Taşınması_ve_Üre_Döngüsü"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-B95CB00F",
+  "anki_guid": "n-fgminaVJ",
+  "upstream_nid": 1794673434236,
+  "status": "raw",
+  "text": "Üre döngüsü bozukluklarında amonyak düşürmek için kullanılan {{c1::sodyum benzoat::Pediatrik sendrom / Bulgular}}, glisin ile birleşerek {{c2::hippurik asit::Metabolit}} şeklinde atılımı sağlar.",
+  "spot": "Sodyum benzoat, glisin üzerinden azot atılımını artırarak hiperamonyemiyi azaltır.",
+  "ayirici": [
+   {
+    "terim": "Sodyum fenilbütirat",
+    "aciklama": "Glutamin ile birleşir"
+   },
+   {
+    "terim": "Sodyum benzoat",
+    "aciklama": "Glisin ile birleşir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::01. Transaminasyon, Amonyak Taşınması ve Üre Döngüsü",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::01_Transaminasyon_Amonyak_Taşınması_ve_Üre_Döngüsü"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-45BECDF8",
+  "anki_guid": "KgPCn%7QS3",
+  "upstream_nid": 1794673434635,
+  "status": "raw",
+  "text": "Pirimidin de-novo sentezinde hız kısıtlayıcı basamak {{c1::Karbamoil fosfat sentetaz-2::Enzim}} enzimi tarafından gerçekleştirilir.",
+  "spot": "Karbamoil fosfat sentetaz-2, pirimidin sentezinin hız kısıtlayıcı basamağını katalizler.",
+  "ayirici": [
+   {
+    "terim": "CPS-1",
+    "aciklama": "Üre döngüsünde görev alan mitokondriyal enzimdir."
+   },
+   {
+    "terim": "PRPP amidotransferaz",
+    "aciklama": "Pürin sentezinin hız kısıtlayıcı enzimidir."
+   }
+  ],
+  "kodlama": "CPS-2 = '2' numaralı enzim pirimidin için çalışır.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::01. Transaminasyon, Amonyak Taşınması ve Üre Döngüsü",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::01_Transaminasyon_Amonyak_Taşınması_ve_Üre_Döngüsü"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-3EF3AAE8",
+  "anki_guid": "r>~w}Eh2Wr",
+  "upstream_nid": 1794673434801,
+  "status": "raw",
+  "text": "Üre döngüsünde yer alan {{c1::Karbamoil fosfat sentetaz-I::Enzim}} aktivitesi için N-asetilglutamat zorunlu bir allosterik aktivatördür.",
+  "spot": "N-asetilglutamat, üre döngüsünün hız kısıtlayıcı basamağı olan CPS-I'i aktive eder.",
+  "ayirici": [
+   {
+    "terim": "Arginin",
+    "aciklama": "N-asetilglutamat sentezini uyaran pozitif bir düzenleyicidir."
+   },
+   {
+    "terim": "Ornitin transkarbamoilaz",
+    "aciklama": "Üre döngüsünün ikinci basamağında görevli enzimdir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::01. Transaminasyon, Amonyak Taşınması ve Üre Döngüsü",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::01_Transaminasyon_Amonyak_Taşınması_ve_Üre_Döngüsü"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-E4A752D6",
+  "anki_guid": "mmHAHE.SAM",
+  "upstream_nid": 1794673434805,
+  "status": "raw",
+  "text": "Transaminasyon reaksiyonlarının tamamı için zorunlu olan ve B6 vitamininden türetilen kofaktör {{c1::piridoksal fosfat::Kofaktör}} yapısıdır.",
+  "spot": "Piridoksal fosfat (B6), tüm transaminasyon reaksiyonlarında amino grubu transferi için zorunlu kofaktördür.",
+  "ayirici": [
+   {
+    "terim": "Tiamin (B1)",
+    "aciklama": "Alfa-keto asit dekarboksilasyonunda görev alır."
+   },
+   {
+    "terim": "Niasin (B3)",
+    "aciklama": "Redoks reaksiyonlarında elektron taşıyıcısıdır."
+   }
+  ],
+  "kodlama": "Transaminasyon = B6 (Piridoksal fosfat).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::01. Transaminasyon, Amonyak Taşınması ve Üre Döngüsü",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::01_Transaminasyon_Amonyak_Taşınması_ve_Üre_Döngüsü"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-48F6BF77",
+  "anki_guid": "guX!EGnb:6",
+  "upstream_nid": 1794673434825,
+  "status": "raw",
+  "text": "Üre döngüsünde mitokondride gerçekleşen basamaklar karbamoil fosfat sentetaz 1 ve {{c1::ornitin transkarbamoilaz::Enzim / Metabolit / Molekül}} enzimleri tarafından katalizlenir.",
+  "spot": "Bu iki enzim, sitoplazmadan gelen ornitin ile mitokondriyal karbamoil fosfatı birleştirerek sitrülini oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Mitokondri",
+    "aciklama": "İlk iki basamak"
+   },
+   {
+    "terim": "Sitoplazma",
+    "aciklama": "Sonraki basamaklar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::01. Transaminasyon, Amonyak Taşınması ve Üre Döngüsü",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::01_Transaminasyon_Amonyak_Taşınması_ve_Üre_Döngüsü"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-2A660574",
+  "anki_guid": "NL)JwHDKDi",
+  "upstream_nid": 1794673435659,
+  "status": "raw",
+  "text": "Üre döngüsünde oluşan ürenin ikinci azot atomu, {{c1::Aspartat::Amino asit}} amino asidinden köken alır.",
+  "spot": "Birinci azot amonyaktan, ikinci azot ise aspartatın amino grubundan gelir.",
+  "ayirici": [
+   {
+    "terim": "Karbamoil fosfat",
+    "aciklama": "İlk azot kaynağı"
+   },
+   {
+    "terim": "Arjininosüksinat",
+    "aciklama": "Aspartatın girişi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::01. Transaminasyon, Amonyak Taşınması ve Üre Döngüsü",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::01_Transaminasyon_Amonyak_Taşınması_ve_Üre_Döngüsü"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-47479397",
+  "anki_guid": "f77G}6$AW>",
+  "upstream_nid": 1794673435683,
+  "status": "raw",
+  "text": "Üre döngüsünün hız kısıtlayıcı basamağı olan karbamoil fosfat sentetaz I enzimini aktive eden temel allosterik düzenleyici {{c1::N-asetilglutamat::Allosterik Regülatör}} molekülüdür.",
+  "spot": "Arjinin varlığında N-asetilglutamat sentaz aktive olur, bu da CPS-I'i uyararak üre döngüsünü hızlandırır.",
+  "ayirici": [
+   {
+    "terim": "N-asetilglutamat",
+    "aciklama": "CPS-I aktivatörü"
+   },
+   {
+    "terim": "Karbamoil fosfat",
+    "aciklama": "Üre döngüsü ara ürünü"
+   },
+   {
+    "terim": "Aspartat",
+    "aciklama": "Üre döngüsüne azot sağlayan amino asit"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::01. Transaminasyon, Amonyak Taşınması ve Üre Döngüsü",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::01_Transaminasyon_Amonyak_Taşınması_ve_Üre_Döngüsü"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-61E74BF9",
+  "anki_guid": "eWoZF@>y>B",
+  "upstream_nid": 1794673449253,
+  "status": "raw",
+  "text": "Piridoksal fosfat, {{c1::transaminasyon::Enzim Reaksiyonu}} tepkimelerinde amino asit metabolizmasının merkezinde yer alan kofaktördür.",
+  "spot": "Amino gruplarının bir amino asitten keto aside transferini katalize eden enzimlerin yapısında bulunur.",
+  "ayirici": [
+   {
+    "terim": "B6 Vitamini",
+    "aciklama": "Eksikliğinde konvülsiyon ve periferik nöropati görülebilir."
+   },
+   {
+    "terim": "Dekarboksilasyon",
+    "aciklama": "Piridoksal fosfatın görev aldığı diğer bir reaksiyon tipidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::01. Transaminasyon, Amonyak Taşınması ve Üre Döngüsü",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::01_Transaminasyon_Amonyak_Taşınması_ve_Üre_Döngüsü"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-3CC1BA5F",
+  "anki_guid": "C_b6q<D5Rv",
+  "upstream_nid": 1794673449367,
+  "status": "raw",
+  "text": "Pirimidin sentezinin hız kısıtlayıcı basamağını katalize eden {{c1::karbamoil fosfat sentetaz II::Enzim}} enzimi, sitozolde yerleşiktir.",
+  "spot": "Üre döngüsündeki karbamoil fosfat sentetaz I mitokondride bulunurken, pirimidin sentezindeki izoform sitozolde çalışır.",
+  "ayirici": [
+   {
+    "terim": "Karbamoil fosfat sentetaz I",
+    "aciklama": "Üre döngüsü, mitokondri, amonyak kullanır."
+   },
+   {
+    "terim": "Karbamoil fosfat sentetaz II",
+    "aciklama": "Pirimidin sentezi, sitozol, glutamin kullanır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::01. Transaminasyon, Amonyak Taşınması ve Üre Döngüsü",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::01_Transaminasyon_Amonyak_Taşınması_ve_Üre_Döngüsü"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-C012D2C2",
+  "anki_guid": "P.,&30|/;@",
+  "upstream_nid": 1794673449897,
+  "status": "raw",
+  "text": "Transaminasyon reaksiyonlarında koenzim olarak görev yapan ve B6 vitamini türevi olan molekül {{c1::piridoksal fosfat::Koenzim}}tir.",
+  "spot": "Piridoksal fosfat, amino asit metabolizmasında amino grubunun transferini sağlayan temel kofaktördür.",
+  "ayirici": [
+   {
+    "terim": "NAD+",
+    "aciklama": "Oksidasyon-redüksiyon reaksiyonlarında görevlidir."
+   },
+   {
+    "terim": "Tiamin pirofosfat",
+    "aciklama": "Dekarboksilasyon reaksiyonlarında görevlidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::01. Transaminasyon, Amonyak Taşınması ve Üre Döngüsü",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::01_Transaminasyon_Amonyak_Taşınması_ve_Üre_Döngüsü"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-CCB83400",
+  "anki_guid": "m<S.y}hNa5",
+  "upstream_nid": 1794673450171,
+  "status": "raw",
+  "text": "Üre döngüsünün hız kısıtlayıcı basamağı olan {{c1::karbamoil fosfat sentetaz I::Enzim}} enzimi, mitokondriyal matrikste yer alır ve aktivasyonu için {{c2::N-asetilglutamat::Molekül}} gereklidir.",
+  "spot": "Karbamoil fosfat sentetaz I, amonyağı karbamoil fosfata dönüştürerek üre döngüsünü başlatır; bu enzim N-asetilglutamat ile allosterik olarak aktive edilir.",
+  "ayirici": [
+   {
+    "terim": "CPS-I",
+    "aciklama": "Mitokondriyal, üre döngüsü için"
+   },
+   {
+    "terim": "CPS-II",
+    "aciklama": "Sitozolik, pirimidin sentezi için"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::01. Transaminasyon, Amonyak Taşınması ve Üre Döngüsü",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::01_Transaminasyon_Amonyak_Taşınması_ve_Üre_Döngüsü"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-8CFD4FBB",
+  "anki_guid": "J,~Jv6]9jo",
+  "upstream_nid": 1794673450193,
+  "status": "raw",
+  "text": "Üre döngüsünün ilk basamağı olan karbamoil fosfat sentezi, {{c1::mitokondri::Organel}} içinde gerçekleşir.",
+  "spot": "Üre döngüsünün ilk iki basamağı mitokondri matrisinde, kalan basamakları ise sitozolde gerçekleşir.",
+  "ayirici": [
+   {
+    "terim": "Karbamoil Fosfat Sintetaz I",
+    "aciklama": "Mitokondri matrisinde yer alan üre döngüsü hız kısıtlayıcı enzimidir."
+   },
+   {
+    "terim": "Ornitin Transkarbamoilaz",
+    "aciklama": "Mitokondride karbamoil fosfatı ornitine aktararak sitrülin üretir."
+   },
+   {
+    "terim": "Arjininosüksinat Sentetaz",
+    "aciklama": "Sitozolde yer alarak sitrülin ile aspartatı birleştiren enzimdir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::01. Transaminasyon, Amonyak Taşınması ve Üre Döngüsü",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::01_Transaminasyon_Amonyak_Taşınması_ve_Üre_Döngüsü"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-7A36B5E2",
+  "anki_guid": "w+{1S}{gIl",
+  "upstream_nid": 1794673450198,
+  "status": "raw",
+  "text": "Üre döngüsünde sitrulin ile aspartatın birleşerek arjininosüksinat oluşturduğu basamak {{c1::arjininosüksinat sentetaz::Enzim}} enzimi tarafından yürütülür.",
+  "spot": "Bu reaksiyon ATP bağımlıdır ve sitozolde gerçekleşir.",
+  "ayirici": [
+   {
+    "terim": "Substratlar",
+    "aciklama": "Sitrulin + Aspartat + ATP"
+   },
+   {
+    "terim": "Ürün",
+    "aciklama": "Arjininosüksinat + AMP + PPi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::01. Transaminasyon, Amonyak Taşınması ve Üre Döngüsü",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::01_Transaminasyon_Amonyak_Taşınması_ve_Üre_Döngüsü"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-6F542749",
+  "anki_guid": "HbTsGqB?W]",
+  "upstream_nid": 1794673450205,
+  "status": "raw",
+  "text": "Üre molekülündeki iki azot atomundan biri serbest amonyaktan, diğeri ise {{c1::aspartat::Amino asit}} amino asidinden köken alır.",
+  "spot": "Aspartat, üre döngüsünün üçüncü basamağında sitrulin ile birleşerek arjininosüksinat oluşumuna katılır.",
+  "ayirici": [
+   {
+    "terim": "Karbon kaynağı",
+    "aciklama": "Karbondioksit (bikarbonat)"
+   },
+   {
+    "terim": "Azot kaynağı",
+    "aciklama": "Amonyak ve Aspartat"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::01. Transaminasyon, Amonyak Taşınması ve Üre Döngüsü",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::01_Transaminasyon_Amonyak_Taşınması_ve_Üre_Döngüsü"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-12237FCB",
+  "anki_guid": "fC6;S3AvdY",
+  "upstream_nid": 1794673450211,
+  "status": "raw",
+  "text": "Üre döngüsünün hız kısıtlayıcı basamağını katalize eden {{c1::karbamoil fosfat sentetaz 1::Enzim}} enzimi, allosterik bir aktivatör olan {{c2::N-asetilglutamat::Molekül}} tarafından aktive edilir.",
+  "spot": "N-asetilglutamat, CPS-1 enziminin konformasyonel değişimini sağlayarak substrat bağlanma afinitesini artırır.",
+  "ayirici": [
+   {
+    "terim": "CPS-1",
+    "aciklama": "Mitokondriyal yerleşimli"
+   },
+   {
+    "terim": "CPS-2",
+    "aciklama": "Pirimidin sentezinde görevli, sitozolik"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::01. Transaminasyon, Amonyak Taşınması ve Üre Döngüsü",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::01_Transaminasyon_Amonyak_Taşınması_ve_Üre_Döngüsü"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

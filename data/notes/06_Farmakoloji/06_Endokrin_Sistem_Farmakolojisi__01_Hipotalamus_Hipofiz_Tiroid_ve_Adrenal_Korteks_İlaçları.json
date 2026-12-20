@@ -1,0 +1,958 @@
+[
+ {
+  "id": "TK-FAR-3E5339EB",
+  "anki_guid": "J1o,{O+y?F",
+  "upstream_nid": 1793898561627,
+  "status": "raw",
+  "text": "Akromegali tedavisinde somatostatin analogları (oktreotid, lanreotid, pasireotid) ve büyüme hormonu reseptör antagonisti {{c1::Pegvisomant::İlaç / Reseptör / Etki}} kullanılır.",
+  "spot": "Pegvisomant, büyüme hormonu reseptörüne bağlanarak sinyal iletimini bloke eder.",
+  "ayirici": [
+   {
+    "terim": "Löprolid",
+    "aciklama": "GnRH agonisti olup akromegali tedavisinde yeri yoktur."
+   },
+   {
+    "terim": "Pasireotid",
+    "aciklama": "Çoklu somatostatin reseptörlerine yüksek afinite gösterir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::06. Endokrin Sistem Farmakolojisi::01. Hipotalamus-Hipofiz, Tiroid ve Adrenal Korteks İlaçları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::01_Hipotalamus_Hipofiz_Aksı_Büyüme_Hormonu_ve_Prolaktin",
+   "tus_king::06_Farmakoloji::06_Endokrin_Sistem_Farmakolojisi::01_Hipotalamus_Hipofiz_Tiroid_ve_Adrenal_Korteks_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-95C8131B",
+  "anki_guid": "v--cy8*,Eo",
+  "upstream_nid": 1793959492187,
+  "status": "raw",
+  "text": "Dopaminerjik agonist olan {{c1::Bromokriptin::İlaç / Reseptör / Etki}}, hipofizden {{c2::prolaktin::İlaç / Reseptör / Etki}} salınımını inhibe ederek hiperprolaktinemi ve akromegali tedavisinde kullanılır.",
+  "spot": "Dopamin D2 reseptörlerini uyararak hipofizden prolaktin salgılanmasını doğrudan baskılayan bir ergot alkaloididir.",
+  "ayirici": [
+   {
+    "terim": "Kabergolin",
+    "aciklama": "Bromokriptin'e göre daha uzun etkili ve daha iyi tolere edilir."
+   },
+   {
+    "terim": "Oktreotid",
+    "aciklama": "Somatostatin analoğudur, akromegalide büyüme hormonu salgısını azaltır."
+   }
+  ],
+  "kodlama": "Bromokriptin = Prolaktinoma ve akromegali tedavisinde kullanılır.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::06. Endokrin Sistem Farmakolojisi::01. Hipotalamus-Hipofiz, Tiroid ve Adrenal Korteks İlaçları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::01_Hipotalamus_Hipofiz_Aksı_Büyüme_Hormonu_ve_Prolaktin",
+   "tus_king::06_Farmakoloji::06_Endokrin_Sistem_Farmakolojisi::01_Hipotalamus_Hipofiz_Tiroid_ve_Adrenal_Korteks_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-51F90CF0",
+  "anki_guid": "e^IU0Ytd4-",
+  "upstream_nid": 1793959983283,
+  "status": "raw",
+  "text": "Büyüme hormonu reseptör mutasyonu bulunan veya eksikliği görülen vakalarda direkt olarak insülin büyüme faktörü-1 eksikliğini gidermek için kullanılan rekombinant ajan {{c1::Mekasermin::İlaç / Reseptör / Etki}} denir.",
+  "spot": "IGF-1 eksikliğinde hedef dokularda büyüme sinyalini doğrudan taklit eder.",
+  "ayirici": [
+   {
+    "terim": "Somatotropin",
+    "aciklama": "GH eksikliğinde verilir."
+   },
+   {
+    "terim": "Lanreotid",
+    "aciklama": "Somatostatin analogudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::06. Endokrin Sistem Farmakolojisi::01. Hipotalamus-Hipofiz, Tiroid ve Adrenal Korteks İlaçları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::01_Hipotalamus_Hipofiz_Aksı_Büyüme_Hormonu_ve_Prolaktin",
+   "tus_king::06_Farmakoloji::06_Endokrin_Sistem_Farmakolojisi::01_Hipotalamus_Hipofiz_Tiroid_ve_Adrenal_Korteks_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-D492C61A",
+  "anki_guid": "o#<rpce:{z",
+  "upstream_nid": 1793960011634,
+  "status": "raw",
+  "text": "Dopamin D2 reseptör agonisti olan ve hiperprolaktinemi ile akromegali tedavisinde kullanılan ergot türevi ajan {{c1::kabergolin::İlaç / Reseptör / Etki}} olarak bilinir.",
+  "spot": "Dopamin reseptörlerini uyararak hipofizden prolaktin salınımını inhibe eder.",
+  "ayirici": [
+   {
+    "terim": "Bromokriptin",
+    "aciklama": "Kısa etkili dopamin agonistidir."
+   },
+   {
+    "terim": "Oktreotid",
+    "aciklama": "Somatostatin analoğu olup GH'ı düşürür."
+   }
+  ],
+  "kodlama": "Kabergolin = Uzun etkili, hiperprolaktinemi ilacı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::06. Endokrin Sistem Farmakolojisi::01. Hipotalamus-Hipofiz, Tiroid ve Adrenal Korteks İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::06_Endokrin_Sistem_Farmakolojisi::01_Hipotalamus_Hipofiz_Tiroid_ve_Adrenal_Korteks_İlaçları",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-BE18CFC1",
+  "anki_guid": "re)O1hEjp&",
+  "upstream_nid": 1793960011702,
+  "status": "raw",
+  "text": "Tiroid bezinde tiroglobulin üzerindeki iyotun bağlanmasını veiyotrozinlerin coupling (kenetlenme) sürecini inhibe eden tiyoüre grubu ilaç {{c1::propiltiyourasil::İlaç / Reseptör / Etki}} olarak adlandırılır.",
+  "spot": "Tiroid peroksidazı inhibe ederek iyotun tiroglobuline bağlanmasını engeller.",
+  "ayirici": [
+   {
+    "terim": "Metimazol",
+    "aciklama": "Daha uzun etkili, karaciğer toksisitesi azdır."
+   },
+   {
+    "terim": "İnorganik İyot",
+    "aciklama": "Yüksek dozda tiroid hormon salınımını akut durdurur."
+   }
+  ],
+  "kodlama": "PTU = Gebeliğin ilk trimestrinde tercih edilir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::06. Endokrin Sistem Farmakolojisi::01. Hipotalamus-Hipofiz, Tiroid ve Adrenal Korteks İlaçları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::02_Tiroid_Paratiroid_Kalsitonin_ve_D_Vitamini_Fizyolojisi",
+   "tus_king::06_Farmakoloji::06_Endokrin_Sistem_Farmakolojisi::01_Hipotalamus_Hipofiz_Tiroid_ve_Adrenal_Korteks_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-7268340E",
+  "anki_guid": "wwGdCVE^$[",
+  "upstream_nid": 1793960042094,
+  "status": "raw",
+  "text": "Glukokortikoidler içinde antiinflamatuvar etki gücü ve potensi en yüksek olan ajan {{c1::deksametazon::İlaç / Reseptör / Etki}} molekülüdür.",
+  "spot": "Mineralokortikoid aktivitesi sıfıra yakınken, glucocorticoid reseptör affinity oldukça yüksektir.",
+  "ayirici": [
+   {
+    "terim": "Kortizol",
+    "aciklama": "Referans baz maddedir, etkisi kısadır"
+   },
+   {
+    "terim": "Prednizolon",
+    "aciklama": "Orta etkili grubundadır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::06. Endokrin Sistem Farmakolojisi::01. Hipotalamus-Hipofiz, Tiroid ve Adrenal Korteks İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::06_Endokrin_Sistem_Farmakolojisi::01_Hipotalamus_Hipofiz_Tiroid_ve_Adrenal_Korteks_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-0F335CD9",
+  "anki_guid": "deVZ]0SDlv",
+  "upstream_nid": 1793960042107,
+  "status": "raw",
+  "text": "Glukokortikoidler içinde etki süresi en kısa ve mineralokortikoid (tuz tutucu) potansiyeli en belirgin olan fizyolojik ajan {{c1::kortizol (hidrokortizon)::İlaç / Reseptör / Etki}} bileşiğidir.",
+  "spot": "Vücudun doğal adrenal korteks hormonu olup, replasman tedavisinde ilk tercihtir.",
+  "ayirici": [
+   {
+    "terim": "Deksametazon",
+    "aciklama": "Uzun etkili ve tuz tutucu etkisi olmayan ajandır"
+   },
+   {
+    "terim": "Metilprednizolon",
+    "aciklama": "Orta etkili sentetik türevdir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::06. Endokrin Sistem Farmakolojisi::01. Hipotalamus-Hipofiz, Tiroid ve Adrenal Korteks İlaçları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas",
+   "tus_king::06_Farmakoloji::06_Endokrin_Sistem_Farmakolojisi::01_Hipotalamus_Hipofiz_Tiroid_ve_Adrenal_Korteks_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-DD3AA855",
+  "anki_guid": "f4v09cgBGh",
+  "upstream_nid": 1793960042120,
+  "status": "raw",
+  "text": "Propiltiyourasil tedavisinde görülen en korkulan yan etkilerden biri olan agranülositoz tablosu {{c1::reversibl::Klinik Özellik}} bir durumdur.",
+  "spot": "İlaç kesildikten ve uygun destek tedavisi verildikten sonra kemik iliği fonksiyonları normale döner.",
+  "ayirici": [
+   {
+    "terim": "Vaskülit",
+    "aciklama": "İmmün kompleks birikimiyle oluşur"
+   },
+   {
+    "terim": "Hepatotoksisite",
+    "aciklama": "Karaciğer enzim yüksekliğiyle seyreder"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::06. Endokrin Sistem Farmakolojisi::01. Hipotalamus-Hipofiz, Tiroid ve Adrenal Korteks İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::06_Endokrin_Sistem_Farmakolojisi::01_Hipotalamus_Hipofiz_Tiroid_ve_Adrenal_Korteks_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-96859DF9",
+  "anki_guid": "s&15P);RD|",
+  "upstream_nid": 1793960042146,
+  "status": "raw",
+  "text": "Kandaki tiroid hormon düzeyini hızla düşürmek amacıyla kullanılan potasyum iyodür, tiroid krizinde {{c1::radyoaktif iyot tedavisinden önce::Klinik Zamanlama}} kontrendikedir.",
+  "spot": "Akut verilen inorganik iyot, radyoaktif iyodun beze tutunmasını ve tedavi edici radyasyon yaymasını engeller.",
+  "ayirici": [
+   {
+    "terim": "Kolestiramin",
+    "aciklama": "Safra asitlerine bağlanarak hormon emilimini azaltır"
+   },
+   {
+    "terim": "Propranolol",
+    "aciklama": "Adrenerjik semptomları kontrol eder"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::06. Endokrin Sistem Farmakolojisi::01. Hipotalamus-Hipofiz, Tiroid ve Adrenal Korteks İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::06_Endokrin_Sistem_Farmakolojisi::01_Hipotalamus_Hipofiz_Tiroid_ve_Adrenal_Korteks_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-F0956D27",
+  "anki_guid": "vG89[}4bWL",
+  "upstream_nid": 1793960042172,
+  "status": "raw",
+  "text": "Metimazol, moleküler yapı ve farmakokinetik olarak propiltiyourasilden farklı şekilde {{c1::yaklaşık 10 kat daha yüksek potense::Farmakolojik Özellik}} sahiptir.",
+  "spot": "Daha düşük dozlarda aynı tiroid hormon sentez baskılamasını sağlayabilir.",
+  "ayirici": [
+   {
+    "terim": "Yarılanma ömrü",
+    "aciklama": "Metimazolün daha uzundur"
+   },
+   {
+    "terim": "Sanal dağılım hacmi",
+    "aciklama": "Benzer özellikler gösterir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::06. Endokrin Sistem Farmakolojisi::01. Hipotalamus-Hipofiz, Tiroid ve Adrenal Korteks İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::06_Endokrin_Sistem_Farmakolojisi::01_Hipotalamus_Hipofiz_Tiroid_ve_Adrenal_Korteks_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-519797C9",
+  "anki_guid": "m9Die%:v/V",
+  "upstream_nid": 1793960071598,
+  "status": "raw",
+  "text": "Adrenal kortekste kolesterolün pregnenolona dönüşümünü katalize eden {{c1::20-22 desmolaz::İlaç / Reseptör / Etki}} enzimini inhibe ederek tüm steroid sentezini baskılayan ajan {{c2::aminoglutetimid::İlaç / Reseptör / Etki}} maddesidir.",
+  "spot": "Aminoglutetimid, kolesterol yan zincir cleaving enzimini bloke ederek glukokortikoid ve mineralokortikoid yolağını durdurur.",
+  "ayirici": [
+   {
+    "terim": "Metirapon",
+    "aciklama": "11-beta hidroksilazı inhibe eder."
+   },
+   {
+    "terim": "Ketokonazol",
+    "aciklama": "Yüksek dozda fungal ve adrenal steroid sentezini engeller."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::06. Endokrin Sistem Farmakolojisi::01. Hipotalamus-Hipofiz, Tiroid ve Adrenal Korteks İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::06_Endokrin_Sistem_Farmakolojisi::01_Hipotalamus_Hipofiz_Tiroid_ve_Adrenal_Korteks_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-0E5D20A4",
+  "anki_guid": "AZ,Ep{tu:a",
+  "upstream_nid": 1793960071611,
+  "status": "raw",
+  "text": "Adrenal kortikal dokuda 11-beta hidroksilaz enzimini inhibe ederek kortizol sentezini düşüren ve Cushing tanı/tedavisinde kullanılan ilaç {{c1::metirapon::İlaç / Reseptör / Etki}} olarak bilinir.",
+  "spot": "11-deoksikortizolün kortizola dönüşümünü engeller, öncül maddelerin birikimine yol açar.",
+  "ayirici": [
+   {
+    "terim": "Trilostan",
+    "aciklama": "3-beta HSD inhibitörüdür."
+   },
+   {
+    "terim": "Abirateron",
+    "aciklama": "17-alfa hidroksilaz / C17,20 liyaz inhibitörüdür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::06. Endokrin Sistem Farmakolojisi::01. Hipotalamus-Hipofiz, Tiroid ve Adrenal Korteks İlaçları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas",
+   "tus_king::06_Farmakoloji::06_Endokrin_Sistem_Farmakolojisi::01_Hipotalamus_Hipofiz_Tiroid_ve_Adrenal_Korteks_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-3FEE0A84",
+  "anki_guid": "F?2b;l5?s$",
+  "upstream_nid": 1793960071728,
+  "status": "raw",
+  "text": "Progesteron reseptörlerine yüksek afiniteyle bağlanarak güçlü antagonist etki gösteren ve aynı zamanda glukokortikoid reseptörlerini de bloke eden ajan {{c1::mifepriston::İlaç / Reseptör / Etki}} olarak adlandırılır.",
+  "spot": "Gebeliğin sonlandırılmasında prostaglandinlerle birlikte sinerjistik olarak kullanılır.",
+  "ayirici": [
+   {
+    "terim": "Ulipristal",
+    "aciklama": "Acil kontrasepsiyonda kullanılan progesteron reseptör modülatörüdür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::06. Endokrin Sistem Farmakolojisi::01. Hipotalamus-Hipofiz, Tiroid ve Adrenal Korteks İlaçları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::04_Erkek_ve_Kadın_Üreme_Fizyolojisi",
+   "tus_king::06_Farmakoloji::06_Endokrin_Sistem_Farmakolojisi::01_Hipotalamus_Hipofiz_Tiroid_ve_Adrenal_Korteks_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-F5404BE5",
+  "anki_guid": "k%<_d|x8m,",
+  "upstream_nid": 1793960523199,
+  "status": "raw",
+  "text": "Parkinson tedavisinde kullanılan {{c1::bromokriptin::İlaç / Reseptör / Etki}}, aynı zamanda prolaktin salgısını baskılayıcı etkiye sahiptir.",
+  "spot": "Dopamin, hipofizden prolaktin salgılanmasını inhibe eden temel faktördür.",
+  "ayirici": [
+   {
+    "terim": "Hiperprolaktinemi",
+    "aciklama": "Bromokriptin endikasyonu"
+   },
+   {
+    "terim": "Akromegali",
+    "aciklama": "Büyüme hormonu salgısını baskılamak için kullanılır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::06. Endokrin Sistem Farmakolojisi::01. Hipotalamus-Hipofiz, Tiroid ve Adrenal Korteks İlaçları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::01_Hipotalamus_Hipofiz_Aksı_Büyüme_Hormonu_ve_Prolaktin",
+   "tus_king::06_Farmakoloji::06_Endokrin_Sistem_Farmakolojisi::01_Hipotalamus_Hipofiz_Tiroid_ve_Adrenal_Korteks_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-04962544",
+  "anki_guid": "bC9gXdBq%^",
+  "upstream_nid": 1794005251595,
+  "status": "raw",
+  "text": "{{c1::Jod-Basedow etkisi::Patofizyoloji}} sonucu gelişen hipertiroidide, aşırı iyot alımı nedeniyle {{c2::radyoaktif iyot tutulumunun (RAIU) azalması::Tanısal Bulgular}} görülür.",
+  "spot": "İyot fazlalığı tiroid bezinin iyot alım mekanizmasını doyurarak radyoaktif iyotun tutulmasını engeller.",
+  "ayirici": [
+   {
+    "terim": "Graves hastalığı",
+    "aciklama": "Hipertiroidi olmasına rağmen RAIU artmıştır."
+   },
+   {
+    "terim": "Subakut tiroidit",
+    "aciklama": "Destrüksiyon nedeniyle RAIU düşüktür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::06. Endokrin Sistem Farmakolojisi::01. Hipotalamus-Hipofiz, Tiroid ve Adrenal Korteks İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::06_Endokrin_Sistem_Farmakolojisi::01_Hipotalamus_Hipofiz_Tiroid_ve_Adrenal_Korteks_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-4389DC42",
+  "anki_guid": "og{GBrvB]<",
+  "upstream_nid": 1794005251609,
+  "status": "raw",
+  "text": "{{c1::Levotiroksin::Klinik tanı / Belirteç / Tedavi}} emilimini azaltan {{c2::kolesitramin, kalsiyum karbonat ve alüminyum hidroksit::İlaç Etkileşimi}} gibi maddeler, replasman doz ihtiyacını artırır.",
+  "spot": "Bu maddeler gastrointestinal kanalda levotiroksin ile şelasyon yaparak emilimi engeller.",
+  "ayirici": [
+   {
+    "terim": "Rifampin",
+    "aciklama": "Sitokrom P450 enzimini indükleyerek levotiroksin klerensini artırır."
+   },
+   {
+    "terim": "Gebelik",
+    "aciklama": "Levotiroksin ihtiyacını artıran fizyolojik bir durumdur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::06. Endokrin Sistem Farmakolojisi::01. Hipotalamus-Hipofiz, Tiroid ve Adrenal Korteks İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::06_Endokrin_Sistem_Farmakolojisi::01_Hipotalamus_Hipofiz_Tiroid_ve_Adrenal_Korteks_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-02716311",
+  "anki_guid": "k@o7Mv@*eq",
+  "upstream_nid": 1794005281876,
+  "status": "raw",
+  "text": "Tiroid cerrahisi öncesi {{c1::Lugol solüsyonu::Klinik tanı / Belirteç / Tedavi}} kullanımı, {{c2::Wolff-Chaikoff etkisi::Klinik tanı / Belirteç / Tedavi}} aracılığıyla tiroid hormon sentezini ve bezin vaskülaritesini azaltır.",
+  "spot": "Yüksek doz iyot, tiroid hormon salınımını geçici olarak inhibe ederek cerrahi güvenliği artırır.",
+  "ayirici": [
+   {
+    "terim": "Jod-Basedow",
+    "aciklama": "İyot yüklenmesi sonrası hipertiroidi gelişimi."
+   },
+   {
+    "terim": "Wolff-Chaikoff",
+    "aciklama": "İyot yüklenmesi sonrası hormon sentezinin durması."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::06. Endokrin Sistem Farmakolojisi::01. Hipotalamus-Hipofiz, Tiroid ve Adrenal Korteks İlaçları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::02_Tiroid_Paratiroid_Kalsitonin_ve_D_Vitamini_Fizyolojisi",
+   "tus_king::06_Farmakoloji::06_Endokrin_Sistem_Farmakolojisi::01_Hipotalamus_Hipofiz_Tiroid_ve_Adrenal_Korteks_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-35C6C1C5",
+  "anki_guid": "psMuv$|(8;",
+  "upstream_nid": 1794005281925,
+  "status": "raw",
+  "text": "Graves hastalığında antitiroid ilaç olarak gebelerde {{c1::propiltiyourasil::Klinik tanı / Belirteç / Tedavi}} tercih edilirken, {{c2::metimazol::Klinik tanı / Belirteç / Tedavi}} fetüste saçlı deri defekti ve koanal atrezi riski nedeniyle kaçınılmalıdır.",
+  "spot": "Propiltiyourasilin plasental geçişi daha azdır ve teratojenik riski metimazole göre düşüktür.",
+  "ayirici": [
+   {
+    "terim": "PTU",
+    "aciklama": "Periferik T4-T3 dönüşümünü de bozar."
+   },
+   {
+    "terim": "Metimazol",
+    "aciklama": "Agranülositoz riski daha yüksektir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::06. Endokrin Sistem Farmakolojisi::01. Hipotalamus-Hipofiz, Tiroid ve Adrenal Korteks İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::06_Endokrin_Sistem_Farmakolojisi::01_Hipotalamus_Hipofiz_Tiroid_ve_Adrenal_Korteks_İlaçları",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-DCC27BF9",
+  "anki_guid": "w]>MEI0k#;",
+  "upstream_nid": 1794005521766,
+  "status": "raw",
+  "text": "Primer adrenal yetmezlik tanısı kesinleşmiş bir hastada idame tedavide glukokortikoid ihtiyacı için {{c1::hidrokortizon::Klinik tanı / Belirteç / Tedavi}}, mineralokortikoid ihtiyacı için ise {{c2::fludrokortizon::Klinik tanı / Belirteç / Tedavi}} kullanılır.",
+  "spot": "Hidrokortizon hem glukokortikoid hem de zayıf mineralokortikoid etkiye sahiptir, ancak eksiklik durumunda fludrokortizon eklenmelidir.",
+  "ayirici": [
+   {
+    "terim": "Deksametazon",
+    "aciklama": "Mineralokortikoid aktivitesi yoktur."
+   },
+   {
+    "terim": "Prednizolon",
+    "aciklama": "Mineralokortikoid aktivitesi düşüktür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::06. Endokrin Sistem Farmakolojisi::01. Hipotalamus-Hipofiz, Tiroid ve Adrenal Korteks İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::06_Endokrin_Sistem_Farmakolojisi::01_Hipotalamus_Hipofiz_Tiroid_ve_Adrenal_Korteks_İlaçları",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-492E2039",
+  "anki_guid": "HjTGnhUwGs",
+  "upstream_nid": 1794013351605,
+  "status": "raw",
+  "text": "Graves hastalığı tedavisinde kullanılan {{c1::metimazol::Cerrahi patoloji / Yaklaşım}} ve {{c2::propiltiourasil::Cerrahi patoloji / Yaklaşım}} ajanları tiroid hormon sentezini inhibe etmesinin yanı sıra periferde T4'ün T3'e dönüşümünü de engeller.",
+  "spot": "Propiltiourasil ayrıca periferik 5'-deiyodinaz enzimini bloke ederek tiroid fırtınasında avantaj sağlar.",
+  "ayirici": [
+   {
+    "terim": "Agranülositoz",
+    "aciklama": "En ciddi yan etkilerindendir."
+   },
+   {
+    "terim": "Hepatit",
+    "aciklama": "PTU kullanımında risk oluşturabilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::06. Endokrin Sistem Farmakolojisi::01. Hipotalamus-Hipofiz, Tiroid ve Adrenal Korteks İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::06_Endokrin_Sistem_Farmakolojisi::01_Hipotalamus_Hipofiz_Tiroid_ve_Adrenal_Korteks_İlaçları",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-4E42761D",
+  "anki_guid": "bqI]vv|.==",
+  "upstream_nid": 1794055481907,
+  "status": "raw",
+  "text": "{{c1::Pegvisomant::İlaç / Reseptör / Etki}}, {{c2::Büyüme Hormonu::İlaç / Reseptör / Etki}} reseptörüne bağlanarak sinyal iletimini engelleyen bir antagonisittir.",
+  "spot": "Akromegali tedavisinde GH'nin periferik etkilerini bloke etmek için kullanılır.",
+  "ayirici": [
+   {
+    "terim": "Pegvisomant",
+    "aciklama": "GH reseptör antagonisti"
+   },
+   {
+    "terim": "Oktreotid",
+    "aciklama": "Somatostatin analoğu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::06. Endokrin Sistem Farmakolojisi::01. Hipotalamus-Hipofiz, Tiroid ve Adrenal Korteks İlaçları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::01_Hipotalamus_Hipofiz_Aksı_Büyüme_Hormonu_ve_Prolaktin",
+   "tus_king::06_Farmakoloji::06_Endokrin_Sistem_Farmakolojisi::01_Hipotalamus_Hipofiz_Tiroid_ve_Adrenal_Korteks_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-23EA1A00",
+  "anki_guid": "n(DPODbT)A",
+  "upstream_nid": 1794056171557,
+  "status": "raw",
+  "text": "{{c1::Propiltiyourasil::İlaç / Reseptör / Etki}}, periferik dokularda {{c2::Tip 1 5-deiyodinaz::İlaç / Reseptör / Etki}} enzimini inhibe ederek T4'ün T3'e dönüşümünü baskılar.",
+  "spot": "Propiltiyourasil, tiroid peroksidazı inhibe etmesinin yanı sıra periferik T4-T3 dönüşümünü de bloke eder.",
+  "ayirici": [
+   {
+    "terim": "Metimazol",
+    "aciklama": "Periferik dönüşümü inhibe etmez."
+   },
+   {
+    "terim": "Propiltiyourasil",
+    "aciklama": "Tiroid krizi tedavisinde tercih edilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::06. Endokrin Sistem Farmakolojisi::01. Hipotalamus-Hipofiz, Tiroid ve Adrenal Korteks İlaçları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::02_Tiroid_Paratiroid_Kalsitonin_ve_D_Vitamini_Fizyolojisi",
+   "tus_king::06_Farmakoloji::06_Endokrin_Sistem_Farmakolojisi::01_Hipotalamus_Hipofiz_Tiroid_ve_Adrenal_Korteks_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-C56930F7",
+  "anki_guid": "iY;f5h1S%.",
+  "upstream_nid": 1794056171652,
+  "status": "raw",
+  "text": "{{c1::Metimazol::İlaç / Reseptör / Etki}}, propiltiyourasile göre daha uzun {{c2::yarı ömür::Farmakokinetik}} süresine sahip olduğu için günde tek doz kullanılabilir.",
+  "spot": "Metimazolün plazma proteinlerine bağlanma oranı daha düşüktür ancak etki süresi daha uzundur.",
+  "ayirici": [
+   {
+    "terim": "Propiltiyourasil",
+    "aciklama": "Kısa yarı ömürlüdür, günde 3 doz gerektirir."
+   },
+   {
+    "terim": "Metimazol",
+    "aciklama": "Potensi daha yüksektir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::06. Endokrin Sistem Farmakolojisi::01. Hipotalamus-Hipofiz, Tiroid ve Adrenal Korteks İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::06_Endokrin_Sistem_Farmakolojisi::01_Hipotalamus_Hipofiz_Tiroid_ve_Adrenal_Korteks_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-0D48C5AC",
+  "anki_guid": "F90-kKb:7P",
+  "upstream_nid": 1794056171744,
+  "status": "raw",
+  "text": "Tiroid krizi tedavisinde {{c1::Lugol solüsyonu::İlaç / Reseptör / Etki}} kullanımı, tiroid hormon salgılanmasını akut olarak {{c2::baskılayarak::İlaç / Reseptör / Etki}} etkili olur.",
+  "spot": "İyot, yüksek dozlarda tiroid hormon sentezini ve salınımını geçici olarak inhibe eder (Wolf-Chaikoff etkisi).",
+  "ayirici": [
+   {
+    "terim": "Perklorat",
+    "aciklama": "İyot uptake'ini inhibe eder."
+   },
+   {
+    "terim": "Propiltiyourasil",
+    "aciklama": "Periferik dönüşümü inhibe eder."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::06. Endokrin Sistem Farmakolojisi::01. Hipotalamus-Hipofiz, Tiroid ve Adrenal Korteks İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::06_Endokrin_Sistem_Farmakolojisi::01_Hipotalamus_Hipofiz_Tiroid_ve_Adrenal_Korteks_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-6B504053",
+  "anki_guid": "b:k:F[Yn2",
+  "upstream_nid": 1794056171767,
+  "status": "raw",
+  "text": "{{c1::Betametazon::İlaç / Reseptör / Etki}}, antiinflamatuvar aktivitesi en yüksek olan ve {{c2::uzun etkili::Farmakokinetik}} sınıfında yer alan bir glukokortikoiddir.",
+  "spot": "Betametazon ve deksametazon, mineralokortikoid etkileri yok denecek kadar az olan güçlü steroidlerdir.",
+  "ayirici": [
+   {
+    "terim": "Kortizol",
+    "aciklama": "En kısa etkili ve düşük güçlüdür."
+   },
+   {
+    "terim": "Prednizolon",
+    "aciklama": "Orta etkili steroiddir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::06. Endokrin Sistem Farmakolojisi::01. Hipotalamus-Hipofiz, Tiroid ve Adrenal Korteks İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::06_Endokrin_Sistem_Farmakolojisi::01_Hipotalamus_Hipofiz_Tiroid_ve_Adrenal_Korteks_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-4F288E3F",
+  "anki_guid": "rsoh1x{~mE",
+  "upstream_nid": 1794056171773,
+  "status": "raw",
+  "text": "{{c1::Fludrokortizon::İlaç / Reseptör / Etki}}, belirgin {{c2::su ve tuz tutucu::Mineralokortikoid}} etkisi nedeniyle mineralokortikoid replasmanında kullanılır.",
+  "spot": "Diğer glukokortikoidlerin aksine, fludrokortizonun antiinflamatuvar etkisi zayıf, mineralokortikoid etkisi çok yüksektir.",
+  "ayirici": [
+   {
+    "terim": "Deksametazon",
+    "aciklama": "Su tutucu etkisi yoktur."
+   },
+   {
+    "terim": "Kortizol",
+    "aciklama": "Hem gluko hem mineralokortikoid etkilidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::06. Endokrin Sistem Farmakolojisi::01. Hipotalamus-Hipofiz, Tiroid ve Adrenal Korteks İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::06_Endokrin_Sistem_Farmakolojisi::01_Hipotalamus_Hipofiz_Tiroid_ve_Adrenal_Korteks_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-2B874DE0",
+  "anki_guid": "O0H_W1?rZ>",
+  "upstream_nid": 1794056171778,
+  "status": "raw",
+  "text": "Metimazolün en ciddi yan etkisi olan {{c1::agranülositoz::Hematolojik Yan Etki}}, genellikle {{c2::reversibl::Klinik seyir}} bir tablodur.",
+  "spot": "İlaç kesildiğinde kemik iliği baskılanması düzelir, ancak tedavi sırasında ateş ve boğaz ağrısı mutlaka sorgulanmalıdır.",
+  "ayirici": [
+   {
+    "terim": "Purpurik döküntü",
+    "aciklama": "En sık görülen yan etkidir."
+   },
+   {
+    "terim": "Hepatit",
+    "aciklama": "Nadir görülen bir diğer yan etkidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::06. Endokrin Sistem Farmakolojisi::01. Hipotalamus-Hipofiz, Tiroid ve Adrenal Korteks İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::06_Endokrin_Sistem_Farmakolojisi::01_Hipotalamus_Hipofiz_Tiroid_ve_Adrenal_Korteks_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-592A4CE3",
+  "anki_guid": "Pt3BhZ+v5v",
+  "upstream_nid": 1794057250796,
+  "status": "raw",
+  "text": "Papiller tiroid kanserinde cerrahi sonrası {{c1::radyoaktif iyot ablasyonu::Klinik tanı / Belirteç / Tedavi}}, özellikle {{c2::agresif tümörler ve vasküler invazyon::Risk faktörü}} varlığında endikedir.",
+  "spot": "İyi diferansiye tümörler iyot tutma kapasitesine sahip oldukları için radyoaktif iyot tedavisine yanıt verirler.",
+  "ayirici": [
+   {
+    "terim": "Anaplastik kanser",
+    "aciklama": "Radyoaktif iyota dirençli, cerrahi tedavi zordur."
+   },
+   {
+    "terim": "Medüller kanser",
+    "aciklama": "Kalsitonin salgılar, radyoaktif iyot tutmaz."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::06. Endokrin Sistem Farmakolojisi::01. Hipotalamus-Hipofiz, Tiroid ve Adrenal Korteks İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::06_Endokrin_Sistem_Farmakolojisi::01_Hipotalamus_Hipofiz_Tiroid_ve_Adrenal_Korteks_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-3AA7C9D2",
+  "anki_guid": "Oq2b/9e$>u",
+  "upstream_nid": 1794658331138,
+  "status": "raw",
+  "text": "Doku kan akım hızının azalması (şok, hipotansiyon, miksödem) ilaçların {{c1::absorbsiyon hızını::Farmakokinetik parametre}} azaltırken, yüzey genişliğinin artması bu parametreyi {{c2::arttırır::Etki yönü}}.",
+  "spot": "Kan akımı, absorbe edilen ilacı uzaklaştırarak konsantrasyon farkını korur.",
+  "ayirici": [
+   {
+    "terim": "Absorbsiyonu azaltan durumlar",
+    "aciklama": "Şok, Hipotansiyon, KKY, Miksödem, Arter oklüzyonu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::06. Endokrin Sistem Farmakolojisi::01. Hipotalamus-Hipofiz, Tiroid ve Adrenal Korteks İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::06_Endokrin_Sistem_Farmakolojisi::01_Hipotalamus_Hipofiz_Tiroid_ve_Adrenal_Korteks_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-FC8359EA",
+  "anki_guid": "iW/{Fa%oQ",
+  "upstream_nid": 1794658838379,
+  "status": "raw",
+  "text": "Gebelikte uterus kasılmalarını durdurmak için kullanılan {{c1::Atosiban::İlaç / Reseptör / Etki}}, mekanizma olarak {{c2::oksitosin reseptör antagonisti::İlaç / Reseptör / Etki}} olarak görev yapar.",
+  "spot": "Atosiban, miyometriyumdaki oksitosin reseptörlerini bloke ederek uterusun kasılmasını engeller.",
+  "ayirici": [
+   {
+    "terim": "Nifedipin",
+    "aciklama": "Kalsiyum kanal blokörü"
+   },
+   {
+    "terim": "Terbutalin/Ritodrin",
+    "aciklama": "Beta2 agonist"
+   },
+   {
+    "terim": "COX İnhibitörleri",
+    "aciklama": "Prostaglandin sentezini azaltır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::06. Endokrin Sistem Farmakolojisi::01. Hipotalamus-Hipofiz, Tiroid ve Adrenal Korteks İlaçları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::01_Hipotalamus_Hipofiz_Aksı_Büyüme_Hormonu_ve_Prolaktin",
+   "tus_king::06_Farmakoloji::06_Endokrin_Sistem_Farmakolojisi::01_Hipotalamus_Hipofiz_Tiroid_ve_Adrenal_Korteks_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-01DE4C1D",
+  "anki_guid": "j1@&dbT3YQ",
+  "upstream_nid": 1794673428701,
+  "status": "raw",
+  "text": "{{c1::Pegvisomant::İlaç / Reseptör / Etki}}, akromegali tedavisinde {{c2::GH reseptörü::İlaç / Reseptör / Etki}} üzerinde antagonist etki göstererek IGF-1 salınımını baskılayan bir ajandır.",
+  "spot": "Pegvisomant, büyüme hormonu reseptörüne bağlanarak dimerizasyonu engeller ve sinyal iletimini durdurur.",
+  "ayirici": [
+   {
+    "terim": "Pasireotid",
+    "aciklama": "Somatostatin analoğu"
+   },
+   {
+    "terim": "Lanreotid",
+    "aciklama": "Somatostatin analoğu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::06. Endokrin Sistem Farmakolojisi::01. Hipotalamus-Hipofiz, Tiroid ve Adrenal Korteks İlaçları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-1AAB1351",
+  "anki_guid": "N4siyI^hZ&",
+  "upstream_nid": 1794673429188,
+  "status": "raw",
+  "text": "Adrenal bezde 20,22-desmolaz enzimini inhibe ederek medikal adrenalektomi yapan ilaç {{c1::aminoglutetimid::Klinik tanı / Belirteç / Tedavi}} iken, 11-beta hidroksilazı inhibe eden ilaç {{c2::metirapon::Klinik tanı / Belirteç / Tedavi}}tır.",
+  "spot": "Bu ilaçlar steroid sentez basamaklarını bloke ederek aşırı hormon üretimini engellemek amacıyla kullanılır.",
+  "ayirici": [
+   {
+    "terim": "Mitotan",
+    "aciklama": "Adrenal korteksi tahrip eder."
+   },
+   {
+    "terim": "Ketokonazol",
+    "aciklama": "Sitokrom p450 enzimlerini inhibe eder."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::06. Endokrin Sistem Farmakolojisi::01. Hipotalamus-Hipofiz, Tiroid ve Adrenal Korteks İlaçları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-8C43E168",
+  "anki_guid": "gDriv52[u[",
+  "upstream_nid": 1794673429821,
+  "status": "raw",
+  "text": "Adrenal korteks yetmezliği tedavisinde kullanılan {{c1::fludrokortizon::İlaç / Reseptör / Etki}}, yüksek oranda tuz ve su tutma potansiyeline sahiptir.",
+  "spot": "Mineralokortikoid reseptörleri üzerinden sodyum reabsorpsiyonunu ve potasyum atılımını tetikler.",
+  "ayirici": [
+   {
+    "terim": "Hidrokortizon",
+    "aciklama": "Glukokortikoid aktivitesi de olan ajan"
+   },
+   {
+    "terim": "Deksametazon",
+    "aciklama": "Güçlü antiinflamatuar sentetik steroid"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::06. Endokrin Sistem Farmakolojisi::01. Hipotalamus-Hipofiz, Tiroid ve Adrenal Korteks İlaçları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-BD14860B",
+  "anki_guid": "NfTAG.p$$b",
+  "upstream_nid": 1794673445451,
+  "status": "raw",
+  "text": "Metirapon, adrenal korteks steroid sentezinde {{c1::11-beta hidroksilaz::Enzim}} enzimini bloke ederek kortizol üretimini durdurur.",
+  "spot": "Öncü moleküllerin birikimine ve androjen sentezinin artışına yol açabilir.",
+  "ayirici": [
+   {
+    "terim": "Ketokonazol",
+    "aciklama": "Geniş spektrumlu antifungal ve steroid sentez inhibitörü"
+   },
+   {
+    "terim": "Mitotan",
+    "aciklama": "Adrenolitik ajan"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::06. Endokrin Sistem Farmakolojisi::01. Hipotalamus-Hipofiz, Tiroid ve Adrenal Korteks İlaçları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

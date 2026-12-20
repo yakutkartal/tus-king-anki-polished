@@ -1,0 +1,1923 @@
+[
+ {
+  "id": "TK-DAH-488E16E5",
+  "anki_guid": "Pwqu]L3)p*",
+  "upstream_nid": 1793886787360,
+  "status": "raw",
+  "text": "Solid organ maligniteleri (özellikle meme ve akciğer) seyrinde gelişen nefrotik sendrom tablolarında en olası patoloji {{c1::Membranöz glomerülonefrit::Nefropati}}'dir.",
+  "spot": "Maligniteye bağlı dolaşan immün komplekslerin glomerül bazal membranında birikmesi sonucu podosit hasarı ve masif proteinüri gelişir.",
+  "ayirici": [
+   {
+    "terim": "Minimal Değişiklik Hastalığı",
+    "aciklama": "Daha çok Hodgkin lenfoma ile ilişkilidir."
+   },
+   {
+    "terim": "Amiloidoz",
+    "aciklama": "Kronik inflamasyon veya plazma hücre diskrazilerinde görülür."
+   }
+  ],
+  "kodlama": "Solid organ = Membranöz (S-M)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-5AF64480",
+  "anki_guid": "P@Fhk<<6T&",
+  "upstream_nid": 1793886787415,
+  "status": "raw",
+  "text": "Membranöz glomerülonefritte gümüşleme boyası ile ışık mikroskobunda bazal membranda görülen karakteristik yapı {{c1::spike ve dome::Patolojik Görünüm}} görünümüdür.",
+  "spot": "Subepitelyal immün komplekslerin etrafında yeni bazal membran materyalinin (spike) oluşması.",
+  "ayirici": [
+   {
+    "terim": "MPGN",
+    "aciklama": "Bazal membranda çift kontur (tramvay rayı) görünümü."
+   },
+   {
+    "terim": "Diyabetik Nefropati",
+    "aciklama": "Kimmelstiel-Wilson nodülleri."
+   }
+  ],
+  "kodlama": "Membranöz = Mızrak (Spike)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-5F4D4A28",
+  "anki_guid": "L4ko45).~#",
+  "upstream_nid": 1793889629771,
+  "status": "raw",
+  "text": "İzole mikroskobik hematüri ve hafif proteinürisi olan, böbrek fonksiyonları normal ve görüntülemesi doğal olan asemptomatik hastada en uygun yaklaşım {{c1::Düzenli takip::Klinik Yönetim}} yapmaktır.",
+  "spot": "İnce bazal membran hastalığı veya benign seyirli hematüri olasılığı nedeniyle invaziv girişimlerden kaçınılması.",
+  "ayirici": [
+   {
+    "terim": "Renal biyopsi",
+    "aciklama": "Sadece progresif böbrek yetmezliği veya ağır proteinüri varlığında endikedir."
+   },
+   {
+    "terim": "ACE inhibitörü",
+    "aciklama": "Proteinüri belirgin değilse rutin başlanmaz."
+   }
+  ],
+  "kodlama": "Asemptomatik hematüri = İzlem.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-89327674",
+  "anki_guid": "dQOH6b*Tt",
+  "upstream_nid": 1793890775040,
+  "status": "raw",
+  "text": "Serum kompleman seviyelerinde düşüş saptanmayan, genellikle immün kompleks birikimi ile karakterize ancak kompleman tüketimi yapmayan glomerüler hastalık {{c1::IgA nefropatisi::Glomerüler hastalık}} olarak bilinir.",
+  "spot": "IgA nefropatisi, kompleman sistemini klasik yoldan aktive etmez, bu nedenle C3 ve C4 seviyeleri genellikle normaldir.",
+  "ayirici": [
+   {
+    "terim": "Post-streptokokkal GN",
+    "aciklama": "Hipokomplementemi yapar."
+   },
+   {
+    "terim": "MPGN",
+    "aciklama": "C3 düşüklüğü ile karakterizedir."
+   },
+   {
+    "terim": "Şant nefriti",
+    "aciklama": "Kompleman tüketimi izlenir."
+   }
+  ],
+  "kodlama": "IgA nefropatisi = Normal kompleman.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-311F96D5",
+  "anki_guid": "l+(4&HoAwH",
+  "upstream_nid": 1793897735458,
+  "status": "raw",
+  "text": "İnce glomerüler bazal membran hastalığı, genellikle {{c1::otozomal dominant::Genetik Geçiş}} geçişli bir patoloji olup, malarya gibi enfeksiyonlarla etiyolojik bir ilişkisi {{c2::yoktur::İlişki Durumu}}.",
+  "spot": "İnce bazal membran hastalığı tip IV kollajen gen mutasyonları (COL4A3/A4) ile ilişkilidir.",
+  "ayirici": [
+   {
+    "terim": "Minimal Değişiklik Hastalığı",
+    "aciklama": "Solunum yolu enfeksiyonları ile tetiklenebilir."
+   },
+   {
+    "terim": "Membranöz Glomerülopati",
+    "aciklama": "Kronik Hepatit B ile ilişkilidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-D2BC0D43",
+  "anki_guid": "bu*&7UUs[$",
+  "upstream_nid": 1793897939045,
+  "status": "raw",
+  "text": "Çocukluk çağında masif albüminüri ile seyreden minimal değişiklik hastalığında ışık mikroskobisinde {{c1::normal glomerüler bazal membran::Histopatolojik Bulgular}} izlenir.",
+  "spot": "Podosit ayak süreçlerinin silinmesi.",
+  "ayirici": [
+   {
+    "terim": "Kresentik GN",
+    "aciklama": "Hızlı ilerleyen böbrek yetmezliği"
+   },
+   {
+    "terim": "Amiloidoz",
+    "aciklama": "Kongo kırmızısı pozitifliği"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar",
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::01_İYE_Vezikoüreteral_Reflü_VUR_Tübülopatiler_ve_Pediatrik_GN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-4B47EF9A",
+  "anki_guid": "MS`}%P}XI{",
+  "upstream_nid": 1793898071200,
+  "status": "raw",
+  "text": "Yaygın ödem, hipoalbüminemi, hiperlipidemi ve masif proteinüri ile seyreden klinik tablo {{c1::nefrotik sendrom::Klinik Tablo}} olarak tanımlanır.",
+  "spot": "Glomerüler bazal membran hasarı sonucu protein kaybı, onkotik basıncı düşürerek ödeme neden olur.",
+  "ayirici": [
+   {
+    "terim": "Nefritik sendrom",
+    "aciklama": "Hematüri ön plandadır"
+   },
+   {
+    "terim": "Renal arter stenozu",
+    "aciklama": "Hipertansiyon ön plandadır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-7AF09E50",
+  "anki_guid": "Iw;uF/7&?~",
+  "upstream_nid": 1793898155667,
+  "status": "raw",
+  "text": "Hızlı ilerleyen böbrek yetmezliği ve hematüri ile başvuran hastada, biyopside {{c1::kresent (ekstrakapiller proliferasyon)::Histolojik bulgu}} saptanması en olası tanıdır.",
+  "spot": "Glomerüler bazal membran hasarı sonucu Bowman aralığına fibrin ve inflamatuvar hücrelerin sızması kresent oluşumuna yol açar.",
+  "ayirici": [
+   {
+    "terim": "Akut Tübüler Nekroz",
+    "aciklama": "İdrarda kahverengi granüler silendirler görülür."
+   },
+   {
+    "terim": "İnterstisyel Nefrit",
+    "aciklama": "Eozinofili eşlik edebilir."
+   }
+  ],
+  "kodlama": "Hızlı böbrek yetmezliği = Kresentik GN",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-C38009A8",
+  "anki_guid": "dG8Pb@Qm/E",
+  "upstream_nid": 1793898441751,
+  "status": "raw",
+  "text": "Glomerüler bazal membran altında (subepitelyal) immün kompleks birikimi ile karakterize, nefrotik sendromun en sık nedenlerinden biri {{c1::Membranöz::Glomerülonefrit Tipi}}'dir.",
+  "spot": "Bazal membranda 'spike and dome' görünümü oluşur.",
+  "ayirici": [
+   {
+    "terim": "Minimal değişiklik",
+    "aciklama": "İmmün kompleks yok"
+   },
+   {
+    "terim": "ANCA",
+    "aciklama": "Pauci-immün vaskülit"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-9F80BACD",
+  "anki_guid": "q*TeStdN$1",
+  "upstream_nid": 1793898441798,
+  "status": "raw",
+  "text": "Hızlı ilerleyen demans ve spongiform ensefalopati ile karakterize tablolarda beyin dokusunda biriken patolojik protein {{c1::prion proteini::Patolojik bulgu / Gen / Tümör}} yapısındadır.",
+  "spot": "Prion proteinleri, normal alfa-heliks yapısını kaybedip beta-tabakalı konformasyona geçerek beyinde agregatlar oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Alzheimer",
+    "aciklama": "Beta-amiloid plakları ve tau protein birikimi ile karakterize."
+   },
+   {
+    "terim": "Parkinson",
+    "aciklama": "Alfa-sinüklein içeren Lewy cisimciklerinin birikimi ile karakterize."
+   }
+  ],
+  "kodlama": "Prion = Proteinli enfeksiyon, süngerimsi beyin dokusu yapar.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-41AB5CC7",
+  "anki_guid": "qn?sZw]LlT",
+  "upstream_nid": 1793898562001,
+  "status": "raw",
+  "text": "Ağrılı bir uyaran sonrası gelişen, kısa süreli bilinç kaybı ve hızlı toparlanma ile seyreden tablo {{c1::vazovagal senkop::Klinik Tanı}} olarak değerlendirilir.",
+  "spot": "Vagal tonus artışı sonucu bradikardi ve vazodilatasyon gelişerek serebral perfüzyonun geçici azalmasıdır.",
+  "ayirici": [
+   {
+    "terim": "BT/Ekokardiyografi",
+    "aciklama": "Basit senkopta rutin endike değildir."
+   },
+   {
+    "terim": "Yatış",
+    "aciklama": "Basit senkopta genellikle gerekmez."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-A0FE0CCE",
+  "anki_guid": "kr>64.<~s<",
+  "upstream_nid": 1793954851594,
+  "status": "raw",
+  "text": "Goodpasture sendromunda bazal membrana karşı gelişen antikorlar {{c1::Tip II::Hipersensitivite tipi}} aşırı duyarlılık reaksiyonu ile doku hasarına yol açar.",
+  "spot": "Anti-GBM antikorları, glomerüler ve alveolar bazal membrandaki tip IV kollajen alfa-3 zincirine bağlanarak kompleman aktivasyonu ve nötrofil infiltrasyonu başlatır.",
+  "ayirici": [
+   {
+    "terim": "Tip II Reaksiyon",
+    "aciklama": "Antikor aracılı sitotoksisite"
+   },
+   {
+    "terim": "Tip IV Reaksiyon",
+    "aciklama": "T-hücre aracılı gecikmiş tip aşırı duyarlılık"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar",
+   "tus_king::11_Kucuk_Stajlar::09_Halk_Sağlığı_Biyoistatistik_Radyoloji_Acil_Tıp_ve_Adli_Tıp::01_Halk_Sağlığı_Epidemiyoloji_ve_Biyoistatistik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-4E0B7E2A",
+  "anki_guid": "c-58NMsLiD",
+  "upstream_nid": 1793954881898,
+  "status": "raw",
+  "text": "SLE'de böbrek tutulumunun (Lupus nefriti) en karakteristik idrar bulgusu, {{c1::teleskobik idrar::Patolojik bulgu / Gen / Tümör}} olarak adlandırılan; hematüri, lökositüri ve silendirlerin bir arada görülmesidir.",
+  "spot": "Teleskobik idrar, lupus nefritinde aktif böbrek hasarını gösteren hematüri ve silendirlerin karışımıdır.",
+  "ayirici": [
+   {
+    "terim": "Nefrotik sendrom",
+    "aciklama": "Masif proteinüri ve lipidüri ile karakterize tablodur."
+   },
+   {
+    "terim": "Akut tübüler nekroz",
+    "aciklama": "İdrarda kahverengi çamur silendirleri görülür."
+   }
+  ],
+  "kodlama": "Teleskobik = 'T'üm 'E'lemanlar (hematüri, lökositüri, silendir) bir arada.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-DFB54DD5",
+  "anki_guid": "G0#UAC..{9",
+  "upstream_nid": 1793955271679,
+  "status": "raw",
+  "text": "Denys-Drash sendromunda görülen {{c1::WT-1::Patolojik bulgu / Gen / Tümör}} mutasyonu, mezanjial skleroz ve gonad disgenezi ile karakterize bir tabloya neden olur.",
+  "spot": "Dominant-negatif mutasyonlar, WT-1 proteininin fonksiyonunu bozarak nefrotik sendrom ve gonadal gelişim kusurlarına yol açar.",
+  "ayirici": [
+   {
+    "terim": "Mezanjial skleroz",
+    "aciklama": "Erken başlangıçlı nefropati"
+   },
+   {
+    "terim": "Gonadal disgenezi",
+    "aciklama": "İnfertilite riski"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-02581D5E",
+  "anki_guid": "jx}vYLVIGe",
+  "upstream_nid": 1793955727150,
+  "status": "raw",
+  "text": "Miyelodisplastik sendromda nötrofillerde görülen, çekirdeğin iki loblu olduğu ancak segmentasyonun bozuk olduğu morfolojik anomaliye {{c1::Pseudo-Pelger-Huet::Hücre anomalisi}} denir.",
+  "spot": "Miyeloid serideki olgunlaşma defektleri.",
+  "ayirici": [
+   {
+    "terim": "Ring sideroblast",
+    "aciklama": "Demir yüklü mitokondrilerin çekirdek çevresinde birikimi"
+   },
+   {
+    "terim": "Dev megakaryosit",
+    "aciklama": "Displastik hematopoez bulgusu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-D0BDF404",
+  "anki_guid": "po`oO1`WhJ",
+  "upstream_nid": 1793956351672,
+  "status": "raw",
+  "text": "Membranöz glomerülonefrit vakalarının büyük çoğunluğunda, podositlerdeki {{c1::PLA2R::Patolojik bulgu / Gen / Tümör}} antijenine karşı gelişen otoantikorlar saptanır.",
+  "spot": "Podositlerdeki PLA2R antijenine karşı gelişen otoantikorlar, immün kompleks birikimiyle bazal membranı kalınlaştırır.",
+  "ayirici": [
+   {
+    "terim": "Membranoproliferatif GN",
+    "aciklama": "Subendotelyal depozitler ve tram-track görünümü izlenir."
+   },
+   {
+    "terim": "Minimal Değişiklik",
+    "aciklama": "Podosit ayak süreçlerinde silinme görülür ancak depozit yoktur."
+   }
+  ],
+  "kodlama": "PLA2R = Podositlerin Lazerle A2 Reseptörü (Antikor hedefi).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-1F8F9089",
+  "anki_guid": "zp;/Zg%@7(",
+  "upstream_nid": 1793956351698,
+  "status": "raw",
+  "text": "Diyabetik nefropatinin erken dönem histolojik bulgusu {{c1::glomerüler bazal membran kalınlaşması::Histopatolojik Bulgular}} iken, ileri dönemde {{c2::Kimmelstiel-Wilson::Lezyon}} nodülleri gelişir.",
+  "spot": "Hiperglisemiye bağlı bazal membran kalınlaşması, zamanla nodüler glomerülosklerozis ile böbrek yetmezliğine ilerler.",
+  "ayirici": [
+   {
+    "terim": "Nodüler Skleroz",
+    "aciklama": "Kimmelstiel-Wilson nodülleri diyabet için patognomoniktir."
+   },
+   {
+    "terim": "Diffüz Skleroz",
+    "aciklama": "Diyabetik nefropatide en sık görülen histolojik bulgudur."
+   }
+  ],
+  "kodlama": "KW = Kimmelstiel-Wilson, Diyabetin 'K'ralı (Nodül).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-FB8B0840",
+  "anki_guid": "odaQxlp`Z;",
+  "upstream_nid": 1793956351758,
+  "status": "raw",
+  "text": "Fokal segmental glomerüloskleroz (FSGS) tanısında, glomerüllerin sadece bir kısmının ve bu glomerüllerin de sadece bazı segmentlerinin tutulması {{c1::skleroz::Histopatolojik Bulgular}} ile karakterizedir.",
+  "spot": "Glomerüllerin sadece bir kısmında skleroz gelişmesi, podosit hasarı ve proteinüri ile karakterize bir tablodur.",
+  "ayirici": [
+   {
+    "terim": "Minimal Değişiklik",
+    "aciklama": "Işık mikroskobunda normal, elektron mikroskobunda podosit silinmesi vardır."
+   },
+   {
+    "terim": "Membranöz GN",
+    "aciklama": "Diffüz bazal membran kalınlaşması ile karakterizedir."
+   }
+  ],
+  "kodlama": "FSGS = Fokal (bazı glomerüller) + Segmental (glomerülün bir kısmı).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-F0CFA0F7",
+  "anki_guid": "M)oQI*j{t.",
+  "upstream_nid": 1793956381782,
+  "status": "raw",
+  "text": "Erişkinlerde en sık görülen nefrotik sendrom nedeni {{c1::fokal segmental glomerüloskleroz::Patolojik bulgu / Gen / Tümör}} olarak kabul edilir.",
+  "spot": "Podosit hasarı ve skleroz gelişimi, erişkinlerde nefrotik sendromun en sık görülen nedenidir.",
+  "ayirici": [
+   {
+    "terim": "Membranöz GN",
+    "aciklama": "Erişkinlerde en sık görülen ikinci nefrotik sendromdur."
+   },
+   {
+    "terim": "Minimal Değişiklik",
+    "aciklama": "Çocuklarda en sık görülen nefrotik sendromdur."
+   }
+  ],
+  "kodlama": "FSGS = Erişkinlerde en sık (Siyahilerde daha sık).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::03_Glomerülonefritler_Tübülointerstisyel_ve_Vasküler_Böbrek_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-D1E10127",
+  "anki_guid": "MFx)O|uMO2",
+  "upstream_nid": 1793956381807,
+  "status": "raw",
+  "text": "Membranoproliferatif glomerülonefrit tip 1'de görülen 'tramvay rayı' manzarası, {{c1::mezanjiyal interpozisyon::Patolojik süreç}} sonucu bazal membranın çift konturlu görünmesiyle oluşur.",
+  "spot": "Mezanjiyal hücrelerin kapiller lümen ile bazal membran arasına girmesiyle bazal membran ikiye ayrılmış gibi görünür.",
+  "ayirici": [
+   {
+    "terim": "Tip 1",
+    "aciklama": "Subendotelyal depozitler"
+   },
+   {
+    "terim": "Tip 2",
+    "aciklama": "Dens depozit hastalığı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-E488199C",
+  "anki_guid": "eUGb:%c/jl",
+  "upstream_nid": 1793956381820,
+  "status": "raw",
+  "text": "Hızlı ilerleyen (kresentik) glomerülonefritlerde histolojik olarak en önemli tanısal bulgu {{c1::parietal epitel hücre proliferasyonu::Patolojik bulgu}} ile oluşan kresentlerdir.",
+  "spot": "Bowman aralığına fibrin ve makrofajların sızması, parietal epitel hücrelerini uyararak kresent formasyonunu tetikler.",
+  "ayirici": [
+   {
+    "terim": "Kresent",
+    "aciklama": "Bowman kapsülünde yarım ay şeklinde hücre birikimi"
+   },
+   {
+    "terim": "Klinik",
+    "aciklama": "Hızlı böbrek yetmezliği"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-6C954169",
+  "anki_guid": "lw1dzl~^P(",
+  "upstream_nid": 1793956381833,
+  "status": "raw",
+  "text": "Goodpasture sendromunda bazal membrana karşı gelişen otoantikorlar, tip 4 kolajenin {{c1::alfa-3 zinciri::Moleküler yapı}} bölgesine bağlanır.",
+  "spot": "Anti-GBM antikorları hem glomerüler bazal membrana hem de alveoler bazal membrana bağlanarak hasar oluşturur.",
+  "ayirici": [
+   {
+    "terim": "İmmünfloresan",
+    "aciklama": "Lineer (çizgisel) IgG ve C3 birikimi"
+   },
+   {
+    "terim": "Klinik",
+    "aciklama": "Pulmoner hemoraji ve glomerülonefrit"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-9B43A4E2",
+  "anki_guid": "I-0.F=R(eG",
+  "upstream_nid": 1793956381846,
+  "status": "raw",
+  "text": "Membranöz glomerülonefrit patogenezinde {{c1::fosfolipaz A2 reseptörü::Patolojik bulgu / Gen / Tümör}} hedef alınarak podosit hasarı ve bazal membran kalınlaşması gelişir.",
+  "spot": "Podositlerdeki PLA2R reseptörlerine karşı gelişen antikorlar, kompleman aktivasyonu ile bazal membranı kalınlaştırır.",
+  "ayirici": [
+   {
+    "terim": "FSGS",
+    "aciklama": "Podosit hasarı sonucu skleroz gelişir."
+   },
+   {
+    "terim": "Minimal Değişiklik",
+    "aciklama": "Podosit ayak süreçlerinde silinme izlenir."
+   }
+  ],
+  "kodlama": "Membranöz = Bazal membran kalınlaşması (Spike ve dome).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-EAD0D2C8",
+  "anki_guid": "eE|VAAT%Jn",
+  "upstream_nid": 1793956381859,
+  "status": "raw",
+  "text": "Poststreptokoksik glomerülonefritte immünfloresan incelemede bazal membran boyunca {{c1::granüler::İmmünfloresan patern}} tarzda IgG ve C3 birikimi izlenir.",
+  "spot": "Dolaşımdaki immün komplekslerin glomerüllere oturması sonucu gelişen tip 3 hipersensitivite reaksiyonudur.",
+  "ayirici": [
+   {
+    "terim": "Elektron mikroskobu",
+    "aciklama": "Subepitelyal hörgüçler (humps)"
+   },
+   {
+    "terim": "Klinik",
+    "aciklama": "Boğaz enfeksiyonundan 2-3 hafta sonra hematüri"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar",
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::01_İYE_Vezikoüreteral_Reflü_VUR_Tübülopatiler_ve_Pediatrik_GN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-9F117A2D",
+  "anki_guid": "w6$B]>!A65",
+  "upstream_nid": 1793956381873,
+  "status": "raw",
+  "text": "IgA nefropatisinde immünfloresan incelemede {{c1::mezanjiyum::Anatomik bölge}} bölgesinde yoğun IgA birikimi saptanır.",
+  "spot": "Üst solunum yolu enfeksiyonu ile eş zamanlı gelişen hematüri en tipik klinik sunumdur.",
+  "ayirici": [
+   {
+    "terim": "Berger hastalığı",
+    "aciklama": "IgA nefropatisinin diğer adı"
+   },
+   {
+    "terim": "Işık mikroskobu",
+    "aciklama": "Mezanjiyal proliferasyon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-35C8A930",
+  "anki_guid": "q`DaAor/PE",
+  "upstream_nid": 1793956381886,
+  "status": "raw",
+  "text": "Dens depozit hastalığında (MPGN tip 2) kompleman sisteminin {{c1::alternatif::Kompleman yolu}} yolu sürekli aktive olur.",
+  "spot": "C3 nefritik faktörün alternatif yolu sürekli aktive etmesi, bazal membranda yoğun depozit birikimine yol açar.",
+  "ayirici": [
+   {
+    "terim": "MPGN Tip 1",
+    "aciklama": "Klasik yol aktivasyonu ve subendotelyal depozitler vardır."
+   },
+   {
+    "terim": "Post-streptokokal GN",
+    "aciklama": "Hump şeklinde subepitelyal depozitler izlenir."
+   }
+  ],
+  "kodlama": "Dens = Yoğun (Elektron yoğun depozit).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-0A8021FE",
+  "anki_guid": "GeUR=e4Szc",
+  "upstream_nid": 1793956381899,
+  "status": "raw",
+  "text": "Pauci-immün kresentik glomerülonefritlerde immünfloresan inceleme genellikle {{c1::negatif::İmmünfloresan sonuç}} olarak rapor edilir.",
+  "spot": "İmmün kompleks birikimi olmaksızın gelişen kresentik GN, genellikle ANCA ilişkili vaskülitlerin bir parçasıdır.",
+  "ayirici": [
+   {
+    "terim": "Anti-GBM Hastalığı",
+    "aciklama": "Lineer immünfloresan boyanma izlenir."
+   },
+   {
+    "terim": "Lupus Nefriti",
+    "aciklama": "Full house immünfloresan boyanma izlenir."
+   }
+  ],
+  "kodlama": "Pauci = Fakir (İmmün kompleks fakiri).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-93D09BB3",
+  "anki_guid": "m{7k:`%Uau",
+  "upstream_nid": 1793956381912,
+  "status": "raw",
+  "text": "FSGS patogenezinde podositlerin yapısal bütünlüğünü sağlayan {{c1::TRPC6::Patolojik bulgu / Gen / Tümör}} genindeki mutasyonlar kalıtsal formlara neden olabilir.",
+  "spot": "Podositlerin yapısal bütünlüğünü sağlayan TRPC6 genindeki mutasyonlar, kalıtsal FSGS formlarına neden olur.",
+  "ayirici": [
+   {
+    "terim": "NPHS1",
+    "aciklama": "Nefrin proteini mutasyonu (Konjenital nefrotik sendrom)."
+   },
+   {
+    "terim": "NPHS2",
+    "aciklama": "Podosin proteini mutasyonu (Steroid dirençli nefrotik sendrom)."
+   }
+  ],
+  "kodlama": "TRPC6 = Podosit iskeletini bozan genetik mutasyon.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-2CEFF446",
+  "anki_guid": "mxk[2m~Xb.",
+  "upstream_nid": 1793956381925,
+  "status": "raw",
+  "text": "Glomerülonefritlerde 'hörgüç' (hump) görünümü elektron mikroskobunda {{c1::subepitelyal::Anatomik bölge}} alanda izlenen immün kompleks birikimlerini ifade eder.",
+  "spot": "Akut poststreptokoksik glomerülonefritin en karakteristik elektron mikroskobik bulgusudur.",
+  "ayirici": [
+   {
+    "terim": "Subendotelyal",
+    "aciklama": "MPGN tip 1"
+   },
+   {
+    "terim": "Subepitelyal",
+    "aciklama": "Poststreptokoksik GN"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-DE943B03",
+  "anki_guid": "g0@s8tiLOm",
+  "upstream_nid": 1793956381939,
+  "status": "raw",
+  "text": "Minimal değişiklik hastalığı, çocukluk çağında görülen nefrotik sendromların %80'inden fazlasını oluşturan {{c1::primer::Hastalık tipi}} bir glomerülopatidir.",
+  "spot": "Çocukluk çağında nefrotik sendromun en sık nedeni olup, steroid tedavisine mükemmel yanıt verir.",
+  "ayirici": [
+   {
+    "terim": "FSGS",
+    "aciklama": "Çocuklarda steroid dirençli nefrotik sendromun sık nedenidir."
+   },
+   {
+    "terim": "Membranöz GN",
+    "aciklama": "Çocuklarda nadir görülen bir nefrotik sendromdur."
+   }
+  ],
+  "kodlama": "Minimal = Steroid ile minimal sürede iyileşir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar",
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::01_İYE_Vezikoüreteral_Reflü_VUR_Tübülopatiler_ve_Pediatrik_GN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-62E263CD",
+  "anki_guid": "b>5`qVA9qy",
+  "upstream_nid": 1793956381952,
+  "status": "raw",
+  "text": "Fokal segmental glomerülosklerozda lezyonlar tüm glomerülleri değil, sadece {{c1::bir kısmını::Patolojik dağılım}} etkilediği için 'fokal' olarak adlandırılır.",
+  "spot": "Sklerozun glomerülün sadece bir segmentinde sınırlı kalması 'segmental' terimini açıklar.",
+  "ayirici": [
+   {
+    "terim": "Global skleroz",
+    "aciklama": "Tüm glomerülün skleroz olması"
+   },
+   {
+    "terim": "Segmental",
+    "aciklama": "Glomerülün bir kısmının skleroz olması"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-90B31449",
+  "anki_guid": "M~O`KyM@c_",
+  "upstream_nid": 1793956408557,
+  "status": "raw",
+  "text": "Fokal segmental glomerüloskleroz (FSGS) etiyolojisinde {{c1::HIV enfeksiyonu::Etiyoloji}}, eroin kullanımı ve obezite gibi faktörler önemli rol oynar.",
+  "spot": "HIV enfeksiyonu, podosit hasarını tetikleyerek kollapsan tip FSGS gelişimine yol açar.",
+  "ayirici": [
+   {
+    "terim": "Eroin kullanımı",
+    "aciklama": "FSGS ile ilişkili nefrotik sendrom yapar."
+   },
+   {
+    "terim": "Obezite",
+    "aciklama": "Hiperfiltrasyon sonucu sekonder FSGS gelişir."
+   }
+  ],
+  "kodlama": "HIV = Kollapsan tip FSGS (En agresif form).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-CF3F1586",
+  "anki_guid": "law7qPbnCW",
+  "upstream_nid": 1793956438624,
+  "status": "raw",
+  "text": "Kresentik glomerülonefritte, Bowman aralığında biriken {{c1::fibrin::Molekül}} ve epitel hücreleri kresent oluşumunu sağlar.",
+  "spot": "Bowman aralığına sızan fibrin, epitel hücrelerini aktive ederek kresent oluşumuna ve böbrek yetmezliğine neden olur.",
+  "ayirici": [
+   {
+    "terim": "Membranöz GN",
+    "aciklama": "Kresent oluşumu beklenmez."
+   },
+   {
+    "terim": "Minimal Değişiklik",
+    "aciklama": "Kresent oluşumu görülmez."
+   }
+  ],
+  "kodlama": "Kresent = Ay dede (Bowman aralığında epitel proliferasyonu).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-D391F317",
+  "anki_guid": "MlBLD[VZDd",
+  "upstream_nid": 1793956438638,
+  "status": "raw",
+  "text": "Membranöz glomerülonefritte elektron mikroskobunda bazal membran üzerinde {{c1::spike::Mikroskobik bulgu}} tarzı çıkıntılar izlenir.",
+  "spot": "Subepitelyal immün kompleks birikimi, bazal membran materyalinin bu komplekslerin etrafında büyümesine yol açar.",
+  "ayirici": [
+   {
+    "terim": "Nefrotik sendrom",
+    "aciklama": "Membranöz glomerülonefritin en sık klinik sunumudur"
+   },
+   {
+    "terim": "İmmün kompleks",
+    "aciklama": "Depozitlerin temel yapısıdır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-134A7ECB",
+  "anki_guid": "F6OBX[xgKF",
+  "upstream_nid": 1793956471617,
+  "status": "raw",
+  "text": "Çocukluk çağında böbrek yetmezliğine yol açan, nefronofitizis ile ilişkili genetik mutasyon {{c1::NPHP::Patolojik bulgu / Gen / Tümör}} gen ailesidir.",
+  "spot": "Siliyer protein defektleri sonucu gelişen, böbrek kortikomedüller bileşkede kistlerle seyreden genetik hastalıktır.",
+  "ayirici": [
+   {
+    "terim": "Polikistik böbrek",
+    "aciklama": "Erişkin yaşta dev kistlerle seyreden otozomal dominant hastalık."
+   },
+   {
+    "terim": "Medüller sünger böbrek",
+    "aciklama": "Toplayıcı kanal dilatasyonu ile karakterize, taş oluşumuna yatkınlık yapan durum."
+   }
+  ],
+  "kodlama": "NPHP = Nefronun PH'ı (pH) bozulur, böbrek yetmezliği başlar.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-5D84899C",
+  "anki_guid": "Dc_XRo-1Po",
+  "upstream_nid": 1793956651744,
+  "status": "raw",
+  "text": "Astrositomlarda izlenen ve glial fibrillerin yoğun birikimini temsil eden yapıya {{c1::Rosenthal lifi::Patolojik yapı}} denir.",
+  "spot": "Pilositik astrositom gibi yavaş büyüyen tümörlerde sıkça gözlenen karakteristik bir bulgudur.",
+  "ayirici": [
+   {
+    "terim": "Pilositik Astrositom",
+    "aciklama": "WHO derece 1 tümör"
+   },
+   {
+    "terim": "GFAP",
+    "aciklama": "Astrositik köken belirteci"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-B2129969",
+  "anki_guid": "D7J?G0_gY8",
+  "upstream_nid": 1793959013153,
+  "status": "raw",
+  "text": "Bülloz pemfigoid lezyonlarında direkt immünofloresan yöntemi ile dermoepidermal bileşke boyunca {{c1::lineer::İmmünofloresan deseni}} hatta IgG ve C3 birikimi saptanır.",
+  "spot": "Bazal membran zonu boyunca düzgün dizilim gösteren hemidesmozom antijenlerine IgG tutunması kesintisiz çizgi şeklinde görünüm verir.",
+  "ayirici": [
+   {
+    "terim": "Dermatitis Herpetiformis",
+    "aciklama": "Papilla uçlarında granüler IgA"
+   },
+   {
+    "terim": "Pemphigus Vulgaris",
+    "aciklama": "Epidermal intersellüler balık ağı IgG"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-8778BAED",
+  "anki_guid": "Rj4WBVN@&E",
+  "upstream_nid": 1794003541971,
+  "status": "raw",
+  "text": "Diyabetik nefropatiye spesifik olan histolojik bulgu {{c1::Kimmelstiel-Wilson lezyonu::Klinik tanı / Belirteç / Tedavi}} olarak bilinen {{c2::nodüler glomerüloskleroz::Klinik tanı / Belirteç / Tedavi}} tablosudur.",
+  "spot": "Diyabetik nefropati, glomerüler bazal membran kalınlaşması ve mezanjiyal matriks artışı ile ilerler.",
+  "ayirici": [
+   {
+    "terim": "Nodüler glomerüloskleroz",
+    "aciklama": "Diyabetik nefropati için patognomoniktir."
+   },
+   {
+    "terim": "Diffüz glomerüloskleroz",
+    "aciklama": "Diyabette daha sık görülen ancak spesifik olmayan bulgudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-B1A95BF8",
+  "anki_guid": "E3t!_{)xR>",
+  "upstream_nid": 1794003541981,
+  "status": "raw",
+  "text": "Böbrek nakli sonrası nüks etme riski en yüksek olan glomerülonefrit {{c1::dens deposit hastalığı (MPGN tip 2)::Glomerüler hastalık}} iken, graft kaybına yol açma riski en yüksek olan {{c2::FSGS::Glomerüler hastalık}}'dir.",
+  "spot": "FSGS, nakil sonrası hızlı nüks etme ve greft kaybına yol açma potansiyeli yüksek bir hastalıktır.",
+  "ayirici": [
+   {
+    "terim": "MPGN tip 2",
+    "aciklama": "Nüks riski en yüksek."
+   },
+   {
+    "terim": "FSGS",
+    "aciklama": "Graft kaybı riski en yüksek."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar",
+   "tus_king::09_Genel_Cerrahi::08_Karın_Duvarı_Kasık_Fıtıkları_ve_Transplantasyon::02_Organ_Nakli_İmmünolojisi_Böbrek_ve_Karaciğer_Transplantasyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A31EB728",
+  "anki_guid": "ix5O$x&pRG",
+  "upstream_nid": 1794003571821,
+  "status": "raw",
+  "text": "Membranoproliferatif glomerülonefrit Tip 1'de bazal membranda {{c1::tramvay izi::Görünüm}} izlenirken, Tip 2'de (Dense Depozit Hastalığı) bazal membran {{c2::kurdele gibi::Görünüm}} kalınlaşır.",
+  "spot": "MPGN Tip 1'de subendotelyal depozitler ve mezanjiyal interpozisyon, Tip 2'de ise bazal membran içinde yoğun depozitler görülür.",
+  "ayirici": [
+   {
+    "terim": "Tip 1",
+    "aciklama": "Tramvay izi (çift kontur)."
+   },
+   {
+    "terim": "Tip 2",
+    "aciklama": "Kurdele gibi kalınlaşma (Dense Depozit)."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-BEB59FFC",
+  "anki_guid": "cQ!+_D-rd{",
+  "upstream_nid": 1794003571835,
+  "status": "raw",
+  "text": "Üst solunum yolu enfeksiyonundan 1-2 gün sonra gelişen hematüri {{c1::IgA nefropatisi::Klinik tanı / Belirteç / Tedavi}} ile uyumluyken, 1-3 hafta sonra gelişen hematüri {{c2::poststreptokoksik glomerülonefrit::Klinik tanı / Belirteç / Tedavi}} lehinedir.",
+  "spot": "IgA nefropatisi 'erken' nefrit, poststreptokoksik glomerülonefrit ise 'geç' nefrit olarak adlandırılır.",
+  "ayirici": [
+   {
+    "terim": "IgA nefropatisi",
+    "aciklama": "Senkron enfeksiyon ile başlar."
+   },
+   {
+    "terim": "PSGN",
+    "aciklama": "Enfeksiyondan haftalar sonra başlar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar",
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::01_İYE_Vezikoüreteral_Reflü_VUR_Tübülopatiler_ve_Pediatrik_GN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-6ECC28D4",
+  "anki_guid": "wlk,gI_:m<",
+  "upstream_nid": 1794003571844,
+  "status": "raw",
+  "text": "Goodpasture sendromunda bazal membrana karşı gelişen {{c1::anti-GBM::Klinik tanı / Belirteç / Tedavi}} antikorları, immünfloresan incelemede {{c2::lineer::Görünüm}} birikim paterni gösterir.",
+  "spot": "Anti-GBM antikorları bazal membrana lineer şekilde bağlanarak kresentik glomerülonefrit ve akciğer kanamasına neden olur.",
+  "ayirici": [
+   {
+    "terim": "IgA Nefropatisi",
+    "aciklama": "Mezangial granüler birikim izlenir."
+   },
+   {
+    "terim": "Membranöz GN",
+    "aciklama": "Subepitelyal granüler birikim izlenir."
+   }
+  ],
+  "kodlama": "Lineer = Goodpasture (Akciğer + Böbrek).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-3E824BD0",
+  "anki_guid": "i.y)9CJo=L",
+  "upstream_nid": 1794003571849,
+  "status": "raw",
+  "text": "MPGN Tip 2 (Dense Depozit Hastalığı) hastalarında dolaşımda {{c1::C3 nefritik faktör::Antikor}} adı verilen ve kompleman sistemini sürekli aktive eden {{c2::IgG::İmmünglobulin}} tipi antikorlar bulunur.",
+  "spot": "C3 nefritik faktör, C3 konvertazı sürekli aktive ederek kompleman tüketimine ve doku hasarına yol açar.",
+  "ayirici": [
+   {
+    "terim": "MPGN Tip 1",
+    "aciklama": "İmmün kompleks birikimi ile karakterizedir."
+   },
+   {
+    "terim": "Post-strep GN",
+    "aciklama": "Geçici kompleman düşüklüğü ile seyreder."
+   }
+  ],
+  "kodlama": "Tip 2 = Dense deposit (C3 nefritik faktör).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-37D5511F",
+  "anki_guid": "O1d$o:VXPV",
+  "upstream_nid": 1794003571859,
+  "status": "raw",
+  "text": "Hızlı ilerleyen glomerülonefrit (RPGN) patolojisinde Bowman kapsülünde {{c1::kresent::Klinik tanı / Belirteç / Tedavi}} oluşumu izlenir ve bu durum {{c2::renal fonksiyon kaybı::Klinik}} ile karakterizedir.",
+  "spot": "Kresentler, Bowman kapsülünde epitel hücre proliferasyonu ve fibrin birikimi sonucu oluşur.",
+  "ayirici": [
+   {
+    "terim": "Kresent",
+    "aciklama": "RPGN'nin histolojik tanımıdır."
+   },
+   {
+    "terim": "Renal fonksiyon kaybı",
+    "aciklama": "Hızlı seyir gösterir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-1281AAD9",
+  "anki_guid": "m^+tmO|F+{",
+  "upstream_nid": 1794003571868,
+  "status": "raw",
+  "text": "IgA nefropatisinde serum kompleman düzeyleri genellikle {{c1::normal::Düzey}} iken, {{c2::MPGN Tip 1::Klinik tanı / Belirteç / Tedavi}} hastalarında kompleman düzeylerinde düşüş beklenir.",
+  "spot": "IgA nefropatisinde kompleman aktivasyonu sistemik değil lokal olduğu için serum düzeyleri etkilenmez.",
+  "ayirici": [
+   {
+    "terim": "Post-strep GN",
+    "aciklama": "C3 düşüktür, C4 normaldir."
+   },
+   {
+    "terim": "SLE Nefriti",
+    "aciklama": "C3 ve C4 düşüktür."
+   }
+  ],
+  "kodlama": "IgA = Kompleman normal.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-328ADA20",
+  "anki_guid": "LHhZL:gZ#g",
+  "upstream_nid": 1794003571873,
+  "status": "raw",
+  "text": "Böbrek nakli sonrası en sık nüks eden glomerülopati {{c1::MPGN Tip 2::Klinik tanı / Belirteç / Tedavi}} iken, en sık greft kaybına neden olan hastalık {{c2::fokal segmental glomerüloskleroz::Klinik tanı / Belirteç / Tedavi}} olarak bilinir.",
+  "spot": "MPGN Tip 2'nin nüksü çok sıktır ancak FSGS daha agresif bir greft kaybı sürecine girer.",
+  "ayirici": [
+   {
+    "terim": "MPGN Tip 2",
+    "aciklama": "En sık nüks."
+   },
+   {
+    "terim": "FSGS",
+    "aciklama": "En sık greft kaybı."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar",
+   "tus_king::09_Genel_Cerrahi::08_Karın_Duvarı_Kasık_Fıtıkları_ve_Transplantasyon::02_Organ_Nakli_İmmünolojisi_Böbrek_ve_Karaciğer_Transplantasyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-0BB7863E",
+  "anki_guid": "PS[[$P#D&",
+  "upstream_nid": 1794003571907,
+  "status": "raw",
+  "text": "Minimal değişiklik hastalığında ışık mikroskobunda {{c1::normal::Görünüm}} glomerüller izlenirken, elektron mikroskobunda {{c2::podosit ayak süreç silinmesi::Hücre tipi}} saptanır.",
+  "spot": "Podosit ayak süreçlerinin silinmesi, seçici proteinüriye yol açan temel yapısal bozukluktur.",
+  "ayirici": [
+   {
+    "terim": "FSGS",
+    "aciklama": "Segmental skleroz ve podosit kaybı izlenir."
+   },
+   {
+    "terim": "Membranöz GN",
+    "aciklama": "Bazal membran kalınlaşması izlenir."
+   }
+  ],
+  "kodlama": "Minimal değişiklik = Işık mikroskobu normal.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-CB2F4A97",
+  "anki_guid": "uY!XO^Kg0l",
+  "upstream_nid": 1794003601752,
+  "status": "raw",
+  "text": "Goodpasture sendromunda {{c1::anti-GBM::Klinik tanı / Belirteç / Tedavi}} antikorları {{c2::tip IV kollajen::Hedef Antijen}} yapısına karşı gelişerek kresentik glomerülonefrit ve pulmoner hemorajiye yol açar.",
+  "spot": "Tip 4 kollajene karşı gelişen otoantikorlar, hem glomerüler bazal membranı hem de alveoler membranı tahrip eder.",
+  "ayirici": [
+   {
+    "terim": "Wegener",
+    "aciklama": "ANCA pozitiftir, üst solunum yolu tutulumu sıktır."
+   },
+   {
+    "terim": "Mikroskobik Polianjiit",
+    "aciklama": "ANCA pozitiftir, immün kompleks yoktur."
+   }
+  ],
+  "kodlama": "Goodpasture = Böbrek + Akciğer (Lineer IgG).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-E8B53DCE",
+  "anki_guid": "G9z!i3v[PU",
+  "upstream_nid": 1794003601756,
+  "status": "raw",
+  "text": "Diyabetik nefropatinin en karakteristik patolojik bulgusu olan {{c1::Kimmelstiel-Wilson::Lezyon}} nodülleri, {{c2::diffüz glomerüloskleroz::Klinik tanı / Belirteç / Tedavi}} zemininde gelişen nodüler bir yapıdır.",
+  "spot": "Hiperglisemiye bağlı bazal membran kalınlaşması ve mezanjiyal matriks artışı ile karakterizedir.",
+  "ayirici": [
+   {
+    "terim": "Minimal değişiklik hastalığı",
+    "aciklama": "Nefrotik sendromun çocuklardaki en sık nedeni"
+   },
+   {
+    "terim": "Membranöz glomerülonefrit",
+    "aciklama": "Erişkinde nefrotik sendrom nedeni"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-37086A63",
+  "anki_guid": "Ojuv5jh>>.",
+  "upstream_nid": 1794003601783,
+  "status": "raw",
+  "text": "Granülomatöz polianjitte böbrekte en sık görülen patoloji {{c1::fokal segmental nekrotizan::Klinik tanı / Belirteç / Tedavi}} glomerülonefrit olup, hastalık {{c2::ANCA::Antikor}} ilişkili bir vaskülittir.",
+  "spot": "Küçük damarları tutan nekrotizan vaskülit, hızlı ilerleyen böbrek yetmezliğine neden olabilir.",
+  "ayirici": [
+   {
+    "terim": "Diffüz proliferatif GN",
+    "aciklama": "SLE ile ilişkili"
+   },
+   {
+    "terim": "Membranöz GN",
+    "aciklama": "Nefrotik sendrom nedeni"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-9D9AD810",
+  "anki_guid": "p=_8L!C,q:",
+  "upstream_nid": 1794003639287,
+  "status": "raw",
+  "text": "Hızlı ilerleyen glomerülonefrit (RPGN) nedenlerinden {{c1::Goodpasture sendromunda::Klinik tanı / Belirteç / Tedavi}} immünfloresan incelemede {{c2::lineer::Klinik tanı / Belirteç / Tedavi}} tarzda birikim görülür.",
+  "spot": "Bazal membran hasarı sonucu oluşan kresentler, glomerüler filtrasyon bariyerini hızla bozarak yetmezlik yapar.",
+  "ayirici": [
+   {
+    "terim": "Tip 2 RPGN (İmmün Kompleks)",
+    "aciklama": "İmmünfloresanda granüler birikim izlenir."
+   },
+   {
+    "terim": "Tip 3 RPGN (Pauci-immün)",
+    "aciklama": "ANCA pozitifliği ile seyreden vaskülit tablosudur."
+   }
+  ],
+  "kodlama": "Goodpasture: Lineer birikim = Anti-GBM antikoru.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-AFC8449E",
+  "anki_guid": "kb)YXTo:SI",
+  "upstream_nid": 1794004711634,
+  "status": "raw",
+  "text": "Goodpasture sendromu, {{c1::tip 4 kollajen::Protein}} alfa 3 zincirine karşı gelişen antikorlar nedeniyle {{c2::diffüz alveoler kanama::Klinik tanı / Belirteç / Tedavi}} ve kresentik glomerülonefrit ile seyreder.",
+  "spot": "Tip dört kollajen alfa üç zincirine bağlanan otoantikorlar glomerül ve alveol bazal membranını yıkarak kanamaya yol açar.",
+  "ayirici": [
+   {
+    "terim": "Wegener granülomu",
+    "aciklama": "ANCA pozitifliği ile giden üst ve alt solunum yolu vaskülitidir."
+   },
+   {
+    "terim": "Goodpasture sendromu",
+    "aciklama": "Lineer immünfloresans boyanma ile karakteristiktir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-5960CF2E",
+  "anki_guid": "mRhp0Wt^:y",
+  "upstream_nid": 1794005641785,
+  "status": "raw",
+  "text": "{{c1::Goodpasture sendromu::Vaskülit}}, {{c2::anti-glomerüler bazal membran::Klinik tanı / Belirteç / Tedavi}} antikorları ile karakterize, akciğer ve böbrek tutulumu yapan bir hastalıktır.",
+  "spot": "Böbrek biyopsisinde lineer immün depolanma görülmesi tanısaldır.",
+  "ayirici": [
+   {
+    "terim": "Granülomatöz polianjit",
+    "aciklama": "Pauci-immün (depolanma yok)"
+   },
+   {
+    "terim": "SLE",
+    "aciklama": "Kompleman düşüklüğü ve immün kompleks birikimi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-757DC432",
+  "anki_guid": "Q%#q9I6]%H",
+  "upstream_nid": 1794005671588,
+  "status": "raw",
+  "text": "{{c1::Goodpasture sendromu::Vaskülit}}, anti-GBM antikorları nedeniyle {{c2::tip-1 RPGN::Böbrek patolojisi}} ve pulmoner hemoraji ile seyreder.",
+  "spot": "Tip 2 hipersensitivite reaksiyonu sonucu bazal membrana karşı gelişen otoimmün hasar.",
+  "ayirici": [
+   {
+    "terim": "Tip 4 kollajen",
+    "aciklama": "Hedef antijen"
+   },
+   {
+    "terim": "Lineer birikim",
+    "aciklama": "İmmünfloresan bulgusu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-BC3954E5",
+  "anki_guid": "mVZyb0@s@M",
+  "upstream_nid": 1794011251805,
+  "status": "raw",
+  "text": "Hızlı ilerleyen glomerülonefrit vakalarında, histopatolojik olarak {{c1::tüm glomerüllerde::Lokalizasyon}} {{c2::hilal oluşumu::Patolojik Görünüm}} görülmesi tipiktir.",
+  "spot": "Bowman aralığında epitel hücre proliferasyonu ve fibrin birikimi ile karakterize ciddi bir tablodur.",
+  "ayirici": [
+   {
+    "terim": "Tip 1",
+    "aciklama": "Anti-GBM antikorları"
+   },
+   {
+    "terim": "Tip 2",
+    "aciklama": "İmmün kompleks aracılı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar",
+   "tus_king::11_Kucuk_Stajlar::02_Beyin_ve_Sinir_Cerrahisi_Nöroşirürji::01_KİBAS_Herniasyonlar_ve_Kafa_Travmaları_Epidural_Subdural_SAK"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-51261C8B",
+  "anki_guid": "Cl1kLF;n|e",
+  "upstream_nid": 1794054970513,
+  "status": "raw",
+  "text": "{{c1::Goodpasture sendromu::Klinik tablo / Hastalık}}, bazal membran tip IV kollajenine karşı gelişen {{c2::Tip II::Hipersensitivite}} aşırı duyarlılık reaksiyonu ile karakterizedir.",
+  "spot": "Anti-GBM antikorları hem glomerüler hem de alveolar bazal membrana bağlanarak doku hasarı oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Tip I",
+    "aciklama": "IgE aracılı, anafilaksi"
+   },
+   {
+    "terim": "Tip III",
+    "aciklama": "İmmün kompleks birikimi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar",
+   "tus_king::11_Kucuk_Stajlar::09_Halk_Sağlığı_Biyoistatistik_Radyoloji_Acil_Tıp_ve_Adli_Tıp::01_Halk_Sağlığı_Epidemiyoloji_ve_Biyoistatistik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-F2E8FA78",
+  "anki_guid": "DD`?yQRuY{",
+  "upstream_nid": 1794055284547,
+  "status": "raw",
+  "text": "SLE'de böbrek tutulumu sonucu gelişen {{c1::wireloop::Patolojik Bulgular}} görünümü, {{c2::immün kompleks::Patolojik Bulgular}} birikimine bağlıdır.",
+  "spot": "Glomerüler bazal membran altında ve subendotelyal alanda yoğun immün kompleks birikimi kapiller duvarın kalınlaşmasına neden olur.",
+  "ayirici": [
+   {
+    "terim": "Soğan zarı görünümü",
+    "aciklama": "Dalak arterinde perivasküler fibrozis"
+   },
+   {
+    "terim": "Teleskobik idrar",
+    "aciklama": "SLE nefritinde görülen çeşitli silendirler"
+   }
+  ],
+  "kodlama": "Wireloop = Subendotelyal birikim",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-DD51AC83",
+  "anki_guid": "l3b2s?x],n",
+  "upstream_nid": 1794056964952,
+  "status": "raw",
+  "text": "{{c1::ANCA pozitif::Vaskülit}} küçük damar vaskülitleri, böbrekte {{c2::kresentik glomerülonefrit::Klinik tanı / Belirteç / Tedavi}} tablosuna yol açarak hızlı ilerleyen böbrek yetmezliği ile prezente olabilir.",
+  "spot": "ANCA ilişkili vaskülitlerde immün kompleks birikimi olmaksızın glomerüler bazal membranda hasar ve kresent oluşumu görülür.",
+  "ayirici": [
+   {
+    "terim": "Granülomatöz polianjit",
+    "aciklama": "ANCA pozitif kresentik GN yapar."
+   },
+   {
+    "terim": "Mikroskopik polianjit",
+    "aciklama": "ANCA pozitif kresentik GN yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-5F83222D",
+  "anki_guid": "eRWSClyn$Q",
+  "upstream_nid": 1794058498048,
+  "status": "raw",
+  "text": "{{c1::Alport sendromu::Klinik tablo / Hastalık}} tanılı hastalarda nakil sonrası kolajen tip IV'e karşı antikor gelişmesi sonucu {{c2::anti-GBM (Goodpasture ) nefrit::Komplikasyon}} tablosu nadiren de olsa görülebilir.",
+  "spot": "Hastanın vücudu normal kolajen tip IV'ü hiç tanımadığı için, donör böbreğindeki normal kolajeni yabancı antijen olarak algılayabilir.",
+  "ayirici": [
+   {
+    "terim": "Kalıtım",
+    "aciklama": "Genellikle X'e bağlı dominant (COL4A5)."
+   },
+   {
+    "terim": "Klinik",
+    "aciklama": "Hematüri, işitme kaybı, lentikonus."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-DF0BC30B",
+  "anki_guid": "kJn9%~/b$`",
+  "upstream_nid": 1794673427198,
+  "status": "raw",
+  "text": "Anti-GBM antikorlarının neden olduğu {{c1::Goodpasture sendromu::Klinik tablo / Hastalık}}, akciğerlerde diffüz alveoler hemoraji ile seyreden tipik bir pulmoner-renal sendromdur.",
+  "spot": "Alveoler bazal membran ve glomerüler bazal membrana karşı gelişen otoimmün saldırı.",
+  "ayirici": [
+   {
+    "terim": "Sarkoidoz",
+    "aciklama": "Granülomatöz hastalık"
+   },
+   {
+    "terim": "Pulmoner alveoler proteinozis",
+    "aciklama": "Sürfaktan birikimi"
+   }
+  ],
+  "kodlama": "Akciğer + Böbrek = Anti-GBM",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-5C5D04F9",
+  "anki_guid": "D%OXn~I!@p",
+  "upstream_nid": 1794673430510,
+  "status": "raw",
+  "text": "Steroid dirençli nefrotik sendrom olgularında çocukluk çağında en sık saptanan altta yatan histopatolojik tanı {{c1::Fokal segmental glomerüloskleroz (FSGS)::Pediatrik sendrom / Bulgular}} olarak bilinir.",
+  "spot": "Glomerüler kapillerlerin bir kısmında skleroz gelişmesi steroid tedavisine yanıtsızlık ve kalıcı hasar bırakır.",
+  "ayirici": [
+   {
+    "terim": "Minimal lezyon",
+    "aciklama": "Steroidlere %95 oranında yanıt verir"
+   },
+   {
+    "terim": "Membranöz nepropati",
+    "aciklama": "Çocuklarda nadirdir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-480F0C89",
+  "anki_guid": "w$0I3<_}N*",
+  "upstream_nid": 1794673430701,
+  "status": "raw",
+  "text": "Minimal değişiklik hastalığında elektron mikroskobunda görülen en karakteristik bulgu {{c1::podosit ayak süreçlerinin silinmesi::Patolojik bulgu}} izlenmesidir.",
+  "spot": "Podosit ayak süreçlerinin silinmesi, proteinüriye yol açan temel yapısal bozukluktur.",
+  "ayirici": [
+   {
+    "terim": "FSGS",
+    "aciklama": "Podosit kaybı ve skleroz ile karakterizedir."
+   },
+   {
+    "terim": "Membranöz GN",
+    "aciklama": "Subepitelyal immün kompleks birikimi izlenir."
+   }
+  ],
+  "kodlama": "Minimal = Işık mikroskobunda minimal (normal) görünüm.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-25CDC0CA",
+  "anki_guid": "mx>MUS&/s-",
+  "upstream_nid": 1794673431091,
+  "status": "raw",
+  "text": "Glomerül bazal membranında lineer IgG ve C3 birikimi ile karakterize hastalık {{c1::Goodpasture sendromu::Klinik tablo / Hastalık}}tur.",
+  "spot": "Tip IV kollajene karşı gelişen otoantikorların bazal membranı hedef alması.",
+  "ayirici": [
+   {
+    "terim": "Berger",
+    "aciklama": "IgA birikimi"
+   },
+   {
+    "terim": "Minimal Değişiklik",
+    "aciklama": "Ayak süreç silinmesi"
+   }
+  ],
+  "kodlama": "Lineer = Goodpasture.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-3365A35F",
+  "anki_guid": "ACMC1lC=d@",
+  "upstream_nid": 1794673446279,
+  "status": "raw",
+  "text": "Membranoproliferatif glomerülonefrit tip 1'de, immün kompleks birikimi sonucu bazal membranda {{c1::çift kontur::Mikroskobik bulgu}} görünümü oluşur.",
+  "spot": "Mezanjiyal hücrelerin bazal membran altına doğru uzanması, membranı ikiye bölen bir görünüm oluşturur.",
+  "ayirici": [
+   {
+    "terim": "C3",
+    "aciklama": "Kompleman sisteminin aktivasyonu ile düşer"
+   },
+   {
+    "terim": "Tram-track",
+    "aciklama": "Çift kontur görünümünün diğer adıdır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-0817446E",
+  "anki_guid": "otM47IX4Fc",
+  "upstream_nid": 1794673446287,
+  "status": "raw",
+  "text": "Minimal değişiklik hastalığı, ışık mikroskobunda normal görünmesine rağmen elektron mikroskobunda {{c1::podosit ayak süreci silinmesi::Hücresel değişiklik}} ile tanınır.",
+  "spot": "Podositlerin bazal membrana tutunmasını sağlayan proteinlerin kaybı, selektif proteinüriye neden olur.",
+  "ayirici": [
+   {
+    "terim": "Çocukluk çağı",
+    "aciklama": "Nefrotik sendromun en sık nedenidir"
+   },
+   {
+    "terim": "Steroid",
+    "aciklama": "Tedaviye yanıtı mükemmeldir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-F34FE393",
+  "anki_guid": "GH0TH,CQ&K",
+  "upstream_nid": 1794673446314,
+  "status": "raw",
+  "text": "Membranoproliferatif glomerülonefrit (MPGN) tip 1, {{c1::subendotelyal::Lokalizasyon}} immün kompleks birikimi ile karakterizedir.",
+  "spot": "MPGN tip 1, subendotelyal immün kompleks birikimiyle glomerüler bazal membranda çift kontur görünümü oluşturur.",
+  "ayirici": [
+   {
+    "terim": "MPGN Tip 1",
+    "aciklama": "Subendotelyal birikim, klasik kompleman yolu aktivasyonu ve çift kontur izlenir."
+   },
+   {
+    "terim": "MPGN Tip 2 (Dense Deposit)",
+    "aciklama": "Lamina densada yoğun birikim, alternatif yol aktivasyonu ve C3 nefritik faktör görülür."
+   }
+  ],
+  "kodlama": "Tip 1 = Subendotelyal (1 rakamı gibi ince birikim).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-30006FBA",
+  "anki_guid": "vhUd=.>j#b",
+  "upstream_nid": 1794673446332,
+  "status": "raw",
+  "text": "IgA nefropatisinde immünfloresan incelemede {{c1::mezangial::Lokalizasyon}} bölgede yoğun IgA ve C3 birikimi izlenir.",
+  "spot": "Üst solunum yolu enfeksiyonlarını takiben gelişen hematüri atakları ile karakterizedir.",
+  "ayirici": [
+   {
+    "terim": "Berger Hastalığı",
+    "aciklama": "Mezangial IgA birikimi"
+   },
+   {
+    "terim": "Henoch-Schönlein Purpurası",
+    "aciklama": "Sistemik IgA vasküliti"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-27050B27",
+  "anki_guid": "b*1n8RYcA#",
+  "upstream_nid": 1794673446337,
+  "status": "raw",
+  "text": "İmmünfloresan incelemede {{c1::lineer::İmmünfloresan Paterni}} IgG ve C3 birikimi, Goodpasture sendromu gibi anti-glomerüler bazal membran hastalıklarını işaret eder.",
+  "spot": "Lineer immünfloresan patern, bazal membrana karşı gelişen otoantikorların sürekli bir hat oluşturduğunu gösterir.",
+  "ayirici": [
+   {
+    "terim": "Lineer Patern",
+    "aciklama": "Anti-GBM hastalığı (Goodpasture) ve tip 2 diyabetik nefropatide görülür."
+   },
+   {
+    "terim": "Granüler Patern",
+    "aciklama": "İmmün kompleks birikimi (Lupus nefriti, Post-streptokokal GN) ile karakterizedir."
+   }
+  ],
+  "kodlama": "Lineer = Bazal membran boyunca kesintisiz 'çizgi' şeklinde birikim.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::07. Böbrek ve Üriner Sistem Patolojisi::01. Glomerüler Hastalıklar (Nefrotik ve Nefritik Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

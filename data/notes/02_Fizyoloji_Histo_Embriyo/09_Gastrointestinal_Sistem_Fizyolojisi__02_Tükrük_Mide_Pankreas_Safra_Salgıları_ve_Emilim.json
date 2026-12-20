@@ -1,0 +1,606 @@
+[
+ {
+  "id": "TK-FIZ-CA6AD6B5",
+  "anki_guid": "uMGS;2yy2#",
+  "upstream_nid": 1793897635365,
+  "status": "raw",
+  "text": "Karaciğer sinüzoid duvarında hepatositler, Kupffer hücreleri ve endotel hücreleri bulunurken, {{c1::sentroasiner hücreler::Fizyolojik mekanizma / Yapı}} pankreas yapısında bulunur.",
+  "spot": "Sentroasiner hücreler, pankreasın ekzokrin yapısında bulunan özelleşmiş hücrelerdir.",
+  "ayirici": [
+   {
+    "terim": "Kupffer hücresi",
+    "aciklama": "Karaciğerdeki makrofajlardır."
+   },
+   {
+    "terim": "Ito hücresi",
+    "aciklama": "Karaciğerde A vitamini depolayan hücrelerdir."
+   }
+  ],
+  "kodlama": "Sentroasiner = Pankreas kanalı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::09. Gastrointestinal Sistem Fizyolojisi::02. Tükrük, Mide, Pankreas, Safra Salgıları ve Emilim",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::09_Gastrointestinal_Sistem_Fizyolojisi::02_Tükrük_Mide_Pankreas_Safra_Salgıları_ve_Emilim"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-79E6B402",
+  "anki_guid": "m==!lZtfPi",
+  "upstream_nid": 1793898135213,
+  "status": "raw",
+  "text": "Yağların sindiriminde ilk aşama {{c1::emülsifikasyon::Süreç}}, ardından {{c2::pankreatik lipaz::Enzim}} etkisi, sonrasında {{c3::miçel formasyonu::Süreç}} ve en son {{c4::şilomikron::Fizyolojik mekanizma / Yapı}} sentezi gerçekleşir.",
+  "spot": "Safra tuzları yağları emülsifiye ederek lipazın etkisini artırır.",
+  "ayirici": [
+   {
+    "terim": "Emülsifikasyon",
+    "aciklama": "Yüzey alanı artışı"
+   },
+   {
+    "terim": "Şilomikron",
+    "aciklama": "Lenfatik emilim"
+   }
+  ],
+  "kodlama": "Sıralama: Emülsifikasyon -> Lipaz -> Miçel -> Şilomikron.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::09. Gastrointestinal Sistem Fizyolojisi::02. Tükrük, Mide, Pankreas, Safra Salgıları ve Emilim",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::09_Gastrointestinal_Sistem_Fizyolojisi::02_Tükrük_Mide_Pankreas_Safra_Salgıları_ve_Emilim",
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::02_İzoenzimler_ve_Klinik_Tanıda_Enzimler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-35178B0F",
+  "anki_guid": "x%o|_A@rn*",
+  "upstream_nid": 1793914874474,
+  "status": "raw",
+  "text": "İnce bağırsak mukozasında, emilen yağların lenfatik sisteme taşınmasını sağlayan özelleşmiş lenf damarlarına {{c1::lakteal::Lenfatik yapı}} denir.",
+  "spot": "Şilomikronların bağırsak villuslarından lenfatik dolaşıma geçişini sağlayan merkezi damar yapısıdır.",
+  "ayirici": [
+   {
+    "terim": "Lakteal",
+    "aciklama": "Yağ emilimi"
+   },
+   {
+    "terim": "Kan kapilleri",
+    "aciklama": "Aminoasit ve karbonhidrat emilimi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::09. Gastrointestinal Sistem Fizyolojisi::02. Tükrük, Mide, Pankreas, Safra Salgıları ve Emilim",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::09_Gastrointestinal_Sistem_Fizyolojisi::02_Tükrük_Mide_Pankreas_Safra_Salgıları_ve_Emilim"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-79528634",
+  "anki_guid": "L1VU<$a6_r",
+  "upstream_nid": 1793914931973,
+  "status": "raw",
+  "text": "Mide esas (chief) hücrelerinden salgılanan {{c1::pepsinojen::Fizyolojik mekanizma / Yapı}}, mide asidi ortamında aktifleşerek pepsine dönüşür.",
+  "spot": "Pepsinojen, mide asidinin etkisiyle aktif pepsin enzimine dönüşerek protein sindirimini başlatır.",
+  "ayirici": [
+   {
+    "terim": "İntrinsik Faktör",
+    "aciklama": "Parietal hücrelerden salgılanıp B12 vitamini emilimini sağlar."
+   },
+   {
+    "terim": "Mukus",
+    "aciklama": "Goblet ve boyun hücrelerinden salgılanıp mukozayı asitten korur."
+   }
+  ],
+  "kodlama": "Chief = Pepsinojen (Şef protein yer).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::09. Gastrointestinal Sistem Fizyolojisi::02. Tükrük, Mide, Pankreas, Safra Salgıları ve Emilim",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::02_Mide_İnce_Bağırsaklar_Kolon_Apendiks_ve_Rektum",
+   "tus_king::02_Fizyoloji_Histo_Embriyo::09_Gastrointestinal_Sistem_Fizyolojisi::02_Tükrük_Mide_Pankreas_Safra_Salgıları_ve_Emilim"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-603BC009",
+  "anki_guid": "w1Vr^H$XGh",
+  "upstream_nid": 1793914932028,
+  "status": "raw",
+  "text": "Mide mukozasında yer alan {{c1::yüzeyel mukus hücreleri::Fizyolojik mekanizma / Yapı}}, bikarbonat ve mukus salgılayarak epitelin asitten korunmasını sağlar.",
+  "spot": "Bu salgı, mide lümenindeki asidik pH ile epitel yüzeyi arasında fiziksel bir bariyer oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Bikarbonat",
+    "aciklama": "Asidi nötralize eden tampon"
+   },
+   {
+    "terim": "Mukus",
+    "aciklama": "Fiziksel koruyucu tabaka"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::09. Gastrointestinal Sistem Fizyolojisi::02. Tükrük, Mide, Pankreas, Safra Salgıları ve Emilim",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::09_Gastrointestinal_Sistem_Fizyolojisi::02_Tükrük_Mide_Pankreas_Safra_Salgıları_ve_Emilim"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-498F995D",
+  "anki_guid": "j~g6~*yGhg",
+  "upstream_nid": 1793915001350,
+  "status": "raw",
+  "text": "Pankreasın duktus interkalaris hücreleri, {{c1::bikarbonat::İyon}} salgısını artırarak asidik mide içeriğini nötralize eder.",
+  "spot": "Pankreas duktus hücrelerinden salgılanarak asidik mide içeriğini nötralize eden bazik iyondur.",
+  "ayirici": [
+   {
+    "terim": "Klorür",
+    "aciklama": "Duktus hücrelerinde bikarbonat ile yer değiştiren iyondur."
+   },
+   {
+    "terim": "Hidrojen",
+    "aciklama": "Mide pariyetal hücrelerinden lümene pompalanan asit iyonudur."
+   }
+  ],
+  "kodlama": "Bikarbonat = Asitli kimusa karşı pankreatik tampon kalkanı",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::09. Gastrointestinal Sistem Fizyolojisi::02. Tükrük, Mide, Pankreas, Safra Salgıları ve Emilim",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::09_Gastrointestinal_Sistem_Fizyolojisi::02_Tükrük_Mide_Pankreas_Safra_Salgıları_ve_Emilim"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-A9147916",
+  "anki_guid": "cNKSprf%OI",
+  "upstream_nid": 1793915001378,
+  "status": "raw",
+  "text": "Safra salgısını artıran maddelere {{c1::koleretik::İlaç/Madde}} maddeler denir.",
+  "spot": "Karaciğer hücrelerinden safra salgılanmasını ve üretimini doğrudan uyaran maddelerdir.",
+  "ayirici": [
+   {
+    "terim": "Kolagog",
+    "aciklama": "Safra kesesinin kasılmasını ve boşalmasını sağlayan maddelerdir."
+   },
+   {
+    "terim": "Sekretin",
+    "aciklama": "Pankreas ve safradan bikarbonat salgısını artıran hormondur."
+   }
+  ],
+  "kodlama": "Koleretik = Karaciğerden safra üretimini artırır",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::09. Gastrointestinal Sistem Fizyolojisi::02. Tükrük, Mide, Pankreas, Safra Salgıları ve Emilim",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::09_Gastrointestinal_Sistem_Fizyolojisi::02_Tükrük_Mide_Pankreas_Safra_Salgıları_ve_Emilim"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-671A9CD9",
+  "anki_guid": "LsZ51[h(Uk",
+  "upstream_nid": 1793959200269,
+  "status": "raw",
+  "text": "Enterohepatik sirkülasyona uğrayan ilaçların vücuttaki {{c1::etki süresi::Farmakokinetik Parametre}} uzar.",
+  "spot": "Safra ile bağırsağa atılan ilacın tekrar emilerek dolaşıma katılması eliminasyonu geciktirir.",
+  "ayirici": [
+   {
+    "terim": "İlk Geçiş Etkisi",
+    "aciklama": "İlacın sistemik dolaşıma girmeden karaciğerde metabolize edilip azalmasıdır."
+   },
+   {
+    "terim": "Biliyer Ekskresyon",
+    "aciklama": "İlacın metabolitlerinin safra yoluyla dışkıdan atılma sürecidir."
+   }
+  ],
+  "kodlama": "Enterohepatik = Extra Half-life (Ekstra yarı ömür sağlar).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::09. Gastrointestinal Sistem Fizyolojisi::02. Tükrük, Mide, Pankreas, Safra Salgıları ve Emilim",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::09_Gastrointestinal_Sistem_Fizyolojisi::02_Tükrük_Mide_Pankreas_Safra_Salgıları_ve_Emilim"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-28F06939",
+  "anki_guid": "FR~:5gI2K^",
+  "upstream_nid": 1793960703224,
+  "status": "raw",
+  "text": "Histamin, {{c1::H2 reseptörleri::Reseptör alt tipi}} aracılığıyla parietal hücrelerden mide asit salgısını ve pepsinojen üretimini güçlü bir şekilde uyarır.",
+  "spot": "Gs proteinleri ile kenetlenen bu reseptörler hücre içi cAMP düzeyini artırarak salgıyı tetikler.",
+  "ayirici": [
+   {
+    "terim": "Simetidin",
+    "aciklama": "H2 bloker ilaç"
+   },
+   {
+    "terim": "Omeprazol",
+    "aciklama": "Proton pompa inhibitörü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::09. Gastrointestinal Sistem Fizyolojisi::02. Tükrük, Mide, Pankreas, Safra Salgıları ve Emilim",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::09_Gastrointestinal_Sistem_Fizyolojisi::02_Tükrük_Mide_Pankreas_Safra_Salgıları_ve_Emilim"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-0417A464",
+  "anki_guid": "CYG6u9}T}+",
+  "upstream_nid": 1794008011636,
+  "status": "raw",
+  "text": "Terminal ileum hastalıklarında {{c1::B12 vitamini::Pediatrik sendrom / Bulgular}} emilimi bozulurken, {{c2::safra tuzları::Molekül}} geri emilimi de aksayarak yağ malabsorpsiyonuna katkıda bulunur.",
+  "spot": "Terminal ileum, spesifik reseptörler aracılığıyla B12-intrensek faktör kompleksini ve safra tuzlarını geri emer.",
+  "ayirici": [
+   {
+    "terim": "Terminal ileum",
+    "aciklama": "B12 ve safra tuzu emilimi"
+   },
+   {
+    "terim": "Proksimal ince bağırsak",
+    "aciklama": "Demir emilimi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::09. Gastrointestinal Sistem Fizyolojisi::02. Tükrük, Mide, Pankreas, Safra Salgıları ve Emilim",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::09_Gastrointestinal_Sistem_Fizyolojisi::02_Tükrük_Mide_Pankreas_Safra_Salgıları_ve_Emilim"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-440EC738",
+  "anki_guid": "e@pv|ZO.3e",
+  "upstream_nid": 1794014251600,
+  "status": "raw",
+  "text": "Midede pepsinojen salgılayan zimojen hücreler {{c1::esas hücreler::Cerrahi patoloji / Yaklaşım}} olarak adlandırılırken, hidroklorik asit ve intrinsik faktör salgılayan hücreler {{c2::parietal hücreler::Cerrahi patoloji / Yaklaşım}} olarak bilinir.",
+  "spot": "Mide mukozasında farklı görevler üstlenen özelleşmiş ekzokrin ve endokrin hücre tipleri bulunur.",
+  "ayirici": [
+   {
+    "terim": "G hücreleri",
+    "aciklama": "Antrum yerleşimli olup gastrin hormonu salgılar."
+   },
+   {
+    "terim": "D hücreleri",
+    "aciklama": "Somatostatin salgılayarak gastrin salınımını inhibe eder."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::09. Gastrointestinal Sistem Fizyolojisi::02. Tükrük, Mide, Pankreas, Safra Salgıları ve Emilim",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::09_Gastrointestinal_Sistem_Fizyolojisi::02_Tükrük_Mide_Pankreas_Safra_Salgıları_ve_Emilim"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-8B3E368E",
+  "anki_guid": "A[t*KE{ryL",
+  "upstream_nid": 1794052361570,
+  "status": "raw",
+  "text": "Myoepitelyal hücreler {{c1::kasılabilme özelliği::Fonksiyon}} göstererek {{c2::ekzokrin bezlerin duktusları::Fizyolojik mekanizma / Yapı}} içindeki salgının boşaltılmasına yardımcı olurlar.",
+  "spot": "Myoepitelyal hücreler kasılma yetenekleriyle salgının dışarı atılmasını sağlar.",
+  "ayirici": [
+   {
+    "terim": "Myoepitelyal hücre",
+    "aciklama": "Kasılma özelliği vardır."
+   },
+   {
+    "terim": "Endotel hücre",
+    "aciklama": "Damar iç yüzeyini döşer."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::09. Gastrointestinal Sistem Fizyolojisi::02. Tükrük, Mide, Pankreas, Safra Salgıları ve Emilim",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::09_Gastrointestinal_Sistem_Fizyolojisi::02_Tükrük_Mide_Pankreas_Safra_Salgıları_ve_Emilim"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-0D91C0FF",
+  "anki_guid": "EyQs1jxy0|",
+  "upstream_nid": 1794052912675,
+  "status": "raw",
+  "text": "Mide mukozasında yer alan {{c1::paryetal hücreler::Fizyolojik mekanizma / Yapı}} tarafından hidroklorik asit ve {{c2::intrensek faktör::Fizyolojik mekanizma / Yapı}} salgılanmaktadır.",
+  "spot": "Paryetal hücreler, hem sindirim için asit hem de B12 emilimi için intrensek faktör salgılar.",
+  "ayirici": [
+   {
+    "terim": "Şef (Chief) Hücreler",
+    "aciklama": "Midede pepsinojen ve gastrik lipaz salgılayan ana ekzokrin hücrelerdir."
+   },
+   {
+    "terim": "G Hücreleri",
+    "aciklama": "Mide antrumunda bulunan ve asit salgısını uyaran gastrin hormonunu üreten hücrelerdir."
+   }
+  ],
+  "kodlama": "Paryetal = Pompalar (Asit) ve Paketler (B12 için IF).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::09. Gastrointestinal Sistem Fizyolojisi::02. Tükrük, Mide, Pankreas, Safra Salgıları ve Emilim",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::09_Gastrointestinal_Sistem_Fizyolojisi::02_Tükrük_Mide_Pankreas_Safra_Salgıları_ve_Emilim"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-2E5DAFCE",
+  "anki_guid": "I$,4r%]:{=",
+  "upstream_nid": 1794052931054,
+  "status": "raw",
+  "text": "Gastrik bezlerin tabanında yer alan, gastrin ve seratonin gibi hormonları salgılayan hücre grubu {{c1::Enteroendokrin hücreler::Fizyolojik mekanizma / Yapı}} iken, HCl salgılayan hücreler {{c2::Parietal hücreler (Oksintik)::Fizyolojik mekanizma / Yapı}} olarak bilinir.",
+  "spot": "Enteroendokrin hücreler sindirim kanalının endokrin regülasyonunda kritik rol oynar.",
+  "ayirici": [
+   {
+    "terim": "Chief hücre",
+    "aciklama": "Pepsinojen salgılar."
+   },
+   {
+    "terim": "Goblet hücresi",
+    "aciklama": "Mukus salgılar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::09. Gastrointestinal Sistem Fizyolojisi::02. Tükrük, Mide, Pankreas, Safra Salgıları ve Emilim",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::09_Gastrointestinal_Sistem_Fizyolojisi::02_Tükrük_Mide_Pankreas_Safra_Salgıları_ve_Emilim"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-A323B16A",
+  "anki_guid": "HdWz[tn*{)",
+  "upstream_nid": 1794052931088,
+  "status": "raw",
+  "text": "Diyetteki trigliseritlerin sindiriminde en önemli rolü oynayan enzim pankreatik lipaz olup, bu enzimin etkinliğini artıran yardımcı protein {{c1::kolipaz::Protein}} ve ortamı sulu tutan faktör ise {{c2::safra tuzları::Fizyolojik mekanizma / Yapı}} emülsifikasyonudur.",
+  "spot": "Safra tuzları yağları emülsifiye ederken, kolipaz pankreatik lipazın yağ damlacıklarına tutunarak çalışmasını sağlar.",
+  "ayirici": [
+   {
+    "terim": "Pankreatik Lipaz",
+    "aciklama": "Trigliseritleri monogliserit ve serbest yağ asitlerine parçalayan en güçlü lipolitik enzimdir."
+   },
+   {
+    "terim": "Miseller",
+    "aciklama": "Safra tuzları ve yağ asitlerinin oluşturduğu, yağların emilimini kolaylaştıran küresel yapılardır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::09. Gastrointestinal Sistem Fizyolojisi::02. Tükrük, Mide, Pankreas, Safra Salgıları ve Emilim",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::09_Gastrointestinal_Sistem_Fizyolojisi::02_Tükrük_Mide_Pankreas_Safra_Salgıları_ve_Emilim",
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::02_İzoenzimler_ve_Klinik_Tanıda_Enzimler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-29685162",
+  "anki_guid": "pnZP(b87ys",
+  "upstream_nid": 1794052931107,
+  "status": "raw",
+  "text": "A, D, E ve K vitaminleri ile yağda eriyen besinlerin emilimi sırasında lümende mutlaka {{c1::misel formasyonu::Fizyolojik Yapı}} ve pankreatik lipaz aktivitesi ile birlikte {{c2::safra tuzları::Fizyolojik mekanizma / Yapı}} bulunması gerekir.",
+  "spot": "Yağda eriyen vitaminler şilomikronlar içine paketlenerek lenf yoluyla dolaşıma katılır.",
+  "ayirici": [
+   {
+    "terim": "SGLT-1",
+    "aciklama": "Sodyum ile glikoz taşır."
+   },
+   {
+    "terim": "GLUT-5",
+    "aciklama": "Fruktoz taşır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::09. Gastrointestinal Sistem Fizyolojisi::02. Tükrük, Mide, Pankreas, Safra Salgıları ve Emilim",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::09_Gastrointestinal_Sistem_Fizyolojisi::02_Tükrük_Mide_Pankreas_Safra_Salgıları_ve_Emilim",
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-D39D0689",
+  "anki_guid": "DC`H$Rmu#<",
+  "upstream_nid": 1794055591294,
+  "status": "raw",
+  "text": "{{c1::Enterohepatik sirkülasyon::Farmakokinetik süreç}}, ilacın vücuttaki {{c2::etki süresi::Farmakolojik parametre}} uzatan ve eliminasyonu geciktiren bir mekanizmadır.",
+  "spot": "İlacın safrayla atılıp tekrar emilerek vücutta kalış süresini uzatan döngüdür.",
+  "ayirici": [
+   {
+    "terim": "İlk Geçiş Etkisi",
+    "aciklama": "İlacın karaciğerde metabolize edilerek biyoyararlanımının azalması."
+   },
+   {
+    "terim": "Renal Atılım",
+    "aciklama": "İlacın böbrek yoluyla vücuttan uzaklaştırılması."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::09. Gastrointestinal Sistem Fizyolojisi::02. Tükrük, Mide, Pankreas, Safra Salgıları ve Emilim",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::09_Gastrointestinal_Sistem_Fizyolojisi::02_Tükrük_Mide_Pankreas_Safra_Salgıları_ve_Emilim"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-0E39C9F4",
+  "anki_guid": "yzszT75`:h",
+  "upstream_nid": 1794673435811,
+  "status": "raw",
+  "text": "Mide parietal hücrelerinden salgılanan {{c1::intrinsik faktör::İlaç/Protein}} molekülü, B12 vitamininin terminal ileumdan emilmesini sağlayan {{c2::R-b2 kompleksi::Enzim/Protein}} ile birleşerek korunmasını sağlar.",
+  "spot": "B12 vitamininin mide asidinden korunması ve ince bağırsaklarda emilebilmesi için parietal hücre salgısı hayati önem taşır.",
+  "ayirici": [
+   {
+    "terim": "Pepsinojen",
+    "aciklama": "Baş hücrelerden salgılanır."
+   },
+   {
+    "terim": "Hidroklorik asit",
+    "aciklama": "Parietal hücrelerden salgılanır."
+   },
+   {
+    "terim": "Motilin",
+    "aciklama": "M-interstisyel hücrelerden salgılanır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::09. Gastrointestinal Sistem Fizyolojisi::02. Tükrük, Mide, Pankreas, Safra Salgıları ve Emilim",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-44DF00C3",
+  "anki_guid": "kBt%Olrv6X",
+  "upstream_nid": 1794673436726,
+  "status": "raw",
+  "text": "Yağda eriyen vitaminlerin emilimi için {{c1::safra tuzları::Biyokimyasal madde}} varlığı zorunludur.",
+  "spot": "Safra tuzları, yağların misel oluşturmasını sağlayarak emilim yüzeyini artırır.",
+  "ayirici": [
+   {
+    "terim": "Obstrüktif sarılık",
+    "aciklama": "Yağda eriyen vitamin eksikliği"
+   },
+   {
+    "terim": "Misel",
+    "aciklama": "Taşıyıcı yapı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::09. Gastrointestinal Sistem Fizyolojisi::02. Tükrük, Mide, Pankreas, Safra Salgıları ve Emilim",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-8370FBB1",
+  "anki_guid": "iCb=@!N,`",
+  "upstream_nid": 1794673452111,
+  "status": "raw",
+  "text": "Mide mukozasında {{c1::Şef hücreler::Fizyolojik mekanizma / Yapı}}, pepsinojen ve gastrik lipaz sentezinden sorumludur.",
+  "spot": "Mide korpusunda yer alan şef hücreler, protein ve yağ sindirimini başlatan zimojen enzimleri lümene salgılar.",
+  "ayirici": [
+   {
+    "terim": "Şef Hücreler",
+    "aciklama": "Pepsinojen ve gastrik lipaz salgılayarak ilk proteolitik ve lipolitik sindirimi başlatır."
+   },
+   {
+    "terim": "Parietal Hücreler",
+    "aciklama": "Proton pompası ile HCl ve B12 emilimi için intrinsik faktör salgılar."
+   },
+   {
+    "terim": "G Hücreleri",
+    "aciklama": "Antrumda bulunur ve parietal hücreleri uyarmak üzere gastrin hormonu salgılar."
+   },
+   {
+    "terim": "Mukozal Hücreler",
+    "aciklama": "Mide yüzeyini asit hasarından koruyan mukus ve bikarbonat bariyerini oluşturur."
+   }
+  ],
+  "kodlama": "Şef = Yemeğin proteinini ve yağını pişiren ana ahçı (pepsinojen/lipaz).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::09. Gastrointestinal Sistem Fizyolojisi::02. Tükrük, Mide, Pankreas, Safra Salgıları ve Emilim",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-36620155",
+  "anki_guid": "y-I|^(%2_7",
+  "upstream_nid": 1794673464794,
+  "status": "raw",
+  "text": "Gastrik paryetal hücreler hem H+ sekresyonundan hem de {{c1::intrinsik faktör::Glikoprotein}} salgılanmasından sorumludur.",
+  "spot": "Paryetal hücrelerden salgılanan intrinsik faktör, B12 vitaminine bağlanarak terminal ileumdan reseptör aracılı emilimini sağlar.",
+  "ayirici": [
+   {
+    "terim": "Intrinsik Faktör (Paryetal Hücre)",
+    "aciklama": "B12 vitaminine bağlanarak terminal ileumda kubilin reseptörleriyle emilimini sağlar."
+   },
+   {
+    "terim": "Pepsinojen (Şef Hücre)",
+    "aciklama": "Mide asidi ile aktif pepsin haline gelerek protein sindirimini başlatır."
+   },
+   {
+    "terim": "Gastrin (G Hücresi)",
+    "aciklama": "Antrumdan salgılanarak paryetal hücrelerin asit salgısını uyaran polipeptit hormondur."
+   },
+   {
+    "terim": "Histamin (ECL Hücresi)",
+    "aciklama": "H2 reseptörü üzerinden paryetal hücrelerden asit salgılanmasını en güçlü uyaran parakrin ajandır."
+   }
+  ],
+  "kodlama": "Paryetal = Proton + Pernisiyöz anemi önleyici (IF).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::09. Gastrointestinal Sistem Fizyolojisi::02. Tükrük, Mide, Pankreas, Safra Salgıları ve Emilim",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

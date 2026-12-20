@@ -1,0 +1,1494 @@
+[
+ {
+  "id": "TK-DAH-72CC0701",
+  "anki_guid": "HQ5^`H9OZN",
+  "upstream_nid": 1793894195099,
+  "status": "raw",
+  "text": "Özofagus perforasyonu genellikle {{c1::iyatrojenik::Etiyoloji}} kaynaklı olup, klinik tabloda cilt altı amfizem ve oral alımın kesilmesi ile agresif antibiyotik tedavisi temel yaklaşımdır.",
+  "spot": "Mediyastinite yol açan perforasyonlarda erken tanı ve cerrahi/konservatif tedavi hayati önem taşır.",
+  "ayirici": [
+   {
+    "terim": "Bulgular",
+    "aciklama": "Cilt altı amfizem, boyun/göğüs ağrısı"
+   },
+   {
+    "terim": "Yönetim",
+    "aciklama": "Oral alımın durdurulması, antibiyotik"
+   }
+  ],
+  "kodlama": "Perforasyon = Cilt altı amfizem",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-3B735F5D",
+  "anki_guid": "H5lNc*V.3D",
+  "upstream_nid": 1793897896260,
+  "status": "raw",
+  "text": "Yenidoğanda ağızda tükürük birikimi ve beslenme sonrası siyanoz varlığında {{c1::özofagus atrezisi::Klinik tanı / Belirteç / Tedavi}} düşünülmeli ve orogastrik sonda ile tetkik edilmelidir.",
+  "spot": "Özofagusun devamlılığının olmaması, tükürüğün aspire edilmesine ve beslenememeye yol açar.",
+  "ayirici": [
+   {
+    "terim": "Konjenital diyafragma hernisi",
+    "aciklama": "Skafoid karın"
+   },
+   {
+    "terim": "Duodenal atrezi",
+    "aciklama": "Çift kabarcık bulgusu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::01_Ağız_Boşluğu_Dil_Tükrük_Bezleri_ve_Özofagus",
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-586DA924",
+  "anki_guid": "FbeVgj:_A*",
+  "upstream_nid": 1793898115185,
+  "status": "raw",
+  "text": "Çocuklarda öksürme veya ağlama ile belirginleşen, istirahatte kaybolan kasık şişliği, {{c1::inguinal herni::Klinik tanı / Belirteç / Tedavi}} tanısını destekler.",
+  "spot": "Processus vaginalis'in kapanmaması sonucu karın içi organların inguinal kanala herniasyonu.",
+  "ayirici": [
+   {
+    "terim": "Hidrosel",
+    "aciklama": "Transillüminasyon pozitif"
+   },
+   {
+    "terim": "Herni",
+    "aciklama": "Redükte edilebilir kitle"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-54C62777",
+  "anki_guid": "tVGh.^i.ZG",
+  "upstream_nid": 1793898215198,
+  "status": "raw",
+  "text": "Çocuklarda malrotasyon ve volvulus şüphesinde tanısal altın standart {{c1::üst gastrointestinal sistem kontrastlı grafisi::Görüntüleme Yöntemi}} yöntemidir.",
+  "spot": "Bağırsak malrotasyonunda Treitz ligamenti omurganın solunda olması gerekirken sağda izlenir; volvulus geliştiğinde kontrastlı üst GİS grafisinde duodenum 2. ve 3. kıvrımlarında karakteristik tirbüşon (corkscrew) görünümü saptanır.",
+  "ayirici": [
+   {
+    "terim": "Ayakta direkt batın grafisi (ADBG)",
+    "aciklama": "Duodenal atrezide double bubble (çift hava kabarcığı) görünümü verirken volvulus tanısında spesifik değildir."
+   },
+   {
+    "terim": "Ultrasonografi",
+    "aciklama": "Superior mezenterik arter (SMA) ve ven (SMV) arasındaki oryantasyon bozukluğunu (whirlpool/girdap belirtisi) gösterse de altın standart değildir."
+   },
+   {
+    "terim": "Kolon grafisi (Baryumlu grafi)",
+    "aciklama": "Çekumun sağ alt kadranda değil sol veya orta hatta yerleştiğini gösterebilir fakat volvulus obstrüksiyonunu doğrudan kanıtlamaz."
+   }
+  ],
+  "kodlama": "Pediatrik volvulus ve malrotasyonda kesin tanı = Kontrastlı Üst GİS Grafisi (Tirbüşon görünümü!).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-5087A944",
+  "anki_guid": "z2[qMQvLv#",
+  "upstream_nid": 1793898362502,
+  "status": "raw",
+  "text": "Çocuklarda brankial kleft anomalilerinde en sık karşılaşılan klinik bulgu {{c1::fistül::Klinik Bulgular}} drenajıdır.",
+  "spot": "Embriyolojik kalıntıların ciltle bağlantı kurması sonucu oluşur.",
+  "ayirici": [
+   {
+    "terim": "Lokalizasyon",
+    "aciklama": "Genellikle sternokleidomastoid kas boyunca"
+   },
+   {
+    "terim": "Tedavi",
+    "aciklama": "Cerrahi eksizyon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A2C696AA",
+  "anki_guid": "uzGm@+>|`j",
+  "upstream_nid": 1793898362525,
+  "status": "raw",
+  "text": "Çocuklarda kaş lateralinde/medialinde yerleşen kitlelerde, intrakraniyal uzanımı dışlamak için {{c1::MRG::Görüntüleme}} yapılmalıdır.",
+  "spot": "Dermoid kistler konjenital defektler sonucu oluşabilir.",
+  "ayirici": [
+   {
+    "terim": "Epidermal kist",
+    "aciklama": "Daha yüzeysel"
+   },
+   {
+    "terim": "Pilomatriksom",
+    "aciklama": "Kalsifiye kitle"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-DC7A0566",
+  "anki_guid": "lVl5Z8]Kw`",
+  "upstream_nid": 1793898362533,
+  "status": "raw",
+  "text": "Palpe edilemeyen inmemiş testis tanısında en yüksek tanısal değere sahip yöntem {{c1::laparoskopi::Cerrahi Yöntem}}dir.",
+  "spot": "Laparoskopi, fizik muayene ve görüntüleme ile saptanamayan inmemiş testislerin yerini belirlemede altın standart tanı yöntemidir.",
+  "ayirici": [
+   {
+    "terim": "Ultrasonografi",
+    "aciklama": "Skrotal bölgedeki testislerin yerini belirlemede kullanılan ilk basamak görüntüleme yöntemidir."
+   },
+   {
+    "terim": "Laparoskopi",
+    "aciklama": "İntraabdominal yerleşimli palpe edilemeyen testislerin tanısında en yüksek duyarlılığa sahip yöntemdir."
+   },
+   {
+    "terim": "MR Anjiyografi",
+    "aciklama": "Testis damarlarının seyrini izleyerek testis yerini belirlemede kullanılan invaziv olmayan yöntemdir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::07_Ürogenital_Sistem_ve_Pelvis_Tabanı_Anatomisi::02_Erkek_Genital_Sistemi_ve_Funiculus_Spermaticus",
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-8BBF5908",
+  "anki_guid": "nzo:o+Y(&#",
+  "upstream_nid": 1793898479232,
+  "status": "raw",
+  "text": "Doğum sonrası solunum sıkıntısı olan ve nazogastrik sondanın mideye ulaşmadığı yenidoğanda {{c1::diyafragma hernisi::Konjenital Malformasyon}} öncelikle düşünülmelidir.",
+  "spot": "Abdominal organların toraksa herniasyonu akciğer gelişimini baskılar ve solunum yetmezliğine neden olur.",
+  "ayirici": [
+   {
+    "terim": "Tanı",
+    "aciklama": "Akciğer grafisinde toraksta barsak ansları"
+   },
+   {
+    "terim": "Tedavi",
+    "aciklama": "Cerrahi onarım"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::03_Kas_Sistemi_Fasyalar_ve_Üçgenler_Miyoloji::02_Sırt_Toraks_Diyafragma_Karın_Duvarı_ve_İnguinal_Kanal",
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-2D37F546",
+  "anki_guid": "z+V*/BR[Uz",
+  "upstream_nid": 1793898499167,
+  "status": "raw",
+  "text": "Üretral meatusun penisin ventral yüzünde yer alması, ventral eğrilik (kordi) ve dorsal prepusyum fazlalığı {{c1::hipospadias::Anomali}} bulgularıdır.",
+  "spot": "Üretral kanalın ventral kapanma bozukluğu sonucu meatus normalden daha aşağıda açılır.",
+  "ayirici": [
+   {
+    "terim": "Epispadias",
+    "aciklama": "Meatusun penisin dorsal yüzünde açılması."
+   },
+   {
+    "terim": "Fimozis",
+    "aciklama": "Prepusyumun glans üzerinden geriye çekilememesi."
+   }
+  ],
+  "kodlama": "Hipospadias = Ventral açılma.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-FBF95DB9",
+  "anki_guid": "tcWF|EW;ue",
+  "upstream_nid": 1793898499175,
+  "status": "raw",
+  "text": "Yenidoğan erkek bebekte bilateral hidroüreteronefroz ve mesane duvar kalınlaşması varlığında öncelikli tanı {{c1::posterior üretral valv::Anomali}} olup, tanı için {{c2::işeme sistoüretrogram (VCU)::Tanı yöntemi}} gereklidir.",
+  "spot": "Arka üretrada obstrüktif valv yapılarının bulunması.",
+  "ayirici": [
+   {
+    "terim": "Üreteropelvik darlık",
+    "aciklama": "Tek taraflı olabilir"
+   },
+   {
+    "terim": "Renal sintigrafi",
+    "aciklama": "Fonksiyonel değerlendirme"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::07_Ürogenital_Sistem_ve_Pelvis_Tabanı_Anatomisi::01_Böbrekler_Üreter_Mesane_ve_Üretra",
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-0F56CB39",
+  "anki_guid": "ukfn?m{b%q",
+  "upstream_nid": 1794049116678,
+  "status": "raw",
+  "text": "Fanconi anemisinde klasik olarak ilerleyici kemik iliği yetmezliği, konjenital anomaliler yanında {{c1::solid tümörler::Klinik Bulgusu}} ve lösemi gelişme eğilimi görülür.",
+  "spot": "DNA onarım mekanizmalarındaki defektler nedeniyle kromozomal kırılganlık ve malignite riski artmıştır.",
+  "ayirici": [
+   {
+    "terim": "Tüberoskleroz",
+    "aciklama": "Kortikal tüberler ve anjiofibromlar izlenir."
+   },
+   {
+    "terim": "Nörofibromatozis",
+    "aciklama": "Optik gliom ve nörofibromlar gelişir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-00AF8930",
+  "anki_guid": "k@SGeGJSIA",
+  "upstream_nid": 1794050661614,
+  "status": "raw",
+  "text": "Posterior-anterior akciğer grafisinde hiler bölgenin altında radyolüsent siyah alan izlenmesi ve lateral grafide mide kaynaklı olması {{c1::hiatus hernisi::Gastrointestinal Anatomi}} ile uyumludur.",
+  "spot": "Mide fundusunun diyafragma açıklığından toraksa herniye olması hiler inferior alanda hava içeren lüsent alan yaratır.",
+  "ayirici": [
+   {
+    "terim": "Pnömotoraks",
+    "aciklama": "Plevral boşlukta serbest hava birikimidir"
+   },
+   {
+    "terim": "Pulmoner emboli",
+    "aciklama": "Periferik wedge tarzı infarkt alanları oluşturur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-B73FA96A",
+  "anki_guid": "qK,pzFDZq*",
+  "upstream_nid": 1794051129848,
+  "status": "raw",
+  "text": "Testis tümörlerinin etiyolojisinde saptanan en önemli primer risk faktörü ve zemin hazırlayan durum {{c1::Kriptorşidizm::Testis Etiyolojisi}} olarak tanımlanır.",
+  "spot": "İnmemiş testis olgularında malign transformasyon riski normal popülasyona göre belirgin şekilde artmıştır.",
+  "ayirici": [
+   {
+    "terim": "Hidrosel",
+    "aciklama": "Benign sıvı koleksiyonu"
+   },
+   {
+    "terim": "Epididimit",
+    "aciklama": "İnflamatuar parankimal süreç"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-593CBD60",
+  "anki_guid": "J9Yel^Xyq)",
+  "upstream_nid": 1794051129867,
+  "status": "raw",
+  "text": "Maternal ultrasonografide bilateral hidronefroz, dilate mesane ve oligohidramnios saptandığında öncelikli düşünülmesi gereken fetal patoloji {{c1::Posterior üretral valv::Üriner Obstrüksiyon}} tablosudur.",
+  "spot": "Erkek çocuklarda bebeklik çağında en sık görülen alt üriner sistem obstrüksiyon nedenidir.",
+  "ayirici": [
+   {
+    "terim": "Bilateral polikistik böbrek",
+    "aciklama": "Farklı USG bulguları verir"
+   },
+   {
+    "terim": "Üreteropelvik darlık",
+    "aciklama": "Mesane distansiyonu yapmaz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::07_Ürogenital_Sistem_ve_Pelvis_Tabanı_Anatomisi::01_Böbrekler_Üreter_Mesane_ve_Üretra",
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-5E6284E3",
+  "anki_guid": "nwO@.&&q5x",
+  "upstream_nid": 1794051129872,
+  "status": "raw",
+  "text": "Erkek bebeklerde alt üriner sistem tıkanıklıklarının en sık nedeni olan ve mesane çıkışını kapatan yapı {{c1::Posterior üretral valv::Klinik spot kavram}} olarak tanımlanır.",
+  "spot": "Erken dönemde tanınarak uygun cerrahi girişim yapılmazsa ilerleyici böbrek yetmezliğine neden olur.",
+  "ayirici": [
+   {
+    "terim": "Üreteropelvik darlık",
+    "aciklama": "Üst üriner sistem darlığı"
+   },
+   {
+    "terim": "Üreterovezikal darlık",
+    "aciklama": "Alt üreter patolojisi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::07_Ürogenital_Sistem_ve_Pelvis_Tabanı_Anatomisi::01_Böbrekler_Üreter_Mesane_ve_Üretra",
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-CCF0BBAC",
+  "anki_guid": "QH37cxR|)0",
+  "upstream_nid": 1794051129881,
+  "status": "raw",
+  "text": "Böbreğin en sık görülen konjenital füzyon anomalisi ve at nalı böbrekte birleşmenin olduğu bölge {{c1::alt pol::Anatomik Bölge}} olarak saptanır.",
+  "spot": "Böbreklerin alt pollerinin birbirine birleşmesi ile at nalı şeklini alması durumudur.",
+  "ayirici": [
+   {
+    "terim": "Üst pol",
+    "aciklama": "Füzyonun nadir görüldüğü bölge"
+   },
+   {
+    "terim": "Pelvis",
+    "aciklama": "Ektopik böbrek yerleşim yeri"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-23CC6721",
+  "anki_guid": "JPrJsXjp$u",
+  "upstream_nid": 1794051129896,
+  "status": "raw",
+  "text": "Testis torsiyonu gelişme riskini artıran en önemli anatomik predispozisyon faktörlerinden biri {{c1::İnmemiş testis::Klinik spot kavram}} tablosudur.",
+  "spot": "Fiksasyon bozuklukları testisin skrotum içinde kendi ekseni etrafında dönme olasılığını artırır.",
+  "ayirici": [
+   {
+    "terim": "Akut epididimoorşit",
+    "aciklama": "İnflamatuar süreç"
+   },
+   {
+    "terim": "Hidrosel",
+    "aciklama": "Benign tunika vaginalis sıvısı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-23973AAA",
+  "anki_guid": "cQ:_L}o[NQ",
+  "upstream_nid": 1794051129913,
+  "status": "raw",
+  "text": "Posterior üretral valv tanısı kesinleştirilen erkek çocuklarda olası vezikoüreteral reflü varlığını dışlamak için mutlaka {{c1::İşime sistoüretrografisi::Tanısal Tetkik}} yapılmalıdır.",
+  "spot": "Üriner sistem obstrüksiyonuna sekonder üst sistem hasarını ve reflüyü değerlendirmek şarttır.",
+  "ayirici": [
+   {
+    "terim": "IVP",
+    "aciklama": "Akut obstrüksiyonda tercih edilmez"
+   },
+   {
+    "terim": "Renal sintigrafi",
+    "aciklama": "Parankim fonksiyonu ölçer"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-17BCC248",
+  "anki_guid": "qD8}>JUU`q",
+  "upstream_nid": 1794051150534,
+  "status": "raw",
+  "text": "Processus vaginalis'in normalden önce kapanmaması veya inkomplet kapanması sonucunda gelişen tablo {{c1::primer konjenital hidrosel::Klinik spot kavram}}, epididim veya orşit gibi nedenlerle ortaya çıkan durum ise {{c2::sekonder edinsel hidrosel::Klinik spot kavram}} olarak tanımlanır.",
+  "spot": "Konjenital tipte peritoneal kavite ile skrotum arasında devamlılık mevcuttur.",
+  "ayirici": [
+   {
+    "terim": "Komunikan hidrosel",
+    "aciklama": "12-18 aya kadar kendiliğinden kapanabilir."
+   },
+   {
+    "terim": "Travma",
+    "aciklama": "Sekonder hidrosel etiyolojisinde yer alır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-45118367",
+  "anki_guid": "C&&WRU+q=>",
+  "upstream_nid": 1794051150539,
+  "status": "raw",
+  "text": "Bilateral üretero-hidronefroz tablosunun beklenmediği nadir patoloji {{c1::latent mesane taşı::Klinik spot kavram}}, bilateral üretero-hidronefroz yapabilen nedenler arasında ise {{c2::posterior üretral valv::Klinik spot kavram}} yer alır.",
+  "spot": "Mesane çıkışını tıkayan ya da vezikoüreteral reflü oluşturan alt üriner sistem patolojileri yukarı doğru dilatasyona yol açar.",
+  "ayirici": [
+   {
+    "terim": "Prostat hipertrofisi",
+    "aciklama": "Alt üriner obstrüksiyon yaparak bilateral hidronefroz oluşturabilir."
+   },
+   {
+    "terim": "Nörojenik mesane",
+    "aciklama": "Staz ve dilatasyon nedenidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::07_Ürogenital_Sistem_ve_Pelvis_Tabanı_Anatomisi::01_Böbrekler_Üreter_Mesane_ve_Üretra",
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-2CF8AB8B",
+  "anki_guid": "j{JJKZP!9f",
+  "upstream_nid": 1794051150561,
+  "status": "raw",
+  "text": "Vezikoüreteral reflü (VUR) etiyolojisinde en sık görülen primer konjenital neden {{c1::konjenital trigon zayıflığı::Klinik spot kavram}}, edinsel nedenler arasında ise {{c2::mesane trabekülasyonu::Klinik spot kavram}} yer alır.",
+  "spot": "İntravezikal üreter parçasının kısa olması ve trigonal yapı zayıflığı reflüye zemin hazırlar.",
+  "ayirici": [
+   {
+    "terim": "Üreterosel",
+    "aciklama": "Konjenital üreter anomalisidir."
+   },
+   {
+    "terim": "Üreter taşı",
+    "aciklama": "VUR etiyolojisinde yer almaz."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-2DFDD01D",
+  "anki_guid": "g$6%0fBR<#",
+  "upstream_nid": 1794051170818,
+  "status": "raw",
+  "text": "Urogenital tüberkülozda üreter lezyonlarına bağlı gelişen nekroz ve iyileşme süreci üreterde darlık ve radyolojik olarak {{c1::golf sopası::Radyolojik Bulgusu}} görünümüne neden olabilir.",
+  "spot": "Fibrozis ve çekilme üreter orifisini yukarı ve dışa doğru çekerek karakteristik görünüm oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Kontrakte mesane",
+    "aciklama": "Duvar fibrozisi sonucu kapasite azalmasıdır."
+   },
+   {
+    "terim": "Renal kalsifikasyon",
+    "aciklama": "Parankimal skarlaflar eşlik edebilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-E60AFAFC",
+  "anki_guid": "J?T@D*,DbG",
+  "upstream_nid": 1794051313454,
+  "status": "raw",
+  "text": "Enkondrom ve aynı ekstremitede yaygın hemanjiom birlikteliği ile karakterize olan konjenital vasküler bozukluk {{c1::Maffucci sendromu::Klinik tablo / Hastalık}} olarak adlandırılır.",
+  "spot": "Mezodermal gelişim kusuru nedeniyle kıkırdak doku tümörleri ve vasküler malformasyonlar aynı bölgede birlikte gelişir.",
+  "ayirici": [
+   {
+    "terim": "Ollier hastalığı",
+    "aciklama": "Tek ekstremitede çok sayıda enkondrom varlığıdır."
+   },
+   {
+    "terim": "Osteoid osteoma",
+    "aciklama": "Ağrılı benign kemik tümörüdür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-16879D0B",
+  "anki_guid": "G.kx6:Jv!R",
+  "upstream_nid": 1794051597982,
+  "status": "raw",
+  "text": "Trakeaya yerleşmiş yabancı cisim bulunan olgularda inspirasyonda {{c1::stridor::Klinik Bulgular}} görülürken, çocuklarda aspirasyon en sık {{c2::sağ ana bronş::Anatomik Bölge}} içine yerleşir.",
+  "spot": "Sağ ana bronşun daha dik ve kalibreli olması nedeniyle aspirasyon materyalleri sıklıkla sağ akciğere yönelir.",
+  "ayirici": [
+   {
+    "terim": "Lober amfizem",
+    "aciklama": "Bronşiyal kısmi tıkanma sonucu gelişir"
+   },
+   {
+    "terim": "Atelektazi",
+    "aciklama": "Tam tıkanma sonucudur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-88F8E511",
+  "anki_guid": "hk2>9oyh{s",
+  "upstream_nid": 1794051597987,
+  "status": "raw",
+  "text": "Kardiyak bölgede özofagusa en belirgin bası yapan anatomik yapı {{c1::sol atrium::Anatomik Komşuluk}} olup, {{c2::mitral darlık::Kardiyak Patoloji}} bu yapıyı hipertrofiye eder.",
+  "spot": "Sol atrium kalbciğin posterior komşuluğunda yer alır ve büyüdüğünde özofagusa baskı yapar.",
+  "ayirici": [
+   {
+    "terim": "Mitral darlık",
+    "aciklama": "Sol atriumu büyüterek disfajiye yol açabilir."
+   },
+   {
+    "terim": "Sol ventrikül hipertrofisi",
+    "aciklama": "Genellikle sistemik hipertansiyona bağlı gelişir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-F51A09FE",
+  "anki_guid": "HhR$>eAXJO",
+  "upstream_nid": 1794051658887,
+  "status": "raw",
+  "text": "Çocukluk çağında tanısı konulan {{c1::inguinal herni::Cerrahi Patoloji}}, obstrüksiyon ve strangülasyon riski nedeniyle {{c2::en kısa sürede elektrit şartlarda::Zamanlama}} opere edilmelidir.",
+  "spot": "Anatomik kanal yapısının darlığı ve bebeklerdeki yüksek inkarserasyon riski erken cerrahiyi zorunlu kılar.",
+  "ayirici": [
+   {
+    "terim": "Hidrosel",
+    "aciklama": "İki yaşına kadar spontan gerileme için izlenebilir."
+   },
+   {
+    "terim": "Umblikal herni",
+    "aciklama": "Çoğu iki yaşına kadar kendiliğinden kapanır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-0A2C5AC3",
+  "anki_guid": "hqUOe)X_=o",
+  "upstream_nid": 1794051658897,
+  "status": "raw",
+  "text": "Kriptorşidizm olarak bilinen {{c1::inmemiş testis::Cerrahi Patoloji}} vakalarında optimal fertilite ve gelişim için en uygun cerrahi tedavi yaşı {{c2::1-2 yaş arası::Zamanlama}} dönemidir.",
+  "spot": "İki yaşından sonra testiküler parankimde ısı artışına bağlı germ hücre kaybı ve infertilite riski başlar.",
+  "ayirici": [
+   {
+    "terim": "5 yaş",
+    "aciklama": "Geç bir dönemdir."
+   },
+   {
+    "terim": "Yenidoğan dönemi",
+    "aciklama": "İzlem süresidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-EF00BEA5",
+  "anki_guid": "wN}oejsJ<b",
+  "upstream_nid": 1794051720952,
+  "status": "raw",
+  "text": "Yenidoğanda solunum sıkıntısı ile birlikte fizik muayenede saptanan {{c1::skafoid (çökük) karın::Klinik spot kavram}} ve göğüs boşluğunda bağırsak seslerinin duyulması {{c2::diyafragma hernisi::Klinik spot kavram}} için tipiktir.",
+  "spot": "Karın içi organların (mide, bağırsak, dalak) toraksa geçmesi sonucu karın boşluğu boşalır ve çöker.",
+  "ayirici": [
+   {
+    "terim": "Mediastinal şift",
+    "aciklama": "Kalp seslerinin karşı tarafa kayması."
+   },
+   {
+    "terim": "Fıçı göğüs",
+    "aciklama": "Amfizem gibi durumlarda görülür, CDH'da görülmez."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::03_Kas_Sistemi_Fasyalar_ve_Üçgenler_Miyoloji::02_Sırt_Toraks_Diyafragma_Karın_Duvarı_ve_İnguinal_Kanal",
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-E2354245",
+  "anki_guid": "I:K[}Dee2/",
+  "upstream_nid": 1794051741589,
+  "status": "raw",
+  "text": "{{c1::Özofagus atrezisi::GİS Anomalisi}} hastalarında en sık eşlik eden sistemik patoloji {{c2::kardiyovasküler sistem::Klinik spot kavram}} anomalileridir.",
+  "spot": "Embriyolojik gelişim bozuklukları sıklıkla çoklu sistem tutulumu ile birlikte ortaya çıkar ve en yüksek oran kardiyak yapılardadır.",
+  "ayirici": [
+   {
+    "terim": "VATER/VACTERL",
+    "aciklama": "Vertebral, anal, kardiyak, trakeözefageal, renal ve ekstremite anomalileri birlikteliğidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::01_Ağız_Boşluğu_Dil_Tükrük_Bezleri_ve_Özofagus",
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-613A5BB7",
+  "anki_guid": "v/P5U-xn+x",
+  "upstream_nid": 1794051741594,
+  "status": "raw",
+  "text": "Konjenital {{c1::özofagus atrezisi::GİS Anomalisi}} olgularında en sıklıkla karşılaşılan anatomik tip {{c2::proksimal atrezi ve distal trakeözefageal fistül::Anatomik Tip}} formudur.",
+  "spot": "Üst segment kör keseyle sonlanırken alt segment trakeaya açılır, bu durum tipik klinik bulgulara yol açar.",
+  "ayirici": [
+   {
+    "terim": "İkincil Tip",
+    "aciklama": "İzole özofagus atrezisi veya proksimal fistül gibi nadir varyantlar da görülebilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::01_Ağız_Boşluğu_Dil_Tükrük_Bezleri_ve_Özofagus",
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-17269F2E",
+  "anki_guid": "JmRwaCW>g*",
+  "upstream_nid": 1794051741598,
+  "status": "raw",
+  "text": "Yenidoğan döneminde ilk beslenmede ortaya çıkan {{c1::aşırı tükürük birikimi ve siyanoz::Klinik Bulgudur}} tablosu doğrudan {{c2::özofagus atrezisi::GİS Anomalisi}} düşündürmelidir.",
+  "spot": "Yutulamayan amniyotik sıvı ve saliva ağızdan köpük şeklinde dışarı akar, aspirasyon riski yüksektir.",
+  "ayirici": [
+   {
+    "terim": "Safra kusması",
+    "aciklama": "Genellikle duodenal veya distal atrezilerde daha belirgindir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::01_Ağız_Boşluğu_Dil_Tükrük_Bezleri_ve_Özofagus",
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-25B3866C",
+  "anki_guid": "G&K#nq0Qj5",
+  "upstream_nid": 1794051741635,
+  "status": "raw",
+  "text": "VATER sendromu bileşenleri arasında yer alan kardiyak anomaliler olguların %80'inde görülür ve {{c1::en sık ölüm sebebi::Klinik Seyir}} olarak karşımıza çıkar.",
+  "spot": "VATER sendromundaki eşlik eden konjenital kalp defektleri erken dönem mortalitenin başlıca sebebidir.",
+  "ayirici": [
+   {
+    "terim": "VACTERL sendromu",
+    "aciklama": "Vertebral, anal, kardiyak, trakeoözofageal anomalileri kapsar."
+   },
+   {
+    "terim": "CHARGE sendromu",
+    "aciklama": "Koloboma, kalp, atrezi, retardasyon bulgularıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-6418EADE",
+  "anki_guid": "y&so0Y!e#Y",
+  "upstream_nid": 1794051741644,
+  "status": "raw",
+  "text": "Özofagus atrezisi şüphesi olan bir yenidoğanda tanı amacıyla öncelikle {{c1::orogastrik sondanın ilerletilip grafi çekilmesi::Tanı Yöntemi}} işlemi uygulanır.",
+  "spot": "Sonda kör kesede takılır ve direkt grafide ucunun kıvrıldığı görülerek pratik tanı konur.",
+  "ayirici": [
+   {
+    "terim": "Baryumlu lavman",
+    "aciklama": "Kalın bağırsak patolojilerinde tercih edilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::01_Ağız_Boşluğu_Dil_Tükrük_Bezleri_ve_Özofagus",
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-B7846770",
+  "anki_guid": "Al*E~fQ;X?",
+  "upstream_nid": 1794051741654,
+  "status": "raw",
+  "text": "Meckel divertikülü, embryolojik dönemde {{c1::omfalomezenterik kanalın (vitellin kanal)::Embriyolojik Yapı}} kalıntısı olarak gelişim gösterir.",
+  "spot": "Vitellin kanalının tam kapanmaması sonucunda ileumda blind sonlanan konjenital bir divertikül kalır.",
+  "ayirici": [
+   {
+    "terim": "Meckel divertikülü",
+    "aciklama": "2 kuralı ile bilinir, ektopik gastrik mukosa içerebilir."
+   },
+   {
+    "terim": "Duodena atrezi",
+    "aciklama": "Down sendromu ile ilişkili çift kabarcık bulgusudur."
+   }
+  ],
+  "kodlama": "Meckel = Omfalomezenterik kanal artığı",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-3143F056",
+  "anki_guid": "u-cG;r)@zz",
+  "upstream_nid": 1794051741658,
+  "status": "raw",
+  "text": "Trakeözefageal fistül operasyonu gerektiren entübe hastalarda, tüpün ucunun {{c1::fistülün proksimalinde kalması::Cerrahi Dikkat}} aspirasyon önlenmesi açısından hayati önem taşır.",
+  "spot": "Tüp fistülün altına geçerse solunum cihazındaki hava mideye kaçarak mide dilatasyonuna ve solunum sıkıntısına yol açar.",
+  "ayirici": [
+   {
+    "terim": "Distal yerleşim",
+    "aciklama": "Mide distansiyonuna neden olabilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-1537CC7F",
+  "anki_guid": "QI7f[I=.5;",
+  "upstream_nid": 1794051756681,
+  "status": "raw",
+  "text": "Konjenital duodenal atrezi tanısı alan bir yenidoğanın ayakta direkt batın grafisinde {{c1::double-bubble (çift hava-sıvı) sign::Radyolojik Bulgu}} ve gastrik alanda {{c2::iki adet hava-sıvı seviyesi::Klinik spot kavram}} görülür.",
+  "spot": "Mide ve duodenumun ilk kısmının gazla dolup tıkanıklık nedeniyle distale geçişin olmaması tipik görünümü oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Mekonyum ileusu",
+    "aciklama": "Buzlu cam ve sabun köpüğü manzarası verir."
+   },
+   {
+    "terim": "Hirschsprung",
+    "aciklama": "Distal kolon dilatasyonu izlenir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-00BED598",
+  "anki_guid": "vHt|}[9Y[-",
+  "upstream_nid": 1794051775483,
+  "status": "raw",
+  "text": "Meckel divertikülü midgutun en sık konjenital malformasyonu olup embryolojik olarak {{c1::yolk sac (allantois) kalıntısı::Embriyoloji}} kökenlidir.",
+  "spot": "Omfalomesenterik kanalın tam kapanmaması sonucunda oluşur.",
+  "ayirici": [
+   {
+    "terim": "Lokalizasyon",
+    "aciklama": "Çoğu kez ileoçekal valvden 40-50 cm proksimaldedir."
+   },
+   {
+    "terim": "Ektopik Doku",
+    "aciklama": "Gastrik mukoza en sık görülen ektopidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-C7234598",
+  "anki_guid": "CD1PWzjuf.",
+  "upstream_nid": 1794051801829,
+  "status": "raw",
+  "text": "Meckel divertikülünün embriyolojik kökeni olan {{c1::omfalomezenter kanal::Embriyolojik Yapı}} kalıntısı, ince bağırsağın özellikle {{c2::antimesenterik::Anatomik Kenar}} kenarında yerleşim gösterir.",
+  "spot": "Meckel divertikülü ileoçekal valvin yaklaşık 40-100 cm proksimalinde yer alır ve sıklıkla heterotopik mide veya pankreas dokusu barındırır.",
+  "ayirici": [
+   {
+    "terim": "Mesenterik kenar",
+    "aciklama": "Lenfatiklerin ve damarların seyrettiği taraftır."
+   },
+   {
+    "terim": "İleoçekal valv",
+    "aciklama": "İnce bağırsağın kalın bağırsağa açıldığı bölgedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-F0AED4A4",
+  "anki_guid": "njLw!&:;Uc",
+  "upstream_nid": 1794051801853,
+  "status": "raw",
+  "text": "Bebeklerde safra yolları atrezisinin en önemli erken laboratuvar bulgusu total bilirubin yüksekliği ile birlikte görülen {{c1::akolik gaita::Klinik Bulgusu}} ve koyu renkli idrardır.",
+  "spot": "Ekstrahepatik safra yollarının ilerleyici fibrosklerotik tıkanıklığı sonucu direkt bilirubin inmemiş olur.",
+  "ayirici": [
+   {
+    "terim": "Koledok kisti",
+    "aciklama": "Safra akımını tamamen engellemez."
+   },
+   {
+    "terim": "Viral hepatit",
+    "aciklama": "Medikal izlemle takip edilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-83C06C1C",
+  "anki_guid": "eA:k|4-q5]",
+  "upstream_nid": 1794051801867,
+  "status": "raw",
+  "text": "Palpe edilemeyen inmemiş testis olgularında anorşidiyi intraabdominal testisten ayırt etmenin tek kesin yolu {{c1::a. spermatica'nın kör sonlanmasının gösterilmesi::Tanı Yöntemi}} ile mümkündür.",
+  "spot": "Testiküler damarların inguinal kanal veya skrotum dışında sonlanması testisin yokluğunu (anorşi) kanıtlar.",
+  "ayirici": [
+   {
+    "terim": "Ultrasonografi",
+    "aciklama": "Derin batın içi yapılar için yetersiz kalabilir."
+   },
+   {
+    "terim": "Testosteron stimülasyon testi",
+    "aciklama": "Fonksiyone dokuyu araştırır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::07_Ürogenital_Sistem_ve_Pelvis_Tabanı_Anatomisi::02_Erkek_Genital_Sistemi_ve_Funiculus_Spermaticus",
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-CAB1AFC7",
+  "anki_guid": "nK@BxaHzdu",
+  "upstream_nid": 1794051801871,
+  "status": "raw",
+  "text": "Ön karın duvarı defektlerinden biri olan {{c1::omfalosel::Anomali}}, üzerinde {{c2::göbek kordonu::Klinik spot kavram}} bulunan ve visceral peritondan oluşan bir kese içermesiyle tanınır.",
+  "spot": "Orta bağırsağın embriyolojik gelişim sürecinde 10-12. haftalarda karın içine geri dönememesi sonucunda gelişir.",
+  "ayirici": [
+   {
+    "terim": "Gastrosizis",
+    "aciklama": "Göbek kordonu sağlamdır ve kese yoktur."
+   },
+   {
+    "terim": "Umblikal herni",
+    "aciklama": "Cilt ile örtülüdür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::03_Karaciğer_Safra_Yolları_Pankreas_Dalak_ve_Periton",
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-311233DD",
+  "anki_guid": "F{/[.bPUK.",
+  "upstream_nid": 1794051801876,
+  "status": "raw",
+  "text": "Ön karın duvarı defektleri arasında yer alan {{c1::gastrosizis::Anomali}}, sıklıkla göbek kordonunun sağ tarafında yerleşen ve {{c2::membransız/kesesiz::Morfoloji}} olması ile karakterizedir.",
+  "spot": "Gastrosizis göbek kordonunun sağında yer alan ve amniotik zarla örtülü olmayan batın organı herniasyonudur.",
+  "ayirici": [
+   {
+    "terim": "Omfalosel",
+    "aciklama": "Göbek kordonu merkezli ve peritondan oluşan kese içerisindedir."
+   },
+   {
+    "terim": "Mesane ekstrofisi",
+    "aciklama": "Alt karın duvarı ve ön mesane duvarı defektidir."
+   }
+  ],
+  "kodlama": "Gastrosizis = Sağda yerleşir + Kesesizdir",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-836CB9C3",
+  "anki_guid": "d78eCDu:lO",
+  "upstream_nid": 1794051801880,
+  "status": "raw",
+  "text": "Gastrointestinal sistem duplikasyon anomalileri en sık {{c1::ileum::Anatomik Bölge}} bölgesinde ortaya çıkar ve yapısal olarak {{c2::normal GİS epiteli::Histoloji}} içerir.",
+  "spot": "Sferik veya tübüler yapıda olup kendi kan akımlarını komşu bağırsak anaztomozundan alırlar.",
+  "ayirici": [
+   {
+    "terim": "Özofagus",
+    "aciklama": "Duplikasyonların daha nadir görüldüğü yerdir."
+   },
+   {
+    "terim": "Kolon",
+    "aciklama": "Üriner sistem anomalileriyle birlikteliği azdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-31340D83",
+  "anki_guid": "hNyYeR@YM7",
+  "upstream_nid": 1794051801898,
+  "status": "raw",
+  "text": "İnmemiş testis patolojisinde en sık yerleşim yeri süperfisiyal inguinal poş olarak bilinen {{c1::skrotum üstü / inguinal bölge::Anatomik Lokalizasyon}} bölgesidir.",
+  "spot": "Testisin skrotuma iniş yolunda takılması veya anormal rotasyonu nedeniyle bu alanda kalması sık görülen bir durumdur.",
+  "ayirici": [
+   {
+    "terim": "Intraabdominal",
+    "aciklama": "Batın içinde kalması durumudur."
+   },
+   {
+    "terim": "Ektopik",
+    "aciklama": "Normal iniş hattı dışındaki bölgelerdir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::03_Kas_Sistemi_Fasyalar_ve_Üçgenler_Miyoloji::02_Sırt_Toraks_Diyafragma_Karın_Duvarı_ve_İnguinal_Kanal",
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-0CC1EBA1",
+  "anki_guid": "Ra1c*}#(Z[",
+  "upstream_nid": 1794051801903,
+  "status": "raw",
+  "text": "Omfalosel olgularında en sık eşlik eden sistemik anomaliler kardiyovasküler sistem bulguları olup, sendromik birliktelik olarak {{c1::Beckwith-Wiedemann sendromu::Klinik tablo / Hastalık}} akla gelmelidir.",
+  "spot": "Makroglossi, omfalosel ve gigantizm triadıyla karakterize olup ciddi hipoglisemi riski taşır.",
+  "ayirici": [
+   {
+    "terim": "Down sendromu",
+    "aciklama": "Duodenal atrezi ile sık birliktedir."
+   },
+   {
+    "terim": "Turner sendromu",
+    "aciklama": "Koarktasyon ile birliktedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-5142FBC9",
+  "anki_guid": "NPN.<Ti=4",
+  "upstream_nid": 1794051819245,
+  "status": "raw",
+  "text": "Gastroşizis olgularında amnion zarının erken dönemde yırtılması sonucu {{c1::göbeğin sağ alt yanındaki açıklıktan::Klinik spot kavram}} karın içi organlar dışarı çıkarken kordon {{c2::normal yerinde::Anatomik Durum}} kalmaktadır.",
+  "spot": "Gastroşizis, omfaloselden farklı olarak kese içermez ve göbek kordonu defektin sağlam kenarında yer alır.",
+  "ayirici": [
+   {
+    "terim": "Omfalosel",
+    "aciklama": "Kese vardır, göbek halkası lokalizasyonundadır."
+   },
+   {
+    "terim": "Gastroşizis",
+    "aciklama": "Kese yoktur, duvar ödemli ve kalınlaşmıştır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-4B0C6930",
+  "anki_guid": "bgaq@B+LF",
+  "upstream_nid": 1794051819249,
+  "status": "raw",
+  "text": "Omfalosel olgularında fasyal defekt genellikle {{c1::4-10 cm::Defekt Boyutu}} arasında değişirken, gastroşizis olgularında bu defekt sıklıkla {{c2::4 cm'den küçük::Defekt Boyutu}} olarak izlenir.",
+  "spot": "Omfalosel geniş bir göbek halkası defektiyle karakterize iken gastroşizis genellikle dar bir yandaki açıklıktan herniasyondur.",
+  "ayirici": [
+   {
+    "terim": "Karaciğer Herniasyonu",
+    "aciklama": "Omfaloselde sık, gastroşiziste enderdir."
+   },
+   {
+    "terim": "Bağırsağın Görünümü",
+    "aciklama": "Gastroşiziste ödemli, eksudalı ve kalın duvarlıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-B193B29B",
+  "anki_guid": "HMpB~^.(yP",
+  "upstream_nid": 1794051819253,
+  "status": "raw",
+  "text": "Üst orta hat omfalosel, anterior diyafragmatik herni, sternal yarık, ektopi kordis ve kardiyak anomalilerin birlikteliği {{c1::Cantrell Pentalojisi::Klinik spot kavram}} olarak adlandırılırken bu tablonun temel bileşenleri arasında {{c2::intestinal atrezi::Komponent}} yer almaz.",
+  "spot": "Cantrell pentalojisi ölümcül olabilen çoklu konjenital gelişim defektlerini içeren nadir bir sendromdur.",
+  "ayirici": [
+   {
+    "terim": "Ektopi Kordis",
+    "aciklama": "Kalbin göğüs kafesi dışında olmasıdır."
+   },
+   {
+    "terim": "Sternal Yarık",
+    "aciklama": "Göğüs kemiğinin füzyon kusurudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::03_Kas_Sistemi_Fasyalar_ve_Üçgenler_Miyoloji::02_Sırt_Toraks_Diyafragma_Karın_Duvarı_ve_İnguinal_Kanal",
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-3D3FC341",
+  "anki_guid": "GhPp!cUBF)",
+  "upstream_nid": 1794051819261,
+  "status": "raw",
+  "text": "Fetüste tanınabilen konjenital anomaliler arasında yer alan {{c1::kistik adenomatoid malformasyon::Klinik spot kavram}}, {{c2::açık fetal cerrahi::Tedavi Yöntemi}} endikasyonu taşıyan patolojilerden biridir.",
+  "spot": "Açık fetal cerrahi; kistik adenomatoid malformasyon, sakrokoksigeal teratom, spina bifida ve ekstralober pulmoner sekestrasyonda uygulanır.",
+  "ayirici": [
+   {
+    "terim": "Posterior üretral valf",
+    "aciklama": "Fetal cerrahide fetoskopik yaklaşımla tedavi edilir."
+   },
+   {
+    "terim": "Omfalosel",
+    "aciklama": "Genellikle doğum sonrası cerrahi tercih edilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-41081E91",
+  "anki_guid": "PU^>O_90R",
+  "upstream_nid": 1794051832636,
+  "status": "raw",
+  "text": "İntrahepatik safra yollarının kistik dilatasyonu ile karakterize konjenital patolojiye {{c1::Caroli hastalığı::Klinik tablo / Hastalık}} denir ve sıklıkla {{c2::kolanjit ve hepatolitiazis::Komplikasyon}} tablosuyla komplike olur.",
+  "spot": "Kistik dilatasyon safra stazına ve buna bağlı tekrarlayan enfeksiyonlara zemin hazırlar.",
+  "ayirici": [
+   {
+    "terim": "Peptik ülser",
+    "aciklama": "Mukozal doku kaybı"
+   },
+   {
+    "terim": "Postnekrotik siroz",
+    "aciklama": "Viral hepatit sekeli"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-242EB2E0",
+  "anki_guid": "Gy_NnkHj:]",
+  "upstream_nid": 1794051832674,
+  "status": "raw",
+  "text": "Endotrakeal entübasyonun trakea içinde gerçekleştiğini gösteren en güvenilir ve kesin kanıt kapnograf eşliğinde {{c1::end-tidal karbondioksit basıncı::Monitörizasyon}} varlığının gösterilmesidir.",
+  "spot": "Özofageal entübasyonda ekshalasyon havasında sürekli karbondioksit dalgası saptanmaz.",
+  "ayirici": [
+   {
+    "terim": "Oksijen satürasyonu",
+    "aciklama": "Geç bulgu verebilir"
+   },
+   {
+    "terim": "Auskültasyon",
+    "aciklama": "Yanıltıcı olabilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-81778723",
+  "anki_guid": "t,_/{vX7e:",
+  "upstream_nid": 1794673424348,
+  "status": "raw",
+  "text": "Erkek bebekte üretral açıklığın penis ventral yüzünde daha proksimalde yer alması ve prepusyumun sadece ventralde bulunmaması anomalisi {{c1::hipospadias::Klinik Durum}} olarak adlandırılır.",
+  "spot": "Üretral kanalın gelişim kusuruna bağlı olarak ventral yüzde sonlanması ve penil kurvatür ile birliktelik gösterebilmesidir.",
+  "ayirici": [
+   {
+    "terim": "Epispadias",
+    "aciklama": "Üretranın dorsal yerleşimi"
+   },
+   {
+    "terim": "Kriptorşidizm",
+    "aciklama": "İnmemiş testis"
+   },
+   {
+    "terim": "Vezikoüretral reflü",
+    "aciklama": "Mesaneden üretere kaçış"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-170FE367",
+  "anki_guid": "mN_yWRv4,+",
+  "upstream_nid": 1794673443002,
+  "status": "raw",
+  "text": "Konjenital özofagus atrezisi ve trakeoözofageal fistül anomalilerinin en sık görülen tipi, {{c1::distal trakeoözofageal fistüllü::Anomali}} özofageal atrezidir.",
+  "spot": "Proksimal özofagus kör sonlanır, distal kısım trakeaya bağlanır.",
+  "ayirici": [
+   {
+    "terim": "Tip C",
+    "aciklama": "En sık görülen form."
+   },
+   {
+    "terim": "Tip A",
+    "aciklama": "İzole atrezi."
+   }
+  ],
+  "kodlama": "Tip C = En sık",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::08. Üroloji ve Çocuk Cerrahisi::02. Çocuk Cerrahisi ve Konjenital Ürogenital Anomaliler",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

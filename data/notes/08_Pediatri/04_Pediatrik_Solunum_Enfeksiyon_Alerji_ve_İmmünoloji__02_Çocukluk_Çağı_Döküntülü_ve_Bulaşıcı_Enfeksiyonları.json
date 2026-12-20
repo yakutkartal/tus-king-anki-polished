@@ -1,0 +1,2978 @@
+[
+ {
+  "id": "TK-DAH-36B60AA8",
+  "anki_guid": "vG8X=oc*Y9",
+  "upstream_nid": 1793891566993,
+  "status": "raw",
+  "text": "Akut solunum yetmezliği ile başvuran KOAH alevlenmesinde, pH 7.35'in altında ve hiperkapni varlığında ilk tercih edilen destekleyici tedavi {{c1::Non-invaziv mekanik ventilasyon::Klinik tanı / Belirteç / Tedavi}} yöntemidir.",
+  "spot": "Solunum kas yorgunluğunu azaltmak ve alveoler ventilasyonu artırmak için kullanılır.",
+  "ayirici": [
+   {
+    "terim": "Bronkodilatör",
+    "aciklama": "KOAH alevlenmesinin temel farmakolojik tedavisidir."
+   },
+   {
+    "terim": "İnvaziv ventilasyon",
+    "aciklama": "NIV başarısızlığında veya kontrendikasyonunda uygulanır."
+   }
+  ],
+  "kodlama": "KOAH alevlenmesi + Asidoz = NIV.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-3EBBBD6C",
+  "anki_guid": "}Pz}F{7Lp",
+  "upstream_nid": 1793893955067,
+  "status": "raw",
+  "text": "Eritema nodosum, özellikle {{c1::Grup A Beta Hemolitik Streptokok::Pediatrik sendrom / Bulgular}} enfeksiyonları sonrası gelişen, pretibial bölgede ağrılı nodüllerle karakterize bir pannikülittir.",
+  "spot": "Tip IV aşırı duyarlılık reaksiyonu sonucu gelişen septal pannikülit.",
+  "ayirici": [
+   {
+    "terim": "Eritema nodosum",
+    "aciklama": "Tüberküloz, sarkoidoz ve streptokok ile ilişkili"
+   },
+   {
+    "terim": "Ürtiker",
+    "aciklama": "Tip I aşırı duyarlılık"
+   }
+  ],
+  "kodlama": "Ağrılı pretibial nodül = Eritema nodosum.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-F120A467",
+  "anki_guid": "byVq+Da-f|",
+  "upstream_nid": 1793897506071,
+  "status": "raw",
+  "text": "Kızamıkçık enfeksiyonunda görülen {{c1::postauriküler::Lenf nodu bölgesi}} lenfadenopati tipik bir bulgudur ancak yanak mukozasında Koplik lekeleri görülmesi {{c2::kızamık::Pediatrik sendrom / Bulgular}} için karakteristiktir.",
+  "spot": "Kızamıkta Koplik lekeleri görülürken, kızamıkçıkta postauriküler lenfadenopati ve daha hafif döküntü izlenir.",
+  "ayirici": [
+   {
+    "terim": "Kızamık",
+    "aciklama": "Koplik lekeleri ve yüksek ateşle seyreden döküntülü hastalık."
+   },
+   {
+    "terim": "Roseola",
+    "aciklama": "Ateş düştükten sonra döküntü çıkan viral hastalık."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::02_Solunum_Döküntü_GİS_ve_Zoonotik_RNA_Virüsleri",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-6FD77475",
+  "anki_guid": "o|mdTvTd7U",
+  "upstream_nid": 1793897591010,
+  "status": "raw",
+  "text": "Difteri etkeninin neden olduğu patolojileri önlemek amacıyla kullanılan aşı tipi {{c1::toksoid::Aşı Tipi}} yapısındadır.",
+  "spot": "Bakteriyel ekzotoksinin immünojenitesini koruyup toksisitesinin kimyasal yöntemlerle yok edilmesi.",
+  "ayirici": [
+   {
+    "terim": "Salmonella Typhi",
+    "aciklama": "İnaktif/polisakkarit aşı"
+   },
+   {
+    "terim": "Bacillus anthracis",
+    "aciklama": "Hücresiz/toksoid aşı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::02_Gram_Pozitif_Bakteriler::02_Enterococcus_Bacillus_Clostridium_Corynebacterium_ve_Listeria",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-2DB20778",
+  "anki_guid": "kf,O`p%qFU",
+  "upstream_nid": 1793897695131,
+  "status": "raw",
+  "text": "Okul başarısında düşüş, bilişsel gerileme ve ardından gelişen miyoklonik hareketlerle karakterize, EEG'de periyodik yavaş dalga kompleksleri izlenen tablo {{c1::Subakut sklerozan panensefalit::Pediatrik sendrom / Bulgular}} olarak adlandırılır.",
+  "spot": "Kızamık virüsünün santral sinir sisteminde kronik, persistan enfeksiyonu sonucu gelişir.",
+  "ayirici": [
+   {
+    "terim": "Adrenolökodistrofi",
+    "aciklama": "Peroksizomal hastalık"
+   },
+   {
+    "terim": "Wilson hastalığı",
+    "aciklama": "Bakır metabolizması bozukluğu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-A3E5EF99",
+  "anki_guid": "u1m*plHC)c",
+  "upstream_nid": 1793897985150,
+  "status": "raw",
+  "text": "Çocukluk çağı IgA nefropatisinde glomerüler {{c1::mesangium::Anatomik Bölge}} bölgesinde IgA birikimi izlenir; tanı için {{c2::böbrek biyopsisi::Tanı Yöntemi}} altın standarttır ve hastalık ilerleyerek {{c3::son dönem böbrek yetmezliği::Prognoz}} tablosuna yol açabilir.",
+  "spot": "IgA immün komplekslerinin mesangial depolanması sonucu gelişen glomerülonefrit.",
+  "ayirici": [
+   {
+    "terim": "Kompleman",
+    "aciklama": "Genellikle normaldir"
+   },
+   {
+    "terim": "Klinik",
+    "aciklama": "Tekrarlayan hematüri"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-FC906AE0",
+  "anki_guid": "tom&k_8Gky",
+  "upstream_nid": 1793897985428,
+  "status": "raw",
+  "text": "Egzematöz döküntü, hepatosplenomegali ve kafa grafisinde litik lezyonlar {{c1::Langerhans hücreli histiyositoz::Pediatrik sendrom / Bulgular}} tanısını akla getirir.",
+  "spot": "Langerhans hücrelerinin kontrolsüz proliferasyonu ve doku infiltrasyonu.",
+  "ayirici": [
+   {
+    "terim": "Akut lenfoblastik lösemi",
+    "aciklama": "Kemik iliği tutulumu"
+   },
+   {
+    "terim": "Nöroblastom",
+    "aciklama": "Genellikle abdominal kitle"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-66E1525A",
+  "anki_guid": "E70Irb@wdf",
+  "upstream_nid": 1793898191127,
+  "status": "raw",
+  "text": "Yanaklarda tokat atılmış görünüm ve sonrasında gövdede dantel tarzı döküntü ile seyreden viral enfeksiyon {{c1::Parvovirus B19::Etken}} tarafından oluşturulur.",
+  "spot": "Eritema infeksiyozum (5. hastalık) olarak bilinir.",
+  "ayirici": [
+   {
+    "terim": "HHV-6",
+    "aciklama": "Roseola infantum (ateş sonrası döküntü)"
+   },
+   {
+    "terim": "EBV",
+    "aciklama": "Mononükleoz tablosu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::01_DNA_Virüsleri_Herpesviridae_Adenovirüs_HPV_Parvovirüs_Poxvirüs",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-BF29AE87",
+  "anki_guid": "c+fav~mh&/",
+  "upstream_nid": 1793898349220,
+  "status": "raw",
+  "text": "Bukkal mukozada Koplik lekeleri (inci rengi enantem) ve kulak arkasından başlayan döküntü ile seyreden hastalık {{c1::Kızamık::Enfeksiyon}} olarak tanımlanır.",
+  "spot": "Paramiksovirüs ailesinden bir virüs etkenidir.",
+  "ayirici": [
+   {
+    "terim": "Kızamıkçık",
+    "aciklama": "Lenfadenopati ön plandadır."
+   },
+   {
+    "terim": "Ekzantem subitum",
+    "aciklama": "Ateş düştükten sonra döküntü çıkar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::02_Solunum_Döküntü_GİS_ve_Zoonotik_RNA_Virüsleri",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-776D2D3C",
+  "anki_guid": "yA1l_n{;OS",
+  "upstream_nid": 1793898581811,
+  "status": "raw",
+  "text": "Yüksek ateşin aniden düşmesiyle gövdeden ekstremitelere yayılan makülopapüler döküntü ile karakterize tabloya {{c1::Human Herpes Virus 6::Pediatrik sendrom / Bulgular}} neden olur.",
+  "spot": "Virüsün primer enfeksiyonu sonrası ateş düşüşüyle döküntü fazı başlar.",
+  "ayirici": [
+   {
+    "terim": "Parvovirus B19",
+    "aciklama": "Eritema enfeksiyozum etkenidir."
+   },
+   {
+    "terim": "EBV",
+    "aciklama": "Mononükleoz tablosu yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-C76C3A6B",
+  "anki_guid": "F58t_P/EkQ",
+  "upstream_nid": 1793918108518,
+  "status": "raw",
+  "text": "Kızıl hastalığının etiyolojisinde yer alan, bakterinin lizojenik fazda taşıdığı fajlar tarafından kodlanan toksin {{c1::Eritrojenik toksin::Mikroorganizma / Virülans / Tanı}}'dir.",
+  "spot": "Süperantijen özelliği göstererek sitokin fırtınasına ve kızıl hastalığındaki tipik döküntülere yol açan faktördür.",
+  "ayirici": [
+   {
+    "terim": "TSST-1",
+    "aciklama": "S. aureus'un neden olduğu toksik şok sendromu toksini."
+   },
+   {
+    "terim": "Eksfoliatif Toksin",
+    "aciklama": "Haşlanmış deri sendromunda epidermisi ayıran stafilokok toksini."
+   }
+  ],
+  "kodlama": "Kızıl = Eritrojenik (Kırmızı yapan) toksin.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::02_Gram_Pozitif_Bakteriler::01_Staphylococcus_ve_Streptococcus_Türleri",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-B59F8B46",
+  "anki_guid": "gf,Ja)Q8Ut",
+  "upstream_nid": 1793918108551,
+  "status": "raw",
+  "text": "Kızıl hastalığında görülen, dilin üzerindeki beyaz tabakanın soyulmasıyla ortaya çıkan parlak kırmızı görünüme {{c1::Çilek dili::Klinik Bulgusu}} denir.",
+  "spot": "Eritrojenik toksinin neden olduğu sistemik vasküler yanıtın bir parçasıdır.",
+  "ayirici": [
+   {
+    "terim": "Pastia çizgileri",
+    "aciklama": "Deri kıvrımlarında belirginleşme"
+   },
+   {
+    "terim": "Circumoral pallor",
+    "aciklama": "Ağız çevresinde solukluk"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::02_Gram_Pozitif_Bakteriler::01_Staphylococcus_ve_Streptococcus_Türleri",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-D7439CB0",
+  "anki_guid": "e>n:fuQ,#/",
+  "upstream_nid": 1793918108608,
+  "status": "raw",
+  "text": "Kızıl hastalığında deri kıvrımlarında (aksilla, antekübital bölge) görülen hiperemik çizgilenmelere {{c1::Pastia çizgileri::Klinik Bulgusu}} adı verilir.",
+  "spot": "Kızıl hastalığında kapiller frajilite artışı nedeniyle deri kıvrımlarında oluşan kalıcı çizgisel kanamalardır.",
+  "ayirici": [
+   {
+    "terim": "Çilek dili",
+    "aciklama": "Kızılın erken evresinde beyaz, geç evresinde kırmızı görülen dil bulgusu."
+   },
+   {
+    "terim": "Koplik lekeleri",
+    "aciklama": "Kızamık hastalığında ağız içinde görülen patognomonik beyaz lekeler."
+   }
+  ],
+  "kodlama": "Pastia = Kıvrım yerlerinde kırmızı çizgiler.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-DD45068C",
+  "anki_guid": "cqc=y8d*>D",
+  "upstream_nid": 1793918108619,
+  "status": "raw",
+  "text": "Streptokok enfeksiyonları sonrası gelişen, deri döküntüsü ve deskuamasyon ile karakterize tabloya {{c1::Kızıl::Mikroorganizma / Virülans / Tanı}} denir.",
+  "spot": "A grubu streptokok farenjitine eşlik eden, eritrojenik toksin aracılı yaygın döküntülü çocukluk çağı hastalığıdır.",
+  "ayirici": [
+   {
+    "terim": "Kawasaki Hastalığı",
+    "aciklama": "Koroner arter anevrizması ve döküntü ile seyreden vaskülit tablosu."
+   },
+   {
+    "terim": "Toksik Şok Sendromu",
+    "aciklama": "Multiorgan yetmezliği ve döküntü ile seyreden ağır tablo."
+   }
+  ],
+  "kodlama": "Zımpara kağıdı döküntüsü + Çilek dili.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::02_Gram_Pozitif_Bakteriler::01_Staphylococcus_ve_Streptococcus_Türleri",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-C175BF85",
+  "anki_guid": "g1:f4fG5`>",
+  "upstream_nid": 1793918780654,
+  "status": "raw",
+  "text": "Boğmaca enfeksiyonuna bağlı olarak çocuklarda en sık gelişen ve en ölümcül seyreden komplikasyon {{c1::bronkopnömoni::Klinik Komplikasyon}}dir.",
+  "spot": "Silyar aktivitenin felç olması ve mukus birikimi, sekonder bakteriyel süperenfeksiyonlara zemin hazırlar.",
+  "ayirici": [
+   {
+    "terim": "Bronkopnömoni",
+    "aciklama": "En sık ölümcül komplikasyon"
+   },
+   {
+    "terim": "Ensefalopati",
+    "aciklama": "Serebral anoksiye bağlı nörolojik komplikasyon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::03_Gram_Negatif_Bakteriler_Mikobakteriler_ve_Spiroketler::01_Neisseria_Haemophilus_Bordetella_Brucella_ve_Zoonozlar",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-13350BA4",
+  "anki_guid": "Ms*|B]r&K[",
+  "upstream_nid": 1793953781706,
+  "status": "raw",
+  "text": "Hem sitoplazmik hem de nükleer inklüzyon cisimciği oluşturma özelliğiyle bilinen RNA virüsü {{c1::Kızamık::Mikroorganizma / Virülans / Tanı}} virüsüdür.",
+  "spot": "Kızamık virüsü, hem sitoplazmada hem de çekirdekte inklüzyon cisimciği oluşturabilen tek RNA virüsüdür.",
+  "ayirici": [
+   {
+    "terim": "RSV",
+    "aciklama": "Sadece sitoplazmik inklüzyon yapan paramiksovirüstür."
+   },
+   {
+    "terim": "Kuduz",
+    "aciklama": "Sadece sitoplazmik (Negri) inklüzyon yapan virüstür."
+   }
+  ],
+  "kodlama": "Kızamık = İki yerde (nükleer + sitoplazmik).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::02_Solunum_Döküntü_GİS_ve_Zoonotik_RNA_Virüsleri",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-ABA992AC",
+  "anki_guid": "I3h$,2{s4$",
+  "upstream_nid": 1793953781829,
+  "status": "raw",
+  "text": "Çocukluk çağı akut miyokardit ve perikardit vakalarının en sık viral etkeni {{c1::Coxsackie B::Mikroorganizma / Virülans / Tanı}} virüsüdür.",
+  "spot": "Coxsackie B virüsü, miyokard hücrelerini doğrudan enfekte ederek inflamatuar miyokardit tablosuna yol açar.",
+  "ayirici": [
+   {
+    "terim": "Coxsackie A",
+    "aciklama": "Herpangina ve el-ayak-ağız hastalığı yapan enterovirüs."
+   },
+   {
+    "terim": "Echovirüs",
+    "aciklama": "Aseptik menenjit ve döküntülü hastalık etkeni."
+   }
+  ],
+  "kodlama": "Coxsackie B = Body (Kalp/Vücut) tutulumu.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-9ED5CBA6",
+  "anki_guid": "MHgWQI;Aet",
+  "upstream_nid": 1793953781866,
+  "status": "raw",
+  "text": "Kızamık döküntüsü başladıktan sonra ateşin düşmemesi veya tekrar yükselmesi öncelikle {{c1::sekonder bakteriyel enfeksiyon::Patolojik süreç}} varlığını düşündürmelidir.",
+  "spot": "Kızamık sonrası ateşin düşmemesi, virüsün yarattığı immünsüpresyon nedeniyle bakteriyel süperenfeksiyon geliştiğini gösterir.",
+  "ayirici": [
+   {
+    "terim": "Otitis media",
+    "aciklama": "Kızamık sonrası en sık görülen bakteriyel komplikasyon."
+   },
+   {
+    "terim": "Pnömoni",
+    "aciklama": "Kızamıkta mortalitenin en sık nedeni olan komplikasyon."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::02_Solunum_Döküntü_GİS_ve_Zoonotik_RNA_Virüsleri",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-8171EEC1",
+  "anki_guid": "e,*~BYOf1H",
+  "upstream_nid": 1793953861797,
+  "status": "raw",
+  "text": "Kızamık virüsünün insan hücrelerine girişinde kullandığı temel reseptör {{c1::CD150::Mikroorganizma / Virülans / Tanı}} (SLAM) molekülüdür.",
+  "spot": "CD150 (SLAM), kızamık virüsünün immün hücrelere girişini sağlayan temel reseptör molekülüdür.",
+  "ayirici": [
+   {
+    "terim": "CD46",
+    "aciklama": "Aşı suşunun kullandığı, tüm hücrelerde bulunan reseptör."
+   },
+   {
+    "terim": "Nectin-4",
+    "aciklama": "Epitel hücrelerinde virüsün çıkışını sağlayan reseptör."
+   }
+  ],
+  "kodlama": "SLAM = Kızamığın immün hücrelere giriş kapısı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::02_Solunum_Döküntü_GİS_ve_Zoonotik_RNA_Virüsleri",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-38A39A52",
+  "anki_guid": "Lipc=:KJ[J",
+  "upstream_nid": 1793953861931,
+  "status": "raw",
+  "text": "Kızamık virüsü, immün sistem üzerinde geçici bir {{c1::İmmünsüpresyon::Patofizyoloji}} yaparak sekonder bakteriyel enfeksiyonlara zemin hazırlar.",
+  "spot": "Kızamık virüsü lenfositleri enfekte ederek hücresel bağışıklığı baskılar ve sekonder enfeksiyonlara yol açar.",
+  "ayirici": [
+   {
+    "terim": "HIV",
+    "aciklama": "CD4 hücrelerini tüketerek kronik immünsüpresyon yapan virüs."
+   },
+   {
+    "terim": "CMV",
+    "aciklama": "İmmünsüpresif hastalarda reaktive olan fırsatçı virüs."
+   }
+  ],
+  "kodlama": "Kızamık = Geçici immün felç.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::02_Solunum_Döküntü_GİS_ve_Zoonotik_RNA_Virüsleri",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-EB56DCBF",
+  "anki_guid": "B4b=<V,L/)",
+  "upstream_nid": 1793953981815,
+  "status": "raw",
+  "text": "İnsanlarda kronik enfeksiyon oluşturmayan ve tek bir serotipi bulunan virüsler arasında {{c1::Kızamık::Virus}} yer alır.",
+  "spot": "Kızamık virüsü tek serotiplidir ve vücutta kalıcı kronik enfeksiyon oluşturmaz.",
+  "ayirici": [
+   {
+    "terim": "Hepatit C",
+    "aciklama": "Kronikleşme eğilimi çok yüksek olan RNA virüsüdür."
+   },
+   {
+    "terim": "HIV",
+    "aciklama": "Genetik varyasyonu çok yüksek, kronikleşen bir virüstür."
+   }
+  ],
+  "kodlama": "Kızamık = Tek serotip, bağışıklık ömür boyu.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::02_Solunum_Döküntü_GİS_ve_Zoonotik_RNA_Virüsleri",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-5C5094D4",
+  "anki_guid": "l{op00ms|m",
+  "upstream_nid": 1794006421772,
+  "status": "raw",
+  "text": "Kızıl hastalığında görülen {{c1::Pastia çizgileri::Klinik Bulgular}}, {{c2::antekübital çukurda::Anatomik Bölge}} peteşilerin birleşmesiyle oluşan spesifik bir deri bulgusudur.",
+  "spot": "Grup A streptokok ekzotoksinleri, kapiller geçirgenliği artırarak deri kıvrımlarında peteşiyal döküntülere neden olur.",
+  "ayirici": [
+   {
+    "terim": "Beyaz çilek dili",
+    "aciklama": "Erken dönem bulgusu"
+   },
+   {
+    "terim": "Kırmızı çilek dili",
+    "aciklama": "Geç dönem bulgusu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-590DB1B8",
+  "anki_guid": "A87(Ii(>Bu",
+  "upstream_nid": 1794006800502,
+  "status": "raw",
+  "text": "Toksik eritem, yaşamın ilk günlerinde görülen, {{c1::eozinofil::hücre}} içeren püstüllerle karakterize, kendiliğinden düzelen {{c2::benign::prognoz}} bir döküntüdür.",
+  "spot": "Lezyonlar Wright boyaması ile incelendiğinde bol miktarda eozinofil kümesi izlenir.",
+  "ayirici": [
+   {
+    "terim": "Püstüler melanozis",
+    "aciklama": "Nötrofil içerir."
+   },
+   {
+    "terim": "Piyoderma",
+    "aciklama": "Bakteri içerir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-5E0A11ED",
+  "anki_guid": "fs.8{ySh.e",
+  "upstream_nid": 1794007321792,
+  "status": "raw",
+  "text": "Bir haftalık yenidoğan bebekte konjenital kızamıkçık tanısı kesin olarak anneden geçen antikorlar ile değil, bebekte {{c1::Rubella IgM::Seroloji}} antikorlarının gösterilmesi ile konur.",
+  "spot": "Anneden geçen antikorlar sadece IgG yapısında olup plasentayı geçebilir, IgM ise fetüs veya yenidoğan tarafından üretilir.",
+  "ayirici": [
+   {
+    "terim": "Anne IgG",
+    "aciklama": "Geçirilmiş bağışıklığı gösterir."
+   },
+   {
+    "terim": "Anne IgM",
+    "aciklama": "Transplasental geçmez."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::02_Solunum_Döküntü_GİS_ve_Zoonotik_RNA_Virüsleri",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-71C28282",
+  "anki_guid": "qU!]F41jpe",
+  "upstream_nid": 1794007321852,
+  "status": "raw",
+  "text": "Parvovirüs B19 virüsünün insanlarda neden olduğu ve halk arasında beşinci hastalık olarak bilinen dermatolojik tablo {{c1::eritema infeksiyozum::Deri hastalığı}} olarak adlandırılır.",
+  "spot": "Yanaklarda tokatlanmış çocuk manzarası veren döküntü ile seyreden viral bir hastalıktır.",
+  "ayirici": [
+   {
+    "terim": "Eritema multiforme",
+    "aciklama": "İlaç veya enfeksiyon tetikleyebilir."
+   },
+   {
+    "terim": "Roseola infantum",
+    "aciklama": "HHV-6 etkendir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::01_DNA_Virüsleri_Herpesviridae_Adenovirüs_HPV_Parvovirüs_Poxvirüs",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-41D6D305",
+  "anki_guid": "KtGLjGC|X8",
+  "upstream_nid": 1794007451598,
+  "status": "raw",
+  "text": "Normal bir süt çocuğunda ilk çıkan süt dişi genellikle yaşamın altıncı ayında sürmeye başlayan {{c1::alt santral kesici diş::Diş basamağı}} olarak bilinir.",
+  "spot": "Süt dentisyonu alt çeneden başlar ve ilk olarak alt santral kesiciler klinikte görünür.",
+  "ayirici": [
+   {
+    "terim": "Üst santral kesici",
+    "aciklama": "Daha geç çıkar"
+   },
+   {
+    "terim": "Köpek dişi",
+    "aciklama": "Süt dişlenmede daha geç dönemde belirir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-1E1E64EE",
+  "anki_guid": "oy0y_Vd~CF",
+  "upstream_nid": 1794007561808,
+  "status": "raw",
+  "text": "Aktif tüberküloz tanısı alan bir annenin bebeğini emzirebilmesi için en az {{c1::2 hafta::Pediatrik sendrom / Bulgular}} süreyle uygun {{c2::antitüberküloz tedavi::Pediatrik sendrom / Bulgular}} almış olması gereklidir.",
+  "spot": "Tedavi almamış aktif akciğer tüberkülozu olan anne, solunum yoluyla bebeğe enfeksiyon bulaştırma riski taşıdığı için emziremez.",
+  "ayirici": [
+   {
+    "terim": "Aktif tüberküloz",
+    "aciklama": "2 hafta tedavi şartı"
+   },
+   {
+    "terim": "Aktif herpes lezyonu",
+    "aciklama": "Lezyon iyileşene kadar emzirme yasak"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-1947FF48",
+  "anki_guid": "q*-Ie>N_RH",
+  "upstream_nid": 1794007921841,
+  "status": "raw",
+  "text": "Aylardır tekrarlayan akciğer enfeksiyonları ile getirilen 4 aylık bebekte süt içerken öksürük şikayeti varsa öncelikle {{c1::trakeözofageal fistül::GİS Hastalığı}} araştırılmalıdır.",
+  "spot": "İzole fistüller beslenme sırasında mikroaspirasyonlara ve buna bağlı kronik akciğer enfeksiyonlarına yol açar.",
+  "ayirici": [
+   {
+    "terim": "İzole fistül",
+    "aciklama": "Süt içerken öksürük"
+   },
+   {
+    "terim": "Kistik fibrozis",
+    "aciklama": "Terde Cl yüksekliği ve pnömoniler"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-3C914913",
+  "anki_guid": "l=u]Co[)x)",
+  "upstream_nid": 1794008011601,
+  "status": "raw",
+  "text": "Hepatit A virüsü (HAV) enfeksiyonu, {{c1::fekal-oral::Bulaş Yolu}} ile bulaşan ve çocuklarda genellikle {{c2::asemptomatik veya anikterik::Klinik Seyir}} seyreden bir enterovirüstür.",
+  "spot": "HAV fekal-oral yolla bulaşır ve çocuklarda genellikle hafif seyreder.",
+  "ayirici": [
+   {
+    "terim": "Hepatit B",
+    "aciklama": "Parenteral bulaşır, kronikleşme riski daha yüksektir."
+   },
+   {
+    "terim": "Hepatit C",
+    "aciklama": "Genellikle kronikleşir ve siroz riski taşır."
+   }
+  ],
+  "kodlama": "HAV = Fekal-oral, kronikleşmez",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-233AC5AE",
+  "anki_guid": "j@]%?l@iFX",
+  "upstream_nid": 1794008131658,
+  "status": "raw",
+  "text": "Wilson hastalığı ayırıcı tanısında yer alan {{c1::Subakut sklerozan panensefalit::Pediatrik sendrom / Bulgular}}, öyküsünde {{c2::kızamık::Enfeksiyon}} geçirme hikayesi ile Wilson'dan ayrılır.",
+  "spot": "SSPE, kızamık virüsünün kronik enfeksiyonu sonucu gelişen progresif nörolojik bir tablodur.",
+  "ayirici": [
+   {
+    "terim": "SSPE",
+    "aciklama": "Kızamık öyküsü."
+   },
+   {
+    "terim": "Wilson",
+    "aciklama": "Bakır metabolizması bozukluğu."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::02_Solunum_Döküntü_GİS_ve_Zoonotik_RNA_Virüsleri",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-7AE2B1C0",
+  "anki_guid": "h2X)]T$Wqa",
+  "upstream_nid": 1794008431605,
+  "status": "raw",
+  "text": "Akut dissemine ensefalomiyelit (ADEM) genellikle {{c1::enfeksiyon::Tetikleyici}} sonrası gelişen {{c2::demiyelinizasyon::Pediatrik sendrom / Bulgular}} tablosudur.",
+  "spot": "ADEM, MS'ten farklı olarak genellikle 10 yaş altı çocuklarda görülür ve optik nörit bilateral olma eğilimindedir.",
+  "ayirici": [
+   {
+    "terim": "Multipl Skleroz",
+    "aciklama": "10 yaş üstü, oligoklonal bant pozitifliği ve periventriküler lezyonlar ile karakterizedir."
+   },
+   {
+    "terim": "Transvers miyelit",
+    "aciklama": "Spinal kord tutulumu ön plandadır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-85F75688",
+  "anki_guid": "B9!mD`2{pC",
+  "upstream_nid": 1794008521777,
+  "status": "raw",
+  "text": "Lomber ponksiyon, medullanın bittiği seviye olan {{c1::L2-L3::Anatomik seviye}} altındaki {{c2::L3-L4::Anatomik seviye}} aralığından uygulanır.",
+  "spot": "Spinal kordun zedelenmesini önlemek için güvenli aralık tercih edilir.",
+  "ayirici": [
+   {
+    "terim": "Kontrendikasyon",
+    "aciklama": "İntrakraniyal yer kaplayan lezyon şüphesi"
+   },
+   {
+    "terim": "Kontrendikasyon",
+    "aciklama": "Cilt enfeksiyonu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-34C47673",
+  "anki_guid": "bw1>.DD6hk",
+  "upstream_nid": 1794008905141,
+  "status": "raw",
+  "text": "{{c1::Miyokardit::Pediatrik sendrom / Bulgular}}, çocukluk çağında viral enfeksiyonları takiben gelişen ve klinik olarak {{c2::alt solunum yolu enfeksiyonlarını::Klinik Taklit}} taklit edebilen bir tablodur.",
+  "spot": "Viral ajanlar miyokardiyal inflamasyona yol açarak kalp yetmezliği bulguları ve EKG'de voltaj düşüklüğü oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Astım",
+    "aciklama": "Ronküs ve wheezing ile seyreder."
+   },
+   {
+    "terim": "Pnömoni",
+    "aciklama": "Raller ile seyreder."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-155DA103",
+  "anki_guid": "MN@_c734v(",
+  "upstream_nid": 1794009241780,
+  "status": "raw",
+  "text": "Çocukluk çağı tüberkülozunda, ilk enfeksiyondan yıllar sonra ortaya çıkabilen ve idrarda steril piyüri ile karakterize olan en geç komplikasyon {{c1::renal tüberküloz::Pediatrik sendrom / Bulgular}} formudur.",
+  "spot": "Tüberküloz basilleri lenfohematojen yolla böbreğe ulaşarak renal parankim tutulumu ve zamanla hidronefroz yapabilir.",
+  "ayirici": [
+   {
+    "terim": "Tüberküloz menenjit",
+    "aciklama": "Genellikle erken dönem komplikasyonudur"
+   },
+   {
+    "terim": "Lenf nodu tüberkülozu",
+    "aciklama": "Ekstrapulmoner tüberkülozun en sık formudur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-031E823C",
+  "anki_guid": "E,x1wt@Ky,",
+  "upstream_nid": 1794009241784,
+  "status": "raw",
+  "text": "Kaviter tüberkülozlu bir erişkinle yakın teması olan asemptomatik çocuklarda, PPD sonucuna bakılmaksızın {{c1::İzoniyazid (INH)::Pediatrik sendrom / Bulgular}} ile {{c2::profilaksi::Tedavi Yaklaşımı}} başlanmalıdır.",
+  "spot": "Aktif tüberkülozlu hasta ile temas eden çocuklarda enfeksiyon riskini azaltmak için profilaksi zorunludur.",
+  "ayirici": [
+   {
+    "terim": "Hiler adenopati",
+    "aciklama": "Tüberküloz tedavisi gerektirir"
+   },
+   {
+    "terim": "Aktif hastalık",
+    "aciklama": "Kombine ilaç tedavisi gerektirir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-0FD145A5",
+  "anki_guid": "tIX`gO;f#o",
+  "upstream_nid": 1794009271592,
+  "status": "raw",
+  "text": "Kızamık enfeksiyonunda {{c1::Koplik lekeleri::Klinik Bulgular}} döküntüden 3-4 gün önce ortaya çıkan ve tanı için {{c2::patognomonik::Klinik Özellik}} kabul edilen bir bulgudur.",
+  "spot": "Paramyxoviridae ailesinden olan kızamık virüsü, prodrom döneminde bu karakteristik mukoza lezyonlarına neden olur.",
+  "ayirici": [
+   {
+    "terim": "Kızamıkçık",
+    "aciklama": "Postauriküler lenfadenopati ile karakterizedir"
+   },
+   {
+    "terim": "Beşinci hastalık",
+    "aciklama": "Tokat atılmış yanak görünümü yapar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::02_Solunum_Döküntü_GİS_ve_Zoonotik_RNA_Virüsleri",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-3A308D05",
+  "anki_guid": "tP)!(-1jS$",
+  "upstream_nid": 1794009271597,
+  "status": "raw",
+  "text": "Kızamık enfeksiyonu sonrası gelişen {{c1::pnömoni::Komplikasyon}} en sık ölüm nedeni iken, {{c2::subakut sklerozan panensefalit::Komplikasyon}} ise geç dönemde görülen kronik bir komplikasyondur.",
+  "spot": "Kızamık virüsünün santral sinir sisteminde yıllar sonra reaktivasyonu SSPE tablosunu oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Otitis media",
+    "aciklama": "Kızamığın en sık görülen komplikasyonudur"
+   },
+   {
+    "terim": "Orşit",
+    "aciklama": "Kabakulak enfeksiyonunun tipik bir komplikasyonudur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::02_Solunum_Döküntü_GİS_ve_Zoonotik_RNA_Virüsleri",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-86A0AF23",
+  "anki_guid": "xY;LUFZS^L",
+  "upstream_nid": 1794009271602,
+  "status": "raw",
+  "text": "Kızamık tanısı alan çocuklarda mortalite ve morbiditeyi azaltmak amacıyla {{c1::A vitamini::Destek Tedavisi}} desteği mutlaka {{c2::rutin::Klinik Uygulama}} olarak verilmelidir.",
+  "spot": "A vitamini, epitel doku bütünlüğünü koruyarak ve bağışıklık yanıtını destekleyerek kızamık komplikasyonlarını azaltır.",
+  "ayirici": [
+   {
+    "terim": "Vitamin E",
+    "aciklama": "Kızamık tedavisinde yeri yoktur"
+   },
+   {
+    "terim": "Niasin",
+    "aciklama": "Pellegra tedavisinde kullanılır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::02_Solunum_Döküntü_GİS_ve_Zoonotik_RNA_Virüsleri",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-13D4F4C2",
+  "anki_guid": "eK56P0Li$f",
+  "upstream_nid": 1794009271607,
+  "status": "raw",
+  "text": "Subakut sklerozan panensefalit (SSPE) hastalarında EEG'de {{c1::periyodik yavaş dalgalar::EEG Bulgusu}} ve klinik olarak {{c2::miyoklonik jerkler::Klinik Bulgular}} izlenmesi tipiktir.",
+  "spot": "Kızamık virüsünün neden olduğu yavaş seyirli bir ensefalit formudur, tanı BOS'ta yüksek antikor düzeyi ile konur.",
+  "ayirici": [
+   {
+    "terim": "Adrenolökodistrofi",
+    "aciklama": "Genetik metabolik bir hastalıktır"
+   },
+   {
+    "terim": "Biyotinidaz eksikliği",
+    "aciklama": "Nörolojik bulgularla seyreden metabolik bir hastalıktır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-4D479B5C",
+  "anki_guid": "B08o&~;zX?",
+  "upstream_nid": 1794009271612,
+  "status": "raw",
+  "text": "Suçiçeği enfeksiyonunda {{c1::serebellit::Komplikasyon}} gelişimi beklenirken, {{c2::artrit::Komplikasyon}} ise kızamıkçık enfeksiyonu ile ilişkilendirilen bir tablodur.",
+  "spot": "Her virüsün kendine özgü doku tropizmi ve komplikasyon profili mevcuttur.",
+  "ayirici": [
+   {
+    "terim": "Kızamık",
+    "aciklama": "SSPE ve pnömoni ile ilişkilidir"
+   },
+   {
+    "terim": "Kabakulak",
+    "aciklama": "Orşit ve pankreatit ile ilişkilidir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-00E88AAD",
+  "anki_guid": "M<jjqj$AAv",
+  "upstream_nid": 1794009301771,
+  "status": "raw",
+  "text": "{{c1::Subakut sklerozan panensefalit::Pediatrik sendrom / Bulgular}}, kızamık virüsünün neden olduğu kronik bir enfeksiyon olup BOS'ta {{c2::kızamık antikorları::Tanısal Belirteç}} saptanması ile tanınır.",
+  "spot": "Kızamık virüsünün MSS'de persistan enfeksiyonu sonucu gelişen, nörolojik gerileme ve miyoklonik hareketlerle seyreden fatal bir tablodur.",
+  "ayirici": [
+   {
+    "terim": "Wilson hastalığı",
+    "aciklama": "Ekstrapiramidal bulgularla seyreder ancak BOS'ta kızamık antikoru beklenmez."
+   },
+   {
+    "terim": "Rett sendromu",
+    "aciklama": "MeCP2 mutasyonu ile karakterize, kız çocuklarında görülen nörogelişimsel bir tablodur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::02_Solunum_Döküntü_GİS_ve_Zoonotik_RNA_Virüsleri",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-0356FEA7",
+  "anki_guid": "K!.H:F]TF(",
+  "upstream_nid": 1794009301777,
+  "status": "raw",
+  "text": "Kızamıkçıkta görülen {{c1::postauriküler::Lenfadenopati Bölgesi}} ve {{c2::suboksipital::Lenfadenopati Bölgesi}} lenfadenopati, hastalığın en karakteristik fizik muayene bulgularından biridir.",
+  "spot": "Virüsün lenfatik dokularda replikasyonu sonucu gelişen, döküntüden önce başlayan bölgesel lenfadenopatidir.",
+  "ayirici": [
+   {
+    "terim": "Theodor Fenomeni",
+    "aciklama": "Kızamıkçıkta lenfadenopatilerden birinin diğerlerinden belirgin şekilde büyük olmasıdır."
+   },
+   {
+    "terim": "Kızamık",
+    "aciklama": "Prodromal dönemde öksürük, koriza ve konjonktivit ön plandadır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::02_Solunum_Döküntü_GİS_ve_Zoonotik_RNA_Virüsleri",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-1EF1841E",
+  "anki_guid": "c|2WGEC9+a",
+  "upstream_nid": 1794009301787,
+  "status": "raw",
+  "text": "Suçiçeği enfeksiyonunda en sık görülen SSS komplikasyonu {{c1::serebellar ataksi::Komplikasyon}}, en sık görülen genel komplikasyon ise {{c2::sekonder bakteriyel enfeksiyonlar::Komplikasyon}} olarak bilinir.",
+  "spot": "VZV'nin santral sinir sistemini tutması veya deri bütünlüğünün bozulması sonucu gelişen ikincil enfeksiyonlardır.",
+  "ayirici": [
+   {
+    "terim": "Reye sendromu",
+    "aciklama": "Suçiçeği sonrası salisilat kullanımı ile ilişkili hepatik ve nörolojik tablodur."
+   },
+   {
+    "terim": "Varicella pnömonisi",
+    "aciklama": "Özellikle immün yetmezlikli hastalarda ve erişkinlerde daha sık görülür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::01_DNA_Virüsleri_Herpesviridae_Adenovirüs_HPV_Parvovirüs_Poxvirüs",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-FAD6DED4",
+  "anki_guid": "CJega`X:pc",
+  "upstream_nid": 1794009301792,
+  "status": "raw",
+  "text": "Kızıl hastalığında görülen {{c1::çilek dili::Klinik Bulgusu}} ve {{c2::Pastia çizgileri::Klinik Bulgusu}}, grup A streptokok ekzotoksinlerine bağlı gelişen tipik deri ve mukoza bulgularıdır.",
+  "spot": "Streptokokal eritrojenik toksinlerin neden olduğu yaygın makülopapüler döküntü ve mukoza inflamasyonudur.",
+  "ayirici": [
+   {
+    "terim": "Hepatosplenomegali",
+    "aciklama": "Kızılda tipik olarak beklenmez."
+   },
+   {
+    "terim": "Membranöz tonsillit",
+    "aciklama": "Kızılda görülebilen bir diğer boğaz bulgusudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-A6F842BD",
+  "anki_guid": "u+lBmqv[vF",
+  "upstream_nid": 1794009301801,
+  "status": "raw",
+  "text": "El-ayak-ağız hastalığı etkeni olan {{c1::enterovirüsler::Pediatrik sendrom / Bulgular}}, el ve ayaklarda veziküler döküntü ile birlikte iyileşme döneminde {{c2::onikomadezis::Tırnak Bulgusu}} ile seyredebilir.",
+  "spot": "Oral mukoza ve ekstremitelerde veziküler lezyonlarla seyreden, genellikle hafif seyirli bir viral enfeksiyondur.",
+  "ayirici": [
+   {
+    "terim": "Kawasaki hastalığı",
+    "aciklama": "Subakut dönemde el ve ayaklarda soyulma görülür."
+   },
+   {
+    "terim": "Kızıl",
+    "aciklama": "İyileşme döneminde el ve ayak parmak uçlarında deskuamasyon görülür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-7DE17F6B",
+  "anki_guid": "NqFkARWNK<",
+  "upstream_nid": 1794009331583,
+  "status": "raw",
+  "text": "{{c1::Roseola infantum::Pediatrik sendrom / Bulgular}} tablosunda yüksek ateşin aniden düşmesini takiben gövdeden başlayan ve ekstremitelere yayılan {{c2::makülopapüler döküntü::Pediatrik sendrom / Bulgular}} görülür.",
+  "spot": "HHV-6 enfeksiyonu sonrası ateşin düşmesiyle eş zamanlı olarak gelişen immünolojik döküntü fazıdır.",
+  "ayirici": [
+   {
+    "terim": "Kızamık",
+    "aciklama": "Ateş döküntü ile birlikte yükselir."
+   },
+   {
+    "terim": "Kızamıkçık",
+    "aciklama": "Postoksipital LAP ile karakterizedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-297B9377",
+  "anki_guid": "1Ph*I-T{n",
+  "upstream_nid": 1794009331593,
+  "status": "raw",
+  "text": "{{c1::Kızamık::Pediatrik sendrom / Bulgular}} tanısında patognomonik olan {{c2::Koplik lekeleri::Pediatrik sendrom / Bulgular}}, bukkal mukozada beyaz renkli lezyonlar şeklinde izlenir.",
+  "spot": "Prodromal dönemde görülen, döküntü öncesi ortaya çıkan en önemli tanısal bulgudur.",
+  "ayirici": [
+   {
+    "terim": "İnkübasyon",
+    "aciklama": "9-14 gün."
+   },
+   {
+    "terim": "Döküntü",
+    "aciklama": "Kulak arkasından başlar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::02_Solunum_Döküntü_GİS_ve_Zoonotik_RNA_Virüsleri",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-B5A889E0",
+  "anki_guid": "xrvUq!@(C4",
+  "upstream_nid": 1794009331598,
+  "status": "raw",
+  "text": "Doğumuna 5 gün kala veya 2 gün sonra {{c1::Suçiçeği::Pediatrik sendrom / Bulgular}} geçiren annelerin bebeklerine {{c2::Varisella-Zoster immünglobulini::Profilaksi}} uygulanmalıdır.",
+  "spot": "Perinatal dönemde geçen virüsün bebekte ağır dissemine enfeksiyon yapma riski.",
+  "ayirici": [
+   {
+    "terim": "Asiklovir",
+    "aciklama": "Lezyon gelişen bebeklerde tedavi amaçlı kullanılır."
+   },
+   {
+    "terim": "Aşı",
+    "aciklama": "1 yaş altı rutin önerilmez."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-F30A571A",
+  "anki_guid": "Am$k;mb(m[",
+  "upstream_nid": 1794009361832,
+  "status": "raw",
+  "text": "{{c1::Difteri::Pediatrik sendrom / Bulgular}} tedavisinde {{c2::antitoksin::Pediatrik sendrom / Bulgular}} ilk tercih edilen spesifik yaklaşımdır.",
+  "spot": "Difteri toksini, doku hasarından sorumlu ana faktör olduğu için nötralizasyon hayati önem taşır.",
+  "ayirici": [
+   {
+    "terim": "Penisilin",
+    "aciklama": "Profilaksi veya destek tedavisidir"
+   },
+   {
+    "terim": "Eritromisin",
+    "aciklama": "Taşıyıcılık tedavisinde kullanılır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::02_Gram_Pozitif_Bakteriler::02_Enterococcus_Bacillus_Clostridium_Corynebacterium_ve_Listeria",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-4550FBBF",
+  "anki_guid": "M<oiV^r^aO",
+  "upstream_nid": 1794009421811,
+  "status": "raw",
+  "text": "{{c1::Boğmaca aşısı::Aşı}} sonrası görülen en önemli nörolojik komplikasyon {{c2::ensefalopati ve konvülziyon::Nörolojik Bulgular}} tablosudur.",
+  "spot": "Boğmaca aşısındaki hücresel komponentler, nadiren de olsa santral sinir sistemi üzerinde hipereksitabiliteye yol açabilir.",
+  "ayirici": [
+   {
+    "terim": "OPV",
+    "aciklama": "Aşı sonrası paralizi riski taşır."
+   },
+   {
+    "terim": "BCG",
+    "aciklama": "Aşı sonrası lenfadenit riski taşır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::03_Gram_Negatif_Bakteriler_Mikobakteriler_ve_Spiroketler::01_Neisseria_Haemophilus_Bordetella_Brucella_ve_Zoonozlar",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-B05AA4B4",
+  "anki_guid": "jEycfz:dS=",
+  "upstream_nid": 1794009421816,
+  "status": "raw",
+  "text": "{{c1::Boğmaca aşısı::Aşı}} içeriğinde bulunan antijenler arasında {{c2::pertaktin, filamentöz hemaglütinin ve fimbria antijenleri::Aşı Bileşeni}} yer almaktadır.",
+  "spot": "Aselüler boğmaca aşıları, tam hücreli aşılara göre daha az yan etki profiline sahip olacak şekilde spesifik antijenlerden üretilir.",
+  "ayirici": [
+   {
+    "terim": "Nöraminidaz",
+    "aciklama": "İnfluenza aşısında bulunur."
+   },
+   {
+    "terim": "Hemaglütinin",
+    "aciklama": "İnfluenza aşısında bulunur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::03_Gram_Negatif_Bakteriler_Mikobakteriler_ve_Spiroketler::01_Neisseria_Haemophilus_Bordetella_Brucella_ve_Zoonozlar",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-8C4A4474",
+  "anki_guid": "yZiW[PGN[I",
+  "upstream_nid": 1794009421844,
+  "status": "raw",
+  "text": "{{c1::Kızamık aşısı::Aşı}} sonrası görülen yan etkiler arasında aşıdan yaklaşık 1 hafta sonra ortaya çıkan {{c2::ateş ve döküntü::Klinik Bulgular}} tablosu tipiktir.",
+  "spot": "Canlı atenüe aşılar, hafif bir enfeksiyon tablosunu taklit ederek vücutta immün yanıt oluşturur.",
+  "ayirici": [
+   {
+    "terim": "BCG",
+    "aciklama": "Aşı sonrası 3. gün ateşi ve 1. hafta döküntüsü yapmaz."
+   },
+   {
+    "terim": "Kabakulak",
+    "aciklama": "Parotit ve orşit riski taşır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::02_Solunum_Döküntü_GİS_ve_Zoonotik_RNA_Virüsleri",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-FD38A449",
+  "anki_guid": "pOz=&RI_Lc",
+  "upstream_nid": 1794009421849,
+  "status": "raw",
+  "text": "{{c1::Kızamıklı çocukla temas::Klinik Durum}} sonrası ilk 72 saat içinde {{c2::MMR aşısı::Profilaksi}} uygulanması en uygun koruyucu yaklaşımdır.",
+  "spot": "Kızamık virüsü yüksek bulaşıcılığa sahiptir; temas sonrası erken aşılama, virüsün replikasyonunu engelleyerek hastalığı önleyebilir.",
+  "ayirici": [
+   {
+    "terim": "Gamaglobülin",
+    "aciklama": "Temas sonrası profilakside rutin değildir."
+   },
+   {
+    "terim": "İnterferon",
+    "aciklama": "Kızamık profilaksisinde yeri yoktur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::02_Solunum_Döküntü_GİS_ve_Zoonotik_RNA_Virüsleri",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-7A40D7DE",
+  "anki_guid": "CiP52,M(B4",
+  "upstream_nid": 1794009421854,
+  "status": "raw",
+  "text": "{{c1::Yumurta alerjisi::Klinik Durum}} öyküsü olan çocuklarda {{c2::kızamık aşısı::Aşı}} uygulanması, alerjik reaksiyon riski taşımadığı için güvenle yapılabilir.",
+  "spot": "Kızamık aşısı üretiminde kullanılan hücre kültürleri yumurta proteinlerini içermez veya ihmal edilebilir düzeydedir.",
+  "ayirici": [
+   {
+    "terim": "İnfluenza aşısı",
+    "aciklama": "Yumurta alerjisi olanlarda dikkat gerektirebilir."
+   },
+   {
+    "terim": "Sarı humma aşısı",
+    "aciklama": "Yumurta alerjisi olanlarda kontrendikedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::02_Solunum_Döküntü_GİS_ve_Zoonotik_RNA_Virüsleri",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-9B6206B4",
+  "anki_guid": "fR<t4ROs&w",
+  "upstream_nid": 1794009421859,
+  "status": "raw",
+  "text": "{{c1::Boğmaca aşısı::Aşı}} için mutlak kontrendikasyon oluşturan durumlar arasında {{c2::aşı sonrası 7 gün içinde gelişen ensefalopati::Klinik Bulgular}} yer alır.",
+  "spot": "Aşı sonrası gelişen bilinç değişikliği, koma veya uzamış konvülziyonlar, aşının nörotoksik etkisine işaret eder.",
+  "ayirici": [
+   {
+    "terim": "Ateş",
+    "aciklama": "Boğmaca aşısı için mutlak kontrendikasyon değildir."
+   },
+   {
+    "terim": "Lokal reaksiyon",
+    "aciklama": "Kontrendikasyon oluşturmaz."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::03_Gram_Negatif_Bakteriler_Mikobakteriler_ve_Spiroketler::01_Neisseria_Haemophilus_Bordetella_Brucella_ve_Zoonozlar",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-0EB360C8",
+  "anki_guid": "dVimvAu>hK",
+  "upstream_nid": 1794009451609,
+  "status": "raw",
+  "text": "{{c1::Kızamık::Enfeksiyon}} hastalığı kalıcı bağışıklık bıraktığı için, hastalığı geçiren bireylere {{c2::tekrar aşılama::Bağışıklama}} yapılmasına gerek yoktur.",
+  "spot": "Kızamık virüsü doğal enfeksiyon sonrası ömür boyu süren humoral ve hücresel bağışıklık yanıtı oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Tetanoz",
+    "aciklama": "Doğal enfeksiyon kalıcı bağışıklık bırakmaz, aşılanma gerekir."
+   },
+   {
+    "terim": "Hib",
+    "aciklama": "Doğal enfeksiyon kalıcı bağışıklık bırakmaz, aşılanma gerekir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::02_Solunum_Döküntü_GİS_ve_Zoonotik_RNA_Virüsleri",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-B0A738C0",
+  "anki_guid": "BF,bvC=.|X",
+  "upstream_nid": 1794009451623,
+  "status": "raw",
+  "text": "Hücresel immün yetmezliği olan çocuklarda {{c1::Oral Polio (OPV)::Aşı}} canlı aşı olduğu için kontrendikedir; bunun yerine {{c2::İnaktif Polio (IPV)::Aşı}} tercih edilmelidir.",
+  "spot": "İmmün yetmezlikli hastalarda canlı aşılar aşı kaynaklı paralitik poliomiyelite yol açabilir.",
+  "ayirici": [
+   {
+    "terim": "BCG",
+    "aciklama": "Canlı aşı, immün yetmezlikte kontrendikedir."
+   },
+   {
+    "terim": "Boğmaca aşısı",
+    "aciklama": "İnaktif aşı, immün yetmezlikte uygulanabilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-32C16FB7",
+  "anki_guid": "qJ+o/)}|nu",
+  "upstream_nid": 1794009451628,
+  "status": "raw",
+  "text": "Evde immün yetmezliği olan bir birey varsa, paralitik poliomiyelit riski nedeniyle evdeki diğer çocuklara {{c1::Oral Polio (OPV)::Aşı}} uygulanması {{c2::kontrendikedir::Klinik Yaklaşım}}.",
+  "spot": "OPV sonrası virüs dışkı ile atılır ve immün yetmezlikli aile bireyine bulaşarak hastalık yapabilir.",
+  "ayirici": [
+   {
+    "terim": "İnaktif Polio (IPV)",
+    "aciklama": "Evde immün yetmezlikli olsa dahi uygulanabilir."
+   },
+   {
+    "terim": "KKK aşısı",
+    "aciklama": "Evde immün yetmezlikli olması durumunda uygulanabilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-880589AB",
+  "anki_guid": "d8[Y7D^~oT",
+  "upstream_nid": 1794009451652,
+  "status": "raw",
+  "text": "Suçiçeği aşısı olmayan ve suçiçeği geçiren biriyle temas eden çocuklarda, enfeksiyonu önlemek için {{c1::3-5 gün::Süre}} içerisinde {{c2::suçiçeği aşısı::Profilaksi}} uygulanmalıdır.",
+  "spot": "Temas sonrası erken dönemde yapılan aşı, virüsün inkübasyon süresinden önce bağışıklık oluşturarak hastalığı önleyebilir.",
+  "ayirici": [
+   {
+    "terim": "VZIG",
+    "aciklama": "İmmün yetmezlikli ve gebelerde ilk 96 saatte tercih edilir."
+   },
+   {
+    "terim": "Asiklovir",
+    "aciklama": "Temas sonrası profilakside rutin önerilmez."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-355A8A05",
+  "anki_guid": "I[@#cx2h5%",
+  "upstream_nid": 1794009481824,
+  "status": "raw",
+  "text": "Kuduz riski oluşturmayan hayvanlar arasında {{c1::sincap, fare, hamster::Kemirgen}} ve {{c2::tavşan::Memeli}} yer almaktadır.",
+  "spot": "Bu hayvanların ısırıkları kuduz bulaştırmaz, sadece yara bakımı yeterlidir.",
+  "ayirici": [
+   {
+    "terim": "Yüksek riskli hayvanlar",
+    "aciklama": "Köpek, kedi, kurt, tilki, yarasa"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-736FEB40",
+  "anki_guid": "g1C}}^e!4#",
+  "upstream_nid": 1794009512014,
+  "status": "raw",
+  "text": "Boğmaca aşısı sonrası ilk {{c1::7 gün::Pediatrik sendrom / Bulgular}} içinde gelişen {{c2::ensefalopati::Klinik Tablo}} durumu, aşının sonraki dozları için kesin kontrendikasyondur.",
+  "spot": "Aşı içeriğindeki boğmaca antijenlerine karşı gelişen nadir ancak ciddi nörolojik yan etkidir.",
+  "ayirici": [
+   {
+    "terim": "Anafilaksi",
+    "aciklama": "Aşıya karşı gelişen diğer kesin kontrendikasyon"
+   },
+   {
+    "terim": "Ensefalopati",
+    "aciklama": "Nörolojik acil durum"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-DB2D5E7A",
+  "anki_guid": "c)#7dEyK`l",
+  "upstream_nid": 1794009512019,
+  "status": "raw",
+  "text": "Boğmaca ile temas eden kişilere, aşı durumuna bakılmaksızın {{c1::7 gün::Pediatrik sendrom / Bulgular}} süreyle {{c2::klaritromisin::Pediatrik sendrom / Bulgular}} veya makrolid alerjisi varsa trimetoprim-sulfametoksazol profilaksisi başlanmalıdır.",
+  "spot": "Boğmaca enfeksiyonu veya aşılanma tam bağışıklık sağlamaz, bu nedenle temas sonrası profilaksi zorunludur.",
+  "ayirici": [
+   {
+    "terim": "Eritromisin",
+    "aciklama": "Alternatif makrolid"
+   },
+   {
+    "terim": "Azitromisin",
+    "aciklama": "5 günlük tedavi seçeneği"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-C7167C42",
+  "anki_guid": "E#1oFqhl4&",
+  "upstream_nid": 1794009691617,
+  "status": "raw",
+  "text": "{{c1::Bruton agamaglobulinemisi::Pediatrik sendrom / Bulgular}} tanısı alan çocuklarda {{c2::canlı oral polio::Aşı}} aşısı uygulanması paralitik poliomiyelite yol açabilir.",
+  "spot": "Antikor üretemeyen çocuklarda canlı aşı virüsü vücuttan temizlenemez ve nörotoksik etkisini gösterir.",
+  "ayirici": [
+   {
+    "terim": "SCID",
+    "aciklama": "Hem T hem B hücresi yoktur, her türlü canlı aşı ölümcüldür."
+   },
+   {
+    "terim": "DiGeorge",
+    "aciklama": "T hücresi eksiktir, viral ve fungal enfeksiyonlara karşı duyarlılık vardır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::02_İmmünoglobulinler_Aşırı_Duyarlılıklar_ve_İmmün_Yetmezlikler",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-9C09024F",
+  "anki_guid": "u8l:m4)CKD",
+  "upstream_nid": 1794009881886,
+  "status": "raw",
+  "text": "Tip 1 diyabetli bir çocukta {{c1::enfeksiyon::Tetikleyici}} varlığı, bazal metabolizmayı artırarak {{c2::insülin ihtiyacını::Pediatrik sendrom / Bulgular}} yükseltir.",
+  "spot": "Stres, ergenlik ve enfeksiyon gibi durumlar insülin karşıtı hormonları artırarak ketoasidoz riskini tetikler.",
+  "ayirici": [
+   {
+    "terim": "Hipotiroidi",
+    "aciklama": "Bazal metabolizmayı yavaşlattığı için insülin ihtiyacını artırmaz."
+   },
+   {
+    "terim": "Egzersiz",
+    "aciklama": "Hipoglisemi riski nedeniyle insülin dozunun azaltılmasını gerektirebilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-1F099FEF",
+  "anki_guid": "z4o`LymBTt",
+  "upstream_nid": 1794010410926,
+  "status": "raw",
+  "text": "Çocukluk çağında hipogliseminin en sık nedeni {{c1::ketotik hipoglisemi::Metabolik Durum}} olup, bu durum genellikle {{c2::açlık veya enfeksiyon::Tetikleyici}} sonrası ortaya çıkar.",
+  "spot": "İki yaş civarında, özellikle uzun süreli açlık dönemlerinde glikoz depolarının tükenmesiyle keton cisimlerinin artışı görülür.",
+  "ayirici": [
+   {
+    "terim": "Hiperinsülinizm",
+    "aciklama": "Yenidoğan döneminde daha sık görülür."
+   },
+   {
+    "terim": "Glikojen depo hastalığı",
+    "aciklama": "Hepatomegali ile birlikte hipoglisemi yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-DC7CA9AA",
+  "anki_guid": "g&h)?!A(W_",
+  "upstream_nid": 1794011005109,
+  "status": "raw",
+  "text": "Çocukluk çağı {{c1::Burkitt lenfoma::Klinik tablo / Hastalık}} vakalarında en sık görülen sitogenetik anomali {{c2::t(8;14)::Genetik Anomali}} translokasyonudur.",
+  "spot": "c-myc onkojeninin immünglobulin ağır zincir lokusuna translokasyonu sonucu aşırı ekspresyonu ile hücre proliferasyonu artar.",
+  "ayirici": [
+   {
+    "terim": "t(2;8)",
+    "aciklama": "Burkitt lenfoma varyantı"
+   },
+   {
+    "terim": "t(8;22)",
+    "aciklama": "Burkitt lenfoma varyantı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-BC4F7AF9",
+  "anki_guid": "jvdwt.7KMt",
+  "upstream_nid": 1794011351806,
+  "status": "raw",
+  "text": "Distal renal tübüler asidozda (Tip 1 RTA) tübüler H+ salgılanması bozulduğu için idrar pH'sı hiçbir zaman {{c1::5.5::Sayısal eşik değer}} değerinin {{c2::altına düşemez::İdrar asidifikasyon durumu}}.",
+  "spot": "Distal tübüldeki proton pompası veya H/K-ATPaz çalışmadığı için idrar asidifiye edilemez ve alkali kalır.",
+  "ayirici": [
+   {
+    "terim": "Proksimal RTA",
+    "aciklama": "Sistemik asidoz derinleştiğinde idrar pH'sı 5.5'in altına inebilir."
+   },
+   {
+    "terim": "Tip 4 RTA",
+    "aciklama": "Aldosteron eksikliği veya direnci kaynaklı hiperkalemik asidozdur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-5990397F",
+  "anki_guid": "D8KhcSNunD",
+  "upstream_nid": 1794011496903,
+  "status": "raw",
+  "text": "Sistemik lupus eritematozus hastalarında aktif hastalık döneminde {{c1::CH50::Kompleman}}, {{c2::C3::Kompleman}} ve {{c3::C4::Kompleman}} düzeylerinde düşüş beklenir.",
+  "spot": "İmmün komplekslerin oluşumu ve tüketimi sonucu kompleman düzeylerinde belirgin azalma meydana gelir.",
+  "ayirici": [
+   {
+    "terim": "Poststreptokoksik GN",
+    "aciklama": "C3 düşer, C4 genellikle normaldir."
+   },
+   {
+    "terim": "Herediter Anjiyoödem",
+    "aciklama": "C4 düzeyi sürekli düşük seyreder."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-A62C01DD",
+  "anki_guid": "E]{;RF4}~C",
+  "upstream_nid": 1794011523908,
+  "status": "raw",
+  "text": "Çocukluk çağında immünkompleks vaskülit ile seyreden {{c1::Sistemik lupus eritematozus::Bağ dokusu hastalığı}}, sıklıkla {{c2::kompleman düşükliği::Laboratuvar bulgusu}} ile karakterizedir.",
+  "spot": "SLE, multisistemik tutulum gösteren, immünkompleks birikimi ve düşük kompleman seviyeleri ile seyreden otoimmün bir hastalıktır.",
+  "ayirici": [
+   {
+    "terim": "SLE",
+    "aciklama": "Kompleman düşükliği görülür."
+   },
+   {
+    "terim": "Juvenil Dermatomiyozit",
+    "aciklama": "Kas enzimleri artar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-22DE301A",
+  "anki_guid": "upkNjNi}a$",
+  "upstream_nid": 1794011523918,
+  "status": "raw",
+  "text": "Çocukluk çağının en sık inflamatuvar miyopatisi olan {{c1::Juvenil dermatomiyozit::Romatolojik hastalık}}, tipik olarak {{c2::heliotropik döküntü::Cilt bulgusu}} ve proximal kas güçsüzlüğü ile kendini gösterir.",
+  "spot": "JDM, çizgili kaslarda inflamasyon ve karakteristik cilt lezyonlarıyla karakterize multisistemik bir hastalıktır.",
+  "ayirici": [
+   {
+    "terim": "JDM",
+    "aciklama": "Göz kapaklarında heliotrop döküntü görülür."
+   },
+   {
+    "terim": "Skleroderma",
+    "aciklama": "Deride sertleşme ve fibrosis izlenir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-2782559C",
+  "anki_guid": "P.ygC/hZpn",
+  "upstream_nid": 1794011523985,
+  "status": "raw",
+  "text": "Sarkoidozun çocukluk çağındaki erken başlangıçlı formunda klasik olarak {{c1::döküntü::Pediatrik sendrom / Bulgular}}, {{c2::üveit::Pediatrik sendrom / Bulgular}} ve poliartrit triad görülür.",
+  "spot": "Dört yaş altında görülen erken başlangıçlı sarkoidoz formunda tipik triada akciğer tutulumbenzeri bulgular eşlik edebilir.",
+  "ayirici": [
+   {
+    "terim": "Erken başlangıç",
+    "aciklama": "Döküntü, üveit, poliartrit görülür."
+   },
+   {
+    "terim": "Geç başlangıç",
+    "aciklama": "Hiler lenfadenopati sıktır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-CABFEDDE",
+  "anki_guid": "x=$TOP{(29",
+  "upstream_nid": 1794011581764,
+  "status": "raw",
+  "text": "Çocukluk çağında görülen {{c1::akut infantil hemorajik ödem::Pediatrik sendrom / Bulgular}}, genellikle bir yaş altında ortaya çıkan, yüzde ve ekstremiyetlerde simetrik {{c2::hedef veya kurabiye tarzı::Lezyon}} döküntülerle seyreden lökositoklastik vaskülittir.",
+  "spot": "İyi seyirli bir vaskülit olup genellikle 1-3 hafta içinde kendiliğinden geriler.",
+  "ayirici": [
+   {
+    "terim": "Henoch-Schönlein",
+    "aciklama": "Palpabl purpura ve eklem tutulumu"
+   },
+   {
+    "terim": "Kawasaki",
+    "aciklama": "Koroner arter tutulumu riski taşır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-8EB84E68",
+  "anki_guid": "r+<3uXC-&D",
+  "upstream_nid": 1794011581803,
+  "status": "raw",
+  "text": "Pretibial bölgeye lokalize, derin dermis ve subkütanöz dokuda ağrılı eritematöz nodüllerle karakterize inflamatuvar cilt lezyonu {{c1::eritema nodosum::Dermatolojik Lezyon}} olarak adlandırılır ve enfeksiyonlar veya ilaçlara sekonder gelişen bir {{c2::hipersensitivite reaksiyonu::Patofizyoloji}} türüdür.",
+  "spot": "Tüberküloz, sarkoidoz ve inflamatuvar bağırsak hastalıkları etiyolojide yer alır.",
+  "ayirici": [
+   {
+    "terim": "Wilms tümörü",
+    "aciklama": "Eritema nodosum nedeni değildir"
+   },
+   {
+    "terim": "Lenfoma",
+    "aciklama": "Etiyolojide görülebilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-C0463ECE",
+  "anki_guid": "s]2cQW_IS&",
+  "upstream_nid": 1794012121807,
+  "status": "raw",
+  "text": "Tam kalınlıkta veya {{c1::üçüncü derece::Pediatrik sendrom / Bulgular}} yanıklarda tüm epidermis ve dermis yıkıma uğrar, iyileşme alanında epitel hücresi kalmaz ve sinir uçlarının harabiyeti nedeniyle {{c2::ağrı hissinin olmaması::Klinik Bulgular}} tipiktir.",
+  "spot": "Yüzeysel doku yıkımı ve sinir liflerinin harabiyeti nedeniyle bu tip derin yanıklarda dokunma ve ağrı duyusu kaybolur, greftleme şarttır.",
+  "ayirici": [
+   {
+    "terim": "Birinci derece yanık",
+    "aciklama": "Sadece epidermisi etkiler, bül oluşmaz ve ağrılıdır."
+   },
+   {
+    "terim": "İkinci derece yanık",
+    "aciklama": "Dermal tabakayı içerir, bül formasyonu görülür ve oldukça ağrılıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-D4E5D397",
+  "anki_guid": "t|i<)jyOET",
+  "upstream_nid": 1794048213435,
+  "status": "raw",
+  "text": "Canlı virüs aşıları grubunda yer alan {{c1::Kızamıkçık aşısı::Aşı Türü}} ve {{c2::Varisella aşısı::Aşı Türü}} gebelikte kesinlikle kontrendikedir.",
+  "spot": "Canlı aşılar teorik olarak vertikal geçiş yaparak fetusta konjenital enfeksiyon ve teratojenik hasar oluşturma riski taşır.",
+  "ayirici": [
+   {
+    "terim": "Tetanoz toksoidi",
+    "aciklama": "Gebelere yapılabilir"
+   },
+   {
+    "terim": "İnfluenza aşısı",
+    "aciklama": "İnaktif formda güvenle uygulanır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::02_Solunum_Döküntü_GİS_ve_Zoonotik_RNA_Virüsleri",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-2B3FAA28",
+  "anki_guid": "x;6j4bTJI5",
+  "upstream_nid": 1794050126333,
+  "status": "raw",
+  "text": "{{c1::Kızıl (Scarlatina)::Klinik spot kavram}} döküntüsü kıvrım yerlerinde {{c2::Pastia çizgileri::Eponim Belirti}} ve ağız çevresinde solukluk ile karakterizedir.",
+  "spot": "Grup A streptokokların eritrojenik toksini ile gelişen, kıvrım yerlerinde yoğunlaşan döküntülü tablodur.",
+  "ayirici": [
+   {
+    "terim": "Kızamık",
+    "aciklama": "Koplik lekesi ve konjonktivit ile karakterizedir."
+   },
+   {
+    "terim": "Kawasaki",
+    "aciklama": "Çilek dili ve konjonktivit yapar ancak döküntü farklıdır."
+   }
+  ],
+  "kodlama": "Pastia = Kıvrım yerlerinde çizgilenme.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-E9CB43E3",
+  "anki_guid": "DTP+YS`Q7#",
+  "upstream_nid": 1794050126343,
+  "status": "raw",
+  "text": "{{c1::Eritema infeksiyozum::Klinik spot kavram}} (5. hastalık) döküntüsü tipik olarak {{c2::tokatlanmış yanak::Klinik Görünüm}} görünümü ve gövdede dantel patern ile karakterizedir.",
+  "spot": "Parvovirüs B19 enfeksiyonu sonrası gelişen, yanaklarda kızarıklık ve gövdede dantel tarzı döküntüdür.",
+  "ayirici": [
+   {
+    "terim": "Kızamıkçık",
+    "aciklama": "Lenfadenopati ve daha az belirgin döküntü yapar."
+   },
+   {
+    "terim": "Roseola infantum",
+    "aciklama": "Yüksek ateş sonrası döküntü başlar."
+   }
+  ],
+  "kodlama": "5. hastalık = Tokatlanmış yanak + Dantel döküntü.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::01_DNA_Virüsleri_Herpesviridae_Adenovirüs_HPV_Parvovirüs_Poxvirüs",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-24B44DDC",
+  "anki_guid": "oXzW}`B`A0",
+  "upstream_nid": 1794050126385,
+  "status": "raw",
+  "text": "Kızamık döküntüsü {{c1::yüz ve boyundan::Anatomik Bölge}} başlayarak gövdeye yayılır ve iyileşirken {{c2::deskuamasyon::Klinik Bulgur}} bırakabilir.",
+  "spot": "Viremi sonrası deri döküntüsü kraniokaudal yönde yayılım gösterir.",
+  "ayirici": [
+   {
+    "terim": "Kızamıkçık",
+    "aciklama": "Yüzden başlar ama daha hızlı yayılır ve deskuamasyon yapmaz."
+   },
+   {
+    "terim": "Roseola",
+    "aciklama": "Döküntü ateş düştükten sonra gövdeden başlar."
+   }
+  ],
+  "kodlama": "Kızamık = Kafa (yüz) ile başlar, kabuk (deskuamasyon) ile biter.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::02_Solunum_Döküntü_GİS_ve_Zoonotik_RNA_Virüsleri",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-3194148C",
+  "anki_guid": "w*~W(PR}GV",
+  "upstream_nid": 1794050465011,
+  "status": "raw",
+  "text": "Geçirilmesi durumunda kalıcı doğal bağışıklık gelişmediği için enfeksiyonu geçiren kişilere mutlaka aşı uygulanması gereken hastalıklar arasında {{c1::tetanoz::Klinik spot kavram}} ve {{c2::boğmaca::Klinik spot kavram}} yer almaktadır.",
+  "spot": "Bazı bakteriyel toksinler veya zayıf antijenik yapılar doğal enfeksiyon sonrası yeterli koruyucu antikor yanıtı bırakmaz.",
+  "ayirici": [
+   {
+    "terim": "Kızamık ve suçiçeği",
+    "aciklama": "Geçirildikten sonra ömür boyu kalıcı doğal bağışıklık bırakır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::03_Gram_Negatif_Bakteriler_Mikobakteriler_ve_Spiroketler::01_Neisseria_Haemophilus_Bordetella_Brucella_ve_Zoonozlar",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-818B377B",
+  "anki_guid": "rIX/.Gy2h<",
+  "upstream_nid": 1794050465017,
+  "status": "raw",
+  "text": "Genişletilmiş bağışıklama programı kapsamında {{c1::polio::Klinik spot kavram}} eradikasyon aşamasında takip edilirken, {{c2::kızamık ve kızamıkçık::Klinik spot kavram}} ise eliminasyon programları yürütülen enfeksiyonlar arasında bulunmaktadır.",
+  "spot": "Eradikasyon etkenin küresel olarak tamamen yok edilmesini, eliminasyon ise belirli bir coğrafi bölgede vaka görülmemesini ifade eder.",
+  "ayirici": [
+   {
+    "terim": "Neonatal tetanoz",
+    "aciklama": "Türkiye'de eliminasyon hedefli takip edilen hastalıklardandır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::02_Solunum_Döküntü_GİS_ve_Zoonotik_RNA_Virüsleri",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-4A22A11A",
+  "anki_guid": "IMb^0~K&@{",
+  "upstream_nid": 1794051598001,
+  "status": "raw",
+  "text": "Çocukluk çağındaki kızamık gibi viral enfeksiyonlardan sonra gelişen en olası kalıcı akciğer patolojisi {{c1::bronşektazi::Akciğer Patolojisi}} olup, {{c2::bronş ve bronşiyollerin irreversibl dilatasyonu::Patofizyoloji}} ile karakterizedir.",
+  "spot": "Hava yollarının kalıcı hasarı ve kronik inflamasyon obstrüktif tipte akciğer hastalığına yol açar.",
+  "ayirici": [
+   {
+    "terim": "Kistik fibrozis",
+    "aciklama": "Diffüz bronşektazi etiyolojisinde yer alır"
+   },
+   {
+    "terim": "Kartagener sendromu",
+    "aciklama": "Silier diskinezi nedenidir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::02_Solunum_Döküntü_GİS_ve_Zoonotik_RNA_Virüsleri",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-BF63F2F8",
+  "anki_guid": "d>bB]OMZn_",
+  "upstream_nid": 1794054328395,
+  "status": "raw",
+  "text": "Boğmaca hastalığının prodromal döneminde en sık görülen hematolojik değişiklik {{c1::lenfositoz::Hematolojik bulgu}} tablosudur.",
+  "spot": "Boğmaca enfeksiyonunun erken döneminde görülen karakteristik hematolojik bulgudur.",
+  "ayirici": [
+   {
+    "terim": "Viral enfeksiyon",
+    "aciklama": "Genellikle lenfositoz ile seyreden tablodur."
+   },
+   {
+    "terim": "Bakteriyel enfeksiyon",
+    "aciklama": "Genellikle nötrofili ile seyreden tablodur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::03_Gram_Negatif_Bakteriler_Mikobakteriler_ve_Spiroketler::01_Neisseria_Haemophilus_Bordetella_Brucella_ve_Zoonozlar",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-A10ECA10",
+  "anki_guid": "DiD7dHt_Nc",
+  "upstream_nid": 1794058270603,
+  "status": "raw",
+  "text": "Çocukluk çağında apikal bölgede duyulan sol koltuk altına yayılan pansistolik üfürüm ile diyastolde ek S3 veya S4 duyulması en başta {{c1::Mitral yetmezlik::İlaç/Hastalık}} patolojisini düşündürürken, telekardiyografide sol kenarı yukarıdan aşağıya doğru sırasıyla {{c2::Aort arkı::Pediatrik sendrom / Bulgular}}, ana pulmoner arter ve sol ventrikül oluşturur.",
+  "spot": "Mitral yetmezlikte akım regurgitasyonu sol atriyumu ve ventrikülü zorlar, telekardiyografik silüette sol kenarın üst bileşenleri bu sırayla dizilir.",
+  "ayirici": [
+   {
+    "terim": "Atriyal septal defekt",
+    "aciklama": "Sağ atrium ve sağ ventrikül yüklenmesi yapar."
+   },
+   {
+    "terim": "Fallot tetralojisi",
+    "aciklama": "Tahta pabuç görünümü ve azalmış pulmoner vaskülarite verir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-D0E05DEB",
+  "anki_guid": "CX}:B`>$Z1",
+  "upstream_nid": 1794058292198,
+  "status": "raw",
+  "text": "Çocukluk yaş grubunda spontan pnömotoraksin en sık nedeni {{c1::Staf. aureus::Pediatrik sendrom / Bulgular}} enfeksiyonları ve kistik malformasyonlar iken, plevral boşluğa kanama olması durumu {{c2::hemotoraks::Vasküler Acil}} olarak adlandırılır.",
+  "spot": "Hemotoraks genellikle künt veya delici travmalar ile inflamatuar süreçlerde damar erozyonu sonrasında ortaya çıkar.",
+  "ayirici": [
+   {
+    "terim": "Staf. aureus",
+    "aciklama": "Çocuklarda pnömotoraks ve ampiyem tablolarının önde gelen etkenidir."
+   },
+   {
+    "terim": "Ampiyem",
+    "aciklama": "Pnömoni ile birlikte görülen plevral boşluk enfeksiyonudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-C8FB0E0D",
+  "anki_guid": "IMc]gr.Ks>",
+  "upstream_nid": 1794058620311,
+  "status": "raw",
+  "text": "Poliovirüs enfeksiyonu sonucunda ön boynuz motor nöronlarının harabiyetiyle gelişen ve {{c1::flask paralizi::Pediatrik sendrom / Bulgular}} ile seyreden enfeksiyöz tablo {{c2::Poliomyelit::Pediatrik sendrom / Bulgular}} olarak bilinir.",
+  "spot": "Polio virüsü motor nöronları doğrudan enfekte ederek irreversibl felçlere yol açabilir.",
+  "ayirici": [
+   {
+    "terim": "Duyu kusuru",
+    "aciklama": "Genellikle yoktur"
+   },
+   {
+    "terim": "Aşılar",
+    "aciklama": "Önlemede temeldir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::02_Solunum_Döküntü_GİS_ve_Zoonotik_RNA_Virüsleri",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-F8031D01",
+  "anki_guid": "M0M@:8!J2n",
+  "upstream_nid": 1794058891178,
+  "status": "raw",
+  "text": "SSPE, {{c1::kızamık::Pediatrik sendrom / Bulgular}} virüsünün yıllar sonra neden olduğu yavaş bir enfeksiyon olup, {{c2::miyoklonik jerkler::Klinik Bulgular}} ve tipik EEG bulguları ile karakterizedir.",
+  "spot": "Beyin dokusunda kronik viral replikasyon sonucu nörodejenerasyon ve epileptik deşarjlar gelişir.",
+  "ayirici": [
+   {
+    "terim": "EEG",
+    "aciklama": "Süpresyon-burst paterni"
+   },
+   {
+    "terim": "Tanı",
+    "aciklama": "BOS'ta kızamık antikorlarının yüksekliği"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::02_Solunum_Döküntü_GİS_ve_Zoonotik_RNA_Virüsleri",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-09759EF9",
+  "anki_guid": "PrU_Y;]goh",
+  "upstream_nid": 1794058891184,
+  "status": "raw",
+  "text": "Kabakulak enfeksiyonunda {{c1::orşit::Komplikasyon}} sık görülen bir tablo iken, {{c2::kızamık::Pediatrik sendrom / Bulgular}} enfeksiyonunda orşit beklenmez.",
+  "spot": "Kabakulak virüsü glandüler dokuları (parotis, testis, pankreas) tutma eğilimindedir.",
+  "ayirici": [
+   {
+    "terim": "Suçiçeği",
+    "aciklama": "Serebellit ve Reye sendromu ile ilişkili"
+   },
+   {
+    "terim": "Kızamıkçık",
+    "aciklama": "Artrit ve trombositopeni ile ilişkili"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::02_Solunum_Döküntü_GİS_ve_Zoonotik_RNA_Virüsleri",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-3A884410",
+  "anki_guid": "t+SjB]A+CR",
+  "upstream_nid": 1794058891194,
+  "status": "raw",
+  "text": "Suçiçeği enfeksiyonunda {{c1::asiklovir::Pediatrik sendrom / Bulgular}} kullanımı özellikle immünsüprese hastalarda endikedir, ancak {{c2::aspirin::Pediatrik sendrom / Bulgular}} kullanımı Reye sendromu riski nedeniyle kontrendikedir.",
+  "spot": "Suçiçeğinde aspirin kullanımı Reye sendromu denilen akut ensefalopati ve karaciğer yetmezliği riskini artırır.",
+  "ayirici": [
+   {
+    "terim": "İnfluenza",
+    "aciklama": "Aspirin kullanımı ile Reye sendromu riski taşıyan diğer viral enfeksiyondur."
+   },
+   {
+    "terim": "Kawasaki",
+    "aciklama": "Aspirin tedavisi endikedir, Reye riski için takip edilir."
+   }
+  ],
+  "kodlama": "Suçiçeği + Aspirin = Reye Sendromu.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::01_Otakoidler_Histamin_Serotonin_Ergot_NSAİİ_DMARD_ve_Gut_İlaçları",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-C5AE41B2",
+  "anki_guid": "MVpUhbY}+>",
+  "upstream_nid": 1794059279750,
+  "status": "raw",
+  "text": "Poliomiyelit enfeksiyonunda kas güçsüzlüğü {{c1::asimetrik::Klinik Özellik}} karakterde olup, {{c2::proksimal::Anatomik Bölge}} kaslar distal kaslara göre daha belirgin etkilenir.",
+  "spot": "Poliovirüs, ön boynuz motor nöronlarını tutarak asimetrik ve proksimal ağırlıklı flask paralizi yapar.",
+  "ayirici": [
+   {
+    "terim": "Guillain-Barre",
+    "aciklama": "Simetrik, distalden başlayan ve yükselen flask paralizi."
+   },
+   {
+    "terim": "Botulizm",
+    "aciklama": "İnen tipte flask paralizi ve kranial sinir tutulumu."
+   }
+  ],
+  "kodlama": "Polio = Asimetrik, proksimal, flask paralizi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-EA25DDD4",
+  "anki_guid": "Hj44x9[f?4",
+  "upstream_nid": 1794059478950,
+  "status": "raw",
+  "text": "Kaviter tüberkülozlu bir erişkin ile aynı evde yaşayan çocuklarda, PPD sonucuna bakılmaksızın {{c1::INH profilaksisi::Pediatrik sendrom / Bulgular}} başlanması {{c2::standart yaklaşım::Pediatrik sendrom / Bulgular}} olarak kabul edilir.",
+  "spot": "Aktif tüberkülozlu hasta ile temas eden çocuklarda, enfeksiyon riski çok yüksek olduğu için profilaksi zorunludur.",
+  "ayirici": [
+   {
+    "terim": "Aktif TB tedavisi",
+    "aciklama": "Dörtlü ilaç kombinasyonu ile uzun süreli tedavi."
+   },
+   {
+    "terim": "BCG aşısı",
+    "aciklama": "TB'nin ağır formlarını önlemek için yapılan aşı."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-202A7347",
+  "anki_guid": "cxl>WRFpJY",
+  "upstream_nid": 1794059499586,
+  "status": "raw",
+  "text": "{{c1::Subakut sklerozan panensefalit::Pediatrik sendrom / Bulgular}} tanısında BOS'ta {{c2::oligoklonal bant::Laboratuvar bulgusu}} ve kızamık antikorlarının pozitifliği saptanır.",
+  "spot": "Kızamık virüsünün santral sinir sisteminde kronik persistan enfeksiyonu sonucu gelişen nörodejeneratif tablodur.",
+  "ayirici": [
+   {
+    "terim": "Wilson hastalığı",
+    "aciklama": "Ekstrapiramidal bulgular ve karaciğer tutulumu ile seyreder."
+   },
+   {
+    "terim": "Rett sendromu",
+    "aciklama": "MeCP2 mutasyonu ile karakterize kız çocuklarında görülen mikrosefali tablosudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::02_Solunum_Döküntü_GİS_ve_Zoonotik_RNA_Virüsleri",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-C97DC56D",
+  "anki_guid": "nJ*,p3(xH0",
+  "upstream_nid": 1794059499594,
+  "status": "raw",
+  "text": "{{c1::Kızamıkçık::Enfeksiyon}} hastalığında {{c2::Theodor fenomeni::Pediatrik sendrom / Bulgular}} olarak postauriküler lenfadenopatilerden birinin diğerlerinden belirgin büyük olması görülebilir.",
+  "spot": "Rubella virüsünün neden olduğu, 3 gün süren ve lenfadenopati ile karakterize viral bir enfeksiyondur.",
+  "ayirici": [
+   {
+    "terim": "Kızamık",
+    "aciklama": "Koplik lekeleri patognomoniktir."
+   },
+   {
+    "terim": "EBV/CMV",
+    "aciklama": "Prodromal dönemde belirgin farenjit ve organomegali beklenir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::02_Solunum_Döküntü_GİS_ve_Zoonotik_RNA_Virüsleri",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-1DA2A72F",
+  "anki_guid": "ptCj)3_@.0",
+  "upstream_nid": 1794059499622,
+  "status": "raw",
+  "text": "{{c1::Kızıl::Enfeksiyon}} hastalığında {{c2::ekzotoksin::Pediatrik sendrom / Bulgular}} etkisiyle oluşan çilek dili ve pastia çizgileri tipik bulgulardır.",
+  "spot": "Grup A streptokokların neden olduğu, zımpara kağıdı hissi veren döküntü ile seyreden tablodur.",
+  "ayirici": [
+   {
+    "terim": "Stafilokoksik kızıl",
+    "aciklama": "Gözlerde hiperemi olabilir ancak çilek dili görülmez."
+   },
+   {
+    "terim": "Hepatosplenomegali",
+    "aciklama": "Kızılda tipik olarak beklenmez."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::02_Gram_Pozitif_Bakteriler::01_Staphylococcus_ve_Streptococcus_Türleri",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-DEE5C506",
+  "anki_guid": "I^hx93N1h+",
+  "upstream_nid": 1794059524987,
+  "status": "raw",
+  "text": "{{c1::Aselüler boğmaca aşısı::Aşı}} içeriğinde {{c2::pertaktin::Antijen}} ve {{c3::fimbriya::Antijen}} proteinleri bulunur.",
+  "spot": "Aselüler boğmaca aşıları boğmaca toksini, filamentöz hemaglütinin, fimbriya ve pertaktin gibi spesifik antijenleri içerir.",
+  "ayirici": [
+   {
+    "terim": "Nöraminidaz",
+    "aciklama": "İnfluenza aşısında bulunur"
+   },
+   {
+    "terim": "Hemaglütinin",
+    "aciklama": "İnfluenza aşısında bulunur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::01_Temel_Bakteriyoloji_Genetik_ve_Sterilizasyon::01_Bakteri_Hücre_Yapısı_Spor_Toksinler_ve_Besiyerleri",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-78980C42",
+  "anki_guid": "N4uraGOW.J",
+  "upstream_nid": 1794059524993,
+  "status": "raw",
+  "text": "{{c1::Boğmaca aşısı::Aşı}} sonrası en sık görülen nörolojik yan etki {{c2::hipotonik-hiporesponsif atak::Nörolojik Komplikasyon}} tablosudur.",
+  "spot": "Bu tablo genellikle aşılamadan kısa süre sonra gelişen, çocuğun tepkisizleştiği ve kas tonusunun azaldığı geçici bir durumdur.",
+  "ayirici": [
+   {
+    "terim": "BCG aşısı",
+    "aciklama": "Lenfadenit ile ilişkili"
+   },
+   {
+    "terim": "OPV",
+    "aciklama": "Paralitik poliomiyelit riski"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-8F613460",
+  "anki_guid": "Hne:i?U:~a",
+  "upstream_nid": 1794059525011,
+  "status": "raw",
+  "text": "{{c1::Kızamık teması::Klinik Durum}} olan aşılanmamış çocukta, ilk {{c2::72 saat::Zaman Dilimi}} içinde aşı yapılması en uygun korumadır.",
+  "spot": "Temas sonrası profilakside MMR aşısı, virüsün inkübasyon süresinden daha kısa sürede bağışıklık yanıtı oluşturabilir.",
+  "ayirici": [
+   {
+    "terim": "Gamaglobulin",
+    "aciklama": "Sadece özel risk gruplarında"
+   },
+   {
+    "terim": "İnterferon",
+    "aciklama": "Profilakside yeri yok"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::02_Solunum_Döküntü_GİS_ve_Zoonotik_RNA_Virüsleri",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-69C83562",
+  "anki_guid": "y9oD5trpg,",
+  "upstream_nid": 1794060266755,
+  "status": "raw",
+  "text": "Çocukluk çağında febril konvülsiyon ile en sık ilişki gösteren döküntülü viral enfeksiyon tablosu {{c1::Altıncı hastalık::Pediatrik sendrom / Bulgular}} olup etkeni {{c2::Human Herpes Virus tip 6::Etken}} olarak bilinen ajandır.",
+  "spot": "Yüksek ateş döneminde ani nöbet gelişimi görülebilir.",
+  "ayirici": [
+   {
+    "terim": "Kızamıkçık",
+    "aciklama": "Postoksipital LAP ile karakterizedir."
+   },
+   {
+    "terim": "Eritema infeksiyozum",
+    "aciklama": "Tokatlanmış yüz görünümü yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::01_DNA_Virüsleri_Herpesviridae_Adenovirüs_HPV_Parvovirüs_Poxvirüs",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-DD53518D",
+  "anki_guid": "L+eJ3Gr.zx",
+  "upstream_nid": 1794060266770,
+  "status": "raw",
+  "text": "Doğumdan önceki son beş gün içinde veya doğum sonrası ilk iki gün içinde suçiçeği geçiren anne bebeklerine gelişebilecek ağır enfeksiyonu önlemek amacıyla {{c1::Varisella-Zoster immünoglobulini::Profilaksi}} ve gerektiğinde {{c2::intravenöz asiklovir::Antiviral tedavi}} uygulanmalıdır.",
+  "spot": "Neonatal dönemde geçirilen suçiçeği ağır disseminere seyredebilir.",
+  "ayirici": [
+   {
+    "terim": "Suçiçeği aşısı",
+    "aciklama": "Bir yaş altındaki bebeklerde rutin uygulanmaz."
+   },
+   {
+    "terim": "Sadece destek tedavi",
+    "aciklama": "Ağır olgularda yetersiz kalır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::03_Antifungal_Antiviral_Antiparaziter_Antineoplastik_ve_İmmünsüpresif_İlaçlar",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-CFFF20D0",
+  "anki_guid": "MJ>S&M}rKK",
+  "upstream_nid": 1794060266776,
+  "status": "raw",
+  "text": "Kızamık enfeksiyonunun prodromal döneminde bukkal mukozada gözlenen beyaz renkli lezyonlar {{c1::Koplik lekeleri::Pediatrik sendrom / Bulgular}} olarak adlandırılır ve bu bulgu tanı açısından {{c2::patognomoniktir::Tanı kriteri}}.",
+  "spot": "Döküntü kulak arkasından başlayarak baş ve boyun bölgesine yayılır.",
+  "ayirici": [
+   {
+    "terim": "Enantem",
+    "aciklama": "Roseola infantumda hızla kaybolur."
+   },
+   {
+    "terim": "Dantel bulgusu",
+    "aciklama": "Parvovirüs B19 enfeksiyonuna hastadır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::02_Solunum_Döküntü_GİS_ve_Zoonotik_RNA_Virüsleri",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-39D05483",
+  "anki_guid": "OFZEP.8apF",
+  "upstream_nid": 1794060266800,
+  "status": "raw",
+  "text": "Kızamıkçık enfeksiyonunun en belirgin klinik bulgularından biri olan lenfadenopati özellikle {{c1::postoksipital::Anatomik bölge}} ve {{c2::retroauriküler::Anatomik bölge}} bölgelerde ortaya çıkar.",
+  "spot": "Döküntü kızamığa göre daha silik ve kısa sürelidir.",
+  "ayirici": [
+   {
+    "terim": "Servikal LAP",
+    "aciklama": "Mononükleozda daha belirgindir."
+   },
+   {
+    "terim": "Aksiller LAP",
+    "aciklama": "Sistemik enfeksiyonlarda görülür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-42C85305",
+  "anki_guid": "x<A5jc|DWk",
+  "upstream_nid": 1794060266805,
+  "status": "raw",
+  "text": "Suçiçeği lezyonlarının en önemli mikroskopik bulgusu epitel hücrelerinde görülen {{c1::intranükleer inklüzyon::Histopatolojik bulgu}} ve {{c2::dev hücreleri::Pediatrik sendrom / Bulgular}} oluşumudur.",
+  "spot": "Tzanck yayması ile vezikül tabanından bu hücreler gösterilebilir.",
+  "ayirici": [
+   {
+    "terim": "Negri cisimciği",
+    "aciklama": "Kuduz virüsü enfeksiyonunda görülür."
+   },
+   {
+    "terim": "Warthin-Finkeldey hücreleri",
+    "aciklama": "Kızamıkta izlenir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::01_DNA_Virüsleri_Herpesviridae_Adenovirüs_HPV_Parvovirüs_Poxvirüs",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-2A61D4B7",
+  "anki_guid": "lm;Knn)?@u",
+  "upstream_nid": 1794060266813,
+  "status": "raw",
+  "text": "Kızamık hastalarında virüsün solunum yolu epiteline yerleşmesi sonrasında ortaya çıkan ortalama inkübasyon süresi {{c1::9-14 gün::Süre}} arasında değişirken prodromal evre {{c2::3-4 gün::Süre}} sürmektedir.",
+  "spot": "Öksürük, konjoktivit ve yüksek ateş bu dönemin ana bulgularıdır.",
+  "ayirici": [
+   {
+    "terim": "İki gün",
+    "aciklama": "Çok kısa inkübasyon sürelerindendir."
+   },
+   {
+    "terim": "Üç hafta",
+    "aciklama": "Kabakulak ve suçiçeğinde görülebilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::02_Solunum_Döküntü_GİS_ve_Zoonotik_RNA_Virüsleri",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::02_Çocukluk_Çağı_Döküntülü_ve_Bulaşıcı_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-7D7D4CF4",
+  "anki_guid": "qt=$S$-UeA",
+  "upstream_nid": 1794673425914,
+  "status": "raw",
+  "text": "{{c1::Boğmaca aşısı::Aşı}} sonrası gelişen {{c2::ensefalopati::Nörolojik Komplikasyon}} tablosu, aşının mutlak kontrendikasyonudur.",
+  "spot": "Aşı sonrası ilk 7 gün içinde gelişen ve başka bir nedenle açıklanamayan bilinç değişikliği veya uzamış konvülsiyonlar aşıya bağlı ensefalopati kabul edilir.",
+  "ayirici": [
+   {
+    "terim": "Hipotonik-hiporesponsif atak",
+    "aciklama": "Kontrendikasyon değil"
+   },
+   {
+    "terim": "40.5 derece ateş",
+    "aciklama": "Kontrendikasyon değil"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-53324DDC",
+  "anki_guid": "s$~oj*t<Ug",
+  "upstream_nid": 1794673427112,
+  "status": "raw",
+  "text": "Çocukluk çağında 0-5 yaş grubunda en sık pnömoni ve bronşiyolit etkeni olan paramiksovirüs ailesi üyesi {{c1::Respiratuvar sinsityal virüs::Fizyolojik mekanizma / Yapı}}'tür.",
+  "spot": "RSV, solunum yolu epitelinde sinsityum oluşturarak bronşiyolit ve pnömoniye neden olur.",
+  "ayirici": [
+   {
+    "terim": "İnfluenza",
+    "aciklama": "Daha çok sistemik semptomlar ve ateşle seyreder."
+   },
+   {
+    "terim": "Adenovirüs",
+    "aciklama": "Farenjit ve konjonktivit ile daha sık ilişkilidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-99AC76C2",
+  "anki_guid": "iB%Vn=MLVt",
+  "upstream_nid": 1794673443634,
+  "status": "raw",
+  "text": "Boğmaca aşısı sonrası gelişen ve aşı ile ilişkili olduğu düşünülen {{c1::ensefalopati::Nörolojik Komplikasyon}} tablosu, aşının sonraki dozları için mutlak kontrendikasyon oluşturur.",
+  "spot": "Aşı içeriğindeki antijenlere karşı gelişen şiddetli nörolojik reaksiyon.",
+  "ayirici": [
+   {
+    "terim": "Ateş",
+    "aciklama": "Kontrendikasyon değildir."
+   },
+   {
+    "terim": "Lokal reaksiyon",
+    "aciklama": "Kontrendikasyon değildir."
+   }
+  ],
+  "kodlama": "Ensefalopati = Mutlak kontrendikasyon.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::04. Pediatrik Solunum, Enfeksiyon, Alerji ve İmmünoloji::02. Çocukluk Çağı Döküntülü ve Bulaşıcı Enfeksiyonları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

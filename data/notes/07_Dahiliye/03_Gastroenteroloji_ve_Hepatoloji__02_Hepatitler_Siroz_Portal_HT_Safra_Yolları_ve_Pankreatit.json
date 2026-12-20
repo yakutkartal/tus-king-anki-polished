@@ -1,0 +1,2983 @@
+[
+ {
+  "id": "TK-DAH-1B11DF4B",
+  "anki_guid": "tyZv(J_-`2",
+  "upstream_nid": 1793886787454,
+  "status": "raw",
+  "text": "Hepatoselüler karsinom için risk faktörü olmayan, karaciğerin en sık görülen selim tümörü {{c1::kavernöz hemanjiyom::Klinik tanı / Belirteç / Tedavi}}'dır.",
+  "spot": "Hemanjiyomlar vasküler malformasyonlardır ve maligniteye dönüşüm göstermezler.",
+  "ayirici": [
+   {
+    "terim": "Aflatoksin B",
+    "aciklama": "Aspergillus kaynaklı karsinojendir."
+   },
+   {
+    "terim": "Obezite",
+    "aciklama": "NASH üzerinden HCC riskini artırır."
+   },
+   {
+    "terim": "HBV/HCV",
+    "aciklama": "Kronik inflamasyon ve DNA entegrasyonu ile onkojendir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-F19B4538",
+  "anki_guid": "N>Xu1&DJ6{",
+  "upstream_nid": 1793888434843,
+  "status": "raw",
+  "text": "Spontan bakteriyel peritonit tanısı konulan dekompanse sirozlu hastada, asit sıvısında PMN lökosit sayısı >250/mm3 saptandığında ilk tedavi seçeneği olarak {{c1::sefotaksim::Antibiyotik}} başlanmalıdır.",
+  "spot": "Sirozlu hastalarda translokasyon sonucu gelişen enfeksiyonun ampirik tedavisinde üçüncü kuşak sefalosporinler altın standarttır.",
+  "ayirici": [
+   {
+    "terim": "Kültür sonucu",
+    "aciklama": "Beklenmez, ampirik tedavi esastır"
+   },
+   {
+    "terim": "Albümin",
+    "aciklama": "Renal koruma için eklenir"
+   }
+  ],
+  "kodlama": "SBP = Sefotaksim.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::01_Hücre_Duvarı_Sentez_İnhibitörleri_Beta_Laktamlar_Glikopeptidler_ve_Diğerleri",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-687A2850",
+  "anki_guid": "JOS0W=|MMw",
+  "upstream_nid": 1793888674942,
+  "status": "raw",
+  "text": "Ülseratif kolit ve Primer Sklerozan Kolanjit (PSK) öyküsü olan bir hastada, karaciğerde kitle ve sarılık saptanması durumunda öncelikle {{c1::kolanjiyoselüler karsinom::Malignite}} düşünülmelidir.",
+  "spot": "Kronik safra yolu inflamasyonu (PSK), epitelde displazi ve kolanjiyokarsinom riskini 100 kattan fazla artırır.",
+  "ayirici": [
+   {
+    "terim": "Hepatoblastom",
+    "aciklama": "Çocukluk çağının en sık primer karaciğer tümörü"
+   },
+   {
+    "terim": "Kistadenokarsinom",
+    "aciklama": "Kistik yapıda, septalı malign tümör"
+   }
+  ],
+  "kodlama": "Ülseratif Kolit + PSK = Kolanjiyokarsinom",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::06_Karaciğer_Safra_Yolları_ve_Pankreas_Patolojisi::01_Hepatitler_Siroz_Metabolik_Hastalıklar_ve_Karaciğer_Tümörleri",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-7A8B8DAC",
+  "anki_guid": "mtI08.PoB%",
+  "upstream_nid": 1793891566919,
+  "status": "raw",
+  "text": "Genç yaşta başlayan, AST/ALT yüksekliği ile seyreden ve aile öyküsü bulunan karaciğer yetmezliği tablosunda {{c1::Wilson hastalığı::Klinik tablo / Hastalık}} mutlaka dışlanmalıdır.",
+  "spot": "Bakır metabolizması bozukluğu sonucu karaciğerde biriken bakır, hepatosellüler nekroza ve siroza neden olur.",
+  "ayirici": [
+   {
+    "terim": "İlgili Ayırıcı Kavram 1",
+    "aciklama": "AST > ALT (Alkolik hepatit/Wilson)"
+   },
+   {
+    "terim": "İlgili Ayırıcı Kavram 2",
+    "aciklama": "Hemolitik anemi eşliği"
+   }
+  ],
+  "kodlama": "Genç + Karaciğer yetmezliği + Nörolojik bulgu = Wilson.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::06_Karaciğer_Safra_Yolları_ve_Pankreas_Patolojisi::01_Hepatitler_Siroz_Metabolik_Hastalıklar_ve_Karaciğer_Tümörleri",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-78587988",
+  "anki_guid": "ktGmUcBN@*",
+  "upstream_nid": 1793893715047,
+  "status": "raw",
+  "text": "Endoskopik ultrasonografi (EUS) üst GİS submukozal lezyonlar ve pankreas kitleleri için oldukça duyarlı bir yöntem olsa da {{c1::distal jejunal segmentler::Anatomik bölge}} EUS ile görüntülenemez.",
+  "spot": "EUS cihazının erişim mesafesinin sınırlı olması ve ince bağırsağın distal kısımlarının endoskopik olarak ulaşılamaz olması.",
+  "ayirici": [
+   {
+    "terim": "Submukozal lezyonlar",
+    "aciklama": "EUS ile katman ayrımı yapılabilir."
+   },
+   {
+    "terim": "Peripankreatik kist drenajı",
+    "aciklama": "EUS eşliğinde güvenle uygulanır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-EAFCB024",
+  "anki_guid": "j$B/WoT?8F",
+  "upstream_nid": 1793893715064,
+  "status": "raw",
+  "text": "Akut pankreatit şüphesi olan bir hastada tanısal süreçte amilaz, lipaz ve karaciğer fonksiyon testleri rutin olarak istenirken, {{c1::endosonografi::Tanısal yöntem}} erken dönemde ilk basamakta yer almaz.",
+  "spot": "Akut pankreatit tanısı klinik ve biyokimyasal parametrelerle konulur; görüntüleme genellikle komplikasyon veya etiyoloji için kullanılır.",
+  "ayirici": [
+   {
+    "terim": "Lipaz",
+    "aciklama": "Amilaza göre daha spesifik ve uzun süreli yükselir."
+   },
+   {
+    "terim": "Karaciğer fonksiyon testleri",
+    "aciklama": "Safra taşı pankreatiti ayrımı için kritiktir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-58870D94",
+  "anki_guid": "Bel<z<}4?U",
+  "upstream_nid": 1793894735121,
+  "status": "raw",
+  "text": "Primer sklerozan kolanjit (PSK) genellikle {{c1::İnflamatuvar bağırsak hastalığı::Eşlik eden hastalık}} ile birliktelik gösterir ve kolanjiyografide karakteristik tespih tanesi görünümü izlenir.",
+  "spot": "Biliyer ağaçta inflamasyon ve fibrozis.",
+  "ayirici": [
+   {
+    "terim": "PBC",
+    "aciklama": "Kadınlarda sık, AMA pozitif"
+   },
+   {
+    "terim": "PSK",
+    "aciklama": "Erkeklerde sık, p-ANCA pozitif"
+   }
+  ],
+  "kodlama": "PSK = Ülseratif kolit",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::06_Karaciğer_Safra_Yolları_ve_Pankreas_Patolojisi::01_Hepatitler_Siroz_Metabolik_Hastalıklar_ve_Karaciğer_Tümörleri",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C9315D76",
+  "anki_guid": "vdUnJ=1v-%",
+  "upstream_nid": 1793894975125,
+  "status": "raw",
+  "text": "Spontan bakteriyel peritonit tanısı için assit sıvısında polimorfonükleer lökosit sayısının {{c1::250/mm³::Sayısal Değer}} üzerinde olması gereklidir; lenfosit yüksekliği bu tanı için spesifik değildir.",
+  "spot": "Sirozlu hastalarda translokasyon sonucu gelişen enfeksiyonun nötrofil yanıtı ile saptanması.",
+  "ayirici": [
+   {
+    "terim": "İlgili Ayırıcı Kavram 1",
+    "aciklama": "Kültür sonucu beklenmeden ampirik tedavi başlanmalı"
+   },
+   {
+    "terim": "İlgili Ayırıcı Kavram 2",
+    "aciklama": "Tedavi süresi en az 5 gün"
+   }
+  ],
+  "kodlama": "SBP = PMN > 250.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-031E9425",
+  "anki_guid": "K:ON9#W09-",
+  "upstream_nid": 1793897615191,
+  "status": "raw",
+  "text": "Primer biliyer siroz gibi kronik karaciğer yetmezliği zemininde gelişen bilinç bulanıklığı ve uykuya meyil tablosunda, {{c1::düşük proteinli diyet::Beslenme yaklaşımı}} uygulanması, kas yıkımını artırarak amonyak yükünü yükseltebileceği için önerilmez.",
+  "spot": "Karaciğerin amonyağı üreye çevirememesi sonucu artan toksik maddelerin kan-beyin bariyerini geçerek nörolojik disfonksiyon yaratması.",
+  "ayirici": [
+   {
+    "terim": "Gastrointestinal kanama",
+    "aciklama": "Amonyak yükünü artırır"
+   },
+   {
+    "terim": "Spontan bakteriyel peritonit",
+    "aciklama": "Enfeksiyon yükü ensefalopatiyi tetikler"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::06_Karaciğer_Safra_Yolları_ve_Pankreas_Patolojisi::01_Hepatitler_Siroz_Metabolik_Hastalıklar_ve_Karaciğer_Tümörleri",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-EF7C222F",
+  "anki_guid": "x/g)=xfh7O",
+  "upstream_nid": 1793897615198,
+  "status": "raw",
+  "text": "Histopatolojik olarak non-alkolik steatohepatit (NASH) ile benzer şekilde makroveziküler steatoz ve Mallory cisimciği oluşumuna yol açan antiaritmik ilaç {{c1::amiodaron::Klinik tanı / Belirteç / Tedavi}}'dur.",
+  "spot": "İlacın hepatositlerde fosfolipid birikimine (fosfolipidoz) neden olması.",
+  "ayirici": [
+   {
+    "terim": "Parasetamol",
+    "aciklama": "Sentrilobüler nekroz yapar"
+   },
+   {
+    "terim": "Halotan",
+    "aciklama": "İmmün aracılı hepatit yapar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::01_Hücre_Hasarı_İnflamasyon_Onarım_ve_Hemodinamik_Bozukluklar::01_Hücresel_Adaptasyonlar_Hücre_Hasarı_Nekroz_Apoptoz_ve_Birikimler",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-F096E8C9",
+  "anki_guid": "g@}Z`TVVYC",
+  "upstream_nid": 1793897615237,
+  "status": "raw",
+  "text": "Orofaringeal skuamöz hücreli karsinomların etiyolojisinde, özellikle cinsel yolla bulaşan ve onkojenik potansiyeli yüksek olan {{c1::insan papilloma virusu (HPV)::Klinik tanı / Belirteç / Tedavi}} önemli bir risk faktörüdür.",
+  "spot": "Viral E6 ve E7 proteinlerinin p53 ve Rb tümör baskılayıcı genlerini inaktive etmesi.",
+  "ayirici": [
+   {
+    "terim": "EBV",
+    "aciklama": "Nazofarenks karsinomu ile ilişkili"
+   },
+   {
+    "terim": "HSV",
+    "aciklama": "Oral ülserler yapar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-4685E38B",
+  "anki_guid": "MMf3HU5END",
+  "upstream_nid": 1793897670698,
+  "status": "raw",
+  "text": "Sağ üst kadran ağrısı ile başvuran hastada safra yolu patolojilerini dışlamak için ilk basamak görüntüleme yöntemi {{c1::Üst abdominal ultrasonografi::Görüntüleme}} olmalıdır.",
+  "spot": "Ultrasonografi, safra kesesi taşlarını ve duktal dilatasyonu göstermede en hızlı yöntemdir.",
+  "ayirici": [
+   {
+    "terim": "MRCP",
+    "aciklama": "Safra yollarını detaylı görüntülemek için kullanılır."
+   },
+   {
+    "terim": "BT",
+    "aciklama": "Pankreas patolojilerini dışlamak için tercih edilir."
+   }
+  ],
+  "kodlama": "Sağ üst kadran ağrısı = İlk iş USG.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-75B07508",
+  "anki_guid": "v<ddaVNWE<",
+  "upstream_nid": 1793897919445,
+  "status": "raw",
+  "text": "Rotor sendromu, karaciğerde konjuge bilirubin atılım bozukluğu ile karakterize {{c1::Konjuge hiperbilirübinemi::Klinik Tablo}} nedenidir.",
+  "spot": "Rotor sendromu, konjuge bilirubinin karaciğerden safra kanallarına atılımındaki defektle oluşur.",
+  "ayirici": [
+   {
+    "terim": "Dubin-Johnson",
+    "aciklama": "Karaciğerde siyah pigment birikimi ile seyreden benzer tablodur."
+   },
+   {
+    "terim": "Gilbert Sendromu",
+    "aciklama": "Bilirubin konjugasyonunda azalma ile seyreden indirekt hiperbilirübinemidir."
+   }
+  ],
+  "kodlama": "Rotor = Dubin-Johnson'ın pigment içermeyen versiyonudur.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-8F11FD33",
+  "anki_guid": "Ofyj3g;R]B",
+  "upstream_nid": 1793897985309,
+  "status": "raw",
+  "text": "Yaz kampı öyküsü olan, hepatomegali, ikter ve koagülasyon bozukluğu (uzamış PT/PTT) ile başvuran çocukta ilk yapılması gereken tetkik {{c1::Anti HAV IgM::Serolojik test}} olmalıdır.",
+  "spot": "Akut viral hepatit tablosunda karaciğer sentez fonksiyonlarının bozulması (koagülopati).",
+  "ayirici": [
+   {
+    "terim": "Direkt Coombs",
+    "aciklama": "Hemolitik anemi şüphesinde"
+   },
+   {
+    "terim": "Hemoglobin elektroforezi",
+    "aciklama": "Talasemi/orak hücreli anemi şüphesinde"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-9C93E1D3",
+  "anki_guid": "e$m/;Q>=Jf",
+  "upstream_nid": 1793898071164,
+  "status": "raw",
+  "text": "Paravertebral sulkusta yerleşen, yağlı plan ile komşu yapılardan ayrılan ve FDG-PET tutulumu göstermeyen düzgün sınırlı kitle, tipik olarak {{c1::schwannom::Tümör}} tanısını destekler.",
+  "spot": "Nörojenik tümörler genellikle posterior mediastende yerleşir ve benign karakterlidir.",
+  "ayirici": [
+   {
+    "terim": "Lenfoma",
+    "aciklama": "PET tutulumu yüksektir"
+   },
+   {
+    "terim": "Timoma",
+    "aciklama": "Anterior mediastende yerleşir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-0D1C2D5D",
+  "anki_guid": "A:{2na<$%?",
+  "upstream_nid": 1793898291984,
+  "status": "raw",
+  "text": "Hepatit C tedavisinde kullanılan NS5A inhibitörü olan ajan {{c1::Ombitasvir::Klinik tanı / Belirteç / Tedavi}}'tır.",
+  "spot": "NS5A proteini viral replikasyon ve montaj için gereklidir, inhibitörleri viral yükü düşürür.",
+  "ayirici": [
+   {
+    "terim": "Sofosbuvir",
+    "aciklama": "NS5B polimeraz inhibitörüdür, replikasyonu durdurur."
+   },
+   {
+    "terim": "Simeprevir",
+    "aciklama": "NS3/4A proteaz inhibitörüdür, poliprotein yıkımını engeller."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-68ABFDD7",
+  "anki_guid": "f~q+&9EXUM",
+  "upstream_nid": 1793898561757,
+  "status": "raw",
+  "text": "Hepatit virüsleri (HAV, HBV) ve otoimmün hepatit (ANA, SMA) taraması ilk basamakta istenirken, {{c1::AMA::Antikor}} testi primer biliyer kolanjit şüphesi olmadıkça rutin ilk basamakta yer almaz.",
+  "spot": "AMA, özellikle ALP yüksekliği ile seyreden kolestatik karaciğer hastalıklarında istenir.",
+  "ayirici": [
+   {
+    "terim": "IgM Anti-HAV",
+    "aciklama": "Akut hepatit A tanısı."
+   },
+   {
+    "terim": "HBsAg",
+    "aciklama": "Hepatit B taraması."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-14392C8A",
+  "anki_guid": "ke:+Pmu*`.",
+  "upstream_nid": 1793898671168,
+  "status": "raw",
+  "text": "Yaşlanma ile birlikte karaciğer kan akımı ve kütlesi azalır, ancak faz 1 ilaç metabolizması hızlanmaz; aksine ilaçların yarı ömrü genellikle {{c1::uzar::Farmakokinetik}}.",
+  "spot": "Yaşlılarda karaciğer kan akımı ve enzim kapasitesi azaldığı için ilaç klerensi düşer.",
+  "ayirici": [
+   {
+    "terim": "Faz 2 Metabolizma",
+    "aciklama": "Yaşla daha az etkilenir."
+   },
+   {
+    "terim": "Renal Klerens",
+    "aciklama": "Yaşla birlikte GFR azaldığı için ilaç birikir."
+   }
+  ],
+  "kodlama": "Yaşlı = Karaciğer kan akımı az, ilaç yarı ömrü uzun.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-6494EA49",
+  "anki_guid": "szWc_aGdH,",
+  "upstream_nid": 1793914982933,
+  "status": "raw",
+  "text": "Karaciğer lobülünün merkezinde yer alan ve kanın lobülden çıkışını sağlayan damar yapısına {{c1::Santral ven::Damar yapısı}} denir.",
+  "spot": "Sinüzoidlerden gelen kan, santral vene dökülür ve oradan hepatik venlere iletilir.",
+  "ayirici": [
+   {
+    "terim": "Portal triad",
+    "aciklama": "Periferde yer alır."
+   },
+   {
+    "terim": "Santral ven",
+    "aciklama": "Lobül merkezinde yer alır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-7FFAE599",
+  "anki_guid": "u$|}[pi_cf",
+  "upstream_nid": 1793915174550,
+  "status": "raw",
+  "text": "Kronik {{c1::siroz::Fizyolojik mekanizma / Yapı}} durumunda, karaciğerin renin substratı olan anjiyotensinojen üretimi azalabilir.",
+  "spot": "Karaciğer yetmezliğinde sentez kapasitesi azaldığı için anjiyotensinojen düzeyi düşer ve RAAS baskılanır.",
+  "ayirici": [
+   {
+    "terim": "Siroz",
+    "aciklama": "Karaciğerde anjiyotensinojen ve albümin sentezini azaltır."
+   },
+   {
+    "terim": "Nefrotik sendrom",
+    "aciklama": "İdrarla protein kaybına bağlı albümini azaltır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::06_Karaciğer_Safra_Yolları_ve_Pankreas_Patolojisi::01_Hepatitler_Siroz_Metabolik_Hastalıklar_ve_Karaciğer_Tümörleri",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-A3FA7F68",
+  "anki_guid": "c0%,+tpUdw",
+  "upstream_nid": 1793916541203,
+  "status": "raw",
+  "text": "Wilson hastalığı, bakır taşıyıcı {{c1::ATP7B::Enzim / Metabolit / Molekül}} genindeki mutasyon sonucu bakırın safra ile atılamaması ve dokularda birikmesiyle karakterizedir.",
+  "spot": "ATP7B mutasyonu, bakırın safraya atılımını engelleyerek karaciğer ve bazal ganglionlarda birikmesine neden olur.",
+  "ayirici": [
+   {
+    "terim": "Menkes Hastalığı",
+    "aciklama": "ATP7A mutasyonu sonucu bakırın bağırsaktan emilememesiyle karakterizedir."
+   },
+   {
+    "terim": "Hemokromatozis",
+    "aciklama": "Demir metabolizması bozukluğu sonucu dokularda demir birikimidir."
+   }
+  ],
+  "kodlama": "Wilson = Bakır birikimi = ATP7B (B harfi = Bakır atılamaz).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::06_Karaciğer_Safra_Yolları_ve_Pankreas_Patolojisi::01_Hepatitler_Siroz_Metabolik_Hastalıklar_ve_Karaciğer_Tümörleri",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-262818AB",
+  "anki_guid": "Lk@;A35uCi",
+  "upstream_nid": 1793917735616,
+  "status": "raw",
+  "text": "Alfa-1 antitripsin eksikliği, akciğerlerde {{c1::amfizem::Patolojik Durum}} ve karaciğerde siroz gelişimi ile karakterize bir hastalıktır.",
+  "spot": "Proteaz inhibitörü olan bu molekülün eksikliği, dokularda kontrolsüz proteolize neden olur.",
+  "ayirici": [
+   {
+    "terim": "Alfa-1 Antitripsin",
+    "aciklama": "Proteaz inhibitörü."
+   },
+   {
+    "terim": "Eksiklik",
+    "aciklama": "Doku yıkımı."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::04_Solunum_Sistemi_ve_Hematopatoloji::01_Obstrüktif_Restriktif_Akciğer_Hastalıkları_ve_Akciğer_Tümörleri",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-8F644D7B",
+  "anki_guid": "q7Wy};Q$P",
+  "upstream_nid": 1793918306942,
+  "status": "raw",
+  "text": "Spontan bakteriyel peritonit (SBP) tanısı için asit sıvısında {{c1::100/mm³::Değer}} ve üzerinde nötrofil bulunması yeterlidir.",
+  "spot": "Genellikle siroz ve asit varlığında, bağırsak translokasyonu sonucu gelişen monomikrobiyal enfeksiyondur.",
+  "ayirici": [
+   {
+    "terim": "Primer peritonit",
+    "aciklama": "Cerrahi girişim gerektirmez"
+   },
+   {
+    "terim": "Sekonder peritonit",
+    "aciklama": "Perforasyon veya travma sonrası gelişir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-D933B49F",
+  "anki_guid": "en+w55=w)0",
+  "upstream_nid": 1793956171632,
+  "status": "raw",
+  "text": "Otoimmün hepatit Tip 1 tanısında en sık saptanan otoantikorlar {{c1::ANA ve SMA::Otoantikor}} olarak bilinir.",
+  "spot": "Otoimmün hepatit Tip 1, ANA ve SMA pozitifliği ile karakterize kronik karaciğer inflamasyonudur.",
+  "ayirici": [
+   {
+    "terim": "Tip 2",
+    "aciklama": "Anti-LKM1 pozitifliği ile çocuklarda görülür."
+   },
+   {
+    "terim": "Primer Biliyer Kolanjit",
+    "aciklama": "Anti-mitokondriyal antikor (AMA) pozitifliği ile seyreder."
+   }
+  ],
+  "kodlama": "Tip 1 = ANA + SMA, erişkin otoimmün hepatit.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit",
+   "tus_king::08_Pediatri::10_Çocuk_Nörolojisi_ve_Çocuk_Acil_Zehirlenmeler::02_Hipotonik_Bebek_Nöromüsküler_Hastalıklar_SMA_Duchenne_Menenjit_ve_Çocuk_Acil"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-A4B3B3EE",
+  "anki_guid": "uMiW8SeN,c",
+  "upstream_nid": 1793960011649,
+  "status": "raw",
+  "text": "Vazopressin V1 ve V2 reseptörleri üzerinden etki gösteren, özellikle özofagus varis kanamalarında splanknik vazokonstriksiyon yaparak kanamayı durduran sentetik ajan {{c1::terlipressin::İlaç / Reseptör / Etki}} türüdür.",
+  "spot": "V1 reseptör aktivasyonu ile periferik ve portal damarlarda güçlü büzülme sağlar.",
+  "ayirici": [
+   {
+    "terim": "Diğer endikasyon",
+    "aciklama": "Tip 1 hepatorenal sendrom"
+   },
+   {
+    "terim": "Uygulama yolu",
+    "aciklama": "IV infüzyon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::08_Böbrek_ve_Sıvı_Elektrolit_Fizyolojisi::02_Tübüler_Reabsorpsiyon_Sekresyon_ve_İdrarın_Konsantrasyonu",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-23B4D318",
+  "anki_guid": "u.+)goLl+V",
+  "upstream_nid": 1794003451602,
+  "status": "raw",
+  "text": "Hepatorenal sendromda böbrek yetmezliği gelişmesinin temel nedeni {{c1::sistemik vazodilatasyon::Patofizyoloji}} kaynaklı {{c2::renal hipoperfüzyon::Klinik tanı / Belirteç / Tedavi}} durumudur.",
+  "spot": "Karaciğer sirozuna bağlı gelişen splanknik vazodilatasyon, efektif arteriyel kan hacmini azaltarak böbreklerde prerenal azotemiye yol açar.",
+  "ayirici": [
+   {
+    "terim": "Hepatorenal sendrom",
+    "aciklama": "Fonksiyonel bir böbrek yetmezliğidir."
+   },
+   {
+    "terim": "Siroz",
+    "aciklama": "En sık hepatorenal sendrom nedenidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-EFFC3B99",
+  "anki_guid": "ly2c^Z_;}`",
+  "upstream_nid": 1794003691624,
+  "status": "raw",
+  "text": "Yaşlılarda karaciğerde {{c1::faz 1 metabolizması::Enzimatik süreç}} (oksidasyon, redüksiyon) azalırken, {{c2::faz 2 metabolizması::Enzimatik süreç}} (konjugasyon) genellikle korunur.",
+  "spot": "Karaciğer kitlesi ve kan akımı yaşla azaldığı için ilaçların klirensi değişebilir.",
+  "ayirici": [
+   {
+    "terim": "Safra taşı",
+    "aciklama": "Yaşla birlikte daha litojenik hale gelir"
+   },
+   {
+    "terim": "Serum albümin",
+    "aciklama": "Hafif azalır ancak normal aralıkta kalır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-7E7613FB",
+  "anki_guid": "fBX-9o;sOu",
+  "upstream_nid": 1794003811655,
+  "status": "raw",
+  "text": "{{c1::Budd-Chiari sendromu::Klinik Durum}}, hepatik venlerin trombozu sonucu gelişen {{c2::posthepatik portal hipertansiyon::Patofizyoloji}} tablosudur.",
+  "spot": "Karaciğerden venöz çıkışın engellenmesi sonucu sistemik konjesyon bulguları gelişir.",
+  "ayirici": [
+   {
+    "terim": "Konjestif kalp yetmezliği",
+    "aciklama": "Sistemik konjesyon bulguları görülür."
+   },
+   {
+    "terim": "Kardiyak tamponad",
+    "aciklama": "Sistemik konjesyon bulguları görülür."
+   }
+  ],
+  "kodlama": "Budd-Chiari = Post-hepatik tıkanıklık.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-890FC013",
+  "anki_guid": "L2i8GL([6#",
+  "upstream_nid": 1794004351586,
+  "status": "raw",
+  "text": "{{c1::Akut perikardit::Klinik tanı / Belirteç / Tedavi}} hastalarında göğüs ağrısı {{c2::öne eğilmekle::Klinik tanı / Belirteç / Tedavi}} azalırken, {{c3::akut pankreatit::Klinik tanı / Belirteç / Tedavi}} hastalarında karın ağrısı aynı manevra ile azalır.",
+  "spot": "Perikardın parietal ve visseral yapraklarının inflamasyonu, öne eğilme ile visseral perikardın göğüs duvarından uzaklaşarak ağrının azalmasını sağlar.",
+  "ayirici": [
+   {
+    "terim": "Akut perikardit",
+    "aciklama": "Öne eğilmekle azalır"
+   },
+   {
+    "terim": "Akut pankreatit",
+    "aciklama": "Öne eğilmekle azalır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-2F031A92",
+  "anki_guid": "q.mk%CL[$w",
+  "upstream_nid": 1794004351610,
+  "status": "raw",
+  "text": "{{c1::Atriyal miksoma::Klinik tanı / Belirteç / Tedavi}} hastalarında pozisyonla değişen {{c2::diyastolik üfürüm::Klinik tanı / Belirteç / Tedavi}} ve {{c3::platipne::Klinik tanı / Belirteç / Tedavi}} varlığı tipiktir.",
+  "spot": "Tümörün mitral kapak ağzını tıkaması veya ventriküle prolabe olması, pozisyona bağlı hemodinamik değişikliklere yol açar.",
+  "ayirici": [
+   {
+    "terim": "Atriyal miksoma",
+    "aciklama": "Pozisyonla değişen üfürüm"
+   },
+   {
+    "terim": "Mitral darlık",
+    "aciklama": "Pozisyonla değişmeyen üfürüm"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::03_Kardiyovasküler_Sistem_Patolojisi::02_Kalp_Patolojisi_MI_Romatizmal_Kalp_Endokardit_Kardiyomiyopati",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-54CB906D",
+  "anki_guid": "m+q`NTA{Lx",
+  "upstream_nid": 1794005191899,
+  "status": "raw",
+  "text": "Akut lenfoblastik lösemi tedavisinde kullanılan {{c1::L-asparaginaz::Klinik tanı / Belirteç / Tedavi}} yan etki olarak {{c2::pankreatit::Yan Etki}} ve hiperglisemiye yol açabilir.",
+  "spot": "L-asparaginaz, protein sentezini inhibe ederek pankreatik enzimlerin ve insülinin metabolizmasını bozabilir.",
+  "ayirici": [
+   {
+    "terim": "Vinkristin",
+    "aciklama": "Periferik nöropati yapar."
+   },
+   {
+    "terim": "Steroid",
+    "aciklama": "Avasküler nekroz ve osteoporoz yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-00A96590",
+  "anki_guid": "uOvU>b30&",
+  "upstream_nid": 1794005251628,
+  "status": "raw",
+  "text": "Tiroid hormon sentezini bloke eden {{c1::selenyum eksikliği::Beslenme}} ve {{c2::siroz::Hepatik Hastalık}}, levotiroksin replasman ihtiyacını değiştirebilir.",
+  "spot": "Deiyodinaz enzimi aktivitesi ve hormon metabolizması bu durumlardan etkilenir.",
+  "ayirici": [
+   {
+    "terim": "Atrofik gastrit",
+    "aciklama": "Levotiroksin emilimini azaltan bir gastrointestinal durumdur."
+   },
+   {
+    "terim": "Yaşlılık",
+    "aciklama": "Levotiroksin ihtiyacını azaltan bir faktördür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::06_Karaciğer_Safra_Yolları_ve_Pankreas_Patolojisi::01_Hepatitler_Siroz_Metabolik_Hastalıklar_ve_Karaciğer_Tümörleri",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A9BC2940",
+  "anki_guid": "mN)]!1`r$Z",
+  "upstream_nid": 1794005821781,
+  "status": "raw",
+  "text": "Statin kullanımı sonrası gelişen immün aracılı nekrotizan miyopatide {{c1::Anti-HMGCR::Klinik tanı / Belirteç / Tedavi}} saptanır.",
+  "spot": "HMG-CoA redüktaz enzimini hedef alan otoimmün süreç.",
+  "ayirici": [
+   {
+    "terim": "Anti-SRP",
+    "aciklama": "Ağır kas tutulumu"
+   },
+   {
+    "terim": "Anti-Mi2",
+    "aciklama": "İyi tedavi yanıtı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-EC38F950",
+  "anki_guid": "bBDB9Lsj6#",
+  "upstream_nid": 1794005919418,
+  "status": "raw",
+  "text": "Hepatobiliyer hastalıkların tanısında ilk tercih edilen non-invaziv görüntüleme yöntemi {{c1::ultrasonografi::Görüntüleme}} iken, safra yollarının detaylı incelenmesi için {{c2::MRCP::Görüntüleme}} tercih edilir.",
+  "spot": "Ultrasonografi safra taşlarını göstermede ilk basamak, MRCP ise yolları detaylı incelemede altın standarttır.",
+  "ayirici": [
+   {
+    "terim": "BT",
+    "aciklama": "Pankreas ve tümör görüntülemede daha başarılıdır."
+   },
+   {
+    "terim": "ERCP",
+    "aciklama": "Hem tanı hem tedavi amaçlı invaziv yöntemdir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-9BD00E2A",
+  "anki_guid": "cI-+n_qvy*",
+  "upstream_nid": 1794005941913,
+  "status": "raw",
+  "text": "Biliyer sistemde {{c1::MRCP::Görüntüleme Yöntemi}} non-invaziv olması ve yüksek tanısal değeri nedeniyle {{c2::ERCP::Görüntüleme Yöntemi}} öncesi tercih edilen ideal ilk basamak görüntüleme yöntemidir.",
+  "spot": "MRCP, safra yollarının manyetik rezonans görüntüleme ile non-invaziv olarak incelenmesini sağlar.",
+  "ayirici": [
+   {
+    "terim": "PTK",
+    "aciklama": "İnvaziv bir yöntemdir, ERCP yapılamayan durumlarda tercih edilir."
+   },
+   {
+    "terim": "ERCP",
+    "aciklama": "Esas olarak terapötik işlemler için kullanılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit",
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-CEBC14CB",
+  "anki_guid": "CMdNgD=o=)",
+  "upstream_nid": 1794005941973,
+  "status": "raw",
+  "text": "Karaciğerde fibrozis gelişimini göstermede kullanılan en duyarlı {{c1::non-invaziv::Yöntem Tipi}} yöntem {{c2::MR elastografi::Görüntüleme Yöntemi}} olarak kabul edilir.",
+  "spot": "Doku sertliğini ölçen MR elastografi, karaciğer fibrozis evresini belirlemede en hassas yöntemdir.",
+  "ayirici": [
+   {
+    "terim": "Transient Elastografi",
+    "aciklama": "Ultrason dalgalarıyla karaciğer sertliğini ölçen daha pratik yöntemdir."
+   },
+   {
+    "terim": "Karaciğer Biyopsisi",
+    "aciklama": "Fibrozis evrelemesinde altın standart kabul edilen invaziv yöntemdir."
+   }
+  ],
+  "kodlama": "MR elastografi = Karaciğerin MR ile sertlik haritasını çıkarır.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-517C6E34",
+  "anki_guid": "v%hs>R!2N!",
+  "upstream_nid": 1794005941983,
+  "status": "raw",
+  "text": "Ekstrahepatik kolestaz nedeni olmayan immünolojik safra yolu hastalığı {{c1::primer biliyer kolanjit::Klinik tanı / Belirteç / Tedavi}} olarak tanımlanır ve genellikle {{c2::intrahepatik::Anatomik Bölge}} kolestaz ile seyreder.",
+  "spot": "Küçük safra kanallarının otoimmün yıkımı söz konusudur.",
+  "ayirici": [
+   {
+    "terim": "Koledokolitiazis",
+    "aciklama": "Ekstrahepatik kolestaz yapar."
+   },
+   {
+    "terim": "Pankreas kanseri",
+    "aciklama": "Ekstrahepatik kolestaz yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::06_Karaciğer_Safra_Yolları_ve_Pankreas_Patolojisi::01_Hepatitler_Siroz_Metabolik_Hastalıklar_ve_Karaciğer_Tümörleri",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C5E8CF02",
+  "anki_guid": "u`_?aTB^SV",
+  "upstream_nid": 1794005941988,
+  "status": "raw",
+  "text": "Akut viral hepatitlerde {{c1::alkalen fosfataz::Enzim}} düzeyinin en yüksek seyrettiği klinik tablo {{c2::kolestatik::Klinik Form}} hepatit formudur.",
+  "spot": "Kolestatik hepatitlerde safra yolları tıkanıklığı nedeniyle ALP enzimi belirgin şekilde yükselir.",
+  "ayirici": [
+   {
+    "terim": "İntrahepatik Kolestaz",
+    "aciklama": "Hepatit veya ilaçlara bağlı gelişen parankimal safra akış bozukluğudur."
+   },
+   {
+    "terim": "Ekstrahepatik Kolestaz",
+    "aciklama": "Taş veya tümör gibi mekanik yollarla oluşan safra tıkanıklığıdır."
+   }
+  ],
+  "kodlama": "ALP yüksekliği = Safra yollarında tıkanıklık veya kolestaz varlığı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::02_İzoenzimler_ve_Klinik_Tanıda_Enzimler",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-EB0B25DD",
+  "anki_guid": "DqQ$6)o5;r",
+  "upstream_nid": 1794005941995,
+  "status": "raw",
+  "text": "Portal hipertansiyonu göstermede tam kan sayımında {{c1::trombosit::Kan Hücresi}} sayısının azalması, splenomegali ve sekestrasyona bağlı olarak oldukça anlamlı bir bulgudur.",
+  "spot": "Portal basınç artışı splenomegaliye, bu da trombositlerin dalakta tutulmasına yol açar.",
+  "ayirici": [
+   {
+    "terim": "Lökosit",
+    "aciklama": "Genellikle etkilenmez."
+   },
+   {
+    "terim": "Eritrosit",
+    "aciklama": "Anemi görülebilir ancak spesifik değildir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-D2745751",
+  "anki_guid": "HBGty$JO=k",
+  "upstream_nid": 1794006001957,
+  "status": "raw",
+  "text": "Karaciğerde {{c1::makroveziküler::Histopatoloji}} yağlanma sıklıkla {{c2::alkol::Etiyoloji}} ve metabolik sendrom ile ilişkilidir.",
+  "spot": "Makroveziküler yağlanmada hepatosit içinde büyük tek bir yağ damlası çekirdeği kenara iter.",
+  "ayirici": [
+   {
+    "terim": "Mikroveziküler yağlanma",
+    "aciklama": "Reye sendromu, gebeliğin akut yağlı karaciğeri, valproik asit."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-8FD7928F",
+  "anki_guid": "Kf8p1aK<2*",
+  "upstream_nid": 1794006001980,
+  "status": "raw",
+  "text": "Wilson hastalığı {{c1::otozomal resesif::Genetik}} geçişli olup, {{c2::ATP7B::Klinik tanı / Belirteç / Tedavi}} mutasyonu sonucu bakırın safra yollarına atılımı bozulur.",
+  "spot": "Bakır, bazal gangliyonlar, kornea (Kayser-Fleischer halkası) ve karaciğerde birikir.",
+  "ayirici": [
+   {
+    "terim": "Wilson tanısı",
+    "aciklama": "AST/ALT yüksekliği, nörolojik bulgular, düşük seruloplazmin."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::06_Karaciğer_Safra_Yolları_ve_Pankreas_Patolojisi::01_Hepatitler_Siroz_Metabolik_Hastalıklar_ve_Karaciğer_Tümörleri",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-72970D89",
+  "anki_guid": "zzQWU8?3*G",
+  "upstream_nid": 1794006001999,
+  "status": "raw",
+  "text": "Karaciğerde {{c1::venooklüzif hastalık::Vasküler Patoloji}} yapan ajanlar arasında {{c2::anabolik steroidler::Klinik tanı / Belirteç / Tedavi}} ve antineoplastik ilaçlar sayılabilir.",
+  "spot": "Venooklüzif hastalık, hepatik venüllerin tıkanmasıyla gelişen ciddi bir vasküler karaciğer patolojisidir.",
+  "ayirici": [
+   {
+    "terim": "Budd-Chiari",
+    "aciklama": "Büyük hepatik venlerin tıkanmasıyla oluşan daha proksimal bir tablodur."
+   },
+   {
+    "terim": "Portal Ven Trombozu",
+    "aciklama": "Portal hipertansiyon yapan ancak venooklüzif olmayan tıkanıklıktır."
+   }
+  ],
+  "kodlama": "Anabolik steroidler = Karaciğerde venooklüzif hastalık ve peliozis hepatis yapar.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-7673295F",
+  "anki_guid": "uD:3?m`Om7",
+  "upstream_nid": 1794006011605,
+  "status": "raw",
+  "text": "{{c1::Wilson hastalığı::Klinik tablo / Hastalık}} patogenezinde vücutta {{c2::bakır::Element}} birikimi sonucu karaciğer sirozu, bazal ganglion tutulumu ve Kayser-Fleischer halkası gelişir.",
+  "spot": "Bakır metabolizması bozukluğu sonucu karaciğer, beyin ve korneada toksik birikim.",
+  "ayirici": [
+   {
+    "terim": "Kayser-Fleischer halkası",
+    "aciklama": "Kornea periferinde yeşil-kahverengi birikim"
+   },
+   {
+    "terim": "Nörolojik bulgular",
+    "aciklama": "Tremor, distoni, parkinsonizm"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::06_Karaciğer_Safra_Yolları_ve_Pankreas_Patolojisi::01_Hepatitler_Siroz_Metabolik_Hastalıklar_ve_Karaciğer_Tümörleri",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-CE4B8672",
+  "anki_guid": "j94U)fcN[6",
+  "upstream_nid": 1794006011698,
+  "status": "raw",
+  "text": "{{c1::Herediter hemokromatozis::Klinik tanı / Belirteç / Tedavi}} hastalarında bağırsaktan aşırı {{c2::demir::Element}} emilimi sonucu karaciğer, kalp ve pankreasta multisistemik birikim ve organ hasarı oluşur.",
+  "spot": "HFE gen mutasyonu ile hepsin sentezinin azalması sonucu demir emiliminin kontrolsüz artışı.",
+  "ayirici": [
+   {
+    "terim": "Bronz diyabet",
+    "aciklama": "Cilt pigmentasyonu ve pankreas tutulumu"
+   },
+   {
+    "terim": "En sık başlangıç semptomu",
+    "aciklama": "Aşırı yorgunluk"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::06_Karaciğer_Safra_Yolları_ve_Pankreas_Patolojisi::01_Hepatitler_Siroz_Metabolik_Hastalıklar_ve_Karaciğer_Tümörleri",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-6546B772",
+  "anki_guid": "tN$nL`:bkr",
+  "upstream_nid": 1794006011790,
+  "status": "raw",
+  "text": "Herediter hemokromatoziste en sık görülen genetik mutasyon {{c1::C282Y::Gen mutasyonu}} olup, bu mutasyon {{c2::HFE::Klinik tanı / Belirteç / Tedavi}} geninde meydana gelir.",
+  "spot": "Otozomal resesif geçişli, demir regülasyonunu bozan genetik defekt.",
+  "ayirici": [
+   {
+    "terim": "H63D",
+    "aciklama": "Daha az önemli diğer bir mutasyon"
+   },
+   {
+    "terim": "TFR2",
+    "aciklama": "Daha nadir görülen mutasyon tipi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::06_Karaciğer_Safra_Yolları_ve_Pankreas_Patolojisi::01_Hepatitler_Siroz_Metabolik_Hastalıklar_ve_Karaciğer_Tümörleri",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-70825C6B",
+  "anki_guid": "Hm{`A)bK:D",
+  "upstream_nid": 1794006011893,
+  "status": "raw",
+  "text": "{{c1::Primer sklerozan kolanjit::Klinik tanı / Belirteç / Tedavi}} tanısı, görüntülemede safra yollarında {{c2::tesbih dizisi (daralma ve genişleme)::Radyolojik bulgu}} görünümü ile konulur.",
+  "spot": "İntra ve ekstrahepatik safra yollarının inflamasyonu ve fibrozisi.",
+  "ayirici": [
+   {
+    "terim": "Ülseratif kolit",
+    "aciklama": "En sık eşlik eden patoloji"
+   },
+   {
+    "terim": "p-ANCA",
+    "aciklama": "Hastaların bir kısmında pozitif olabilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::06_Karaciğer_Safra_Yolları_ve_Pankreas_Patolojisi::01_Hepatitler_Siroz_Metabolik_Hastalıklar_ve_Karaciğer_Tümörleri",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-9896747F",
+  "anki_guid": "D:3<X-!U!U",
+  "upstream_nid": 1794006011899,
+  "status": "raw",
+  "text": "Hemokromatozis hastalarında {{c1::flebotomi::Klinik tanı / Belirteç / Tedavi}} uygulaması karaciğer ve dalak büyüklüğünü azaltırken, {{c2::artropati::Klinik tanı / Belirteç / Tedavi}} üzerine genellikle etkisizdir.",
+  "spot": "Düzenli kan alımı ile vücuttaki fazla demir yükünün azaltılması.",
+  "ayirici": [
+   {
+    "terim": "Diyabet",
+    "aciklama": "Flebotomi ile kısmen düzelebilir"
+   },
+   {
+    "terim": "Kalp yetmezliği",
+    "aciklama": "Flebotomi ile düzelme potansiyeli vardır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::06_Karaciğer_Safra_Yolları_ve_Pankreas_Patolojisi::01_Hepatitler_Siroz_Metabolik_Hastalıklar_ve_Karaciğer_Tümörleri",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-31650047",
+  "anki_guid": "en/1jDNGFU",
+  "upstream_nid": 1794006031941,
+  "status": "raw",
+  "text": "{{c1::Primer Bilyer Kolanjit::Klinik tanı / Belirteç / Tedavi}} tanısında en spesifik serolojik belirteç {{c2::Antimitokondriyal antikor (AMA)::Seroloji}} varlığıdır.",
+  "spot": "İnterlobüler safra kanallarının otoimmün yıkımı sonucu gelişen kolestatik bir hastalıktır.",
+  "ayirici": [
+   {
+    "terim": "ANA",
+    "aciklama": "Otoimmün hepatit ile ilişkili olabilir."
+   },
+   {
+    "terim": "Anti-LKM1",
+    "aciklama": "Tip 2 otoimmün hepatit ile ilişkilidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-60C4BBD5",
+  "anki_guid": "i:v9Of%.i*",
+  "upstream_nid": 1794006031951,
+  "status": "raw",
+  "text": "{{c1::Primer Sklerozan Kolanjit::Klinik tanı / Belirteç / Tedavi}} tanısı için altın standart görüntüleme yöntemi {{c2::MRCP::Görüntüleme}} yöntemidir.",
+  "spot": "Safra yollarında darlık ve genişlemelerin oluşturduğu tesbih dizisi görünümü tipiktir.",
+  "ayirici": [
+   {
+    "terim": "Kolonoskopi",
+    "aciklama": "PSK hastalarında eşlik eden İBH dışlanması için gereklidir."
+   },
+   {
+    "terim": "ERCP",
+    "aciklama": "İnvaziv olduğu için tanısal amaçla ilk tercih değildir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::06_Karaciğer_Safra_Yolları_ve_Pankreas_Patolojisi::01_Hepatitler_Siroz_Metabolik_Hastalıklar_ve_Karaciğer_Tümörleri",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-12B5386F",
+  "anki_guid": "Hmc9c;<`q*",
+  "upstream_nid": 1794006031960,
+  "status": "raw",
+  "text": "{{c1::Child-Turcotte-Pugh::Skorlama}} sistemi karaciğer sirozunda prognozu belirlemek için {{c2::Bilirubin, Albümin, INR, Asit ve Ensefalopati::Parametre}} kriterlerini kullanır.",
+  "spot": "Sirozun dekompanse olup olmadığını ve hastanın sağkalım beklentisini tahmin etmeye yarar.",
+  "ayirici": [
+   {
+    "terim": "MELD Skoru",
+    "aciklama": "Karaciğer nakli önceliğini belirlemek için kullanılır."
+   },
+   {
+    "terim": "MELD-Na",
+    "aciklama": "MELD skoruna sodyum eklenerek mortaliteyi daha iyi tahmin eder."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::06_Karaciğer_Safra_Yolları_ve_Pankreas_Patolojisi::01_Hepatitler_Siroz_Metabolik_Hastalıklar_ve_Karaciğer_Tümörleri",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-5347E275",
+  "anki_guid": "w|>GrDDyla",
+  "upstream_nid": 1794006031965,
+  "status": "raw",
+  "text": "{{c1::Schistozomiazis::Paraziter Hastalık}} karaciğerde {{c2::Presinüzoidal portal hipertansiyon::Patofizyoloji}} tablosuna yol açan önemli bir etiyolojik nedendir.",
+  "spot": "Portal ven dallarında inflamasyon ve fibrozis yaparak sinüzoid öncesi direnci artırır.",
+  "ayirici": [
+   {
+    "terim": "Siroz",
+    "aciklama": "Sinüzoidal portal hipertansiyon yapar."
+   },
+   {
+    "terim": "Vena porta trombozu",
+    "aciklama": "Presinüzoidal portal hipertansiyon yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-70523133",
+  "anki_guid": "w>|Qy7Bvr9",
+  "upstream_nid": 1794006041695,
+  "status": "raw",
+  "text": "Portal hipertansiyon tanımı için portal ven ile hepatik ven arasındaki {{c1::basınç gradiyenti::Klinik tanı / Belirteç / Tedavi}} değerinin {{c2::5 mmHg::Değer}} üzerinde olması gerekmektedir.",
+  "spot": "Portal basınç gradiyenti 5 mmHg'yi aşarsa portal hipertansiyon tanısı konulur.",
+  "ayirici": [
+   {
+    "terim": "Klinik Anlamlı Portal Hipertansiyon",
+    "aciklama": "Basınç gradiyenti 10 mmHg üzerindeki varis kanaması riskidir."
+   },
+   {
+    "terim": "Varis Kanaması Riski",
+    "aciklama": "Basınç gradiyenti 12 mmHg üzerine çıktığında belirginleşir."
+   }
+  ],
+  "kodlama": "5 mmHg = Portal hipertansiyonun başlangıç eşik değeri.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-FBE680F3",
+  "anki_guid": "nUs:tR=OPY",
+  "upstream_nid": 1794006041699,
+  "status": "raw",
+  "text": "Siroz hastalarında portal hipertansiyonun en sık nedeni {{c1::sinüzoidal::Lokalizasyon}} direnç artışıdır; Budd-Chiari sendromu ise {{c2::postsinüzoidal ekstrahepatik::Lokalizasyon}} bir nedendir.",
+  "spot": "Sirozda fibrozis sinüzoidlerde direnç oluştururken, Budd-Chiari hepatik ven çıkışını tıkar.",
+  "ayirici": [
+   {
+    "terim": "Presinüzoidal",
+    "aciklama": "Portal ven trombozu veya şistozomiyazis gibi sinüzoid öncesi dirençtir."
+   },
+   {
+    "terim": "Postsinüzoidal",
+    "aciklama": "Budd-Chiari veya sağ kalp yetmezliği gibi sinüzoid sonrası dirençtir."
+   }
+  ],
+  "kodlama": "Siroz = Sinüzoidal direnç; Budd-Chiari = Postsinüzoidal tıkanıklık.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::06_Karaciğer_Safra_Yolları_ve_Pankreas_Patolojisi::01_Hepatitler_Siroz_Metabolik_Hastalıklar_ve_Karaciğer_Tümörleri",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-F97AD312",
+  "anki_guid": "o<Wn#__3V(",
+  "upstream_nid": 1794006041703,
+  "status": "raw",
+  "text": "Serum asit albümin gradiyenti (SAAG) {{c1::1.1 g/dL::Değer}} ve üzerinde olan asitli hastalarda etiyoloji genellikle {{c2::portal hipertansiyon::Klinik tanı / Belirteç / Tedavi}} kaynaklıdır.",
+  "spot": "Yüksek SAAG değeri, asit sıvısının portal basınç artışına bağlı transüda olduğunu gösterir.",
+  "ayirici": [
+   {
+    "terim": "Düşük SAAG",
+    "aciklama": "Peritonit veya malignite gibi eksüdatif asit nedenlerini işaret eder."
+   },
+   {
+    "terim": "Nefrotik Sendrom",
+    "aciklama": "SAAG yüksek olmasına rağmen sistemik ödemle birlikte görülür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::02_Protein_Yapısı_Katlanması_ve_Plazma_Proteinleri",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-5270E8AC",
+  "anki_guid": "uGCh(++NK[",
+  "upstream_nid": 1794006041714,
+  "status": "raw",
+  "text": "Spontan bakteriyel peritonit tanısı için asit sıvısında {{c1::polimorfonükleer lökosit::Hücre Tipi}} sayısının {{c2::250/mm³::Değer}} üzerinde olması yeterlidir.",
+  "spot": "Asit sıvısında 250/mm³ üzeri nötrofil, bakteriyel translokasyonun kanıtı olan SBP tanısını koydurur.",
+  "ayirici": [
+   {
+    "terim": "Sekonder Bakteriyel Peritonit",
+    "aciklama": "Birden fazla bakteri türü ve yüksek protein düzeyi ile seyreder."
+   },
+   {
+    "terim": "Steril Asit",
+    "aciklama": "Nötrofil sayısı düşük, enfeksiyon bulgusu olmayan sirotik asittir."
+   }
+  ],
+  "kodlama": "250 = SBP tanısı için kritik nötrofil sayısı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-71B4AEF1",
+  "anki_guid": "w|v8}6GrM>",
+  "upstream_nid": 1794006041719,
+  "status": "raw",
+  "text": "Özofagus varis kanaması olan hastada acil tamponad amacıyla {{c1::Sengstaken-Blakemore::Tüp}} tüpü kullanılır, medikal tedavide ise {{c2::terlipressin::Klinik tanı / Belirteç / Tedavi}} tercih edilir.",
+  "spot": "Terlipressin splanknik vazokonstrüksiyon yaparak portal basıncı düşürür ve kanamayı kontrol altına alır.",
+  "ayirici": [
+   {
+    "terim": "Endoskopik Bant Ligasyonu",
+    "aciklama": "Varis kanamasının mekanik olarak durdurulması için ilk seçenektir."
+   },
+   {
+    "terim": "TIPS",
+    "aciklama": "Medikal tedaviye dirençli varis kanamalarında uygulanan şant yöntemidir."
+   }
+  ],
+  "kodlama": "Terlipressin = Varis kanamasında ilk tercih edilen vazokonstrüktör.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-622A6811",
+  "anki_guid": "D2-KnaP*Ai",
+  "upstream_nid": 1794006041724,
+  "status": "raw",
+  "text": "Nefrotik sendromda asit sıvısı protein düzeyi düşüktür ve SAAG değeri {{c1::1.1 g/dL::Değer}} altında kalarak {{c2::non-portal::Klinik tanı / Belirteç / Tedavi}} tipte asit sınıfına girer.",
+  "spot": "Onkotik basınç düşüklüğü nedeniyle asit sıvısında protein oranı düşük ve SAAG değeri düşüktür.",
+  "ayirici": [
+   {
+    "terim": "Portal Hipertansiyon",
+    "aciklama": "SAAG değeri 1.1 g/dL üzerinde olan transüda karakterli asit sıvısıdır."
+   },
+   {
+    "terim": "Peritonit",
+    "aciklama": "Eksüda karakterli olup protein düzeyi yüksek ve SAAG değeri düşüktür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-3C6F7C9A",
+  "anki_guid": "fKscq?Wima",
+  "upstream_nid": 1794006061743,
+  "status": "raw",
+  "text": "Spontan bakteriyel peritonit tanısı alan sirotik hastada ilk tercih edilen ampirik tedavi {{c1::3. kuşak sefalosporin::İlaç grubu}} grubudur.",
+  "spot": "Sirotik hastalarda gelişen spontan bakteriyel peritonit tedavisinde üçüncü kuşak sefalosporinler ilk seçenektir.",
+  "ayirici": [
+   {
+    "terim": "Sekonder Peritonit",
+    "aciklama": "İçi boş organ perforasyonu sonrası gelişen polimikrobiyal enfeksiyon tablosudur."
+   },
+   {
+    "terim": "Tüberküloz Peritonit",
+    "aciklama": "Asit sıvısında lenfosit hakimiyeti ve yüksek ADA düzeyi ile karakterizedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::01_Hücre_Duvarı_Sentez_İnhibitörleri_Beta_Laktamlar_Glikopeptidler_ve_Diğerleri",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-9EFA3229",
+  "anki_guid": "Pv@kU!$<By",
+  "upstream_nid": 1794006061766,
+  "status": "raw",
+  "text": "Gebeliğin intrahepatik kolestazında kaşıntı en önemli semptom olup, tedavi için {{c1::ursodeoksikolik asit::Klinik tanı / Belirteç / Tedavi}} tercih edilir.",
+  "spot": "Östrojenin kolestatik etkisine bağlı olarak hepatik safra tuzu transportunda bozulma gelişir.",
+  "ayirici": [
+   {
+    "terim": "Laboratuvar",
+    "aciklama": "Safra asit düzeyinde artış"
+   },
+   {
+    "terim": "Prognoz",
+    "aciklama": "Genellikle iyidir ancak fetal distres riski vardır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-E8882728",
+  "anki_guid": "C@H9ys!Q3%",
+  "upstream_nid": 1794006061794,
+  "status": "raw",
+  "text": "Hepatosellüler karsinom hastasında {{c1::Child-Pugh skoru::Klinik tanı / Belirteç / Tedavi}} ve {{c2::portal hipertansiyon::Klinik tanı / Belirteç / Tedavi}} varlığı cerrahi tedavi kararını kısıtlayan faktörlerdir.",
+  "spot": "Karaciğer rezervinin yetersiz olması, cerrahi sonrası karaciğer yetmezliği riskini artırır.",
+  "ayirici": [
+   {
+    "terim": "Child B/C",
+    "aciklama": "Cerrahi rezeksiyon için genellikle uygun değildir"
+   },
+   {
+    "terim": "Portal hipertansiyon",
+    "aciklama": "Sirozun ilerlediğini gösterir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-391E7C17",
+  "anki_guid": "BOohd|KEif",
+  "upstream_nid": 1794006241795,
+  "status": "raw",
+  "text": "İnce bağırsakta bakteriyel aşırı çoğalma (SIBO) gelişimi için {{c1::skleroderma::Klinik tanı / Belirteç / Tedavi}} veya {{c2::kronik pankreatit::Klinik tanı / Belirteç / Tedavi}} gibi bağırsak motilitesini bozan durumlar risk faktörüdür.",
+  "spot": "Bağırsak içeriğinin durgunluğu, bakterilerin aşırı çoğalmasına ve safra asitlerinin dekonjugasyonuna neden olur.",
+  "ayirici": [
+   {
+    "terim": "Akromegali",
+    "aciklama": "Bağırsak motilitesini bozarak SIBO'ya yol açar."
+   },
+   {
+    "terim": "Amiloidoz",
+    "aciklama": "Bağırsak duvarını tutarak motiliteyi bozar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-1D1820CD",
+  "anki_guid": "klAma;P?%k",
+  "upstream_nid": 1794006331618,
+  "status": "raw",
+  "text": "Pankreas psödokistleri, akut pankreatiti takiben 1-4 hafta içinde gelişen, {{c1::epitel tabakası içermeyen::Histopatoloji}} koleksiyonlardır ve genellikle {{c2::gövde ve kuyruk::Anatomik Yerleşim}} bölgesinde yerleşirler.",
+  "spot": "Kist duvarı nekrotik doku ve granülasyon dokusundan oluşur, gerçek bir epitel örtüsü yoktur.",
+  "ayirici": [
+   {
+    "terim": "Pankreatik apse",
+    "aciklama": "Enfekte koleksiyonlardır, drenaj gerektirir."
+   },
+   {
+    "terim": "Pankreatik flegmon",
+    "aciklama": "Solid inflamatuar doku kitlesidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::01_Hücre_Hasarı_İnflamasyon_Onarım_ve_Hemodinamik_Bozukluklar::02_Akut_Kronik_İnflamasyon_Doku_Onarımı_ve_Hemodinamik_Bozukluklar",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A5DE8B8A",
+  "anki_guid": "u)sVFk42-r",
+  "upstream_nid": 1794006331623,
+  "status": "raw",
+  "text": "Akut pankreatitte prognoz tayininde kullanılan {{c1::Ranson kriterleri::Klinik Skorlama}} arasında beyaz küre, LDH, glukoz, yaş ve {{c2::üre azotu::Laboratuvar Bulgusu}} gibi parametreler yer alır.",
+  "spot": "Ranson kriterleri, hastanın yatış anı ve ilk 48 saatteki verileriyle mortalite riskini öngörür.",
+  "ayirici": [
+   {
+    "terim": "Serum amilaz düzeyi",
+    "aciklama": "Tanıda değerlidir ancak prognoz tayininde Ranson kriterleri arasında yer almaz."
+   },
+   {
+    "terim": "C-reaktif protein",
+    "aciklama": "İnflamasyon şiddetini gösterir ancak klasik Ranson'da yoktur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-DFF5343A",
+  "anki_guid": "PK~1FX2_.r",
+  "upstream_nid": 1794006361763,
+  "status": "raw",
+  "text": "Kronik pankreatitte ekzokrin yetmezliği değerlendirmek için kullanılan {{c1::sekretin stimülasyon testi::Tanı Yöntemi}}, bu amaçla kullanılan {{c2::en duyarlı::Klinik Özellik}} yöntemdir.",
+  "spot": "Sekretin, pankreas kanallarından bikarbonat ve sıvı salgısını uyararak ekzokrin fonksiyonun doğrudan ölçülmesini sağlar.",
+  "ayirici": [
+   {
+    "terim": "Fekal elastaz",
+    "aciklama": "Non-invaziv, tarama amaçlı"
+   },
+   {
+    "terim": "Fekal kimotripsin",
+    "aciklama": "Ekzokrin yetmezlik göstergesi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::09_Gastrointestinal_Sistem_Fizyolojisi::01_GİS_Motilitesi_Enterik_Sinir_Sistemi_ve_GİS_Hormonları",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-E940B596",
+  "anki_guid": "j*+<Wm]3J2",
+  "upstream_nid": 1794006361768,
+  "status": "raw",
+  "text": "İnflamatuvar bağırsak hastalıklarında mukozal inflamasyonu belirlemek için kullanılan {{c1::fekal kalprotektin::Tanı Yöntemi}}, pankreas ekzokrin yetmezliğinin tanısında {{c2::kullanılmaz::Klinik Değer}}.",
+  "spot": "Fekal kalprotektin, nötrofil kaynaklı bir protein olup bağırsak lümenindeki inflamasyonun derecesini yansıtır.",
+  "ayirici": [
+   {
+    "terim": "Bentromid testi",
+    "aciklama": "Pankreas ekzokrin fonksiyonu"
+   },
+   {
+    "terim": "Fekal yağ analizi",
+    "aciklama": "Malabsorbsiyon göstergesi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-77973FD5",
+  "anki_guid": "r}:c_2KWgz",
+  "upstream_nid": 1794006391962,
+  "status": "raw",
+  "text": "Kolanjiyokarsinom etiyolojisinde {{c1::safra taşları::Risk Faktörü}} ve bazı {{c2::paraziter enfeksiyonlar::Risk Faktörü}} kronik inflamasyon üzerinden rol oynayabilir.",
+  "spot": "Safra yollarındaki kübik epitelden köken alan malignitelerdir.",
+  "ayirici": [
+   {
+    "terim": "İştahsızlık",
+    "aciklama": "Maligniteye bağlı genel semptomdur"
+   },
+   {
+    "terim": "Progresif sarılık",
+    "aciklama": "Obstrüktif tablonun tipik göstergesidir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-10E4DFCF",
+  "anki_guid": "GScLri^?KJ",
+  "upstream_nid": 1794006601759,
+  "status": "raw",
+  "text": "HSV ensefalitinde tipik olarak {{c1::temporal lob::anatomik bölge}} tutulumu görülür ve BOS'ta {{c2::eritrosit::BOS bulgusu}} varlığı tanısal açıdan anlamlıdır.",
+  "spot": "HSV ensefaliti nekrotizan bir süreçtir, temporal lobda lokalize nekroz ve hemorajiye bağlı BOS'ta eritrosit görülür.",
+  "ayirici": [
+   {
+    "terim": "Bakteriyel menenjit",
+    "aciklama": "BOS'ta nötrofil hakimiyeti"
+   },
+   {
+    "terim": "Subdural hematom",
+    "aciklama": "Travma öyküsü ve kitle etkisi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A3982567",
+  "anki_guid": "pnXSrvba2y",
+  "upstream_nid": 1794006631764,
+  "status": "raw",
+  "text": "Hepatit A virüsü {{c1::Picornaviridae::Viral aile}} ailesine ait, {{c2::pozitif RNA::Genom yapısı}} yapısında, fekal-oral yolla bulaşan bir heparnavirüstür.",
+  "spot": "Fekal-oral yolla bulaşan, karaciğerde akut inflamasyona yol açan küçük bir RNA virüsüdür.",
+  "ayirici": [
+   {
+    "terim": "Hepatit B",
+    "aciklama": "DNA virüsü olup parenteral yolla bulaşır."
+   },
+   {
+    "terim": "Hepatit C",
+    "aciklama": "Kronikleşme riski yüksek olan bir RNA virüsüdür."
+   }
+  ],
+  "kodlama": "HAV = A-ğızdan (fekal-oral) bulaşır, akut seyreder",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-8EBC2CFC",
+  "anki_guid": "PRos<l<BY!",
+  "upstream_nid": 1794014851636,
+  "status": "raw",
+  "text": "Ülseratif kolitte kanser riskini artıran en önemli ek faktörler arasında hastalığın süresi, sürekli aktif iltihap ve eşlik eden {{c1::primer sklerozan kolanjit::Komplikasyon}} tablosu yer alır.",
+  "spot": "Karaciğer içi ve dışı safra yollarının kronik inflamasyonu kolorektal malignite riskini belirgin oranda tetikler.",
+  "ayirici": [
+   {
+    "terim": "Kolit Süresi",
+    "aciklama": "Uzun olması riski artırır"
+   },
+   {
+    "terim": "Primer Sklerozan Kolanjit",
+    "aciklama": "Kanser riskini artıran majör faktör"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::06_Karaciğer_Safra_Yolları_ve_Pankreas_Patolojisi::01_Hepatitler_Siroz_Metabolik_Hastalıklar_ve_Karaciğer_Tümörleri",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-D9EAF88B",
+  "anki_guid": "jwZ|:leDK8",
+  "upstream_nid": 1794015481815,
+  "status": "raw",
+  "text": "Karaciğer sirozlu olgularda gelişen böbrek fonksiyon bozukluğu ve oligüri tablosu, altta yatan {{c1::hepatorenal sendrom::Klinik tablo / Hastalık}} patofizyolojisini ve {{c2::renal vazokonstriksiyon::Cerrahi patoloji / Yaklaşım}} mekanizmasını gösterir.",
+  "spot": "Splanknik vazodilatasyona sekonder renal kortikal vazokonstriksiyon ve GFR düşüşü izlenir.",
+  "ayirici": [
+   {
+    "terim": "Pyelonefrit",
+    "aciklama": "Enfeksiyon tablosu"
+   },
+   {
+    "terim": "Akut tübüler nekroz",
+    "aciklama": "İskemik veya toksik parankim hasarı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::06_Karaciğer_Safra_Yolları_ve_Pankreas_Patolojisi::01_Hepatitler_Siroz_Metabolik_Hastalıklar_ve_Karaciğer_Tümörleri",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-6E733E79",
+  "anki_guid": "sR;vFN5Q3a",
+  "upstream_nid": 1794040469512,
+  "status": "raw",
+  "text": "Batı toplumlarında ekstrahepatik ve intrahepatik safra kanalı kanserlerinin gelişimi için tanımlanmış en yaygın risk faktörü {{c1::primer sklerozan kolanjit::Cerrahi patoloji / Yaklaşım}} olup zemininde {{c2::kolanjiyokarsinom::Malignite}} gelişme riski yüksektir.",
+  "spot": "Kronik biliyer inflamasyon ve fibrozisle seyreden sklerozan süreç safra kanalı epitelinde displazik değişimleri uyarır.",
+  "ayirici": [
+   {
+    "terim": "Clonorchis sinensis",
+    "aciklama": "Paraziter kolanjiyokarsinom etkenidir."
+   },
+   {
+    "terim": "Karaciğer Kist Hidatiği",
+    "aciklama": "Kolanjiyokarsinom riskini artırmaz."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::06_Karaciğer_Safra_Yolları_ve_Pankreas_Patolojisi::01_Hepatitler_Siroz_Metabolik_Hastalıklar_ve_Karaciğer_Tümörleri",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-455ADD7C",
+  "anki_guid": "A([[%Aq>IA",
+  "upstream_nid": 1794040469555,
+  "status": "raw",
+  "text": "Gastroenteroloji kliniğinde {{c1::ülseratif kolit::İnflamatuvar hastalık}} tanısıyla takip edilen bir hastada karaciğer enzim yüksekliği saptandığında akla ilk gelmesi gereken patoloji {{c2::primer sklerozan kolanjit::Cerrahi patoloji / Yaklaşım}} olmalıdır.",
+  "spot": "İnflamatuvar bağırsak hastalığı zemininde gelişen otoimmün süreç intrahepatik ve ekstrahepatik safra kanallarında fibrotik darlıklara yol açar.",
+  "ayirici": [
+   {
+    "terim": "Kolektomi",
+    "aciklama": "Ülseratif kolitte kalın bağırsak rezeksiyonu yapılması PSK ilerlemesini engellemez."
+   },
+   {
+    "terim": "Kolanjiyoselüler Karsinom",
+    "aciklama": "PSK hastalarının uzun dönemdeki en ciddi komplikasyonudur."
+   }
+  ],
+  "kodlama": "Ülseratif kolit + KCFT bozukluğu = PSK.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::06_Karaciğer_Safra_Yolları_ve_Pankreas_Patolojisi::01_Hepatitler_Siroz_Metabolik_Hastalıklar_ve_Karaciğer_Tümörleri",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-2E574892",
+  "anki_guid": "qS3MpKY-Ti",
+  "upstream_nid": 1794050503623,
+  "status": "raw",
+  "text": "Bakır zehirlenmesi ve {{c1::Wilson hastalığı::Klinik tablo / Hastalık}} tedavisinde şelatör olarak {{c2::Penisilamin::Klinik spot kavram}} kullanılır.",
+  "spot": "Penisilamin vücuttaki fazla bakırı bağlayarak idrarla atılmasını sağlayan bir şelatördür.",
+  "ayirici": [
+   {
+    "terim": "BAL",
+    "aciklama": "Ağır metal zehirlenmelerinde kullanılan ilk şelatördür."
+   },
+   {
+    "terim": "EDTA",
+    "aciklama": "Kurşun zehirlenmesinde kullanılan temel şelatördür."
+   }
+  ],
+  "kodlama": "Wilson = Bakır birikimi, Penisilamin = Bakır atımı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-25BFFE4B",
+  "anki_guid": "kB}_+zBYeS",
+  "upstream_nid": 1794054808489,
+  "status": "raw",
+  "text": "Otoimmün hepatit tip 1 tanısında {{c1::ANA ve SMA::Otoantikor}} pozitifliği beklenirken, tip 2 formunda {{c2::Anti-LKM-1::Patolojik bulgu / Gen / Tümör}} saptanır.",
+  "spot": "Otoimmün hepatit, hepatositlere karşı gelişen immün aracılı kronik inflamatuar bir süreçtir.",
+  "ayirici": [
+   {
+    "terim": "Tip 1",
+    "aciklama": "Erişkinlerde daha sık."
+   },
+   {
+    "terim": "Tip 2",
+    "aciklama": "Çocuklarda ve gençlerde daha sık."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit",
+   "tus_king::08_Pediatri::10_Çocuk_Nörolojisi_ve_Çocuk_Acil_Zehirlenmeler::02_Hipotonik_Bebek_Nöromüsküler_Hastalıklar_SMA_Duchenne_Menenjit_ve_Çocuk_Acil"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-67698EBE",
+  "anki_guid": "s>9QL0r0DI",
+  "upstream_nid": 1794055031438,
+  "status": "raw",
+  "text": "{{c1::Primer Biliyer Siroz::Patolojik bulgu / Gen / Tümör}} hastalarında en sık eşlik eden otoimmün hastalık {{c2::Sjögren sendromu::Klinik tablo / Hastalık}}'dur.",
+  "spot": "PBS, otoimmün bir süreç olup sıklıkla diğer otoimmün hastalıklarla (Sjögren, tiroidit, skleroderma) birliktelik gösterir.",
+  "ayirici": [
+   {
+    "terim": "Sjögren sendromu",
+    "aciklama": "PBS ile en sık birliktelik gösteren otoimmün hastalık."
+   },
+   {
+    "terim": "Tiroid hastalığı",
+    "aciklama": "PBS hastalarının yaklaşık %20'sinde görülür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::06_Karaciğer_Safra_Yolları_ve_Pankreas_Patolojisi::01_Hepatitler_Siroz_Metabolik_Hastalıklar_ve_Karaciğer_Tümörleri",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-06B77C1D",
+  "anki_guid": "DcKr_?`]y+",
+  "upstream_nid": 1794055031446,
+  "status": "raw",
+  "text": "{{c1::Primer Biliyer Siroz::Patolojik bulgu / Gen / Tümör}} tanısında en spesifik serolojik belirteç {{c2::Antimitokondriyal antikor (AMA)::Patolojik bulgu / Gen / Tümör}}'dur.",
+  "spot": "İntrahepatik safra kanallarının otoimmün yıkımı, AMA pozitifliği ile seyreden kronik kolestazdır.",
+  "ayirici": [
+   {
+    "terim": "Primer Sklerozan Kolanjit",
+    "aciklama": "p-ANCA pozitifliği ve inflamatuar bağırsak hastalığı ile birliktelik gösterir."
+   },
+   {
+    "terim": "Otoimmün Hepatit",
+    "aciklama": "ANA ve düz kas antikorları pozitifliği ile karakterize hepatosellüler hasardır."
+   }
+  ],
+  "kodlama": "AMA = Anti-Mito-Kondriyal (Kadınlarda, orta yaşta, kolestatik).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::06_Karaciğer_Safra_Yolları_ve_Pankreas_Patolojisi::01_Hepatitler_Siroz_Metabolik_Hastalıklar_ve_Karaciğer_Tümörleri",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-CC2F23DA",
+  "anki_guid": "O]i%&!yA}G",
+  "upstream_nid": 1794056737503,
+  "status": "raw",
+  "text": "Wilson hastalığında nörolojik tutulum tablosunda en sık görülen bulgular {{c1::tremor::Nörolojik bulgu}}, {{c2::koreatetoz::Nörolojik bulgu}} ve distonidir.",
+  "spot": "Bakırın bazal ganglionlarda birikmesi sonucu ekstrapiramidal sistem hasarı gelişir.",
+  "ayirici": [
+   {
+    "terim": "Kayser-Fleischer halkası",
+    "aciklama": "Kornea periferinde yeşil-kahverengi birikim"
+   },
+   {
+    "terim": "Fanconi sendromu",
+    "aciklama": "Proksimal tübüler disfonksiyon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-BE4AE40E",
+  "anki_guid": "G9M}oeX/uw",
+  "upstream_nid": 1794056737681,
+  "status": "raw",
+  "text": "Herediter hemokromatoziste en sık görülen gen mutasyonu {{c1::C282Y::Gen mutasyonu}} iken, daha az görülen diğer mutasyon {{c2::H63D::Gen mutasyonu}}'dir.",
+  "spot": "HFE gen mutasyonu sonucu hepsin sentezi azalır ve bağırsaktan demir emilimi kontrolsüz artar.",
+  "ayirici": [
+   {
+    "terim": "Transferrin satürasyonu",
+    "aciklama": "Tarama testi"
+   },
+   {
+    "terim": "Ferritin düzeyi",
+    "aciklama": "Depo demirini gösteren spesifik test"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::06_Karaciğer_Safra_Yolları_ve_Pankreas_Patolojisi::01_Hepatitler_Siroz_Metabolik_Hastalıklar_ve_Karaciğer_Tümörleri",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-8FB84350",
+  "anki_guid": "EDdk)YT-@}",
+  "upstream_nid": 1794056737686,
+  "status": "raw",
+  "text": "Hemokromatozis hastalarında flebotomi tedavisine en dirençli ve düzelmeyen klinik bulgu {{c1::artropati::Klinik tanı / Belirteç / Tedavi}}'dir.",
+  "spot": "Demir birikimi sonrası gelişen eklem hasarı geri dönüşümsüzdür.",
+  "ayirici": [
+   {
+    "terim": "Diyabet",
+    "aciklama": "Flebotomi ile düzelebilir"
+   },
+   {
+    "terim": "Kardiyomiyopati",
+    "aciklama": "Flebotomi ile düzelebilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::06_Karaciğer_Safra_Yolları_ve_Pankreas_Patolojisi::01_Hepatitler_Siroz_Metabolik_Hastalıklar_ve_Karaciğer_Tümörleri",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-132C63A6",
+  "anki_guid": "PMe1(?ID]S",
+  "upstream_nid": 1794056737692,
+  "status": "raw",
+  "text": "Tip 1 otoimmün hepatit tanısında {{c1::ANA::Otoantikor}} ve {{c2::ASMA::Otoantikor}} pozitifliği en karakteristik bulgudur.",
+  "spot": "Hepatosit membran antijenlerine karşı gelişen otoimmün inflamasyon parankimal hasara yol açar.",
+  "ayirici": [
+   {
+    "terim": "Tip 2 otoimmün hepatit",
+    "aciklama": "Anti-LKM1 ve anti-mitokondriyal antikor"
+   },
+   {
+    "terim": "Tip 3 otoimmün hepatit",
+    "aciklama": "Solubl liver antijen pozitifliği"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-76BB1EE8",
+  "anki_guid": "iE@Sm[}&cW",
+  "upstream_nid": 1794056737700,
+  "status": "raw",
+  "text": "Primer biliyer kolanjit tanısında en spesifik serolojik belirteç {{c1::AMA-M2::Otoantikor}} pozitifliğidir.",
+  "spot": "Küçük ve orta boy intrahepatik safra kanallarının progresif otoimmün harabiyeti kolestaza yol açar.",
+  "ayirici": [
+   {
+    "terim": "Sjögren sendromu",
+    "aciklama": "PBC ile sık birliktelik gösterir"
+   },
+   {
+    "terim": "Kolestaz enzimleri",
+    "aciklama": "ALP ve GGT yüksekliği"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::06_Karaciğer_Safra_Yolları_ve_Pankreas_Patolojisi::01_Hepatitler_Siroz_Metabolik_Hastalıklar_ve_Karaciğer_Tümörleri",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-8911729C",
+  "anki_guid": "P<=lFUv7rp",
+  "upstream_nid": 1794056771560,
+  "status": "raw",
+  "text": "Primer biliyer kolanjit hastalarında prognoz takibinde kullanılan en değerli laboratuvar parametreleri {{c1::protrombin zamanı (INR)::Laboratuvar}}, {{c2::bilirubin::Laboratuvar}} ve {{c3::albümindir::Laboratuvar}}.",
+  "spot": "Karaciğerin sentetik fonksiyonlarının ve kolestazın ilerleyişinin göstergeleridir.",
+  "ayirici": [
+   {
+    "terim": "AST/ALT",
+    "aciklama": "Karaciğer hasarını gösterir ancak prognoz için primer belirteç değildir."
+   },
+   {
+    "terim": "Alkalen Fosfataz",
+    "aciklama": "Tanıda değerlidir ancak prognoz takibinde INR ve bilirubin kadar kritik değildir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::02_Protein_Yapısı_Katlanması_ve_Plazma_Proteinleri",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-1C8E29BD",
+  "anki_guid": "nAu@bDryC+",
+  "upstream_nid": 1794056771744,
+  "status": "raw",
+  "text": "Primer sklerozan kolanjit tanısı alan hastalarda eşlik eden {{c1::inflamatuar bağırsak hastalığı::Klinik tablo / Hastalık}} varlığı nedeniyle mutlaka {{c2::kolonoskopi::Tanı yöntemi}} yapılmalıdır.",
+  "spot": "PSK hastalarının büyük çoğunluğunda ülseratif kolit gibi inflamatuar bağırsak hastalıkları eşlik eder.",
+  "ayirici": [
+   {
+    "terim": "MRCP",
+    "aciklama": "Safra yollarındaki tesbih dizisi görünümünü saptamak için kullanılır."
+   },
+   {
+    "terim": "ERCP",
+    "aciklama": "Girişimsel bir yöntemdir, tanısal amaçlı ilk tercih değildir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::06_Karaciğer_Safra_Yolları_ve_Pankreas_Patolojisi::01_Hepatitler_Siroz_Metabolik_Hastalıklar_ve_Karaciğer_Tümörleri",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-88333726",
+  "anki_guid": "G{J]cs)0M!",
+  "upstream_nid": 1794056771836,
+  "status": "raw",
+  "text": "Child-Turcotte-Pugh ve MELD skorlamasında ortak olarak kullanılan laboratuvar parametresi {{c1::bilirubin::Laboratuvar}} iken, sadece MELD skorunda kullanılan parametre {{c2::kreatinin::Laboratuvar}} değeridir.",
+  "spot": "MELD skoru, karaciğer nakli önceliğini belirlemek için böbrek fonksiyonlarını da hesaba katar.",
+  "ayirici": [
+   {
+    "terim": "Albümin",
+    "aciklama": "Sadece CTP skorunda yer alır."
+   },
+   {
+    "terim": "INR",
+    "aciklama": "Her iki skorlama sisteminde de yer alan ortak parametredir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-55FB4F1E",
+  "anki_guid": "HvC,#|9/r?",
+  "upstream_nid": 1794056771847,
+  "status": "raw",
+  "text": "Otoimmün hepatit tip 1 ile ilişkili otoantikor {{c1::anti-düz kas antikor (ASMA)::Kas}} iken, tip 2 ile ilişkili olan {{c2::anti-LKM1::Klinik tanı / Belirteç / Tedavi}} antikorudur.",
+  "spot": "Otoimmün hepatit, genç kadınlarda poliklonal IgG artışı ile karakterize kronik bir karaciğer inflamasyonudur.",
+  "ayirici": [
+   {
+    "terim": "ANA",
+    "aciklama": "Tip 1 otoimmün hepatitte de sıkça pozitif saptanır."
+   },
+   {
+    "terim": "Anti-mitokondriyal antikor",
+    "aciklama": "Primer biliyer kolanjit için spesifiktir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-1BF39167",
+  "anki_guid": "BltpEPYOpf",
+  "upstream_nid": 1794056771853,
+  "status": "raw",
+  "text": "Primer sklerozan kolanjit tanısında altın standart görüntüleme yöntemi {{c1::MRCP::Görüntüleme}} olup, tipik bulgusu {{c2::tesbih dizisi::Radyolojik bulgu}} görünümüdür.",
+  "spot": "Safra yollarındaki darlık ve genişleme alanlarının ardışık dizilimi tipik bir radyolojik görünümdür.",
+  "ayirici": [
+   {
+    "terim": "Kolonoskopi",
+    "aciklama": "PSK'ya eşlik eden İBH'yi dışlamak için yapılır."
+   },
+   {
+    "terim": "Karaciğer biyopsisi",
+    "aciklama": "Genellikle tanı için ilk aşama değildir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-661BA7F1",
+  "anki_guid": "P3D-]WJ2K",
+  "upstream_nid": 1794056771859,
+  "status": "raw",
+  "text": "Siroz hastalarında görülen {{c1::palmar eritem::Deri bulgusu}} ve {{c2::spider nevus::Deri bulgusu}} gibi periferik bulgular östrojen metabolizmasının bozulmasına bağlıdır.",
+  "spot": "Karaciğerin östrojenleri temizleyememesi sonucu hiperöstrojenemi gelişir.",
+  "ayirici": [
+   {
+    "terim": "Caput medusa",
+    "aciklama": "Portal hipertansiyona bağlı kollateral ven genişlemesidir."
+   },
+   {
+    "terim": "Asit",
+    "aciklama": "Portal hipertansiyon ve hipoalbüminemi sonucu oluşur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::06_Karaciğer_Safra_Yolları_ve_Pankreas_Patolojisi::01_Hepatitler_Siroz_Metabolik_Hastalıklar_ve_Karaciğer_Tümörleri",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-BEE8A958",
+  "anki_guid": "EL;d+BichJ",
+  "upstream_nid": 1794056771863,
+  "status": "raw",
+  "text": "Primer biliyer kolanjit tedavisinde ilk tercih edilen ilaç {{c1::ursodeoksikolik asit (UDCA)::Klinik tanı / Belirteç / Tedavi}} olup, tedaviye dirençli vakalarda {{c2::obetikolik asit::Klinik tanı / Belirteç / Tedavi}} eklenebilir.",
+  "spot": "UDCA, safra asitlerinin toksisitesini azaltarak kolestazın ilerlemesini yavaşlatır.",
+  "ayirici": [
+   {
+    "terim": "Steroidler",
+    "aciklama": "Primer biliyer kolanjit tedavisinde yeri yoktur."
+   },
+   {
+    "terim": "Kolestiramin",
+    "aciklama": "Sadece kaşıntı semptomunu gidermek için kullanılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-6F3A3C32",
+  "anki_guid": "FVdFBUqAGB",
+  "upstream_nid": 1794057331841,
+  "status": "raw",
+  "text": "Seronegatif spondiloartropatilerin patogenezinde {{c1::entesopat::Patolojik süreç}} (tendon ve ligamentlerin kemiğe yapışma yerlerinde inflamasyon) temel rol oynar.",
+  "spot": "Tendonların kemiğe yapıştığı bölgelerdeki kronik inflamasyon, spondiloartropatilerin temel patolojik mekanizmasını oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Romatoid Artrit",
+    "aciklama": "Sinovyal membran inflamasyonu ile karakterize periferik eklem hastalığıdır."
+   },
+   {
+    "terim": "Osteoartrit",
+    "aciklama": "Mekanik aşınma sonucu gelişen kıkırdak yıkımı ile seyreden dejeneratif hastalıktır."
+   }
+  ],
+  "kodlama": "Entesopat = Entesit (Tendonun kemiğe yapışma yerinde yangı).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C52B55C9",
+  "anki_guid": "Of-enYVSm$",
+  "upstream_nid": 1794057354529,
+  "status": "raw",
+  "text": "Portal hipertansiyon tanımı için {{c1::12 mmHg::Basınç değeri}} veya {{c2::15 cm H2O::Basınç değeri}} üzerindeki portal venöz basınç gradiyenti esas alınır.",
+  "spot": "Portal venöz basınç gradiyenti (HVPG), portal ven basıncı ile hepatik ven basıncı arasındaki farkı ifade eder.",
+  "ayirici": [
+   {
+    "terim": "Normal portal basınç",
+    "aciklama": "7-10 cm H2O"
+   },
+   {
+    "terim": "Patolojik sınır",
+    "aciklama": ">5 mmHg gradiyent"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-FB6DFA2B",
+  "anki_guid": "n8}uzRP3DX",
+  "upstream_nid": 1794057354533,
+  "status": "raw",
+  "text": "Sinüzoidal portal hipertansiyonun en sık nedeni {{c1::siroz::Klinik tanı / Belirteç / Tedavi}} iken, postsinüzoidal ekstrahepatik nedenlerin başında {{c2::Budd-Chiari sendromu::Klinik tablo / Hastalık}} gelir.",
+  "spot": "Portal hipertansiyon, karaciğer içi siroz veya karaciğer dışı Budd-Chiari gibi tıkanıklıklarla oluşur.",
+  "ayirici": [
+   {
+    "terim": "Prehepatik Hipertansiyon",
+    "aciklama": "Portal ven trombozu gibi karaciğer öncesi tıkanıklıklardır."
+   },
+   {
+    "terim": "Posthepatik Hipertansiyon",
+    "aciklama": "Konjestif kalp yetmezliği veya Budd-Chiari gibi karaciğer çıkış tıkanıklıklarıdır."
+   }
+  ],
+  "kodlama": "Siroz = Sinüzoidal; Budd-Chiari = Postsinüzoidal (Hepatik ven).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::06_Karaciğer_Safra_Yolları_ve_Pankreas_Patolojisi::01_Hepatitler_Siroz_Metabolik_Hastalıklar_ve_Karaciğer_Tümörleri",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A46ABC95",
+  "anki_guid": "I6X<f`udb4",
+  "upstream_nid": 1794057354538,
+  "status": "raw",
+  "text": "Karaciğer sirozunda asit oluşumunda {{c1::sekonder hiperaldosteronizm::Endokrin mekanizma}} kaynaklı {{c2::su ve tuz tutulumu::Patofizyoloji}} temel rol oynar.",
+  "spot": "Sirozda karaciğerin aldosteronu yıkamaması ve efektif arteriyel kan hacminin azalması, renin-anjiyotensin-aldosteron sistemini aktive eder.",
+  "ayirici": [
+   {
+    "terim": "Hipoalbüminemi",
+    "aciklama": "Onkotik basıncı düşürür"
+   },
+   {
+    "terim": "Lenfatik obstrüksiyon",
+    "aciklama": "Asit oluşumunu tetikler"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::06_Karaciğer_Safra_Yolları_ve_Pankreas_Patolojisi::01_Hepatitler_Siroz_Metabolik_Hastalıklar_ve_Karaciğer_Tümörleri",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-878AFFDD",
+  "anki_guid": "g%Cr&?86.+",
+  "upstream_nid": 1794057354562,
+  "status": "raw",
+  "text": "Hepatik ensefalopati, derin hiponatremi veya {{c1::böbrek fonksiyon bozukluğu::Kontrendikasyon}} varlığında {{c2::diüretik::Klinik tanı / Belirteç / Tedavi}} tedavisi kesilmelidir.",
+  "spot": "Diüretikler intravasküler volümü azaltarak böbrek perfüzyonunu bozabilir ve ensefalopatiyi tetikleyebilir.",
+  "ayirici": [
+   {
+    "terim": "Tuz kısıtlaması",
+    "aciklama": "İlk basamak tedavi"
+   },
+   {
+    "terim": "Terapötik parasentez",
+    "aciklama": "Refrakter asitte volüm genişletici ile uygulanır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C541EBA0",
+  "anki_guid": "H~[`HCpwR^",
+  "upstream_nid": 1794057539002,
+  "status": "raw",
+  "text": "Viral menenjitte BOS glukoz düzeyi {{c1::normal::Klinik tanı / Belirteç / Tedavi}} iken, bakteriyel menenjitte {{c2::azalmış::Klinik tanı / Belirteç / Tedavi}} olarak saptanır.",
+  "spot": "Bakteriyel menenjitte mikroorganizmaların glukoz tüketimi ve lökositlerin glikolitik aktivitesi BOS şekerini düşürür.",
+  "ayirici": [
+   {
+    "terim": "Viral menenjit",
+    "aciklama": "BOS proteini hafif artmıştır."
+   },
+   {
+    "terim": "Bakteriyel menenjit",
+    "aciklama": "BOS proteini belirgin artmıştır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-CB5F0C48",
+  "anki_guid": "cyToAlf|L6",
+  "upstream_nid": 1794058001740,
+  "status": "raw",
+  "text": "Akut pankreatitli olgularda tanı ve komplikasyon değerlendirmesinde sonografi ve kontrastlı incelemelerin yanında pankreas kist, apse ve nekroz takibinde {{c1::bilgisayarlı tomografi::Görüntüleme yöntemi}} altın standart değerdedir.",
+  "spot": "Pankreatik parankim nekrozunun yaygınlığını ve retroperitoneal sıvı koleksiyonlarını göstermede en güvenilir radyolojik yöntemdir.",
+  "ayirici": [
+   {
+    "terim": "Düz grafi",
+    "aciklama": "İleus veya taşları dışlamak için"
+   },
+   {
+    "terim": "Barium pasaj",
+    "aciklama": "Pankreatit tanısında yeri yoktur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-CB2DE11C",
+  "anki_guid": "Dp3gn]G6e~",
+  "upstream_nid": 1794058001745,
+  "status": "raw",
+  "text": "Akut pankreatiti takiben 1-4 hafta içerisinde pankreasta oluşan doku, sıvı ve debris koleksiyonuna {{c1::psödokist::Pankreas lezyonu}} denir ve duvarında gerçek epitel tabakası bulunmaz.",
+  "spot": "Nekrotik, fibröz ve granülasyon dokusundan oluşan kist duvarı epitel içermediği için yalancı kist (psödokist) olarak tanımlanır.",
+  "ayirici": [
+   {
+    "terim": "Pankreatik abse",
+    "aciklama": "İnfekte sıvı koleksiyonu"
+   },
+   {
+    "terim": "Pankreatik flegmon",
+    "aciklama": "İnflamatuar solid kitle"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::01_Hücre_Hasarı_İnflamasyon_Onarım_ve_Hemodinamik_Bozukluklar::02_Akut_Kronik_İnflamasyon_Doku_Onarımı_ve_Hemodinamik_Bozukluklar",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-8D74B6BD",
+  "anki_guid": "kIug~NK9IH",
+  "upstream_nid": 1794058001750,
+  "status": "raw",
+  "text": "Akut pankreatitli hastaların başvuru anındaki prognoz tayininde kullanılan {{c1::Ranson kriterleri::Prognostik skor}} arasında beyaz küre sayısı, yaş, LDH ve glukoz düzeyleri yer almaktadır.",
+  "spot": "Akut pankreatit şiddetini ve mortalite riskini öngörmek amacıyla ilk başvuru ve sonraki 48 saatteki laboratuvar parametreleri skorlanır.",
+  "ayirici": [
+   {
+    "terim": "Serum amilaz düzeyi",
+    "aciklama": "Prognozla ilişkili değildir"
+   },
+   {
+    "terim": "C-reaktif protein",
+    "aciklama": "Geç dönem inflamasyon göstergesi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-676CD300",
+  "anki_guid": "BCP,-apJU)",
+  "upstream_nid": 1794058025742,
+  "status": "raw",
+  "text": "Paroksismal nokturnal hemoglobinüride en önemli mortalite nedeni {{c1::tromboz::Klinik Komplikasyon}} olup, bu durum sıklıkla {{c2::abdominal venlerde (Budd-Chiari vb.)::Anatomik Bölge}} yerleşir.",
+  "spot": "Aktive olmuş trombositlerin intravasküler alandaki prokoagülan etkileri venöz tromboemboli riskini ciddi oranda artırır.",
+  "ayirici": [
+   {
+    "terim": "Budd-Chiari sendromu",
+    "aciklama": "Posthepatit bir portal hipertansiyon nedenidir."
+   },
+   {
+    "terim": "Pansitopemi",
+    "aciklama": "PNH'nın klasik triadındaki diğer bir bulgudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-96070C5D",
+  "anki_guid": "HbWz>.m^K7",
+  "upstream_nid": 1794673425683,
+  "status": "raw",
+  "text": "Akut pankreatit tanısında ve diğer abdominal patolojilerin dışlanmasında altın standart radyolojik yöntem {{c1::kontrastlı abdominal bilgisayarlı tomografi::Görüntüleme}}'dir.",
+  "spot": "Pankreatik nekroz ve komplikasyonların değerlendirilmesinde en yüksek duyarlılığa sahiptir.",
+  "ayirici": [
+   {
+    "terim": "USG",
+    "aciklama": "Safra taşı varlığını değerlendirmede ilk tercihtir."
+   },
+   {
+    "terim": "BT",
+    "aciklama": "Pankreatik nekrozu göstermede tercih edilir."
+   }
+  ],
+  "kodlama": "BT = Nekroz değerlendirmesi",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-DAD7A4BC",
+  "anki_guid": "yd1?pkBD,K",
+  "upstream_nid": 1794673427255,
+  "status": "raw",
+  "text": "Otoimmün hepatit tip 2 ile ilişkili olan otoantikor {{c1::Anti-LKM-1::Klinik tanı / Belirteç / Tedavi}} iken, Delta hepatitinde görülebilen antikor {{c2::Anti-LKM-3::Klinik tanı / Belirteç / Tedavi}}'dür.",
+  "spot": "Otoimmün hepatitlerde spesifik otoantikorlar tanısal değer taşır.",
+  "ayirici": [
+   {
+    "terim": "Tip 1 Otoimmün Hepatit",
+    "aciklama": "Anti-düz kas antikoru (ASMA) pozitiftir."
+   },
+   {
+    "terim": "Tip 2 Otoimmün Hepatit",
+    "aciklama": "Anti-LKM-1 pozitiftir."
+   }
+  ],
+  "kodlama": "Tip 2 = LKM-1, Delta = LKM-3.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-85AE2BAF",
+  "anki_guid": "mVE7dIdWNk",
+  "upstream_nid": 1794673427523,
+  "status": "raw",
+  "text": "{{c1::Otoimmün Hepatit::Klinik tablo / Hastalık}} tip 1 vakalarında genellikle {{c2::Anti-nükleer antikor (ANA)::Seroloji}} ve anti-düz kas antikorları pozitif saptanır.",
+  "spot": "Genç kadınlarda sık görülen, transaminaz yüksekliği ile seyreden kronik inflamatuar bir karaciğer hastalığıdır.",
+  "ayirici": [
+   {
+    "terim": "Anti-LKM1",
+    "aciklama": "Tip 2 otoimmün hepatit ile ilişkilidir."
+   },
+   {
+    "terim": "AMA",
+    "aciklama": "Primer bilyer kolanjit ile ilişkilidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-0AF23457",
+  "anki_guid": "NsaQ<%13jW",
+  "upstream_nid": 1794673427540,
+  "status": "raw",
+  "text": "Delta hepatit enfeksiyonu ile ilişkili olan ve tipik olarak bu tabloda saptanan otoantikor {{c1::Anti-LKM-3::Klinik tanı / Belirteç / Tedavi}} olarak tanımlanmıştır.",
+  "spot": "Delta virüsü, karaciğerde otoimmün süreçleri tetikleyerek spesifik antikorların oluşumuna yol açabilir.",
+  "ayirici": [
+   {
+    "terim": "Anti-mitokondriyal antikor",
+    "aciklama": "Primer biliyer kolanjitte görülür."
+   },
+   {
+    "terim": "p-ANCA",
+    "aciklama": "Primer sklerozan kolanjitte görülür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-32A25936",
+  "anki_guid": "pkK6e^QPov",
+  "upstream_nid": 1794673443081,
+  "status": "raw",
+  "text": "Etiyolojik olarak akut pankreatit vakalarının en sık nedeni {{c1::safra taşı::Etiyolojik Faktör}} varlığıdır.",
+  "spot": "Safra taşları, pankreatik kanal çıkışını tıkayarak enzimlerin pankreas içinde aktive olmasına ve inflamasyona neden olur.",
+  "ayirici": [
+   {
+    "terim": "Safra Taşı",
+    "aciklama": "Akut pankreatitin en sık nedeni olup kadınlarda ve obezlerde daha sık görülür."
+   },
+   {
+    "terim": "Alkol",
+    "aciklama": "Pankreas duktal sekresyonunu değiştirerek protein tıkaçları oluşturan ikinci en sık nedendir."
+   },
+   {
+    "terim": "Hipertrigliseridemi",
+    "aciklama": "Genellikle 1000 mg/dL üzerindeki değerlerde görülen, metabolik kökenli üçüncü sık pankreatit nedenidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A3074EFD",
+  "anki_guid": "k|_E1.<M;b",
+  "upstream_nid": 1794673443142,
+  "status": "raw",
+  "text": "Child-Turcotte-Pugh skorlamasında asit, bilirübin, albümin ve INR kullanılırken {{c1::özofagus varis varlığı::Fizyolojik mekanizma / Yapı}} parametre olarak yer almaz.",
+  "spot": "Child-Turcotte-Pugh skoru, karaciğer sirozlu hastaların prognozunu belirlemek için kullanılan klinik ve biyokimyasal bir sınıflamadır.",
+  "ayirici": [
+   {
+    "terim": "Asit",
+    "aciklama": "Karın içi sıvı birikimini gösteren, skorlamada şiddetine göre puanlanan temel parametredir."
+   },
+   {
+    "terim": "Bilirübin",
+    "aciklama": "Karaciğerin ekskresyon fonksiyonunu yansıtan, skorlamada mg/dL üzerinden değerlendirilen parametredir."
+   },
+   {
+    "terim": "Albümin",
+    "aciklama": "Karaciğerin sentetik fonksiyonunu gösteren, skorlamada g/dL üzerinden değerlendirilen parametredir."
+   },
+   {
+    "terim": "INR",
+    "aciklama": "Karaciğerin pıhtılaşma faktörü üretim kapasitesini yansıtan, skorlamada kullanılan önemli bir parametredir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-BCB24EC5",
+  "anki_guid": "j$^-|N7x2^",
+  "upstream_nid": 1794673443747,
+  "status": "raw",
+  "text": "AMA pozitifliği, ALP yüksekliği ve duktopeni ile seyreden primer biliyer kolanjit tedavisinde ilk basamak ilaç {{c1::Ursodeoksikolik asit::Fizyolojik mekanizma / Yapı}}tir.",
+  "spot": "Safra asitlerinin toksisitesini azaltarak kolestazı iyileştirir.",
+  "ayirici": [
+   {
+    "terim": "Osteopeni",
+    "aciklama": "PBC hastalarında sık görülür, takip edilmelidir."
+   },
+   {
+    "terim": "Obetikolik asit",
+    "aciklama": "İkinci basamak tedavidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::03. Gastroenteroloji ve Hepatoloji::02. Hepatitler, Siroz, Portal HT, Safra Yolları ve Pankreatit",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

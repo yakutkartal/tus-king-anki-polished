@@ -1,0 +1,1898 @@
+[
+ {
+  "id": "TK-PED-660581F4",
+  "anki_guid": "GS`_@ivk,G",
+  "upstream_nid": 1793888674827,
+  "status": "raw",
+  "text": "Henoch-Schönlein purpurasında trombosit sayısı {{c1::normal::Hematolojik parametre}} sınırlardadır; bu durum hastalığı diğer vaskülitlerden ve trombositopenik purpuralardan ayırır.",
+  "spot": "Henoch-Schönlein purpurası, immün kompleks birikimine bağlı gelişen non-trombositopenik, lökositoklastik bir vaskülit tablosudur.",
+  "ayirici": [
+   {
+    "terim": "Henoch-Schönlein Purpurası",
+    "aciklama": "Normal trombosit sayısı ile seyreden, IgA aracılı vaskülittir."
+   },
+   {
+    "terim": "İmmün Trombositopenik Purpura (İTP)",
+    "aciklama": "İzole derin trombositopeni ile seyreden otoimmün tablodur."
+   },
+   {
+    "terim": "Trombotik Trombositopenik Purpura (TTP)",
+    "aciklama": "Mikroanjiyopatik hemolitik anemi ve belirgin trombositopeni ile karakterizedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-BEDD3599",
+  "anki_guid": "FY#4Md$`?/",
+  "upstream_nid": 1793890775081,
+  "status": "raw",
+  "text": "Tekrarlayan, tek taraflı veya bilateral, fotofobi ve fonofobi eşliğinde seyreden, fiziksel aktivite ile artan baş ağrısı tablosu {{c1::Aurasız migren::Baş ağrısı tipi}} tanısını destekler.",
+  "spot": "Trigeminal vasküler sistemin aktivasyonu sonucu gelişen nörovasküler bir baş ağrısıdır.",
+  "ayirici": [
+   {
+    "terim": "Küme baş ağrısı",
+    "aciklama": "Daha kısa süreli, otonomik bulgular eşlik eder."
+   },
+   {
+    "terim": "Gerilim tipi",
+    "aciklama": "Genellikle bilateral, baskı tarzında."
+   }
+  ],
+  "kodlama": "Migren = Fotofobi + Fonofobi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-B3324740",
+  "anki_guid": "vdH#Y]*ZWm",
+  "upstream_nid": 1793893955109,
+  "status": "raw",
+  "text": "Yenidoğanda neonatal lupus sendromu ve konjenital tam AV blok tablosuna yol açan en sık maternal antikor {{c1::Anti-Ro (SSA)::Pediatrik sendrom / Bulgular}} antikorudur.",
+  "spot": "Maternal IgG antikorlarının plasenta yoluyla geçerek fetal iletim sistemindeki kalsiyum kanallarını etkilemesi.",
+  "ayirici": [
+   {
+    "terim": "Anti-dsDNA",
+    "aciklama": "SLE tanısında spesifik."
+   },
+   {
+    "terim": "Anti-fosfolipid",
+    "aciklama": "Tromboz riski."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::08_Romatoloji_ve_İmmünoloji::02_Kollajen_Doku_Hastalıkları_SLE_Skleroderma_Sjögren_FMF_Behçet_ve_Vaskülitler",
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-D84ACF73",
+  "anki_guid": "Q[[3^rtrcl",
+  "upstream_nid": 1793895215201,
+  "status": "raw",
+  "text": "Makrofaj aktivasyon sendromunda (MAS) görülen laboratuvar bulguları arasında ferritin yüksekliği, fibrinojen düşüklüğü ve trigliserit yüksekliği yer alırken, {{c1::kan şekeri::Laboratuvar parametresi}} düzeyi tanısal bir kriter değildir.",
+  "spot": "MAS, sistemik inflamasyonun kontrolsüz artışı ile karakterize sitokin fırtınası tablosudur.",
+  "ayirici": [
+   {
+    "terim": "Ferritin",
+    "aciklama": "MAS'ta çok yüksek değerlere ulaşır."
+   },
+   {
+    "terim": "Kemik iliği",
+    "aciklama": "Hemofagositoz gösterilebilir."
+   }
+  ],
+  "kodlama": "MAS = Ferritin yüksek, Fibrinojen düşük.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-F5111210",
+  "anki_guid": "NYSpl/Y}>p",
+  "upstream_nid": 1793896430676,
+  "status": "raw",
+  "text": "{{c1::IL-12p40 / IL-12Rβ::Genetik Defekt}} eksikliği olan hastalarda, özellikle Salmonella gibi intrasellüler patojenlere karşı ciddi bir duyarlılık gelişir.",
+  "spot": "IL-12/IFN-gama yolağındaki defektler, makrofaj aktivasyonunu bozarak intrasellüler patojenlere karşı savunmayı zayıflatır.",
+  "ayirici": [
+   {
+    "terim": "Kronik Granülomatöz Hastalık",
+    "aciklama": "NADPH oksidaz defekti, katalaz pozitif bakterilere duyarlılık yapar."
+   },
+   {
+    "terim": "Hiper IgE sendromu",
+    "aciklama": "STAT3 mutasyonu, stafilokokal enfeksiyonlar ve soğuk apseler yapar."
+   }
+  ],
+  "kodlama": "IL-12 = İntrasellüler (Salmonella/Mikobakteri) savunma hattı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-D6A799FE",
+  "anki_guid": "xJ:DZ[tY{G",
+  "upstream_nid": 1793897695123,
+  "status": "raw",
+  "text": "Çocukluk çağı aurasız migren tanı kriterleri arasında ağrının süresi genellikle {{c1::1-72 saat::Süre}} aralığında tanımlanmaktadır.",
+  "spot": "Trigeminal vasküler sistemin aktivasyonu ve nörojenik inflamasyon ile karakterizedir.",
+  "ayirici": [
+   {
+    "terim": "Zonklayıcı karakter",
+    "aciklama": "Migrenin tipik özelliği"
+   },
+   {
+    "terim": "Fiziksel aktiviteyle artış",
+    "aciklama": "Migrenin tipik özelliği"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-23DDB099",
+  "anki_guid": "K]?=,O&vt@",
+  "upstream_nid": 1793898097385,
+  "status": "raw",
+  "text": "Juvenil idiyopatik artrit alt grupları arasında {{c1::Entezit ilişkili artrit::Pediatrik sendrom / Bulgular}} Raynaud fenomeni ile en az ilişkili olan tablodur.",
+  "spot": "Raynaud fenomeni vasküler tonus artışı ile karakterize olup bağ dokusu hastalıklarında sıktır.",
+  "ayirici": [
+   {
+    "terim": "Sistemik Skleroz",
+    "aciklama": "Raynaud fenomeni çok sıktır"
+   },
+   {
+    "terim": "SLE",
+    "aciklama": "Vaskülitik tutulum eşlik edebilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-9F45DE16",
+  "anki_guid": "M9fXxbz+mi",
+  "upstream_nid": 1793898191111,
+  "status": "raw",
+  "text": "Ateş, hepatosplenomegali, ferritin yüksekliği, fibrinojen düşüklüğü ve pansitopeni ile seyreden tablo {{c1::hemofagositik lenfohistiyositoz::Pediatrik sendrom / Bulgular}}'dır.",
+  "spot": "Kontrolsüz T-lenfosit ve makrofaj aktivasyonu sonucu sitokin fırtınası gelişir.",
+  "ayirici": [
+   {
+    "terim": "Gaucher hastalığı",
+    "aciklama": "Kronik seyirlidir, kemik iliği infiltrasyonu görülür"
+   },
+   {
+    "terim": "İnfant lösemi",
+    "aciklama": "Blast hücreleri ile karakterizedir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-A8C870E4",
+  "anki_guid": "N,FRMOyKs&",
+  "upstream_nid": 1793898479103,
+  "status": "raw",
+  "text": "Palpabl purpura, artralji ve karın ağrısı triadı ile seyreden Henoch-Schönlein purpurasında (IgA vasküliti) öncelikli olmayan tetkik {{c1::serum lipaz ve amilaz ölçümü::Laboratuvar Testi}}'dir.",
+  "spot": "Hastalık küçük damar vasküliti olup deri, eklem, GİS ve böbrek tutulumu yapar.",
+  "ayirici": [
+   {
+    "terim": "Kan basıncı",
+    "aciklama": "Renal tutulumu izlemek için şarttır."
+   },
+   {
+    "terim": "Dışkıda gizli kan",
+    "aciklama": "GİS kanamasını saptamak için bakılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::02_İzoenzimler_ve_Klinik_Tanıda_Enzimler",
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-9DA5DCEF",
+  "anki_guid": "Jn;AB7CuMI",
+  "upstream_nid": 1793898479248,
+  "status": "raw",
+  "text": "Baziller kafatası kırığı olan çocuklarda periorbital ekimoz ve hemotimpanum görülebilir ancak {{c1::anizokori::Nörolojik Bulgular}} bu kırık tipinin doğrudan bir sonucu değildir.",
+  "spot": "Baziller kırıklar kafa tabanındaki vasküler ve sinirsel yapıları etkileyerek ekimozlara yol açar.",
+  "ayirici": [
+   {
+    "terim": "Battle Belirtisi",
+    "aciklama": "Mastoid bölgede ekimoz"
+   },
+   {
+    "terim": "Raccoon Gözü",
+    "aciklama": "Periorbital ekimoz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-CC11B387",
+  "anki_guid": "zzOZ9Tjr9i",
+  "upstream_nid": 1793898581915,
+  "status": "raw",
+  "text": "Daktilit, tırnak distrofisi ve artrit birlikteliği olan çocuklarda aile öyküsünde {{c1::psöriazis::Dermatolojik Hastalık}} bulunması tanısal açıdan anlamlıdır.",
+  "spot": "Psöriatik artrit, deri bulguları ile eklem tutulumunun eşlik ettiği inflamatuar bir hastalıktır.",
+  "ayirici": [
+   {
+    "terim": "Romatoid artrit",
+    "aciklama": "Simetrik küçük eklem tutulumu, psöriazis yok."
+   },
+   {
+    "terim": "Psöriatik artrit",
+    "aciklama": "Daktilit ve tırnak distrofisi ile karakterizedir."
+   }
+  ],
+  "kodlama": "Daktilit + Tırnak = Psöriatik artrit.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-26F5F767",
+  "anki_guid": "F^=7I1lCSx",
+  "upstream_nid": 1793898688866,
+  "status": "raw",
+  "text": "Çocukluk çağında parmak uçlarında nekroz ve dijital ülserasyon ile seyreden vaskülitik süreçler, genellikle {{c1::progresif sistemik skleroz::Pediatrik sendrom / Bulgular}} gibi bağ dokusu hastalıklarının bir bulgusudur.",
+  "spot": "Sistemik skleroz, vasküler hasar ve fibrozis ile seyrederek dijital iskemiye neden olur.",
+  "ayirici": [
+   {
+    "terim": "Raynaud Fenomeni",
+    "aciklama": "Soğukla tetiklenen vazospazm ve renk değişimi."
+   },
+   {
+    "terim": "SLE",
+    "aciklama": "Vaskülit ve dijital ülserasyon yapabilen sistemik hastalık."
+   }
+  ],
+  "kodlama": "Dijital nekroz = Skleroderma (fibrozis ve vaskülit).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-AE1000F0",
+  "anki_guid": "v6{17`~Dgd",
+  "upstream_nid": 1793914826119,
+  "status": "raw",
+  "text": "Fibrin pıhtısını parçalayarak çözünür ürünlere dönüştüren ana fibrinolitik enzim {{c1::Plazmin::Fizyolojik mekanizma / Yapı}}'dir.",
+  "spot": "Plazminojenin aktive olmasıyla oluşan plazmin, fibrin ağını parçalayarak damar tıkanıklığını önler.",
+  "ayirici": [
+   {
+    "terim": "t-PA",
+    "aciklama": "Plazminojeni plazmine dönüştüren endotel kaynaklı fizyolojik doku aktivatörüdür."
+   },
+   {
+    "terim": "Alfa-2 antiplazmin",
+    "aciklama": "Dolaşımdaki serbest plazmini hızla bağlayıp nötralize eden koruyucudur."
+   }
+  ],
+  "kodlama": "Plazmin = Pıhtıyı plazma kıvamına getirip eriten enzim",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-12DF2E2D",
+  "anki_guid": "I&9hDg2BIf",
+  "upstream_nid": 1793955571656,
+  "status": "raw",
+  "text": "{{c1::Henoch-Schönlein purpurası::Vaskülit}}, çocuklarda en sık görülen {{c2::IgA::İmmünglobulin}} birikimi ile karakterize küçük damar vaskülitidir.",
+  "spot": "Küçük damarlarda IgA immün komplekslerinin birikimi vasküler hasar ve inflamasyonu tetikler.",
+  "ayirici": [
+   {
+    "terim": "Mikroskobik polianjiit",
+    "aciklama": "p-ANCA pozitif, IgA birikimi izlenmez."
+   },
+   {
+    "terim": "Wegener",
+    "aciklama": "c-ANCA pozitif, granülomatöz inflamasyon izlenir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::02_İmmünoglobulinler_Aşırı_Duyarlılıklar_ve_İmmün_Yetmezlikler",
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-740DB52F",
+  "anki_guid": "EQ<nU!?uK4",
+  "upstream_nid": 1793955571759,
+  "status": "raw",
+  "text": "Henoch-Schönlein purpurasında böbrek biyopsisinde {{c1::IgA::İmmünglobulin}} birikimi immünfloresan inceleme ile saptanır.",
+  "spot": "Mezanjiyumda IgA birikimi, immün kompleks aracılı inflamasyon ve glomerüler hasar oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Post-streptokokal GN",
+    "aciklama": "IgG ve C3 birikimi, subepitelyal kambur."
+   },
+   {
+    "terim": "Lupus nefriti",
+    "aciklama": "Full-house immün birikim (IgG, IgA, IgM, C3)."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::02_İmmünoglobulinler_Aşırı_Duyarlılıklar_ve_İmmün_Yetmezlikler",
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A478CC14",
+  "anki_guid": "fN]jmRbT]g",
+  "upstream_nid": 1794003601767,
+  "status": "raw",
+  "text": "Henoch-Schönlein purpurası, {{c1::IgA::İmmünglobulin}} aracılı küçük damar vasküliti olup klinik triadında {{c2::palpable purpura::Klinik}}, artrit ve kolik tarzı karın ağrısı bulunur.",
+  "spot": "Küçük damarlarda immün kompleks birikimi ile karakterize, genellikle üst solunum yolu enfeksiyonu sonrası tetiklenen bir tablodur.",
+  "ayirici": [
+   {
+    "terim": "İmmün trombositopenik purpura",
+    "aciklama": "Trombositopeni ile seyreder"
+   },
+   {
+    "terim": "Fulminan lupus nefriti",
+    "aciklama": "Karın ağrısı ve purpura beklenmez"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::02_İmmünoglobulinler_Aşırı_Duyarlılıklar_ve_İmmün_Yetmezlikler",
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-DEE1D305",
+  "anki_guid": "uyIgEN{iru",
+  "upstream_nid": 1794005641805,
+  "status": "raw",
+  "text": "{{c1::Henoch-Schönlein purpurası::Vaskülit}}, {{c2::IgA nefropatisi::Klinik tanı / Belirteç / Tedavi}} ile ilişkili sistemik bir vaskülit olup ANCA negatiftir.",
+  "spot": "Deri, eklem ve böbrek tutulumu ile karakterize küçük damar vaskülitidir.",
+  "ayirici": [
+   {
+    "terim": "Mikroskopik polianjit",
+    "aciklama": "ANCA pozitif"
+   },
+   {
+    "terim": "Granülomatöz polianjit",
+    "aciklama": "ANCA pozitif"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar",
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-591D0058",
+  "anki_guid": "wkuiTtv?r9",
+  "upstream_nid": 1794005671593,
+  "status": "raw",
+  "text": "{{c1::IgA vasküliti::Klinik tanı / Belirteç / Tedavi}} tanısında cilt biyopsisinde {{c2::IgA birikimi::Klinik tanı / Belirteç / Tedavi}} ve klinik olarak palpabl purpura görülmesi tipiktir.",
+  "spot": "Küçük damarları tutan immünkompleks vasküliti olup sıklıkla üst solunum yolu enfeksiyonunu takiben gelişir.",
+  "ayirici": [
+   {
+    "terim": "HLA-B51",
+    "aciklama": "Behçet hastalığı ile ilişkili"
+   },
+   {
+    "terim": "Lökositoklastik vaskülit",
+    "aciklama": "IgA vaskülitinin histolojik tanımı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::02_İmmünoglobulinler_Aşırı_Duyarlılıklar_ve_İmmün_Yetmezlikler",
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-D4241BB2",
+  "anki_guid": "P~V.~}Ae7p",
+  "upstream_nid": 1794007831648,
+  "status": "raw",
+  "text": "Subkutan yağ nekrozu, multipl endokrin neoplazi tip 1 ve infantil hipofosfatazi gibi durumlar çocukluk döneminde belirgin {{c1::hiperkalsemi::Elektrolit Bozukluğu}} tabloları arasındadır.",
+  "spot": "Hücre yıkımı veya osteoblastik aktivite bozuklukları ekstraselüler kalsiyum seviyelerini artırabilir.",
+  "ayirici": [
+   {
+    "terim": "Di George sendromu",
+    "aciklama": "Hipokalsemi yapar"
+   },
+   {
+    "terim": "Adrenal yetmezlik",
+    "aciklama": "Hiperkalsemi nedeni olabilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-57D0F9EB",
+  "anki_guid": "Orv^2,7&W2",
+  "upstream_nid": 1794007985368,
+  "status": "raw",
+  "text": "Çocuklarda en sık görülen kolorektal polip tipi {{c1::juvenil polip::Pediatrik sendrom / Bulgular}} olup, bu polipler genellikle {{c2::rektosigmoid::Anatomik Bölge}} bölgeye yerleşir.",
+  "spot": "Juvenil polipler genellikle hamartomatöz yapıda olup rektosigmoid bölgeye yerleşir.",
+  "ayirici": [
+   {
+    "terim": "FAP",
+    "aciklama": "Çok sayıda adenomatöz polip ile seyreder, malignite riski yüksektir."
+   },
+   {
+    "terim": "Peutz-Jeghers",
+    "aciklama": "Dudaklarda pigmentasyon ve çok sayıda hamartomatöz polip görülür."
+   }
+  ],
+  "kodlama": "Juvenil = En sık çocukluk çağı polibi",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-17F08490",
+  "anki_guid": "Jft{5+ZeiY",
+  "upstream_nid": 1794008581793,
+  "status": "raw",
+  "text": "Neonatal Lupus Sendromu'nda görülen {{c1::eritema annulare::Dermatolojik Bulgular}}, genellikle {{c2::güneş ışığına::Tetikleyici}} maruziyet sonrası ortaya çıkan tipik bir deri bulgusudur.",
+  "spot": "Maternal antikorların neden olduğu otoimmün bir deri reaksiyonudur, genellikle tedavi gerektirmez.",
+  "ayirici": [
+   {
+    "terim": "Trombositopeni",
+    "aciklama": "Neonatal lupus sendromunda görülebilen hematolojik bulgu."
+   },
+   {
+    "terim": "Nötropeni",
+    "aciklama": "Neonatal lupus sendromunda görülebilen hematolojik bulgu."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-8DCEC266",
+  "anki_guid": "t8siS|2gR_",
+  "upstream_nid": 1794010711661,
+  "status": "raw",
+  "text": "Sistemik tip juvenil idiyopatik artritte {{c1::intermitan ateş::Klinik Bulgular}} ve {{c2::somon rengi döküntü::Dermatolojik Bulgular}} hastalığın tipik klinik özellikleridir.",
+  "spot": "Sistemik inflamasyon bulguları (LAP, HSM, serozit) eşlik edebilir.",
+  "ayirici": [
+   {
+    "terim": "Koebner fenomeni",
+    "aciklama": "JIA'da görülebilir"
+   },
+   {
+    "terim": "RF/ANA",
+    "aciklama": "Genellikle negatiftir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::08_Romatoloji_ve_İmmünoloji::02_Kollajen_Doku_Hastalıkları_SLE_Skleroderma_Sjögren_FMF_Behçet_ve_Vaskülitler",
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-E30D59BD",
+  "anki_guid": "Jpgyt;+X8i",
+  "upstream_nid": 1794010711671,
+  "status": "raw",
+  "text": "Henoch-Schönlein purpurası, {{c1::üst solunum yolu enfeksiyonu::Etyoloji}} sonrası gelişen, {{c2::trombositopenik olmayan purpura::Klinik Bulgular}} ile karakterize bir vaskülittir.",
+  "spot": "IgA birikimi ile seyreden küçük damar vaskülitidir.",
+  "ayirici": [
+   {
+    "terim": "Artrit",
+    "aciklama": "Sık eşlik eder"
+   },
+   {
+    "terim": "Glomerülonefrit",
+    "aciklama": "Renal tutulum"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-5069E541",
+  "anki_guid": "HwO(G=nwDu",
+  "upstream_nid": 1794011161823,
+  "status": "raw",
+  "text": "Çocuklarda {{c1::minimal lezyon hastalığı::Glomerüler hastalık}} tablosunda klasik olarak {{c2::makroskopik hematüri::Pediatrik sendrom / Bulgular}} beklenmez.",
+  "spot": "Minimal lezyon hastalığı saf bir nefrotik sendrom tablosudur, nefritik sendrom bulguları görülmez.",
+  "ayirici": [
+   {
+    "terim": "IgA nefropatisi",
+    "aciklama": "Makroskopik hematüri yapar."
+   },
+   {
+    "terim": "Membranoproliferatif GN",
+    "aciklama": "Makroskopik hematüri yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-91ED25B5",
+  "anki_guid": "Fy_1;c{3>*",
+  "upstream_nid": 1794011251786,
+  "status": "raw",
+  "text": "Çocukluk çağında en sık görülen nefrotik sendrom nedeni {{c1::minimal lezyon hastalığı::Klinik tablo / Hastalık}} olup, eski literatürde {{c2::lupoid nefrozu::Eski İsim}} olarak da adlandırılır.",
+  "spot": "İdiyopatik nefrotik sendromların %80-90'ını oluşturur, ışık mikroskopisi genellikle normaldir.",
+  "ayirici": [
+   {
+    "terim": "Minimal lezyon",
+    "aciklama": "Steroid yanıtı iyidir"
+   },
+   {
+    "terim": "FSGS",
+    "aciklama": "Steroid dirençli vakalarda sık"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-3CA145F8",
+  "anki_guid": "iax[1)J3Z7",
+  "upstream_nid": 1794011431598,
+  "status": "raw",
+  "text": "Sistemik tip juvenil idiyopatik artritte {{c1::iridosiklit::Göz Bulgusu}} gelişmesi beklenmezken, {{c2::oligoartiküler tip::JIA Tipi}} JIA'da kronik üveit riski yüksektir.",
+  "spot": "Sistemik JIA daha çok ateş ve sistemik bulgularla seyreder, oligoartiküler tip ise daha çok göz tutulumu ile ilişkilidir.",
+  "ayirici": [
+   {
+    "terim": "ANA pozitifliği",
+    "aciklama": "Oligoartiküler tipte üveit riskini artıran bir belirteçtir."
+   },
+   {
+    "terim": "Sistemik JIA",
+    "aciklama": "IL-1 ve IL-18 artışı ile karakterizedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-FC5E3093",
+  "anki_guid": "s[k35oJ!0~",
+  "upstream_nid": 1794011431602,
+  "status": "raw",
+  "text": "Makrofaj aktivasyon sendromunda laboratuvar olarak {{c1::ferritin::Protein}} düzeyi artarken, {{c2::fibrinojen::Protein}} düzeyi azalır.",
+  "spot": "MAS, sistemik JIA'nın fatal bir komplikasyonu olup hemofagositoz ile karakterize sitopeni ve inflamatuar yanıt tablosudur.",
+  "ayirici": [
+   {
+    "terim": "Trigliserid",
+    "aciklama": "MAS'ta yükselmesi beklenen bir parametredir."
+   },
+   {
+    "terim": "Sedimantasyon",
+    "aciklama": "MAS'ta fibrinojen düşüşüne bağlı olarak azalabilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::06_Kan_ve_İmmün_Sistem_Fizyolojisi::02_Trombositler_Hemostaz_Koagülasyon_ve_Fibrinoliz",
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-CB10F730",
+  "anki_guid": "bAa|SWG8$V",
+  "upstream_nid": 1794011471744,
+  "status": "raw",
+  "text": "Gövdeli ve ekstremiteleri tutan, yüksek ateş periyotlarında belirginleşip kaybolan geçici {{c1::somon renkli maküler döküntü::Pediatrik sendrom / Bulgular}} varlığı {{c2::Sistemik Juvenil İdiyopatik Artrit::Pediatrik sendrom / Bulgular}} için tipiktir.",
+  "spot": "Sistemik inflamasyon, ateşle tetiklenen vasküler dilatasyon sonucu geçici döküntüye neden olur.",
+  "ayirici": [
+   {
+    "terim": "SLE",
+    "aciklama": "Döküntü genellikle güneşe maruziyetle artar ve kalıcıdır."
+   },
+   {
+    "terim": "Kawasaki",
+    "aciklama": "Polimorfik döküntü ve konjonktivit eşlik eder."
+   }
+  ],
+  "kodlama": "Somon rengi = Ateşle gelen, ateşle giden.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-FB7FAE0E",
+  "anki_guid": "bm~$V()QE",
+  "upstream_nid": 1794011471780,
+  "status": "raw",
+  "text": "Soğuk ve stresle tetiklenen uç ekstremite morarması şeklinde görülen Raynaud fenomeninin çocukluk çağında en sık eşlik ettiği romatolojik hastalık {{c1::Juvenil Sistemik Skleroz::Pediatrik sendrom / Bulgular}} tablosudur.",
+  "spot": "Vasküler tonus bozukluğu sonucu ekstremitelerde soğukla tetiklenen vazospazm ve renk değişimi görülür.",
+  "ayirici": [
+   {
+    "terim": "Mikst Bağ Dokusu Hastalığı",
+    "aciklama": "Raynaud fenomeni sıklıkla ilk bulgudur."
+   },
+   {
+    "terim": "SLE",
+    "aciklama": "Raynaud fenomeni ikincil olarak eşlik edebilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-98E717C9",
+  "anki_guid": "y18K2uU}J[",
+  "upstream_nid": 1794011471809,
+  "status": "raw",
+  "text": "Çocukluk çağında asimetrik oligoartrite eşlik eden {{c1::daktilit::Pediatrik sendrom / Bulgular}} (sosis parmak) ve tırnaklarda {{c2::pitting::Pediatrik sendrom / Bulgular}} (noktalanma) varlığı Psöriatik Artrit tanısını doğrulatan temel kriterlerdir.",
+  "spot": "Tenosinovit ve yumuşak doku inflamasyonu parmakta diffüz şişliğe (daktilit), tırnak matrisinin tutulumu ise tırnakta küçük çöküntülere (pitting) yol açar.",
+  "ayirici": [
+   {
+    "terim": "Psöriatik Artrit Kriterleri",
+    "aciklama": "Daktilit, tırnakta pitting/onikoliz, 1. derece akrabada sedef öyküsü."
+   },
+   {
+    "terim": "FMF / Araşidona bağlı artrit",
+    "aciklama": "Erizipel döküntü, monoartrit."
+   }
+  ],
+  "kodlama": "Daktilit + Tırnakta pitting gördüğün an Psöriatik Artrit aklına gelmeli.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-F04076AF",
+  "anki_guid": "uR``0$<zs^",
+  "upstream_nid": 1794011471814,
+  "status": "raw",
+  "text": "Juvenil İdiyopatik Artrit alt tipleri arasında kız ve erkek çocuklarda eşit oranda izlenen form {{c1::Sistemik JİA::Hastalık Alt Tipi}} iken, erkeklerde belirgin derecede yüksek görülen form {{c2::Entesit İlişkili JİA::Hastalık Alt Tipi}} tablosudur.",
+  "spot": "JİA alt tipleri yaş, cinsiyet ve tutulan eklem sayısına göre farklı klinik seyir gösterir.",
+  "ayirici": [
+   {
+    "terim": "Oligoartiküler JİA",
+    "aciklama": "Kızlarda daha sık, üveit riski yüksektir."
+   },
+   {
+    "terim": "Poliartiküler JİA",
+    "aciklama": "Kızlarda daha sık, RF pozitifliği görülebilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-8E6D9AA1",
+  "anki_guid": "u!oV$m8.z(",
+  "upstream_nid": 1794011471819,
+  "status": "raw",
+  "text": "Juvenil İdiyopatik Artrit alt grupları içinde antinükleer antikor (ANA) pozitifliği ve kronik ön üveit riski en yüksek olan form {{c1::Oligoartiküler JİA::Hastalık Alt Tipi}} sınıfıdır.",
+  "spot": "Oligoartiküler formda B hücre aktivasyonu sonucu ANA pozitifleşir ve semptomsuz ilerleyebilen silens üveit tablosuna zemin hazırlar.",
+  "ayirici": [
+   {
+    "terim": "ANA Pozitifliği En Yüksek",
+    "aciklama": "Oligoartiküler JİA (Göz kontrolü şart)"
+   },
+   {
+    "terim": "ANA ve RF Negatif",
+    "aciklama": "Sistemik JİA"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-B1CEFB7D",
+  "anki_guid": "Csth-e;64/",
+  "upstream_nid": 1794011471823,
+  "status": "raw",
+  "text": "Alt ekstremite asimetrik artriti, tendon yapışma yerlerinde ağrı ve {{c1::HLA-B27::Genetik Belirteç}} pozitifliği ile karakterize tablo {{c2::Entesit İlişkili JİA::Hastalık Alt Tipi}} olarak adlandırılır.",
+  "spot": "Tendon ve ligamentlerin kemiğe tutunma noktalarında (entesis) gelişen inflamasyon, sakroiliak eklem tutulumuna ve HLA-B27 ilişkili semptomlara yol açar.",
+  "ayirici": [
+   {
+    "terim": "Entesit ilişkili JİA",
+    "aciklama": "Topuk ağrısı (Aşil entesiti), asimetrik alt ekstremite artriti, HLA-B27 pozitifliği."
+   },
+   {
+    "terim": "Oligoartiküler JİA",
+    "aciklama": "Üst/alt eklem, ANA pozitifliği ön planda."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::08_Romatoloji_ve_İmmünoloji::01_Romatoid_Artrit_Spondiloartropatiler_ve_Kristal_Artritleri",
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-7C57707F",
+  "anki_guid": "wAluHedj2L",
+  "upstream_nid": 1794011471828,
+  "status": "raw",
+  "text": "Dirençli Sistemik JİA tedavisinde IL-1 reseptörü blokajı sağlayan biyolojik ajan {{c1::Anakinra::Pediatrik sendrom / Bulgular}} iken, IL-6 reseptör antagonisti olarak kullanılan biyolojik ilaç {{c2::Tosilizumab::Pediatrik sendrom / Bulgular}} olarak tercih edilir.",
+  "spot": "Sistemik JİA patofizyolojisindeki IL-1 beta ve IL-6 bağımlı hiperinflamatuar yolaklar, bu hedefe yönelik spesifik monoklonal antikorlar ve reseptör antagonistleri ile bloklanır.",
+  "ayirici": [
+   {
+    "terim": "IL-1 İnhibitörleri",
+    "aciklama": "Anakinra, Rilonasept, Canakinumab"
+   },
+   {
+    "terim": "IL-6 İnhibitörü",
+    "aciklama": "Tosilizumab"
+   },
+   {
+    "terim": "TNF İnhibitörleri",
+    "aciklama": "Etanersept, Adalimumab, İnfliksimab"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-BA987E1A",
+  "anki_guid": "n%{pOagGib",
+  "upstream_nid": 1794011496894,
+  "status": "raw",
+  "text": "Neonatal lupus sendromunda en sık görülen klinik bulgu {{c1::kutanöz lezyonlar::Klinik}}, en ciddi mortalite nedeni ise {{c2::konjenital tam kalp bloğu::Kardiyak}} tablosudur.",
+  "spot": "Anneden geçen otoantikorların fetüsün iletim sistemi ve cildini etkilemesiyle oluşan tablodur.",
+  "ayirici": [
+   {
+    "terim": "Konjenital Kalp Bloğu",
+    "aciklama": "Kalıcıdır, genellikle pacemaker ihtiyacı doğurur."
+   },
+   {
+    "terim": "Kutanöz Lupus",
+    "aciklama": "Genellikle 6 ayda kendiliğinden düzelir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-3BCB5E5C",
+  "anki_guid": "nx??_+MP>*",
+  "upstream_nid": 1794011496913,
+  "status": "raw",
+  "text": "Henoch-Schönlein purpurası (HSP) tablosunda görülen tipik deri bulgusu {{c1::palpabl purpura::Dermatoloji}} iken, Kawasaki hastalığında görülen kardiyak komplikasyon {{c2::koroner arter anevrizması::Kardiyak}}tır.",
+  "spot": "Küçük damar vaskülitleri doku perfüzyonunu bozarak purpura ve anevrizma gibi lezyonlara yol açar.",
+  "ayirici": [
+   {
+    "terim": "HSP",
+    "aciklama": "IgA vasküliti, palpabl purpura ve artrit yapar."
+   },
+   {
+    "terim": "Kawasaki",
+    "aciklama": "Orta çaplı vaskülit, koroner anevrizma riski taşır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-D5010C7C",
+  "anki_guid": "Nk}&THBr>j",
+  "upstream_nid": 1794011496950,
+  "status": "raw",
+  "text": "Juvenil idiyopatik artrit (JİA) tanısında {{c1::anti-CCP::Pediatrik sendrom / Bulgular}} ve {{c2::romatoid faktör::Antikor}} pozitifliği saptanabilir.",
+  "spot": "Sinovyal dokuda inflamasyon ve otoantikor üretimi eklem hasarına ve yıkıma neden olur.",
+  "ayirici": [
+   {
+    "terim": "SLE",
+    "aciklama": "Artrit görülür ancak eroziv değildir."
+   },
+   {
+    "terim": "Psöriyatik Artrit",
+    "aciklama": "RF ve anti-CCP genellikle negatiftir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::08_Romatoloji_ve_İmmünoloji::01_Romatoid_Artrit_Spondiloartropatiler_ve_Kristal_Artritleri",
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-BEB1955D",
+  "anki_guid": "Jf&Ll/Ps-d",
+  "upstream_nid": 1794011523956,
+  "status": "raw",
+  "text": "Henoch-Schönlein purpurasında en sık iç organ tutulumu {{c1::gastrointestinal sistem::Pediatrik sendrom / Bulgular}}, en ciddi mortalite nedeni ise {{c2::böbrek tutulumu::Organ sistemi}} kaynaklıdır.",
+  "spot": "GIS tutulumu karın ağrısı ve kanama yapabilirken, renal tutulum hematüri ve nefrite yol açar.",
+  "ayirici": [
+   {
+    "terim": "GIS tutulumu",
+    "aciklama": "En sık iç organ tutulumudur."
+   },
+   {
+    "terim": "Renal tutulum",
+    "aciklama": "En ciddi organ tutulumudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-BEE2F580",
+  "anki_guid": "n3}YBpuCCU",
+  "upstream_nid": 1794011523966,
+  "status": "raw",
+  "text": "Çocukluk çağı romatizmal hastalıklarında kas enzimlerinden {{c1::kreatin kinaz::Enzim}} ve {{c2::aldolaz::Pediatrik sendrom / Bulgular}} değerlerinin yükselmesi miyopatileri düşündürür.",
+  "spot": "İnflamatuvar kas hastalıklarında hücre zarı hasarına bağlı kas içi enzimleri kana karışır.",
+  "ayirici": [
+   {
+    "terim": "CPK ve Aldolaz",
+    "aciklama": "Miyopatilerde artar."
+   },
+   {
+    "terim": "Sedimantasyon",
+    "aciklama": "Dermatomiyozit seyrinde normal kalabilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-10B9839A",
+  "anki_guid": "N}psj$&03`",
+  "upstream_nid": 1794011523975,
+  "status": "raw",
+  "text": "Henoch-Schönlein purpurasının deri döküntüleri tipik olarak {{c1::gluteal bölge::Anatomik bölge}} ve {{c2::ekstansör yüzeyler::Anatomik bölge}} üzerinde yerleşir.",
+  "spot": "HSP döküntüleri yerçekimi etkisi ve basınç alanlarına bağlı olarak sıklıkla alt ekstremite ve kalçalarda yoğunlaşır.",
+  "ayirici": [
+   {
+    "terim": "Gluteal ve ekstansör yüzey",
+    "aciklama": "HSP döküntü yeridir."
+   },
+   {
+    "terim": "Palpabl purpura",
+    "aciklama": "HSP'nin en sık bulgusudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-ABF157FA",
+  "anki_guid": "vxT^C[,_0o",
+  "upstream_nid": 1794011523989,
+  "status": "raw",
+  "text": "Çocukluk çağında en sık görülen vaskülit olan Henoch-Schönlein purpurasında olguların %100'ünde görülen bulgu {{c1::palpabl purpura::Pediatrik sendrom / Bulgular}}, en sık GIS bulgusu ise {{c2::karın ağrısı::Pediatrik sendrom / Bulgular}} tablosudur.",
+  "spot": "HSP küçük damar lümenini tıkayan IgA immünkomplekslerinin cilt ve organlarda oluşturduğu inflamasyonla seyreder.",
+  "ayirici": [
+   {
+    "terim": "Palpabl purpura",
+    "aciklama": "Cilt tutulumunun temelidir."
+   },
+   {
+    "terim": "Karın ağrısı",
+    "aciklama": "Gastrointestinal tutulumun en sık şeklidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-4246B04F",
+  "anki_guid": "vD[YE~#/qD",
+  "upstream_nid": 1794011551755,
+  "status": "raw",
+  "text": "Çocukluk çağında en sık görülen küçük damar vasküliti olan {{c1::Henoch-Schönlein purpurası::Vaskülit}} hastalarında en sık iç organ tutulumu {{c2::gastrointestinal sistem::Pediatrik sendrom / Bulgular}} kaynaklıdır.",
+  "spot": "HSP küçük damarları tutar; sıklıkla gluteal ve ekstansör yüzeylerde palpapl purpura ile seyreder.",
+  "ayirici": [
+   {
+    "terim": "Renal tutulum",
+    "aciklama": "Mortalitenin en sık nedenidir"
+   },
+   {
+    "terim": "GİS tutulumu",
+    "aciklama": "En sık iç organ tutulumudur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-7A5E0FCD",
+  "anki_guid": "Fae$4B1SHk",
+  "upstream_nid": 1794011551760,
+  "status": "raw",
+  "text": "Henoch-Schönlein purpurası hastalarında en sık mortalite ve morbidite nedeni olan organ tutulumu {{c1::renal tutulum::Böbrek}} olup en sık bulgusu {{c2::mikroskopik hematüri::Lab bulgusu}} şeklindedir.",
+  "spot": "Mezyangiumda IgA birikimi ile karakterize glomerulonefrit tablosu gelişebilir.",
+  "ayirici": [
+   {
+    "terim": "Akut böbrek yetersizliği",
+    "aciklama": "Şiddetli olgularda görülür"
+   },
+   {
+    "terim": "Nefrotik sendrom",
+    "aciklama": "Daha nadir tablolardandır"
+   }
+  ],
+  "kodlama": "HSP'de böbrek = Hematüri (en erken ve önemli).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-C488277C",
+  "anki_guid": "pr9-s+bc-[",
+  "upstream_nid": 1794011551769,
+  "status": "raw",
+  "text": "Henoch-Schönlein purpurası patogenezinde rol oynayan cilt ve böbrek lezyonlarının immünfloresan incelemesinde damar duvarında en sık {{c1::IgA::İmmünoglobulin}} ve {{c2::C3::Kompleman}} birikimi gözlenir.",
+  "spot": "Lökositoklastik vaskülit tablosu olup immün kompleks birikimi vasküler hasara yol açar.",
+  "ayirici": [
+   {
+    "terim": "IgG birikimi",
+    "aciklama": "SLE bulgusudur"
+   },
+   {
+    "terim": "C1q birikimi",
+    "aciklama": "Glomerülonefrit alt tiplerinde görülür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::02_İmmünoglobulinler_Aşırı_Duyarlılıklar_ve_İmmün_Yetmezlikler",
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-C10ED9BB",
+  "anki_guid": "K+Msl`_P0@",
+  "upstream_nid": 1794011551802,
+  "status": "raw",
+  "text": "İmmün Trombositopenik Purpura (ITP) hastalarında purpura görülür ancak HSP'den farklı olarak {{c1::trombositopeni::Lab bulgusu}} mevcuttur ve {{c2::böbrek ve barsak::Sistem}} tutulumu beklenmez.",
+  "spot": "Periferik kandaki trombositlerin yıkımı ile karakterize edinsel bir tablodur.",
+  "ayirici": [
+   {
+    "terim": "HSP",
+    "aciklama": "Normal trombosit, GİS/böbrek tutulumu"
+   },
+   {
+    "terim": "Sepsis",
+    "aciklama": "Tüketim koagülopatisi yapar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::02_Hemostaz_Bozuklukları_Lösemiler_Lenfomalar_ve_Multipl_Miyelom",
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-8AB149D4",
+  "anki_guid": "xZPWIXRJ;s",
+  "upstream_nid": 1794011551825,
+  "status": "raw",
+  "text": "Meningokoksemide görülen döküntüler peteşi ve purpura şeklindedir ancak HSP'den farklı olarak hastada ciddi {{c1::hipotansiyon::Pediatrik sendrom / Bulgular}} ve genel durumda hızla kötüleşme saptanır.",
+  "spot": "Fulminan sepsise ve Waterhouse-Friderichsen sendromuna yol açabilir.",
+  "ayirici": [
+   {
+    "terim": "HSP",
+    "aciklama": "Genel durum genellikle iyidir"
+   },
+   {
+    "terim": "ITP",
+    "aciklama": "Sadece cilt bulguları ön plandadır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::03_Gram_Negatif_Bakteriler_Mikobakteriler_ve_Spiroketler::01_Neisseria_Haemophilus_Bordetella_Brucella_ve_Zoonozlar",
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-25EA050A",
+  "anki_guid": "cj1G4yY:Zi",
+  "upstream_nid": 1794011551830,
+  "status": "raw",
+  "text": "Henoch-Schönlein purpurasında patogenezde rol oynayan koagülasyon faktörlerinden bazen {{c1::Faktör XIII::Koagülasyon}} aktivitesinde geçici azalma saptanabilir.",
+  "spot": "Normal trombosit ve koagülasyon profiline rağmen görülen hafif kanamaların nedeni bu faktör düşüklüğüdür.",
+  "ayirici": [
+   {
+    "terim": "Faktör VIII",
+    "aciklama": "Hemofili A'da eksiktir"
+   },
+   {
+    "terim": "Faktör IX",
+    "aciklama": "Hemofili B'de eksiktir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::03_Gram_Negatif_Bakteriler_Mikobakteriler_ve_Spiroketler::01_Neisseria_Haemophilus_Bordetella_Brucella_ve_Zoonozlar",
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-8325179D",
+  "anki_guid": "wP/N$`MR_W",
+  "upstream_nid": 1794011551835,
+  "status": "raw",
+  "text": "Çocukluk çağında görülen vaskülitlerin değerlendirilmesinde ANA, ANCA ve RF testleri Henoch-Schönlein purpurasında {{c1::negatif::Lab bulgusu}} olarak saptanır.",
+  "spot": "HSP bir immün kompleks (IgA) hastalığıdır, otoantikorlar tanı kriterleri arasında yer almaz.",
+  "ayirici": [
+   {
+    "terim": "ANCA",
+    "aciklama": "GPA ve MPA'da pozitiftir"
+   },
+   {
+    "terim": "ANA",
+    "aciklama": "Kollajen doku hastalıklarında pozitiftir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-14225EDE",
+  "anki_guid": "Zw.}>+zwj",
+  "upstream_nid": 1794011581822,
+  "status": "raw",
+  "text": "Çocukluk çağında şiddetli karın ağrısı, ellerde uyuşukluk ve livedo retikularis bulgularıyla gelen hastada öncelikle {{c1::poliarteritis nodosa::Pediatrik sendrom / Bulgular}} düşünülmeli ve bu tablo {{c2::mononötitis müinpleks::Nörolojik Bulgular}} ile karakterize olabilir.",
+  "spot": "Orta çaplı arterlerin nekrotizan vaskülitidir.",
+  "ayirici": [
+   {
+    "terim": "Kawasaki",
+    "aciklama": "Koroner arter anevrizması yapar"
+   },
+   {
+    "terim": "Granülomatöz polianjitis",
+    "aciklama": "Akciğer tutulumu ön plandadır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-191AE4C6",
+  "anki_guid": "h52={#I5&Y",
+  "upstream_nid": 1794011612081,
+  "status": "raw",
+  "text": "Çocukluk çağında en sık görülen küçük damar vasküliti olan Henoch-Schönlein purpurasının temel immünolojik özelliği {{c1::İmmünglobülin A::Antikor}} birikimi ile karakterize olmasıdır.",
+  "spot": "IgA immune komplekslerinin küçük damar duvarlarına çökelmesi sonucu palpabl purpura, artrit ve nefrit tablosu gelişir.",
+  "ayirici": [
+   {
+    "terim": "IgA vasküliti",
+    "aciklama": "Palpabl purpura ve eklem ağrısı"
+   },
+   {
+    "terim": "GI kanama",
+    "aciklama": "Sık görülen viseral tutulum bulgusu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-ED382001",
+  "anki_guid": "L}0mhP]0)g",
+  "upstream_nid": 1794012035923,
+  "status": "raw",
+  "text": "Çocukluk çağında nadir görülen ve inflamatuar göz hastalığı, üveit, episiklerit, işitme kaybı ile karakterize vaskülit tipi {{c1::Cogan sendromu::Vaskülit}} olarak bilinir.",
+  "spot": "İnterlökin-1 ilişkili monogenik otoinflamatuar hastalıklar grubundan farklı olarak otoimmün/vaskülitik mekanizmalar ön plandadır.",
+  "ayirici": [
+   {
+    "terim": "Muckle-Wells sendromu",
+    "aciklama": "Kriyoprin ilişkili periyodik ateş sendromu"
+   },
+   {
+    "terim": "NOMID",
+    "aciklama": "Neonatal başlangıçlı multisistemik inflamatuar hastalık"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-8A389C95",
+  "anki_guid": "O?$88d-B]$",
+  "upstream_nid": 1794012061771,
+  "status": "raw",
+  "text": "Çocukluk çağındaki k kardiyopulmoner resüsitasyonda nabızsız elektriksel aktivite saptandığında öncelikli yaklaşım göğüs kompresyonu ve {{c1::epinefrin::Pediatrik sendrom / Bulgular}} uygulamasıdır, kesinlikle {{c2::defibrilasyon::Klinik İşlem}} yapılmaz.",
+  "spot": "Nabızsız elektriksel aktivite (NEA) şoklanabilir bir ritim değildir, bu nedenle elektrik şoku endike değildir.",
+  "ayirici": [
+   {
+    "terim": "Balon maske ventilasyon",
+    "aciklama": "Havayolu desteği için şarttır"
+   },
+   {
+    "terim": "Damar yolu",
+    "aciklama": "İlaç uygulaması için açılmalıdır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-CFBBB82A",
+  "anki_guid": "MOCwa7Z{RC",
+  "upstream_nid": 1794056964962,
+  "status": "raw",
+  "text": "{{c1::Henoch-Schönlein purpurası::Vaskülit}}, IgA aracılı küçük damar vasküliti olup {{c2::palpable purpura::Klinik}}, artrit ve karın ağrısı triadı ile karakterizedir.",
+  "spot": "IgA birikimi ile karakterize vaskülit, böbrek tutulumu yapabilir ancak genellikle ANCA negatiftir.",
+  "ayirici": [
+   {
+    "terim": "Fulminan lupus nefriti",
+    "aciklama": "Karın ağrısı ve purpura yapabilir."
+   },
+   {
+    "terim": "İmmün trombositopenik purpura",
+    "aciklama": "Trombositopeni ile seyreder, ABH yapmaz."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-F85F6991",
+  "anki_guid": "cv8Y3ohKy^",
+  "upstream_nid": 1794057311653,
+  "status": "raw",
+  "text": "{{c1::Goodpasture sendromu::Klinik tanı / Belirteç / Tedavi}} patolojisinde anti-GBM antikorları nedeniyle tip 1 RPGN ve lineer immünfloresan birikim görülürken, {{c2::Henoch-Schönlein purpurası::Klinik tanı / Belirteç / Tedavi}} vakalarında IgA birikimi izlenir.",
+  "spot": "Goodpasture tip 2 hipersensitivite, HSP ise immünkompleks (tip 3) birikimi ile karakterizedir.",
+  "ayirici": [
+   {
+    "terim": "Goodpasture",
+    "aciklama": "Anti-GBM, lineer birikim"
+   },
+   {
+    "terim": "HSP",
+    "aciklama": "IgA birikimi, lökositoklastik vaskülit"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar",
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-F60F8BC6",
+  "anki_guid": "jQUim)~@>a",
+  "upstream_nid": 1794058451565,
+  "status": "raw",
+  "text": "Çocukluk çağında idiyopatik nefrotik sendromun en sık nedeni ve tipik bulgusu olan {{c1::minimal lezyon hastalığı::Klinik tablo / Hastalık}} tablosunda majör laboratuvar bulgusu {{c2::masif proteinüri::Pediatrik sendrom / Bulgular}} olarak karşımıza çıkar.",
+  "spot": "Minimal lezyon hastalığı glomerüler bazal membran fenestrasyonlarını bozarak masif proteinüriye yol açar.",
+  "ayirici": [
+   {
+    "terim": "Makroskopik hematüri",
+    "aciklama": "Minimal lezyonda tipik değildir"
+   },
+   {
+    "terim": "Hipertansiyon",
+    "aciklama": "Genellikle izlenmez"
+   },
+   {
+    "terim": "Düşük C3",
+    "aciklama": "Akut nefritleri düşündürür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-19B8774A",
+  "anki_guid": "n:>ZjUm*T>",
+  "upstream_nid": 1794058451797,
+  "status": "raw",
+  "text": "Çocukluk çağındaki idiyopatik nefrotik sendrom vakalarının çok büyük bir kısmını oluşturan {{c1::minimal lezyon hastalığı::Klinik tablo / Hastalık}} için ilk seçenek tedavi yaklaşımı {{c2::Prednizolon::Pediatrik sendrom / Bulgular}} uygulamasıdır.",
+  "spot": "Yüksek oranda steroid duyarlılığına sahip olan bu tabloda başlanan tedavi kısa sürede remisyon sağlar.",
+  "ayirici": [
+   {
+    "terim": "Alkilleyici ajanlar",
+    "aciklama": "Dirençli olgularda saklanır"
+   },
+   {
+    "terim": "Diüretikler",
+    "aciklama": "Sadece destek tedavisinde kullanılır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-EB986FFE",
+  "anki_guid": "pM6}|cPVT{",
+  "upstream_nid": 1794058498056,
+  "status": "raw",
+  "text": "Sistemik tip juvenil idyopatik artritte (Still Hastalığı) görülen döküntü tipik olarak {{c1::somon pembesi::Renk}} renkli, kaşıntısız ve {{c2::evanesan (geçici)::Karakter}} özelliktedir.",
+  "spot": "Döküntü genellikle ateşin yükseldiği dönemlerde (intermittan ateş) belirginleşir ve ateş düşünce solar.",
+  "ayirici": [
+   {
+    "terim": "Ateş",
+    "aciklama": "En az 2 hafta süren, günde 1-2 kez yükselen intermittan karakterdedir."
+   },
+   {
+    "terim": "Eklem dışı",
+    "aciklama": "Hepatosplenomegali ve serozit (perikardit) eşlik edebilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-7B386671",
+  "anki_guid": "g~D.{LP#n2",
+  "upstream_nid": 1794058498064,
+  "status": "raw",
+  "text": "Sistemik JİA tanısında laboratuvar incelemelerinde {{c1::ANA ve RF::Antikorlar}} genellikle negatif saptanırken, patogenezden sorumlu temel sitokinler {{c2::IL-1 ve IL-18::Sitokin}} artışıdır.",
+  "spot": "Sistemik JİA, klasik bir otoimmün hastalıktan ziyade bir otienflamatuvar süreç olarak kabul edilir.",
+  "ayirici": [
+   {
+    "terim": "ANA Pozitifliği",
+    "aciklama": "En sık Oligoartiküler JİA tipinde görülür ve üveit riskiyle ilişkilidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler",
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-97463E7D",
+  "anki_guid": "J|lIt9Q$7k",
+  "upstream_nid": 1794058498077,
+  "status": "raw",
+  "text": "Makrofaj aktivasyon sendromu (MAS) gelişen bir hastada enflamasyonun şiddetine rağmen {{c1::sedimentasyon (ESR)::Laboratuvar}} ve {{c2::fibrinojen::Laboratuvar}} düzeylerinde paradoksal bir düşüş gözlenir.",
+  "spot": "MAS'ta makrofajların aşırı aktivasyonu, fibrinojeni tüketen bir koagülopati ve enflamatuar baskılanma yaratır.",
+  "ayirici": [
+   {
+    "terim": "Septik şok",
+    "aciklama": "Enflamasyonla birlikte genellikle ESR ve fibrinojen artar."
+   },
+   {
+    "terim": "Kawasaki hastalığı",
+    "aciklama": "Akut faz reaktanlarının yüksek olduğu vaskülittir."
+   }
+  ],
+  "kodlama": "MAS = Yüksek ateş + Düşük ESR + Düşük fibrinojen.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::06_Kan_ve_İmmün_Sistem_Fizyolojisi::02_Trombositler_Hemostaz_Koagülasyon_ve_Fibrinoliz",
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-E03C5101",
+  "anki_guid": "FFhi|V$f6e",
+  "upstream_nid": 1794059135781,
+  "status": "raw",
+  "text": "İdiyopatik trombositopenik purpura tedavisinde {{c1::IVIG::Pediatrik sendrom / Bulgular}}, {{c2::Steroid::Pediatrik sendrom / Bulgular}} ve Anti-D kullanılır.",
+  "spot": "İmmün sistemin trombosit yıkımını baskılamak için intravenöz immünglobulin ve steroidler hızla uygulanır.",
+  "ayirici": [
+   {
+    "terim": "TTP",
+    "aciklama": "ADAMTS13 eksikliği ile seyreden mikroanjiyopatik hemolitik anemi tablosudur."
+   },
+   {
+    "terim": "HUS",
+    "aciklama": "Shiga toksini ile gelişen böbrek yetmezliği ve trombositopeni tablosudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-19F1BB43",
+  "anki_guid": "q#L~+,!^gC",
+  "upstream_nid": 1794059619633,
+  "status": "raw",
+  "text": "İlaca bağlı vaskülitlerde deri bulgusu olarak {{c1::basmakla solmayan::Deri bulgusu}} ve {{c2::palpable purpura::Deri bulgusu}} izlenir.",
+  "spot": "Küçük damar inflamasyonu sonucu eritrositlerin damar dışına çıkması ile purpura oluşur.",
+  "ayirici": [
+   {
+    "terim": "Makulopapüler erüpsiyon",
+    "aciklama": "Bül içermez"
+   },
+   {
+    "terim": "Serum hastalığı",
+    "aciklama": "Ürtikeryal döküntü ile seyreder"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-365E6BFB",
+  "anki_guid": "HZt0I(mnY$",
+  "upstream_nid": 1794059962909,
+  "status": "raw",
+  "text": "Hemofagositik lenfohistiyositoz tanısında {{c1::Perforin::Pediatrik sendrom / Bulgular}} mutasyonu veya {{c2::Munc 13-4::Pediatrik sendrom / Bulgular}} mutasyonu gibi moleküler bozukluklar saptanabilir.",
+  "spot": "Sitotoksik T ve NK hücrelerinin fonksiyon bozukluğu sonucu kontrolsüz sitokin salınımı ve makrofaj aktivasyonu gelişir.",
+  "ayirici": [
+   {
+    "terim": "STX-11",
+    "aciklama": "Ailesel HLH ile ilişkili bir diğer gen"
+   },
+   {
+    "terim": "EBV",
+    "aciklama": "Reaktif hemofagositik sendromun en sık tetikleyicisi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-FBDB2CAE",
+  "anki_guid": "sVyf;pu5tM",
+  "upstream_nid": 1794060063770,
+  "status": "raw",
+  "text": "{{c1::Cogan sendromu::Klinik tablo / Hastalık}}, vaskülit tipi bir tablo olup inflamatuvar göz tutulumu, vertigo, işitme kaybı ve {{c2::artrit::Pediatrik sendrom / Bulgular}} ile karakterizedir.",
+  "spot": "Sistemik vaskülit zemininde gelişen otoimmün/otoinflamatuvar süreçtir.",
+  "ayirici": [
+   {
+    "terim": "Cogan",
+    "aciklama": "Göz ve iç kulak tutulumu"
+   },
+   {
+    "terim": "TRAPS",
+    "aciklama": "Periorbital ödem ve üveit"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-866979F4",
+  "anki_guid": "MlbF#$9Fa]",
+  "upstream_nid": 1794060205488,
+  "status": "raw",
+  "text": "{{c1::Oligoartiküler juvenil idiyopatik artrit::Romatolojik Hastalık}} geçiren çocuklarda en sık gelişen ek organ komplikasyonu {{c2::kronik üveit::Göz Komplikasyonu}} tablosudur.",
+  "spot": "Oligoartiküler JIA hastalarında antinükleer antikor pozitifliği sıklığı yüksek olup, asemptomatik kronik iridosiklit (üveit) açısından taranmalıdırlar.",
+  "ayirici": [
+   {
+    "terim": "Akut glomerülonefrit",
+    "aciklama": "Post-streptokokal komplikasyon"
+   },
+   {
+    "terim": "Kronik üveit",
+    "aciklama": "Oligoartiküler JIA komplikasyonu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::02_Pediatrik_Romatoloji_HSP_JİA_FMF_Çocukluk_Çağı_SLE"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-1F5F40BD",
+  "anki_guid": "qX(A-qdeS?",
+  "upstream_nid": 1794673426233,
+  "status": "raw",
+  "text": "Henoch-Schönlein purpurası tanısı alan çocuklarda laboratuvarda trombosit sayısı ve koagülasyon testleri {{c1::normal sınırlarda::Lab bulgusu}} bulunurken serum {{c2::IgA::İmmünoglobulin}} düzeyi sıklıkla yüksek saptanır.",
+  "spot": "Non-trombositopenik bir purpura tablosudur; patogenezde IgA immün kompleksleri rol oynar.",
+  "ayirici": [
+   {
+    "terim": "Trombositopeni",
+    "aciklama": "ITP'de görülür, HSP'de beklenmez"
+   },
+   {
+    "terim": "Koagülasyon bozukluğu",
+    "aciklama": "HSP'de normaldir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-CD605460",
+  "anki_guid": "rRXjv5j3xt",
+  "upstream_nid": 1794673427231,
+  "status": "raw",
+  "text": "Palpabl purpura, artrit ve karın ağrısı triadı ile başvuran çocukta ayırıcı tanıda öncelikli olarak {{c1::Henoch-Schönlein purpurası::Pediatrik sendrom / Bulgular}} düşünülmelidir.",
+  "spot": "IgA immün komplekslerinin küçük damarlarda birikimi (vaskülit).",
+  "ayirici": [
+   {
+    "terim": "Poliarteritis nodosa",
+    "aciklama": "Orta çaplı damar vaskülitidir."
+   },
+   {
+    "terim": "ITP",
+    "aciklama": "Purpura yapar ancak artrit ve karın ağrısı beklenmez."
+   }
+  ],
+  "kodlama": "Palpabl purpura + Karın ağrısı = HSP.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-7B58E2DA",
+  "anki_guid": "c;Y2s=r<yN",
+  "upstream_nid": 1794673442942,
+  "status": "raw",
+  "text": "Henoch-Schönlein purpurası tanısı için klinik olarak trombositopeni olmaksızın görülen {{c1::non-trombositopenik palpabl purpura::Klinik Bulgular}} varlığı mutlak şarttır.",
+  "spot": "Küçük damarlarda IgA immün komplekslerinin birikimi sonucu oluşan vaskülit tablosudur.",
+  "ayirici": [
+   {
+    "terim": "Artrit/Artralji",
+    "aciklama": "Sık görülür ancak tanı için zorunlu değildir"
+   },
+   {
+    "terim": "Böbrek tutulumu",
+    "aciklama": "Prognozu belirler"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::07. Pediatrik Nefroloji ve Romatoloji::02. Pediatrik Romatoloji (HSP, JİA, FMF, Çocukluk Çağı SLE)",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

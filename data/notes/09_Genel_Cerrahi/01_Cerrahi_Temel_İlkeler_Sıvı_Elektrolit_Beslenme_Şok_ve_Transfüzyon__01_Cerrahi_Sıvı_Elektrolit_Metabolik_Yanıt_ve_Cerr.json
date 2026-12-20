@@ -1,0 +1,3665 @@
+[
+ {
+  "id": "TK-DAH-8D688432",
+  "anki_guid": "BnDB%#0&s@",
+  "upstream_nid": 1793886787330,
+  "status": "raw",
+  "text": "Polimiyalji romatika tedavisinde kullanılan düşük doz steroidlere (10-20 mg/gün) yanıtın {{c1::hızlı ve dramatik::Klinik Yanıt}} olması, tanıyı destekleyen önemli bir kriterdir.",
+  "spot": "İnflamatuar sitokinlerin (özellikle IL-6) steroid baskılanmasına duyarlılığı çok yüksektir.",
+  "ayirici": [
+   {
+    "terim": "Geç yanıt",
+    "aciklama": "Tanının polimiyalji romatika olmadığını düşündürmelidir."
+   },
+   {
+    "terim": "Kas güçsüzlüğü",
+    "aciklama": "PMR'da beklenmez, varsa polimiyozit düşünülmelidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-CB318364",
+  "anki_guid": "sM+h*ObHa[",
+  "upstream_nid": 1793887284765,
+  "status": "raw",
+  "text": "Şok tablosundaki bir hastada doku hipoperfüzyonunun hücresel düzeydeki en önemli göstergesi {{c1::laktat::Metabolit}} seviyesindeki artıştır.",
+  "spot": "Doku hipoksisi sonucu anaerobik glikoliz artar, pirüvat laktata dönüşür.",
+  "ayirici": [
+   {
+    "terim": "Amonyak",
+    "aciklama": "Karaciğer yetmezliği göstergesi"
+   },
+   {
+    "terim": "3-hidroksibütirik asit",
+    "aciklama": "Diyabetik ketoasidoz göstergesi"
+   }
+  ],
+  "kodlama": "Şok = Anaerobik metabolizma = Laktik asidoz",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-0CD787CB",
+  "anki_guid": "BxN5JSO;(k",
+  "upstream_nid": 1793888674873,
+  "status": "raw",
+  "text": "Şok tablosunda laktat düzeyi doku hipoksisinin derinliğini yansıtır; pirüvatın {{c1::laktat dehidrogenaz::Enzim}} enzimi aracılığıyla laktata dönüşümü anaerobik metabolizmanın bir göstergesidir.",
+  "spot": "Aerobik solunumun bozulması sonucu pirüvatın Krebs döngüsüne giremeyip laktata yönelmesi.",
+  "ayirici": [
+   {
+    "terim": "Laktat temizlenmesi",
+    "aciklama": "Karaciğer ve böbrek tarafından gerçekleştirilir."
+   },
+   {
+    "terim": "Oksijen tedavisi",
+    "aciklama": "Dokunun perfüzyonu düzelmedikçe laktat seviyesi hemen düşmez."
+   }
+  ],
+  "kodlama": "Laktat = Hipoksi göstergesi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-37AA9434",
+  "anki_guid": "M&yYHitdaH",
+  "upstream_nid": 1793889154854,
+  "status": "raw",
+  "text": "Feokromositoma tanısında idrarda katekolamin metaboliti olan {{c1::vanililmandelik asit::Metabolit}} düzeyine bakılır.",
+  "spot": "Epinefrin ve norepinefrin, MAO ve COMT enzimleri ile VMA'ya dönüştürülür.",
+  "ayirici": [
+   {
+    "terim": "VMA",
+    "aciklama": "Katekolamin yıkım ürünü."
+   },
+   {
+    "terim": "17-ketosteroid",
+    "aciklama": "Adrenal korteks metaboliti."
+   }
+  ],
+  "kodlama": "VMA = Feokromositoma belirteci.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-BB6287A6",
+  "anki_guid": "MXUN&xoop",
+  "upstream_nid": 1793890334324,
+  "status": "raw",
+  "text": "Antidiüretik hormon (ADH) salınımını uyaran faktörler arasında ağrı, anjiyotensin II ve hiperglisemi yer alırken, {{c1::hipervolemi::Fizyolojik durum}} ADH salınımını baskılar.",
+  "spot": "ADH, plazma osmolalitesindeki artış ve kan hacmindeki azalmaya yanıt olarak salınır.",
+  "ayirici": [
+   {
+    "terim": "Adrenalin",
+    "aciklama": "ADH salınımını artırır."
+   },
+   {
+    "terim": "Hipervolemi",
+    "aciklama": "Atriyal natriüretik peptidi artırarak ADH'yi inhibe eder."
+   }
+  ],
+  "kodlama": "Hipervolemi = ADH inhibisyonu",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-E15A709D",
+  "anki_guid": "PaWkLWd{oq",
+  "upstream_nid": 1793891799584,
+  "status": "raw",
+  "text": "Antikoagülan kullanan hastalarda gelişen rektus kılıfı hematomunda, hemodinamik instabilite varlığında ilk tedavi yaklaşımı {{c1::sıvı ve kan ürünü replasmanı::Klinik tanı / Belirteç / Tedavi}} olmalıdır.",
+  "spot": "Epigastrik arterlerin rüptürü sonucu rektus kılıfı içinde kan birikmesi.",
+  "ayirici": [
+   {
+    "terim": "INR yüksekliği",
+    "aciklama": "Taze donmuş plazma ile düzeltilmelidir."
+   },
+   {
+    "terim": "Anjiyografik embolizasyon",
+    "aciklama": "Konservatif tedaviye yanıt vermeyen durumlarda düşünülür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-4FF9A87F",
+  "anki_guid": "Z;o1xSA]#",
+  "upstream_nid": 1793897759937,
+  "status": "raw",
+  "text": "Stomada iskemik nekroz, genellikle ameliyat sonrası {{c1::erken::Zamanlama}} dönemde gelişen bir komplikasyondur.",
+  "spot": "Stoma besleyen damarların cerrahi sırasında hasar görmesi veya gerilmesi iskemik nekroza yol açar.",
+  "ayirici": [
+   {
+    "terim": "Stoma retraksiyonu",
+    "aciklama": "Stomanın cilt seviyesinin altına çekilmesidir."
+   },
+   {
+    "terim": "Stoma prolapsusu",
+    "aciklama": "Stomanın dışarıya doğru aşırı çıkmasıdır."
+   }
+  ],
+  "kodlama": "Erken dönem nekroz = Cerrahi teknik hatası.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-2DCCC480",
+  "anki_guid": "LGR%QQMSS&",
+  "upstream_nid": 1793897760007,
+  "status": "raw",
+  "text": "Masif ince bağırsak rezeksiyonu sonrası kısa bağırsak sendromu gelişimi açısından koruyucu kabul edilen anatomik yapı {{c1::ileoçekal valv::Klinik tanı / Belirteç / Tedavi}} olarak tanımlanır.",
+  "spot": "İleoçekal valv, kolonun bakteriyel kolonizasyonunu engeller ve transit süresini uzatarak emilime katkı sağlar.",
+  "ayirici": [
+   {
+    "terim": "Kolon Rezeksiyonu",
+    "aciklama": "Kısa bağırsak sendromu riskini artırır"
+   },
+   {
+    "terim": "İleum Rezeksiyonu",
+    "aciklama": "B12 ve safra asidi emilim bozukluğu yapar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A3B8CE41",
+  "anki_guid": "Cs;2!<l5)Z",
+  "upstream_nid": 1793898097461,
+  "status": "raw",
+  "text": "Total parenteral nütrisyonun kateter kaynaklı komplikasyonları arasında pnömotoraks, venöz tromboz ve {{c1::arter yaralanması::Komplikasyon}} yer alır.",
+  "spot": "Santral venöz kateterizasyonun teknik zorlukları ve anatomik komşuluklar.",
+  "ayirici": [
+   {
+    "terim": "Kateter Sepsisi",
+    "aciklama": "Enfeksiyöz komplikasyon"
+   },
+   {
+    "terim": "Malpozisyon",
+    "aciklama": "Kateter ucunun yanlış yerleşimi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri",
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-64E82A22",
+  "anki_guid": "ky1Tgw@V_5",
+  "upstream_nid": 1793898115141,
+  "status": "raw",
+  "text": "Postsplenektomik sepsis (OPSI) riski ve mortalitesi özellikle {{c1::5 yaş altı::yaş grubu}} çocuklarda en yüksek düzeydedir.",
+  "spot": "Dalak yokluğunda kapsüllü bakterilere karşı immün yanıtın (opsonizasyon) bozulması.",
+  "ayirici": [
+   {
+    "terim": "Riskli Grup",
+    "aciklama": "Çocuklar, hematolojik hastalık"
+   },
+   {
+    "terim": "Etken",
+    "aciklama": "S. pneumoniae, H. influenzae, N. meningitidis"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-82F41EFC",
+  "anki_guid": "ritwoA*B_F",
+  "upstream_nid": 1793898581981,
+  "status": "raw",
+  "text": "Ringer laktat solüsyonunun içeriğinde sodyum, potasyum, klor ve kalsiyum bulunurken {{c1::magnezyum::İyon}} yer almaz.",
+  "spot": "Ringer laktat, plazma elektrolitlerine benzer şekilde magnezyum içermeyen dengeli bir kristaloid solüsyondur.",
+  "ayirici": [
+   {
+    "terim": "SF (%0.9 NaCl)",
+    "aciklama": "Sadece sodyum ve klor içerir, potasyum içermez."
+   },
+   {
+    "terim": "İsolyte",
+    "aciklama": "Magnezyum içeren dengeli bir kristaloid solüsyondur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-CAE7C127",
+  "anki_guid": "C#(@,M1N2r",
+  "upstream_nid": 1793914967107,
+  "status": "raw",
+  "text": "Demir emilimi, duodenum ve proksimal jejunumda {{c1::Ferroz (Fe+2)::İyon Formu}} formunda gerçekleşir.",
+  "spot": "Bağırsakta emilimi en kolay olan ve DMT-1 ile hücreye alınan demir formudur.",
+  "ayirici": [
+   {
+    "terim": "Ferrik (Fe+3)",
+    "aciklama": "Diyetle alınan ve emilmeden önce indirgenmesi gereken formdur."
+   },
+   {
+    "terim": "Transferrin",
+    "aciklama": "Kanda Fe+3 formundaki demiri taşıyan spesifik glikoproteindir."
+   }
+  ],
+  "kodlama": "Fe+2 = İyi emilen aktif formdur",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-BF2FF58F",
+  "anki_guid": "CmYH8LRlcO",
+  "upstream_nid": 1794006391952,
+  "status": "raw",
+  "text": "Taşsız kolesistit gelişimi için {{c1::sepsis::Risk Faktörü}} ve {{c2::uzun süreli total parenteral beslenme::Risk Faktörü}} gibi sistemik durumlar önemli predispozan faktörlerdir.",
+  "spot": "Taşsız kolesistit, safra kesesi stazı ve iskemi sonucu gelişen, taş varlığından bağımsız inflamatuar bir tablodur.",
+  "ayirici": [
+   {
+    "terim": "Diabetes Mellitus",
+    "aciklama": "Taşsız kolesistit riski artırır"
+   },
+   {
+    "terim": "Yanık ve Travma",
+    "aciklama": "Taşsız kolesistit için tetikleyici sistemik stres faktörleridir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-23CC7CA0",
+  "anki_guid": "Q7I`7%(Uhg",
+  "upstream_nid": 1794006871621,
+  "status": "raw",
+  "text": "Uzun süreli total parenteral nutrisyon (TPN) uygulanan prematürelerde {{c1::metabolik asidoz::Komplikasyon}} gelişimi, {{c2::alkaloz::Yanlış Bilgi}} ile karıştırılmamalıdır.",
+  "spot": "TPN sonrası katyonik aminoasitlerin katabolizması sonucu metabolik asidoz gelişimi sık görülür.",
+  "ayirici": [
+   {
+    "terim": "TPN komplikasyonları",
+    "aciklama": "Kolestatik sarılık, hiperlipidemi, hiperamonyemi, nefrokalsinoz."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-84310314",
+  "anki_guid": "t4.ZE[PvG~",
+  "upstream_nid": 1794012211586,
+  "status": "raw",
+  "text": "{{c1::Ringer laktat::Kristaloid Sıvı}} solüsyonunun içeriğinde yer almayan tek katyon {{c2::magnezyum::Elektrolit}} olup, bu iyon plazma-lyte içinde bulunur.",
+  "spot": "Ringer laktat kristaloid bir sıvı olup sodyum, klor, potasyum ve kalsiyum içerirken magnezyum içermez.",
+  "ayirici": [
+   {
+    "terim": "Sodyum",
+    "aciklama": "Ringer laktatta bulunur"
+   },
+   {
+    "terim": "Klor",
+    "aciklama": "Ringer laktatta bulunur"
+   },
+   {
+    "terim": "Kalsiyum",
+    "aciklama": "Ringer laktatta bulunur"
+   },
+   {
+    "terim": "Potasyum",
+    "aciklama": "Ringer laktatta bulunur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-B363A3F0",
+  "anki_guid": "G^],3*9I`W",
+  "upstream_nid": 1794012211607,
+  "status": "raw",
+  "text": "Yetmiş kilogram ağırlığındaki bir hastanın oral beslenememesi durumunda günlük idame sıvı ihtiyacı ortalama {{c1::2500 ml::Sıvı Miktarı}} olarak hesaplanır.",
+  "spot": "İlk 10 kg için 100 ml/kg, sonraki 10 kg için 50 ml/kg ve kalan kg'lar için 20 ml/kg formülü kullanılır.",
+  "ayirici": [
+   {
+    "terim": "500 ml",
+    "aciklama": "Yetersiz idame"
+   },
+   {
+    "terim": "1500 ml",
+    "aciklama": "Düşük idame"
+   },
+   {
+    "terim": "3250 ml",
+    "aciklama": "Yüksek idame"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-E840CCA5",
+  "anki_guid": "emY89|{XbW",
+  "upstream_nid": 1794012211611,
+  "status": "raw",
+  "text": "Majör cerrahi sonrasında en sık gözlenen elektrolit bozukluğu {{c1::hiponatremi::Elektrolit Bozukluğu}} olup, bu durumun en önemli katyonu {{c2::sodyum::Katyon}} olmaktadır.",
+  "spot": "Sodyum hücre dışı sıvının en önemli katyonu olarak osmolalitenin ve sıvı dağılımının belirlenmesinde kilit rol oynar.",
+  "ayirici": [
+   {
+    "terim": "Hipopotasemi",
+    "aciklama": "Potasyum düşüklüğüdür"
+   },
+   {
+    "terim": "Hipokalsemi",
+    "aciklama": "Kalsiyum düşüklüğüdür"
+   },
+   {
+    "terim": "Hipernatremi",
+    "aciklama": "Sodyum yüksekliğidir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-FF1621EC",
+  "anki_guid": "xAFI(t:Fi)",
+  "upstream_nid": 1794012211636,
+  "status": "raw",
+  "text": "Postoperatif dönemde gözlenen dilüsyonel hiponatremi tablosundan sorumlu temel hormon {{c1::antidiüretik hormon::Cerrahi patoloji / Yaklaşım}} olup bu hormon sadece {{c2::su tutar::Hormon Etkisi}}.",
+  "spot": "Antidiüretik hormon salınımının gereğinden fazla olması idrar konsantrasyonuna ve dilüsyonel hiponatremiye neden olur.",
+  "ayirici": [
+   {
+    "terim": "ACTH",
+    "aciklama": "Kortizol salgılatır"
+   },
+   {
+    "terim": "Mineralokortikoid",
+    "aciklama": "Sodyum tutar"
+   },
+   {
+    "terim": "Katekolaminler",
+    "aciklama": "Vazoaktif etkilidir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-DF5E200B",
+  "anki_guid": "jK`7[[5aXH",
+  "upstream_nid": 1794012241827,
+  "status": "raw",
+  "text": "Hipotroidi ve {{c1::ACTH eksikliği::Endokrinoloji}} durumları, vücutta ekstraselüler sıvı hacmini etkileyerek {{c2::ikincil hiponatremiye::Cerrahi patoloji / Yaklaşım}} yol açabilen tablolardır.",
+  "spot": "Hormonal yetmezlikler serbest su klirensini bozarak dilüsyonel sodyum düşüklüğüne zemin hazırlar.",
+  "ayirici": [
+   {
+    "terim": "Hipotiroidi",
+    "aciklama": "Su atılımını bozar"
+   },
+   {
+    "terim": "ACTH eksikliği",
+    "aciklama": "Serbest su atılımını azaltır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-6174C8B7",
+  "anki_guid": "AFdQE/5sZK",
+  "upstream_nid": 1794012241857,
+  "status": "raw",
+  "text": "Hipopotasemide hücre içi potasyum kaybına karşılık hücre içine {{c1::hidrojen iyonu::İyon}} girdiği için sistemik düzeyde {{c2::metabolik alkaloz::Asit-Baz}} tablosu gelişir.",
+  "spot": "Hücre içi ve dışı katyon değişimi böbrek tübüllerindeki hidrojen atılım mekanizmalarını etkiler.",
+  "ayirici": [
+   {
+    "terim": "Hipopotasemi",
+    "aciklama": "Metabolik alkaloz yapar"
+   },
+   {
+    "terim": "Hiperpotasemi",
+    "aciklama": "Metabolik asidoz yapar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-C558D3E3",
+  "anki_guid": "BKd$`alSC%",
+  "upstream_nid": 1794012241863,
+  "status": "raw",
+  "text": "Hipopotaseminin elektrokardiyografideki en karakteristik ve erken bulgularından biri {{c1::U dalgası::EKG Bulgusu}} varlığı ile {{c2::T dalgası düzleşmesidir::EKG Bulgusu}}.",
+  "spot": "Hipopotasemi hücre içi potasyumun azalmasıyla repolarizasyonu uzatır ve EKG'de karakteristik değişiklikler yapar.",
+  "ayirici": [
+   {
+    "terim": "Hiperkalemi",
+    "aciklama": "T dalgası sivrileşmesi ve PR uzaması yapar."
+   },
+   {
+    "terim": "Hipokalsemi",
+    "aciklama": "QT uzaması yapar, T dalgası etkilenmez."
+   }
+  ],
+  "kodlama": "Hipokalemi = U dalgası + T düzleşmesi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-7E6E0F36",
+  "anki_guid": "n<X|17M:N3",
+  "upstream_nid": 1794012241873,
+  "status": "raw",
+  "text": "Üst gastrointestinal sistem tıkanıklıkları ve uzun süreli kusma hikayesi olan hastalarda en sık görülen elektrolit bozukluğu {{c1::hipopotasemi::Elektrolit Bozukluğu}} ve eşlik eden {{c2::metabolik alkalozdur::Asit-Baz}}.",
+  "spot": "Mide suyundaki zengin hidrojen ve potasyum kaybı renal kompanzasyon mekanizmalarını bozar.",
+  "ayirici": [
+   {
+    "terim": "Kusma",
+    "aciklama": "Hipopotasemi yapar"
+   },
+   {
+    "terim": "Fistül",
+    "aciklama": "Genellikle asidoz yapar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-4F5DB17C",
+  "anki_guid": "M=*7axa^3V",
+  "upstream_nid": 1794012301795,
+  "status": "raw",
+  "text": "Metabolik asidoz durumunda hidrojen iyonları hücre içine girerken potasyum dışarı çıktığı için klinik olarak {{c1::hiperpotasemi::Elektrolit Bozukluğu}} tablosu gözlenir.",
+  "spot": "Asit-baz dengesizliği katyonların hücre içi ve dışı yer değiştirmesine doğrudan etki eder.",
+  "ayirici": [
+   {
+    "terim": "Metabolik alkaloz",
+    "aciklama": "Hücre dışı potasyumun hücre içine kaymasıyla hipokalemi yapar."
+   },
+   {
+    "terim": "Normokalemi",
+    "aciklama": "Dengeli durumdur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-1DF52230",
+  "anki_guid": "Mliz=2%0!@",
+  "upstream_nid": 1794012331627,
+  "status": "raw",
+  "text": "Albümindeki her {{c1::1 gr/dL::Değer}} azalma, total kalsiyum düzeyinde {{c2::0.8 mg/dL::Değer}} düşüşe neden olur.",
+  "spot": "Serum kalsiyumunun büyük kısmı proteine (albümine) bağlı taşındığı için albümin düzeyindeki değişimler total kalsiyum ölçümünü doğrudan etkiler.",
+  "ayirici": [
+   {
+    "terim": "Normal albümin",
+    "aciklama": "4.5 g/dL kabul edilir"
+   },
+   {
+    "terim": "Düzeltilmiş kalsiyum",
+    "aciklama": "Hipoalbüminemi varlığında hesaplanır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-CC858009",
+  "anki_guid": "G3qc5@Xgc%",
+  "upstream_nid": 1794012331632,
+  "status": "raw",
+  "text": "Hipomagnezemi varlığında {{c1::parathormon::Cerrahi patoloji / Yaklaşım}} salgılanması bozulduğu için kofaktör eksikliğine bağlı fonksiyonel {{c2::hipoparatiroidizm::Cerrahi patoloji / Yaklaşım}} tablosu ortaya çıkar.",
+  "spot": "Magnezemi düşüklüğü paratiroid bezinden hormon salgısını ve hedef doku yanıtını inhibe eder.",
+  "ayirici": [
+   {
+    "terim": "Hiperparatiroidizm",
+    "aciklama": "Kalsiyum yüksekliği ile karakterizedir"
+   },
+   {
+    "terim": "Hipermagnezemi",
+    "aciklama": "Genellikle kronik böbrek yetmezliğinde görülür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-8A307A36",
+  "anki_guid": "Qi]*/b1;Lj",
+  "upstream_nid": 1794012331642,
+  "status": "raw",
+  "text": "İnsan vücudundaki metabolik faaliyetlerin pH dengesini korumada en güçlü ve dominant tampon sistemi {{c1::bikarbonat-karbonat asit::Tampon Sistemi}} tampon sistemidir.",
+  "spot": "Hücre dışında (plazmada ve ekstrasellüler sıvıda) asit-baz dengesini en etkin yöneten sistem bikarbonat sistemidir.",
+  "ayirici": [
+   {
+    "terim": "Protein tampon sistemi",
+    "aciklama": "Hücre içinde yer alır"
+   },
+   {
+    "terim": "Fosfat tampon sistemi",
+    "aciklama": "Hücre içi sıvıda görev yapar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-B9AE6C3F",
+  "anki_guid": "G0@bllF:dB",
+  "upstream_nid": 1794012331647,
+  "status": "raw",
+  "text": "Böbrekler vücut sıvılarında bikarbonat iyonunu artırarak ya da azaltarak hidrojen iyonu yoğunluğunu düzenler ve bu reaksiyon başlama süresi {{c1::6 saat::Süre}} ile günleri bulabilir.",
+  "spot": "Solunum sistemi dakikalar içinde yanıt verirken, böbreklerin asit-baz düzenlemesindeki metabolik kompansasyonu saatler veya günler alır.",
+  "ayirici": [
+   {
+    "terim": "Alveoler ventilasyon",
+    "aciklama": "Karbondioksit atılımını hızla sağlar"
+   },
+   {
+    "terim": "Kemoreseptörler",
+    "aciklama": "Solunum merkezini uyarır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-14909736",
+  "anki_guid": "pT=4n(Y(kC",
+  "upstream_nid": 1794012331652,
+  "status": "raw",
+  "text": "Anyon açığı (anyon gap) hesaplanmasında kullanılan formül {{c1::Na - (HCO3 + Cl)::Formül}} olup normal değeri genellikle {{c2::12 mEq/L::Değer}} altındadır.",
+  "spot": "Serumdaki katyonlar ile anyonlar arasındaki fark ölçülerek metabolik asidozun etiyolojisi sınıflandırılır.",
+  "ayirici": [
+   {
+    "terim": "Normal anyon açığı",
+    "aciklama": "Bikarbonat kaybına bağlı gelişir"
+   },
+   {
+    "terim": "Yüksek anyon açığı",
+    "aciklama": "Fix asit birikimi ile karakterizedir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-5AA742F5",
+  "anki_guid": "m*s<*h7-Ti",
+  "upstream_nid": 1794012331657,
+  "status": "raw",
+  "text": "İzole hipoperfüzyona bağlı gelişen {{c1::laktik asidoz::Cerrahi patoloji / Yaklaşım}}, sisteme aşırı laktat girdiği için anyon açığı artmış metabolik asidozun {{c2::en sık nedeni::Klinik Özellik}} olarak kabul edilir.",
+  "spot": "Şok ve doku hipoksisi anaerobik glikolizi artırarak laktik asit birikimine yol açar.",
+  "ayirici": [
+   {
+    "terim": "Diyabetik ketoasidoz",
+    "aciklama": "Ketoasit artışı ile anyon açığını artırır"
+   },
+   {
+    "terim": "Üremi",
+    "aciklama": "Sülfirik ve fosforik asit retansiyonu yapar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-8C8189D3",
+  "anki_guid": "mHjs[iprd)",
+  "upstream_nid": 1794012331662,
+  "status": "raw",
+  "text": "Yüksek debili intestinal fistüllerde fistülün günlük debisinin {{c1::500 mL::Hacim}} üzerinde olması ve bikarbonat kaybı nedeniyle genellikle {{c2::normal anyon açılı metabolik asidoz::Cerrahi patoloji / Yaklaşım}} tablosu gelişir.",
+  "spot": "Sindirim sistemi sıvılarının dışarı kaybı alkali sıvının (bikarbonat) vücuttan uzaklaşmasına ve hiperkloremik asidoza neden olur.",
+  "ayirici": [
+   {
+    "terim": "İshal",
+    "aciklama": "Normal anyon açılı metabolik asidoz yapar"
+   },
+   {
+    "terim": "Metanol zehirlenmesi",
+    "aciklama": "Yüksek anyon açılı asidoz yapar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-2127C294",
+  "anki_guid": "Ld,Ity.Xu)",
+  "upstream_nid": 1794012361803,
+  "status": "raw",
+  "text": "Metabolik asidoz tablosunda ekstraselüler alanda artan {{c1::hidrojen iyonu (H+)::Elektrolit}}, hücre içine girerken {{c2::potasyum (K+)::Elektrolit}} hücre dışına çıkarak hiperpotasemiye yol açar.",
+  "spot": "H+ ve K+ iyonları hücre zarı geçişlerinde birbiriyle yarışarak benzer yönde yer değiştirebilir.",
+  "ayirici": [
+   {
+    "terim": "Alkaloz",
+    "aciklama": "Hücre içine K+ girişi ve hipokalemi"
+   },
+   {
+    "terim": "Asidoz",
+    "aciklama": "Hücre dışına K+ çıkışı ve hiperpotasemi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-84355716",
+  "anki_guid": "CB&31[bzAY",
+  "upstream_nid": 1794012361807,
+  "status": "raw",
+  "text": "Metabolik asidozda hastayı yüksek dozda alkali maddeyle tedavi etmek, kan pH hızla yükseldiğinde iyonize kalsiyumun düşmesine ve {{c1::tetani (kasılma)::Klinik Bulgular}} tablosunun ortaya çıkmasına neden olur.",
+  "spot": "pH artışı albümine kalsiyum bağlanmasını artırarak serbest (iyonize) Ca seviyesini azaltır.",
+  "ayirici": [
+   {
+    "terim": "Hiperkalsemi",
+    "aciklama": "Kas güçsüzlüğü"
+   },
+   {
+    "terim": "Hipokalsemi",
+    "aciklama": "Sinir sisteminde aşırı duyarlılık ve tetani"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-BEC7152F",
+  "anki_guid": "j1}n4&f.zO",
+  "upstream_nid": 1794012361819,
+  "status": "raw",
+  "text": "Metabolik alkaloz durumundaki hastalarda böbreklerin bikarbonat atılımını artırması sırasında idrarla birlikte {{c1::potasyum (K+)::Elektrolit}} atılımı da artarak hipokalemiye neden olur.",
+  "spot": "Böbrekler alkalozu düzeltmek için bikarbonatı atarken potasyumu da idrarla kaybederek hipokalemiye yol açar.",
+  "ayirici": [
+   {
+    "terim": "Renal tübüler asidoz",
+    "aciklama": "Bikarbonat kaybı ile hipokalemi yapar."
+   },
+   {
+    "terim": "Conn sendromu",
+    "aciklama": "Aldosteron artışı ile hipokalemi yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-498E3400",
+  "anki_guid": "r}T&K#KxmJ",
+  "upstream_nid": 1794012361824,
+  "status": "raw",
+  "text": "Pilor stenozuna bağlı gelişen kusma tablosunda, metabolik alkaloz varlığına rağmen böbrekten hidrojen atılması sonucu hastanın idrarı {{c1::asidik (paradoksal asidüri)::İdrar Bulgusu}} özellik gösterir.",
+  "spot": "Volüm ve K eksikliğinde böbrek Na tutarken H atarak idrarı asidifiye eder.",
+  "ayirici": [
+   {
+    "terim": "Normal Alkaloz",
+    "aciklama": "Alkali idrar beklenir"
+   },
+   {
+    "terim": "Paradoksal Asidüri",
+    "aciklama": "Hipokalemi ve alkalozda asidik idrar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-4C9B505F",
+  "anki_guid": "H,ipn$_#9U",
+  "upstream_nid": 1794012361834,
+  "status": "raw",
+  "text": "Respiratuar alkalozun kompanzasyonu amacıyla böbrekler tarafından {{c1::bikarbonat (HCO3)::Elektrolit}} atılımı artırılarak plazma baz düzeyi düşürülür.",
+  "spot": "Böbrekler metabolik bileşeni düşürerek solunumsal alkalozu dengelemeye çalışır.",
+  "ayirici": [
+   {
+    "terim": "Akut Aşama",
+    "aciklama": "Renal kompanzasyon henüz başlamamıştır"
+   },
+   {
+    "terim": "Kronik Aşama",
+    "aciklama": "Böbrek HCO3 atılımı artmıştır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-D2EA4547",
+  "anki_guid": "Meh&#PKeLI",
+  "upstream_nid": 1794012392223,
+  "status": "raw",
+  "text": "Prerenal azotemi ile renal azotemi ayırımında en değerli laboratuvar parametrelerinden biri olan {{c1::idrar/plasma kreatinin::Laboratuvar}} oranının prerenal olgularda {{c2::> 40::Değer}} düzeyinde olması beklenir.",
+  "spot": "Prerenal durumda tübüller sağlamdır ve maksimum su emilimi ile birlikte kreatinin konsantre edilir.",
+  "ayirici": [
+   {
+    "terim": "Renal Yetmezlik",
+    "aciklama": "Oran düşük (<20) seyreder."
+   },
+   {
+    "terim": "Prerenal Yetmezlik",
+    "aciklama": "Oran belirgin yüksek bulunur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-0489DA81",
+  "anki_guid": "OM*%$N6]0S",
+  "upstream_nid": 1794012392238,
+  "status": "raw",
+  "text": "Erişkin bir kadında vücut ağırlığının dağılımında en büyük paya sahip olan sıvı kompartmanı {{c1::intraselüler sıvı::Kompartman}} hacmi iken ikinci sırada {{c2::interstisyel sıvı::Kompartman}} yer alır.",
+  "spot": "Toplam vücut suyunun yaklaşık üçte ikisi hücre içinde bulunur.",
+  "ayirici": [
+   {
+    "terim": "Ekstraselüler Sıvı",
+    "aciklama": "İntravasküler ve interstisyel alanı kapsar."
+   },
+   {
+    "terim": "Total Vücut Suyu",
+    "aciklama": "Yağsız vücut ağırlığına göre değişir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-31C656B5",
+  "anki_guid": "lIltM.k:93",
+  "upstream_nid": 1794012392314,
+  "status": "raw",
+  "text": "Alkollü hastalarda sık görülen metabolik asidoz tablosunun olası etiyolojik nedenleri arasında {{c1::tiamin eksikliği::Vitamin}} ve buna eşlik eden {{c2::ketoasidoz::Klinik Durum}} bulunur.",
+  "spot": "Alkol metabolizması ve yetersiz beslenme keton cisimciklerinin üretimini artırır.",
+  "ayirici": [
+   {
+    "terim": "Laktik Asidoz",
+    "aciklama": "Doku hipoperfüzyonunda görülür."
+   },
+   {
+    "terim": "Üremik Asidoz",
+    "aciklama": "Böbrek yetmezliğinde izlenir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-20E8889D",
+  "anki_guid": "tY~mu=g)*)",
+  "upstream_nid": 1794012392321,
+  "status": "raw",
+  "text": "İntraselüler ve ekstraselüler sıvılar arasında proton konsantrasyonu dengesini sağlayan ve moleküler düzeyde hızlı transfer olan molekül {{c1::karbon dioksit::Gaz}} olarak bilinir.",
+  "spot": "Karbon dioksit zarlarından serbestçe geçerek bikarbonat tampon sisteminin hızla çalışmasını sağlar.",
+  "ayirici": [
+   {
+    "terim": "Bikarbonat",
+    "aciklama": "Renal yolla atılır."
+   },
+   {
+    "terim": "Laktat",
+    "aciklama": "Metabolik ara üründür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-7FEF38DD",
+  "anki_guid": "g:L3s|}18,",
+  "upstream_nid": 1794012421817,
+  "status": "raw",
+  "text": "Perioperatif dönemde beslenme desteği gerektiren durumlar arasında vücut kitle indeksinin {{c1::< 18.5 kg/m²::Cerrahi patoloji / Yaklaşım}} olması veya son 6 ayda istem dışı kilo kaybının {{c2::> %10::Cerrahi patoloji / Yaklaşım}} oranına ulaşması yer alır.",
+  "spot": "Kakaektik ve ciddi malnütrisyonlu hastalarda postoperatif komplikasyon riski çok yüksektir.",
+  "ayirici": [
+   {
+    "terim": "VKI 22 kg/m²",
+    "aciklama": "Normal sınırdadır"
+   },
+   {
+    "terim": "Akut hafif ağrı",
+    "aciklama": "Beslenme endikasyonu değildir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-4F814654",
+  "anki_guid": "Opq]>SDn]C",
+  "upstream_nid": 1794012421828,
+  "status": "raw",
+  "text": "Enteral beslenmenin parenteral beslenmeye göre en temel üstünlükleri arasında {{c1::bakteriyel translokasyonun azalması::Cerrahi patoloji / Yaklaşım}} ve {{c2::gİs mukoza bütünlüğünün korunması::Cerrahi patoloji / Yaklaşım}} sayılabilir.",
+  "spot": "Enteral yol immün sistemi destekler ve bağımsız mukozal atrofi gelişimini önler.",
+  "ayirici": [
+   {
+    "terim": "Yüksek kaloriye hızlı ulaşma",
+    "aciklama": "Parenteral üstünlüğüdür"
+   },
+   {
+    "terim": "Teknik kolaylık",
+    "aciklama": "Parenteral için geçerli değildir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-488C1255",
+  "anki_guid": "Akal)pjC:h",
+  "upstream_nid": 1794012421833,
+  "status": "raw",
+  "text": "Gastrointestinal sistemin kullanılamayacağı durumlarda veya {{c1::yaygın peritonit::Cerrahi patoloji / Yaklaşım}} ve {{c2::şiddetli intestinal iskemi::Cerrahi patoloji / Yaklaşım}} varlığında enteral beslenme kontrendikedir.",
+  "spot": "Bağırsak bütünlüğünün bozulduğu veya emilimin imkansız olduğu durumlarda enteral yol tehlikelidir.",
+  "ayirici": [
+   {
+    "terim": "",
+    "aciklama": "Paralitik ileus geçici bir kontrendikasyondur"
+   },
+   {
+    "terim": "Anoreksiya nervoza",
+    "aciklama": "Enteral beslenebilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::03_Karaciğer_Safra_Yolları_Pankreas_Dalak_ve_Periton",
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-17CBEF55",
+  "anki_guid": "bkDc7GKz5X",
+  "upstream_nid": 1794012421837,
+  "status": "raw",
+  "text": "Stabil enteral beslenen bir hastanın rutin günlük takipleri arasında {{c1::aldığı-çıkartığı izlemi::Cerrahi patoloji / Yaklaşım}}, {{c2::elektrolitler ve tam kan sayımı::Cerrahi patoloji / Yaklaşım}} mutlaka yer almalıdır.",
+  "spot": "Sıvı dengesi ve elektrolit kayıpları erken dönemde tespit edilerek müdahale edilmelidir.",
+  "ayirici": [
+   {
+    "terim": "",
+    "aciklama": "Akut hastada idrar çıkışı saatlik izlenir"
+   },
+   {
+    "terim": "",
+    "aciklama": "Stabil hastada kilo haftada bir ölçülür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-1BF7898E",
+  "anki_guid": "BSj(Am%pj]",
+  "upstream_nid": 1794012451590,
+  "status": "raw",
+  "text": "Bilinç kapalı ve uzun süre komada kalan hastada enteral beslenme desteği için {{c1::jejunostomi::Girişim}} yolu tercih edilirken süre kriteri {{c2::4 hafta::Süre}} sınırını aşmış olmalıdır.",
+  "spot": "Uzun süreli koma durumlarında gastrointestinal kanalın korunması ve aspirasyon riskinin azaltılması amacıyla cerrahi veya endoskopik yolla jejunostomi uygulanır.",
+  "ayirici": [
+   {
+    "terim": "Nazogastrik tüp",
+    "aciklama": "Kısa süreli beslenme için uygundur"
+   },
+   {
+    "terim": "Periferik parenteral",
+    "aciklama": "Kalorik gereksinimi tam karşılamaz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-6128AE1E",
+  "anki_guid": "lO4mTR4/1P",
+  "upstream_nid": 1794012451595,
+  "status": "raw",
+  "text": "Hekim parenteral nütrisyon uygulanan karaciğer hastasında hepatik ensefalopati riskini azaltmak amacıyla {{c1::aromatik amino asitler::Cerrahi patoloji / Yaklaşım}} miktarını azaltıp {{c2::dallı zincirli amino asitler::Cerrahi patoloji / Yaklaşım}} oranını artırmalıdır.",
+  "spot": "Aromatik amino asitler toksik yalancı nörotransmiterlere dönüşerek ensefalopatiyi tetiklerken, dallı zincirli amino asitler bu tabloyu engeller.",
+  "ayirici": [
+   {
+    "terim": "Triptofan",
+    "aciklama": "Yalancı nörotransmiter öncülüdür"
+   },
+   {
+    "terim": "Valin ve Lösin",
+    "aciklama": "Dallı zincirli koruyucu amino asitlerdir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit",
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-7854E747",
+  "anki_guid": "O56{--Y|67",
+  "upstream_nid": 1794012451600,
+  "status": "raw",
+  "text": "Total parenteral nütrisyon solüsyonlarında karbonhidrat metabolizmasının ürünü olan karbondioksit artışı nedeniyle {{c1::solunum yetmezliği::Klinik Durum}} yaşayan olgularda beklenen gaz bozukluğu {{c2::hiperkapni::Kan Gazı}} tablosudur.",
+  "spot": "Aşırı glikoz yüklenmesi solunum iş yükünü artırarak karbondioksit atılımını zorlaştırır ve hiperkapniye yol açar.",
+  "ayirici": [
+   {
+    "terim": "Hipokapni",
+    "aciklama": "Yanlış çeldirici olarak verilir"
+   },
+   {
+    "terim": "Hiperglisemi",
+    "aciklama": "Ek metabolik komplikasyondur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-01E064E5",
+  "anki_guid": "l3`X$(Bs!}",
+  "upstream_nid": 1794012451605,
+  "status": "raw",
+  "text": "Uzun süreli parenteral beslenen hastalarda esansiyel yağ asidi eksikliğinin gelişmesini önlemek amacıyla toplam kalori miktarının en az {{c1::yüzde 10-15::Oran}} kadarı {{c2::yağ emulsiyonları::Besin Ögesi}} ile sağlanmalıdır.",
+  "spot": "Linoleik asit eksikliği deride pul pul dökülme, saç dökülmesi ve prostaglandin sentez bozukluğu ile karakterize klinik tablo oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Karbonhidrat",
+    "aciklama": "Tek başına enerji kaynağı olamaz"
+   },
+   {
+    "terim": "Protein",
+    "aciklama": "Yapı taşını oluşturur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-EC357C68",
+  "anki_guid": "fRX-sa?(ac",
+  "upstream_nid": 1794012451615,
+  "status": "raw",
+  "text": "Uzun süre parenteral nütrisyon uygulanan hastalarda glukoz intoleransı, periferik nöropati ve ensefalopati gelişimine yol açabilen eser element eksikliği {{c1::krom eksikliği::Eser Mineral}} olarak bilinir.",
+  "spot": "Krom, insülin reseptör aktivasyonunu sağlayarak glukozun hücre içine girişini kolaylaştıran hayati bir kofaktördür.",
+  "ayirici": [
+   {
+    "terim": "Manganez",
+    "aciklama": "Farklı enzimatik yollarda görev alır"
+   },
+   {
+    "terim": "Selenyum",
+    "aciklama": "Antioksidan savunmada rol oynamaktadır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme",
+   "tus_king::11_Kucuk_Stajlar::01_Nöroloji::03_Demiyelinizan_MS_Nöromüsküler_Kavşak_MG_ve_Periferik_Sinir_GBS_ALS_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-D0946EA3",
+  "anki_guid": "GdMi}lU;yz",
+  "upstream_nid": 1794012451619,
+  "status": "raw",
+  "text": "Total parenteral nütrisyon hastalarında görülen bakır eksikliğinin kardinal laboratuvar bulgusu {{c1::hipokrom mikrositer anemi::Hematolojik Bulgudur}} tablosudur.",
+  "spot": "Bakır, demir emilimi ve transportunda görevli seruloplazmin yapısında yer aldığı için eksikliğinde demir eksikliğine benzer anemi görülür.",
+  "ayirici": [
+   {
+    "terim": "Megaloblastik anemi",
+    "aciklama": "B vitamini eksikliğinde görülür"
+   },
+   {
+    "terim": "Hemolitik anemi",
+    "aciklama": "Membran defektlerinde izlenir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-2E82C1D4",
+  "anki_guid": "Fmrqq!WcqL",
+  "upstream_nid": 1794012451624,
+  "status": "raw",
+  "text": "Total parenteral nütrisyon uygulanan çocuklarda karşılaşılan en sık ve en ciddi komplikasyon santral venöz kateterin kontaminasyonuna bağlı {{c1::kateter sepsisi::Komplikasyon}} tablosudur.",
+  "spot": "Kateter lümeninin kolonize olması sonucu sistemik enfeksiyon bulguları hızla gelişir ve en ölümcül tablolardan biridir.",
+  "ayirici": [
+   {
+    "terim": "Venöz tromboz",
+    "aciklama": "Daha az sıklıkta görülür"
+   },
+   {
+    "terim": "Hidrotoraks",
+    "aciklama": "Mekanik komplikasyondur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-BD9A7129",
+  "anki_guid": "FT3ms9Z0Ga",
+  "upstream_nid": 1794012451639,
+  "status": "raw",
+  "text": "Total parenteral nütrisyon uygulanan hastalarda hepatomegali ve karaciğer enzimlerinde yükselmeye neden olan en sık durum {{c1::fazla glisemi ve glukoz yüklenmesi::Metabolik Neden}} kaynaklı hepatosteatoz tablosudur.",
+  "spot": "Fazla karbonhidrat yükü karaciğerde de novo lipogenezi artırarak yağ birikimine ve transaminaz yüksekliğine yol açar.",
+  "ayirici": [
+   {
+    "terim": "Magnezyum eksikliği",
+    "aciklama": "Nöromüsküler bulgu verir"
+   },
+   {
+    "terim": "Çinko eksikliği",
+    "aciklama": "Dermatit yapar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::03_Karaciğer_Safra_Yolları_Pankreas_Dalak_ve_Periton",
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-5B965AF5",
+  "anki_guid": "IeWs03Z~}w",
+  "upstream_nid": 1794012451643,
+  "status": "raw",
+  "text": "Uzun süreli açlık sonrasında ani kalori yüklemesi yapılması sonucunda hücre içine ani potasyum, magnezyum ve fosfat girişine bağlı gelişen ölümcül tablo {{c1::refeeding sendromu::Klinik Sendrom}} olarak adlandırılır.",
+  "spot": "İnsülin salınımının ani artışı elektrolitlerin hücre içine hızla çekilmesine ve ciddi sistemik yetmezliklere neden olur.",
+  "ayirici": [
+   {
+    "terim": "Dumping sendromu",
+    "aciklama": "Gastrektomi sonrası görülür"
+   },
+   {
+    "terim": "Short bowel sendromu",
+    "aciklama": "Geniş rezeksiyon sonrası oluşur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-D34CB289",
+  "anki_guid": "ysM;]oa4<j",
+  "upstream_nid": 1794012451648,
+  "status": "raw",
+  "text": "Refeeding sendromu gelişimini önlemek amacıyla riskli hastalarda beslenme desteğine başlamadan hemen önce mutlak surette takviye edilmesi gereken vitamin {{c1::tiyamin::Vitamin}} bileşiğidir.",
+  "spot": "Karbonhidrat metabolizmasının ani hızlanması Wernicke ensefalopatisini tetikleyebileceği için ilk adımda tiyamin replasmanı şarttır.",
+  "ayirici": [
+   {
+    "terim": "C vitamini",
+    "aciklama": "Kollajen sentezinde rol oynar"
+   },
+   {
+    "terim": "K vitamini",
+    "aciklama": "Koagülasyon kofaktörüdür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-9833F71B",
+  "anki_guid": "lIYWdP1RV7",
+  "upstream_nid": 1794012451666,
+  "status": "raw",
+  "text": "Parenteral nütrisyon solüsyonlarında klor eksikliğinin en sık eşlik ettiği klinik tablo aşırı terleme ve kusmanın tetiklediği {{c1::metabolik alkaloz::Asit-Baz Bozukluğu}} tablosudur.",
+  "spot": "Klor kaybı renal bikarbonat geri emilimini artırarak ekstraselüler sıvının bazikleşmesine ve alkaloz gelişimine neden olur.",
+  "ayirici": [
+   {
+    "terim": "Metabolik asidoz",
+    "aciklama": "İshal durumlarında görülür"
+   },
+   {
+    "terim": "Solunumsal asidoz",
+    "aciklama": "Hipoventilasyonda izlenir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları",
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-004EA0A4",
+  "anki_guid": "OZsUpf0ovM",
+  "upstream_nid": 1794012481818,
+  "status": "raw",
+  "text": "Enteral beslenme solüsyonlarına eklenen {{c1::omega-3 yağ asitleri::Besin Ögesi}}, Kupffer hücrelerinden TNF ve prostaglandin E2 üretimini azaltarak spesifik anti-inflamatuvar etki gösterir.",
+  "spot": "Omega-3 yağ asitleri proinflamatuvar sitokin salınımını baskılayarak immün yanıtı düzenler.",
+  "ayirici": [
+   {
+    "terim": "Fruktoz",
+    "aciklama": "Basit karbonhidrattır, immünomodülatör etkisi yoktur."
+   },
+   {
+    "terim": "Dallı Zincirli Amino Asitler",
+    "aciklama": "Genellikle karaciğer yetmezliğinde tercih edilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-9C7EDD5D",
+  "anki_guid": "t{X$1:C#+S",
+  "upstream_nid": 1794012481832,
+  "status": "raw",
+  "text": "Periferik parenteral nütrisyon uygulamalarında damarların osmotik hasardan korunması amacıyla solüsyonun ozmolaritesi {{c1::900 mOsm/L::Cerrahi patoloji / Yaklaşım}} sınırının altında olmalıdır.",
+  "spot": "Yüksek ozmolariteye sahip solüsyonlar periferik damarlarda tromboflebit riskini belirgin şekilde artırır.",
+  "ayirici": [
+   {
+    "terim": "Lipit Solüsyonları",
+    "aciklama": "Periferik ven yoluyla verilebilir çünkü ozmolariteleri düşüktür."
+   },
+   {
+    "terim": "Santral Kateter",
+    "aciklama": "Yüksek ozmolar solüsyonların güvenle infüzyonu için zorunludur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-8DA3E12D",
+  "anki_guid": "EQKS^cBA`A",
+  "upstream_nid": 1794012481840,
+  "status": "raw",
+  "text": "Yenidoğan beslenme sendromunda yağ yerine karbonhidrat metabolize edilmesi sonucu kanda {{c1::insülin::Cerrahi patoloji / Yaklaşım}} düzeyleri hızla artar ve hücresel elektrolit kaymaları gelişir.",
+  "spot": "Karbonhidrat yüklenmesi anabolik süreci tetikleyerek potasyum, magnezyum ve fosfatın hücre içine girmesine yol açar.",
+  "ayirici": [
+   {
+    "terim": "Glukagon",
+    "aciklama": "Yeniden beslenme sendromunda baskılanır."
+   },
+   {
+    "terim": "Kortizol",
+    "aciklama": "Katabolik hormondur, re-feeding sürecinde düşüş gösterir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-27492990",
+  "anki_guid": "QyVl]Dg3,e",
+  "upstream_nid": 1794012481847,
+  "status": "raw",
+  "text": "Yaralanmaya yanıt olarak posterior hipofiz bezinden salgılanan ve su retansiyonunu sağlayan temel nörohipofizer hormon {{c1::Vazopressin::Cerrahi patoloji / Yaklaşım}} molekülüdür.",
+  "spot": "Travma ve şok durumlarında osmoreseptör ve baroreseptör uyarısıyla arkada hipofizden ADH salınımı artar.",
+  "ayirici": [
+   {
+    "terim": "ACTH",
+    "aciklama": "Anterior hipofizden salgılanır."
+   },
+   {
+    "terim": "TSH",
+    "aciklama": "Adenohipofiz kaynaklı tiroid stimülan hormondur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-F1501030",
+  "anki_guid": "esIW{$C#9o",
+  "upstream_nid": 1794012481860,
+  "status": "raw",
+  "text": "Majör cerrahi girişim sonrasında travmaya yanıt olarak kandaki düzeyi azalan nadir hormonlardan biri {{c1::Tiroksin::Cerrahi patoloji / Yaklaşım}} molekülüdür.",
+  "spot": "Travma sürecinde serbest tiroid hormonları normal kalırken total T3 ve T4 düzeylerinde azalma izlenir.",
+  "ayirici": [
+   {
+    "terim": "Kortizol",
+    "aciklama": "Travmada düzeyi belirgin artan glukokortikoiddir."
+   },
+   {
+    "terim": "Aldosteron",
+    "aciklama": "Mineralokortikoid olup travmada yükselir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-7E5B15D1",
+  "anki_guid": "bbjD!V7Moa",
+  "upstream_nid": 1794012481866,
+  "status": "raw",
+  "text": "Majör bir travmaya vücudun verdiği metabolik yanıtlar arasında en az olası olan durum {{c1::Pozitif nitrogen dengesi::Cerrahi patoloji / Yaklaşım}} tablosudur.",
+  "spot": "Travma ve sepsis süreci yoğun katabolizma ile karakterize olduğundan vücut negatif nitrojen dengesine girer.",
+  "ayirici": [
+   {
+    "terim": "Kaslarda Proteoliz",
+    "aciklama": "Katabolik yanıtın ana unsurudur."
+   },
+   {
+    "terim": "İnsülin Direnci",
+    "aciklama": "Stres yanıtının tipik metabolik sonucudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-6FF56270",
+  "anki_guid": "z]`*7;hL,",
+  "upstream_nid": 1794012481873,
+  "status": "raw",
+  "text": "Travmada salgılanan kortizolün etkilerinden biri olmayan, aksine kas protein yıkımını artıran mekanizma {{c1::Kaslardan amino asit salınımının inhibisyonu::Cerrahi patoloji / Yaklaşım}} değildir.",
+  "spot": "Kortizol periferik dokularda proteolizi artırarak karaciğere amino asit sunumunu ve glukoneogenezi destekler.",
+  "ayirici": [
+   {
+    "terim": "Yara İyileşmesinin Gecikmesi",
+    "aciklama": "Yüksek doz kortizolün immünsüpresif etkisine bağlıdır."
+   },
+   {
+    "terim": "Glukoneogenez Aktivasyonu",
+    "aciklama": "Kortizolün primer metabolik etkilerindendir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-0AFF64FF",
+  "anki_guid": "cnjFo:=Se>",
+  "upstream_nid": 1794012481888,
+  "status": "raw",
+  "text": "Kadınlarda majör operasyonlar ve büyük travmalar sonrasında sıklıkla görülen amenorenin temel nedeni {{c1::Hiperprolaktinemi::Cerrahi patoloji / Yaklaşım}} tablosudur.",
+  "spot": "Stres faktörleri ve artan prolaktin düzeyi GnRH salınımını baskılayarak siklus kusurlarına yol açar.",
+  "ayirici": [
+   {
+    "terim": "TSH Seviyesinde Artma",
+    "aciklama": "Travmada tiroid aksı genellikle baskılanır."
+   },
+   {
+    "terim": "Oksitosin Baskılanması",
+    "aciklama": "Amenorenin direkt mekanizması değildir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-42E8DC4B",
+  "anki_guid": "B.0fGo1Eh_",
+  "upstream_nid": 1794012481901,
+  "status": "raw",
+  "text": "Total parenteral beslenme uygulanan hastalarda görülen komplikasyonlar arasında en az görülen lipid kaynaklı sorun karbondioksit retansiyonuyken, en sık görülen teknik sorun {{c1::Sepsis::Cerrahi patoloji / Yaklaşım}} tablosudur.",
+  "spot": "Kateter bakımı ve solüsyon içerikleri enfeksiyon ve metabolik komplikasyonlar açısından yakından takip edilmelidir.",
+  "ayirici": [
+   {
+    "terim": "Kolestaz",
+    "aciklama": "Uzun süreli parenteral beslenenlerde görülebilir."
+   },
+   {
+    "terim": "Hiperglisemi",
+    "aciklama": "Karbonhidrat yüklenmesine bağlı gelişir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-219A021E",
+  "anki_guid": "q/Lh1sOo:?",
+  "upstream_nid": 1794012481922,
+  "status": "raw",
+  "text": "Yaralanma sonrasındaki metabolik değişikliklerde erken dönemde karaciğer glikojeninin yıkımı etkili olurken, ilerleyen günlerde glukoneogenezin temel girdileri {{c1::amino asitler::Cerrahi patoloji / Yaklaşım}}, laktat, pirüvat ve gliseroldür.",
+  "spot": "Depo karbonhidratların tükenmesiyle birlikte kas proteinlerinden salınan amino asitler ana glukoneojenik substrat olur.",
+  "ayirici": [
+   {
+    "terim": "Trigliseritler",
+    "aciklama": "Doğrudan glukoneogeneze girmez, gliserol kısmı kullanılır."
+   },
+   {
+    "terim": "Kolesterol",
+    "aciklama": "Glukoneogenez girdisi değildir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-3276CFB7",
+  "anki_guid": "NkGEJej-?l",
+  "upstream_nid": 1794012481929,
+  "status": "raw",
+  "text": "Kısa bağırsak sendromu nedeniyle parenteral beslenme desteği başlanan bir hastada TPN sıvısına katılmasına gerek olmayan eser element {{c1::İyot::Cerrahi patoloji / Yaklaşım}} olarak bildirilmiştir.",
+  "spot": "Standart TPN solüsyonlarında çinko, bakır, krom, manganez ve selenyum gibi elementler rutin olarak yer alır.",
+  "ayirici": [
+   {
+    "terim": "Çinko",
+    "aciklama": "Yara iyileşmesi için mutlak gereklidir."
+   },
+   {
+    "terim": "Bakır",
+    "aciklama": "Hematopoez ve enzim fonksiyonları için eklenir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-E5892FE0",
+  "anki_guid": "P4a:%yaqkF",
+  "upstream_nid": 1794012512947,
+  "status": "raw",
+  "text": "Doku yaralanması sonrasında en erken yükselen ve kas yıkımından (kaşeksi) sorumlu temel proinflamatuvar sitokin {{c1::tümör nekrozis faktör-alfa::Sitokin}} olarak adlandırılırken, eşlik eden güçlü sitokin {{c2::İnterlökin-1::Sitokin}}'dir.",
+  "spot": "TNF-alfa ve IL-1, sistemik inflamasyonu başlatarak kas proteolizini ve metabolik hızı artırır.",
+  "ayirici": [
+   {
+    "terim": "İnterlökin-6",
+    "aciklama": "Karaciğerde akut faz yanıtını tetikler."
+   },
+   {
+    "terim": "İnterlökin-8",
+    "aciklama": "Nötrofilleri kemotaktik olarak bölgeye çeker."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-4DA3C750",
+  "anki_guid": "DT#,(ciyqj",
+  "upstream_nid": 1794012512965,
+  "status": "raw",
+  "text": "Büyük travmalar sonrasında geçici immünosupresyona yol açabilen, lenosit proliferasyonunu ve immünoglobulin sentezini uyaran temel molekül {{c1::İnterlökin-2::Sitokin}} olarak bilinir.",
+  "spot": "IL-2, T-lenfositlerin klonal genişlemesini sağlayarak immün yanıtın devamlılığını ve gücünü belirler.",
+  "ayirici": [
+   {
+    "terim": "İnterlökin-12",
+    "aciklama": "Th1 hücre farklılaşmasını sağlar."
+   },
+   {
+    "terim": "İnterlökin-4",
+    "aciklama": "Th2 hücre farklılaşmasını sağlar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-8A25F5E8",
+  "anki_guid": "Gr{F<Vl,*Q",
+  "upstream_nid": 1794012541916,
+  "status": "raw",
+  "text": "Doku hasarı sonrasında eozinofil aktivasyonunu sağlayan temel sitokinler arasında {{c1::IL-3, IL-5 ve GM-CSF::Sitokin}} ile platelet aktive edici faktör yer alırken, düz kas relaksasyonunu artıran moleküllerden biri {{c2::PGI2::Prostoglandin}} ve siklik GMP yolunu kullanan medyatörlerdir.",
+  "spot": "Travma ve inflamasyon sürecinde eozinofil aktivasyonunu tetikleyen sitokinler ile düz kas tonusunu düzenleyen prostaglandinlerin ortak metabolik etkisi inflamatuvar yanıtın regülasyonudur.",
+  "ayirici": [
+   {
+    "terim": "IL-3, IL-5, GM-CSF",
+    "aciklama": "Eozinofil aktivasyonunu sağlayan temel sitokinler."
+   },
+   {
+    "terim": "PGI2",
+    "aciklama": "Düz kas relaksasyonunu siklik GMP/cAMP yolundan bağımsız veya bağımsız mekanizmalarla sağlayan medyatör."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-1AA90512",
+  "anki_guid": "kwOJ]}W=Ui",
+  "upstream_nid": 1794012541948,
+  "status": "raw",
+  "text": "Hasar ilintili moleküler paternler (DAMP) içinde en iyi tanımlanmış olan yüksek hareketlilik grubu protein B1 molekülü {{c1::HMGB1::Protein}} olarak adlandırılır ve doğal bağışıklık hücrelerini aktive eder.",
+  "spot": "Hücre hasarı veya nekroz sonrası salınan endojen DAMP molekülleri, PRR reseptörlerine bağlanarak steril inflamatuvar yanıtı tetikler.",
+  "ayirici": [
+   {
+    "terim": "HMGB1",
+    "aciklama": "Hasar ilişkili moleküler paternlerin en önemlilerinden biri."
+   },
+   {
+    "terim": "DAMP",
+    "aciklama": "Doğal bağışıklık reseptörleri tarafından algılanan endojen moleküller."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-FB1C2FE6",
+  "anki_guid": "gL>:wpo$`_",
+  "upstream_nid": 1794012541959,
+  "status": "raw",
+  "text": "Travmaya karşı oluşan selüler cevapta endoplazmik retikulumdan kalsiyum serbestleştirerek fosfolipaz-C aktivasyonu yapan sinyal iletimi reseptörü {{c1::G-protein eşli reseptörler::Moleküler yapı / Protein}} aracılığıyla gerçekleşir.",
+  "spot": "Hücre içi ikincil haberci sistemleri, travmatik stres ve inflamatuvar sinyallerin hücre içine iletilmesinde kritik rol oynar.",
+  "ayirici": [
+   {
+    "terim": "Fosfolipaz-C",
+    "aciklama": "Endoplazmik retikulumdan kalsiyum salınımını tetikleyen enzim."
+   },
+   {
+    "terim": "G-protein eşli reseptörler",
+    "aciklama": "Hücre içi sinyal iletiminde görevli membran yapısı."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-5053AAA1",
+  "anki_guid": "n61b.SV5zv",
+  "upstream_nid": 1794012541966,
+  "status": "raw",
+  "text": "İnflamasyon sırasında sentezlenen ve hücre içine giren steroidlerin hücre nükleusuna girmesini engelleyen koruyucu medyatörler {{c1::heat shock proteinler::Cerrahi patoloji / Yaklaşım}} olarak bilinir.",
+  "spot": "Sıcak şok proteinleri, hücresel stres yanıtında görev alarak hasarı azaltır ve nükleer mekanizmaları korur.",
+  "ayirici": [
+   {
+    "terim": "Heat shock proteinler",
+    "aciklama": "Steroidlerin nükleusa girişini engelleyen stres proteinleri."
+   },
+   {
+    "terim": "Akut faz proteinleri",
+    "aciklama": "Karaciğerde sentezlenen inflamasyon belirteçleri."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-CFEA864B",
+  "anki_guid": "Cm*2S|}3[k",
+  "upstream_nid": 1794012541977,
+  "status": "raw",
+  "text": "Travma sonrası sistemik yanıt sırasında salınan tümör nekroz faktörünün en önemli kaynağı {{c1::makrofajlar, dendritik hücreler ve T lenfositler::Cerrahi patoloji / Yaklaşım}} olup, katabolizmayı artırarak insülin direncine neden olur.",
+  "spot": "TNF-alfa, travma ve sepsis tablosunda erken dönemde salınarak katabolik süreçleri hızlandıran temel proinflamatuvar sitokindir.",
+  "ayirici": [
+   {
+    "terim": "TNF-alfa",
+    "aciklama": "Erken dönemde salınan ve insülin direncini artıran sitokin."
+   },
+   {
+    "terim": "Yarlanma ömrü",
+    "aciklama": "20 dakikadan az olan proinflamatuvar medyatör."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-043409BD",
+  "anki_guid": "q~/}DH=+]=",
+  "upstream_nid": 1794012541997,
+  "status": "raw",
+  "text": "Postoperatif dönemdeki glikoz metabolizması ile ilgili olarak, plazma glikoz düzeyindeki artış ve net hepatik glukoneojenik cevap travmanın şiddeti ile {{c1::doğru orantılıdır::Metabolik Yanıt}}.",
+  "spot": "Cerrahi travma sonrasında artan katabolik hormonlar ve TNF gibi proteolitik sitokinler glukoneogenezi ve insülin direncini tetikler.",
+  "ayirici": [
+   {
+    "terim": "Hepatik glukoneogenez",
+    "aciklama": "Dışarıdan glikoz verilerek engellenemeyen artmış üretim."
+   },
+   {
+    "terim": "Glikoz intoleransı",
+    "aciklama": "Travma hastalarında pirüvat ve laktatın trikarboksilik asit döngüsüne girmesinin engellenmesi."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-16205F89",
+  "anki_guid": "z-=f%d6BWP",
+  "upstream_nid": 1794012542009,
+  "status": "raw",
+  "text": "Şokun fizyopatolojisinde rol alan temel faktörler arasında parankimal hücre hasarı, azalmış doku perfüzyonu, hücresel hipoksi ve endotel hücre aktivasyonu yer alırken, {{c1::artmış venöz dönüş::Hemodinamik Faktör}} şok tablosunda görülmez.",
+  "spot": "Şok, yetersiz doku perfüzyonu ve hücresel oksijenlenmeme sonucu anaerobik metabolizmaya geçişle karakterize bir tablodur.",
+  "ayirici": [
+   {
+    "terim": "Hücresel hipoksi",
+    "aciklama": "Oksidatif metabolizma yerine anaerobik yolağın geçilmesi."
+   },
+   {
+    "terim": "Artmış venöz dönüş",
+    "aciklama": "Şok patofizyolojisinde volüm kaybı veya yetersizlik nedeniyle düşen hemodinamik parametredir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-BF4AA4A8",
+  "anki_guid": "u%.LLUN!Oe",
+  "upstream_nid": 1794012542035,
+  "status": "raw",
+  "text": "Toplam kan hacminin %10'unu kaybetmiş bir hastada erken kompansasyon döneminde genellikle belirgin hipotansiyon görülmez; ancak {{c1::kalp hızı ve solunum hızı::Klinik Bulgular}} gibi erken fizyolojik yanıtlar izlenebilir.",
+  "spot": "Hafif derece kan kayıplarında (Evre 1) sempatik sinir sistemi aktivasyonu sayesinde vital bulgular büyük ölçüde normal sınırlar içerisindedir.",
+  "ayirici": [
+   {
+    "terim": "Hipotansiyon",
+    "aciklama": "Hafif kan kayıplarında (%10) hemen görülmez."
+   },
+   {
+    "terim": "Konfüzyon ve oligüri",
+    "aciklama": "Daha ileri evre şok bulgularıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-2B294431",
+  "anki_guid": "pZ~Y?|[Llh",
+  "upstream_nid": 1794012571830,
+  "status": "raw",
+  "text": "Şok hastalarında doku hipoksisinin derecesini ve hücresel oksijen borcunu dolaylı olarak gösteren en değerli biyokimyasal parametre {{c1::serum laktat düzeyi::Cerrahi patoloji / Yaklaşım}} değeridir.",
+  "spot": "Aerobik solunumun bozulması sonucu pirüvat laktata dönüşür ve biriken laktat miktarı şokun ağırlığı ile doğrudan korelasyon gösterir.",
+  "ayirici": [
+   {
+    "terim": "Baz defisiti",
+    "aciklama": "Mortalite belirteci"
+   },
+   {
+    "terim": "pH düşüşü",
+    "aciklama": "Asidoz göstergesi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-0782854C",
+  "anki_guid": "yymx.-$#?[",
+  "upstream_nid": 1794012571839,
+  "status": "raw",
+  "text": "Oksihemoglobin disosiyasyon eğrisini sağa kaydıran yani P50 değerini artırarak dokulara oksijen salınımını kolaylaştıran faktörler arasında {{c1::pH azalması (asidoz)::Cerrahi patoloji / Yaklaşım}} ve {{c2::vücut ısısının artması::Cerrahi patoloji / Yaklaşım}} bulunur.",
+  "spot": "Bohr etkisi gereği asidik ortamda hemoglobinin oksijene olan ilgisi azalır ve oksijen periferik dokulara daha kolay bırakılır.",
+  "ayirici": [
+   {
+    "terim": "Karboksihemoglobin",
+    "aciklama": "Sola kaydırır"
+   },
+   {
+    "terim": "Methemoglobin",
+    "aciklama": "Sola kaydırır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-2D6DB8CC",
+  "anki_guid": "G-})z@91I,",
+  "upstream_nid": 1794012571852,
+  "status": "raw",
+  "text": "Hipovolemik şoktaki bir hastanın resüsitasyonunda ilk tercih edilmesi gereken sıvılar serum fizyolojik yerine {{c1::Ringer laktat::Cerrahi patoloji / Yaklaşım}} gibi dengeli elektrolit solüsyonlarıdır.",
+  "spot": "Serum fizyolojik yüksek klor içeriği nedeniyle hiperkloremik metabolik asidoza yol açabileceği için tercih edilmez.",
+  "ayirici": [
+   {
+    "terim": "Hipertonik NaCl",
+    "aciklama": "Özel endikasyon"
+   },
+   {
+    "terim": "Albümin",
+    "aciklama": "Kolloid solüsyon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları",
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-2E612CF5",
+  "anki_guid": "c>p?VfrtK",
+  "upstream_nid": 1794012601809,
+  "status": "raw",
+  "text": "Şoktaki hastada uygulanan resüsitasyonun hücre düzeyinde başarılı olup olmadığını ölçmede en sık kullanılan parametrelerden biri serum {{c1::laktat düzeyi::Biyokimyasal Parametre}} ve baz açığıdır.",
+  "spot": "Anaerobik metabolizma sonucu biriken laktat ve baz açığı, doku hipoperfüzyonunun ve oksijen borcunun en hassas göstergeleridir.",
+  "ayirici": [
+   {
+    "terim": "PaO2",
+    "aciklama": "Hücresel düzeyi yansıtmaz"
+   },
+   {
+    "terim": "Kan basıncı",
+    "aciklama": "Geç bulgu verir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-B25F3AAF",
+  "anki_guid": "NqVaXiY^-T",
+  "upstream_nid": 1794012601819,
+  "status": "raw",
+  "text": "Sistemik inflamatuar yanıt sendromu (SIRS) kriterleri arasında ateşin 38 derece üstü veya {{c1::36 derece altı::Klinik Kriter}} olması yer alır.",
+  "spot": "SIRS tablosu hem hipertermini hem de hipotermiyi inflamatuar yanıtın bir parçası olarak kabul eder.",
+  "ayirici": [
+   {
+    "terim": "Sistolik basınç 90 altı",
+    "aciklama": "Hipoperfüzyon bulgusudur"
+   },
+   {
+    "terim": "PaO2 düşüklüğü",
+    "aciklama": "SIRS kriteri değildir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-B570B12E",
+  "anki_guid": "OV{|v2(;>P",
+  "upstream_nid": 1794012601837,
+  "status": "raw",
+  "text": "Ağır sepsis tablosunda doku hipoperfüzyonunu göstermeyen bulgular arasında erken evrede normal sınırlarda kalan {{c1::taşikardi::Klinik Belirti}} dışındaki hipoperfüzyon kriterleri aranır.",
+  "spot": "Laktat asidoz, oligüri, mental durum değişiklikleri ve hipotansiyon doğrudan hipoperfüzyon bulgularıdır.",
+  "ayirici": [
+   {
+    "terim": "Oligüri",
+    "aciklama": "Hipoperfüzyon göstergesidir"
+   },
+   {
+    "terim": "Laktat asidoz",
+    "aciklama": "Doku iskemisini gösterir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-F9673329",
+  "anki_guid": "I0hR_6aGBq",
+  "upstream_nid": 1794012622238,
+  "status": "raw",
+  "text": "Sistematik olarak enfeksiyon odağının varlığında {{c1::systemic inflammatory response syndrome::Cerrahi patoloji / Yaklaşım}} bulgularının eşlik etmesi durumu {{c2::sepsis::Cerrahi patoloji / Yaklaşım}} olarak tanımlanmaktadır.",
+  "spot": "Enfeksiyona sistemik yanıtın eklenmesi organ disfonksiyonu öncesi tablodur.",
+  "ayirici": [
+   {
+    "terim": "Şiddetli Sepsis",
+    "aciklama": "Organ disfonksiyonu varlığı"
+   },
+   {
+    "terim": "Septik Şok",
+    "aciklama": "Sıvı direncine rağmen vazopresör ihtiyacı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-C0EB0414",
+  "anki_guid": "ouX:e[k*cW",
+  "upstream_nid": 1794012652456,
+  "status": "raw",
+  "text": "Septik şok hastalarında resüsitasyon için en uygun dengeli tuz solüsyonu olan {{c1::Ringer laktat::Sıvı Çözeltisi}}, içeriğindeki laktatın {{c2::bikarbonat::Metabolik Ürün}} molekülüne dönüşmesiyle asidozu kısmen kompanse eder.",
+  "spot": "Ringer laktat fizyolojik dengesi sayesinde serum fizyolojik gibi hiperkloremik metabolik asidoza yol açma riskini azaltır.",
+  "ayirici": [
+   {
+    "terim": "%0.9 NaCl",
+    "aciklama": "Fazla verilirse hiperkloremik asidoz yapabilir."
+   },
+   {
+    "terim": "Dekstran",
+    "aciklama": "Kolloid sıvı olup sepsis seyrinde önerilmez."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-0F818800",
+  "anki_guid": "IKiQ;.NRba",
+  "upstream_nid": 1794012652478,
+  "status": "raw",
+  "text": "Sepsis, anafilaksi veya spinal kord yaralanması gibi durumlarda görülen vasküler tonus kaybına bağlı hipotansiyon tablosu {{c1::distribütif şok::Şok Tipi}} olarak adlandırılır.",
+  "spot": "Kapasitif yatakta gelişen aşırı vazodilatasyon venöz dönüşü azaltarak doku perfüzyonunun bozulmasına yol açar.",
+  "ayirici": [
+   {
+    "terim": "Hipovolemik şok",
+    "aciklama": "Volüm eksikliğinden kaynaklanır."
+   },
+   {
+    "terim": "Kardiyojenik şok",
+    "aciklama": "Pompa yetmezliğine bağlıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-7BC0409C",
+  "anki_guid": "oMz9uF__[;",
+  "upstream_nid": 1794012652535,
+  "status": "raw",
+  "text": "Dekstran solüsyonu, kapiller permeabilitenin arttığı sepsis durumlarında kullanılmayan bir {{c1::kolloid sıvı::Cerrahi patoloji / Yaklaşım}} olup temel etkisi kan viskozitesini {{c2::düşürmek::Fizyolojik Etki}} suretiyle akışkanlığı artırmaktır.",
+  "spot": "Sepsis seyrinde artmış kapiller kaçış nedeniyle kolloidler intersitisyuma geçerek ödemi şiddetlendirebilir.",
+  "ayirici": [
+   {
+    "terim": "Ringer laktat",
+    "aciklama": "Kristaloid sıvı olup ilk tercihtir."
+   },
+   {
+    "terim": "%0.9 NaCl",
+    "aciklama": "Hiperkloremik asidoz yapabilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-64A6B948",
+  "anki_guid": "uLcAQ.k9-a",
+  "upstream_nid": 1794012697014,
+  "status": "raw",
+  "text": "Cerrahi profilaktik antibiyotikler insizyondan ortalama {{c1::30 dakika::Zaman}} önce {{c2::intravenöz::Uygulama Yolu}} yolla verilmelidir.",
+  "spot": "Amaç, insizyon anında dokularda yeterli bakterisidal antibiyotik konsantrasyonunu sağlamaktır.",
+  "ayirici": [
+   {
+    "terim": "Oral uygulama",
+    "aciklama": "Profilaksi için uygun değildir."
+   },
+   {
+    "terim": "Günler öncesinden başlama",
+    "aciklama": "Direnç gelişimine yol açar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-07E6F737",
+  "anki_guid": "jUpM9;h%G+",
+  "upstream_nid": 1794012721786,
+  "status": "raw",
+  "text": "Gazlı gangrene neden olan etkenler toprak ve dışkıda bulunabilen, gram pozitif özellik gösteren ve oksijen ortamında üremeyen {{c1::anaerobik::Mikrobiyolojik özellik}} karakterli {{c2::basiller::Mikrobiyolojik sınıf}} grubudur.",
+  "spot": "Klostridyum türleri sporlu yapıları sayesinde dış ortamda uzun süre canlı kalabilir.",
+  "ayirici": [
+   {
+    "terim": "Aerobik basil",
+    "aciklama": "Yanlış ifadedir"
+   },
+   {
+    "terim": "Gram negatif",
+    "aciklama": "Hatalı boyanma özelliğidir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-F757E9D0",
+  "anki_guid": "iu<2vy&=;v",
+  "upstream_nid": 1794012751635,
+  "status": "raw",
+  "text": "Hipertrofik skar gelişiminin klinik özellikleri arasında lezyonun genellikle travmadan sonraki {{c1::4-6 hafta içinde::Zamanlama}} ortaya çıkması ve sıklıkla {{c2::kendiliğinden gerilemesi::Klinik Seyir}} eğiliminde olması bulunur.",
+  "spot": "Hipertrofik skarlar travmayı takiben erken dönemde belirginleşir ancak zamanla regrese olabilirler.",
+  "ayirici": [
+   {
+    "terim": "Hipertrofik Skar",
+    "aciklama": "Erken dönemde başlar ve geriler."
+   },
+   {
+    "terim": "Keloid",
+    "aciklama": "Aylar veya yıllar sonra başlar ve regrese olmaz."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-5367B254",
+  "anki_guid": "uv:1k/ql8D",
+  "upstream_nid": 1794012781926,
+  "status": "raw",
+  "text": "Heparine bağlı trombositopeni (HIT) tablosunda {{c1::platelet faktör 4 (PF4)::Protein}} antikorları rol oynar ve tipik olarak {{c2::5-7 gün::Süre}} sonra trombosit sayısında düşme görülür.",
+  "spot": "Heparin-PF4 kompleksine karşı gelişen immün yanıt, trombosit aktivasyonu ve trombozla sonuçlanır.",
+  "ayirici": [
+   {
+    "terim": "Düşük molekül ağırlıklı heparinler",
+    "aciklama": "Daha nadir HIT oluşturabilir."
+   },
+   {
+    "terim": "Tedavi",
+    "aciklama": "Heparin kesilip lepirudin veya argatroban başlanır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-538D22D4",
+  "anki_guid": "mD.T$NFwb0",
+  "upstream_nid": 1794012781932,
+  "status": "raw",
+  "text": "Acil cerrahi öncesi warfarin kullanımına bağlı kanamayı hızla önlemek ve koagülopatiyi düzeltmek için {{c1::taze donmuş plasma::Kan Ürünü}} (TDP) verilmesi en uygundur.",
+  "spot": "Warfarin K vitamini bağımlı faktörleri bloke eder; acil durumda K vitamininin etkisi 6 saat sürer, bu yüzden TDP gereklidir.",
+  "ayirici": [
+   {
+    "terim": "İntravenöz K vitamini",
+    "aciklama": "Etkisi birkaç saat sonra başlar, acilde tek başına yetersizdir."
+   },
+   {
+    "terim": "Faktör VIII konsantresi",
+    "aciklama": "Spesifik eksikliklerde kullanılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-3C423BB7",
+  "anki_guid": "B/SWeNd5i0",
+  "upstream_nid": 1794012781967,
+  "status": "raw",
+  "text": "Operasyon planlanan bir hastada ginseng kullanımı, preoperatif dönemde {{c1::hipoglisemi::Klinik Bulgusu}} ve {{c2::kanama riski::Klinik Bulgusu}} artışına neden olabileceği için bir hafta önce kesilmelidir.",
+  "spot": "Bitkisel ajanlar glukoz metabolizmasını ve trombosit agregasyonunu etkileyerek cerrahi komplikasyon riskini artırır.",
+  "ayirici": [
+   {
+    "terim": "Echinacea",
+    "aciklama": "Alerjik reaksiyon ve immünosüpresyon yapar."
+   },
+   {
+    "terim": "Kava otu",
+    "aciklama": "Sedasyon ve anksiyolizis etkisini artırır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-E366A572",
+  "anki_guid": "F|hvn|1po`",
+  "upstream_nid": 1794012781984,
+  "status": "raw",
+  "text": "Kan bankasında 37 derecede 5-6 saat bekleyen kanda laktik asit birikimine bağlı olarak {{c1::asidoz::Klinik Bulgusu}} ve pH düşmesi görülür.",
+  "spot": "Bekletilen kanda hücrelerin aerobik metabolizma yapamaması sonucu laktik asit birikimi ve pH düşüşü gözlenir.",
+  "ayirici": [
+   {
+    "terim": "Sitrat toksisitesi",
+    "aciklama": "Kan torbalarındaki koruyucu maddeye bağlı kalsiyum düşer."
+   },
+   {
+    "terim": "Hiperkalemi",
+    "aciklama": "Eritrosit içi potasyumun dışarı sızmasıyla kan ph'sı düşer."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-6D1C8B78",
+  "anki_guid": "b2AWjXI>Jg",
+  "upstream_nid": 1794012879934,
+  "status": "raw",
+  "text": "Trafik kazası sonrası mediasten genişlemesi ve aort konturunda düzensizlik saptanan hastada öncelikle {{c1::inen torasik aorta rüptürü::Klinik Tanı}} düşünülmeli ve kesin tanı için {{c2::bilgisayarlı tomografi anjiyografi::Tanı Yöntemi}} yapılmalıdır.",
+  "spot": "Aortik yaralanmalar yüksek hızlı deselerasyon travmalarında görülür ve erken tanı hayat kurtarıcıdır.",
+  "ayirici": [
+   {
+    "terim": "Bronkoskopi",
+    "aciklama": "Trakea rüptüründe tercih edilir."
+   },
+   {
+    "terim": "Özofagoskopi",
+    "aciklama": "Özofagus rüptüründe kullanılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-8D34854B",
+  "anki_guid": "vmV]>Ieh>o",
+  "upstream_nid": 1794012879939,
+  "status": "raw",
+  "text": "Kafa travması geçiren bir hastada sistolik kan basıncının yükselmesi, nabız sayısının ve solunumun azalması üçlüsüne {{c1::Cushing triad::Klinik Sendrom}} adı verilir ve {{c2::intrakraniyal basınç artışı::Cerrahi patoloji / Yaklaşım}} durumunu gösterir.",
+  "spot": "KİBAS beyin sapı basısına neden olarak sempatik refleks yanıtı tetikler.",
+  "ayirici": [
+   {
+    "terim": "Hipovolemik şok",
+    "aciklama": "Kan basıncında düşme ve taşikardi yapar."
+   },
+   {
+    "terim": "Akut batın",
+    "aciklama": "Karın içi patolojileri gösterir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-14B8B3BA",
+  "anki_guid": "nyq?U(,a|H",
+  "upstream_nid": 1794012911561,
+  "status": "raw",
+  "text": "Kürt batın travması sonrası {{c1::hemodinamik instabilite::Klinik Bulgular}} gelişen hastada ilk yapılması gereken cerrahi girişim {{c2::laparotomi::Cerrahi Girişim}} endikasyonudur.",
+  "spot": "Hemodinamik instabilite, batın içi masif kanama ve peritonit varlığını gösteren acil bir cerrahi müdahale gerekliliğidir.",
+  "ayirici": [
+   {
+    "terim": "FAST",
+    "aciklama": "Hemodinamik stabil hastalarda tercih edilir."
+   },
+   {
+    "terim": "Peritoneal Lavaj",
+    "aciklama": "Tanısal amaçlı invaziv yöntemdir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-2DBF31D3",
+  "anki_guid": "ezy3,.H)B]",
+  "upstream_nid": 1794013021752,
+  "status": "raw",
+  "text": "Majör yanıklarda {{c1::mafenid asetat::Cerrahi patoloji / Yaklaşım}} kullanımı eskarı penetre etme avantajı sağlarken {{c2::karbonik anhidraz inhibisyonu::Cerrahi patoloji / Yaklaşım}} yoluyla metabolik asidoza neden olabilir.",
+  "spot": "Mafenid asetat zayıf bir karbonik anhidraz inhibitörüdür; renal bikarbonat atılımını artırarak hiperkloremik metabolik asidoz tablosu oluşturabilir.",
+  "ayirici": [
+   {
+    "terim": "Gümüş sülfadiazin",
+    "aciklama": "Nötropeni ve hipersensitivite yapabilir"
+   },
+   {
+    "terim": "Gümüş nitrat",
+    "aciklama": "Methemoglobinemi ve hiponatremi yapabilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-8CF5A051",
+  "anki_guid": "r%(ZX:O[c<",
+  "upstream_nid": 1794013051618,
+  "status": "raw",
+  "text": "Memede ele gelen kitle ve şüpheli lezyonlarda doku tanısı koymak için en uygun ve standart yöntem {{c1::kalın iğne tru-cut biyopsisi::Cerrahi patoloji / Yaklaşım}}dir.",
+  "spot": "Tru-cut biyopsi, lezyondan histopatolojik tanı almak ve reseptör çalışmalarını yapmak için yeterli doku sağlar.",
+  "ayirici": [
+   {
+    "terim": "İnce iğne aspirasyon biyopsisi",
+    "aciklama": "Günümüzde daha çok aksiller lenf nodları için kullanılır."
+   },
+   {
+    "terim": "İnsizyonel biyopsi",
+    "aciklama": "Meme kanserinde tercih edilmez."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-51E9CE6E",
+  "anki_guid": "zc@/zFx7v/",
+  "upstream_nid": 1794013141919,
+  "status": "raw",
+  "text": "Laktasyon apselerinin tedavisinde cerrahi insizyon yerine öncelikle {{c1::ultrasonografi eşliğinde aspirasyon::Tedavi Yöntemi}} uygulanmalı ve emzirmeye devam edilmelidir.",
+  "spot": "Emziren annelerdeki meme apselerinde süt akışını bozmamak için ultrason eşliğinde iğne aspirasyonu uygulanır.",
+  "ayirici": [
+   {
+    "terim": "Klasik Cerrahi İnsizyon",
+    "aciklama": "Süt kanalı fistüllerine yol açabileceği için ilk seçenek değildir."
+   },
+   {
+    "terim": "Antibiyotik Tedavisi",
+    "aciklama": "Apseden bağımsız olarak sadece erken evre mastitlerde yeterlidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-70AAA6F0",
+  "anki_guid": "ONtF[r-0Us",
+  "upstream_nid": 1794013233653,
+  "status": "raw",
+  "text": "Solid tümörlerde tedavi yanıtını değerlendirmede kullanılan RECIST kriterlerine göre lezyonun en büyük çapında en az {{c1::%30::Cerrahi patoloji / Yaklaşım}} küçülme olması {{c2::kısmi yanıt::Cerrahi patoloji / Yaklaşım}} olarak kabul edilir.",
+  "spot": "Tam kayıp CR, %30 küçülme PR, %20 büyüme ise PD kabul edilir.",
+  "ayirici": [
+   {
+    "terim": "Stabil hastalık",
+    "aciklama": "%30'dan az küçülme veya %20'den az büyüme"
+   },
+   {
+    "terim": "Progressif hastalık",
+    "aciklama": "%20 ve üzeri büyüme"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-ADFAF216",
+  "anki_guid": "iH*-&d-?.e",
+  "upstream_nid": 1794013291605,
+  "status": "raw",
+  "text": "Memeyi besleyen ana arter {{c1::internal mammaryan arter::Damar}} kökenlidir ve cerrahi yaklaşımda kritik öneme sahiptir.",
+  "spot": "Meme kan akımının çok büyük kısmını internal torasik (mammaryan) arter dalları sağlar.",
+  "ayirici": [
+   {
+    "terim": "Lateral torasik arter",
+    "aciklama": "Aksiller arterin dalıdır"
+   },
+   {
+    "terim": "İnternal mammaryan arter",
+    "aciklama": "Subklavyan arterin dalıdır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-44B34700",
+  "anki_guid": "eS>V+OVCFO",
+  "upstream_nid": 1794014071665,
+  "status": "raw",
+  "text": "Bir hücrenin veya dokunun vücudun başka bir bölgesine alınarak nakledilmesine {{c1::ototransplantasyon::Nakil Türü}}, aynı türün farklı bireyleri arasında yapılmasına ise {{c2::allotransplantasyon::Nakil Türü}} denir.",
+  "spot": "Graft kaynaklarına göre rejeksiyon riski ve immünolojik yanıt değişiklik gösterir.",
+  "ayirici": [
+   {
+    "terim": "Ksenotransplantasyon",
+    "aciklama": "Farklı türler arası nakildir."
+   },
+   {
+    "terim": "Ortotropik transplantasyon",
+    "aciklama": "Kendi anatomik yerine yapılan nakildir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-FA3CB630",
+  "anki_guid": "MKius&hUnB",
+  "upstream_nid": 1794014101776,
+  "status": "raw",
+  "text": "Gebelerde elektif cerrahi girişimlerin ve apendektomi operasyonlarının en güvenli olarak yapıldığı dönem {{c1::ikinci trimester::Zamanlama}} evresidir.",
+  "spot": "1. trimesterde operasyonlar düşük riskini artırırken, 3. trimesterde ise erken doğum riskini belirgin şekilde tetikler.",
+  "ayirici": [
+   {
+    "terim": "1. Trimester",
+    "aciklama": "Erken doğum ve düşük riski daha yüksektir."
+   },
+   {
+    "terim": "3. Trimester",
+    "aciklama": "Erken doğum tetiklenme riski taşır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-3E2D4D21",
+  "anki_guid": "LPl<XH8k13",
+  "upstream_nid": 1794014314970,
+  "status": "raw",
+  "text": "Pilor stenozu vakalarında kusmuk içeriğinde alt sindirim kanalından kaynaklanmadığı için {{c1::safra::GİS içeriği}} bulunmaz ve sıklıkla {{c2::hipokloremik metabolik alkaloz::Laboratuvar bulgusu}} tablosu gelişir.",
+  "spot": "Mide içeriğinin HCl kaybı vekusma ile uzaklaşması metabolik alkaloz yaratır.",
+  "ayirici": [
+   {
+    "terim": "İshal",
+    "aciklama": "Görülmez, kabızlık eşlik edebilir"
+   },
+   {
+    "terim": "Safralı kusma",
+    "aciklama": "Pilor tıkanıklığında olmaz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-FEB5B630",
+  "anki_guid": "O#!^U%[G/f",
+  "upstream_nid": 1794014314992,
+  "status": "raw",
+  "text": "GİS kanamalarında kullanılan Forrest sınıflandırmasında aktif pulsatil kanama gösteren lezyonlar {{c1::Grade Ia::Forrest Evresi}} iken, siyah nokta içeren lezyonlar {{c2::Grade IIc::Forrest Evresi}} grubundadır.",
+  "spot": "Kanama risk derecesi endoskopik görünüm ile doğrudan ilişkilidir.",
+  "ayirici": [
+   {
+    "terim": "Grade Ib",
+    "aciklama": "Akıntılı kanama"
+   },
+   {
+    "terim": "Grade III",
+    "aciklama": "Temiz tabanlı ülser"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-A2DBF3F6",
+  "anki_guid": "l%AW,^-+Xl",
+  "upstream_nid": 1794014314998,
+  "status": "raw",
+  "text": "Zollinger-Ellison sendromu tedavisinde medikal tedaviye yanıt alınamadığında kesin çözüm amacıyla uygulanan en uygun cerrahi yöntem {{c1::total gastrektomi::Cerrahi Tedavi}} seçeneğidir.",
+  "spot": "Gastrin salgılayan nöroendokrin tümörlerin oluşturduğu hiperasititeyi durdurur.",
+  "ayirici": [
+   {
+    "terim": "Antrektomi",
+    "aciklama": "Yetersiz kalır"
+   },
+   {
+    "terim": "Parsiyel rezeksiyon",
+    "aciklama": "Gastrin kaynağını ortadan kaldırmaz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-0991A6C1",
+  "anki_guid": "Bt$5_yztBj",
+  "upstream_nid": 1794014617114,
+  "status": "raw",
+  "text": "Postgastrektomi sendromlarında diyare tablosuna sebep olan önemli vasoaktif aminlerden biri {{c1::serotonin::Hormon / Amin}} olarak bilinir.",
+  "spot": "Serotonin, kininler ve enteroglukagon gibi hormonlar postgastrektomi motilite ve vasküler regülasyonunu bozar.",
+  "ayirici": [
+   {
+    "terim": "Somatostatin",
+    "aciklama": "İnhibitör gastrointestinal peptid"
+   },
+   {
+    "terim": "Sekretin",
+    "aciklama": "Pankreas salgılarını uyaran duodenal hormonu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-266520E9",
+  "anki_guid": "Ht#24D[Mbe",
+  "upstream_nid": 1794014710761,
+  "status": "raw",
+  "text": "Crohn hastalığında en sık cerrahi müdahale gerektiren ve darlık oluşturan durum {{c1::obstrüksiyon::Cerrahi endikasyonu}} olarak karşımıza çıkar.",
+  "spot": "Kronik inflamasyon ve fibrozis, bağırsak lümenini daraltarak mekanik obstrüksiyona yol açar.",
+  "ayirici": [
+   {
+    "terim": "Fistül",
+    "aciklama": "Crohn'da cerrahi gerektiren diğer sık komplikasyon."
+   },
+   {
+    "terim": "Abse",
+    "aciklama": "Akut cerrahi drenaj gerektiren enfeksiyöz komplikasyon."
+   }
+  ],
+  "kodlama": "Crohn = Darlık (obstrüksiyon) + Fistül + Abse.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-9D0F0B78",
+  "anki_guid": "q8C5GHZF5_",
+  "upstream_nid": 1794014736110,
+  "status": "raw",
+  "text": "İnce bağırsak uzunluğunun 200 cm'nin altına düşmesi durumunda klinik olarak {{c1::kısa bağırsak sendromu::Klinik Sendrom}} tablosu tanımlanır ve hastanın yaşam kalitesini olumsuz etkileyen en önemli faktörlerden biri {{c2::ileoçekal valvin korunmamış olması::Anatomik Faktör}} durumudur.",
+  "spot": "İleoçekal valf bakteriyel kolonizasyonu önler ve transit süresini yavaşlatarak emilim yüzeyine katkı sağlar.",
+  "ayirici": [
+   {
+    "terim": "Sağlam Kolon",
+    "aciklama": "Su ve elektrolit emilimine destek olur"
+   },
+   {
+    "terim": "Segmentin Uzunluğu",
+    "aciklama": "Kalan bağırsak kapasitesini belirler"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-6858BD1A",
+  "anki_guid": "nv8i!nf-{[",
+  "upstream_nid": 1794014761770,
+  "status": "raw",
+  "text": "Kısa bağırsak sendromu tedavisinde ve enteral beslenme sürecinde, kalıntı ince bağırsak uzunluğunun kritik eşik olan {{c1::200 cm::Uzunluk Sınırı}} değerinin altına düşmesi şiddetli malabsorpsiyon tablosunu tetikler.",
+  "spot": "İnce bağırsak uzunluğu 200 cm altına düştüğünde emilim kapasitesi yetersiz kalır.",
+  "ayirici": [
+   {
+    "terim": "İleostomi",
+    "aciklama": "Kısa bağırsak sendromu riskini artıran cerrahi durum."
+   },
+   {
+    "terim": "Çölyak",
+    "aciklama": "Emilim bozukluğu yapan ancak anatomik kısalık olmayan hastalık."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-BA06DF1F",
+  "anki_guid": "d<$mZ%N!NR",
+  "upstream_nid": 1794014851616,
+  "status": "raw",
+  "text": "Ülseratif kolitte hayatı tehdit eden masif kanama, medikal tedaviye yanıt vermeyen toksik megakolon veya serbest perforasyon durumu {{c1::acil cerrahi::Tedavi Yaklaşımı}} endikasyonları arasında yer alır.",
+  "spot": "Akut ve hayatı tehdit eden komplikasyonlar elektif değil acil müdahale gerektirir.",
+  "ayirici": [
+   {
+    "terim": "Elektif Endikasyon",
+    "aciklama": "Kanser profilaksisi ve medikal yanıtsızlık"
+   },
+   {
+    "terim": "Acil Endikasyon",
+    "aciklama": "Serbest perforasyon ve masif kanama"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-8ECD46B6",
+  "anki_guid": "c6W!mJ$PA-",
+  "upstream_nid": 1794014851622,
+  "status": "raw",
+  "text": "Ülseratif kolitin küratif elektif cerrahi tedavisinde standart yaklaşım {{c1::total proktokolektomi::Cerrahi Yöntem}} iken, acil durumlarda rektum rezeksiyonundan kaçınmak adına sıklıkla {{c2::subtotal kolektomi::Cerrahi Yöntem}} tercih edilir.",
+  "spot": "Total proktokolektomi hastalığı tamamen tedavi ederken, acilde subtotal kolektomi hayat kurtarır.",
+  "ayirici": [
+   {
+    "terim": "İleoanal Poş",
+    "aciklama": "Total kolektomi sonrası devamlılığı sağlayan yöntem."
+   },
+   {
+    "terim": "Segmental Rezeksiyon",
+    "aciklama": "Ülseratif kolitte asla uygulanmayan yöntem."
+   }
+  ],
+  "kodlama": "Acil = Subtotal, Elektif = Total proktokolektomi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-DA6A0F57",
+  "anki_guid": "s;hdo>O)j[",
+  "upstream_nid": 1794014912082,
+  "status": "raw",
+  "text": "Villöz adenomlar aşırı mukus sekresyonu nedeniyle sistemik olarak {{c1::potasyum kaybı ve sulu diyare::Klinik Bulgular}} tablosuna neden olabilir.",
+  "spot": "Villöz adenomlar aşırı mukus salgılayarak ciddi elektrolit ve sıvı kaybına yol açar.",
+  "ayirici": [
+   {
+    "terim": "McKittrick-Wheelock sendromu",
+    "aciklama": "Villöz adenom kaynaklı şiddetli sekretuar diyare ve hipokalemi."
+   },
+   {
+    "terim": "VIPoma",
+    "aciklama": "Pankreas kaynaklı benzer sekretuar diyare ve hipokalemi tablosu."
+   }
+  ],
+  "kodlama": "Villöz = V-VIP (VIPoma gibi sıvı kaybı).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-0186F97B",
+  "anki_guid": "c2yEa{dNbO",
+  "upstream_nid": 1794015011658,
+  "status": "raw",
+  "text": "Geleneksel ve standart yöntemlerle uygulanan gaitada gizli kan testleri hemoglobinin sağlam globin kısmına değil, {{c1::hem::Moleküler Yapı}} grubuna bağlanarak reaksiyon verir.",
+  "spot": "Geleneksel testler peroksidaz aktivitesini ölçtüğü için diyetle alınan et ve bazı sebzelerdeki benzer moleküllerle yalancı pozitiflik oluşturabilir.",
+  "ayirici": [
+   {
+    "terim": "İmmünokimyasal GGK",
+    "aciklama": "Globin kısmına spesifik antikor kullanır"
+   },
+   {
+    "terim": "Diyet kısıtlaması",
+    "aciklama": "Geleneksel testler için zorunludur, immünokimyasal testler için gerekmez"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-D4A50617",
+  "anki_guid": "MadDqZJJ5K",
+  "upstream_nid": 1794015011747,
+  "status": "raw",
+  "text": "Geleneksel gaitada gizli kan testinden önce kırmızı et ve bazı meyve sebzelerin kısıtlanmaması durumunda {{c1::yalancı pozitiflik::Klinik Sonuç}} meydana gelir.",
+  "spot": "Besinlerdeki peroksidaz enzimler reaksiyona girerek testin yanlışlıkla pozitif çıkmasına neden olur.",
+  "ayirici": [
+   {
+    "terim": "Yalancı negatiflik",
+    "aciklama": "Kanama olduğu halde testin reaksiyon vermemesi"
+   },
+   {
+    "terim": "İmmünokimyasal test",
+    "aciklama": "Diyet kısıtlaması gerektirmez"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-2FE5710A",
+  "anki_guid": "kSO`ayO&0w",
+  "upstream_nid": 1794015091672,
+  "status": "raw",
+  "text": "Sol kolonun parasempatik innervasyonunu sağlayan sinirlerin kökeni {{c1::S2-S4::Spinal Segment}} düzeyidir.",
+  "spot": "Sol transvers kolon ve desenden kolonun distali parasempatik uyarısını bu sakral köklerden alır.",
+  "ayirici": [
+   {
+    "terim": "T10-L2",
+    "aciklama": "Sempatik sistem"
+   },
+   {
+    "terim": "Vagus",
+    "aciklama": "Sağ ve transverse kolon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-D7FBE27D",
+  "anki_guid": "MV@rr*(N6(",
+  "upstream_nid": 1794015151605,
+  "status": "raw",
+  "text": "Periton üzerinde yaygın jelatinöz sıvı koleksiyonları ve müsinöz implantlarla karakterize {{c1::psödomiksoma peritonei::Klinik Sendrom}} tablosunun en sık primer kaynağı {{c2::appendiks::Cerrahi patoloji / Yaklaşım}} müsinöz neoplazmlarıdır.",
+  "spot": "Appendiksin müsinöz tümörlerinin perforasyonu sonucu müsin karın boşluğuna yayılarak bu sendromu oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Over",
+    "aciklama": "Kadınlarda ikinci sıklıkta görülebilen kaynaktır."
+   },
+   {
+    "terim": "Pankreas ve kolon",
+    "aciklama": "Nadir görülen diğer primer kaynaklardır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-5ABF6936",
+  "anki_guid": "qiQ~b>*Sm`",
+  "upstream_nid": 1794015512193,
+  "status": "raw",
+  "text": "Hepatik ensefalopati riski en düşük olan ve selektif bir portosistemik şant ameliyatı olan cerrahi yöntem {{c1::distal splenorenal şant::Cerrahi işlem}} olarak bilinir ve {{c2::Warren ameliyatı::Eponim}} olarak da adlandırılır.",
+  "spot": "Distal splenorenal şant (Warren ameliyatı), splenik ven ile renal ven arasında yapılır ve hepatik ensefalopati riski düşük olan selektif bir şant yöntemidir.",
+  "ayirici": [
+   {
+    "terim": "Proksimal splenorenal şant",
+    "aciklama": "Non-selektif şanttır"
+   },
+   {
+    "terim": "Uç-unca portakaval anostomoz",
+    "aciklama": "Total portosistemik şanttır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-89BA209B",
+  "anki_guid": "IF9W4O*emZ",
+  "upstream_nid": 1794015512207,
+  "status": "raw",
+  "text": "Sirozlu hastalarda cerrahi riskin ve mortalitenin belirlenmesinde kullanılan {{c1::Child-Turcotte-Pugh::Skorlama sistemi}} sınıflamasında {{c2::asit varlığı::Klinik kriter}}, bilirubin düzeyi ve albümin düzeyi parametre olarak yer alır.",
+  "spot": "Child-Turcotte-Pugh skorlaması; ensefalopati, asit, serum albümin düzeyi, serum bilirubin düzeyi ve INR parametrelerini değerlendirir.",
+  "ayirici": [
+   {
+    "terim": "Yaş",
+    "aciklama": "CTP skorlama parametresi değildir"
+   },
+   {
+    "terim": "Kreatinin düzeyi",
+    "aciklama": "MELD skorunda yer alır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-16A398EA",
+  "anki_guid": "A%*1L1qI&c",
+  "upstream_nid": 1794040608562,
+  "status": "raw",
+  "text": "Pankreas fistülü gelişen bir hastada vücuttan yüksek miktarda {{c1::bikarbonat::Elektrolit}} kaybı yaşandığı için tabloda {{c2::hiperkloremik metabolik asidoz::Cerrahi patoloji / Yaklaşım}} gelişir.",
+  "spot": "HCO3- kaybı neticesinde böbreklerden Klor emilimi artar ve normal anyon açıklı (hiperkloremik) metabolik asidoz tablosu şekillenir.",
+  "ayirici": [
+   {
+    "terim": "Pankreas Fistülü",
+    "aciklama": "Yüksek HCO3- kaybı -> Hiperkloremik Metabolik Asidoz"
+   },
+   {
+    "terim": "Nasogastrik Drenaj / Kusma",
+    "aciklama": "Yüksek HCl kaybı -> Hipokloremik Hipokalematik Metabolik Alkaloz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-5D1EFA60",
+  "anki_guid": "C<Gb;n=P`R",
+  "upstream_nid": 1794040608572,
+  "status": "raw",
+  "text": "Elektrolit bileşimi ve iyon konsantrasyonu açısından insan plazmasına en çok benzeyen gastrointestinal sıvı {{c1::ince bağırsak::Anatomik organ}} sıvısıdır.",
+  "spot": "İnce bağırsak sıvısı izotonik yapıda olup Sodyum (120-140 mEq/L) ve Klorür konsantrasyonları plazmaya en yakın değerlerdedir.",
+  "ayirici": [
+   {
+    "terim": "İnce Bağırsak Sıvısı",
+    "aciklama": "Plazmaya en benzer elektrolit yapısı"
+   },
+   {
+    "terim": "Tükürük",
+    "aciklama": "En hipotonik sıvı (Na 10 mEq/L)"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-6699D1FA",
+  "anki_guid": "BJA<%~[loR",
+  "upstream_nid": 1794040690922,
+  "status": "raw",
+  "text": "Akut pankreatitte bağırsak mukoza bariyerini koruyarak enfeksiyon riskini düşüren {{c1::enteral nütrisyon::Beslenme yöntemi}}, {{c2::total parenteral nütrisyon::Beslenme yöntemi}}'ye göre belirgin üstünlüğe sahiptir.",
+  "spot": "Enteral beslenme bağırsak mukoza atrofisini ve bakteriyel translokasyonu önler; TPN'ye kıyasla enfeksiyon, cerrahi gereksinimi ve mortalite oranlarını düşürür.",
+  "ayirici": [
+   {
+    "terim": "Enteral Nütrisyon (EN)",
+    "aciklama": "İlk tercih beslenmedir, bariyeri korur."
+   },
+   {
+    "terim": "Total Parenteral Nütrisyon (TPN)",
+    "aciklama": "Sadece EN tolere edilemediğinde verilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-71CDBC4F",
+  "anki_guid": "QaCGB]8zAG",
+  "upstream_nid": 1794040691019,
+  "status": "raw",
+  "text": "Alkol dışında kronik kalsifik pankreatit etiyolojisinde rol oynayabilen metabolik bozukluklar {{c1::Hiperkalsemi::Metabolik bozukluk}} ve {{c2::Hiperlipidemi::Metabolik bozukluk}}'dir.",
+  "spot": "Yüksek kalsiyum intra-duktal enzim aktivasyonunu ve presipitasyonunu artırır; yüksek trigliserid seviyeleri ise serbest yağ asitleri üzerinden toksik hasar yapar.",
+  "ayirici": [
+   {
+    "terim": "Hiperkalsemi ve Hiperlipidemi",
+    "aciklama": "Kronik kalsifik pankreatit risk faktörleridir."
+   },
+   {
+    "terim": "Hipolipidemi",
+    "aciklama": "Pankreatit etiyolojisinde yeri yoktur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-4D76A61D",
+  "anki_guid": "yZyR^yMy^%",
+  "upstream_nid": 1794041223811,
+  "status": "raw",
+  "text": "Şüphelenilen insülinoma hastasında anatomik görüntüleme için ilk tercih {{c1::Bilgisayarlı Tomografi::Görüntüleme Yöntemi}} iken, cerrahi öncesi en hassas lokalizasyon sağlayan tetkik {{c2::Endoskopik Ultrasonografi::Görüntüleme Yöntemi}}'dir.",
+  "spot": "İnsülinomalar genellikle küçük boyutlu benign lezyonlardır. BT ilk aşamada tespiti sağlarken, pankreasa yakın temas sağlayan EUS lezyonun kesin odağını belirlemede en yüksek duyarlılığa sahiptir.",
+  "ayirici": [
+   {
+    "terim": "EUS",
+    "aciklama": "Pankreastaki küçük nöroendokrin tümörlerin (insülinoma, gastrinoma) lokalizasyonunda en duyarlı yöntemdir."
+   },
+   {
+    "terim": "ERCP",
+    "aciklama": "Safra yolları tıkanıklıklarında ve ampulla vateri patolojilerinde kullanılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-399BEB56",
+  "anki_guid": "xpznYFg|^v",
+  "upstream_nid": 1794041346707,
+  "status": "raw",
+  "text": "Nekrotizan enterokolit izleminde acil cerrahi girişim gerekliliğini gösteren en özgül ve kesin radyolojik bulgu {{c1::pnömoperiton::Radyolojik Bulgu}} varlığıdır.",
+  "spot": "Pnömoperiton bağırsak duvarının tam kat nekroza uğrayıp perfore olduğunu gösterir ve mutlak laparotomi endikasyonudur.",
+  "ayirici": [
+   {
+    "terim": "Pnömatozis intestinalis",
+    "aciklama": "Bağırsak duvarında gazdır, medikal takip edilebilir."
+   },
+   {
+    "terim": "Portal venöz gaz",
+    "aciklama": "Ağır nekrozu gösterir ancak tek başına mutlak perforasyon kanıtı değildir."
+   }
+  ],
+  "kodlama": "Direkt grafide serbest hava (pnömoperiton) = Acil ameliyat.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-5BDB1543",
+  "anki_guid": "b{p@8F,iWQ",
+  "upstream_nid": 1794041591619,
+  "status": "raw",
+  "text": "Periton boşluğuna sızdığında serozayı en az irrite eden sıvı {{c1::kan::Sıvı tipi}} iken, en şiddetli peritonit tablosuna yol açan sıvılar {{c2::baryum::Sıvı tipi}} ve mide içeriğidir.",
+  "spot": "Kan ve lenf nodsuz steril sıvılar peritonu nispeten az irrite ederken, kimyasal pH bozukluğu yaratan baryum ve asidik mide içeriği şiddetli inflamasyona neden olur.",
+  "ayirici": [
+   {
+    "terim": "Kan / Lenf",
+    "aciklama": "En az irrite eden periton içi sıvılar"
+   },
+   {
+    "terim": "Baryum / Mide / Pankreas içeriği",
+    "aciklama": "Şiddetli kimyasal peritonit etkenleri"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-5585B580",
+  "anki_guid": "u>wR%:V/!d",
+  "upstream_nid": 1794041591624,
+  "status": "raw",
+  "text": "Siroza bağlı asiti olan erişkin bir hastada cerrahi odak olmaksızın gelişen primer peritonitte en sık izole edilen aerobik etken {{c1::Escherichia coli::Cerrahi patoloji / Yaklaşım}}'dir.",
+  "spot": "Bakteriyel translokasyon sonucu gelişen spontaneous bakteriyel peritonitlerde en sık enterik gram negatif basiller rol oynar.",
+  "ayirici": [
+   {
+    "terim": "E. coli",
+    "aciklama": "Erişkin SBP'de 1. sıradaki etken"
+   },
+   {
+    "terim": "S. pneumoniae",
+    "aciklama": "Çocuklarda nefrotik sendroma ikincil SBP'de en sık etken"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-68350A2E",
+  "anki_guid": "mgpQE}^fhc",
+  "upstream_nid": 1794041831855,
+  "status": "raw",
+  "text": "Aort cerrahisi sonrasında toraks dreninden süt renginde (şilöz) sıvı gelen bir hastada şilotoraks tanısını doğrulamak için pleural sıvıda ilk incelenmesi gereken biyokimyasal parametre {{c1::Trigliserid ve kolesterol düzeyi::Laboratuvar testi}}'dir.",
+  "spot": "Ductus thoracicus zedelenmesine bağlı olarak lenfatik şilus sızıntısında plevra sıvısındaki trigliserid konsantrasyonu 110 mg/dL üzerinde bulunur.",
+  "ayirici": [
+   {
+    "terim": "Şilotoraks laboratuvar tanı kriteri",
+    "aciklama": "Trigliserid > 110 mg/dL ve Şilomikron varlığı"
+   },
+   {
+    "terim": "Süt rengi sıvı ayırıcı tanısı",
+    "aciklama": "Psödoşilotoraks (Kolesterol yüksek, trigliserid düşük)"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-587DE7DE",
+  "anki_guid": "JG>r)N37_r",
+  "upstream_nid": 1794042118743,
+  "status": "raw",
+  "text": "Strangüle bağırsak fıtıklaşmasında lökositoz ve karın ağrısına ek olarak doku iskemisinin başladığını gösteren en erken ve duyarlı sistemik metabolik laboratuvar bulgusu {{c1::metabolik asidoz::Laboratuvar bulgusu}} olup hayati acil cerrahi göstergesi {{c2::laktat yüksekliği::Laboratuvar bulgusu}} eşlik eder.",
+  "spot": "Hipoksiye maruz kalan bağırsak dokusunda anaerobik glikoliz tetiklenir, biriken laktat anyon açıklı metabolik asidoza yol açar.",
+  "ayirici": [
+   {
+    "terim": "İnkarsere fıtık",
+    "aciklama": "Dolaşım bozulmadığı sürece laktat normaldir ve asidoz gelişmez."
+   },
+   {
+    "terim": "Basit obstrüksiyon",
+    "aciklama": "Kusmaya bağlı hipokloremik alkaloz görülebilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-1235CB7F",
+  "anki_guid": "AE!CwOPmDb",
+  "upstream_nid": 1794042634450,
+  "status": "raw",
+  "text": "Cerrahi girişim sonrasındaki ilk yirmi dört saat içinde gelişen ateş tablosunda en sık görülen nedenlerden biri {{c1::atelektazi::Postoperatif Ateş}} durumudur.",
+  "spot": "Postoperatif ilk gün ateşleri genellikle cerrahi stres ve pulmoner mikrotravmalara bağlı atelektazi kaynaklıdır.",
+  "ayirici": [
+   {
+    "terim": "Transfüzyon reaksiyonu",
+    "aciklama": "Erken dönemde görülebilir"
+   },
+   {
+    "terim": "Septisemi",
+    "aciklama": "İlk 24 saatte nadirdir"
+   }
+  ],
+  "kodlama": "İlk gün ateş = Atelektazi",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-1419FFD0",
+  "anki_guid": "Cufc$7p&9X",
+  "upstream_nid": 1794042715907,
+  "status": "raw",
+  "text": "Biyotıbbi etiğin temel ilkelerinden biri olan {{c1::özerkliğe saygı::Etik İlke}}, hastanın kendi kaderini tayin hakkını ve bilgilendirilmiş tercihlerini esas alır.",
+  "spot": "Hekim hastaya müdahale için baskı yapamaz, bilgilendirilmiş rıza esastır.",
+  "ayirici": [
+   {
+    "terim": "Diğer İlkeler",
+    "aciklama": "Yararlılık, zarar vermeme, adalet"
+   },
+   {
+    "terim": "Etik Dışı",
+    "aciklama": "Hastanın iradesini yok saymak"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::01. Cerrahi Sıvı-Elektrolit, Metabolik Yanıt ve Cerrahi Beslenme",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

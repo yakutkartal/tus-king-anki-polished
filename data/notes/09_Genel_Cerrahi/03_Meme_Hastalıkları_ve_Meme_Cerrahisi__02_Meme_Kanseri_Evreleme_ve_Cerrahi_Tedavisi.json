@@ -1,0 +1,3712 @@
+[
+ {
+  "id": "TK-DAH-A5D23A77",
+  "anki_guid": "bME-=<uNjh",
+  "upstream_nid": 1793886787236,
+  "status": "raw",
+  "text": "Stabil anjina pektoris kliniği sergileyen ve son günlerde istirahat anjinası gelişen anstabil anjina tanılı hastada {{c1::trombolitik::İlaç grubu}} tedavisi kontrendikedir.",
+  "spot": "Anstabil anjina, plak rüptürü ve trombüs kaynaklıdır, trombolitikler burada faydasızdır.",
+  "ayirici": [
+   {
+    "terim": "STEMI",
+    "aciklama": "Trombolitik tedavi endikedir."
+   },
+   {
+    "terim": "NSTEMI",
+    "aciklama": "Trombolitik tedavi kontrendikedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-AA94D19F",
+  "anki_guid": "rlLBB?He_8",
+  "upstream_nid": 1793890333840,
+  "status": "raw",
+  "text": "Gastrointestinal stromal tümörlerin (GIST) çoğunda {{c1::c-kit::Proto-onkojen}} mutasyonu saptanır ve bu tümörler genellikle cerrahi olarak tedavi edilir.",
+  "spot": "Cajal hücrelerinden köken alan mezenkimal tümörler.",
+  "ayirici": [
+   {
+    "terim": "Malignite",
+    "aciklama": "Boyut ve mitoz indeksi ile artar."
+   },
+   {
+    "terim": "Tedavi",
+    "aciklama": "Kemoterapi dirençlidir, tirozin kinaz inhibitörleri kullanılır."
+   }
+  ],
+  "kodlama": "GIST = c-kit (CD117)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-F0385ABD",
+  "anki_guid": "PH^tpx9s&+",
+  "upstream_nid": 1793897759898,
+  "status": "raw",
+  "text": "Meme kanseri taramaları, hastalığı erken evrede saptamayı hedeflediği için {{c1::sekonder::Koruyucu Hekimlik Düzeyi}} koruma basamağına girer.",
+  "spot": "Primer koruma hastalık oluşmadan önce riski azaltmayı, sekonder koruma ise hastalık erken evredeyken tarama ile yakalamayı hedefler.",
+  "ayirici": [
+   {
+    "terim": "Primer Koruma",
+    "aciklama": "Sigara yasağı, aşılanma, diyet danışmanlığı"
+   },
+   {
+    "terim": "Sekonder Koruma",
+    "aciklama": "Kanser taramaları, hipertansiyon taraması"
+   }
+  ],
+  "kodlama": "Tarama = Sekonder",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-B0BCCA09",
+  "anki_guid": "tdY{ubSH_4",
+  "upstream_nid": 1793897759972,
+  "status": "raw",
+  "text": "Gebeliğin ikinci trimesterinde saptanan invaziv duktal karsinom olgularında cerrahi tedavi seçeneği olarak {{c1::modifiye radikal mastektomi::Cerrahi Prosedür}} güvenle uygulanabilir.",
+  "spot": "Gebelik döneminde radyoterapi kontrendikedir, kemoterapi ise ancak ikinci trimesterden sonra sınırlı olarak değerlendirilebilir.",
+  "ayirici": [
+   {
+    "terim": "Tamoksifen",
+    "aciklama": "Teratojenik etkileri nedeniyle gebelikte kontrendikedir"
+   },
+   {
+    "terim": "Meme Koruyucu Cerrahi",
+    "aciklama": "Radyoterapi gereksinimi nedeniyle gebelikte zorlayıcıdır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-82546201",
+  "anki_guid": "o6i{]`(hhR",
+  "upstream_nid": 1793898097504,
+  "status": "raw",
+  "text": "Meme kanseri genetik yatkınlığında {{c1::BRAF::Klinik tanı / Belirteç / Tedavi}} mutasyonu, BRCA1/2, ATM veya CHEK2 kadar güçlü bir risk faktörü değildir.",
+  "spot": "BRAF daha çok melanom ve kolon kanseri ile ilişkilidir.",
+  "ayirici": [
+   {
+    "terim": "BRCA1",
+    "aciklama": "Yüksek riskli genetik mutasyon"
+   },
+   {
+    "terim": "ATM",
+    "aciklama": "DNA tamir gen mutasyonu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::04_Solunum_Sistemi_ve_Hematopatoloji::02_Lenfoma_Lösemi_Miyelom_ve_Timus_Dalak_Patolojisi",
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-5B2DC3AD",
+  "anki_guid": "xE~v!ib#_?",
+  "upstream_nid": 1793898175115,
+  "status": "raw",
+  "text": "Kalsiyum kanal blokörü intoksikasyonunda, miyokardın metabolik desteğini artırmak için yüksek doz {{c1::İnsülin::İlaç / Reseptör / Etki}} tedavisi uygulanabilir.",
+  "spot": "İnsülin, kalsiyum kanal blokörlerinin neden olduğu negatif inotropik etkiyi glikoz kullanımı üzerinden düzeltir.",
+  "ayirici": [
+   {
+    "terim": "Beta blokör zehirlenmesi",
+    "aciklama": "Glukagon kullanılır."
+   },
+   {
+    "terim": "Siyanür",
+    "aciklama": "Hidroksikobalamin kullanılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-0D6B1691",
+  "anki_guid": "il}7*++fMd",
+  "upstream_nid": 1793898215145,
+  "status": "raw",
+  "text": "Alt kosta kırıkları sonrası gelişen sol omuz ağrısı, diyafram altı kanamanın neden olduğu {{c1::yansıyan::Ağrı Tipi}} ağrıya (Kehr bulgusu) örnektir.",
+  "spot": "Diyafram irritasyonu, frenik sinir yoluyla omuz bölgesine yansıyan ağrıya neden olur.",
+  "ayirici": [
+   {
+    "terim": "Miyokard İnfarktüsü",
+    "aciklama": "Sol omuz ve çeneye yansıyan visseral ağrı."
+   },
+   {
+    "terim": "Safra Kesesi Taşı",
+    "aciklama": "Sağ omuz ve skapulaya yansıyan ağrı."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-EA9056BD",
+  "anki_guid": "pQ(c)FT>xr",
+  "upstream_nid": 1793898689081,
+  "status": "raw",
+  "text": "Hastanın kendi bedeni ve tedavisi hakkında karar verme yetkisini vurgulayan aydınlatılmış onam formu, {{c1::özerkliğe saygı::Etik ilke}} ilkesinin bir gereğidir.",
+  "spot": "Hastanın bilgilendirilmiş rızası, tıbbi uygulamaların temel etik dayanağıdır.",
+  "ayirici": [
+   {
+    "terim": "Yararlılık",
+    "aciklama": "Hastanın iyiliğini gözetme"
+   },
+   {
+    "terim": "Dürüstlük",
+    "aciklama": "Doğru bilgi verme"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-2BFDE58F",
+  "anki_guid": "tDyCK7Y`yB",
+  "upstream_nid": 1793899680999,
+  "status": "raw",
+  "text": "Meme cerrahisi veya aksiller diseksiyon sonrası koltuk altı bölgesinde duyusal kayıp gelişmesi, {{c1::nervus intercostobrachialis::Sinir / Nöral yapı}} sinirinin hasarlandığını düşündürür.",
+  "spot": "N. intercostobrachialis (T2 spinal sinirin lateral dalı), aksilla bölgesinin ve kolun iç yüzünün duyusunu alır; meme cerrahisinde hasarlanması bu bölgede his kaybına yol açar.",
+  "ayirici": [
+   {
+    "terim": "N. cutaneus brachii medialis",
+    "aciklama": "Kolun medial yüzünün duyusunu alır; intercostobrachialis ile sıklıkla anastomoz yapar."
+   },
+   {
+    "terim": "N. thoracicus longus",
+    "aciklama": "M. serratus anterior'u innerve eder; hasarında kanat skapula gelişir."
+   }
+  ],
+  "kodlama": "Meme cerrahisi sonrası koltuk altında uyuşma = N. intercostobrachialis hasarı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-010B4529",
+  "anki_guid": "y{a-}#P&Vd",
+  "upstream_nid": 1793900859140,
+  "status": "raw",
+  "text": "Vajina mukozasının asidik pH'ını koruyan ve glikojeni laktik aside çeviren mikroorganizma {{c1::Laktobasil::Fizyolojik mekanizma / Yapı}} türüdür.",
+  "spot": "Vajinal floranın baskın üyesi olup laktik asit üreterek patojenlerin üremesini engeller.",
+  "ayirici": [
+   {
+    "terim": "Gardnerella vaginalis",
+    "aciklama": "Vajinal pH yükseldiğinde çoğalan ve bakteriyel vajinozise yol açan etkendir."
+   },
+   {
+    "terim": "Candida albicans",
+    "aciklama": "Floranın bozulmasıyla fırsatçı enfeksiyon yapan peynirimsi akıntı etkenidir."
+   }
+  ],
+  "kodlama": "Döderlein basilleri = Koruyucu asidik kalkan",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-8F0B742C",
+  "anki_guid": "DA]SA|RE4r",
+  "upstream_nid": 1793957041823,
+  "status": "raw",
+  "text": "Meme kanserlerinde moleküler sınıflamaya göre en iyi prognoza sahip olan grup {{c1::Luminal A::Moleküler alt tip}} grubudur.",
+  "spot": "Düşük proliferasyon indeksi ve hormon reseptörü pozitifliği.",
+  "ayirici": [
+   {
+    "terim": "Luminal A",
+    "aciklama": "ER(+), PR(+), HER2(-), düşük Ki-67"
+   },
+   {
+    "terim": "Bazal (Triple negatif)",
+    "aciklama": "ER(-), PR(-), HER2(-), kötü prognoz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-2D433232",
+  "anki_guid": "z}<RYrO,&l",
+  "upstream_nid": 1793957071897,
+  "status": "raw",
+  "text": "Genç kadınlarda görülen, histolojik olarak belirgin lenfositik infiltrasyon ve pushin (itici) tarzda büyüme gösteren meme kanseri alt tipi {{c1::medüller karsinom::Meme Kanseri Alt Tipi}}dur.",
+  "spot": "Medüller karsinom, belirgin lenfositik infiltrasyon ve itici büyüme tarzı ile karakterize, genç kadınlarda görülen bir kanserdir.",
+  "ayirici": [
+   {
+    "terim": "İnvaziv Duktal",
+    "aciklama": "İnfiltratif büyüme gösterir, lenfositik infiltrasyon azdır."
+   },
+   {
+    "terim": "Müsinöz Karsinom",
+    "aciklama": "Müsin gölleri içinde yüzen tümör hücreleri izlenir."
+   }
+  ],
+  "kodlama": "Medüller = Lenfositik infiltrasyon + Genç hasta.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-646B9E43",
+  "anki_guid": "e^J;5:Zq?P",
+  "upstream_nid": 1793957072204,
+  "status": "raw",
+  "text": "İleri yaş kadınlarda daha sık izlenen, sitoplazmalarında yoğun müsin birikimi olan ve yumuşak kıvamlı kitle oluşturan meme kanseri alt tipi {{c1::müsinöz (kolloid) karsinom::Meme Kanseri Alt Tipi}}dur.",
+  "spot": "Müsinöz karsinom, hücre dışı müsin gölleri içinde yüzen tümör adaları ile karakterize, yavaş seyirli bir kanserdir.",
+  "ayirici": [
+   {
+    "terim": "Müsinöz Kistadenokarsinom",
+    "aciklama": "Over kaynaklı müsinöz tümörlerdir."
+   },
+   {
+    "terim": "İnvaziv Duktal",
+    "aciklama": "Müsin birikimi olmayan, daha agresif seyirli tümörlerdir."
+   }
+  ],
+  "kodlama": "Müsinöz = Yaşlı kadın, yumuşak kitle, iyi prognoz.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-B519397F",
+  "anki_guid": "r%I)r)RwkV",
+  "upstream_nid": 1793957072305,
+  "status": "raw",
+  "text": "Radikal mastektomi sonrası gelişen kronik lenfödem zemininde ortaya çıkan, vasküler kökenli malign tümör {{c1::anjiosarkom::Meme Kanseri Alt Tipi}}dur.",
+  "spot": "Anjiosarkom, kronik lenfödem zemininde gelişen, vasküler endotel kökenli nadir ve agresif bir malignitedir.",
+  "ayirici": [
+   {
+    "terim": "Lenfanjiosarkom",
+    "aciklama": "Lenfatik kanallardan köken alan benzer malignitedir."
+   },
+   {
+    "terim": "Kaposi Sarkomu",
+    "aciklama": "HHV-8 ile ilişkili, immünsüpresiflerde görülen vasküler tümördür."
+   }
+  ],
+  "kodlama": "Stewart-Treves sendromu = Mastektomi sonrası lenfödem + Anjiosarkom.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-A8F5C104",
+  "anki_guid": "F()h.3*-n7",
+  "upstream_nid": 1793957101285,
+  "status": "raw",
+  "text": "Meme kanseri riskini en çok artıran kalıtsal mutasyonlar {{c1::BRCA-1 ve BRCA-2::Patolojik bulgu / Gen / Tümör}} genleridir.",
+  "spot": "Bu genler DNA çift zincir kırıklarının onarımında görevli tümör baskılayıcı genlerdir.",
+  "ayirici": [
+   {
+    "terim": "BRCA-1",
+    "aciklama": "Daha erken yaşta ve daha agresif seyir"
+   },
+   {
+    "terim": "BRCA-2",
+    "aciklama": "Erkek meme kanseri riskinde de artış"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-2A9A8608",
+  "anki_guid": "i^k!+GL?/b",
+  "upstream_nid": 1793961242222,
+  "status": "raw",
+  "text": "Trastuzumab, {{c1::HER2/neu::İlaç / Reseptör / Etki}} reseptörüne bağlanarak meme kanseri hücrelerinde sinyal iletimini baskılar.",
+  "spot": "HER2 reseptörüne bağlanarak tümör hücrelerinin büyüme sinyallerini ve proliferasyonunu engeller.",
+  "ayirici": [
+   {
+    "terim": "Setuksimab",
+    "aciklama": "EGFR reseptörüne bağlanan monoklonal antikordur."
+   },
+   {
+    "terim": "Bevasizumab",
+    "aciklama": "VEGF reseptörüne bağlanarak anjiyogenezi durdurur."
+   }
+  ],
+  "kodlama": "Trastuzumab = T-H-M (Trastuzumab HER2 Meme)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-98F0BF51",
+  "anki_guid": "mD,gPqoQK;",
+  "upstream_nid": 1794003151656,
+  "status": "raw",
+  "text": "Meme kanseri risk faktörleri arasında geç yaşta ilk doğum (30 yaşından sonra), nulliparite, erken menarş ve {{c1::Postmenopozal hormon tedavisi::Risk Faktörü}} yer alır.",
+  "spot": "Östrojen maruziyet süresinin uzaması meme epitelinde proliferasyonu ve mutasyon riskini tetikler.",
+  "ayirici": [
+   {
+    "terim": "30 yaşından önce doğum yapmak",
+    "aciklama": "Meme kanseri riskini azaltan koruyucu faktördür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-D5541AFF",
+  "anki_guid": "I&4(}/!28j",
+  "upstream_nid": 1794003190190,
+  "status": "raw",
+  "text": "MEN 1 sendromunda en sık görülen tümör {{c1::paratiroid adenomu::Klinik tanı / Belirteç / Tedavi}} iken, Cowden sendromunda en sık görülen malignitelerden biri {{c2::meme kanseri::Klinik tanı / Belirteç / Tedavi}} olmaktadır.",
+  "spot": "Genetik kanser sendromları spesifik endokrin bezleri ve organları tutan kalıtsal neoplazilerle karakterizedir.",
+  "ayirici": [
+   {
+    "terim": "Paratiroid adenomu",
+    "aciklama": "MEN 1'in en sık tümörüdür"
+   },
+   {
+    "terim": "Meme kanseri",
+    "aciklama": "Cowden sendromunda görülür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::09_Endokrin_Sistem_Patolojisi::01_Hipofiz_Tiroid_Tiroiditler_Karsinomlar_ve_Paratiroid_Patolojisi",
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-EF7957CB",
+  "anki_guid": "rLeL{;uC<J",
+  "upstream_nid": 1794003190209,
+  "status": "raw",
+  "text": "Meme kanseri tedavisinde kullanılan {{c1::Adriamisin::Klinik tanı / Belirteç / Tedavi}} ve {{c2::Trastuzumab::Klinik tanı / Belirteç / Tedavi}} gibi ajanların ortak ciddi yan etkisi kalıcı kardiyotoksisite gelişimidir.",
+  "spot": "Antrasiklinler serbest radikal oluşturarak miyosit hasarına yol açar; monoklonal antikorlar ise miyokardiyal kontraktiliteyi bozar.",
+  "ayirici": [
+   {
+    "terim": "Trastuzumab",
+    "aciklama": "HER-2 pozitif meme kanserinde kullanılır"
+   },
+   {
+    "terim": "Adriamisin",
+    "aciklama": "Miyokard hasarı yapabilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-0F193DA2",
+  "anki_guid": "AS&d`(V)<b",
+  "upstream_nid": 1794003213718,
+  "status": "raw",
+  "text": "Hormon reseptörleri negatif ve HER-2 negatif olan meme kanseri alt tipi {{c1::triple negatif::Klinik Durum}} olarak adlandırılır ve bu hastalarda temel sistemik tedavi {{c2::sitotoksik kemoterapi::Klinik tanı / Belirteç / Tedavi}} seçeneğidir.",
+  "spot": "Hormon ve HER-2 hedefi bulunmadığı için klasik kemoterapi rejimleri tercih edilir.",
+  "ayirici": [
+   {
+    "terim": "Tamoksifen",
+    "aciklama": "Reseptör pozitifliğinde kullanılır."
+   },
+   {
+    "terim": "Trastuzumab",
+    "aciklama": "HER-2 pozitifliğinde kullanılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-5B5839B6",
+  "anki_guid": "E6C*]_Lx^*",
+  "upstream_nid": 1794003213734,
+  "status": "raw",
+  "text": "Meme kanseri tedavisinde HER-2 (c-erbB2) reseptörünü hedefleyen monoklonal antikor veya tirozin kinaz inhibitörleri arasında yer almayan, EGFR hedefli ajan {{c1::Erlotinib::Klinik tanı / Belirteç / Tedavi}} ajanIdir.",
+  "spot": "Erlotinib akciğer adenokarsinomunda EGFR mutasyonuna karşı kullanılırken HER-2 üzerinde etkili değildir.",
+  "ayirici": [
+   {
+    "terim": "Trastuzumab",
+    "aciklama": "HER-2 hedefli antikordur."
+   },
+   {
+    "terim": "Lapatinib",
+    "aciklama": "HER-2 tirozin kinaz inhibitörüdür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-A2F2B515",
+  "anki_guid": "ygl_weL`By",
+  "upstream_nid": 1794012421796,
+  "status": "raw",
+  "text": "Ekstraselüler sıvıda en yüksek aktif tamponlama kapasitesine sahip olan sistem {{c1::bikarbonat-karbonik asit::Cerrahi patoloji / Yaklaşım}} sistemi iken asidoz tedavisinde bazen {{c2::tromethamine (THAM)::Cerrahi patoloji / Yaklaşım}} gibi ajanlar da kullanılır.",
+  "spot": "Bikarbonat ekstraselüler alanda ilk savunma hattını oluşturur ancak solunumsal komponenti etkiler.",
+  "ayirici": [
+   {
+    "terim": "Fosfat tamponu",
+    "aciklama": "Daha çok üriner sistemde aktiftir"
+   },
+   {
+    "terim": "Protein tamponları",
+    "aciklama": "Hücre içinde etkilidir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-3F9ACC77",
+  "anki_guid": "g#1m6_=&d&",
+  "upstream_nid": 1794012512936,
+  "status": "raw",
+  "text": "Sistemik inflamatuvar yanıta karşı koruyucu rol oynayan anti-inflamatuvar sitokinler arasında {{c1::İnterlökin-4::Sitokin}} ve {{c2::İnterlökin-10::Sitokin}} gösterilebilir.",
+  "spot": "Anti-inflamatuvar sitokinler, proinflamatuvar yanıtı baskılayarak doku hasarını sınırlamaya çalışır.",
+  "ayirici": [
+   {
+    "terim": "TNF-alfa",
+    "aciklama": "Güçlü proinflamatuvar sitokindir."
+   },
+   {
+    "terim": "İnterlökin-1",
+    "aciklama": "Ateş ve inflamasyon başlatan sitokindir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-06025F6D",
+  "anki_guid": "I:_{7G0WiT",
+  "upstream_nid": 1794012601842,
+  "status": "raw",
+  "text": "İntravenöz sıvı tedavisi alan bir hastada tedavinin yeterli olup olmadığını takip etmenin en güvenilir yolu saatlik {{c1::idrar takibi::Klinik Parametre}} yapılmasıdır.",
+  "spot": "Böbrek perfüzyonunun yeterliliğini gösteren en hassas ve güvenilir gösterge saatlik idrar çıkışıdır.",
+  "ayirici": [
+   {
+    "terim": "Santral venöz basınç",
+    "aciklama": "Sağ ventrikül doluş basıncını gösterir ancak volüm için güvenilmezdir."
+   },
+   {
+    "terim": "Kan basıncı",
+    "aciklama": "Volüm kaybı çok ilerlemeden uzun süre normal kalabilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-BFE1A103",
+  "anki_guid": "PCJ1==o`}8",
+  "upstream_nid": 1794012652472,
+  "status": "raw",
+  "text": "Ağır sepsiste dolaşımdaki düzeyi belirgin şekilde azalan endojen bir protein olan {{c1::Protein C::Koagülasyon Faktörü}}, trombozu baskılayıp {{c2::fibrinolizi::Metabolik Süreç}} artırarak inflamasyonu azaltır.",
+  "spot": "Ağır sepsis tablosunda tüketim artışı nedeniyle bu koruyucu proteinin plazma seviyelerinde hızlı bir düşüş izlenir.",
+  "ayirici": [
+   {
+    "terim": "C-reaktif protein",
+    "aciklama": "Akut faz reaktanı olup enfeksiyonda yükselir."
+   },
+   {
+    "terim": "TNF-alfa",
+    "aciklama": "Proinflamatuar sitokindir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-2F93560B",
+  "anki_guid": "m329U*Vz/V",
+  "upstream_nid": 1794012879995,
+  "status": "raw",
+  "text": "Diyafragma rüptürleri en sık {{c1::sol taraf::Anatomik Bölge}} diyafragmada görülür ve tanı için sıklıkla {{c2::laparoskopi veya torakoskopi::Cerrahi Girişim}} gerekebilir.",
+  "spot": "Karaciğerin sağ diyafragmayı koruyucu etkisi nedeniyle sol taraf yaralanmaları daha baskındır.",
+  "ayirici": [
+   {
+    "terim": "Sağ diyafragma",
+    "aciklama": "Karaciğer tampon etkisi yapar."
+   },
+   {
+    "terim": "Retroperitoneal alan",
+    "aciklama": "Ayrı bir anatomik kompartmandır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-37EF5099",
+  "anki_guid": "szoWrw8p7^",
+  "upstream_nid": 1794012939989,
+  "status": "raw",
+  "text": "Masif hemotoraks tanımı için tüp torakostomi sonrası ilk saatte {{c1::1500 ml::Hacim}} kan gelmesi veya takip eden 3 saatte saatlik {{c2::200 ml::Hacim}} kanama devam etmesi gerekir.",
+  "spot": "Bu kriterler torakotomi endikasyonunu belirleyen acil cerrahi müdahale sınırlarıdır.",
+  "ayirici": [
+   {
+    "terim": "1500 ml",
+    "aciklama": "Başlangıç drenajı"
+   },
+   {
+    "terim": "200 ml/saat",
+    "aciklama": "Devam eden kanama"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-2BBBF85D",
+  "anki_guid": "df{Gjq6x5[",
+  "upstream_nid": 1794012961803,
+  "status": "raw",
+  "text": "Duodenumun 2. kısmında çevre duvarın %75'inden fazlasını tutan laserasyon {{c1::Evre 4::Cerrahi patoloji / Yaklaşım}} yaralanma olarak kabul edilir.",
+  "spot": "Duodenal yaralanmaların evrelemesi, doku kaybı ve ampulla ilişkisine göre yapılır.",
+  "ayirici": [
+   {
+    "terim": "Evre 3",
+    "aciklama": "Duodenumun 2. kısmında %50-75 arası laserasyon"
+   },
+   {
+    "terim": "Evre 2",
+    "aciklama": "Duodenumun 2. kısmında %50 altı laserasyon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-347CB227",
+  "anki_guid": "M}%LL.k=m9",
+  "upstream_nid": 1794013021790,
+  "status": "raw",
+  "text": "Memenin arteriyel beslenmesine en büyük katkıyı veren {{c1::internal mammarian arter (internal torasik arter)::Arter}} ve {{c2::lateral torasik arter::Arter}} doğrudan anastomoz yapar.",
+  "spot": "Meme dokusu hem iç taraftan subklavyan arter dalları (internal torasik) hem de dış taraftan aksiller arter dalları (lateral torasik, torakoakromiyal) ile beslenir.",
+  "ayirici": [
+   {
+    "terim": "Posterior interkostal arter",
+    "aciklama": "Lateral dallarıyla katkı sağlar"
+   },
+   {
+    "terim": "Superior epigastrik arter",
+    "aciklama": "Alt kısımdan katkı sağlar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-8BC070C2",
+  "anki_guid": "Me5RDc<UOj",
+  "upstream_nid": 1794013021795,
+  "status": "raw",
+  "text": "Meme kanserinin vertebralara metastaz yapmasında en önemli rolü oynayan venöz yapı {{c1::Batson pleksusu (perivertebral ven pleksusu)::Ven / Venöz sinüs}} olarak adlandırılır.",
+  "spot": "Kapistansız venöz bir ağ olan Batson pleksusu, intraabdominal veya intratorasik basınç artışında tümör hücrelerinin akciğeri by-pass ederek doğrudan merkezi sinir sistemine ve kemiklere yayılmasına neden olur.",
+  "ayirici": [
+   {
+    "terim": "Aksiller ven",
+    "aciklama": "Koltuk altı lenf ve venöz drenajını sağlar"
+   },
+   {
+    "terim": "İnternal torasik ven",
+    "aciklama": "Parasternal yolu drene eder"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::01_Kemikler_Osteoloji::05_Omurga_Columna_Vertebralis_ve_Toraks_İskeleti",
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-2112949A",
+  "anki_guid": "PY]=]N-yg",
+  "upstream_nid": 1794013081804,
+  "status": "raw",
+  "text": "Meme başı akıntısının kanser ile ilişkili olması için {{c1::spontan::Klinik özellik}}, {{c2::tek taraflı::Klinik özellik}} ve tek kanala lokalize olması gerekir.",
+  "spot": "Spontan ve tek kanaldan gelen kanlı akıntılar malignite açısından yüksek risk taşır ve ileri inceleme gerektirir.",
+  "ayirici": [
+   {
+    "terim": "Bilateral akıntı",
+    "aciklama": "Genellikle benign hormonal nedenlere bağlıdır."
+   },
+   {
+    "terim": "Renkli akıntı",
+    "aciklama": "Sıklıkla fizyolojiktir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-802D1C73",
+  "anki_guid": "b*]O.|NBQU",
+  "upstream_nid": 1794013081815,
+  "status": "raw",
+  "text": "Histolojik sınıflamaya göre {{c1::atipik duktal hiperplazi::Histopatolojik lezyon}} meme kanseri gelişim riski açısından orta derecede risk oluşturan lezyonlar arasında yer alır.",
+  "spot": "Atipik hiperplaziler meme kanseri gelişme riskini belirgin oranlarda arttran prekanseröz lezyonlardır.",
+  "ayirici": [
+   {
+    "terim": "Apokrin metaplazi",
+    "aciklama": "Kanser riski taşımaz."
+   },
+   {
+    "terim": "Duktal ektazi",
+    "aciklama": "Risk artışı ile ilişkili değildir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::01_Hücre_Hasarı_İnflamasyon_Onarım_ve_Hemodinamik_Bozukluklar::01_Hücresel_Adaptasyonlar_Hücre_Hasarı_Nekroz_Apoptoz_ve_Birikimler",
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-359A2471",
+  "anki_guid": "A{vBm.!;tL",
+  "upstream_nid": 1794013081819,
+  "status": "raw",
+  "text": "Lobüler karsinoma in situ ve duktal karsinoma in situ lezyonları meme kanseri riskini {{c1::8 ila 10 kat::Risk oranı}} oranında artıran yüksek riskli durumlardır.",
+  "spot": "İn situ karsinomlar invaziv meme kanseri gelişimi için en güçlü öngörücü risk faktörlerindendir.",
+  "ayirici": [
+   {
+    "terim": "Sklerozan adenoziz",
+    "aciklama": "Artmış risk oluşturmaz."
+   },
+   {
+    "terim": "Duktal ektazi",
+    "aciklama": "Riski artırmaz."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::03_Meme_Patolojisi_Benign_Hastalıklar_ve_Meme_Karsinomları",
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-6E050F64",
+  "anki_guid": "L&QECPk:][",
+  "upstream_nid": 1794013111588,
+  "status": "raw",
+  "text": "Basit meme kistlerine ilk yaklaşım olarak {{c1::aspirasyon::Cerrahi patoloji / Yaklaşım}} uygulanır ve aspirasyon ile kist kaybolursa başka bir işleme gerek duyulmaz.",
+  "spot": "Kistik lezyonların yönetiminde ilk basamak tanı ve tedavi amaçlı sıvı boşaltılmasıdır.",
+  "ayirici": [
+   {
+    "terim": "Eksizyonel biyopsi",
+    "aciklama": "Geride solid komponent kaldığında uygulanır."
+   },
+   {
+    "terim": "İnsizyonel biyopsi",
+    "aciklama": "Sadece şüpheli kitlelerde tercih edilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-F1CC6B10",
+  "anki_guid": "L#ws7w3Gb-",
+  "upstream_nid": 1794013111611,
+  "status": "raw",
+  "text": "Laktasyon döneminde gelişen enfeksiyonlarda selülit aşamasında tedavi yaklaşımı {{c1::antibiyotik tedavisi::Cerrahi patoloji / Yaklaşım}} ve {{c2::her iki memeden emzirmeye devam edilmesi::Cerrahi patoloji / Yaklaşım}} şeklindedir.",
+  "spot": "Sütün memede kalmasını engellemek ve enfeksiyonun yayılmasını durdurmak temel prensiptir.",
+  "ayirici": [
+   {
+    "terim": "Apse gelişimi",
+    "aciklama": "Drenaj yapılmasını gerektirir."
+   },
+   {
+    "terim": "Sütten kesme",
+    "aciklama": "Genellikle önerilmez."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-FB1A041D",
+  "anki_guid": "BRSgxk(o%t",
+  "upstream_nid": 1794013111626,
+  "status": "raw",
+  "text": "Sklerozan adenozis lezyonları histolojik ve klinik olarak en fazla {{c1::invaziv karsinom::Meme Kanseri}} tablosu ile karışma eğilimi gösterir.",
+  "spot": "Sklerozan adenozis yapısal olarak meme kanserine çok benzeyen benign bir proliferasyondur.",
+  "ayirici": [
+   {
+    "terim": "Duktal Kanser",
+    "aciklama": "Atipik hücrelerin süt kanallarını doldurmasıyla ilerleyen malignitedir."
+   },
+   {
+    "terim": "Radial Skleroz",
+    "aciklama": "Mammografide yıldız bulgusu vererek kanseri taklit eden lezyondur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-E98A98A7",
+  "anki_guid": "QC85_2Y2ns",
+  "upstream_nid": 1794013141926,
+  "status": "raw",
+  "text": "Meme kanseri risk değerlendirmesinde kullanılan {{c1::Gail modeli::Cerrahi patoloji / Yaklaşım}} yaş, menarş yaşı, ilk canlı doğum yaşı ve aile öyküsünü baz alır.",
+  "spot": "Meme kanseri risk değerlendirmesinde kullanılan ve yaş, menarş yaşı, ilk doğum yaşı, biyopsi sayısı ile aile öyküsünü içeren model",
+  "ayirici": [
+   {
+    "terim": "Gail Modeli",
+    "aciklama": "Risk değerlendirmesinde temel skorlama aracıdır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-51DDE071",
+  "anki_guid": "J;pxy+>z@f",
+  "upstream_nid": 1794013141942,
+  "status": "raw",
+  "text": "Meme kanseri riskini 1.5-2 kat artıran az riskli lezyon grubu içinde {{c1::florid hiperplazi::Benign Lezyon}} yer alır.",
+  "spot": "Histolojik incelemede meme kanseri riskini 1.5 ila 2 kat artıran az riskli lezyon",
+  "ayirici": [
+   {
+    "terim": "Sklerozan adenozis",
+    "aciklama": "Riski artırmayan gruptadır"
+   },
+   {
+    "terim": "Duktal ektazi",
+    "aciklama": "Riski artırmayan gruptadır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::01_Hücre_Hasarı_İnflamasyon_Onarım_ve_Hemodinamik_Bozukluklar::01_Hücresel_Adaptasyonlar_Hücre_Hasarı_Nekroz_Apoptoz_ve_Birikimler",
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-B3320E01",
+  "anki_guid": "PaTO6JC]k#",
+  "upstream_nid": 1794013141967,
+  "status": "raw",
+  "text": "Meme kanseri gelişim riskini 8-10 kat artıran yüksek riskli in situ lezyonlar {{c1::lobüler karsinoma in situ::Kanser Öncüsü}} ve {{c2::duktal karsinoma in situ::Kanser Öncüsü}} lezyonlardır.",
+  "spot": "In situ kanserler invaziv hale gelme potansiyeli yüksek olan yüksek riskli öncül lezyonlardır.",
+  "ayirici": [
+   {
+    "terim": "Fibrokist",
+    "aciklama": "Kanser riski taşımayan sıradan iyi huylu meme lezyonudur."
+   },
+   {
+    "terim": "Atipik Hiperplazi",
+    "aciklama": "Kanser riskini orta düzeyde artıran proliferatif lezyondur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::03_Meme_Patolojisi_Benign_Hastalıklar_ve_Meme_Karsinomları",
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-01CF4E16",
+  "anki_guid": "NQWyhr9Ju",
+  "upstream_nid": 1794013141971,
+  "status": "raw",
+  "text": "Meme kanseri gelişimindeki en önemli iki temel epidemiyolojik risk faktörü {{c1::ileri yaş::Risk Faktörü}} ve {{c2::kadın cinsiyette olmak::Risk Faktörü}} unsurlarıdır.",
+  "spot": "Meme kanseri gelişiminde epidemiyolojik olarak en önemli iki temel risk faktörü",
+  "ayirici": [
+   {
+    "terim": "Erkek cinsiyet",
+    "aciklama": "Çok daha nadir görülür"
+   },
+   {
+    "terim": "Genç yaş",
+    "aciklama": "Risk düşüktür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-BAC46EFB",
+  "anki_guid": "I+c)_iV}i;",
+  "upstream_nid": 1794013141976,
+  "status": "raw",
+  "text": "Meme kanseri gelişim riskini azaltan koruyucu faktörler arasında {{c1::uzun laktasyon süresi::Koruyucu Faktör}} ve {{c2::düzenli egzersiz yapmak::Koruyucu Faktör}} bulunmaktadır.",
+  "spot": "Meme kanseri riskini azaltan fizyolojik ve yaşam tarzı faktörleri",
+  "ayirici": [
+   {
+    "terim": "Nulliparite",
+    "aciklama": "Riski artırır"
+   },
+   {
+    "terim": "Erken menarş",
+    "aciklama": "Riski artırır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-215E2F8E",
+  "anki_guid": "m!?v}l35X!",
+  "upstream_nid": 1794013141986,
+  "status": "raw",
+  "text": "Özellikle Hodgkin lenfoma nedeniyle genç yaşta {{c1::iyonize radyasyon::Cerrahi patoloji / Yaklaşım}} alan kadınlarda meme kanseri riski belirgin şekilde artmaktadır.",
+  "spot": "Erken yaşta iyonize radyasyona maruz kalmanın meme kanseri riskine etkisi",
+  "ayirici": [
+   {
+    "terim": "Uzun laktasyon",
+    "aciklama": "Riski azaltır"
+   },
+   {
+    "terim": "Egzersiz",
+    "aciklama": "Riski azaltır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-6FDF8C00",
+  "anki_guid": "68C(l!&5v",
+  "upstream_nid": 1794013171817,
+  "status": "raw",
+  "text": "Herediter meme kanseri tanısı alan kadınlarda en sık mutasyon saptanan gen {{c1::BRCA1::Cerrahi patoloji / Yaklaşım}}, ikinci sıklıkta mutasyon görülen ise {{c2::BRCA2::Cerrahi patoloji / Yaklaşım}} genidir.",
+  "spot": "Bu genler DNA onarım mekanizmalarında (homolog rekombinasyon) görev yapan kritik tümör baskılayıcılardır.",
+  "ayirici": [
+   {
+    "terim": "p53",
+    "aciklama": "Li-Fraumeni sendromu ile ilişkilidir"
+   },
+   {
+    "terim": "PTEN",
+    "aciklama": "Cowden sendromuna yol açar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::02_İmmünopatoloji_ve_Neoplazi::02_Neoplazi_Karsinogenez_Onkojenler_ve_Tümör_Süpresör_Genler",
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-C262E5B3",
+  "anki_guid": "IkDK`NMLt;",
+  "upstream_nid": 1794013171821,
+  "status": "raw",
+  "text": "Ataksi-telanjektazi sendromuna neden olan {{c1::ATM::Cerrahi patoloji / Yaklaşım}} gen mutasyonu ve ailesel meme kanseriyle ilişkili olan {{c2::CHEK2::Cerrahi patoloji / Yaklaşım}} geni meme kanseri riskini artırır.",
+  "spot": "Hücre döngüsü kontrolü ve DNA hasar yanıtında rol alan genlerin germline mutasyonları kansere yatkınlık yaratır.",
+  "ayirici": [
+   {
+    "terim": "BRAF",
+    "aciklama": "Melanom ve tiroid kanserleriyle ilişkilidir"
+   },
+   {
+    "terim": "STK11",
+    "aciklama": "Peutz-Jeghers sendromuna yol açar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-B9AB2AE7",
+  "anki_guid": "eYdH/,sac=",
+  "upstream_nid": 1794013171839,
+  "status": "raw",
+  "text": "BRCA-1 mutasyonu ile gelişen meme kanserleri genellikle histolojik olarak {{c1::kötü diferansiye::Histopatoloji}} ve hormon reseptörleri açısından {{c2::negatif::Hormon Reseptörü}} özellik gösterir.",
+  "spot": "Basal-like ve triple-negatif fenotipte seyreden bu tümörler yüksek grade ve yüksek S-faz fraksiyonuna sahiptir.",
+  "ayirici": [
+   {
+    "terim": "BRCA-2",
+    "aciklama": "Hormon reseptör pozitif ve iyi diferansiye tümörlerdir"
+   },
+   {
+    "terim": "Lobüler Kanser",
+    "aciklama": "Genellikle ER pozitiftir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-80E9497A",
+  "anki_guid": "Ih_7!];pX)",
+  "upstream_nid": 1794013171844,
+  "status": "raw",
+  "text": "BRCA-2 gen mutasyonu taşıyan ailelerde erkeklerde meme kanseri riski artarken, kadınlarda tümörler sıklıkla {{c1::hormon reseptörü pozitif::Cerrahi patoloji / Yaklaşım}} ve {{c2::erken yaşta bilateral::Klinik Özellik}} ortaya çıkar.",
+  "spot": "BRCA2 ilişkili kanserler BRCA1'e kıyasla daha yavaş proliferasyon hızı ve luminal fenotip sergiler.",
+  "ayirici": [
+   {
+    "terim": "BRCA1",
+    "aciklama": "Erkekte meme kanseri riski artışıyla ilişkili değildir"
+   },
+   {
+    "terim": "Sporadik",
+    "aciklama": "Genellikle tek taraflıdır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-69CF5CAD",
+  "anki_guid": "C)guK}aaWU",
+  "upstream_nid": 1794013171853,
+  "status": "raw",
+  "text": "Duktal karsinoma in situ (DCIS) tedavisinde meme koruyucu cerrahi uygulandığında, cerrahi sınırda tümör kalması durumunda nüksü önlemede {{c1::radyoterapi::Cerrahi patoloji / Yaklaşım}} yetersiz kalabilir ve {{c2::re-eksizyon::Cerrahi patoloji / Yaklaşım}} gerekebilir.",
+  "spot": "Negatif cerrahi sınır elde edilmesi yerel nüksü önlemede en kritik cerrahi prensiptir.",
+  "ayirici": [
+   {
+    "terim": "Aksiller Diseksiyon",
+    "aciklama": "DCIS rutin endikasyonu yoktur"
+   },
+   {
+    "terim": "Tamoksifen",
+    "aciklama": "ER pozitif olgularda adjuvan verilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::03_Meme_Patolojisi_Benign_Hastalıklar_ve_Meme_Karsinomları",
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-930079E5",
+  "anki_guid": "tPcVArhII9",
+  "upstream_nid": 1794013171862,
+  "status": "raw",
+  "text": "Multisentrik, mamografide yaygın mikrokalsifikasyonu olan büyük duktal karsinoma in situ (DCIS) olgularında standart cerrahi yaklaşım olarak {{c1::mastektomi::Cerrahi patoloji / Yaklaşım}} tercih edilir.",
+  "spot": "Yaygın hastalıklarda meme koruyucu cerrahi ile negatif sınır elde edilemeyeceği için mastektomi şarttır.",
+  "ayirici": [
+   {
+    "terim": "Lumpektomi",
+    "aciklama": "Küçük sınırlı lezyonlara yapılır"
+   },
+   {
+    "terim": "Aksiller Diseksiyon",
+    "aciklama": "DCIS için rutin yapılmaz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::03_Meme_Patolojisi_Benign_Hastalıklar_ve_Meme_Karsinomları",
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-36B76981",
+  "anki_guid": "k<^GfqdiYi",
+  "upstream_nid": 1794013171872,
+  "status": "raw",
+  "text": "Atipik duktal hiperplazi tanısı alan ve ek risk faktörü bulunmayan hastalarda en uygun yaklaşım {{c1::biyopsi alanının cerrahi eksizyonu::Fizyolojik mekanizma / Yapı}} ile lezyonun tamamen çıkarılmasıdır.",
+  "spot": "Atipik lezyonların ardında sıklıkla invaziv veya in situ kanser odağı bulunma ihtimali yüksek olduğundan eksizyon şarttır.",
+  "ayirici": [
+   {
+    "terim": "Klinik Takip",
+    "aciklama": "Atipide yetersiz kalır"
+   },
+   {
+    "terim": "Bilateral Mastektomi",
+    "aciklama": "Sadece yüksek genetik riske verilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-BFD9D237",
+  "anki_guid": "ev~75iF23f",
+  "upstream_nid": 1794013201777,
+  "status": "raw",
+  "text": "Meme kanseri tipleri arasında prognozu en iyi olan histopatolojik alt tip {{c1::tübüler karsinom::Meme kanseri tipi}} iken, en sık görülen ve en kötü prognoza sahip olan tip {{c2::infiltratif duktal karsinom skiröz tip::Meme kanseri tipi}} olarak bilinir.",
+  "spot": "Tübüler karsinom iyi diferansiye tübüler yapılardan oluşurken, skiröz tip yoğun desmoplastik stroma ve erken aksiller metastaz potansiyeli gösterir.",
+  "ayirici": [
+   {
+    "terim": "Medüller karsinom",
+    "aciklama": "Geniş lenfosit infiltrasyonu ile seyreder, prognozu ortadır."
+   },
+   {
+    "terim": "Müsinöz karsinom",
+    "aciklama": "Ekstrasellüler müsin birikimi ile karakterizedir, yaşlılarda yavaş büyür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-74E0771F",
+  "anki_guid": "Bi8SR+<j5>",
+  "upstream_nid": 1794013201787,
+  "status": "raw",
+  "text": "Meme kanserinde lobüler bileşen varlığı tümörün {{c1::multisentrik::Yayılım özelliği}} ve {{c2::bilateral::Yayılım özelliği}} gösterme eğilimini belirgin şekilde artırır.",
+  "spot": "İnvaziv lobüler karsinom histolojik olarak küçük, yuvarlak hücrelerin tek sıra halinde infiltrasyonu ile karakterize olup CDH1 mutasyonu ile ilişkilidir.",
+  "ayirici": [
+   {
+    "terim": "Tübüler karsinom",
+    "aciklama": "Tek odaklı ve iyi prognostiktir."
+   },
+   {
+    "terim": "Medüller karsinom",
+    "aciklama": "Genellikle tek taraflı ve sınırlı kitleler oluşturur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::03_Meme_Patolojisi_Benign_Hastalıklar_ve_Meme_Karsinomları",
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-07BB36F6",
+  "anki_guid": "peg`xjE@i6",
+  "upstream_nid": 1794013201791,
+  "status": "raw",
+  "text": "Meme kanserinin en sık görüldüğü kadran glandüler dokunun en yoğun bulunduğu {{c1::üst dış kadran::Anatomik konum}} bölgesidir.",
+  "spot": "Glandüler doku dağılımına paralel olarak malignitelerin yarıdan fazlası bu bölgede ve areola altı alanda yerleşir.",
+  "ayirici": [
+   {
+    "terim": "Alt iç kadran",
+    "aciklama": "Meme kanseri yerleşimi açısından daha seyrek görülen bir alandır."
+   },
+   {
+    "terim": "Santral kadran",
+    "aciklama": "Areola altı yerleşimli kitleleri ifade eder."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-B98427B0",
+  "anki_guid": "N?Lh)Hc0%{",
+  "upstream_nid": 1794013201805,
+  "status": "raw",
+  "text": "Meme kanseri tanısı geçmiş bir hastada gelişen sırtta şiddetli ağrı durumunda en değerli tanı yöntemlerinden biri {{c1::kemik sintigrafisi::Tanı yöntemi}} olup bu işlemde radyofarmasötik olarak {{c2::Tc-99m MDP::Radyofarmasötik}} kullanılır.",
+  "spot": "Osteoblastik aktivitenin ve kan akımının arttığı kemik metastazı odaklarında radyofarmasötik tutulumu belirgin şekilde yükselir.",
+  "ayirici": [
+   {
+    "terim": "Alkalen fosfataz",
+    "aciklama": "Metastazda yükselebilir ancak spesifik değildir."
+   },
+   {
+    "terim": "Lumbosakral grafi",
+    "aciklama": "Primer tetkiktir ancak küçük metastazları atlayabilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-36146077",
+  "anki_guid": "K|!y2VfM$D",
+  "upstream_nid": 1794013233642,
+  "status": "raw",
+  "text": "İnflamatuvar meme kanserinde görülen portakal kabuğu görünümü dermisteki {{c1::lenfatik kanalların tümör hücreleriyle tıkanması::Klinik tablo / Hastalık}} sonucunda gelişen {{c2::permeasyon yayılımı::Cerrahi patoloji / Yaklaşım}} ile ortaya çıkar.",
+  "spot": "T4d evresinde dermal lenfatiklerin tümörle tıkanması ödem ve eriteme yol açar.",
+  "ayirici": [
+   {
+    "terim": "Mastit",
+    "aciklama": "Benzer klinik bulgu verebilir ancak bakteriyel kökenlidir"
+   },
+   {
+    "terim": "Dermal biyopsi",
+    "aciklama": "Tanı için altın standarttır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::03_Meme_Patolojisi_Benign_Hastalıklar_ve_Meme_Karsinomları",
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-E447003E",
+  "anki_guid": "P`r!aDJ|G,",
+  "upstream_nid": 1794013233648,
+  "status": "raw",
+  "text": "Lokal ilerlemiş inflamatuvar meme kanseri tedavisinde cerrahi öncesi ilk tercih edilen sistemik yaklaşım {{c1::neoadjuvan kemoterapi::Cerrahi patoloji / Yaklaşım}} uygulamasıdır ve bu rejimde sıklıkla {{c2::antrasiklin::Cerrahi patoloji / Yaklaşım}} bazlı ajanlar kullanılır.",
+  "spot": "Evre III hastaların yönetiminde tümör yükünü azaltmak amacıyla neoadjuvan tedavi şarttır.",
+  "ayirici": [
+   {
+    "terim": "Meme koruyucu cerrahi",
+    "aciklama": "İnflamatuvar tipde kontrendikedir"
+   },
+   {
+    "terim": "Doğrudan mastektomi",
+    "aciklama": "İlk seçenek değildir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-B164B2DA",
+  "anki_guid": "f,I>=jWvv{",
+  "upstream_nid": 1794013233657,
+  "status": "raw",
+  "text": "Meme kanseri evrelemesinde göğüs duvarına veya deriye direkt yaylım gösteren ancak pektoralis kası tutulumu olmayan tümörler {{c1::T4a::Cerrahi patoloji / Yaklaşım}} olarak sınıflandırılırken, ödem ve ülserasyon varlığı {{c2::T4b::Cerrahi patoloji / Yaklaşım}} kategorisindedir.",
+  "spot": "T4 alt tipleri meme kanserinin lokal yayılım derecesini belirler.",
+  "ayirici": [
+   {
+    "terim": "T4c",
+    "aciklama": "T4a ve T4b birlikte varlığı"
+   },
+   {
+    "terim": "T4d",
+    "aciklama": "İnflamatuvar meme kanseri"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-2998FB2A",
+  "anki_guid": "OD[!{OiG6V",
+  "upstream_nid": 1794013233662,
+  "status": "raw",
+  "text": "Meme kanseri lenf nodu evrelemesinde aynı tarafta klinikte saptanmamış internal mammaria lenf nodu metastazı ile birlikte mobil aksiller lenf nodu varlığı {{c1::N2a::Cerrahi patoloji / Yaklaşım}} olarak kabul edilir.",
+  "spot": "N2 evresi fikse veya internal mammaria tutulumlarını kapsar.",
+  "ayirici": [
+   {
+    "terim": "N1",
+    "aciklama": "Mobil aynı taraf aksiller lenf nodu"
+   },
+   {
+    "terim": "N3",
+    "aciklama": "İnfraklaviküler veya suklaviküler tutulum"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-2C09CB1A",
+  "anki_guid": "hTyXCA:-9+",
+  "upstream_nid": 1794013233667,
+  "status": "raw",
+  "text": "Erken evre meme kanserinde hastanın yaşına bakılmaksızın kontrendikasyon bulunmadığı sürece öncelikli cerrahi yaklaşım {{c1::meme koruyucu cerrahi::Fizyolojik mekanizma / Yapı}} uygulamak ve ardından {{c2::radyoterapi::Cerrahi patoloji / Yaklaşım}} vermektir.",
+  "spot": "MKC oncaksızsa olmazı radyoterapidir; lokal nüksü önler.",
+  "ayirici": [
+   {
+    "terim": "Modifiye radikal mastektomi",
+    "aciklama": "MKC yapılamayan durumlarda tercih edilir"
+   },
+   {
+    "terim": "Sadece eksizyon",
+    "aciklama": "RT eklenmezse nüks riski artar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-CC30EB5A",
+  "anki_guid": "mE/^+`:e2#",
+  "upstream_nid": 1794013233675,
+  "status": "raw",
+  "text": "Gebeliğin birinci trimesterinde meme kanseri saptanan hastalarda teratojenite riskinden dolayı {{c1::kemoterapi::Cerrahi patoloji / Yaklaşım}} kontrendikedir, bu dönemde uygun yaklaşım {{c2::cerrahi::Fizyolojik mekanizma / Yapı}} tedavidir.",
+  "spot": "Organogenez evresi olan ilk 3 ayda sitotoksik ajanlardan kaçınılır.",
+  "ayirici": [
+   {
+    "terim": "İkinci ve üçüncü trimester",
+    "aciklama": "Neoadjuvan kemoterapi güvenle uygulanabilir"
+   },
+   {
+    "terim": "Radyoterapi",
+    "aciklama": "Doğum sonrası döneme bırakılır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-F5153104",
+  "anki_guid": "o%,;Pi~?s[",
+  "upstream_nid": 1794013233681,
+  "status": "raw",
+  "text": "Modifiye radikal mastektomi ameliyatında memenin glandüler dokusu ve meme başı kompleksi çıkarılırken, operasyonda {{c1::pektoralis majör kası::Kas}} korunur ancak üzerindeki {{c2::fasya::Cerrahi patoloji / Yaklaşım}} çıkarılır.",
+  "spot": "Modifiye radikal mastektomide meme dokusu uzaklaştırılırken omuz hareketleri için pektoralis majör korunur.",
+  "ayirici": [
+   {
+    "terim": "Radikal Mastektomi",
+    "aciklama": "Pektoralis majör ve minör kaslarının tamamen çıkarıldığı ameliyattır."
+   },
+   {
+    "terim": "Meme Koruyucu Cerrahi",
+    "aciklama": "Sadece tümörlü dokunun çıkarılıp memenin korunduğu yaklaşımdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-041743D0",
+  "anki_guid": "c$W$Yr%x1P",
+  "upstream_nid": 1794013233685,
+  "status": "raw",
+  "text": "Mastektomi sonrası erken dönemde en sık görülen cerrahi yara komplikasyonu {{c1::seroma::Cerrahi patoloji / Yaklaşım}} olup, sıklıkla cilt fleplerinin altında veya aksiller bölgede {{c2::fleplerin altında sıvı birikimi::Cerrahi patoloji / Yaklaşım}} ile gelişir.",
+  "spot": "Ölü boşluk kalması ve lenfatik sızıntılar seromaya zemin hazırlar.",
+  "ayirici": [
+   {
+    "terim": "Hematom",
+    "aciklama": "Kanama bulgusu ve ekimoz yapar"
+   },
+   {
+    "terim": "Yara ayrışması",
+    "aciklama": "Sütür hatlarının açılmasıdır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-ADF7023A",
+  "anki_guid": "sJ0+<G]p@3",
+  "upstream_nid": 1794013261795,
+  "status": "raw",
+  "text": "Modifiye radikal mastektomi sonrasında kolun yukarı kaldırılamaması ve scapulanın dışarı fırlaması durumunda {{c1::N. thoracicus longus::Cerrahi patoloji / Yaklaşım}} yaralanması ve bu sinirin innüte ettiği {{c2::M. serratus anterior::Cerrahi patoloji / Yaklaşım}} disfonksiyonu düşünülmelidir.",
+  "spot": "N. thoracicus longus lezyonunda serratus anterior kasının felcine bağlı kanat scapula (winged scapula) gelişir.",
+  "ayirici": [
+   {
+    "terim": "N. thoracodorsalis",
+    "aciklama": "M. latissimus dorsi'yi innerve eder, kolun addüksiyonunu sağlar."
+   },
+   {
+    "terim": "N. intercostobrachialis",
+    "aciklama": "Aksiller disseksiyonda kesilirse üst kolun medial yüzünde duyu kaybı olur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::09_Kraniyal_Sinirler_ve_Periferik_Sinir_Pleksusları::03_Plexus_Cervicalis_ve_Plexus_Brachialis_Üst_Ekstremite_Sinirleri",
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-0098C897",
+  "anki_guid": "B8OJv?$gF;",
+  "upstream_nid": 1794013261800,
+  "status": "raw",
+  "text": "Aksiller disseksiyon sırasında yanlışlıkla kesilmesiyle üst kolun medyal yüzünün duyusunu ortadan kaldıran sinir {{c1::N. intercostobrachialis::Cerrahi patoloji / Yaklaşım}} yapısıdır.",
+  "spot": "İkinci intercostal sinirin lateral dalı olan bu yapı aksilla cerrahisinde en sık zedelenen duyusal sinirdir.",
+  "ayirici": [
+   {
+    "terim": "N. thoracicus longus",
+    "aciklama": "M. serratus anterior innervasyonu."
+   },
+   {
+    "terim": "N. thoracodorsalis",
+    "aciklama": "M. latissimus dorsi innervasyonu."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-94A9E8E3",
+  "anki_guid": "eQ#O1*ww8.",
+  "upstream_nid": 1794013261809,
+  "status": "raw",
+  "text": "Hormon tedavisi uygulanabilmesi için meme kanserinde aranan en önemli histopatolojik kriter {{c1::tür hücrelerinin hormon reseptör durumu::Kriter}} varlığıdır.",
+  "spot": "Östrojen ve progesteron reseptör pozitifliği hormonal tedaviye yanıtın en güçlü öngördürücüsüdür.",
+  "ayirici": [
+   {
+    "terim": "Kanserin türü ve lokalizasyonu",
+    "aciklama": "Tedavi seçiminde reseptör durumu kadar belirleyici değildir."
+   },
+   {
+    "terim": "Hastanın yaşı",
+    "aciklama": "Menopoz durumunu belirler ancak doğrudan reseptör yerine geçmez."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-872E0A93",
+  "anki_guid": "n|]nSPI|(",
+  "upstream_nid": 1794013261814,
+  "status": "raw",
+  "text": "Premenopozal meme kanserli hastalarda hormon tedavisinde en sık tercih edilen selektif östrojen reseptör modülatörü {{c1::Tamoksifen::Cerrahi patoloji / Yaklaşım}} ajanıdır.",
+  "spot": "Tamoksifen meme dokusunda zayıf östrojen antagonistiyken endometriyumda agonist etki gösterir.",
+  "ayirici": [
+   {
+    "terim": "Letrozol ve anastrozol",
+    "aciklama": "Aromatase inhibitörleridir, postmenopozal dönemde kullanılır."
+   },
+   {
+    "terim": "Aminoglutetimid",
+    "aciklama": "Adrenal baskılayıcı ajandır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-1B8166B9",
+  "anki_guid": "p%_#,o6c[J",
+  "upstream_nid": 1794013261824,
+  "status": "raw",
+  "text": "Meme kanserinde meme derisinde satellit nodül varlığı veya meme derisine tama yakın ödem tablosu {{c1::T4 b::Evre}} lokal ileri evre kriteridir.",
+  "spot": "T4 evresi göğüs duvarına invazyon veya deri bulgularını (ödem, satellit nodül, inflamatuvar kanser) kapsar.",
+  "ayirici": [
+   {
+    "terim": "T1",
+    "aciklama": "2 cm'den küçük tümör."
+   },
+   {
+    "terim": "T2",
+    "aciklama": "2-5 cm arası tümör."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-8D3BD693",
+  "anki_guid": "r9rs&#ytUG",
+  "upstream_nid": 1794013261828,
+  "status": "raw",
+  "text": "Meme kanseri evrelemesinde evre III A, III B ve III C olarak tanımlanan kategorilerin genel adı {{c1::lokal ileri meme kanseri::Evre}} tablosudur.",
+  "spot": "Lokal ileri evre meme kanserleri genellikle neoadjuvan kemoterapi ile tedavi edilir.",
+  "ayirici": [
+   {
+    "terim": "Evre I ve II",
+    "aciklama": "Erken evre meme kanserleridir."
+   },
+   {
+    "terim": "Evre IV",
+    "aciklama": "Uzak metastatik evredir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-85669C77",
+  "anki_guid": "flpR@j.tA8",
+  "upstream_nid": 1794013261833,
+  "status": "raw",
+  "text": "Meme kanserinde her türlü tedaviden sonra dahi en sık görülen uzak organ metastaz yeri {{c1::kemik::Kemik yapı / Oluşum}} dokusudur.",
+  "spot": "Kemik metastazları osteolitik karakterdedir ve ağrılı durumlarda palyatif radyoterapi uygulanır.",
+  "ayirici": [
+   {
+    "terim": "Karaciğer ve akciğer",
+    "aciklama": "Sık görülen diğer metastaz bölgeleridir."
+   },
+   {
+    "terim": "Beyin ve adrenal",
+    "aciklama": "Daha nadir metastaz yerleridir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-841E5FB1",
+  "anki_guid": "H,Re[`,k*X",
+  "upstream_nid": 1794013261838,
+  "status": "raw",
+  "text": "Meme kanserinde prognozu belirleyen en önemli ve güçlü faktör {{c1::aksiller lenf nodu durumu::Lenf nodu / Lenfatik yapı}} varlığıdır.",
+  "spot": "Aksiller lenf nodu tutulumunun varlığı ve sayısı sağkalımı doğrudan etkileyen birincil prognostik kriterdir.",
+  "ayirici": [
+   {
+    "terim": "Tümör boyutu",
+    "aciklama": "İkinci derecede önemli anatomik faktördür."
+   },
+   {
+    "terim": "Histolojik grade",
+    "aciklama": "Tümörün biyolojik agresifliğini gösterir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-21A733A0",
+  "anki_guid": "I}|+1ux2V,",
+  "upstream_nid": 1794013261842,
+  "status": "raw",
+  "text": "Klinefelter sendromunda görülen primer testiküler yetmezlik tablosunda östrojene bağlı olarak {{c1::jinekomasti ve meme kanseri riski::Cerrahi patoloji / Yaklaşım}} artışı izlenir.",
+  "spot": "Klinefelter sendromu (XXY) erkeklerde meme kanseri gelişme riskini artıran en bilinen kromozomal bozukluktur.",
+  "ayirici": [
+   {
+    "terim": "Travma",
+    "aciklama": "Erkeklerde meme kanseri için risk faktörü değildir."
+   },
+   {
+    "terim": "Seminom",
+    "aciklama": "Jinekomastiye yol açabilir ancak primer meme kanseri riski Klinefelter kadar net değildir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-17D08F8F",
+  "anki_guid": "n#h{3zqM)r",
+  "upstream_nid": 1794013291612,
+  "status": "raw",
+  "text": "Aksillanın apeksini belirleyen anatomik sınır {{c1::kostaklaviküler ligament::Cerrahi patoloji / Yaklaşım}} olarak kabul edilir.",
+  "spot": "Aksiller diseksiyon ve cerrahi sınır belirlemede apeks bölgesi kostaklaviküler ligament ile sınırlıdır.",
+  "ayirici": [
+   {
+    "terim": "1. Kostaklaviküler ligament",
+    "aciklama": "Aksilla üst sınır"
+   },
+   {
+    "terim": "Pektoralis minor",
+    "aciklama": "Aksiller seviye sınıflandırması sınırı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-DF312CDA",
+  "anki_guid": "jq-<Swd%4P",
+  "upstream_nid": 1794013291649,
+  "status": "raw",
+  "text": "Herediter meme kanseri sendromlarından olan {{c1::Li-Fraumeni sendromu::Genetik Sendrom}} otozomal dominant geçiş gösterir ve bozukluk gösteren gen {{c2::p53::Cerrahi patoloji / Yaklaşım}} mutasyonudur.",
+  "spot": "Germline p53 mutasyonu ile karakterize bu sendromda meme kanseri yanı sıra sarkom ve lösemi riski artmıştır.",
+  "ayirici": [
+   {
+    "terim": "BRCA1",
+    "aciklama": "17q kromozomu"
+   },
+   {
+    "terim": "p53",
+    "aciklama": "Li-Frauenia sendromu genetik temeli"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::02_İmmünopatoloji_ve_Neoplazi::02_Neoplazi_Karsinogenez_Onkojenler_ve_Tümör_Süpresör_Genler",
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-E4D19C99",
+  "anki_guid": "B=%^<L/s(,",
+  "upstream_nid": 1794013291656,
+  "status": "raw",
+  "text": "BRCA-1 gen mutasyonu {{c1::17q12-21::Genetik Lokus}} bölgesinde yer alırken, BRCA-2 gen mutasyonu {{c2::13q12-13::Genetik Lokus}} kromozomunda yer alır.",
+  "spot": "Meme kanseriyle ilişkili BRCA genleri farklı kromozomlarda yerleşen önemli tümör baskılayıcılardır.",
+  "ayirici": [
+   {
+    "terim": "BRCA-1 Geni",
+    "aciklama": "On yedinci kromozomun uzun kolunda yer alan mutasyon bölgesidir."
+   },
+   {
+    "terim": "BRCA-2 Geni",
+    "aciklama": "On üçüncü kromozom üzerinde yerleşen kalıtsal meme kanseri genidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-833C1D6E",
+  "anki_guid": "L-o),ZDN7e",
+  "upstream_nid": 1794013291684,
+  "status": "raw",
+  "text": "AJCC evreleme sistemine göre T4d olarak sınıflandırılan klinik tablo {{c1::inflamatuar meme kanseri::Klinik Tablo}} olarak adlandırılır.",
+  "spot": "Cilt tutulumu, portakal kabuğu görünümü ve yaygın ödem ile karakterize çok agresif bir meme kanseri formudur.",
+  "ayirici": [
+   {
+    "terim": "T4d",
+    "aciklama": "İnflamatuar meme kanseri"
+   },
+   {
+    "terim": "T1-T2",
+    "aciklama": "Ernek evre kitleler"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-D2028A95",
+  "anki_guid": "C.Y|7TW#A{",
+  "upstream_nid": 1794013291713,
+  "status": "raw",
+  "text": "Erkek meme kanseri risk faktörleri arasında en önemlilerden biri {{c1::Klinefelter sendromu::Genetik Sendrom}} olup meme kanseri riski belirgin artmıştır.",
+  "spot": "Östrojen/androjen oranının bozulduğu Klinefelter sendromunda erkeklerde meme kanseri insidansı katbekat yüksektir.",
+  "ayirici": [
+   {
+    "terim": "Klinefelter sendromu",
+    "aciklama": "XXY karyotipi, artmış meme kanseri"
+   },
+   {
+    "terim": "Testiküler feminizasyon",
+    "aciklama": "Androjen duyarsızlığı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-074EE4AB",
+  "anki_guid": "Jh=tI`,Khp",
+  "upstream_nid": 1794013321796,
+  "status": "raw",
+  "text": "İnflamatuvar meme kanseri varlığı, {{c1::sentinel lenf nodu biyopsisi::Lenf nodu / Lenfatik yapı}} yapılması için kesin {{c2::kontrendikasyon::Cerrahi patoloji / Yaklaşım}} oluşturan durumlardan biridir.",
+  "spot": "İnflamatuvar meme kanserinde lenfatik tutulum yaygın olduğu ve tümör embolileri nedeniyle sentinel lenf nodu doğru sonuç vermez.",
+  "ayirici": [
+   {
+    "terim": "Sentinel Biyopsi Kontrendikasyonları",
+    "aciklama": "İnflamatuvar kanser, geniş lokal eksizyon sınırlarının tutulumu"
+   },
+   {
+    "terim": "Doğru Yaklaşım",
+    "aciklama": "Modifiye radikal mastektomi ve sistemik tedavi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-15A3BE6D",
+  "anki_guid": "s6{OgxIND?",
+  "upstream_nid": 1794013321800,
+  "status": "raw",
+  "text": "Meme koruyucu cerrahi planlanan hastalarda yaygın malign görünürlü mikrokalsifikasyon saptanması {{c1::cerrahi sınır pozitifliği::Sinir / Nöral yapı}} ve {{c2::lokal nüks::Cerrahi patoloji / Yaklaşım}} riskini artıran bir durumdur.",
+  "spot": "Mikrokalsifikasyonlar in situ komponentin yayılımını gösterir, tek odaklı çıkarım sınırda tümör kalmasına neden olabilir.",
+  "ayirici": [
+   {
+    "terim": "Mikrokalsifikasyon",
+    "aciklama": "İnsitu karsinom yayılım bulgusu"
+   },
+   {
+    "terim": "Meme Koruyucu Cerrahi",
+    "aciklama": "Geniş lokal eksizyon ve radyoterapi kombinasyonu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-7F9D1B0B",
+  "anki_guid": "hktB/7aF.T",
+  "upstream_nid": 1794013321805,
+  "status": "raw",
+  "text": "Meme koruyucu cerrahi sonrasında hastaya mutlaka {{c1::radyoterapi::Cerrahi patoloji / Yaklaşım}} uygulanmalı ve östrojen reseptör pozitifliğinde {{c2::tamoksifen::Cerrahi patoloji / Yaklaşım}} kullanılmalıdır.",
+  "spot": "Meme koruyucu cerrahide radyoterapi lokal nüks oranını mastektomi düzeyine düşürür, hormon duyarlılığında tamoksifen adjuvan koruma sağlar.",
+  "ayirici": [
+   {
+    "terim": "Radyoterapi",
+    "aciklama": "Meme koruyucu cerrahinin vazgeçilmez parçasıdır"
+   },
+   {
+    "terim": "Tamoksifen",
+    "aciklama": "Hormon duyarlı tümörlerde 5 yıl süreyle verilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-43230B2E",
+  "anki_guid": "Puppm&d)y|",
+  "upstream_nid": 1794013321810,
+  "status": "raw",
+  "text": "Yedi santim çapında ve göğüs duvarına infiltre meme kanseri olan hastada öncelikle {{c1::neoadjuvan kemoterapi::Cerrahi patoloji / Yaklaşım}} uygulanması tercih edilmelidir.",
+  "spot": "Büyük boyutlu ve inoperabl kitlelerde neoadjuvan tedavi ile tümör küçültülerek cerrahi şans ve meme koruma imkanı artırılır.",
+  "ayirici": [
+   {
+    "terim": "Neoadjuvan Tedavi",
+    "aciklama": "Cerrahi öncesi tümör boyutunu küçültür"
+   },
+   {
+    "terim": "İnoperabl Kitle",
+    "aciklama": "Göğüs duvarı fiksasyonu olan ileri evre tümörler"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-BEBEE722",
+  "anki_guid": "kl=`hf^n>E",
+  "upstream_nid": 1794013321814,
+  "status": "raw",
+  "text": "Meme kanseri kemopresitasyonunda veya koruyucu amaçla kullanılan ajanlardan biri {{c1::tamoksifen::Cerrahi patoloji / Yaklaşım}} olup uzun kullanımda {{c2::trombositopeni::Cerrahi patoloji / Yaklaşım}} ve oküler toksisite yapabilir.",
+  "spot": "Selektif östrojen reseptör modülatörü olan tamoksifen tromboemboli ve endometrial hiperplazi riskini artırır.",
+  "ayirici": [
+   {
+    "terim": "Tamoksifen Yan Etkileri",
+    "aciklama": "Menopozal semptomlar, tromboemboli"
+   },
+   {
+    "terim": "Trastuzumab",
+    "aciklama": "HER-2 pozitif tümörlerde kullanılan monoklonal antikor"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi",
+   "tus_king::10_Kadin_Dogum::04_Jinekolojik_Onkoloji::02_Endometrial_Hiperplazi_Endometrium_Kanseri_ve_Uterus_Sarkomları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-9527C4EF",
+  "anki_guid": "vf$0_+_rBU",
+  "upstream_nid": 1794013321819,
+  "status": "raw",
+  "text": "Meme kanserine bağlı gelişen leptomeningeal metastazlarda klinikte en sık izlenen bulgu {{c1::bacaklarda güçsüzlük::Cerrahi patoloji / Yaklaşım}} ve ağrıdır.",
+  "spot": "Leptomeningeal tutulum sinir köklerini ve spinal kordu irrite ederek motor ve duyusal kayıplara neden olur.",
+  "ayirici": [
+   {
+    "terim": "Leptomeningeal Metastaz",
+    "aciklama": "Bacaklarda güçsüzlük ve ağrı"
+   },
+   {
+    "terim": "Epidural Metastaz",
+    "aciklama": "Spinal kord basısı ve parapleji riski"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-5A7F8DD0",
+  "anki_guid": "n=ZIg>fE$k",
+  "upstream_nid": 1794013321823,
+  "status": "raw",
+  "text": "Meninks ve serozal yüzeylere metastaz yapma eğilimi diğer meme kanserlerine oranla en fazla olan tip {{c1::lobüler karsinom::Cerrahi patoloji / Yaklaşım}} türüdür.",
+  "spot": "İnvasive lobüler karsinom hücreleri E-kadherin kaybı nedeniyle tekli diziler halinde yayılır ve serozal metastaz yapar.",
+  "ayirici": [
+   {
+    "terim": "Lobüler Karsinom",
+    "aciklama": "Serozal ve meninks metastazı sık"
+   },
+   {
+    "terim": "Duktal Karsinom",
+    "aciklama": "En sık görülen meme kanseri alt tipi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-BD423FDC",
+  "anki_guid": "CA0,/LI/Hi",
+  "upstream_nid": 1794013321828,
+  "status": "raw",
+  "text": "Meme kanserinde bazal-like moleküler alt tipin ayırt edici özelliği östrojen, progesteron ve HER-2 reseptörlerinin genellikle {{c1::negatif::Cerrahi patoloji / Yaklaşım}} olmasıdır.",
+  "spot": "Triple negatif olarak da bilinen bazal-like tümörler yüksek grade ve yüksek proliferasyon hızı gösterir.",
+  "ayirici": [
+   {
+    "terim": "Bazal-like Tip",
+    "aciklama": "Triple negatif, yüksek grade"
+   },
+   {
+    "terim": "Trastuzumab Tedavisi",
+    "aciklama": "HER-2 pozitif vakalarda etkindir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-AF70B706",
+  "anki_guid": "w<hOw>8D|u",
+  "upstream_nid": 1794013321837,
+  "status": "raw",
+  "text": "Meme cerrahisi veya aksiller diseksiyon sonrasında kolun üst iç kısmında hissizlik oluşması {{c1::n. intercostobrachialis::Cerrahi patoloji / Yaklaşım}} sinirinin zedelendiğini gösterir.",
+  "spot": "Bu duyu siniri aksiller diseksiyon esnasında cerrahi alan içinden geçer ve sıklıkla koterizasyonla hasarlanır.",
+  "ayirici": [
+   {
+    "terim": "N. intercostobrachialis",
+    "aciklama": "Kol üst iç yüz duyu kusuru"
+   },
+   {
+    "terim": "N. thoracoposterior",
+    "aciklama": "Latissimus dorsi innervasyonu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-24CDEAD7",
+  "anki_guid": "n)*w$AFyw$",
+  "upstream_nid": 1794013321851,
+  "status": "raw",
+  "text": "Boyunda dil hareketiyle mobilize olan orta hat kitlelerinde en sık konjenital anomalilerden biri olan {{c1::tiroglossal kanal kisti::Delik / Geçit / Kanal}} düşünülmelidir.",
+  "spot": "Tiroglossal kanal kistlerinin tedavisinde nüksü önlemek için hiyoit kemiğin orta kısmının da çıkarıldığı sistrunk ameliyatı uygulanır.",
+  "ayirici": [
+   {
+    "terim": "Sistrunk Ameliyatı",
+    "aciklama": "Tiroglossal kanal kisti tedavisidir"
+   },
+   {
+    "terim": "Ektopik Tiroid",
+    "aciklama": "En sık dil kökünde lingual tiroid görülür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-80117A08",
+  "anki_guid": "E>){u+T%Yb",
+  "upstream_nid": 1794013351600,
+  "status": "raw",
+  "text": "Ciddi Graves oftalmopatisi varlığı {{c1::radyoaktif iyot tedavisi::Cerrahi patoloji / Yaklaşım}} için kontrast oluşturur çünkü bu yaklaşım göz bulgularını {{c2::ağırlaştırabilir::Komplikasyon}}.",
+  "spot": "Radyoaktif iyot tedavisi serbest kalan tiroid antijenleri nedeniyle göz bulgularını kötüleştirebilir.",
+  "ayirici": [
+   {
+    "terim": "Tiroidektomi",
+    "aciklama": "Göz bulgularını artırmayan alternatif cerrahi tedavi seçeneğidir."
+   },
+   {
+    "terim": "Antitiroid İlaçlar",
+    "aciklama": "Tiroid hormon sentezini baskılayan medikal tedavi yöntemidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-F5B0CA23",
+  "anki_guid": "LQ^R$:J~L?",
+  "upstream_nid": 1794013414382,
+  "status": "raw",
+  "text": "Tiroid bezine en sık metastaz yapan uzak organ malignitesi {{c1::bronkojenik karsinom::Kanser}}, berrak hücreli renal karsinom, meme kanseri ve malign melanomdur.",
+  "spot": "Tiroid bezinin zengin vasküler yapısı, uzak organlardan gelen metastatik hücrelerin yerleşmesini kolaylaştırır.",
+  "ayirici": [
+   {
+    "terim": "Primer tiroid lenfoması",
+    "aciklama": "Hızlı büyüyen kitle ile gelen primer malignite."
+   },
+   {
+    "terim": "Anaplastik karsinom",
+    "aciklama": "Tiroidin en agresif ve hızlı seyirli malignitesidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::02_Tübülointerstisyel_Kistik_ve_Tümöral_Böbrek_Mesane_Patolojisi",
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-52E75776",
+  "anki_guid": "x*r=j-&(s)",
+  "upstream_nid": 1794014071679,
+  "status": "raw",
+  "text": "Batın içerisindeki iskemik ağrılar genellikle {{c1::diffüz ve kötü lokalize::Ağrı Özelliği}} karakterlidir; düz kas ihtiva eden organların lümen tıkanıklığında ise {{c2::kolik tarzda::Ağrı Özelliği}} ağrı görülür.",
+  "spot": "Viseral periton uyarırları otonom sinir sistemi yoluyla merkezi sisteme iletilir.",
+  "ayirici": [
+   {
+    "terim": "İnflamatuar ağrı",
+    "aciklama": "Somatik sinirlerle iletilip iyi lokalize edilir."
+   },
+   {
+    "terim": "Nöropatik ağrı",
+    "aciklama": "Sinir dokusunun hasarından kaynaklanır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-90B56607",
+  "anki_guid": "GEkX`QInk+",
+  "upstream_nid": 1794014315021,
+  "status": "raw",
+  "text": "Midede en sık rastlanan malign tümör grubu {{c1::adenokarsinom::Mide Tümörü}}, ikinci sıklıkta görülen malignite ise {{c2::lenfoma::Mide Tümörü}} olarak izlenir.",
+  "spot": "Epitel kökenli tümörler tüm mide kanserlerinin çok büyük kısmını oluşturur.",
+  "ayirici": [
+   {
+    "terim": "GİST",
+    "aciklama": "Stromal kökenlidir"
+   },
+   {
+    "terim": "Karsinoid tümör",
+    "aciklama": "Nöroendokrin kökenlidir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-53E425B1",
+  "anki_guid": "Jr)V!R]UJ_",
+  "upstream_nid": 1794014315026,
+  "status": "raw",
+  "text": "Modifiye Johnson sınıflandırmasında prepilorik veya pilor kanalına yerleşen peptik ülserler {{c1::Tip 3::Johnson Sınıflaması}} olarak kategorize edilir.",
+  "spot": "Yüksek asit seviyeleri ile karakterize cerrahi tedavi gerektirebilen ülserlerdir.",
+  "ayirici": [
+   {
+    "terim": "Tip 4",
+    "aciklama": "Kardiya civarı yerleşim"
+   },
+   {
+    "terim": "Tip 5",
+    "aciklama": "İlaç kullanımına bağlı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-1376962F",
+  "anki_guid": "NJzdiV#Tyt",
+  "upstream_nid": 1794014617094,
+  "status": "raw",
+  "text": "Gastrointestinal stromal tümörlerin (GIST) tedavisinde rutin lenf nodu diseksiyonuna gerek yoktur çünkü bu tümörler sıklıkla {{c1::hematojen::Yaylım yolu}} yolla metastaz yapar.",
+  "spot": "GIST olgularında lenfatik metastaz son derece nadirdir; bu nedenle cerrahi tedavi temiz sınırla rezeksiyondur.",
+  "ayirici": [
+   {
+    "terim": "Lenfatik yayılım",
+    "aciklama": "Adenokarsinomlarda baskın yol"
+   },
+   {
+    "terim": "Peritoneal yayılım",
+    "aciklama": "İntraabdominal yaygın nüks şekli"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-654AF59A",
+  "anki_guid": "oH}tQW=qwC",
+  "upstream_nid": 1794014651746,
+  "status": "raw",
+  "text": "Gastroözofageal bileşke hizasında sağ vagus siniri {{c1::posterior::Anatomik Konum}} yüzde yer alırken, kriminal sinir olarak bilinen yapı {{c2::sağ vagus dalı::Cerrahi patoloji / Yaklaşım}} olarak tanımlanır.",
+  "spot": "Sağ vagus siniri mide arkasında seyrederken, cerrahi sırasında gözden kaçan dalı komplikasyon yaratır.",
+  "ayirici": [
+   {
+    "terim": "Sol vagus",
+    "aciklama": "Midenin ön yüzünde seyreder, anterior trunkusu oluşturur."
+   },
+   {
+    "terim": "Hepatik dal",
+    "aciklama": "Sağ vagustan ayrılır, cerrahide korunması kritiktir."
+   }
+  ],
+  "kodlama": "Kriminal sinir = Gözden kaçarsa suçludur.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-19028537",
+  "anki_guid": "pTIv`zm&Xj",
+  "upstream_nid": 1794014651773,
+  "status": "raw",
+  "text": "Gastrointestinal stromal tümörlerin (GIST) tanı ve tedavisinde en önemli yol gösterici immünohistokimyasal belirteç {{c1::c-KIT (CD 117)::Cerrahi patoloji / Yaklaşım}} molekülüdür.",
+  "spot": "C-KIT reseptörünün aşırı ekspresyonu GIST tümörlerinin temel patogenezini oluşturur.",
+  "ayirici": [
+   {
+    "terim": "CD34",
+    "aciklama": "GIST vakalarının çoğunda pozitiftir ancak spesifik değildir."
+   },
+   {
+    "terim": "S-100",
+    "aciklama": "Schwannomlarda pozitiftir, GIST ile karışabilir."
+   }
+  ],
+  "kodlama": "GIST = KIT (117).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-0EAD961E",
+  "anki_guid": "Orc}t17`[F",
+  "upstream_nid": 1794014651874,
+  "status": "raw",
+  "text": "C-KIT pozitif metastatik veya yüksek riskli gastrointestinal stromal tümörlerin tedavisinde kullanılan hedefe yönelik ajan {{c1::imatinib::Cerrahi patoloji / Yaklaşım}} olarak adlandırılır.",
+  "spot": "İmatinib, tirozin kinaz inhibitörü olarak C-KIT sinyal yolunu bloke ederek tümör büyümesini durdurur.",
+  "ayirici": [
+   {
+    "terim": "Trastuzumab",
+    "aciklama": "HER2 pozitif mide kanserlerinde kullanılır."
+   },
+   {
+    "terim": "5-FU",
+    "aciklama": "Geleneksel kemoterapötik, GIST tedavisinde yeri yoktur."
+   }
+  ],
+  "kodlama": "İmatinib = KIT inhibitörü.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-F0D1FE97",
+  "anki_guid": "RgprjEleoN",
+  "upstream_nid": 1794014671788,
+  "status": "raw",
+  "text": "Morbid obezitenin cerrahi tedavisinde mutlak kontrendikasyon oluşturan psikososyal durumlar arasında {{c1::alkol bağımlılığı::Psikososyal Durum}} öncelikli sınırlamalardandır.",
+  "spot": "Kontrolsüz alkol veya madde bağımlılığı, postoperatif uyum ve beslenme takibini imkansız kılar.",
+  "ayirici": [
+   {
+    "terim": "Yeme Bozukluğu",
+    "aciklama": "Psikiyatrik değerlendirme sonrası cerrahiye uygunluk değişebilir."
+   },
+   {
+    "terim": "Depresyon",
+    "aciklama": "Tedavi edilebilir ancak şiddetli vakalarda cerrahi ertelenmelidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-B967F688",
+  "anki_guid": "quoQxA-1r_",
+  "upstream_nid": 1794014671836,
+  "status": "raw",
+  "text": "Morbid obezite cerrahi tedavi endikasyonları arasında, eşlik eden komorbidite olmaksızın vücut kitle indeksinin aşması gereken alt sınır değeri {{c1::40 kg/m²::BMI Sınırı}} olarak belirlenmiştir.",
+  "spot": "Yandaş hastalık varlığında bu sınır 35 kg/m² seviyesine düşmektedir.",
+  "ayirici": [
+   {
+    "terim": "BMI 30-35",
+    "aciklama": "Kontrolsüz diyabet varlığında değerlendirilir."
+   },
+   {
+    "terim": "BMI 25 altı",
+    "aciklama": "Cerrahi endikasyon dışıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-B7FB859E",
+  "anki_guid": "w:OE@8qc5}",
+  "upstream_nid": 1794014761819,
+  "status": "raw",
+  "text": "Rektumun arkasında presakral aralıkta yer alan ve rektumu presakral venöz pleksustan ayıran S4 hizasındaki fasya {{c1::Rektosakral fasya::Cerrahi patoloji / Yaklaşım}} olarak adlandırılır.",
+  "spot": "Waldeyer fasyası olarak da bilinen bu yapı cerrahi diseksiyonda anatomik sınır teşkil eder.",
+  "ayirici": [
+   {
+    "terim": "Diğer Adı",
+    "aciklama": "Waldeyer fasyası"
+   },
+   {
+    "terim": "Öndeki Komşu Yapı",
+    "aciklama": "Denonvilliers fasyası"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-110B7D78",
+  "anki_guid": "MWK4uCYv17",
+  "upstream_nid": 1794014851667,
+  "status": "raw",
+  "text": "Ülseratif kolit endoskopik evrelemesinde kullanılan Mayo Klinik Skorlama Sistemi'ne göre evre 1 normal mukoza iken, evre 4 ise spontan kanama ve {{c1::ülserasyonlar::Endoskopik Bulgular}} ile karakterize aktivite gösterir.",
+  "spot": "Endoskopik mukozal görünüm derecesi hastalığın aktivitesini ve tedaviye yanıtını belirlemede kullanılır.",
+  "ayirici": [
+   {
+    "terim": "Evre 1",
+    "aciklama": "Normal veya inaktif mukoza"
+   },
+   {
+    "terim": "Evre 4",
+    "aciklama": "Spontan kanama ve ülserasyon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-89A3494D",
+  "anki_guid": "NS.L{.s`?-",
+  "upstream_nid": 1794014912090,
+  "status": "raw",
+  "text": "Sapsız polipten gelişen invaziv kanser submukozaya uzanırsa en iyi cerrahi tedavisi {{c1::segmenter kolektomi::Cerrahi Tedavi}} uygulanmasıdır.",
+  "spot": "Submukozal invazyon lenfatik yayılım riskini artırdığı için geniş cerrahi rezeksiyon gerektirir.",
+  "ayirici": [
+   {
+    "terim": "Endoskopik polipektomi",
+    "aciklama": "Sadece mukoza sınırlı lezyonlarda yeterli tedavidir."
+   },
+   {
+    "terim": "Radikal cerrahi",
+    "aciklama": "Lenf nodu diseksiyonu içeren daha geniş rezeksiyondur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-24862CCD",
+  "anki_guid": "HeLCoy}GxA",
+  "upstream_nid": 1794014971804,
+  "status": "raw",
+  "text": "Familyal adenomatöz polipozis tedavisinde cerrahi seçenek olarak ilk tercih edilen ve hastaya uygulanan yöntem {{c1::total proktokolektomi::Cerrahi işlem}} ameliyatıdır.",
+  "spot": "Kolon ve rektumun tamamında polip gelişme riski %100 olduğu için kökten çözüm gerekir.",
+  "ayirici": [
+   {
+    "terim": "Segmenter rezeksiyon",
+    "aciklama": "FAP için yetersiz kalır"
+   },
+   {
+    "terim": "Endoskopi",
+    "aciklama": "Sadece tarama ve küçük poliplerin alınmasında kullanılır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-3F590DA1",
+  "anki_guid": "GA2:)iV4sU",
+  "upstream_nid": 1794015061792,
+  "status": "raw",
+  "text": "Cowden sendromu tablosunda görülen çoklu trilemmomalar ile birlikte, gastrointestinal sistemde {{c1::hamartomatöz polip::Cerrahi patoloji / Yaklaşım}}, tiroid patolojileri ve meme kanseri gelişiminden sorumlu tutulan mutasyon {{c2::PTEN supresör gen::Mutasyon Geni}} üzerindedir.",
+  "spot": "Hamartomlar ve çeşitli organlarda malignite riski ile seyreden kalıtsal bir kanser sendromudur.",
+  "ayirici": [
+   {
+    "terim": "APC geni",
+    "aciklama": "FAP sendromundan sorumludur.<n>• MLH1 geni: Lynch sendromundan sorumludur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::02_İmmünopatoloji_ve_Neoplazi::02_Neoplazi_Karsinogenez_Onkojenler_ve_Tümör_Süpresör_Genler",
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-BE886937",
+  "anki_guid": "y?wtT29/:^",
+  "upstream_nid": 1794015061816,
+  "status": "raw",
+  "text": "Ülseratif kolit hastalarında tıbbi tedaviye direnç gelişmesi, toksik megakolon veya kanser öncüsü olan {{c1::displazi-karsinoma::Cerrahi Endikasyon}} saptanması durumunda kalıcı kür için uygulanan cerrahi yöntem {{c2::total proktokolektomi + ileal poş-anal anatosmoz::Cerrahi Yöntem}} seçeneğidir.",
+  "spot": "Rektum mukozasının da hastalıktan tamamen arındırılması amacıyla sfinkter koruyucu poş ameliyatları tercih edilir.",
+  "ayirici": [
+   {
+    "terim": "Divertikülit cerrahisi",
+    "aciklama": "Hartmann ameliyatıdır.<n>• Sadece koletomi: Crohn için nadiren uygulanır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-549137DC",
+  "anki_guid": "IFMgjIY%Nd",
+  "upstream_nid": 1794015151585,
+  "status": "raw",
+  "text": "{{c1::2 cm::Ölçü Öınırı}} aşmayan ve metastatik olmayan appendiks karsinoid tümörlerinde temel cerrahi yaklaşım olarak sadece {{c2::appendektomi::Cerrahi Prosedür}} yeterlidir.",
+  "spot": "Appendiks karsinoidlerinde tümör boyutu ve mezoappendiks invazyonu cerrahi sınırları belirlemede temel kriterlerdir.",
+  "ayirici": [
+   {
+    "terim": "Sağ hemikolektomi",
+    "aciklama": "2 cm'den büyük veya mezenter invazyonu olan karsinoidlerde uygulanır."
+   },
+   {
+    "terim": "İleokolostomi",
+    "aciklama": "Geniş rezeksiyonlar sonrası yapılan anastomoz türüdür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-06132D83",
+  "anki_guid": "Ib1?izR$~!",
+  "upstream_nid": 1794015151590,
+  "status": "raw",
+  "text": "Appendiks karsinoid tümörlerinde boyutu {{c1::2 cm ve üzeri::Ölçü Sınırı}} olan veya mezoappendiks invazyonu saptanan olgularda standart tedavi olarak {{c2::sağ hemikolektomi::Cerrahi Prosedür}} uygulanmalıdır.",
+  "spot": "Büyük veya invaziv karsinoidlerde lenf nodu metastaz riski arttığı için genişletilmiş rezeksiyon şarttır.",
+  "ayirici": [
+   {
+    "terim": "Appendektomi",
+    "aciklama": "Sadece küçük ve lokalize karsinoidlerde yeterlidir."
+   },
+   {
+    "terim": "Çekum rezeksiyonu",
+    "aciklama": "Kök yerleşimli özel durumlarda tercih edilebilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-34F45B44",
+  "anki_guid": "J-y!Il}898",
+  "upstream_nid": 1794015481796,
+  "status": "raw",
+  "text": "Splanknik yataktaki vasküler direnci artırarak porta basıncını düşüren {{c1::Vazopressin::Cerrahi patoloji / Yaklaşım}} tedavisi, {{c2::koroner iskemi::Cerrahi patoloji / Yaklaşım}} öyküsü olan hastalarda kesinlikle kontrendikedir.",
+  "spot": "Güçlü sistemik vazokonstriktör etkisi koroner damarları da daraltarak miyokard iskemisini tetikler.",
+  "ayirici": [
+   {
+    "terim": "Propranolol",
+    "aciklama": "Kanama profilaksisinde kullanılır"
+   },
+   {
+    "terim": "Somatostatin",
+    "aciklama": "Güvenli splanknik vazokonstriktör"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-9A0B5866",
+  "anki_guid": "d#/?iL0mF=",
+  "upstream_nid": 1794040418492,
+  "status": "raw",
+  "text": "Bismuth-Corlette evrelemesinde bifurkasyonla birlikte sağ sekonder intrahepatik kanalları tutan Klatskin tümörü {{c1::Tip 3A::Evre/Tip}}, sol sekonder kanalları tutan ise {{c2::Tip 3B::Evre/Tip}} olarak adlandırılır.",
+  "spot": "Sekonder dalların tutulumunda taraf seçimi cerrahi planlamayı (sağ veya sol hepatektomi gereksinimini) doğrudan etkiler.",
+  "ayirici": [
+   {
+    "terim": "Tip 3A",
+    "aciklama": "Sağ sekonder duktus tutulumu"
+   },
+   {
+    "terim": "Tip 3B",
+    "aciklama": "Sol sekonder duktus tutulumu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-10703CC4",
+  "anki_guid": "b%xEvs(i(n",
+  "upstream_nid": 1794040469590,
+  "status": "raw",
+  "text": "Şiddetli hemobilia tablosunda kanama odağının net saptanması ve tedavisi için altın standart tetkik {{c1::selektif anjiyografi::Tanısal ve tedavi edici yöntem}} olup, ilk basamakta {{c2::transarteryal embolizasyon::Girişimsel işlem}} uygulanır.",
+  "spot": "Hepatik arter dallarındaki psödoanevrizma veya fistül odakları anjiyografik olarak kateterize edilerek mikrokoiller ile oblitere edilir.",
+  "ayirici": [
+   {
+    "terim": "Üst GİS Endoskopisi",
+    "aciklama": "Diğer kanama kaynaklarını ekarte etmek için yapılan ilk tanısal incelemedir."
+   },
+   {
+    "terim": "Selektif Anjiyografi",
+    "aciklama": "Kanayan damarı gösteren ve embolizasyonla tedavi sağlayan yöntemdir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-761A177F",
+  "anki_guid": "u,Ox7lgu2|",
+  "upstream_nid": 1794040690900,
+  "status": "raw",
+  "text": "Hafif veya nekrotizan akut pankreatit seyrinde net bir {{c2::enfeksiyon kanıtı::Klinik durum}} bulunmadıkça {{c1::profilaktik antibiyotik tedavisi::Cerrahi patoloji / Yaklaşım}} verilmesi kontrendikedir.",
+  "spot": "Kanıtlanmış enfeksiyon olmaksızın antibiyotik verilmesi mortaliteyi azaltmaz; aksine dirençli bakteri ve fungal süperenfeksiyon riskini artırır.",
+  "ayirici": [
+   {
+    "terim": "Profilaktik Antibiyotik",
+    "aciklama": "Pankreatit şiddetli olsa bile rutin önerilmez."
+   },
+   {
+    "terim": "Terapötik Antibiyotik",
+    "aciklama": "Sadece nekroz enfeksiyonu doğrulandığında verilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-EC667A1D",
+  "anki_guid": "C~Z2goqQ(]",
+  "upstream_nid": 1794040690944,
+  "status": "raw",
+  "text": "İmmünglobülin G4 yüksekliği ile seyredebilen ve sıklıkla {{c2::sklerozan kolanjit::Eşlik eden tablo}} ile birlikte görülen form {{c1::otoimmün pankreatit::Cerrahi patoloji / Yaklaşım}}'tir.",
+  "spot": "Otoimmün pankreatit (IgG4 ilişkili hastalık), fokal veya difüz pankreas büyümesi yapıp kanseri taklit edebilir; steroid tedavisine dramatik yanıt verir.",
+  "ayirici": [
+   {
+    "terim": "Otoimmün Pankreatit",
+    "aciklama": "IgG4 yüksekliği ve sklerozan kolanjit birlikteliği karakteristiktir."
+   },
+   {
+    "terim": "Tropikal Pankreatit",
+    "aciklama": "Gençlerde şiddetli kalsifikasyon ve diyabetle gider."
+   }
+  ],
+  "kodlama": "IgG4 yüksekliği ve kolanjit = Otoimmün pankreatit.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-50B92894",
+  "anki_guid": "ol4fTYx2zU",
+  "upstream_nid": 1794040754601,
+  "status": "raw",
+  "text": "Açılıp kapanan (dalgalı) sarılık ve gaitada gizli kan pozitifliği ile karakterize olan patognomonik periampüller kitle {{c1::Ampulla Vateri kanseri::Tümör Tipi}} olarak tanımlanır.",
+  "spot": "Ampulla bölgesindeki tümör dokusu nekroze olup döküldükçe safra akışı geçici olarak rahatlar ve sarılık geriler; tümörün kanaması gaitada gizli kan pozitifliğine yol açar. Kitle tekrar büyüdüğünde sarılık yeniden belirginleşir.",
+  "ayirici": [
+   {
+    "terim": "Dalgalı Sarılık + Gaitada Gizli Kan",
+    "aciklama": "Ampulla Vateri Tümörü"
+   },
+   {
+    "terim": "Ağrısız İlerleyici Sarılık + Hidropik Kese",
+    "aciklama": "Pankreas Başı Kanseri"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-2BFD4ECA",
+  "anki_guid": "nw!bIUR^NZ",
+  "upstream_nid": 1794041285643,
+  "status": "raw",
+  "text": "Pankreas kanserlerinde invaziv evreleme ve peritoneal implant tespiti için en duyarlı cerrahi değerlendirme yöntemi {{c1::diagnostik laparoskopi::Tanı Yöntemi}} uygulamasıdır.",
+  "spot": "Radyolojik olarak saptanamayan milimetrik peritoneal ve omental metastazlar laparoskopik görselleştirme ile tespit edilerek gereksiz laparotomi engellenir.",
+  "ayirici": [
+   {
+    "terim": "Diagnostik Laparoskopi",
+    "aciklama": "Okült peritoneal/karaciğer yüzey metastaz tanısı."
+   },
+   {
+    "terim": "BT/MR",
+    "aciklama": "Parankimal ve vasküler tutulum değerlendirmesi."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-0041FFA8",
+  "anki_guid": "yeOWz6;+)M",
+  "upstream_nid": 1794041474112,
+  "status": "raw",
+  "text": "Dalağa en sık metastaz yapan primer maligniteler {{c1::akciğer ve meme::Organ / Kanser Tipi}} kanserleri ile {{c2::malin melanom::Organ / Kanser Tipi}} olarak bilinmektedir.",
+  "spot": "Sekonder dalak neoplazmları genellikle sistemik yaygın metastazın bir parçası olup epiteliyal kanserlerin hematojen yayılımı ile dalak parankimine yerleşir.",
+  "ayirici": [
+   {
+    "terim": "İzole dalak metastazı",
+    "aciklama": "Nadir görülür; uygun vakalarda laparoskopik splenektomi ile rezeke edilebilir."
+   },
+   {
+    "terim": "Anjiyosarkom",
+    "aciklama": "Dalağın en sık primer malign neoplazmıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-A336AD14",
+  "anki_guid": "i@c4#XVxO@",
+  "upstream_nid": 1794041591603,
+  "status": "raw",
+  "text": "Desmoid tümörlerin immünohistokimyasal incelemesinde {{c1::beta-katenin::Biyobelirteç}} ve vimentin pozitif saptanırken, {{c2::S-100::Biyobelirteç}} ve sitokeratin negatif sonuç verir.",
+  "spot": "Beta-katenin nükleer birikimi, desmoid tümörlerin tanısında kullanılan en spesifik immünohistokimyasal belirteçtir.",
+  "ayirici": [
+   {
+    "terim": "Dermatofibrosarkoma protuberans",
+    "aciklama": "CD34 pozitifliği ile desmoid tümörden kolayca ayırt edilir."
+   },
+   {
+    "terim": "Gardner sendromu",
+    "aciklama": "FAP ile ilişkili desmoid tümörlerin eşlik ettiği genetik tablodur."
+   }
+  ],
+  "kodlama": "Beta-katenin = Desmoid tümörün nükleer imzasıdır.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-D8A29160",
+  "anki_guid": "Kk`x[8Wu3_",
+  "upstream_nid": 1794041831834,
+  "status": "raw",
+  "text": "Retroperitoneal sarkomların küratif cerrahi tedavisinde en uygun yaklaşım {{c1::Komple en-bloc rezeksiyon::Tedavi yaklaşımı}} olup, sağkalımı belirleyen en önemli faktör {{c2::Tümörün tam çıkarılması::Prognostik faktör}}'dır.",
+  "spot": "Retroperitoneal sarkomlar geniş anatomik komşuluklara invazyon gösterdiğinden marjin negatifliği (R0) ancak çevre organlarla birlikte kitle reseksiyonu ile sağlanır.",
+  "ayirici": [
+   {
+    "terim": "En-bloc rezeksiyon",
+    "aciklama": "Komşu organlarla birlikte çıkarılma"
+   },
+   {
+    "terim": "R0 rezeksiyon",
+    "aciklama": "Sağkalımın en anahtar belirleyicisi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-DF948AAD",
+  "anki_guid": "I!_*4g/3eG",
+  "upstream_nid": 1794041831845,
+  "status": "raw",
+  "text": "Fizik muayenede karın ağrısı şikayeti olan ve lezyonun sağa-sola belirgin hareket ettiği (baskı çizgisine dik) saptanan 10 cm'lik kitleye sahip hastada en olası tanı {{c1::Mezenter kisti::Klinik tablo}} olup tedavisi {{c2::Kist eksizyonu::Tedavi yaklaşımı}}'dur.",
+  "spot": "Mezenter kistleri serbest mezenterik aksa dik yönde (sağa-sola) hareketli iken, aks boyunca (yukarı-aşağı) kısıtlı hareket gösterir (Tillaux bulgusu).",
+  "ayirici": [
+   {
+    "terim": "Mezenter kisti tedavisi",
+    "aciklama": "Enükleasyon / Eksizyon"
+   },
+   {
+    "terim": "Omental torsiyon",
+    "aciklama": "Akut apandisiti taklit eden serohemorajik maiyate yol açan patoloji"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-DB1382F9",
+  "anki_guid": "jcAY_-u;!P",
+  "upstream_nid": 1794041892535,
+  "status": "raw",
+  "text": "Laparoskopik fıtık cerrahisinde ağrı üçgeninin inferolateral sınırını {{c1::iliopubik traktus::Cerrahi patoloji / Yaklaşım}} oluştururken, superomedial sınırını {{c2::spermatik damarlar::Cerrahi patoloji / Yaklaşım}} meydana getirir.",
+  "spot": "Ağrı üçgeni, femoral sinir ve dalı olan lateral femoral kutanöz siniri içerir.",
+  "ayirici": [
+   {
+    "terim": "Doom üçgeni",
+    "aciklama": "Vasküler yapılar ve femoral sinir dalı içerir."
+   },
+   {
+    "terim": "Corona mortis",
+    "aciklama": "Obturator ve eksternal iliak arter arasındaki vasküler anastomoz."
+   }
+  ],
+  "kodlama": "Ağrı = Sinir (Femoral/LFKN), Doom = Damar (İliak/Obturator).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-D92DCBFC",
+  "anki_guid": "BCJEWwHU`j",
+  "upstream_nid": 1794042531873,
+  "status": "raw",
+  "text": "Kremaster kasını inerve eden motor sinir lifleri {{c1::Genitofemoral sinir::Sinir / Nöral yapı}} kökenlidir.",
+  "spot": "Genitofemoral sinirin genital dalı inguinal kanal içinden geçerek kremaster kasına ulaşır ve refleks arkını oluşturur.",
+  "ayirici": [
+   {
+    "terim": "İlioinguinal sinir",
+    "aciklama": "Sadece skrotum/labium derisini duysal inerve eder."
+   },
+   {
+    "terim": "İlipohipogastrik sinir",
+    "aciklama": "Suprapubik bölge cildini uyarır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-E18A1840",
+  "anki_guid": "E1;VHBtD_a",
+  "upstream_nid": 1794054910182,
+  "status": "raw",
+  "text": "Meme kanseri histolojik derecelendirmesinde kullanılan {{c1::Nottingham::Skorlama sistemi}} parametreleri; {{c2::tübül formasyonu::Parametre}}, {{c3::nükleer grade::Parametre}} ve {{c4::mitoz sayısı::Parametre}}'dır.",
+  "spot": "Bloom-Richardson modifikasyonu olan bu sistem, tümörün diferansiyasyon derecesini belirlemek için üç morfolojik kriteri puanlar.",
+  "ayirici": [
+   {
+    "terim": "Düşük skor",
+    "aciklama": "İyi diferansiye"
+   },
+   {
+    "terim": "Yüksek skor",
+    "aciklama": "Kötü diferansiye"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-E85825C7",
+  "anki_guid": "ya!Rotr*]",
+  "upstream_nid": 1794055071861,
+  "status": "raw",
+  "text": "Radikal mastektomi sonrası kolda gelişen {{c1::lenfödem::Klinik}}, uzun dönemde {{c2::anjiosarkom::Patolojik bulgu / Gen / Tümör}} (Stewart-Treves sendromu) gelişimi için risk faktörüdür.",
+  "spot": "Kronik lenf stazı, vasküler endotel hücrelerinin malign transformasyonuna zemin hazırlayan kronik bir inflamatuar ortam yaratır.",
+  "ayirici": [
+   {
+    "terim": "Rabdomiyosarkom",
+    "aciklama": "Çocuklarda en sık yumuşak doku sarkomu."
+   },
+   {
+    "terim": "Anjiosarkom",
+    "aciklama": "Kronik lenfödem zemininde gelişir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-13E4C5B4",
+  "anki_guid": "i:,RkuK]X3",
+  "upstream_nid": 1794055071881,
+  "status": "raw",
+  "text": "Meme kanserinde {{c1::triple negatif::Moleküler}} profil, ER, PR ve {{c2::HER2::Patolojik bulgu / Gen / Tümör}} reseptörlerinin eş zamanlı yokluğu ile tanımlanan agresif bir alt gruptur.",
+  "spot": "Hormon reseptörlerinden yoksun olan bu tümörler, endokrin tedavilere yanıt vermez ve genellikle kemoterapiye bağımlı seyreder.",
+  "ayirici": [
+   {
+    "terim": "Luminal A",
+    "aciklama": "ER/PR (+), HER2 (-)."
+   },
+   {
+    "terim": "Triple Negatif",
+    "aciklama": "ER/PR (-), HER2 (-)."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::02_İmmünopatoloji_ve_Neoplazi::02_Neoplazi_Karsinogenez_Onkojenler_ve_Tümör_Süpresör_Genler",
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-EB5B033F",
+  "anki_guid": "i{h*uLQLtL",
+  "upstream_nid": 1794055071899,
+  "status": "raw",
+  "text": "Meme kanserinde {{c1::BRCA1::Patolojik bulgu / Gen / Tümör}} mutasyonu, özellikle {{c2::triple negatif::Moleküler}} meme kanseri gelişimi ile güçlü bir korelasyon gösterir.",
+  "spot": "DNA onarım mekanizmasındaki defektler, özellikle triple negatif meme kanseri gelişimine zemin hazırlar.",
+  "ayirici": [
+   {
+    "terim": "BRCA2",
+    "aciklama": "Daha çok erkek meme kanseri ve over kanseri ile ilişkilidir."
+   },
+   {
+    "terim": "HER2",
+    "aciklama": "Amplifikasyon ile karakterize ayrı bir moleküler alt tiptir."
+   }
+  ],
+  "kodlama": "BRCA1 = Triple negatif + DNA onarım defekti.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-3899EC4A",
+  "anki_guid": "LAFTwF^B&7",
+  "upstream_nid": 1794060410565,
+  "status": "raw",
+  "text": "Akciğer kontüzyonunun temel tedavisi gelişebilecek komplikasyonların önlenmesini hedefler; ilk 24 saatte atektaziye karşı {{c1::pozitif basınçlı oksijenizasyon::Solunum Desteği}} sağlanması temel {{c2::cerrahi dışı yaklaşım::Tedavi Stratejisi}} prosedürlerindendir.",
+  "spot": "Akciğer kontüzyonlarında erken dönemde cerrahi girişim düşünülmez, destekleyici ve koruyucu ventilasyon tercih edilir.",
+  "ayirici": [
+   {
+    "terim": "Özofagus perforasyonu",
+    "aciklama": "Acil cerrahi gerektirir"
+   },
+   {
+    "terim": "Diyafram rüptürü",
+    "aciklama": "Acil cerrahi gerektirir"
+   },
+   {
+    "terim": "Masif intratorasik kanama",
+    "aciklama": "Acil torakotomi endikasyonudur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-1F74FCC9",
+  "anki_guid": "r%N;x$jr?O",
+  "upstream_nid": 1794060431049,
+  "status": "raw",
+  "text": "{{c1::Perforasyon, volvulus ve mezenterik damar tıkanıklığı::Hastalık Grubu}} {{c2::ani başlangıçlı karın ağrısı::Klinik Belirti}} ile karakterizedir.",
+  "spot": "İskemik ve mekanik ani bozulmalar vasküler veya luminal bütünlüğü hemen tehdit ederek şiddetli akut ağrı yaratır.",
+  "ayirici": [
+   {
+    "terim": "Akut Apandisit",
+    "aciklama": "Visseral peritonit döneminde yavaş başlar"
+   },
+   {
+    "terim": "Akut Pyelonefrit",
+    "aciklama": "İnflamatuar ve yavaş seyirli ağrı yapar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-7C03E2C3",
+  "anki_guid": "DPN$>dst)g",
+  "upstream_nid": 1794673425170,
+  "status": "raw",
+  "text": "Diffüz mide kanseri olgularında ailesel geçiş gösteren ve herediter meme kanseri sendromunda da mutasyonu saptanan gen {{c1::CDH1::Gen Mutasyonu}} olmaktadır.",
+  "spot": "E-kadherin molekülünü kodlayan gen mutasyonu infiltratif tip mide kanseri riskini artırır.",
+  "ayirici": [
+   {
+    "terim": "APC Geni",
+    "aciklama": "Kolorektal kanserlerle ilişkilidir."
+   },
+   {
+    "terim": "BRCA1",
+    "aciklama": "Meme ve over kanserlerinde aktiftir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-099A6937",
+  "anki_guid": "NkTN)Y:ma,",
+  "upstream_nid": 1794673425174,
+  "status": "raw",
+  "text": "Metastatik veya cerrahi olarak çıkarılamayan gastrointestinal stromal tümörlerin (GIST) hedefe yönelik tedavisinde kullanılan tyrozina kinaz inhibitörü {{c1::imatinib::Cerrahi patoloji / Yaklaşım}} tercih edilir.",
+  "spot": "İmatinib, c-kit (CD117) protoonkogeninin kinaz ürününün aktivitesini bloke ederek tümör progresyonunu engeller.",
+  "ayirici": [
+   {
+    "terim": "5-fluorourasil",
+    "aciklama": "Klasik adenokarsinom kemoterapisi"
+   },
+   {
+    "terim": "İrinotekan",
+    "aciklama": "Kolorektal ve üst GİS kemoterapötiki"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-1756D9F5",
+  "anki_guid": "Q$mYVT2}Iq",
+  "upstream_nid": 1794673425260,
+  "status": "raw",
+  "text": "Meme kanserinin akciğer metastazı gelişmeden direkt sistemik dolaşıma girmeden vertebra ve kafa tabanına yayılımını sağlayan venöz ağ {{c1::Batson pleksusu::Venöz ağ}} olarak adlandırılır.",
+  "spot": "Kapakçık içermeyen perivertebral venöz sistem, karın içi basınç artışıyla venöz kanı direkt kemiklere yönlendirir.",
+  "ayirici": [
+   {
+    "terim": "Portal sistem",
+    "aciklama": "Karaciğer metastazlarında rol oynayan venöz yapıdır."
+   },
+   {
+    "terim": "Superior vena cava",
+    "aciklama": "Üst vücut yarısının venöz dönüşünü sağlar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-C5C27AE8",
+  "anki_guid": "lFP|:NJ>zZ",
+  "upstream_nid": 1794673425264,
+  "status": "raw",
+  "text": "İleri yaş kadınlarda yavaş büyüyen, yumuşak kıvamlı ve hücrelerinin etrafında ekstrasellüler müsin havuzları bulunan meme kanseri tipi {{c1::müsinöz karsinom::Meme kanseri tipi}} olarak adlandırılır.",
+  "spot": "Kolloid karsinom olarak da bilinen bu tip invaziv meme kanserlerinin yaklaşık %2'sini oluşturur ve düşük aksiller metastaz oranına sahiptir.",
+  "ayirici": [
+   {
+    "terim": "İnvaziv lobüler karsinom",
+    "aciklama": "Tek sıra infiltrasyon paterni gösterir."
+   },
+   {
+    "terim": "Komedokarsinom",
+    "aciklama": "Nekrotik merkezli duktal karsinom in situ formudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-DC59BEB4",
+  "anki_guid": "k2?!{8)inl",
+  "upstream_nid": 1794673425276,
+  "status": "raw",
+  "text": "Meme kanseri gelişim riskini 4 ila 5 kat artıran orta riskli lezyonlar {{c1::atipik duktal hiperplazi::Benign Lezyon}} ve {{c2::atipik lobüler hiperplazi::Benign Lezyon}} olarak sınıflandırılır.",
+  "spot": "Histolojik incelemede meme kanseri riskini 4 ila 5 kat artıran orta riskli lezyonlar",
+  "ayirici": [
+   {
+    "terim": "Duktal karsinoma in situ",
+    "aciklama": "Yüksek riskli lezyondur"
+   },
+   {
+    "terim": "Kistler",
+    "aciklama": "Riski artırmaz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-778A00CA",
+  "anki_guid": "s4IrJGFJ4#",
+  "upstream_nid": 1794673425284,
+  "status": "raw",
+  "text": "Öyküsünde travma bulunan ve meme kanseri ile klinik olarak en sık karışan non-proliferatif lezyon {{c1::yağ nekrozu::Meme Lezyonu}} olarak adlandırılır.",
+  "spot": "Meme dokusundaki yağ hücrelerinin ölümü kanseri taklit eden sert lezyonlar oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Fibroadenom",
+    "aciklama": "Genellikle genç kadınlarda görülen düzgün sınırları olan hareketli kitlelerdir."
+   },
+   {
+    "terim": "İnvaziv Duktal Kanser",
+    "aciklama": "Taş gibi sert, düzensiz sınırları olan kötü huylu tümördür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-2E5F07E3",
+  "anki_guid": "Kl@10k>RfT",
+  "upstream_nid": 1794673425651,
+  "status": "raw",
+  "text": "Meme kanseri tedavisinde hormon reseptörü pozitif postmenopozal hastalarda adjuvan olarak kullanılan, uterus üzerinde östrojenik etki göstererek kanser riskini artıran ajan {{c1::Tamoksifen::Klinik tanı / Belirteç / Tedavi}} ilacıdır.",
+  "spot": "Tamoksifen meme dokusunda antiöstrojenikken endometriyumda agonistik etki göstererek hiperplazi ve kanser riski doğurur.",
+  "ayirici": [
+   {
+    "terim": "Anastrozol",
+    "aciklama": "Aromataz inhibitörüdür."
+   },
+   {
+    "terim": "Fulvestrant",
+    "aciklama": "Tam antagonisttir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-ABD71E24",
+  "anki_guid": "oxKY|6V1dr",
+  "upstream_nid": 1794673425664,
+  "status": "raw",
+  "text": "Meme kanseri riskini artıran genetik mutasyonlardan biri olan {{c1::BRCA1::Patolojik bulgu / Gen / Tümör}} mutasyonu, özellikle erken yaşta meme ve over kanseri gelişimi ile ilişkilidir.",
+  "spot": "BRCA1 mutasyonu, DNA çift zincir kırıklarının onarımındaki defekt nedeniyle meme ve over kanseri riskini artırır.",
+  "ayirici": [
+   {
+    "terim": "BRCA2",
+    "aciklama": "Erkek meme kanseri ve pankreas kanseri riski daha yüksektir."
+   },
+   {
+    "terim": "TP53",
+    "aciklama": "Li-Fraumeni sendromu ile ilişkili erken yaş kanseridir."
+   }
+  ],
+  "kodlama": "BRCA1 = Meme + Over, BRCA2 = Meme + Pankreas.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-66FBFC46",
+  "anki_guid": "MjahO[buaE",
+  "upstream_nid": 1794673425744,
+  "status": "raw",
+  "text": "Klinik olarak aksillası negatif olan invaziv duktal karsinomlu hastalarda standart yaklaşım {{c1::parsiyel mastektomi ve sentinel lenf nodu biyopsisi::Cerrahi yöntem}} uygulamaktır.",
+  "spot": "Meme koruyucu cerrahi, aksilla evrelemesi ile birlikte uygulanır.",
+  "ayirici": [
+   {
+    "terim": "SLNB",
+    "aciklama": "Aksilla evrelemesi"
+   },
+   {
+    "terim": "Parsiyel",
+    "aciklama": "Meme koruyucu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-156F0491",
+  "anki_guid": "v^KsK<L`iN",
+  "upstream_nid": 1794673443167,
+  "status": "raw",
+  "text": "Herediter meme kanseri sendromlarında en sık mutasyon saptanan gen {{c1::BRCA1::Fizyolojik mekanizma / Yapı}} olarak tanımlanmıştır.",
+  "spot": "DNA tamir mekanizmalarındaki bozukluklar, özellikle meme ve over kanseri riskini dramatik şekilde artırır.",
+  "ayirici": [
+   {
+    "terim": "BRCA2",
+    "aciklama": "Erkek meme kanseri riski ile daha ilişkili"
+   },
+   {
+    "terim": "p53",
+    "aciklama": "Li-Fraumeni sendromu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::02. Meme Kanseri, Evreleme ve Cerrahi Tedavisi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

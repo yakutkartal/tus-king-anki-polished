@@ -1,0 +1,4763 @@
+[
+ {
+  "id": "TK-MIK-49E7E901",
+  "anki_guid": "e!a69Hk<@;",
+  "upstream_nid": 1793890554351,
+  "status": "raw",
+  "text": "Flukonazole karşı doğal dirençli olan ve klinik örneklerde sık izole edilen Candida türü {{c1::Candida krusei::Fungal tür}}dür.",
+  "spot": "C. krusei, azol grubu antifungallere karşı intrinsik (doğal) direnç mekanizmalarına sahiptir.",
+  "ayirici": [
+   {
+    "terim": "C. albicans",
+    "aciklama": "Flukonazole duyarlı"
+   },
+   {
+    "terim": "C. glabrata",
+    "aciklama": "Doza bağlı direnç gösterebilir"
+   }
+  ],
+  "kodlama": "Krusei = Doğal dirençli.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-E77CD9EA",
+  "anki_guid": "o#sqFZO+xx",
+  "upstream_nid": 1793891314997,
+  "status": "raw",
+  "text": "{{c1::Candida glabrata::Mantar türü}}, diğer Candida türlerinden farklı olarak yalancı veya gerçek hif oluşturmaz, sadece küçük maya hücreleri şeklinde ürer.",
+  "spot": "Germ tüpü ve hif oluşturma yeteneğinin yokluğu, tür tayininde önemli bir morfolojik kriterdir.",
+  "ayirici": [
+   {
+    "terim": "C. albicans",
+    "aciklama": "Germ tüpü pozitif"
+   },
+   {
+    "terim": "C. tropicalis",
+    "aciklama": "Psödohif yapar"
+   }
+  ],
+  "kodlama": "Glabrata = 'G'erm tüpü yok.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-E57BDC0C",
+  "anki_guid": "xBt:Xca<$n",
+  "upstream_nid": 1793893391785,
+  "status": "raw",
+  "text": "Ventriküloatrial şant enfeksiyonu şüphesi olan hastalarda, şantın sistemik dolaşımla ilişkisi nedeniyle mikrobiyolojik tanı için en değerli örnek {{c1::kan::Klinik örnek}} kültürüdür.",
+  "spot": "Şantın distal ucunun sağ atriyumda olması nedeniyle bakteriyeminin ön planda olması.",
+  "ayirici": [
+   {
+    "terim": "BOS kültürü",
+    "aciklama": "Şant enfeksiyonlarında sıklıkla negatif sonuç verir"
+   },
+   {
+    "terim": "Deri sürüntüsü",
+    "aciklama": "Kontaminasyon riski yüksek"
+   }
+  ],
+  "kodlama": "VA şant = Kan kültürü",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-229B0C2F",
+  "anki_guid": "L~%-RkY4ew",
+  "upstream_nid": 1793897651057,
+  "status": "raw",
+  "text": "Cryptococcus neoformans enfeksiyonlarının primer giriş kapısı ve en sık yerleşim yeri {{c1::Akciğer::Mikroorganizma / Virülans / Tanı}}'dır.",
+  "spot": "Cryptococcus sporlarının inhalasyonu ile akciğerde primer odak oluşur, immün yetmezlik durumunda hematojen yolla MSS'ye yayılır.",
+  "ayirici": [
+   {
+    "terim": "Beyin",
+    "aciklama": "Sekonder yayılım yeridir, menenjit yapar."
+   },
+   {
+    "terim": "Deri",
+    "aciklama": "Dissemine hastalıkta görülebilir."
+   }
+  ],
+  "kodlama": "Primer odak = Akciğer",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-D128DBB5",
+  "anki_guid": "I@@wBbdSYT",
+  "upstream_nid": 1793897651064,
+  "status": "raw",
+  "text": "Candida türlerinde virulans faktörleri arasında yer almayan ancak Cryptococcus için karakteristik olan yapı {{c1::Melanin::Virulans Faktörü}}'dür.",
+  "spot": "Candida; adherans, hif dönüşümü ve proteaz salgısı ile doku invazyonu yaparken, melanin üretimi Cryptococcus'un oksidatif strese karşı savunma mekanizmasıdır.",
+  "ayirici": [
+   {
+    "terim": "Adherans",
+    "aciklama": "Candida'nın yüzeye tutunmasını sağlar."
+   },
+   {
+    "terim": "Maya-hif dönüşümü",
+    "aciklama": "Doku invazyonu için kritiktir."
+   }
+  ],
+  "kodlama": "Melanin = Cryptococcus",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-EFB9F8AB",
+  "anki_guid": "D;PH_P4mt+",
+  "upstream_nid": 1793897715331,
+  "status": "raw",
+  "text": "Sistemik Candida enfeksiyonlarının tanısında serumda {{c1::Mannan::Antijen}} ve buna karşı gelişen antikorların tespiti tanısal değer taşır.",
+  "spot": "Mannan, Candida hücre duvarının temel polisakkarit bileşenidir.",
+  "ayirici": [
+   {
+    "terim": "Aspergillus",
+    "aciklama": "Galaktomannan antijeni"
+   },
+   {
+    "terim": "Cryptococcus",
+    "aciklama": "Kapsül polisakkarit antijeni"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-C28A1418",
+  "anki_guid": "dDO_EcmKvU",
+  "upstream_nid": 1793897868746,
+  "status": "raw",
+  "text": "Mucorales takımı mantarların mikroskobik incelemesinde {{c1::geniş, septasız (aseptat)::Morfolojik özellik}} hif yapıları izlenir.",
+  "spot": "Bu mantarların hifleri genellikle dallanmış ve bölmesiz (coenocytic) yapıdadır.",
+  "ayirici": [
+   {
+    "terim": "Stolon",
+    "aciklama": "Hifler arası bağlantı"
+   },
+   {
+    "terim": "Rizoid",
+    "aciklama": "Kök yapı"
+   }
+  ],
+  "kodlama": "Septasız hif = Mucorales.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-51451853",
+  "anki_guid": "wo1E2gvjq;",
+  "upstream_nid": 1793897938845,
+  "status": "raw",
+  "text": "İnvaziv {{c1::Aspergillus::Mikroorganizma / Virülans / Tanı}} enfeksiyonlarının erken tanısında serumda galaktomannan antijen tespiti oldukça değerlidir.",
+  "spot": "Galaktomannan, Aspergillus hücre duvarında bulunan bir polisakkarittir ve invaziv hastalıkta kana geçer.",
+  "ayirici": [
+   {
+    "terim": "Candida",
+    "aciklama": "Beta-D-glukan testi"
+   },
+   {
+    "terim": "Mucor",
+    "aciklama": "Galaktomannan negatif"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-54E68878",
+  "anki_guid": "M+K(_l6nde",
+  "upstream_nid": 1793897938859,
+  "status": "raw",
+  "text": "Diyabetik hastalarda paranazal sinüs tutulumu yapan ve kültürde hızlı üreyen, pamuk helva görünümündeki küf mantarlarında {{c1::sporangiyum::Mantar Yapısı}} görülmesi beklenir.",
+  "spot": "Mucorales takımı, aseptat hifler ve sporangiyum içinde sporangiyosporlar ile karakterizedir.",
+  "ayirici": [
+   {
+    "terim": "Aspergillus",
+    "aciklama": "Vezikül ve konidyum"
+   },
+   {
+    "terim": "Fusarium",
+    "aciklama": "Müriform konidyum"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-7909D4EF",
+  "anki_guid": "G?V(.PVHgL",
+  "upstream_nid": 1793898045176,
+  "status": "raw",
+  "text": "İmmünsupresif hastalarda sinüs aspirasyonunda siyah koloniler, hifler ve {{c1::Charcot-Leyden kristalleri::Mikroorganizma / Virülans / Tanı}} görülmesi Aspergillus niger enfeksiyonunu düşündürür.",
+  "spot": "Charcot-Leyden kristalleri, eozinofilik inflamasyonun olduğu Aspergillus enfeksiyonlarında görülen kristalize yapılardır.",
+  "ayirici": [
+   {
+    "terim": "Kurshmann spiralleri",
+    "aciklama": "Astımda mukus tıkaçlarında görülür."
+   },
+   {
+    "terim": "Aspergillus hifleri",
+    "aciklama": "Dallanan septalı hiflerdir."
+   }
+  ],
+  "kodlama": "Charcot-Leyden = Eozinofil yıkımı, Aspergillus.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-9CBF0B70",
+  "anki_guid": "hPj{mGTsw3",
+  "upstream_nid": 1793898155550,
+  "status": "raw",
+  "text": "Cryptococcus neoformans'ın hücre duvarındaki melanin pigmentini göstermek için {{c1::Fontana-Masson::Boyama Yöntemi}} kullanılır.",
+  "spot": "Melanin, mantarın oksidatif strese karşı korunmasını sağlar.",
+  "ayirici": [
+   {
+    "terim": "PAS",
+    "aciklama": "Glikojen ve mukopolisakkaritleri boyar"
+   },
+   {
+    "terim": "GMS",
+    "aciklama": "Mantar duvarını gümüşle boyar"
+   }
+  ],
+  "kodlama": "Melanin = Fontana-Masson",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-96805F12",
+  "anki_guid": "gQKjpkg{ki",
+  "upstream_nid": 1793898155558,
+  "status": "raw",
+  "text": "Zygomycetes sınıfında yer alan {{c1::Mucor::Mantar Cinsi}} türleri için günümüzde standart bir serolojik tanı yöntemi bulunmamaktadır.",
+  "spot": "Bu mantarların hücre duvarı yapısı, yaygın kullanılan antijen testlerinin hedefi değildir.",
+  "ayirici": [
+   {
+    "terim": "Aspergillus",
+    "aciklama": "Galaktomannan testi"
+   },
+   {
+    "terim": "Candida",
+    "aciklama": "Mannan/Anti-mannan testi"
+   }
+  ],
+  "kodlama": "Mucor = Seroloji yok",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-9E42CF09",
+  "anki_guid": "i{_`:,g)f<",
+  "upstream_nid": 1793898265317,
+  "status": "raw",
+  "text": "Fırsatçı bir patojen olan Pnemocystis jirovecii enfeksiyonunun tedavisinde ilk seçenek {{c1::Sülfonamid::İlaç Grubu}} grubu ajanlardır.",
+  "spot": "Pneumocystis jirovecii tedavisinde ilk seçenek TMP-SMX kombinasyonudur.",
+  "ayirici": [
+   {
+    "terim": "Pentamidin",
+    "aciklama": "TMP-SMX intoleransı olanlarda ikinci seçenek ilaçtır."
+   },
+   {
+    "terim": "Atovakuon",
+    "aciklama": "Hafif-orta şiddetli vakalarda alternatif olarak kullanılır."
+   }
+  ],
+  "kodlama": "PCP = TMP-SMX (Sülfonamid).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-9BB37E49",
+  "anki_guid": "l;^DiFZ%:+",
+  "upstream_nid": 1793898441617,
+  "status": "raw",
+  "text": "Gram boyamada blastokonidyum ve psödohif yapıları izlenen mikroorganizma {{c1::Candida::Mantar Cinsi}} türleridir.",
+  "spot": "Maya formunda tomurcuklanma ve psödohif oluşturma karakteristiktir.",
+  "ayirici": [
+   {
+    "terim": "Nocardia",
+    "aciklama": "Dallanan filamentli yapı"
+   },
+   {
+    "terim": "Aspergillus",
+    "aciklama": "Gerçek septalı hifler"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-07E30AF7",
+  "anki_guid": "MJ]J#U~?Se",
+  "upstream_nid": 1793898441625,
+  "status": "raw",
+  "text": "İdrar kültüründe üreyen, artrokonidyum oluşturan ve üreaz aktivitesi pozitif olan mantar türü {{c1::Trichosporon asahii::Mantar Türü}} olarak tanımlanır.",
+  "spot": "Trichosporon türleri üreaz pozitifliği ile Candida'dan ayrılır.",
+  "ayirici": [
+   {
+    "terim": "Artrokonidyum",
+    "aciklama": "Tanısal morfolojik özellik"
+   },
+   {
+    "terim": "Üreaz",
+    "aciklama": "Biyokimyasal ayırt edici test"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-6BCB1F76",
+  "anki_guid": "n-VFAwBF_b",
+  "upstream_nid": 1793898538876,
+  "status": "raw",
+  "text": "Cryptococcus gattii, Cryptococcus neoformans'tan farklı olarak genellikle {{c1::immün sistemi sağlam::Konak Durumu}} bireylerde enfeksiyon oluşturmasıyla ayrılır.",
+  "spot": "Cryptococcus gattii, immün sistemi sağlam bireylerde pulmoner enfeksiyon yapabilen nadir bir mantar türüdür.",
+  "ayirici": [
+   {
+    "terim": "C. neoformans",
+    "aciklama": "İmmünsüprese hastalarda menenjit yapan fırsatçı mantar."
+   },
+   {
+    "terim": "Candida",
+    "aciklama": "Normal florada bulunup immün yetmezlikte sistemik enfeksiyon yapan mantar."
+   }
+  ],
+  "kodlama": "Gattii = Güçlü (sağlam) konakları sever.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-43603E5E",
+  "anki_guid": "FNw/zz6T@z",
+  "upstream_nid": 1793898752146,
+  "status": "raw",
+  "text": "Rhizopus cinsi mantarların karakteristik eşeysiz üreme yapısı {{c1::sporanjiyospor::Mantar Yapısı}} olarak adlandırılır.",
+  "spot": "Rhizopus gibi zigomisetler, sporanjiyum içinde sporanjiyospor oluşturarak ürer.",
+  "ayirici": [
+   {
+    "terim": "Aspergillus",
+    "aciklama": "Konidiyospor oluşturur, dallanan hifleri vardır."
+   },
+   {
+    "terim": "Candida",
+    "aciklama": "Blastospor ve psödohif oluşturur."
+   }
+  ],
+  "kodlama": "Rhizopus = Sporanjiyum, geniş açılı hif.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-8BB97669",
+  "anki_guid": "Dz@86oFt,a",
+  "upstream_nid": 1793917990807,
+  "status": "raw",
+  "text": "Aminoglikozidler, yüksek polariteleri nedeniyle {{c1::kan-beyin bariyerini::Mikroorganizma / Virülans / Tanı}} zayıf geçtikleri için menenjit tedavisinde sistemik olarak tek başlarına kullanılmazlar.",
+  "spot": "İlaçların BOS'a geçişi inflamasyon varlığında bile sınırlıdır.",
+  "ayirici": [
+   {
+    "terim": "Kloramfenikol",
+    "aciklama": "BOS'a geçişi mükemmel"
+   },
+   {
+    "terim": "Aminoglikozid",
+    "aciklama": "BOS'a geçişi zayıf"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-F3D499D0",
+  "anki_guid": "O}9p/{ryY[",
+  "upstream_nid": 1793917990818,
+  "status": "raw",
+  "text": "Cryptococcus neoformans menenjitinde başlangıç tedavisinde {{c1::amfoterisin B + flusitozin::İlaç Kombinasyonu}} kombinasyonu kullanılır.",
+  "spot": "Sinerjik etki ile mantar hücre membran ve nükleik asit sentezini bozar.",
+  "ayirici": [
+   {
+    "terim": "Amfoterisin B",
+    "aciklama": "Membran ergosterolüne bağlanır"
+   },
+   {
+    "terim": "Flusitozin",
+    "aciklama": "DNA sentezini inhibe eder"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar",
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::03_Antifungal_Antiviral_Antiparaziter_Antineoplastik_ve_İmmünsüpresif_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-24CCF651",
+  "anki_guid": "HW81P)Dk$k",
+  "upstream_nid": 1793918201804,
+  "status": "raw",
+  "text": "Aspergillus fumigatus, doku örneklerinde {{c1::septalı hifler::Mikolojik Bulgular}} oluşturan ve immün sistemi baskılanmış bireylerde invaziv enfeksiyon yapabilen bir küf mantarıdır.",
+  "spot": "Akciğerlerde kavite içinde kolonizasyon veya invaziv doku tutulumu.",
+  "ayirici": [
+   {
+    "terim": "Aspergillus",
+    "aciklama": "Septalı hif, akut açılı dallanma"
+   },
+   {
+    "terim": "Candida",
+    "aciklama": "Maya ve psödohif yapısı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-F4D94429",
+  "anki_guid": "L,Ih8DJ[1z",
+  "upstream_nid": 1793952039484,
+  "status": "raw",
+  "text": "Cryptococcus neoformans ve Rhodotorula türlerinin çini mürekkebi boyamasında negatif boyanarak görünür hale gelen en önemli virülans faktörü {{c1::glukurononoksilomannan::Kapsül Polisakkariti}} yapısındaki kapsüldür.",
+  "spot": "Asidik karakterdeki bu mukopolisakkarit kapsül, fagositozu güçlü şekilde inhibe eder ve kompleman tüketimine yol açarak konak immün yanıtını baskılar.",
+  "ayirici": [
+   {
+    "terim": "Cryptococcus neoformans",
+    "aciklama": "En önemli antijeni ve kapsül bileşeni glukurononoksilomannandır."
+   },
+   {
+    "terim": "Bakteri Kapsülleri",
+    "aciklama": "Genellikle fagositozu önler (örneğin S. pneumoniae)."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-86696F35",
+  "anki_guid": "Cewa6NYm5`",
+  "upstream_nid": 1793952071772,
+  "status": "raw",
+  "text": "İnvaziv aspergillozis enfeksiyonlarının takibinde ve tanısında serumda taranan karakteristik hücre duvarı antijeni {{c1::galaktomannan::Antijen}}dir.",
+  "spot": "Aspergillus hücre duvarındaki galaktomannan antijeni invaziv enfeksiyonların tanısında serumda tespit edilen belirteçtir.",
+  "ayirici": [
+   {
+    "terim": "Beta-D-Glukan",
+    "aciklama": "Tüm mantar enfeksiyonlarında yükselen genel bir belirteçtir."
+   },
+   {
+    "terim": "Mannan",
+    "aciklama": "Candida türlerinin sistemik enfeksiyonlarında serumda bakılan spesifik antijendir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-66A9323B",
+  "anki_guid": "j_0GjbvN5#",
+  "upstream_nid": 1793952071785,
+  "status": "raw",
+  "text": "Fırsatçı mantar enfeksiyonlarında yaygın olarak kullanılan pan-fungal belirteç (1-3)-beta-D-glukan, hücre duvarında bu molekülü sentezlemeyen {{c1::Zygomycetes::Mantar sınıfı}} grubu enfeksiyonlarında tanısal değere sahip değildir.",
+  "spot": "Mucor ve Rhizopus gibi Zygomycetes üyelerinin hücre duvar yapısı glukan yerine yoğun olarak kitin ve kitosan içerir.",
+  "ayirici": [
+   {
+    "terim": "(1-3)-beta-D-glukan",
+    "aciklama": "Candida ve Aspergillus'ta pozitif"
+   },
+   {
+    "terim": "Zygomycetes ve Cryptococcus",
+    "aciklama": "Glukan testi negatif veya güvenilmez"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-F72B2B59",
+  "anki_guid": "Ba69usR~/G",
+  "upstream_nid": 1793952071891,
+  "status": "raw",
+  "text": "Sistemik Candida enfeksiyonlarının takibinde hastanın serumunda saptanan ve tanısal değeri olan spesifik alkol metaboliti {{c1::D-arabinitol::Metabolit}}dir.",
+  "spot": "D-arabinitol, Candida türlerinin metabolizması sonucu oluşan ve sistemik enfeksiyonlarda serumda artan bir alkoldür.",
+  "ayirici": [
+   {
+    "terim": "Galaktomannan",
+    "aciklama": "Aspergillus enfeksiyonlarının tanısında kullanılan spesifik hücre duvarı antijenidir."
+   },
+   {
+    "terim": "Beta-D-Glukan",
+    "aciklama": "Candida dahil birçok mantar enfeksiyonunda yükselen genel belirteçtir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-41B2F23C",
+  "anki_guid": "OWb>u::ycz",
+  "upstream_nid": 1793952116724,
+  "status": "raw",
+  "text": "Okaliptüs ağaçlarıyla ilişkili olan ve immünokompetan (bağışıklığı normal) bireylerde bile endemik pulmoner enfeksiyonlara ve menenjite neden olabilen kapsüllü maya {{c1::Cryptococcus gattii::Mantar Türü}}'dir.",
+  "spot": "Kalın glukuronoksilomannan kapsülü sayesinde fagositozdan kaçar ve akciğer parankiminde tümör lezyonlar (kriptokokoma) oluşturabilir.",
+  "ayirici": [
+   {
+    "terim": "Cryptococcus gattii",
+    "aciklama": "İmmünokompetanlarda enfeksiyon riski yüksek"
+   },
+   {
+    "terim": "Cryptococcus neoformans",
+    "aciklama": "Genellikle AIDS gibi immünsuprese hastalarda fırsatçı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-84083AEB",
+  "anki_guid": "vSc2D8WdT,",
+  "upstream_nid": 1793952116737,
+  "status": "raw",
+  "text": "Mikroskopta septasız, geniş ve 90 derecelik dik açıyla dallanan hif yapıları gösteren, diyabetik ketoasidozlu hastalarda rinoserebral enfeksiyon yapan etken {{c1::Mucorales::Mantar Takımı}}'dir.",
+  "spot": "Keton redüktaz enzimi sayesinde yüksek glukoz ve asidik ortamda hızla çoğalarak vasküler invazyon, tromboz ve nekroz yapar.",
+  "ayirici": [
+   {
+    "terim": "Mucorales (Mucor/Rhizopus)",
+    "aciklama": "Septasız hif, dik açı dallanma"
+   },
+   {
+    "terim": "Aspergillus",
+    "aciklama": "Septalı hif, dar açı dallanma (45 derece)"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-AF53F5CE",
+  "anki_guid": "Q=l=7vr*3?",
+  "upstream_nid": 1793952189723,
+  "status": "raw",
+  "text": "Primer sistemik (endemik) mantarlar, fırsatçı mantarlardan farklı olarak immünsüpresyonu bulunmayan {{c1::sağlıklı konaklarda::Klinik Durum}} da inhalasyon yoluyla primer akciğer enfeksiyonu başlatabilirler.",
+  "spot": "Konak bağışıklık düzeyine bakılmaksızın alveoler makrofajların fagositozundan kaçabilecek virülans faktörlerine sahiptirler.",
+  "ayirici": [
+   {
+    "terim": "Endemik mantarlar (Histoplasma, Coccidioides, vb.)",
+    "aciklama": "Primer patojen."
+   },
+   {
+    "terim": "Fırsatçı mantarlar (Candida, Aspergillus, vb.)",
+    "aciklama": "İmmün yetmezlikte patojen."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-49860FEB",
+  "anki_guid": "ow5w4F%S7s",
+  "upstream_nid": 1793952189770,
+  "status": "raw",
+  "text": "Güneydoğu Asya'da özellikle HIV/AIDS hastalarında dissemine enfeksiyon yapan, makrofaj içinde tomurcuklanma yerine enine bölünmeyle (fisyon) çoğalan dimorfik mantar {{c1::Talaromyces marneffei::Mikroorganizma / Virülans / Tanı}}'dir.",
+  "spot": "Bölünme sırasında hücre ortasında oluşan septum ile ikiye ayrılarak çoğalan tek dimorfik mantardır.",
+  "ayirici": [
+   {
+    "terim": "Talaromyces marneffei",
+    "aciklama": "Fisyon (enine bölünme) ile çoğalan hücre içi maya."
+   },
+   {
+    "terim": "Histoplasma capsulatum",
+    "aciklama": "Tomurcuklanma ile çoğalan hücre içi maya."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-518D6974",
+  "anki_guid": "w^hlUhaI6d",
+  "upstream_nid": 1793952241872,
+  "status": "raw",
+  "text": "HIV enfeksiyonu olan bir hastada CD4+ T lenfosit sayısının {{c1::200::Hücre/mm³}} altına düşmesi AIDS evresi olarak tanımlanır ve fırsatçı enfeksiyon profilaksisi başlatılır.",
+  "spot": "CD4+ T lenfosit sayısı bu değerin altına düşen HIV pozitif hastalarda fırsatçı bir mantar olan Pneumocystis jirovecii'ye bağlı interstisyel pnömoni riski belirgin şekilde artar.",
+  "ayirici": [
+   {
+    "terim": "CD4 < 200",
+    "aciklama": "Pneumocystis jirovecii profilaksisi (TMP-SMX) başlanır."
+   },
+   {
+    "terim": "CD4 < 100",
+    "aciklama": "Toxoplasma gondii profilaksisi gerekir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-EF758052",
+  "anki_guid": "r*n>k3LOl}",
+  "upstream_nid": 1793952283683,
+  "status": "raw",
+  "text": "Hücre duvarında östrojen ve progesteron reseptörleri taşıdığı için gebelerde fatal seyirli menenjit tablolarına yol açabilen dimorfik mantar {{c1::Coccidioides immitis::Mantar türü}}'tir.",
+  "spot": "Mantarın büyümesi ve yayılımı konakçı hormon düzeylerindeki artışla doğrudan stimüle edilir.",
+  "ayirici": [
+   {
+    "terim": "Gebelik riski",
+    "aciklama": "Disseminasyon riski gebelerde çok yüksektir."
+   },
+   {
+    "terim": "Hedef organlar",
+    "aciklama": "Meninksler, kemik ve deri."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-789AF6AA",
+  "anki_guid": "k/XmKS3};8",
+  "upstream_nid": 1793952286952,
+  "status": "raw",
+  "text": "Cryptococcus neoformans'ın virülans faktörlerinden biri olan melanin sentezinde görev alan ve patojeniteyi artıran enzim {{c1::fenol oksidaz::Enzim}}dir.",
+  "spot": "Konak dokudaki katekolaminleri fenol oksidaz aracılığıyla oksitleyerek melanin pigmentine dönüştürür; bu pigment serbest oksijen radikallerine karşı mantarı korur.",
+  "ayirici": [
+   {
+    "terim": "Melanin",
+    "aciklama": "Hücresel savunmaya karşı mantara koruma kalkanı sağlar."
+   },
+   {
+    "terim": "Kafeik asit / Bird Seed Agar",
+    "aciklama": "Enzimin varlığını göstermede kullanılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-A8794998",
+  "anki_guid": "D8=zwnTG.}",
+  "upstream_nid": 1793952288773,
+  "status": "raw",
+  "text": "Cryptococcus neoformans'ın melanin üreterek kahverengi koloniler oluşturmasını sağlayan ve tanıda kullanılan özel besiyeri {{c1::bird seed agar::Besiyeri}}dir.",
+  "spot": "Besiyerindeki substrat fenol oksidaz enzimiyle reaksiyona girerek melanin üretimine ve kolonilerin koyu renkli görünmesine yol açar.",
+  "ayirici": [
+   {
+    "terim": "Niger seed agar",
+    "aciklama": "Diğer adıdır."
+   },
+   {
+    "terim": "Koloni rengi",
+    "aciklama": "Kahverengi-siyah pigmentasyon izlenir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-FA7C90FE",
+  "anki_guid": "klA}_Z1|KY",
+  "upstream_nid": 1793952290010,
+  "status": "raw",
+  "text": "Fırsatçı karakterde olan ve HIV/AIDS hastalarında sıkça izlenen Cryptococcus neoformans suşları esas olarak {{c1::A ve D::Serotip}} serotiplerine aittir.",
+  "spot": "Bu serotipler dünya genelinde yaygın olup immünsüpresif konakta primer olarak akciğer ve beyin tutulumu yaparlar.",
+  "ayirici": [
+   {
+    "terim": "Serotip A ve D",
+    "aciklama": "Ülkemizde ve dünyada en sık izole edilen insan patojeni tiplerdir."
+   },
+   {
+    "terim": "Serotip B ve C",
+    "aciklama": "Cryptococcus gattii suşlarıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-059392F9",
+  "anki_guid": "lRKCS&_>1K",
+  "upstream_nid": 1793952290026,
+  "status": "raw",
+  "text": "Cryptococcus neoformans, insanlara en sık guano (güvercin dışkısı) ile kontamine olmuş tozların {{c1::inhalasyon::Bulaş yolu}} yoluyla alınmasıyla bulaşır.",
+  "spot": "Havada asılı kalan dehidrate maya hücreleri veya bazidiyosporlar solunum yoluyla alveollere ulaşır, primer olarak akciğerleri enfekte eder ve hematojen yolla beyne yayılır.",
+  "ayirici": [
+   {
+    "terim": "Güvercin dışkısı",
+    "aciklama": "Temel bulaş rezervuarıdır."
+   },
+   {
+    "terim": "Hematojen yayılım",
+    "aciklama": "Akciğerden beyne (meninkslere) geçiş mekanizmasıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-B8B88496",
+  "anki_guid": "n`*aR5lQ<I",
+  "upstream_nid": 1793952290181,
+  "status": "raw",
+  "text": "CD4+ T lenfosit sayısı 100/mm³'ün altına düşmüş AIDS hastalarında gelişen fırsatçı fungal menenjitlerin en sık etkeni {{c1::Cryptococcus neoformans::Mantar türü}}'dır.",
+  "spot": "Hücresel bağışıklığın çökmesiyle alveolar makrofajlar tarafından sınırlanamayan mantarlar, akciğerden kan yoluyla kan-beyin bariyerini aşarak menenjite neden olur.",
+  "ayirici": [
+   {
+    "terim": "CD4 < 100",
+    "aciklama": "En kritik immünsüpresyon sınırıdır."
+   },
+   {
+    "terim": "Lateks aglütinasyon",
+    "aciklama": "BOS'ta tanı koymada ilk adımdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-AF3D0AAE",
+  "anki_guid": "I/4QH*mjFO",
+  "upstream_nid": 1793952340104,
+  "status": "raw",
+  "text": "Cryptococcus neoformans enfeksiyonlarında, etkenin asidik mukopolisakkarit yapısındaki kapsülünü doku örneklerinde kırmızı renkte gösteren ayırt edici boyama {{c1::Mayer'ın müskikarmin::Boya}} boyasıdır.",
+  "spot": "Kapsüldeki asidik mukopolisakkaritlerin (glukuroroksilomannan) spesifik olarak karmin boyasını tutması esasına dayanır.",
+  "ayirici": [
+   {
+    "terim": "Müskikarmin",
+    "aciklama": "Kapsülü boyar"
+   },
+   {
+    "terim": "Çini Mürekkebi",
+    "aciklama": "Kapsülü boyamaz, zemin boyaması (negatif boyama) yapar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-7A569D01",
+  "anki_guid": "P+:i|$qMOX",
+  "upstream_nid": 1793952340150,
+  "status": "raw",
+  "text": "Candida albicans ile çok benzer mikrobiyolojik özelliklere sahip olmasına rağmen, {{c1::42-45::Sıcaklık Değeri}} °C sıcaklıklarda üreyememe özelliğiyle C. albicans'tan kesin olarak ayırt edilen fırsatçı Candida türü {{c2::Candida dubliniensis::Mikroorganizma / Virülans / Tanı}}'tir.",
+  "spot": "Her iki tür de germ tüp ve klamydospor pozitiftir; ancak termotolerans farkı nedeniyle C. dubliniensis yüksek sıcaklıklarda metabolik aktivite gösteremez.",
+  "ayirici": [
+   {
+    "terim": "Candida albicans",
+    "aciklama": "42-45 °C'de ürer"
+   },
+   {
+    "terim": "Candida dubliniensis",
+    "aciklama": "42-45 °C'de üreyemez"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-C7ADFEA3",
+  "anki_guid": "f3,]{g&:D0",
+  "upstream_nid": 1793952340187,
+  "status": "raw",
+  "text": "Klinik izolatlarında membran ergosterol yapısındaki varyasyonlar nedeniyle poliyen grubu bir antifungal olan {{c1::Amfoterisin B::Mikroorganizma / Virülans / Tanı}}'ye karşı zamanla direnç geliştirme (azalan duyarlılık) eğilimi en yüksek olan Candida türü {{c2::Candida lusitaniae::Mikroorganizma / Virülans / Tanı}}'dir.",
+  "spot": "Hücre membranındaki ergosterol miktarını veya kompozisyonunu değiştirerek Amfoterisin B'nin bağlanmasını ve gözeli oluşturmasını engeller.",
+  "ayirici": [
+   {
+    "terim": "Candida lusitaniae",
+    "aciklama": "Amfoterisin B direnç riski yüksek"
+   },
+   {
+    "terim": "Candida krusei",
+    "aciklama": "Flukonazole doğal dirençli"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar",
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::03_Antifungal_Antiviral_Antiparaziter_Antineoplastik_ve_İmmünsüpresif_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-7A8E60F8",
+  "anki_guid": "b6[u/M|55x",
+  "upstream_nid": 1793952340199,
+  "status": "raw",
+  "text": "Candida albicans ve Candida dubliniensis'in insan serumunda 37 °C'de 2-3 saat inkübe edildiğinde oluşturduğu, daralma göstermeksizin hif başlangıcı şeklinde uzayan morfolojik yapıya {{c1::Germ tüp::Mikroorganizma / Virülans / Tanı}} adı verilir.",
+  "spot": "Maya formundan hif formuna geçişin (dimorfizm) ilk morfolojik adımıdır; hücre duvarından tüp şeklinde bir uzantı belirmesiyle karakterizedir.",
+  "ayirici": [
+   {
+    "terim": "Germ tüpü",
+    "aciklama": "C. albicans ve C. dubliniensis pozitif"
+   },
+   {
+    "terim": "Psödohif",
+    "aciklama": "Blastosporların uç uca eklenip daralma bölgeleriyle ayrılmasıdır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-34BA6DFF",
+  "anki_guid": "rg(`kI!+Gf",
+  "upstream_nid": 1793952340211,
+  "status": "raw",
+  "text": "Candida albicans ve Candida dubliniensis'in terminal hif uçlarında oluşturduğu, olumsuz çevre koşullarına dayanıklı, kalın duvarlı, yuvarlak dinlenme sporlarına {{c1::Klamidospor::Mikroorganizma / Virülans / Tanı}} denir ve bu yapı laboratuvarda en iyi {{c2::Mısır unu::Besiyeri}} agarda gösterilir.",
+  "spot": "Besin değeri düşük, yüzey gerilimi yüksek olan özel agarda üreme hif ucunda klamidokonidyum oluşumunu tetikler.",
+  "ayirici": [
+   {
+    "terim": "Klamidospor",
+    "aciklama": "C. albicans ve C. dubliniensis için ayırt edici"
+   },
+   {
+    "terim": "Blastospor",
+    "aciklama": "Eşeyşiz tomurcuklanma sporu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-C4662DA4",
+  "anki_guid": "rkjxK,`{sN",
+  "upstream_nid": 1793952340235,
+  "status": "raw",
+  "text": "Candida albicans'ın farklı doku mikroçevrelerine ve konak bağışıklık yanıtlarına adapte olabilmek için koloni morfolojisini ve hücre yüzey antijenlerini hızla değiştirmesine {{c1::Fenotipik değişim::Mikroorganizma / Virülans / Tanı}} (phenotypic switching) yeteneği denir.",
+  "spot": "Genomik düzeyde epigenetik ve transkripsiyonel regülasyonla maya formundan hif formuna veya beyaz koloni formundan opak forma hızlı geçiş sağlanır.",
+  "ayirici": [
+   {
+    "terim": "Fenotipik değişim",
+    "aciklama": "Bağışıklık sisteminden kaçışı ve farklı organlara tutunmayı kolaylaştırır"
+   },
+   {
+    "terim": "Dimorfizm",
+    "aciklama": "Sadece maya-hif dönüşümünü ifade eder"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-CEBB83A8",
+  "anki_guid": "MpAufB@N^w",
+  "upstream_nid": 1793952340247,
+  "status": "raw",
+  "text": "Bakteriyel vajinoziste vajinal pH yükselirken, Candida albicans'ın yol açtığı vulvovajinal kandidiyaziste vajinal pH {{c1::değişmez::Mikroorganizma / Virülans / Tanı}} (genellikle normal sınırlar olan 4.0 - 4.5 arasında kalır).",
+  "spot": "Candida enfeksiyonu laktobasil florasını ve asidik ortamı bozmaz; asidik ortamda da mantar rahatlıkla çoğalabilir.",
+  "ayirici": [
+   {
+    "terim": "Vulvovajinal Kandidiyazis",
+    "aciklama": "pH normal kalır (<4.5)"
+   },
+   {
+    "terim": "Bakteriyel Vajinozis / Trikomoniyazis",
+    "aciklama": "pH yükselir (>4.5)"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar",
+   "tus_king::10_Kadin_Dogum::01_Jinekolojik_Anatomi_Embriyoloji_Enfeksiyonlar_ve_Benign_Jinekoloji::02_Genital_Enfeksiyonlar_PİD_Endometriozis_Adenomiyozis_ve_Miyomlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-97541BA6",
+  "anki_guid": "v3+o@E@w4x",
+  "upstream_nid": 1793952340260,
+  "status": "raw",
+  "text": "İlk kez Japonya'da izole edilen, çok sayıda antifungal sınıfa dirençli olması, hastane içi salgınlar yapması ve yüksek mortalite oranları nedeniyle küresel bir halk sağlığı tehdidi olarak kabul edilen tür {{c1::Candida auris::Mikroorganizma / Virülans / Tanı}}'tir.",
+  "spot": "Hücre duvarı ve membranındaki çoklu mutasyonlar (ERG11, FKS1 gen mutasyonları vb.) nedeniyle azollere, ekinokandinlere ve amfoterisine dirençli olabilen nozokomiyal bir patojendir.",
+  "ayirici": [
+   {
+    "terim": "Candida auris",
+    "aciklama": "Çoklu ilaca dirençli, salgın yapıcı, Japonya kökenli"
+   },
+   {
+    "terim": "Candida albicans",
+    "aciklama": "En sık görülen fırsatçı, duyarlı suşlar baskın"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-24301E24",
+  "anki_guid": "JP_vzs-z=E",
+  "upstream_nid": 1793952340273,
+  "status": "raw",
+  "text": "Candida albicans'ın konak hücre membranlarındaki lipitleri parçalayarak doku penetrasyonunu ve derin organ invazyonunu sağlayan en önemli ekstrasellüler enzimlerinden biri {{c1::Fosfolipaz::Mikroorganizma / Virülans / Tanı}} enzimidir.",
+  "spot": "Hücre membranındaki fosfolipitleri hidrolize ederek konak hücre bütünlüğünü bozar ve mantarın epitel ile endotel katmanlarını aşmasını kolaylaştırır.",
+  "ayirici": [
+   {
+    "terim": "Fosfolipaz",
+    "aciklama": "Konak membran lipidlerini yıkar"
+   },
+   {
+    "terim": "Asit Proteaz (SAP)",
+    "aciklama": "Konak proteinlerini (keratin, kollajen) sindirir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-1B7A02CD",
+  "anki_guid": "JIo$pYp0?~",
+  "upstream_nid": 1793952379239,
+  "status": "raw",
+  "text": "Germ tüpü ve mısır unlu agarda klamidospor oluşturma özellikleri yönünden özdeş olan Candida albicans ile Candida dubliniensis'i birbirinden ayırmak için {{c1::45 derecede üreme::Laboratuvar Testi}} testi uygulanır.",
+  "spot": "Candida albicans yüksek sıcaklık toleransına sahip olup 45°C'de çoğalabilirken, Candida dubliniensis bu sıcaklıkta canlılığını sürdüremez.",
+  "ayirici": [
+   {
+    "terim": "Candida albicans",
+    "aciklama": "45°C'de üreme (+)"
+   },
+   {
+    "terim": "Candida dubliniensis",
+    "aciklama": "45°C'de üreme (-)"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-CE3E6D77",
+  "anki_guid": "t_,xi]z(pI",
+  "upstream_nid": 1793952379298,
+  "status": "raw",
+  "text": "İnvaziv aspergilloz tablolarında ampirik tedavide kullanılan {{c1::Amfoterisin B::Mikroorganizma / Virülans / Tanı}}'ye karşı doğal dirençli olmasıyla bilinen ve klinik tablolarda sıkça izole edilen Aspergillus türü Aspergillus terreus'tur.",
+  "spot": "Aspergillus terreus hücre membran yapısındaki lipid modifikasyonları sayesinde poliyen grubu ilaçların hücre duvarından sızmasını engeller.",
+  "ayirici": [
+   {
+    "terim": "Aspergillus terreus",
+    "aciklama": "Amfoterisin B'ye doğal dirençli"
+   },
+   {
+    "terim": "Aspergillus fumigatus",
+    "aciklama": "En sık izole edilen fırsatçı aspergilloz etkeni"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar",
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::03_Antifungal_Antiviral_Antiparaziter_Antineoplastik_ve_İmmünsüpresif_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-B5884CEA",
+  "anki_guid": "mGHfU1yO[J",
+  "upstream_nid": 1793952379325,
+  "status": "raw",
+  "text": "Özellikle tahılların uygunsuz saklama koşullarında üreyen, hepatosellüler karsinom gelişiminde major risk faktörü olan aflatoksini üreten mantar {{c1::Aspergillus flavus::Mikroorganizma / Virülans / Tanı}}'tur.",
+  "spot": "Aflatoksin B1 karaciğerde p53 tümör baskılayıcı geninde spesifik mutasyonlara yol açarak karsinojenez sürecini tetikler.",
+  "ayirici": [
+   {
+    "terim": "Aspergillus flavus",
+    "aciklama": "Aflatoksin üretimi ve karaciğer kanseri ilişkisi"
+   },
+   {
+    "terim": "Aspergillus fumigatus",
+    "aciklama": "Alerjik bronkopulmoner aspergilloz ve miçetom"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-410955C8",
+  "anki_guid": "D/kqn2LEo%",
+  "upstream_nid": 1793952379337,
+  "status": "raw",
+  "text": "Doku örneklerinde yapılan mikroskobik incelemede, septalı hiflerin dar açıyla (yaklaşık {{c1::45::Açı}} derece) ikiye dallanarak (dikotom) ilerlediği görüntü Aspergillus cinsine özgüdür.",
+  "spot": "Aspergillus türlerinin hif yapısı düzenli aralıklarla septalar içerir ve dallanma geometrisi dar açılı simetrik dikotomi gösterir.",
+  "ayirici": [
+   {
+    "terim": "Aspergillus dallanması",
+    "aciklama": "Septalı hif, dar açı (45°)"
+   },
+   {
+    "terim": "Mukormikoz dallanması",
+    "aciklama": "Septasız/aseptat hif, geniş açı (90°)"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-F7D3074D",
+  "anki_guid": "e$}/P6kG6D",
+  "upstream_nid": 1793952379388,
+  "status": "raw",
+  "text": "Nötropenik bir hastada akciğer bilgisayarlı tomografisinde saptanan nodül çevresindeki düşük dansiteli alan, yani {{c1::Halo bulgusu::Mikroorganizma / Virülans / Tanı}}, invaziv aspergilloz için erken dönemde patognomoniktir.",
+  "spot": "Aspergillus hiflerinin kan damarlarını işgal etmesi (anjioinvazyon) sonucu oluşan lokal infarktüs ve bunu çevreleyen alveoler kanama halo görüntüsüne neden olur.",
+  "ayirici": [
+   {
+    "terim": "Halo Bulgusu",
+    "aciklama": "İnvaziv pulmoner aspergillozun erken evre BT bulgusu"
+   },
+   {
+    "terim": "Hava-Hilal (Air-Crescent) Bulgusu",
+    "aciklama": "Geç dönemde lezyonun kavitasyon aşaması"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-C260534F",
+  "anki_guid": "FOP<2LN+:3",
+  "upstream_nid": 1793952379578,
+  "status": "raw",
+  "text": "Dış kulak yolu enfeksiyonlarında (otomykoz) sıklıkla izole edilen, kulak kanalında siyah renkli spor başçıkları ve döküntü oluşturan mantar türü {{c1::Aspergillus niger::Mikroorganizma / Virülans / Tanı}}'dir.",
+  "spot": "Aspergillus niger konidiyoforlarının ucunda siyah melanin pigmenti içeren çok sayıda konidiospor üretir, bu da akıntıya koyu siyah rengini verir.",
+  "ayirici": [
+   {
+    "terim": "Aspergillus niger",
+    "aciklama": "Otomykoz ve siyah sporlu koloniler"
+   },
+   {
+    "terim": "Aspergillus fumigatus",
+    "aciklama": "Akciğer enfeksiyonları ve yeşil-mavi koloniler"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-4D3D6304",
+  "anki_guid": "oSW.AD*D=/",
+  "upstream_nid": 1793952421807,
+  "status": "raw",
+  "text": "Önceden tüberküloz veya bronşektazi nedeniyle oluşmuş akciğer kavitelerinde üreyerek kitle oluşturan ve sıklıkla masif hemoptizi ile prezante olan klinik tablo {{c1::asperjillom::Klinik Tablo}} olarak adlandırılır.",
+  "spot": "Mantar sporları kaviteli lezyonlarda kolonize olarak hif, mukus ve hücresel döküntülerden zengin bir mantar topu (fungus ball) oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Asperjillom",
+    "aciklama": "Tedavisi genellikle cerrahi rezeksiyondur, antifungal tedavi tek başına yetersiz kalabilir."
+   },
+   {
+    "terim": "Hemoptizi",
+    "aciklama": "Mantarın kavite duvarındaki kan damarlarını erode etmesiyle oluşur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-9E404B59",
+  "anki_guid": "IIxK7C6t`I",
+  "upstream_nid": 1793952421984,
+  "status": "raw",
+  "text": "Aspergillus türlerinin laboratuvar ortamında izolasyonu, morfolojik karakterizasyonu ve tür düzeyinde tanımlanmasında tercih edilen özel besiyeri {{c1::Czapek-Dox agar::Besiyeri}}dır.",
+  "spot": "Czapek-Dox agar, sodyum nitratı tek azot kaynağı olarak kullanan sentetik bir besiyeri olup Aspergillus türlerinin tipik pigmentasyon ve koloni morfolojisi geliştirmesini sağlar.",
+  "ayirici": [
+   {
+    "terim": "Czapek-Dox Agar",
+    "aciklama": "Aspergillus taksonomisinde altın standarttır."
+   },
+   {
+    "terim": "Sabouraud Dekstroz Agar (SDA)",
+    "aciklama": "Genel mantar izolasyon besiyeridir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-216144E8",
+  "anki_guid": "I*TBR0C&>#",
+  "upstream_nid": 1793952422027,
+  "status": "raw",
+  "text": "Cryptococcus neoformans suşlarında azol grubu antifungallere karşı gelişen direncin temel mekanizması {{c1::aktif pompa sistemleri::Direnç mekanizması}}nın ekspresyonundaki artıştır.",
+  "spot": "Dışarı atım (efflux) pompalarının (MDR, CDR) aşırı ekspresyonu, hücre içi ilaç konsantrasyonunu düşürerek terapötik etkiyi engeller.",
+  "ayirici": [
+   {
+    "terim": "Cryptococcus neoformans",
+    "aciklama": "Hücre içi azol birikimini azaltarak direnç sağlar."
+   },
+   {
+    "terim": "Kandida türleri",
+    "aciklama": "Benzer dışarı atım pompalarını kullanarak flukonazol direnci geliştirebilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-6D225923",
+  "anki_guid": "M6dU>_6(6F",
+  "upstream_nid": 1793952422055,
+  "status": "raw",
+  "text": "İnvaziv aspergillozis tanısında akciğer biyopsisinde veya balgamda saptanan, dar açılı ve dikotomik dallanma gösteren morfolojik yapı {{c1::septalı hif::Morfolojik Yapı}}dir.",
+  "spot": "Aspergillus hifleri mikroskop altında karakteristik olarak 45 derecelik açılarla dallanan düzenli septalara sahiptir.",
+  "ayirici": [
+   {
+    "terim": "Septalı ve 45 derecelik açıyla dallanan hif",
+    "aciklama": "Aspergillus düşündürür."
+   },
+   {
+    "terim": "Düzensiz ve geniş açılı (90 derece) septasız hif",
+    "aciklama": "Mucorales (Zygomycetes) ailesini düşündürür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-B29AF8CB",
+  "anki_guid": "Q>!OQ*]#}!",
+  "upstream_nid": 1793952422069,
+  "status": "raw",
+  "text": "Özellikle immün yetmezlikli veya diyabetik hastalarda orbital dokulara ve santral sinir sistemine agresif yayılım gösteren, invaziv ve destrüktif fungal enfeksiyon tablosu {{c1::rinoserebral mukormikozis::Mikroorganizma / Virülans / Tanı}}tir.",
+  "spot": "Mucor, Rhizopus gibi mantarların kan damarlarını invaze ederek tromboz ve doku nekrozuna yol açmasıyla ilerleyen fulminan bir enfeksiyondur.",
+  "ayirici": [
+   {
+    "terim": "Rinoserebral Mukormikozis",
+    "aciklama": "Acil cerrahi debridman ve amfoterisin B tedavisi gerektirir."
+   },
+   {
+    "terim": "Kronik Fungal Sinüzit",
+    "aciklama": "Daha yavaş seyirli olup sıklıkla Aspergillus türlerine bağlı gelişir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-46DF9035",
+  "anki_guid": "P^gn>w0,VX",
+  "upstream_nid": 1793952422085,
+  "status": "raw",
+  "text": "Candida glabrata suşlarında flukonazole karşı yaygın direnç görülmesinin en önemli genetik belirteci {{c1::CgCDR::Mikroorganizma / Virülans / Tanı}} genlerinin aşırı ekspresyonudur.",
+  "spot": "Bu genler tarafından kodlanan ABC transportörleri (efflux pompaları) azol grubu ilaçları aktif olarak mantar hücresinden uzaklaştırır.",
+  "ayirici": [
+   {
+    "terim": "Candida glabrata",
+    "aciklama": "Flukonazole intrensek veya kazanılmış yüksek direnç eğilimi gösterir."
+   },
+   {
+    "terim": "fks1/fks2 mutasyonları",
+    "aciklama": "Ekinokandin direnciyle ilişkilidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-BBA0E007",
+  "anki_guid": "b)!_>)|8N^",
+  "upstream_nid": 1793952489677,
+  "status": "raw",
+  "text": "Kontrolsüz diabetes mellitus seyrindeki ketoasidoz tablolarında ve nötropenik hastalarda sinüzit, orbital selülit, sert damakta siyah nekrotik lezyonlar ile seyreden rinoserebral enfeksiyonların en sık nedeni {{c1::Rhizopus spp.::Mantar Cinsi}} olarak bilinir.",
+  "spot": "Ketoasidozda artan serbest demir, bu mantarların (Mucorales) çoğalmasını ve vasküler invazyon yeteneğini dramatik olarak artırır.",
+  "ayirici": [
+   {
+    "terim": "Rhizopus / Mucor",
+    "aciklama": "Geniş, septasız, 90 derece açılı hifler"
+   },
+   {
+    "terim": "Aspergillus",
+    "aciklama": "Dar, septalı, dar açılı dallanan hifler"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-305FB067",
+  "anki_guid": "ymk[!X^}:_",
+  "upstream_nid": 1793952489763,
+  "status": "raw",
+  "text": "Mukormikoz şüphesi olan bir hastanın biyopsi materyalinde veya kazıntı örneğinde izlenen hiflerin morfolojik özelliği, Aspergillus'un aksine, {{c1::90 derecelik dik açıyla::Morfolojik Özellik}} dallanma göstermeleri ve septasız (coenocytic) olmalarıdır.",
+  "spot": "Mukor hifleri geniş, septasız ve 90 derece açıyla dallanarak doku invazyonu yapan mantarlardır.",
+  "ayirici": [
+   {
+    "terim": "Aspergillus",
+    "aciklama": "Dar açılı (45 derece) dallanan ve septalı hiflerdir."
+   },
+   {
+    "terim": "Candida",
+    "aciklama": "Doku içinde psödohif ve maya formunda görülür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-4E43F78E",
+  "anki_guid": "[8SiOvf}=",
+  "upstream_nid": 1793952489793,
+  "status": "raw",
+  "text": "Aspergillus fumigatus mikroskopisinde, konidiyofor adı verilen dikey hiflerin ucunda şişkinleşen küresel veya elips şeklindeki yapıya {{c1::Vezikül::Anatomik / Morfolojik Yapı}} denir.",
+  "spot": "Vezikül yüzeyinden çıkan sterigmalar (fiyalitler) zincir şeklinde konidyumları (sporları) üretir.",
+  "ayirici": [
+   {
+    "terim": "Vezikül",
+    "aciklama": "Aspergillus'un başcık yapısını oluşturan genişleme"
+   },
+   {
+    "terim": "Kolumella",
+    "aciklama": "Mucorales'te sporanjiyoforun sporanjiyum içine uzanan steril kubbe yapısı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-37132949",
+  "anki_guid": "zF{Pm=>,=?",
+  "upstream_nid": 1793952489810,
+  "status": "raw",
+  "text": "Fırsatçı mantarlardan Cryptococcus neoformans tanısında kullanılan latex aglütinasyon testi, etkene ait patojenik {{c1::Polisakkarit kapsül::Hücre Dışı Yapısal Bileşen}} antijenini saptamayı hedefler.",
+  "spot": "Mantarın en önemli virülans faktörü olan glukuronoksilomannan yapısındaki bu kapsül antijeni BOS ve serumda tespit edilebilir.",
+  "ayirici": [
+   {
+    "terim": "Latex aglütinasyon",
+    "aciklama": "Cryptococcus kapsül antijeni için son derece duyarlıdır"
+   },
+   {
+    "terim": "Galaktomannan",
+    "aciklama": "Aspergillus hücre duvar antijeni"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-64AA38E5",
+  "anki_guid": "b;<yaW_%T1",
+  "upstream_nid": 1793952489826,
+  "status": "raw",
+  "text": "Hücre duvarında bol miktarda glukan barındıran ancak mukormikoz etkenlerinin aksine septalı ve dar açılı dallanan hiflere sahip, nötropenik hastalarda en sık invaziv sinüzit ve pnömoni yapan mantar {{c1::Aspergillus fumigatus::Mantar Türü}}'tur.",
+  "spot": "Nötropenik konakta alveollere ulaşan konidyumlar hif oluşturarak vasküler invazyona ve enfarktüslere neden olur.",
+  "ayirici": [
+   {
+    "terim": "Aspergillus fumigatus",
+    "aciklama": "Septalı, dar açılı dallanma gösterir"
+   },
+   {
+    "terim": "Mucor / Rhizopus",
+    "aciklama": "Septasız, geniş, dik açılı dallanma gösterir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-4466F99E",
+  "anki_guid": "tvP#P2k4?4",
+  "upstream_nid": 1793952489844,
+  "status": "raw",
+  "text": "Diyabetik hastalarda ve transplant alıcılarında ketoasidoz ya da asidoz durumunda, kandaki artmış serbest demir iyonlarını bağlamak için kullanılan proteinlerin işlevinin bozulmasıyla {{c1::Mukormikoz::Mikroorganizma / Virülans / Tanı}} patogenezi hızlanır.",
+  "spot": "Asidoz ortamında transferrinden demir salınımı artar; bu serbest demir, Mucorales türleri tarafından sideroforlar aracılığıyla alınarak hızlı büyümelerini tetikler.",
+  "ayirici": [
+   {
+    "terim": "Mukormikoz",
+    "aciklama": "Asidoz ve yüksek serbest demir ile indüklenen invaziv enfeksiyon"
+   },
+   {
+    "terim": "Candidiazis",
+    "aciklama": "Genelde nemli mukozalarda, antibiyotik kullanımıyla veya T-hücre yetmezliğiyle artan enfeksiyon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-442DC27D",
+  "anki_guid": "g=-WSr0Q>G",
+  "upstream_nid": 1793952541831,
+  "status": "raw",
+  "text": "Kültür ortamlarında kano veya mekik şeklinde (fusiform) çok hücreli makrokonidyumlar oluşturan ve hematolojik maligniteli hastalarda rutin kan kültürlerinde dahi üreyebilen fırsatçı küf mantarı {{c1::Fusarium::Mantar Cinsi}}'dir.",
+  "spot": "Fusarium türleri, vasküler invazyon yapabilme ve dolaşımda yayılabilme özellikleri sayesinde kan kültürlerinde kolayca saptanabilirler.",
+  "ayirici": [
+   {
+    "terim": "Fusarium",
+    "aciklama": "Kan kültüründe üreyebilir, mekik şeklinde makrokonidyumlar"
+   },
+   {
+    "terim": "Aspergillus",
+    "aciklama": "Kan kültüründe nadiren ürer, dallanan septalı hifler"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-7D8ECD08",
+  "anki_guid": "vk6A#,o|8P",
+  "upstream_nid": 1793952541896,
+  "status": "raw",
+  "text": "AIDS hastalarında CD4+ T lenfosit sayısı {{c1::200::Hücre Sayısı}} /mm³ değerinin altına düştüğünde Pneumocystis jirovecii profilaksisine başlanması önerilir.",
+  "spot": "Bağışıklık sisteminin hücresel bacağı çöktüğünde fırsatçı P. jirovecii akciğerlerde kontrolsüz çoğalmaya başlar.",
+  "ayirici": [
+   {
+    "terim": "CD4 < 200/mm³",
+    "aciklama": "P. jirovecii profilaksisi"
+   },
+   {
+    "terim": "CD4 < 100/mm³",
+    "aciklama": "Toxoplasma gondii profilaksisi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-09D2D880",
+  "anki_guid": "M0D)Kcke~E",
+  "upstream_nid": 1793952541984,
+  "status": "raw",
+  "text": "Kanser hastalarında terminal dönemde fırsatçı enfeksiyonlara yol açan Rhodotorula rubra'yı diğer kapsüllü mayalardan ayıran en karakteristik makroskobik morfolojik bulgu Sabouraud agarda ürettiği {{c1::pembe-kırmızı::Renk İpucu}} kolonilerdir.",
+  "spot": "Hücre duvarında biriktirdiği karotenoid pigmentler koloniye parlak somon pembesi veya mercan kırmızısı rengini verir.",
+  "ayirici": [
+   {
+    "terim": "Rhodotorula",
+    "aciklama": "Pembe-kırmızı pigmentli koloni"
+   },
+   {
+    "terim": "Cryptococcus",
+    "aciklama": "Beyaz-krem koloni"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-94F94225",
+  "anki_guid": "nViH>FWNq#",
+  "upstream_nid": 1793952571800,
+  "status": "raw",
+  "text": "Oral yolla kullanıldığında güçlü sistemik yan etkiler ve belirgin hepatotoksisite riski taşıyan, bu nedenle günümüzde sistemik mikozların tedavisinde yerini triazollere bırakıp daha çok topikal tercih edilen imidazol {{c1::Ketokonazol::Mikroorganizma / Virülans / Tanı}}dur.",
+  "spot": "İnsan adrenal cortex ve testis steroidogenezindeki sitokrom P450 enzimlerini (androjeni) inhibe ederek jinekomasti ve libido kaybı gibi endokrin yan etkilere yol açar.",
+  "ayirici": [
+   {
+    "terim": "Yan Etkiler",
+    "aciklama": "Hepatotoksisite ve adrenal süpresyon."
+   },
+   {
+    "terim": "Kimyasal Yapı",
+    "aciklama": "İmidazol halkası içerir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-2C92E0C5",
+  "anki_guid": "F{/:Yig=^0",
+  "upstream_nid": 1793952606173,
+  "status": "raw",
+  "text": "Allerjik bronkopulmoner aspergilloz tablosunda periferik kanda belirgin eozinofili, IgE düzeyinde yükseklik ve akciğerde santral bronşektaziye yol açan mantar etkeni {{c1::Aspergillus fumigatus::Mantar Türü}}tur.",
+  "spot": "Kişide mantar sporlarına karşı gelişen aşırı duyarlılık (Tip I ve Tip III reaksiyonları) hasara yol açar.",
+  "ayirici": [
+   {
+    "terim": "Alerjik Sinüzit",
+    "aciklama": "En sık etkeni yine Aspergillus fumigatus'tur."
+   },
+   {
+    "terim": "Çiftçi Akciğeri",
+    "aciklama": "Termofilik aktinomisetlere karşı gelişen aşırı duyarlılık pnömonisidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-5CFC9039",
+  "anki_guid": "Chn$2!#xND",
+  "upstream_nid": 1793952606201,
+  "status": "raw",
+  "text": "Özellikle kontrolsüz diyabetik ketoasidoz hastalarında kranial damarları invaze ederek kavernöz sinüs trombozuna ve hızlı görme kaybına yol açan mantar ailesi {{c1::Mucorales::Mantar Grubu}}dir.",
+  "spot": "Damar duvarını doğrudan invaze etme (anjiyoinvazyon) yetenekleri çok yüksektir ve infarktüslere yol açarlar.",
+  "ayirici": [
+   {
+    "terim": "Rhizopus / Mucor",
+    "aciklama": "Düzensiz, geniş açılı, septasız hif yaparlar."
+   },
+   {
+    "terim": "Aspergillus",
+    "aciklama": "Dar açılı, septalı hif yapısı gösterir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-A92B7D7C",
+  "anki_guid": "sa4CE$w`/D",
+  "upstream_nid": 1793954551643,
+  "status": "raw",
+  "text": "İnaktive aşılar, canlı aşılara göre {{c1::daha az::İmmünolojik özellik}} sistemik yan etki potansiyeline sahiptir.",
+  "spot": "İnaktive aşılar replikasyon yeteneğine sahip olmadıkları için immün sistemi daha sınırlı ve güvenli bir şekilde uyarırlar.",
+  "ayirici": [
+   {
+    "terim": "Canlı aşı",
+    "aciklama": "Tek doz yeterli olabilir"
+   },
+   {
+    "terim": "İnaktive aşı",
+    "aciklama": "Çoklu doz gerektirir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-0C234357",
+  "anki_guid": "t8._epcz1n",
+  "upstream_nid": 1794003251833,
+  "status": "raw",
+  "text": "Nötropenik ateş atağında ampirik antibiyotik tedavisine rağmen 3 günden uzun süre ateşi düşmeyen hastalarda en öncelikli eklenmesi gereken ajan {{c1::antifungal::Klinik tanı / Belirteç / Tedavi}} tedavisidir.",
+  "spot": "Prolonged nötropenide fırsatçı mantar enfeksiyonları (Aspergillus, Candida) dirençli ateşin en sık nedenidir.",
+  "ayirici": [
+   {
+    "terim": "Antiviral",
+    "aciklama": "Dirençli ateşte ilk seçenek değildir"
+   },
+   {
+    "terim": "Steroid",
+    "aciklama": "İnfeksiyonu şiddetlendirir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-49AA24AE",
+  "anki_guid": "nt`jYDXfz8",
+  "upstream_nid": 1794003251838,
+  "status": "raw",
+  "text": "Akut miyeloblastik lösemi indüksiyon kemoterapisi sonrasında nötropenik ateş ve karaciğer apseleri gelişen hastada kültürde en sık üretilen etken {{c1::Candida albicans::Mikroorganizma}} türüdür.",
+  "spot": "Hepatosplenik kandidiyazis, nötropeninin gerileme evresinde karaciğer ve dalakta mikroapseler şeklinde kendini gösterir.",
+  "ayirici": [
+   {
+    "terim": "Pseudomonas aeruginosa",
+    "aciklama": "Genellikle pulmoner veya cilt odaklıdır"
+   },
+   {
+    "terim": "Enterococcus faecalis",
+    "aciklama": "Üriner sistem kaynaklı olabilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-68E54C6B",
+  "anki_guid": "x;RQ_^r/)6",
+  "upstream_nid": 1794005011610,
+  "status": "raw",
+  "text": "Astım hastasında santral bronşiektazi, yüksek IgE düzeyi ve {{c1::Aspergillus fumigatus::Mikroorganizma}} duyarlılığı {{c2::alerjik bronkopulmoner aspergillozis::Klinik tanı / Belirteç / Tedavi}} tanısını düşündürmelidir.",
+  "spot": "ABPA, tip 1 ve tip 3 aşırı duyarlılık reaksiyonu sonucu gelişen, steroid tedavisine yanıt veren bir tablodur.",
+  "ayirici": [
+   {
+    "terim": "İtrakonazol",
+    "aciklama": "İlk tercih ilaç"
+   },
+   {
+    "terim": "Omalizumab",
+    "aciklama": "Dirençli vakalarda seçenek"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar",
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::01_SFT_Astım_KOAH_Bronşiektazi_ve_Solunum_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-D69ECC8A",
+  "anki_guid": "n<xQ8o_ex]",
+  "upstream_nid": 1794006061775,
+  "status": "raw",
+  "text": "Hepatosellüler karsinom gelişimini tetikleyen sistemik faktörler arasında {{c1::obezite::Risk faktörü}} ve {{c2::aflatoksin::Risk faktörü}} maruziyeti yer alır.",
+  "spot": "Kronik inflamasyon ve DNA hasarı üzerinden karsinogenez süreci tetiklenir.",
+  "ayirici": [
+   {
+    "terim": "Porfiri kutanea tarda",
+    "aciklama": "HCC riski artırır"
+   },
+   {
+    "terim": "Herediter tirozinemi",
+    "aciklama": "HCC riski artırır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-7C43B5BC",
+  "anki_guid": "p$|I5LGDfZ",
+  "upstream_nid": 1794006481773,
+  "status": "raw",
+  "text": "Nötropenik hastalarda akciğerde halo bulgusu (buzlu cam çevresinde konsolidasyon) ile karakterize invaziv {{c1::Aspergillus fumigatus::Mantarlı}} enfeksiyonu, {{c2::invaziv pulmoner aspergilloz::Klinik tanı / Belirteç / Tedavi}} tablosuna yol açar.",
+  "spot": "Nötropenik hastalarda Aspergillus invazyonu, damar tutulumu ile halo bulgusuna yol açar.",
+  "ayirici": [
+   {
+    "terim": "Mukormikoz",
+    "aciklama": "Diyabetik hastalarda görülür, damar invazyonu ile doku nekrozu yapar."
+   },
+   {
+    "terim": "İnvaziv Kandidiyaz",
+    "aciklama": "Genellikle immünsüpresif hastalarda sistemik yayılım ile karakterizedir."
+   }
+  ],
+  "kodlama": "Halo bulgusu = Aspergillus (Nötropenik hastada).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-4862B2D7",
+  "anki_guid": "kk!Zx,w6,<",
+  "upstream_nid": 1794008551585,
+  "status": "raw",
+  "text": "{{c1::Cryptococcus neoformans::Pediatrik sendrom / Bulgular}} menenjitinde BOS incelemesinde kapsüllü mantar hücrelerini göstermek için {{c2::Çini mürekkebi::Tanı yöntemi}} kullanılır.",
+  "spot": "Kapsül, çini mürekkebi boyasında negatif boyanma yaparak parlak bir hale şeklinde izlenir.",
+  "ayirici": [
+   {
+    "terim": "Metanamin",
+    "aciklama": "Gümüş boyama yöntemi"
+   },
+   {
+    "terim": "Gram boyama",
+    "aciklama": "Bakteriyel etkenler için"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-D95A5E7B",
+  "anki_guid": "BT)lx83bTq",
+  "upstream_nid": 1794009512042,
+  "status": "raw",
+  "text": "Atopik bünyeli kişilerde alerjik bronkopulmoner aspergilloz ve alerjik sinüzit gibi tablolara yol açan en olası enfeksiyöz etken {{c1::Aspergillus::Pediatrik sendrom / Bulgular}} türleridir.",
+  "spot": "Aspergillus konidialarına tekrarlayan maruziyet, duyarlı kişilerde tip 1 ve tip 3 aşırı duyarlılık reaksiyonlarını tetikleyebilir.",
+  "ayirici": [
+   {
+    "terim": "Candida",
+    "aciklama": "Genellikle mukokütanöz enfeksiyon"
+   },
+   {
+    "terim": "Nocardia",
+    "aciklama": "Bakteriyel enfeksiyon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-17A6D102",
+  "anki_guid": "P:&qM^zva/",
+  "upstream_nid": 1794012451657,
+  "status": "raw",
+  "text": "Kateter sepsisine neden olan etken mikroorganizmalar incelendiğinde en sık izole edilen ajanlar %80 oranında {{c1::stafilokoklar::Mikroorganizma}} iken mantar etkenleri arasında ilk sırada {{c2::Candida türleri::Mantarlar}} yer alır.",
+  "spot": "Cilt florasında bulunan gram pozitif koklar kateter yüzeyine tutunarak biyofilim oluşturur ve en sık enfeksiyon odağı olur.",
+  "ayirici": [
+   {
+    "terim": "Pseudomonas",
+    "aciklama": "Hastane içi farklı odakta görülür"
+   },
+   {
+    "terim": "Clostridium",
+    "aciklama": "Enterik patojendir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-00E44FC2",
+  "anki_guid": "RhS)`@]Dn$",
+  "upstream_nid": 1794053692750,
+  "status": "raw",
+  "text": "{{c1::Histoplazmoz::Mikroorganizma / Virülans / Tanı}} mağara tarihi veya yarasaların yoğun olduğu bölgelerde {{c2::intrasellüler mantar::Mikroorganizma / Virülans / Tanı}} olarak yayılım gösterir.",
+  "spot": "Solunum yoluyla alınan konidiler makrofaj içine yerleşerek sistemik hastalıklara zemin hazırlar.",
+  "ayirici": [
+   {
+    "terim": "Koksidioidomikoz",
+    "aciklama": "Çöl toprağından bulaşan endemik mantar"
+   },
+   {
+    "terim": "Parakoksidioidomikoz",
+    "aciklama": "Mukokütanöz lezyon yapan dimorfik mantar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-585E2396",
+  "anki_guid": "z6&36waP5S",
+  "upstream_nid": 1794053708977,
+  "status": "raw",
+  "text": "İnsan dokusunda gemi dümeni görünümü veren çok sayıda ince duvarlı tomurcuklanan maya hücreleri ile karakterize dimorfik mantar {{c1::Paracoccidioides brasiliensis::Mikroorganizma / Virülans / Tanı}} olarak adlandırılırken, tüberkül makrokonidyumlar oluşturan etken {{c2::Histoplasma capsulatum::Mikroorganizma / Virülans / Tanı}} türüdür.",
+  "spot": "Paracoccidioides brasiliensis, dokuda gemi dümeni görünümü veren dimorfik bir mantardır.",
+  "ayirici": [
+   {
+    "terim": "Blastomyces",
+    "aciklama": "Geniş tabanlı tomurcuklanan maya görünümü verir."
+   },
+   {
+    "terim": "Histoplasma",
+    "aciklama": "Makrofaj içinde küçük tomurcuklanan maya görünümü verir."
+   }
+  ],
+  "kodlama": "Paracoccidioides = 'P'aralı 'G'emi dümeni.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-6A1131ED",
+  "anki_guid": "I_X,-)sw]f",
+  "upstream_nid": 1794053708982,
+  "status": "raw",
+  "text": "Atipik dimorfik mantar olarak sınıflandırılan ve insan dokusunda maya formu oluşturmayıp steril formda sferül parçaları barındıran enfeksiyon etkeni {{c1::Coccidioides immitis::Mikroorganizma / Virülans / Tanı}} iken, oda sıcaklığında rozet patpaya şeklinde koloniler üreten ve deride lezyon yapan etken {{c2::Sporothrix schenckii::Mikroorganizma / Virülans / Tanı}} türüdür.",
+  "spot": "Coccidioides insanda maya formu oluşturmaz, sferül içinde endospor üretir; Sporothrix ise rozet şekilli konidyumlar ve hifler gösterir.",
+  "ayirici": [
+   {
+    "terim": "Coccidioides",
+    "aciklama": "Sferül oluşturan atipik dimorfik"
+   },
+   {
+    "terim": "Sporothrix",
+    "aciklama": "Rozet şekilli konidyum"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-5CB09781",
+  "anki_guid": "i1)y{&,~DR",
+  "upstream_nid": 1794053708987,
+  "status": "raw",
+  "text": "Gül rengi pigment oluşturan termal dimorfik mantar {{c1::Talaromyces marneffei::Mikroorganizma / Virülans / Tanı}} iken, ekmek küfü olarak bilinen ve mukormikoza neden olan en sık etken {{c2::Rhizopus oryzae::Mikroorganizma / Virülans / Tanı}} türüdür.",
+  "spot": "Talaromyces marneffei hücre içinde çoğalan ve 25 derecede kırmızı pigment üreten dimorfik bir mantardır; Rhizopus ise septasız küfler arasında yer alır.",
+  "ayirici": [
+   {
+    "terim": "Talaromyces marneffei",
+    "aciklama": "Kırmızı pigmentli dimorfik küf"
+   },
+   {
+    "terim": "Rhizopus oryzae",
+    "aciklama": "Septasız mukormikoz etkeni"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-9B8AEA2C",
+  "anki_guid": "FFB/vUI?fS",
+  "upstream_nid": 1794053709018,
+  "status": "raw",
+  "text": "Doğal ortamda topraktan bulaşan ve keratinize dokularda kerati etkeni olan septasız veya septalı küfler arasında yer alan mantar {{c1::Fusarium solani::Mikroorganizma / Virülans / Tanı}} iken, bazen fırsatçı enfeksiyonlara yol açabilen kapsüllü maya etkeni {{c2::Cryptococcus neoformans::Mikroorganizma / Virülans / Tanı}} türüdür.",
+  "spot": "Fusarium solani bitkilerde ve toprakta bulunur, en sık mikotik keratitis etkenidir; Cryptococcus ise kalın kapsüllü bir mayadır.",
+  "ayirici": [
+   {
+    "terim": "Fusarium solani",
+    "aciklama": "Keratit ve küf etkeni"
+   },
+   {
+    "terim": "Cryptococcus neoformans",
+    "aciklama": "Kapsüllü sistemik maya"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-2C959C68",
+  "anki_guid": "Ga[RnN[P[`",
+  "upstream_nid": 1794053709023,
+  "status": "raw",
+  "text": "Çok yüksek bulaşıcılık ve inhalasyonla enfeksiyon riski nedeniyle laboratuvarda biyogüvenlik düzeyi en az {{c1::BGD III::Biyogüvenlik Düzeyi}} gerektiren etken {{c2::Coccidioides immitis::Mikroorganizma / Virülans / Tanı}} olarak kabul edilir.",
+  "spot": "Coccidioides immitis artrokonidyumları havayla kolayca yayıldığı ve çok düşük dozda bile enfeksiyon yaptığı için üst düzey laboratuvar güvenliği ister.",
+  "ayirici": [
+   {
+    "terim": "Coccidioides immitis",
+    "aciklama": "BGD III gerektiren küf"
+   },
+   {
+    "terim": "Diğer fırsatçılar",
+    "aciklama": "Genellikle BGD II düzeyinde çalışılır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-C3D9989A",
+  "anki_guid": "Jt3wR5bwiN",
+  "upstream_nid": 1794053709027,
+  "status": "raw",
+  "text": "Fıçı görünümünde birbirine eklenmiş artrokonidyumlar oluşturan ve çöl ikliminde endemik olan mantar {{c1::Coccidioides immitis::Mikroorganizma / Virülans / Tanı}} iken, armut mikrokonidyumlar ve lollipop hif yapısı gösteren etken {{c2::Blastomyces dermatitidis::Mikroorganizma / Virülans / Tanı}} türüdür.",
+  "spot": "Coccidioides artrokonidyum oluştururken, Blastomyces geniş tabanlı tomurcuklanan maya formunda görülür.",
+  "ayirici": [
+   {
+    "terim": "Histoplasma",
+    "aciklama": "Küçük intrasellüler maya formları ile makrofaj içinde yerleşir."
+   },
+   {
+    "terim": "Paracoccidioides",
+    "aciklama": "Gemi dümeni şeklinde çoklu tomurcuklanan maya yapısı gösterir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-5D18C8A2",
+  "anki_guid": "dl>R&?8Wa~",
+  "upstream_nid": 1794053741610,
+  "status": "raw",
+  "text": "Ökaryotik mikroorganizmalar arasında yer alan {{c1::mantarlar::Mikroorganizma}} ve {{c2::parazitler::Mikroorganizma}} kendi DNA'larına ve ribozomlarına sahiptir.",
+  "spot": "Hücre içi organel sistemleri gelişmiş olan ve prokaryotlardan ayrılan canlı gruplarıdır.",
+  "ayirici": [
+   {
+    "terim": "Mantarlar",
+    "aciklama": "Kitin yapılı hücre duvarı içeren ökaryotlar"
+   },
+   {
+    "terim": "Parazitler",
+    "aciklama": "Hücre duvarı olmayan kompleks ökaryotik yapılar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-8FFD36B7",
+  "anki_guid": "H#z_u-,4[=",
+  "upstream_nid": 1794053789759,
+  "status": "raw",
+  "text": "Sinyal amplifikasyon yöntemleri arasında yer alan ve hedef nükleik asidi çoğaltmadan sinyal miktarını artıran sistem {{c1::dallı DNA (bDNA) sistemi::Mikroorganizma / Virülans / Tanı}} olarak bilinir.",
+  "spot": "Dallı DNA sistemi, hedef nükleik asidi çoğaltmadan sinyal miktarını artırarak hassas saptama yapar.",
+  "ayirici": [
+   {
+    "terim": "NASBA",
+    "aciklama": "RNA amplifikasyonuna dayalı moleküler tanı yöntemidir."
+   },
+   {
+    "terim": "LCR",
+    "aciklama": "Hedef DNA'yı ligaz enzimi ile çoğaltan yöntemdir."
+   }
+  ],
+  "kodlama": "bDNA = Sinyal amplifikasyonu, hedefi çoğaltmaz.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-0BD457E0",
+  "anki_guid": "FV.p4v?#;5",
+  "upstream_nid": 1794053920981,
+  "status": "raw",
+  "text": "{{c1::Ko-trimoksazol::Mikroorganizma / Virülans / Tanı}}, {{c2::Pneumocystis jirovecii::Fırsatçı enfeksiyon}} profilaksisi ve tedavisinde ilk seçenek olarak kullanılan folat antagonisti bir kombinasyondur.",
+  "spot": "Dihidropteroat sentetaz ve dihidrofolat redüktaz enzimlerini ardışık olarak inhibe eder.",
+  "ayirici": [
+   {
+    "terim": "Ko-trimoksazol",
+    "aciklama": "P. jirovecii tedavisi"
+   },
+   {
+    "terim": "Pentamidin",
+    "aciklama": "Alternatif tedavi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-2C0E9D53",
+  "anki_guid": "M]_ipz9EI=",
+  "upstream_nid": 1794054236559,
+  "status": "raw",
+  "text": "Cryptococcus neoformans, {{c1::mantar::Mikroorganizma}} kaynaklı menenjit etkeni olup BOS'ta {{c2::şeker düşüklüğü::BOS bulgusu}} ile seyreder.",
+  "spot": "Kapsüllü bir maya olan bu mantar, BOS'ta şeker düşüklüğü ile menenjit yapar.",
+  "ayirici": [
+   {
+    "terim": "Candida",
+    "aciklama": "İmmünsüpresiflerde sistemik yayılım yapar, BOS'ta nadirdir."
+   },
+   {
+    "terim": "Aspergillus",
+    "aciklama": "İnvaziv sinüzit sonrası beyin apsesi yapar."
+   }
+  ],
+  "kodlama": "Cryptococcus = Çini mürekkebi + Şeker düşüklüğü.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-3A90642B",
+  "anki_guid": "kr+=^{PIg~",
+  "upstream_nid": 1794054562518,
+  "status": "raw",
+  "text": "Santral venöz kateter aracılığıyla intravenöz lipit solüsyonları verilen hastalarda {{c1::Candida parapsilosis::Fungal etken}} fungemiye neden olan ve lipit besiyerinde üreyen {{c2::lipofilik maya::Mikroorganizma / Virülans / Tanı}} mantarıdır.",
+  "spot": "Kateter içi kateterleri kontamine ederek damar içi infeksiyonlara, sepsise ve pnömoniye yol açabilir.",
+  "ayirici": [
+   {
+    "terim": "Malassezia furfur",
+    "aciklama": "Normal cilt florasında bulunur"
+   },
+   {
+    "terim": "Rhodotorula rubra",
+    "aciklama": "Kapsüllü pembe maya mantarı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-391439EF",
+  "anki_guid": "=abx,ZKH.",
+  "upstream_nid": 1794054562523,
+  "status": "raw",
+  "text": "Sistemik candidiyazis tanısında serumda {{c1::mannan::Metabolit}} ve {{c2::enolaz antikorları::Mikroorganizma / Virülans / Tanı}} aranması tanı amacıyla kullanılabilir.",
+  "spot": "İnvaziv mantar enfeksiyonlarının serolojik tanısında spesifik antijen ve antikor testleri önemli yer tutar.",
+  "ayirici": [
+   {
+    "terim": "Aspergilloz",
+    "aciklama": "Serum ve balgamda galaktomannan aranır"
+   },
+   {
+    "terim": "Cryptococcus neoformans",
+    "aciklama": "Kapsül antijenlerine yönelik latex aglütinasyonu yapılır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-F6BE9A63",
+  "anki_guid": "z_+oZ7-m=V",
+  "upstream_nid": 1794054562528,
+  "status": "raw",
+  "text": "{{c1::Aflatoksin::Mikotoksin}} yüksek sıcaklık ve nemli ortamlarda depolanmış pirinç, fıstık ve mısır taneciklerinde bulunan {{c2::Aspergillus flavus::Fungal etken}} tarafından üretilir.",
+  "spot": "Karaciğer kanserine yol açan güçlü bir karsinojendir; p53 tümör baskılayıcı gen mutasyonuna neden olur.",
+  "ayirici": [
+   {
+    "terim": "Ochratoxin",
+    "aciklama": "Böbrek yetmezliğine neden olur"
+   },
+   {
+    "terim": "Fumonisinler",
+    "aciklama": "Özofagus kanseri ile ilişkilidir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-310DB12F",
+  "anki_guid": "IW_*ouSv5!",
+  "upstream_nid": 1794054562552,
+  "status": "raw",
+  "text": "BOS'ta {{c1::Cryptococcus neoformans::Kapsüllü maya}} tanısı için {{c2::Çini mürekkebi (India ink)::Boyama yöntemi}} ile mikroskobik kapsül görünümü sağlanır.",
+  "spot": "Cryptococcus neoformans, kalın polisakkarit kapsülü sayesinde çini mürekkebi boyamasında negatif görüntü verir.",
+  "ayirici": [
+   {
+    "terim": "Candida",
+    "aciklama": "Kapsülsüz maya, tomurcuklanma gösterir."
+   },
+   {
+    "terim": "Aspergillus",
+    "aciklama": "Hif yapısı gösterir."
+   }
+  ],
+  "kodlama": "Cryptococcus = Kapsül = Çini mürekkebi",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-98261E8B",
+  "anki_guid": "G0NH6L4sw:",
+  "upstream_nid": 1794054562566,
+  "status": "raw",
+  "text": "Aspergilloz tanısında serum ve balgamda {{c1::galaktomannan::Antijen}} aranırken, sistemik candidiyazis tanısında {{c2::beta-D-glucan::Metabolit}} testi kullanılır.",
+  "spot": "İnvaziv fungal enfeksiyonların erken tanısında fungal hücre duvarı bileşenlerinin tespiti hayati önem taşır.",
+  "ayirici": [
+   {
+    "terim": "Cryptococcus",
+    "aciklama": "Kapsül antijenleri latex ile aranır"
+   },
+   {
+    "terim": "Zygomycetes",
+    "aciklama": "Glukan sentezi yoktur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-ECE7C4A1",
+  "anki_guid": "hWDi_0SxuE",
+  "upstream_nid": 1794054562578,
+  "status": "raw",
+  "text": "{{c1::Cryptococcus neoformans::Maya mantarı}} hücrelerinde bulunan {{c2::kapsül antijeni::Tanı testi}} lateks aglütinasyon testi ile hızlı ve güvenilir şekilde tespit edilir.",
+  "spot": "Cryptococcus kapsül antijeni, BOS'ta lateks aglütinasyon yöntemiyle hızlı ve duyarlı şekilde saptanır.",
+  "ayirici": [
+   {
+    "terim": "Candida antijeni",
+    "aciklama": "Mannan antijenidir."
+   },
+   {
+    "terim": "Aspergillus antijeni",
+    "aciklama": "Galaktomannan antijenidir."
+   }
+  ],
+  "kodlama": "Crypto = Kapsül = Lateks",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-59A0B053",
+  "anki_guid": "yvZW`1([0%",
+  "upstream_nid": 1794054579353,
+  "status": "raw",
+  "text": "Fırsatçı mantar enfeksiyonlarına yol açabilen ve üreaz testi pozitif olan {{c1::Cryptococcus::Mantar Cinsi}} türleri kapsüllü maya yapısındayken, {{c2::Aspergillus::Mantar Cinsi}} septat küf yapısındadır.",
+  "spot": "Cryptococcus kapsüllü bir maya iken Aspergillus dallanan septat hif yapısında bir küftür.",
+  "ayirici": [
+   {
+    "terim": "Candida",
+    "aciklama": "Psödohif ve maya formunda görülür."
+   },
+   {
+    "terim": "Histoplasma",
+    "aciklama": "Doku içinde küçük maya formundadır."
+   }
+  ],
+  "kodlama": "Crypto = Kapsül (Üreaz pozitif, kapsüllü maya).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-0B13C9AB",
+  "anki_guid": "o=&n9c6m*n",
+  "upstream_nid": 1794054579357,
+  "status": "raw",
+  "text": "Mukormikoz etkeni olan {{c1::Rhizopus ve Mucor::Mantar Cinsi}} gibi Zygomycetes küfleri mikroskopta {{c2::septatsız (senositik) hifler::Mikroskopik Özellik}} oluşturarak hızla invazyon gösterir.",
+  "spot": "Zygomycetes grubu mantarlar geniş, septasız hifleri ile dokuları hızla invaze ederler.",
+  "ayirici": [
+   {
+    "terim": "Aspergillus",
+    "aciklama": "Septalı ve dar açılı dallanma gösterir."
+   },
+   {
+    "terim": "Fusarium",
+    "aciklama": "Septalı hifleri ile damar invazyonu yapar."
+   }
+  ],
+  "kodlama": "Zygomycetes = Zayıf (septasız, geniş, hızlı).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-5312AB6F",
+  "anki_guid": "MO1!eY>M&?",
+  "upstream_nid": 1794054579362,
+  "status": "raw",
+  "text": "Systemik dimorfik mantar olan {{c1::Histoplasma capsulatum::Mantar Cinsi}} vücut sıcaklığında maya formuna dönüşürken, {{c2::Coccidioides immitis::Mantar Cinsi}} dokularda sferül formunda bulunur.",
+  "spot": "Dimorfik mantarlar çevrede küf, vücut ısısında ise maya veya sferül formundadır.",
+  "ayirici": [
+   {
+    "terim": "Blastomyces",
+    "aciklama": "Geniş tabanlı tomurcuklanan maya formundadır."
+   },
+   {
+    "terim": "Coccidioides",
+    "aciklama": "Doku içinde sferül ve endospor içerir."
+   }
+  ],
+  "kodlama": "Histo = Küçük (makrofaj içi), Blasto = Geniş tabanlı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-31037F90",
+  "anki_guid": "h3K|@@i5jb",
+  "upstream_nid": 1794054579371,
+  "status": "raw",
+  "text": "Nötropenik hastalarda kateter enfeksiyonlarına sıkça yol açabilen lipofil mayalardan {{c1::Trichosporon::Mantar Cinsi}} türleri üreaz pozitifken, benzer klinikteki {{c2::Candida albicans::Mantar Cinsi}} üreaz negatiftir.",
+  "spot": "Trichosporon türleri ureaz pozitiftir ve kateter ilişkili fungemilerde Candida dışı önemli bir etkendir.",
+  "ayirici": [
+   {
+    "terim": "Trichosporon",
+    "aciklama": "Üreaz pozitif maya, kateter enfeksiyonu"
+   },
+   {
+    "terim": "Candida albicans",
+    "aciklama": "Germ tüp pozitif, üreaz negatif"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-98B5708F",
+  "anki_guid": "cDi!qu(!:q",
+  "upstream_nid": 1794054579375,
+  "status": "raw",
+  "text": "Derin myokard ve sistemik tutulum yapabilen {{c1::Blastomyces dermatitidis::Mantar Cinsi}} geniş tabanlı bağlanma gösteren mayalar oluştururken, {{c2::Paracoccidioides brasiliensis::Mantar Cinsi}} kaptan şapkası görünümünde çoklu tomurcuklanan mayalar oluşturur.",
+  "spot": "Paracoccidioides güney amerika blastomikozu etkeni olup pilot direksiyonu (kaptan şapkası) görünümüyle karakterizedir.",
+  "ayirici": [
+   {
+    "terim": "Blastomyces",
+    "aciklama": "Tek geniş tabanlı tomurcuklanan maya"
+   },
+   {
+    "terim": "Paracoccidioides",
+    "aciklama": "Çoklu tomurcuklanan pilot direksiyonu görünümü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-20B91958",
+  "anki_guid": "Kj*uO-|7n!",
+  "upstream_nid": 1794054602931,
+  "status": "raw",
+  "text": "Ketoasidotik diyabetiklerde rinoserebral tutulumla karakterize fırsatçı mantar enfeksiyonlarının etiyolojisinde en sık {{c1::Rhizopus türleri::Mantar Etkeni}} ve {{c2::Mucor türleri::Mantar Etkeni}} sorumludur.",
+  "spot": "Mukormikoz etkenleri septumsuz geniş hiflerle karakterizedir ve damar invazyonu yaparak hızlı nekroz oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Rhizopus",
+    "aciklama": "Diyabetik ketoasidozda sık görülen etken"
+   },
+   {
+    "terim": "Mucor",
+    "aciklama": "Geniş septumsuz hif yapısı gösterir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-EDDA9401",
+  "anki_guid": "P{IX|*pq<k",
+  "upstream_nid": 1794054602936,
+  "status": "raw",
+  "text": "Hücresel immün yetmezliklerde akciğerde en sık invaziv enfeksiyon ve bronkopulmoner aspergilloz tablosunu oluşturan mantar etkeni {{c1::Aspergillus fumigatus::Mantar Etkeni}} olup, bu ajan mikroskopide {{c2::akut açıyla dallanan septalı hif::Morfolojik Özellik}} gösterir.",
+  "spot": "Aspergillus türleri çevrede yaygın bulunan konidyumların inhalasyonu ile solunum sistemine yerleşir.",
+  "ayirici": [
+   {
+    "terim": "Aspergillus fumigatus",
+    "aciklama": "Akut açılı (45 derece) dallanma"
+   },
+   {
+    "terim": "Septalı hif",
+    "aciklama": "Hif yapısında düzenli bölmeler"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-6CCA5B52",
+  "anki_guid": "g5}H;w_`6d",
+  "upstream_nid": 1794054602945,
+  "status": "raw",
+  "text": "Histoplazmoz etkeni olan {{c1::Histoplasma capsulatum::Mantar Etkeni}} hücre içi yerleşim özelliği göstererek özellikle makrofajlar içinde fagolizozom direncine sahip {{c2::mikrokonidyum ve tübküle makrokonidyumlar::Morfolojik Yapı}} ile bulaşır.",
+  "spot": "Makrofaj içine giren mantar burada maya formuna dönüşerek lenfohematogen yayılım gösterebilir.",
+  "ayirici": [
+   {
+    "terim": "Mikrokonidyumlar",
+    "aciklama": "İnhale edilen küçük bulaşıcı form"
+   },
+   {
+    "terim": "Tübküle makrokonidyum",
+    "aciklama": "Tanısal büyük yapılı form"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-AEAAAA30",
+  "anki_guid": "c`.a$G5)U}",
+  "upstream_nid": 1794054602950,
+  "status": "raw",
+  "text": "Normal florada yer alan ve endojen fırsatçı enfeksiyonlara yol açabilen maya mantarı {{c1::Candida albicans::Mantar Etkeni}}, uygun ortamlarda germ tüpü oluştururken başka bir fırsatçı maya olan {{c2::Cryptococcus neoformans::Mantar Etkeni}} kalın kapsülü ile dikkat çeker.",
+  "spot": "Candida türleri mukokutanöz kandidiyazdan sistemik enfeksiyona kadar geniş bir spektrum sunar.",
+  "ayirici": [
+   {
+    "terim": "Candida albicans",
+    "aciklama": "Germ tüp testi ile ayırt edilir"
+   },
+   {
+    "terim": "Cryptococcus neoformans",
+    "aciklama": "Polisakkarit kapsüllü maya"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-93081C1F",
+  "anki_guid": "FnRIL&P?J<",
+  "upstream_nid": 1794054602958,
+  "status": "raw",
+  "text": "Yanık hastalarında ve hematolojik malignitelerde en sık invaziv mantar enfeksiyonuna yol açan etkenlerden biri {{c1::Aspergillus fumigatus::Mantar Etkeni}} iken, neutropenik hastalarda yaygın görülen diğer bir küf mantarı {{c2::Fusarium solani::Mantar Etkeni}} olarak bilinir.",
+  "spot": "Bu mantarlar immün sistemi baskılanmış hastalarda anjioinvazyon ve disseminasyon yapabilir.",
+  "ayirici": [
+   {
+    "terim": "Aspergillus fumigatus",
+    "aciklama": "Septalı hif ve konidyum kümeleri"
+   },
+   {
+    "terim": "Fusarium solani",
+    "aciklama": "Ay şeklinde makrokonidyumlar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-168F6C86",
+  "anki_guid": "dsh7[aF$I%",
+  "upstream_nid": 1794054602963,
+  "status": "raw",
+  "text": "Kapsüllü maya formu ile bilinen ve genellikle gübre kontamine toprak tozlarının inhalasyonu ile bulaşan fırsatçı/endemik mantar etkeni {{c1::Cryptococcus neoformans::Mantar Etkeni}} iken, Amerika'nın kurak çöl bölgelerinde endemik olan mantar {{c2::Coccidioides immitis::Mantar Etkeni}} tir.",
+  "spot": "Cryptococcus enfeksiyonları özellikle hücresel bağışıklığı zayıflamış AIDS hastalarında menenjit tablosu ile karşımıza çıkar.",
+  "ayirici": [
+   {
+    "terim": "Cryptococcus neoformans",
+    "aciklama": "Kapsüllü maya, üreaz pozitif"
+   },
+   {
+    "terim": "Coccidioides immitis",
+    "aciklama": "Arthrokonidyum oluşturan çöl mantarı"
+   }
+  ],
+  "kodlama": "Kapsüllü maya = Cryptococcus.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-833DAB56",
+  "anki_guid": "N(t<TiB_Kj",
+  "upstream_nid": 1794054602972,
+  "status": "raw",
+  "text": "Mukokutanöz kandidiyazis tablosunda en sık sorumlu etken {{c1::Candida albicans::Mantar Etkeni}} olup, hücresel immünite defektleri bu enfeksiyonun sık ve tekrarlayıcı olmasına zemin hazırlarken, sistemik yayılımda ise {{c2::nötrofil sayısının azlığı::İmünolojik Risk Faktörü}} temel risktir.",
+  "spot": "Candida floranın baskılanması veya mukozal bütünlüğün bozulmasıyla fırsatçı patojenite kazanır.",
+  "ayirici": [
+   {
+    "terim": "Hücresel immünite",
+    "aciklama": "Mukokutanöz kandidiyaz riski"
+   },
+   {
+    "terim": "Nötropeni",
+    "aciklama": "Sistemik yayılım ve kandidemi riski"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-8356A74B",
+  "anki_guid": "kQF7DEhD3/",
+  "upstream_nid": 1794054624388,
+  "status": "raw",
+  "text": "Mukormikoz etkeni olan küf mantarları mikroskopik incelemede {{c1::septasız::Mantar Özelliği}} ve geniş açıyla dallanan hifler gösterirken, Aspergillus türleri {{c2::septalı::Mantar Özelliği}} ve dar açılı dallanma sergiler.",
+  "spot": "Mukormikoz hifleri geniş ve septasız iken Aspergillus hifleri septalı ve dar açılıdır.",
+  "ayirici": [
+   {
+    "terim": "Fusarium",
+    "aciklama": "Aspergillus'a benzer septalı hifler oluşturur."
+   },
+   {
+    "terim": "Scedosporium",
+    "aciklama": "Aspergillus'a benzer septalı hifler oluşturur."
+   }
+  ],
+  "kodlama": "Mukor = 90 derece, Aspergillus = 45 derece.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-20A3CCDB",
+  "anki_guid": "Fit#FRQifv",
+  "upstream_nid": 1794054624393,
+  "status": "raw",
+  "text": "Kontrolsüz diyabetik ketoasidoz tablosunda nötropeni olmasa dahi gelişen orbita ve beyin tutulumlu nekrotizan sinüzitin en sık etkeni {{c1::Mucorales::Mantar Grubu}} takımına ait mantarlardır ve bu durum {{c2::rinoerebral zigomikoz::Mikroorganizma / Virülans / Tanı}} olarak adlandırılır.",
+  "spot": "Diyabetik ketoasidozda artan demir ve asidoz, Mucorales mantarlarının invazyonunu kolaylaştırır.",
+  "ayirici": [
+   {
+    "terim": "Aspergillus",
+    "aciklama": "Nötropenik hastalarda invaziv sinüzit yapar."
+   },
+   {
+    "terim": "Candida",
+    "aciklama": "İmmün yetmezlikte sistemik yayılım gösterir."
+   }
+  ],
+  "kodlama": "DKA + Sinüzit = Mukormikoz.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-41B2B1E2",
+  "anki_guid": "E~9K%p}td|",
+  "upstream_nid": 1794054624402,
+  "status": "raw",
+  "text": "Saprovit küf mantarlarından Mucorales takımı üyelerinin eşeysiz üreme organelleri olan sporanjiyum içinde {{c1::sporanjiyosporlar::Üreme Yapısı}} bulunurken, Aspergillus türleri ise konidiyofor uçlarında {{c2::konidiyum::Üreme Yapısı}} oluşturur.",
+  "spot": "Mucorales sporanjiyum içinde spor üretirken, Aspergillus konidiyofor uçlarında konidiyum üretir.",
+  "ayirici": [
+   {
+    "terim": "Penicillium",
+    "aciklama": "Fırça şeklinde konidiyofor yapısı vardır."
+   },
+   {
+    "terim": "Rhizopus",
+    "aciklama": "Rizoidleri ile yüzeye tutunur."
+   }
+  ],
+  "kodlama": "Mucor = Sporanjiyum, Aspergillus = Konidiyum.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-0F063619",
+  "anki_guid": "E_TvnZ@L(F",
+  "upstream_nid": 1794054624407,
+  "status": "raw",
+  "text": "Serolojik tetkiklerde immün yetmezlikli hastalarda aspergilloz tanısı için {{c1::galaktomannan antijeni::Serolojik Marker}} aranırken, sistemik kandidiyazis tanısında {{c2::mannan antijeni::Serolojik Marker}} ve antikorları test edilir.",
+  "spot": "Galaktomannan Aspergillus için, mannan ise Candida için spesifik serolojik belirteçlerdir.",
+  "ayirici": [
+   {
+    "terim": "Cryptococcus",
+    "aciklama": "Polisakkarit kapsül antijeni (CrAg)."
+   },
+   {
+    "terim": "Histoplasma",
+    "aciklama": "İdrar antijen testi kullanılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-92301581",
+  "anki_guid": "Aip#:8`B>7",
+  "upstream_nid": 1794054624411,
+  "status": "raw",
+  "text": "Pneumocystis jirovecii etkeninin neden olduğu interstisiyel plazma hücreli pnömoni tedavisinde ilk tercih edilen antimikrobiyal ajan {{c1::trimetoprim-sulfametoksazol::Mikroorganizma / Virülans / Tanı}} kombinasyonudur.",
+  "spot": "Pneumocystis jirovecii, immün yetmezlikli hastalarda interstisiyel pnömoniye neden olan bir mantardır.",
+  "ayirici": [
+   {
+    "terim": "CMV",
+    "aciklama": "İmmün yetmezlikte interstisiyel pnömoni yapar."
+   },
+   {
+    "terim": "Mycobacterium",
+    "aciklama": "İmmün yetmezlikte granülomatöz pnömoni yapar."
+   }
+  ],
+  "kodlama": "PCP = TMP-SMX (İlk tercih).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar",
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-7904CA8A",
+  "anki_guid": "qX.wUh(<ZW",
+  "upstream_nid": 1794054624420,
+  "status": "raw",
+  "text": "Diyabetik ketoasidoz zemininde gelişen rinoerebral mukormikoz vakalarında mantarın damar duvarını invaze etmesi sonucu {{c1::kavernöz sinüs trombozu::Klinik Komplikasyon}} ve beyin apseleri gibi ciddi nörolojik tablolar ortaya çıkar.",
+  "spot": "Mukormikoz damar invazyonu yaparak nekroz, tromboz ve doku yıkımına yol açar.",
+  "ayirici": [
+   {
+    "terim": "Aspergillus",
+    "aciklama": "Damar invazyonu yapar ama daha yavaştır."
+   },
+   {
+    "terim": "Candida",
+    "aciklama": "Genellikle hematojen yayılım gösterir."
+   }
+  ],
+  "kodlama": "Mukor = Damar düşmanı (Tromboz).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-B8ADD81D",
+  "anki_guid": "Rhgn0]7%Rr",
+  "upstream_nid": 1794054624424,
+  "status": "raw",
+  "text": "Sabouraud dekstroz agar üzerinde pamuk şekeri görünümünde ve hızlı yayılan gri-kahverengi koloni oluşturan etken {{c1::Rhizopus::Mantar Cinsi}} türleriyken, yavaş üreyen mantarlar arasında {{c2::Histoplasma capsulatum::Mantar Cinsi}} dimorfik özellik gösterir.",
+  "spot": "Rhizopus hızlı üreyen bir küf iken, Histoplasma yavaş üreyen dimorfik bir mantardır.",
+  "ayirici": [
+   {
+    "terim": "Aspergillus",
+    "aciklama": "Hızlı üreyen, pamuksu koloni yapar."
+   },
+   {
+    "terim": "Coccidioides",
+    "aciklama": "Hızlı üreyen, beyazımsı koloni yapar."
+   }
+  ],
+  "kodlama": "Rhizopus = Hızlı, Histo = Yavaş.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-7DFAA62C",
+  "anki_guid": "g``nn)1o&l",
+  "upstream_nid": 1794054624433,
+  "status": "raw",
+  "text": "Saprofit küf mantarlarından Mucorales takımında kök tutunma yapısı olan {{c1::rizoid::Mikroorganizma / Virülans / Tanı}} bazı cinslerde (örn. Rhizopus) bulunurken, bazı cinslerde (örn. Mucor) ise {{c2::rizoid bulunmaz::Mikroorganizma / Virülans / Tanı}}.",
+  "spot": "Rizoidler, Mucorales türlerinin substrata tutunmasını sağlayan kök yapılardır.",
+  "ayirici": [
+   {
+    "terim": "Rhizopus",
+    "aciklama": "Rizoidleri sporangioforun altında bulunur."
+   },
+   {
+    "terim": "Mucor",
+    "aciklama": "Rizoidi yoktur, hifleri düzdür."
+   }
+  ],
+  "kodlama": "Rhizopus = Rizoidli, Mucor = Rizoidsiz.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-DD289A25",
+  "anki_guid": "CThySpm}.B",
+  "upstream_nid": 1794054624444,
+  "status": "raw",
+  "text": "Pneumocystis jirovecii etkeninin insanlarda dormant olarak bulunduğu ana rezervuar {{c1::alveoler makrofajlar::Hücre}} ve akciğer dokusu olup, bulaşma yolu {{c2::inhalasyon::Bulaş Yolu}} ile gerçekleşir.",
+  "spot": "Pneumocystis jirovecii akciğerlerde dormant halde bulunur ve inhalasyonla bulaşır.",
+  "ayirici": [
+   {
+    "terim": "Aspergillus",
+    "aciklama": "Sporların inhalasyonu ile bulaşır."
+   },
+   {
+    "terim": "Cryptococcus",
+    "aciklama": "Çevresel tozların inhalasyonu ile bulaşır."
+   }
+  ],
+  "kodlama": "PCP = Alveoler makrofaj rezervuarı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-A63CC153",
+  "anki_guid": "y*Z/4LopS4",
+  "upstream_nid": 1794054624449,
+  "status": "raw",
+  "text": "Diyabetik ketoasidoz hastalarında mukormikoz gelişiminin temel nedeni, serumdaki asidozun serbest demir miktarını artırması ve {{c1::nötrofil fagositik fonksiyonlarının::İmmün Mekanizma}} bozulmasıdır.",
+  "spot": "Diyabetik ketoasidozda artan serbest demir, mantarın büyümesini ve doku invazyonunu kolaylaştırır.",
+  "ayirici": [
+   {
+    "terim": "Nötropeni",
+    "aciklama": "Aspergillus invazyonunu kolaylaştırır."
+   },
+   {
+    "terim": "T-hücre yetmezliği",
+    "aciklama": "Candida invazyonunu kolaylaştırır."
+   }
+  ],
+  "kodlama": "DKA = Demir artışı = Mukor.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-3FA5CF26",
+  "anki_guid": "n&y?`Mv;1!",
+  "upstream_nid": 1794054641677,
+  "status": "raw",
+  "text": "HIV pozitif olgularda CD4 lenfosit sayısının {{c1::< 200/mm³::Lenfosit Düzeyi}} altına düşmesi durumunda, {{c2::Pneumocystis jirovecii::Fırsatçı Etken}} pnömonisi profilaksisi başlanması zorunludur.",
+  "spot": "Hücresel bağışıklığın belirgin bozulduğu immün yetmezlikli hastalarda fırsatçı fungal ve protozoal etkenlere karşı eşik değerlere göre profilaksi uygulanır.",
+  "ayirici": [
+   {
+    "terim": "CD4 < 200/mm³",
+    "aciklama": "Pneumocystis jirovecii profilaksisi"
+   },
+   {
+    "terim": "CD4 < 100/mm³",
+    "aciklama": "Toxoplasma gondii profilaksisi"
+   },
+   {
+    "terim": "CD4 < 50/mm³",
+    "aciklama": "Mycobacterium avium kompleks profilaksisi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-C94C8CB9",
+  "anki_guid": "QvB)cb?!=*",
+  "upstream_nid": 1794054641683,
+  "status": "raw",
+  "text": "Pneumocystis jirovecii pnömonisinin tedavisinde birinci seçenek ilaç {{c1::Trimetoprim-sülfametoksazol::Mikroorganizma / Virülans / Tanı}} olup, alternatif olarak {{c2::Pentamidin::Mikroorganizma / Virülans / Tanı}} kullanılabilir.",
+  "spot": "Pneumocystis pnömonisinde TMP-SMX ilk seçenek, pentamidin ise alternatif ilaçtır.",
+  "ayirici": [
+   {
+    "terim": "Atovaquone",
+    "aciklama": "Hafif PCP vakalarında alternatif kullanılır."
+   },
+   {
+    "terim": "Klindamisin",
+    "aciklama": "Primaquin ile kombine edilebilir."
+   }
+  ],
+  "kodlama": "PCP = TMP-SMX (Sülfa alerjisi varsa Pentamidin).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar",
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-DA622CC0",
+  "anki_guid": "t.VsesO,d3",
+  "upstream_nid": 1794054641690,
+  "status": "raw",
+  "text": "Mukormikozis etkeni olan Mucorales takımındaki mantarların tedavisinde birinci basamakta tercih edilen etkin ajan {{c1::Isavukonazol::Mikroorganizma / Virülans / Tanı}} veya {{c2::Amfoterisin B::Mikroorganizma / Virülans / Tanı}} deriveleridir.",
+  "spot": "Zygomycetes üyeleri geniş spektrumlu azollerin bir kısmına dirençli olup özel antifungal yaklaşım gerektirir.",
+  "ayirici": [
+   {
+    "terim": "Mucorales tedavisi",
+    "aciklama": "Isavukonazol ve amfoterisin B"
+   },
+   {
+    "terim": "Doğal direnç",
+    "aciklama": "Flukonazol ve vorikonazol etki etmez"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar",
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::03_Antifungal_Antiviral_Antiparaziter_Antineoplastik_ve_İmmünsüpresif_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-768DE251",
+  "anki_guid": "o-P|T9{B[@",
+  "upstream_nid": 1794054641702,
+  "status": "raw",
+  "text": "Rhodotorula rubra mantarı, vücudun nemli bölgelerinde normal florada bulunabilen ve ürediğinde kolonileri {{c1::pembe-kırmızı::Renk}} renkli olan {{c2::kapsüllü maya::Morfolojik Yapı}} karakterinde bir fırsatçı etkendir.",
+  "spot": "Rhodotorula, nemli yüzeylerde kolonize olan ve pembe pigment üreten kapsüllü bir mayadır.",
+  "ayirici": [
+   {
+    "terim": "Cryptococcus",
+    "aciklama": "Kapsüllü olup üreaz pozitiftir ancak pigment üretmez."
+   },
+   {
+    "terim": "Candida",
+    "aciklama": "Kapsülsüzdür ve genellikle beyaz-krem renkli koloniler oluşturur."
+   }
+  ],
+  "kodlama": "Rhodotorula = Red (Kırmızı/Pembe) renkli koloniler.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-34ECA26E",
+  "anki_guid": "Qz1^[?kEe^",
+  "upstream_nid": 1794054641709,
+  "status": "raw",
+  "text": "Cryptococcus neoformans tedavisinde indüksiyon sonrası idame için kullanılan, CYP450 enzimlerini inhibe eden {{c1::flukonazol::İlaç / Reseptör / Etki}} iken, hücre duvarı sentezini inhibe eden {{c2::kaspofungin::Ekinokandin}} dir.",
+  "spot": "Azoller mantar hücre membranındaki ergosterol sentezini, ekinokandinler ise hücre duvarındaki glukan sentezini inhibe eder.",
+  "ayirici": [
+   {
+    "terim": "Flukonazol",
+    "aciklama": "BOS'a geçişi iyi olan, sistemik kandidiyazis ve kriptokokkozis tedavisinde kullanılan azoldür."
+   },
+   {
+    "terim": "Vorikonazol",
+    "aciklama": "İnvaziv aspergillozis tedavisinde ilk seçenek olan, görme bozukluğu yapabilen azoldür."
+   },
+   {
+    "terim": "Kaspofungin",
+    "aciklama": "Hücre duvarı sentezini bozan, sistemik kandidiyazis ve aspergillozis tedavisinde kullanılan ekinokandindir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar",
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::03_Antifungal_Antiviral_Antiparaziter_Antineoplastik_ve_İmmünsüpresif_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-1B6CE59E",
+  "anki_guid": "k4cOesN^iL",
+  "upstream_nid": 1794054641726,
+  "status": "raw",
+  "text": "Nistatin, sistemik toksisitesi yüksek olduğu için sadece topikal yolla kullanılan ve özellikle mukozal {{c1::Candida::Etken}} enfeksiyonlarının tedavisinde tercih edilen bir {{c2::polien antifungal::İlaç Sınıfı}} ajandır.",
+  "spot": "Nistatin, sistemik toksisitesi nedeniyle sadece mukozal Candida enfeksiyonlarında topikal kullanılır.",
+  "ayirici": [
+   {
+    "terim": "Amfoterisin B",
+    "aciklama": "Sistemik fungal enfeksiyonlarda IV yolla kullanılır."
+   },
+   {
+    "terim": "Flukonazol",
+    "aciklama": "Sistemik etkili, oral veya IV kullanılabilen azoldür."
+   }
+  ],
+  "kodlama": "Nistatin = Sadece lokal, sistemik değil.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar",
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::03_Antifungal_Antiviral_Antiparaziter_Antineoplastik_ve_İmmünsüpresif_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-247EB8AA",
+  "anki_guid": "z+,89a5K!9",
+  "upstream_nid": 1794054641735,
+  "status": "raw",
+  "text": "Blastocystis hominis, insan bağırsak florasında normalde bulunabilen ve sayısal artış gösterdiğinde {{c1::ishal::Klinik Tablo}} tablosuna neden olabilen bir {{c2::protozoon::Etken Sınıfı}} etkendir.",
+  "spot": "Blastocystis hominis, bağırsak florasında artınca ishal yapan bir protozoondur.",
+  "ayirici": [
+   {
+    "terim": "Giardia",
+    "aciklama": "İnce bağırsakta yerleşir, yağlı ishal yapar."
+   },
+   {
+    "terim": "Entamoeba histolytica",
+    "aciklama": "Kanlı ishal ve karaciğer apsesi yapar."
+   }
+  ],
+  "kodlama": "Blastocystis = Bağırsakta sayıca artınca ishal.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-F07A2028",
+  "anki_guid": "G0dkh)s*8k",
+  "upstream_nid": 1794054641754,
+  "status": "raw",
+  "text": "Pneumocystis jirovecii pnömonisinde balgam incelemesinde Giemsa boyama ile trofozoitler, Calcofluor White veya GMS ile {{c1::kistler::Morfolojik Yapı}} yapıları gösterilerek {{c2::mikrobiyolojik tanı::Tanı Yöntemi}} konulur.",
+  "spot": "Pneumocystis jirovecii, akciğerde kist formları ile tanı alan bir mantardır.",
+  "ayirici": [
+   {
+    "terim": "Aspergillus",
+    "aciklama": "Akciğerde hif yapıları ile görülür."
+   },
+   {
+    "terim": "Histoplasma",
+    "aciklama": "Akciğerde küçük tomurcuklanan mayalarla görülür."
+   }
+  ],
+  "kodlama": "Pneumocystis = GMS boyası ile kistleri göster.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-27615D5D",
+  "anki_guid": "DUYHxg75e^",
+  "upstream_nid": 1794054641762,
+  "status": "raw",
+  "text": "Cryptococcus neoformans, immün yetmezlikli olgularda akla ilk gelen ve en sık {{c1::kronik menenjit::Klinik Tablo}} tablosuna neden olan {{c2::kapsüllü maya::Morfolojik Yapı}} mantarıdır.",
+  "spot": "Cryptococcus, kapsüllü yapısı ile immün yetmezliklilerde kronik menenjit yapar.",
+  "ayirici": [
+   {
+    "terim": "Listeria",
+    "aciklama": "İmmün yetmezliklilerde menenjit yapan bakteri."
+   },
+   {
+    "terim": "Tüberküloz",
+    "aciklama": "Kronik menenjit yapan basil."
+   }
+  ],
+  "kodlama": "Crypto = Çini mürekkebi ile kapsül boyanır.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-0E283F0A",
+  "anki_guid": "Cx%is/^A_|",
+  "upstream_nid": 1794054665332,
+  "status": "raw",
+  "text": "İnvaziv aspergilloz tedavisinde ilk tercih edilen ve geniş spektrumlu bir triazol olan {{c1::Vorikonazol::Mikroorganizma / Virülans / Tanı}}, özellikle {{c2::Aspergillus::Mikroorganizma}} türlerine karşı yüksek klinik etkinlik gösterir.",
+  "spot": "Sitokrom P-450 enzimleri üzerinden metabolize olduğu için ilaç etkileşimleri fazladır.",
+  "ayirici": [
+   {
+    "terim": "Geçici görme bozuklukları",
+    "aciklama": "Hastaların önemli bir kısmında fotopsi yapabilir."
+   },
+   {
+    "terim": "Posakonazol",
+    "aciklama": "Zygomicetes grubu mantarlara etkili nadir azollerdendir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar",
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::03_Antifungal_Antiviral_Antiparaziter_Antineoplastik_ve_İmmünsüpresif_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-C6312041",
+  "anki_guid": "Jz]iil(_,B",
+  "upstream_nid": 1794054685739,
+  "status": "raw",
+  "text": "Amebiyazis tanısında güvenilir bir yöntem olan {{c1::direk dışkı incelemesi::Tanı yöntemi}} parazitin kist veya trofozoit formlarını saptamak için kullanılırken, sistemik amip apselerinde {{c2::serolojik testler::Tanı yöntemi}} büyük değer taşır.",
+  "spot": "Amebiyazis tanısında dışkıda trofozoit, apselerde ise seroloji kullanılır.",
+  "ayirici": [
+   {
+    "terim": "Giardia",
+    "aciklama": "Dışkıda kist/trofozoit ile tanı konur."
+   },
+   {
+    "terim": "Blastocystis",
+    "aciklama": "Dışkıda vakuoler formlar ile tanı konur."
+   }
+  ],
+  "kodlama": "Amebiyazis = Dışkıda eritrosit yiyen trofozoit.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-92BA8A31",
+  "anki_guid": "sxfgo7A=gl",
+  "upstream_nid": 1794054848598,
+  "status": "raw",
+  "text": "Kriptokok menenjitinde {{c1::Cryptococcus neoformans::Mantarlar}} etken olup, {{c2::müskarmine::Boyama}} boyası ile kapsül yapısı gösterilebilir.",
+  "spot": "Mantarın polisakkarit kapsülü, immün sistemden kaçmasını sağlar ve BOS'ta müsinöz bir görünüm oluşturur.",
+  "ayirici": [
+   {
+    "terim": "PAS boyası",
+    "aciklama": "Kriptokok kapsülünü boyayabilir"
+   },
+   {
+    "terim": "Sabun köpüğü manzarası",
+    "aciklama": "Beyin kesitlerinde görülen tipik görünüm"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-EB2928D3",
+  "anki_guid": "Jq2u9G`a6I",
+  "upstream_nid": 1794057731652,
+  "status": "raw",
+  "text": "İmmünsüpresif hastalarda {{c1::Pneumocystis jirovecii::Mikroorganizma}} enfeksiyonu, akciğer grafisinde tipik olarak {{c2::interstisyel pnömoni::Klinik Tablo}} görünümü ile karakterizedir.",
+  "spot": "Fırsatçı bir mantar olan P. jirovecii, alveolleri tutarak yaygın interstisyel infiltrasyona yol açar.",
+  "ayirici": [
+   {
+    "terim": "CMV pnömonisi",
+    "aciklama": "İmmünsüpresiflerde görülür ancak daha hızlı ilerler."
+   },
+   {
+    "terim": "Tüberküloz",
+    "aciklama": "Genellikle üst lob tutulumu ve kavite ile seyreder."
+   }
+  ],
+  "kodlama": "PCP = İnterstisyel, yaygın, buzlu cam.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-F8060332",
+  "anki_guid": "oMS{1zSONQ",
+  "upstream_nid": 1794057731764,
+  "status": "raw",
+  "text": "Cryptococcus neoformans, immünsüpresif hastalarda {{c1::menenjit::Klinik Tablo}} etkeni iken, immün sistemi sağlam kişilerde {{c2::kriptokokkom::Klinik tanı / Belirteç / Tedavi}} oluşumuna neden olabilir.",
+  "spot": "Cryptococcus, immün yetmezlikte menenjit yaparken, sağlam kişilerde granülomatöz kitle oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Aspergillus",
+    "aciklama": "İmmünsüpresiflerde invaziv hastalık yapar."
+   },
+   {
+    "terim": "Histoplazmoz",
+    "aciklama": "Kalsifiye granülomlar ile karakterizedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-067FCC81",
+  "anki_guid": "b(7S92(O0J",
+  "upstream_nid": 1794673431189,
+  "status": "raw",
+  "text": "Aspergillus fumigatus enfeksiyonlarının laboratuvar tanısında doku örneklerinin yanı sıra balgam veya bronkoalveoler lavaj sıvısında {{c1::(1->3)-beta-D-glukan::Fungal Hücre Duvarı}} testi yardımcı bir belirteç olarak kullanılır.",
+  "spot": "Beta-D-glukan, çoğu invaziv fungal enfeksiyonun tanısında kullanılan genel bir hücre duvarı belirtecidir.",
+  "ayirici": [
+   {
+    "terim": "Galaktomannan",
+    "aciklama": "Sadece Aspergillus için spesifiktir."
+   },
+   {
+    "terim": "Mannan",
+    "aciklama": "Sadece Candida için spesifiktir."
+   }
+  ],
+  "kodlama": "Beta-D-glukan = Fungal duvar ortak antijeni.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-EAED79AC",
+  "anki_guid": "m>{QalmMcr",
+  "upstream_nid": 1794673431197,
+  "status": "raw",
+  "text": "Echinocandin grubu antifungaller (örn. kaspofungin) hücre duvarındaki {{c1::(1->3)-beta-D-glukan::Enzim Substratı}} sentezini inhibe ettiği için {{c2::Mucorales::Mantar Grubu}} enfeksiyonlarının tedavisinde etkisizdir.",
+  "spot": "Mukormikoz etkenlerinin hücre duvarı bileşimi farklı olduğundan bu mekanizmaya dirençlidirler ve echinocandinler bu grupta kullanılmaz.",
+  "ayirici": [
+   {
+    "terim": "Kaspofungin",
+    "aciklama": "Glukan sentez inhibitörü"
+   },
+   {
+    "terim": "Mukorales",
+    "aciklama": "Echinocandin dirençli"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-81604D01",
+  "anki_guid": "wIs=z@:OL|",
+  "upstream_nid": 1794673431201,
+  "status": "raw",
+  "text": "Normal insan florasında bulunmayan, toprak kökenli olan ve termal dimorfizm gösteren endemik mikoz etkenleri arasında {{c1::Histoplasma capsulatum::Mantar Etkeni}}, {{c2::Coccidioides immitis::Mantar Etkeni}} ve Blastomyces dermatitidis sayılabilir.",
+  "spot": "Bu patojenler sağlıklı bireylerde bile solunum yoluyla primer akciğer enfeksiyonu başlatabilirler.",
+  "ayirici": [
+   {
+    "terim": "Histoplasma capsulatum",
+    "aciklama": "Mağara ve kuş dışkısı ilişkili"
+   },
+   {
+    "terim": "Coccidioides immitis",
+    "aciklama": "Çöl bölgelerinde endemik"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-0748DD2F",
+  "anki_guid": "vZ,iU&dWy!",
+  "upstream_nid": 1794673431440,
+  "status": "raw",
+  "text": "Doğal ortamda küf formu ve insan dokusunda ise geniş tabanlı tek tomurcuklu maya formu gösteren dimorfik mantar {{c1::Blastomyces dermatitidis::Mikroorganizma / Virülans / Tanı}} iken, çöl ortamında endemik olan ve dokuda steril endosporlu kesecikler oluşturan etken {{c2::Coccidioides immitis::Mikroorganizma / Virülans / Tanı}} olarak bilinir.",
+  "spot": "Blastomyces dermatitidis geniş tabanlı tek tomurcuklu maya formu ile karakterizedir; Coccidioides immitis ise dokuda sferül formunda endospor üretir.",
+  "ayirici": [
+   {
+    "terim": "Blastomyces",
+    "aciklama": "Geniş tabanlı tek tomurcuklu maya"
+   },
+   {
+    "terim": "Coccidioides",
+    "aciklama": "Sferül ve endospor yapısı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C76772EA",
+  "anki_guid": "HS{hwrrTiZ",
+  "upstream_nid": 1794673431855,
+  "status": "raw",
+  "text": "İmmünsüpresif hastalarda CD4 sayısı 200/mm3 altında olduğunda {{c1::Pneumocystis jirovecii::Mikroorganizma}} kaynaklı {{c2::interstisyel pnömoni::Klinik Tablo}} gelişimi beklenir.",
+  "spot": "Tanıda balgam kültürü yapılamaz; bronkoalveoler lavaj sıvısında metenamin gümüş boyası ile etken gösterilir.",
+  "ayirici": [
+   {
+    "terim": "Kotrimoksazol",
+    "aciklama": "İlk tercih tedavi"
+   },
+   {
+    "terim": "Prednizolon",
+    "aciklama": "Hipoksik hastalarda eklenir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-DE85A82E",
+  "anki_guid": "u90%7g|V3,",
+  "upstream_nid": 1794673431867,
+  "status": "raw",
+  "text": "AIDS hastalarında CD4 T lenfosit sayısı {{c1::<200 mm³::Değer}} altına düştüğünde, en sık görülen fırsatçı pnömoni etkeni {{c2::Pneumocystis jiroveci::Klinik tanı / Belirteç / Tedavi}}'dir.",
+  "spot": "Hücresel immün yetmezliğin fırsatçı enfeksiyonlara zemin hazırlaması.",
+  "ayirici": [
+   {
+    "terim": "P. jiroveci",
+    "aciklama": "AIDS'in en karakteristik pnömonisi"
+   },
+   {
+    "terim": "Kotrimoksazol",
+    "aciklama": "Profilakside kullanılır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-4A142A4B",
+  "anki_guid": "mZwN0UxaGt",
+  "upstream_nid": 1794673431955,
+  "status": "raw",
+  "text": "Kriptokok menenjitinde beyin omurilik sıvısı incelemesinde {{c1::çini mürekkebi::Boyama yöntemi}} ile kapsülün yarattığı parlak alanlar izlenir.",
+  "spot": "Cryptococcus neoformans, polisakkarit kapsülü sayesinde fagositozdan kaçar ve meninkslerde kronik inflamasyon oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Sabun köpüğü manzarası",
+    "aciklama": "Kriptokok menenjitinde beyin dokusunda izlenen makroskobik görünüm"
+   },
+   {
+    "terim": "PAS boyası",
+    "aciklama": "Kriptokok kapsülünü boyayan yöntem"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-168A0393",
+  "anki_guid": "rQy~S6w%Nu",
+  "upstream_nid": 1794673432528,
+  "status": "raw",
+  "text": "AIDS hastalarında gelişen fırsatçı pnömonilerin en sık nedeni olan ve hücre duvarında ergosterol yerine kolesterol bulunduran atipik mantar {{c1::Pneumocystis jirovecii::Mikroorganizma}}'dir.",
+  "spot": "Pneumocystis jirovecii, hücre duvarında kolesterol bulunduran ve AIDS hastalarında pnömoni yapan atipik bir mantardır.",
+  "ayirici": [
+   {
+    "terim": "Aspergillus",
+    "aciklama": "Hücre duvarında ergosterol bulunan tipik bir mantardır."
+   },
+   {
+    "terim": "Candida",
+    "aciklama": "Hücre duvarında ergosterol bulunan maya formunda mantardır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-F5CD542A",
+  "anki_guid": "nHpm^),n4U",
+  "upstream_nid": 1794673432539,
+  "status": "raw",
+  "text": "AIDS hastalarında sinsi seyirli interstisyel plazma hücreli pnömoniye yol açan ve balgam örneğinde Giemsa boyası ile trofozoitleri gösterilen fırsatçı patojen {{c1::Pneumocystis jirovecii::Mantar Türü}}dir.",
+  "spot": "Hücre membranında ergosterol yerine kolesterol bulundurur; bu yüzden standart antifungallere dirençlidir.",
+  "ayirici": [
+   {
+    "terim": "GMS Boyası",
+    "aciklama": "Mantarın kist formunu siyah renkte boyar."
+   },
+   {
+    "terim": "Giemsa Boyası",
+    "aciklama": "Mantarın trofozoit formunu boyar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-7076CB84",
+  "anki_guid": "QzKV%!C#ov",
+  "upstream_nid": 1794673432555,
+  "status": "raw",
+  "text": "HIV (+) veya diğer ciddi hücresel immün yetmezliği olan hastalarda, bronkoalveoler lavaj örneğinde Giemsa ile boyanan rozet kistler ve köpüksü intraalveoler eksüda ile karakterize pnömoni etkeni {{c1::Pneumocystis jirovecii::Fırsatçı Patojen}}'dir.",
+  "spot": "Akciğer alveol epiteline (Tip 1 pnömositlere) tutunarak trofozoit formuyla çoğalır, alveoler blokaj ve hipoksi oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Pneumocystis jirovecii",
+    "aciklama": "Beta-D-glukan üretebilir ancak ergosterol sentezlemez (amfoterisin B'ye dirençlidir)"
+   },
+   {
+    "terim": "Aspergillus",
+    "aciklama": "Akciğerde kavitasyon ve hif oluşturan küf mantarı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-527591F8",
+  "anki_guid": "Jh0rc+2^}M",
+  "upstream_nid": 1794673432559,
+  "status": "raw",
+  "text": "İdrar veya serumda artışı Candida albicans enfeksiyonlarına spesifik kabul edilen ve fungal metabolizmanın ürünü olan yan zincir molekülü {{c1::D-arabinitol::Metabolit}} düzeyidir.",
+  "spot": "Candida türlerinin metabolik yan ürünü olarak üretilen beş karbonlu bir şeker alkolüdür.",
+  "ayirici": [
+   {
+    "terim": "D-arabinitol",
+    "aciklama": "Candida türleri için belirteç"
+   },
+   {
+    "terim": "D-mannitol",
+    "aciklama": "Pulmoner aspergilloz takibinde kullanılan şeker alkolü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-25AE8246",
+  "anki_guid": "oJ+|X_j&a;",
+  "upstream_nid": 1794673432563,
+  "status": "raw",
+  "text": "Candida albicans'ın flusitozine direnç kazanmasında rol oynayan enzim mutasyonlarından biri, ilacın hücre içinde aktifleşmesini sağlayan {{c1::sitozin deaminaz::Mikroorganizma / Virülans / Tanı}} aktivitesindeki azalmadır.",
+  "spot": "Flusitozin (5-FC) hücre içine permeaz ile alınır ve sitozin deaminaz ile 5-fluorourasile dönüştürülür. Bu enzimin aktivitesinin azalması ilacın aktif toksik metabolitine dönüşmesini engeller.",
+  "ayirici": [
+   {
+    "terim": "Permeaz eksikliği",
+    "aciklama": "Flusitozinin hücreye girişini engeller."
+   },
+   {
+    "terim": "Sitozin deaminaz / Urasil fosforibozil transferaz mutasyonları",
+    "aciklama": "Hücre içi aktivasyonu bloke eder."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-7420736B",
+  "anki_guid": "LDfs+lXR<g",
+  "upstream_nid": 1794673432567,
+  "status": "raw",
+  "text": "Uzun süre maruz kalındığında karaciğerde epokside metabolize olarak hepatosellüler karsinom gelişimini tetikleyen aflatoksini üreten mantar türü {{c1::Aspergillus flavus::Mantar türü}}tür.",
+  "spot": "Aflatoksin B1, p53 tümör baskılayıcı geninde mutasyonlara yol açarak karsinojenez sürecini başlatır.",
+  "ayirici": [
+   {
+    "terim": "Aspergillus flavus",
+    "aciklama": "Kronik sinüzit ve aflatoksine bağlı mikotoksikoz etkenidir."
+   },
+   {
+    "terim": "Aflatoksin",
+    "aciklama": "Karaciğerde toksik ve karsinojenik etki gösterir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-386AB3B9",
+  "anki_guid": "wv`$}oMAd/",
+  "upstream_nid": 1794673432575,
+  "status": "raw",
+  "text": "İmmünokompetan bireylerde de ağır akciğer ve merkezi sinir sistemi enfeksiyonu yapabilen, ekolojik olarak okaliptüs ağaçlarıyla ilişkili olan Cryptococcus türü {{c1::Cryptococcus gattii::Mantar türü}}'dir.",
+  "spot": "İmmün sistemi normal olan insanlarda da enfeksiyon başlatabilir ve enfekte ettiği bireylerde yüksek oranda nörolojik sekel bırakır.",
+  "ayirici": [
+   {
+    "terim": "Serotip B ve C",
+    "aciklama": "Cryptococcus gattii'ye ait serotiplerdir."
+   },
+   {
+    "terim": "Coğrafi dağılım",
+    "aciklama": "Tropikal ve subtropikal bölgeler başta olmak üzere okaliptüs habitatıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-91285559",
+  "anki_guid": "Q:&w:JSM|D",
+  "upstream_nid": 1794673432592,
+  "status": "raw",
+  "text": "Beyin omurilik sıvısında (BOS) kapsüllü maya hücrelerini doğrudan negatif boyama yöntemiyle hızlıca göstermek için {{c1::çini mürekkebi::Boyama yöntemi}} kullanılır.",
+  "spot": "Arka planı koyulaştıran boya tanecikleri kalın polisakkarit kapsüle nüfuz edemez ve maya hücrelerinin etrafında şeffaf bir hale (halo) görünmesini sağlar.",
+  "ayirici": [
+   {
+    "terim": "BOS örneği",
+    "aciklama": "Menenjit şüphesinde ilk başvurulan pratik mikroskobik yöntemdir."
+   },
+   {
+    "terim": "Mukikarmine boyası",
+    "aciklama": "Dokuda kapsülü kırmızıya boyayan alternatif yöntemdir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-9B349A7A",
+  "anki_guid": "pz)~Vm,fYU",
+  "upstream_nid": 1794673432598,
+  "status": "raw",
+  "text": "Makrofajlar ve retiküloendotelyal sistem hücreleri içinde küçük hücre içi (intrasellüler) maya formları halinde saptanan endemik mikoz etkeni {{c1::Histoplasma capsulatum::Mantar türü}}'dur.",
+  "spot": "İnhale edilen mikrokonidyumlar akciğer makrofajları tarafından fagosite edilir ancak fagozomal pH'ı modüle ederek makrofaj içinde maya formunda sağ kalırlar.",
+  "ayirici": [
+   {
+    "terim": "Kemik iliği aspirasyonu",
+    "aciklama": "Hücre içi mayaların en rahat izlendiği materyallerden biridir."
+   },
+   {
+    "terim": "Kuş ve yarasa gübresi",
+    "aciklama": "Bulaş kaynağıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-5B25EF65",
+  "anki_guid": "kd%wTVD~e-",
+  "upstream_nid": 1794673432602,
+  "status": "raw",
+  "text": "Laboratuvar ortamında oda sıcaklığında besiyerine kırmızı renkli pigment salgılayan, dimorfik özellik gösteren fırsatçı mantar etkeni {{c1::Talaromyces marneffei::Mantar türü}}'dir.",
+  "spot": "Oda ısısında (25°C) kırmızı pigment üreten küf fazında ürerken, vücut sıcaklığında (37°C) bölünerek çoğalan maya hücreler oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Penicillium marneffei",
+    "aciklama": "Eski adıdır."
+   },
+   {
+    "terim": "Çift bölünme (fission)",
+    "aciklama": "Tomurcuklanma yerine bölünme ile çoğalır."
+   },
+   {
+    "terim": "Coğrafi bölge",
+    "aciklama": "Güneydoğu Asya endemiktir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-009D01CC",
+  "anki_guid": "fd;|kpXgn%",
+  "upstream_nid": 1794673432606,
+  "status": "raw",
+  "text": "Güney Amerika'da endemik olan ve mikroskopik incelemede gemi dümenine benzeyen çoklu tomurcuklanma gösteren termal dimorfik etken {{c1::Paracoccidioides brasiliensis::Mikroorganizma / Virülans / Tanı}}'dir.",
+  "spot": "Maya fazında, merkezi büyük bir hücreden dışarıya doğru uzanan çok sayıda dar tabanlı tomurcukla karakterize 'gemi dümeni' veya 'pilot çarkı' görünümü oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Gemi Dümeni Görünümü",
+    "aciklama": "Paracoccidioides brasiliensis."
+   },
+   {
+    "terim": "Lolipop Görünüm",
+    "aciklama": "Blastomyces'in doğadaki (küf) mikrokondiyumları."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-87C9ADA0",
+  "anki_guid": "rn^>MeO1o4",
+  "upstream_nid": 1794673432614,
+  "status": "raw",
+  "text": "Nötropenik hastalarda ve hematolojik malignitelerde invaziv pulmoner enfeksiyona yol açan, histopatolojik incelemede 45 derecelik dar açılı dallanma gösteren septalı hif yapısıyla seçilen mantar {{c1::Aspergillus fumigatus::Mikroorganizma / Virülans / Tanı}}'tur.",
+  "spot": "Akciğer alveollerindeki konidiyumların çimlenmesi ve hiflerin doku/damar invazyonu yapması patogenezde rol oynar.",
+  "ayirici": [
+   {
+    "terim": "Aspergillus fumigatus",
+    "aciklama": "Dar açılı, septalı hif."
+   },
+   {
+    "terim": "Candida albicans",
+    "aciklama": "Psödohif, gerçek hif ve blastosporlar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-62E249AD",
+  "anki_guid": "cOk!Msv^jO",
+  "upstream_nid": 1794673432634,
+  "status": "raw",
+  "text": "Mikroskobik incelemede muz (hilal) şeklinde çok hücreli makrokonidyumları olan ve özellikle kontakt lens kullananlarda keratit, nötropeniklerde sistemik enfeksiyon etkeni olan küf mantarı {{c1::Fusarium::Mantar Cinsi}}'dır.",
+  "spot": "Kornea epiteli hasar gördüğünde stroma tabakasına tutunarak proteolitik enzimleriyle keratite ve kornea erimesine neden olur.",
+  "ayirici": [
+   {
+    "terim": "Fusarium",
+    "aciklama": "Muz şeklinde makrokonidyum, keratit etkeni"
+   },
+   {
+    "terim": "Aspergillus",
+    "aciklama": "Konidiyofor başı, dik açılı dallanma"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-1EEC7128",
+  "anki_guid": "A#+JDe3,W?",
+  "upstream_nid": 1794673432642,
+  "status": "raw",
+  "text": "Genellikle avuç içlerinde ve ayak tabanlarında lekesel tarzda kahverengi-siyah pigmentasyonlarla karakterize tinea nigra tablosuna yol açan dimorfik mantar etkeni {{c1::Hortaea werneckii::Mantar türü}}dir.",
+  "spot": "Melanin üreten dematiasöz hiflerin stratum korneumda sınırlı kolonizasyonu sonucu lekeler oluşur.",
+  "ayirici": [
+   {
+    "terim": "Hortaea werneckii",
+    "aciklama": "Tinea nigra etkeni"
+   },
+   {
+    "terim": "Malassezia furfur",
+    "aciklama": "Tinea versicolor etkeni"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-96187A30",
+  "anki_guid": "J}%yvgu~U@",
+  "upstream_nid": 1794673432658,
+  "status": "raw",
+  "text": "Fungus hücre membranlarında bulunan klasik ergosterol molekülü yerine yapısında {{c1::kolesterol::Mikroorganizma / Virülans / Tanı}} bulunduran istisnai mantar Pneumocystis jirovecii'dir.",
+  "spot": "Pneumocystis jirovecii, filogenetik olarak mantar olsa da membran yapısı bakımından protozoonlara benzerlik gösterir ve bu nedenle amfoterisin B gibi ergostere bağlanan ilaçlara dirençlidir.",
+  "ayirici": [
+   {
+    "terim": "Tipik Mantarlar",
+    "aciklama": "Hücre membranında ergosterol bulundurur."
+   },
+   {
+    "terim": "Pneumocystis jirovecii",
+    "aciklama": "Hücre membranında kolesterol bulundurur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-65A95A8E",
+  "anki_guid": "Oxl=A,8eo5",
+  "upstream_nid": 1794673432912,
+  "status": "raw",
+  "text": "Genital ülser ayırıcı tanısında, ağrısız seyreden, kırmızı renkli ve kenarları yavaşça genişleyen krater lezyonlara yol açan ancak lenfadenopati (LAP) yapmayan patoloji {{c1::Donovanosis (Granuloma inguinale)::Mikroorganizma / Virülans / Tanı}}'tır.",
+  "spot": "Donovanosis, ağrısız, kırmızı, granüler tabanlı ülserlerle seyreden ve LAP yapmayan kronik bir enfeksiyondur.",
+  "ayirici": [
+   {
+    "terim": "Şankroid",
+    "aciklama": "Ağrılı ülser ve ağrılı LAP ile seyreder."
+   },
+   {
+    "terim": "Sifiliz",
+    "aciklama": "Ağrısız ülser ve ağrısız LAP ile seyreder."
+   }
+  ],
+  "kodlama": "Donovanosis = Ağrısız, LAP yok, krater lezyon.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-5B14B4F5",
+  "anki_guid": "vdoWkU#MfZ",
+  "upstream_nid": 1794673433347,
+  "status": "raw",
+  "text": "Candida albicans'ın virülans faktörleri arasında gerçek hif oluşturma, proteaz salgılama ve doku adheransı yer alırken, {{c1::melanin::Virülans Faktörü}} bu mantara ait değildir.",
+  "spot": "Melanin, Cryptococcus neoformans için önemli bir virülans faktörüdür.",
+  "ayirici": [
+   {
+    "terim": "C. albicans",
+    "aciklama": "Gerçek hif ve germ tüpü oluşturur."
+   },
+   {
+    "terim": "C. neoformans",
+    "aciklama": "Kapsül ve melanin üretimi ile korunur."
+   }
+  ],
+  "kodlama": "Melanin = Cryptococcus'un siyah zırhı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-CD7C012F",
+  "anki_guid": "b<W_Y8V#&*",
+  "upstream_nid": 1794673433351,
+  "status": "raw",
+  "text": "Enfekte dokuda ana hücreye geniş bir boyunla bağlı, kopmadan ana hücre büyüklüğüne ulaşabilen tomurcuklanma gösteren mantar {{c1::Blastomyces dermatitidis::Mantar Türü}}'dir.",
+  "spot": "Bu mantar, doku fazında geniş tabanlı tomurcuklanan maya formundadır.",
+  "ayirici": [
+   {
+    "terim": "Paracoccidioides",
+    "aciklama": "Gemi dümeni (pilot tekerleği) görünümü"
+   },
+   {
+    "terim": "Histoplasma",
+    "aciklama": "Hücre içi küçük mayalar"
+   }
+  ],
+  "kodlama": "Geniş tabanlı tomurcuklanma = Blastomyces.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-D0D0EB1D",
+  "anki_guid": "y->l)?X?H8",
+  "upstream_nid": 1794673433367,
+  "status": "raw",
+  "text": "Doğada saprofit olarak bulunan ancak konak vücuduna girdiğinde dimorfik özellik göstererek enfeksiyon yapan gerçek patojen mantar {{c1::Histoplasma capsulatum::Mikroorganizma / Virülans / Tanı}}'dır.",
+  "spot": "Histoplasma capsulatum, vücut ısısında maya formuna dönüşerek makrofajlar içinde çoğalan dimorfik bir mantardır.",
+  "ayirici": [
+   {
+    "terim": "Blastomyces",
+    "aciklama": "Geniş tabanlı tomurcuklanan maya formu ile karakterize."
+   },
+   {
+    "terim": "Coccidioides",
+    "aciklama": "Doku içinde endospor içeren sferüller oluşturan mantar."
+   }
+  ],
+  "kodlama": "Histoplasma = Histo (doku) içinde saklanan mantar.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-6DE7894B",
+  "anki_guid": "Cb!^&x@Mod",
+  "upstream_nid": 1794673433470,
+  "status": "raw",
+  "text": "Klasik kültür besiyerlerinde üretilemeyen ve tanısı için gümüş boyama veya PCR gibi yöntemlerin kullanıldığı mantar {{c1::Pneumocystis jirovecii::Mikroorganizma / Virülans / Tanı}}'dir.",
+  "spot": "Bu mantar, kolesterol içeren hücre duvarı yapısı nedeniyle standart mikolojik besiyerlerinde üremez.",
+  "ayirici": [
+   {
+    "terim": "Gümüş boyama",
+    "aciklama": "Kistleri gösterir"
+   },
+   {
+    "terim": "İmmünofloresan",
+    "aciklama": "Tanıda kullanılır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-574A2CA6",
+  "anki_guid": "js(#RHSH8R",
+  "upstream_nid": 1794673433792,
+  "status": "raw",
+  "text": "Aspergillus türleri tarafından üretilen ve kronik düşük doz alımıyla hepatosellüler karsinom riskini artıran mikotoksin {{c1::Aflatoksin::Mikotoksin}} olarak bilinir.",
+  "spot": "DNA ile etkileşime girerek mutajenik ve karsinojenik etki gösterir.",
+  "ayirici": [
+   {
+    "terim": "Ergot alkaloidleri",
+    "aciklama": "Claviceps türleri"
+   },
+   {
+    "terim": "Sitrinin",
+    "aciklama": "Nefrotoksik mikotoksin"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-6709B209",
+  "anki_guid": "l:.{4|I,h",
+  "upstream_nid": 1794673433893,
+  "status": "raw",
+  "text": "Viral enfeksiyonların erken döneminde miyalji, ateş ve halsizlik gibi sistemik semptomlardan sorumlu olan temel sitokin {{c1::Tip 1 interferon::Sitokin}}'dir.",
+  "spot": "IFN-alfa ve beta'nın antiviral durum oluştururken sistemik inflamatuar yanıtı tetiklemesi.",
+  "ayirici": [
+   {
+    "terim": "IL-1",
+    "aciklama": "Ateşin ana mediatörü"
+   },
+   {
+    "terim": "Tip 1 IFN",
+    "aciklama": "Viral yanıt ve sistemik semptomlar"
+   }
+  ],
+  "kodlama": "Viral = Tip 1",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-1214F366",
+  "anki_guid": "g2.WhFs$1S",
+  "upstream_nid": 1794673433929,
+  "status": "raw",
+  "text": "Hepatoselüler karsinom gelişiminde en güçlü kimyasal karsinojenlerden biri olan ve Aspergillus mantarlarından köken alan madde {{c1::aflatoksin::Klinik tanı / Belirteç / Tedavi}}'dir.",
+  "spot": "Aflatoksin B1, p53 tümör baskılayıcı geninde spesifik mutasyonlara (kodon 249) neden olur.",
+  "ayirici": [
+   {
+    "terim": "Alkolik Siroz",
+    "aciklama": "Rejeneratif nodüller üzerinden HCC riskini artırır."
+   },
+   {
+    "terim": "Hemokromatozis",
+    "aciklama": "Demir birikimi ve oksidatif stres ile HCC riskini en çok artıran durumlardan biridir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-D2BCED2E",
+  "anki_guid": "hGn8%PFz,i",
+  "upstream_nid": 1794673446983,
+  "status": "raw",
+  "text": "AIDS hastalarında görülen en sık fırsatçı MSS enfeksiyonu olan {{c1::Cryptococcus neoformans::Mikroorganizma}} meningoensefaliti, genellikle CD4+ T lenfosit sayısı çok düşük olan vakalarda ortaya çıkar.",
+  "spot": "Hücresel immünite defekti, kapsüllü mayaların MSS'ye yayılımını kolaylaştırır.",
+  "ayirici": [
+   {
+    "terim": "Toksoplazma ensefaliti",
+    "aciklama": "Kitle etkisi yapan diğer bir MSS enfeksiyonu"
+   },
+   {
+    "terim": "CMV ensefaliti",
+    "aciklama": "İleri evre AIDS göstergesi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-359C9EBF",
+  "anki_guid": "UXUhUGTBR",
+  "upstream_nid": 1794673447313,
+  "status": "raw",
+  "text": "Geniş spektrumlu triazoller arasında, diyabetik ketoasidozlu hastalarda rinoserebral enfeksiyona yol açabilen Zygomycetes (Mucorales) ailesine karşı klinik etkinliği kanıtlanmış olan ajan {{c1::Posakonazol::Fizyolojik mekanizma / Yapı}}dur.",
+  "spot": "Gelişmiş yan zincir yapısı sayesinde diğer klasik azollerin etki gösteremediği Mucorales üyelerinin demetilaz enzimine bağlanabilir.",
+  "ayirici": [
+   {
+    "terim": "Fark Yaratan Spektrum",
+    "aciklama": "Zygomycetes (Mucor/Rhizopus) ve dirençli Aspergillus suşları."
+   },
+   {
+    "terim": "Profilaksi",
+    "aciklama": "Yüksek riskli nötropenik hastalarda kullanımı yaygındır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-99054A07",
+  "anki_guid": "C~8?H>ziUN",
+  "upstream_nid": 1794673447324,
+  "status": "raw",
+  "text": "Laboratuvar tanısında klasik mikolojik kültür yöntemleriyle üretilmesi mümkün olmayan, bu nedenle tanısında Giemsa veya GMS boyama ile PCR gibi moleküler testlerin ön planda olduğu atipik fungus {{c1::Pneumocystis jirovecii::Fırsatçı Patojen}}'dir.",
+  "spot": "In vitro kültür ortamlarında çoğaltılamayan, zorunlu intrasellüler parazitik yaşam sergileyen bir mantardır.",
+  "ayirici": [
+   {
+    "terim": "P. jirovecii",
+    "aciklama": "Kültürde üremez"
+   },
+   {
+    "terim": "Candida ve Aspergillus",
+    "aciklama": "Kültürde rahatlıkla ürer"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-E949377E",
+  "anki_guid": "Q$8%4IWO}H",
+  "upstream_nid": 1794673447337,
+  "status": "raw",
+  "text": "Akciğer biyopsilerinde veya bronkoalveoler lavajda (BAL) köpüksü, eosinofilik alveolar eksuda içerisinde trofozoitlerin ve kistlerin görülmesiyle karakterize fırsatçı akciğer enfeksiyonu etkeni {{c1::Pneumocystis jirovecii::Fırsatçı Patojen}}'dir.",
+  "spot": "P. jirovecii, alveol epitel hücrelerine (tip I pnömositler) tutunarak trofik formda çoğalır ve alveol içini köpüksü bir eksudayla doldurur.",
+  "ayirici": [
+   {
+    "terim": "Pneumocystis jirovecii",
+    "aciklama": "Köpüksü eksuda, Giemsa ve GMS boyanma"
+   },
+   {
+    "terim": "Mycoplasma pneumoniae",
+    "aciklama": "Atipik pnömoni, soğuk aglutinin pozitifliği"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-F728D21C",
+  "anki_guid": "ibK^rGiKAa",
+  "upstream_nid": 1794673447341,
+  "status": "raw",
+  "text": "Zygomycetes (Mucorales) grubuna bağlı mantarların tedavisinde, ergosterol sentezini inhibe eden triazol türevlerinden {{c1::posakonazol::Triazol Grubu İlaç}} en geniş spektrumlu ajanlardan biridir ve mukormikozisin profilaksi/idamesinde oral olarak tercih edilebilir.",
+  "spot": "Posakonazol, lanosterol 14-alfa-demetilaz enzimini bloke ederek ergosterol sentezini inhibe eder. Bu sayede geniş spektrumlu aktivite gösterir.",
+  "ayirici": [
+   {
+    "terim": "Posakonazol",
+    "aciklama": "Geniş spektrumlu triazol, Mucorales'e etkili"
+   },
+   {
+    "terim": "Vorikonazol",
+    "aciklama": "Aspergillus'a çok etkili fakat Mucorales'e etkisiz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-6BAECCEF",
+  "anki_guid": "v%iuU`X25F",
+  "upstream_nid": 1794673447354,
+  "status": "raw",
+  "text": "Mukormikoz (Zygomycetes) etkenlerinin hücre duvarında kaspofunginin hedefi olan {{c1::1,3-beta-D-glukan::Hücre Duvarı Bileşeni}} sentezlenmediği için, ekinokandin grubu antifungaller bu enfeksiyonlarda klinik olarak etkisizdir.",
+  "spot": "Mukormikoz etkenleri 1,3-beta-D-glukan içermediğinden ekinokandinler bu enfeksiyonda etki göstermez.",
+  "ayirici": [
+   {
+    "terim": "Ekinokandinler",
+    "aciklama": "1,3-beta-D-glukan sentezini inhibe eden ve mukormikoza etki etmeyen gruptur."
+   },
+   {
+    "terim": "Lipozomal Amfoterisin B",
+    "aciklama": "Mukormikoz tedavisinde kullanılan ilk tercih antifungaldir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-2056492A",
+  "anki_guid": "pa|;{`6wSV",
+  "upstream_nid": 1794673447764,
+  "status": "raw",
+  "text": "Diabetik ketoasidoz veya nötropenik hastalarda rinoserebral tutulum yapan, dokuda geniş açılı (90 derece) dallanan ve septasız hifler oluşturan fırsatçı mantarlar {{c1::Mukormikoz::Fizyolojik mekanizma / Yapı}} etkenleridir.",
+  "spot": "Mucor ve Rhizopus türleri düzensiz, şerit kalın hif duvarlarına sahiptir ve enine bölmeler (septumlar) içermez.",
+  "ayirici": [
+   {
+    "terim": "Mukormikoz (Mucor/Rhizopus)",
+    "aciklama": "Septasız hif, dik açılı dallanma"
+   },
+   {
+    "terim": "Aspergilloz",
+    "aciklama": "Septalı hif, dar açılı dallanma"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-381A436E",
+  "anki_guid": "HHR8C1H`>~",
+  "upstream_nid": 1794673447775,
+  "status": "raw",
+  "text": "Antifungal ilaçlardan flukonazole karşı doğuştan (intrinsik) dirençli olan ve bu nedenle vajinal veya sistemik enfeksiyonlarında azol tedavisi tercih edilmeyen etken {{c1::Candida krusei::Fizyolojik mekanizma / Yapı}}'dir.",
+  "spot": "Candida krusei, yapısındaki hedef enzim olan 14-alfa demetilazın azollere düşük afinitesi nedeniyle doğal olarak flukonazole dirençlidir.",
+  "ayirici": [
+   {
+    "terim": "Candida krusei",
+    "aciklama": "Doğal (intrinsik) flukonazol dirençli"
+   },
+   {
+    "terim": "Candida glabrata",
+    "aciklama": "Doza bağımlı veya edinsel yüksek dirençli"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-A6279677",
+  "anki_guid": "q/p&LC]DvG",
+  "upstream_nid": 1794673447790,
+  "status": "raw",
+  "text": "Candida albicans'ın patojenitesinde adezyon, proteaz salgısı ve dimorfizm önemli rol oynarken, mantar hücre duvarını koruyan ve Cryptococcus'ta ana virülans faktörlerinden biri olan {{c1::Melanin::Molekül}} üretimi Candida türlerinde bir virülans faktörü değildir.",
+  "spot": "Melanin üretimi Cryptococcus'ta fenol oksidaz ile gerçekleştirilir ve oksidatif strese direnç sağlar; Candida ise melanin sentezlemez.",
+  "ayirici": [
+   {
+    "terim": "Candida virülansı",
+    "aciklama": "Adezyon, germ tüp/hif oluşumu, fenotipik değişim, asit proteazlar"
+   },
+   {
+    "terim": "Cryptococcus virülansı",
+    "aciklama": "Kapsül ve melanin sentezi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-A9522230",
+  "anki_guid": "mB>#Ret[]0",
+  "upstream_nid": 1794673447838,
+  "status": "raw",
+  "text": "Dokuda kalın duvarlı, geniş tabanlı ve tek tomurcuklu maya hücreleri şeklinde izlenen dimorfik mantar etkeni {{c1::Blastomyces dermatitidis::Mantar türü}}'tir.",
+  "spot": "Konak dokuda geniş tabanlı tomurcuklanan büyük maya hücreleri oluşturarak fagositik hücrelerin fagositozundan kaçınır.",
+  "ayirici": [
+   {
+    "terim": "Geniş tabanlı tomurcuk",
+    "aciklama": "Blastomyces için patognomoniktir."
+   },
+   {
+    "terim": "Deri ve kemik tutulumu",
+    "aciklama": "Akciğer enfeksiyonunun ardından yaygın metastaz odakları oluşturur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-CE10BB97",
+  "anki_guid": "zw!G2@q]}",
+  "upstream_nid": 1794673447905,
+  "status": "raw",
+  "text": "Kurak ve çöl bölgelerinde (örn. ABD güneybatısı) bulunan, dokuda tomurcuklanan maya yerine içi endosporlarla dolu büyük sferüller oluşturan endemik mantar {{c1::Coccidioides immitis::Fizyolojik mekanizma / Yapı}}'tir.",
+  "spot": "Doğada artrokonidiyum formundadır; inhale edildikten sonra akciğerde büyüyerek sferüllere dönüşür ve her sferül yırtılarak yüzlerce endospor salar.",
+  "ayirici": [
+   {
+    "terim": "Coccidioides",
+    "aciklama": "Doku fazında sferül oluşturur (maya oluşturmaz)."
+   },
+   {
+    "terim": "Paracoccidioides",
+    "aciklama": "Gemi dümeni (mariner's wheel) çoklu tomurcuklanan maya."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-F26A7E09",
+  "anki_guid": "J140/:-3(j",
+  "upstream_nid": 1794673447948,
+  "status": "raw",
+  "text": "Aspergillus flavus suşları tarafından üretilen ve hepatositlerde p53 tümör baskılayıcı geninde mutasyona yol açarak hepatosellüler karsinom riskini belirgin şekilde artıran toksin {{c1::aflatoksin::Mikotoksin}}dir.",
+  "spot": "Karaciğerde sitokrom P450 enzimleri tarafından yüksek derecede reaktif olan aflatoksin-8,9-epoksit formuna metabolize edilerek DNA'ya kovalent olarak bağlanır.",
+  "ayirici": [
+   {
+    "terim": "Aflatoksin B1",
+    "aciklama": "En güçlü doğal karsinojenlerden biri"
+   },
+   {
+    "terim": "p53 mutasyonu",
+    "aciklama": "Hepatosellüler karsinom patogenezi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::05. Mikoloji (Mantarlar)::02. Dimorfik Sistemik Mantarlar ve Fırsatçı Mikozlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

@@ -1,0 +1,1081 @@
+[
+ {
+  "id": "TK-FIZ-3647878E",
+  "anki_guid": "kV{|Qg]^jo",
+  "upstream_nid": 1793892025100,
+  "status": "raw",
+  "text": "Sol ventrikül basınç-hacim döngüsünde, ventriküler basıncın aort basıncını aştığı ve semilunar kapakların açıldığı evre {{c1::izovolumetrik kontraksiyon sonu::Kardiyak siklus evresi}} olarak bilinir.",
+  "spot": "Ventrikül basıncı aortik diyastolik basıncı geçtiği anda ejeksiyon fazı başlar.",
+  "ayirici": [
+   {
+    "terim": "İzovolumetrik gevşeme",
+    "aciklama": "Kapakların kapandığı an"
+   },
+   {
+    "terim": "Diyastol sonu",
+    "aciklama": "Ventrikülün en dolu olduğu an"
+   }
+  ],
+  "kodlama": "Basınç > Aort = Kapak açılır.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::05. Kardiyovasküler Sistem Fizyolojisi::02. Kardiyak Siklus, Kalp Debisi ve Frank-Starling Yasası",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::05_Kardiyovasküler_Sistem_Fizyolojisi::02_Kardiyak_Siklus_Kalp_Debisi_ve_Frank_Starling_Yasası"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-6E0F69B3",
+  "anki_guid": "oy<LUX}VN,",
+  "upstream_nid": 1793897919264,
+  "status": "raw",
+  "text": "Maksimal oksijen tüketimini (VO2 max) sınırlayan en temel fizyolojik faktör, dokulara oksijen taşıma kapasitesini belirleyen {{c1::kalp debisi::Fizyolojik parametre}} değeridir.",
+  "spot": "Egzersizde oksijen sunumu, kalp debisi ve kanın oksijen taşıma kapasitesinin çarpımıdır; ancak limitleyici faktör genellikle kardiyak outputtur.",
+  "ayirici": [
+   {
+    "terim": "Vital kapasite",
+    "aciklama": "Genellikle limitleyici değildir."
+   },
+   {
+    "terim": "Miyoglobin",
+    "aciklama": "Kas içi depo."
+   }
+  ],
+  "kodlama": "VO2 max = Kalp debisi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::05. Kardiyovasküler Sistem Fizyolojisi::02. Kardiyak Siklus, Kalp Debisi ve Frank-Starling Yasası",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::05_Kardiyovasküler_Sistem_Fizyolojisi::02_Kardiyak_Siklus_Kalp_Debisi_ve_Frank_Starling_Yasası"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-74560E53",
+  "anki_guid": "x<szwm!bN$",
+  "upstream_nid": 1793898135155,
+  "status": "raw",
+  "text": "Ventriküler izovolümetrik kasılma evresinde tüm kapaklar kapalıdır, ventrikül basıncı hızla artar ancak {{c1::atriyum basıncı::Fizyolojik mekanizma / Yapı}}nde bir artış beklenmez.",
+  "spot": "İzovolümetrik kasılmada ventrikül hacmi değişmezken, basınç aort ve pulmoner kapakları açmak için yükselir.",
+  "ayirici": [
+   {
+    "terim": "İzovolümetrik kasılma",
+    "aciklama": "Tüm kapaklar kapalıyken ventrikül basıncının ani yükselmesidir."
+   },
+   {
+    "terim": "İzovolümetrik gevşeme",
+    "aciklama": "Tüm kapaklar kapalıyken ventrikül basıncının ani düşmesidir."
+   }
+  ],
+  "kodlama": "İzovolümetrik = Hacim sabit, kapaklar kapalı",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::05. Kardiyovasküler Sistem Fizyolojisi::02. Kardiyak Siklus, Kalp Debisi ve Frank-Starling Yasası",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::05_Kardiyovasküler_Sistem_Fizyolojisi::02_Kardiyak_Siklus_Kalp_Debisi_ve_Frank_Starling_Yasası"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-E06636A7",
+  "anki_guid": "P!l=Iz/Yo9",
+  "upstream_nid": 1793898135206,
+  "status": "raw",
+  "text": "Frank-Starling yasasına göre, ön yükün artmasıyla kardiyomiyositlerin uzaması, aktin ve miyozin filamentleri arasındaki mesafeyi azaltarak {{c1::kalsiyuma duyarlılığı::Fizyolojik mekanizma / Yapı}} artırır ve kasılma gücünü yükseltir.",
+  "spot": "Ön yükün artması, troponin C'nin kalsiyuma duyarlılığını artırarak kalbin daha güçlü kasılmasını sağlar.",
+  "ayirici": [
+   {
+    "terim": "Frank-Starling",
+    "aciklama": "Ön yük artışına bağlı kasılma gücü artışıdır."
+   },
+   {
+    "terim": "İnotropi",
+    "aciklama": "Kalsiyum konsantrasyonu artışına bağlı kasılma gücü artışıdır."
+   }
+  ],
+  "kodlama": "Starling = Germe ve Kalsiyum Duyarlılığı!",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::05. Kardiyovasküler Sistem Fizyolojisi::02. Kardiyak Siklus, Kalp Debisi ve Frank-Starling Yasası",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::05_Kardiyovasküler_Sistem_Fizyolojisi::02_Kardiyak_Siklus_Kalp_Debisi_ve_Frank_Starling_Yasası"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-3E5D2459",
+  "anki_guid": "r)f8fX0g!d",
+  "upstream_nid": 1793898521793,
+  "status": "raw",
+  "text": "Kardiyak siklus içerisinde ventriküler sistol, {{c1::birinci kalp sesi::Kardiyak Olay}} ile başlar.",
+  "spot": "S1, atriyoventriküler kapakların kapanmasıyla oluşur.",
+  "ayirici": [
+   {
+    "terim": "S2",
+    "aciklama": "Semilunar kapakların kapanması"
+   },
+   {
+    "terim": "S3",
+    "aciklama": "Hızlı doluş fazı"
+   }
+  ],
+  "kodlama": "S1 = Sistol başlangıcı",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::05. Kardiyovasküler Sistem Fizyolojisi::02. Kardiyak Siklus, Kalp Debisi ve Frank-Starling Yasası",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::05_Kardiyovasküler_Sistem_Fizyolojisi::02_Kardiyak_Siklus_Kalp_Debisi_ve_Frank_Starling_Yasası"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-D34AA25B",
+  "anki_guid": "LWkVJNpz$P",
+  "upstream_nid": 1793898621660,
+  "status": "raw",
+  "text": "Dördüncü kalp sesi (S4), ventriküllerin diyastolik doluşunun sonuna doğru, atriyal kontraksiyonun ventrikül içine kanı zorla itmesiyle oluşan {{c1::eş hacimli kasılma::Kardiyak evre}} öncesi bir olaydır.",
+  "spot": "Ventrikül duvarının sertliği veya hipertrofisi durumunda duyulması daha belirgindir.",
+  "ayirici": [
+   {
+    "terim": "S1",
+    "aciklama": "AV kapakların kapanması"
+   },
+   {
+    "terim": "S2",
+    "aciklama": "Semilunar kapakların kapanması"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::05. Kardiyovasküler Sistem Fizyolojisi::02. Kardiyak Siklus, Kalp Debisi ve Frank-Starling Yasası",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::05_Kardiyovasküler_Sistem_Fizyolojisi::02_Kardiyak_Siklus_Kalp_Debisi_ve_Frank_Starling_Yasası"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-745201D9",
+  "anki_guid": "A0IEAv!U!k",
+  "upstream_nid": 1793915081757,
+  "status": "raw",
+  "text": "Kalp döngüsünde ventriküllerin gevşemeye başladığı, tüm kapakların kapalı olduğu ve ventrikül basıncının hızla düştüğü evre {{c1::izovolümetrik gevşeme::Kardiyak faz}} evresidir.",
+  "spot": "Ventrikül miyokardının relaksasyonu ile basınç düşer, ancak AV kapaklar henüz açılmadığı için hacim değişimi olmaz.",
+  "ayirici": [
+   {
+    "terim": "İzovolümetrik gevşeme",
+    "aciklama": "S2 sesi ile başlar."
+   },
+   {
+    "terim": "İzovolümetrik kasılma",
+    "aciklama": "S1 sesi ile başlar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::05. Kardiyovasküler Sistem Fizyolojisi::02. Kardiyak Siklus, Kalp Debisi ve Frank-Starling Yasası",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::05_Kardiyovasküler_Sistem_Fizyolojisi::02_Kardiyak_Siklus_Kalp_Debisi_ve_Frank_Starling_Yasası"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-B0EF3B73",
+  "anki_guid": "NBgwNVtl!L",
+  "upstream_nid": 1793915081765,
+  "status": "raw",
+  "text": "Birinci kalp sesi (S1), {{c1::atriyoventriküler kapakların::Fizyolojik mekanizma / Yapı}} kapanmasıyla meydana gelen titreşimlerdir.",
+  "spot": "Ventrikül sistolünün başlangıcında AV kapakların aniden kapanması sonucu kanın ve kapakların titreşimiyle oluşur.",
+  "ayirici": [
+   {
+    "terim": "S1",
+    "aciklama": "Sistol başlangıcı."
+   },
+   {
+    "terim": "S2",
+    "aciklama": "Diyastol başlangıcı."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::05. Kardiyovasküler Sistem Fizyolojisi::02. Kardiyak Siklus, Kalp Debisi ve Frank-Starling Yasası",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::05_Kardiyovasküler_Sistem_Fizyolojisi::02_Kardiyak_Siklus_Kalp_Debisi_ve_Frank_Starling_Yasası"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-CB0B3A3E",
+  "anki_guid": "-LJcO$(Pt",
+  "upstream_nid": 1793915081785,
+  "status": "raw",
+  "text": "Üçüncü kalp sesi (S3), ventrikül diyastolünün erken döneminde {{c1::hızlı doluş::Kardiyak faz}} sırasında kanın ventriküle çarpmasıyla oluşur.",
+  "spot": "Diyastol başında ventriküle hızla giren kanın oluşturduğu türbülansa bağlı duyulan S3 sesidir.",
+  "ayirici": [
+   {
+    "terim": "Yavaş doluş",
+    "aciklama": "Diyastazis evresinde kanın yavaşça süzüldüğü fazdır."
+   },
+   {
+    "terim": "Atriyal sistol",
+    "aciklama": "Diyastolün sonunda atriyumların kasılarak kanı ittiği fazdır."
+   }
+  ],
+  "kodlama": "S3 = Erken diyastolde hızlı doluş sesi (Gençte normal)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::05. Kardiyovasküler Sistem Fizyolojisi::02. Kardiyak Siklus, Kalp Debisi ve Frank-Starling Yasası",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::05_Kardiyovasküler_Sistem_Fizyolojisi::02_Kardiyak_Siklus_Kalp_Debisi_ve_Frank_Starling_Yasası"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-88229AD7",
+  "anki_guid": "kV^4L|dhyS",
+  "upstream_nid": 1793915081808,
+  "status": "raw",
+  "text": "Frank-Starling mekanizmasına göre, ventrikül diyastol sonu hacminin artması {{c1::miyokard liflerinin gerilmesini::Mekanik olay}} artırarak kasılma gücünü yükseltir.",
+  "spot": "Aktin ve miyozin filamentlerinin optimal örtüşme mesafesine gelmesi, çapraz köprü oluşumunu artırır.",
+  "ayirici": [
+   {
+    "terim": "Frank-Starling",
+    "aciklama": "Ön yük (preload) artışı."
+   },
+   {
+    "terim": "İnotropi",
+    "aciklama": "Kontraktilite artışı."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::05. Kardiyovasküler Sistem Fizyolojisi::02. Kardiyak Siklus, Kalp Debisi ve Frank-Starling Yasası",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::05_Kardiyovasküler_Sistem_Fizyolojisi::02_Kardiyak_Siklus_Kalp_Debisi_ve_Frank_Starling_Yasası"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-616BFECF",
+  "anki_guid": "H*l!gv99BA",
+  "upstream_nid": 1793915081829,
+  "status": "raw",
+  "text": "Ventrikül sistolü sırasında aort kapağının açılması, ventrikül içi basıncın {{c1::aort diyastolik basıncını::Fizyolojik mekanizma / Yapı}} aşmasıyla gerçekleşir.",
+  "spot": "Ventrikül içi basıncın aortadaki minimum basıncı aşmasıyla aort kapağının açılması olayıdır.",
+  "ayirici": [
+   {
+    "terim": "Pulmoner diyastolik basınç",
+    "aciklama": "Sağ ventrikülün pulmoner kapağı açmak için aşması gereken basınçtır."
+   },
+   {
+    "terim": "Sol atriyal basınç",
+    "aciklama": "Sol ventrikül doluşu için mitral kapağın açılmasını belirleyen basınçtır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::05. Kardiyovasküler Sistem Fizyolojisi::02. Kardiyak Siklus, Kalp Debisi ve Frank-Starling Yasası",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::05_Kardiyovasküler_Sistem_Fizyolojisi::02_Kardiyak_Siklus_Kalp_Debisi_ve_Frank_Starling_Yasası"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-E1F5399B",
+  "anki_guid": "rxZFMWbf;_",
+  "upstream_nid": 1793915081870,
+  "status": "raw",
+  "text": "Kalp döngüsünde ventrikülün en düşük hacme sahip olduğu an {{c1::sistol sonu::Kardiyak faz}} dönemidir.",
+  "spot": "Ejeksiyon fazının sonunda ventrikülde kalan kan miktarı sistol sonu hacmi oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Sistol sonu hacim",
+    "aciklama": "Ejeksiyon bitimi."
+   },
+   {
+    "terim": "Diyastol sonu hacim",
+    "aciklama": "Doluş bitimi."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::05. Kardiyovasküler Sistem Fizyolojisi::02. Kardiyak Siklus, Kalp Debisi ve Frank-Starling Yasası",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::05_Kardiyovasküler_Sistem_Fizyolojisi::02_Kardiyak_Siklus_Kalp_Debisi_ve_Frank_Starling_Yasası"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-90EECF30",
+  "anki_guid": "zE3/MI9II7",
+  "upstream_nid": 1793915105463,
+  "status": "raw",
+  "text": "Juguler venöz nabızda 'c' dalgası, ventrikülün kasılmaya başlamasıyla {{c1::triküspit kapak::Fizyolojik mekanizma / Yapı}} yapısının atriyuma doğru bombeleşmesi sonucu oluşur.",
+  "spot": "Ventrikül sistolünün başında triküspit kapağın sağ atriyuma bombeleşmesi juguler nabızda c dalgasına yol açar.",
+  "ayirici": [
+   {
+    "terim": "a dalgası",
+    "aciklama": "Atriyum sistolünü ve aktif ventrikül doluşunu gösterir."
+   },
+   {
+    "terim": "v dalgası",
+    "aciklama": "Atriyumun pasif doluşunu ve kapalı triküspiti gösterir."
+   }
+  ],
+  "kodlama": "c = Contraction (Kasılma) ve kapak bombelenmesi",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::05. Kardiyovasküler Sistem Fizyolojisi::02. Kardiyak Siklus, Kalp Debisi ve Frank-Starling Yasası",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::05_Kardiyovasküler_Sistem_Fizyolojisi::02_Kardiyak_Siklus_Kalp_Debisi_ve_Frank_Starling_Yasası",
+   "tus_king::07_Dahiliye::01_Kardiyoloji::01_Kardiyak_Semiyoloji_Kalp_Sesleri_EKG_ve_Aritmiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-2CA1BF05",
+  "anki_guid": "N2m?u#s2+6",
+  "upstream_nid": 1793915105500,
+  "status": "raw",
+  "text": "Kalp seslerinden S2, aort ve pulmoner kapakların kapanmasıyla oluşur ve {{c1::diyastolün::Kardiyak faz}} başlangıcına denk gelir.",
+  "spot": "Semilunar kapakların kapanması, ventriküler sistolün sonlandığını ve gevşeme fazının başladığını gösterir.",
+  "ayirici": [
+   {
+    "terim": "S1",
+    "aciklama": "AV kapakların kapanması."
+   },
+   {
+    "terim": "S3",
+    "aciklama": "Hızlı ventriküler doluş."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::05. Kardiyovasküler Sistem Fizyolojisi::02. Kardiyak Siklus, Kalp Debisi ve Frank-Starling Yasası",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::05_Kardiyovasküler_Sistem_Fizyolojisi::02_Kardiyak_Siklus_Kalp_Debisi_ve_Frank_Starling_Yasası"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-7A3B0B1F",
+  "anki_guid": "kNJk$)k..[",
+  "upstream_nid": 1793915105510,
+  "status": "raw",
+  "text": "Ventrikülün kasılma öncesi gerilme derecesine {{c1::preload::Kardiyak kavram}} adı verilir.",
+  "spot": "Preload, diyastol sonu ventrikül hacmi ile doğrudan ilişkilidir.",
+  "ayirici": [
+   {
+    "terim": "Afterload",
+    "aciklama": "Ventrikülün kanı pompalamak için yenmesi gereken direnç."
+   },
+   {
+    "terim": "Ejeksiyn fraksiyonu",
+    "aciklama": "Atım hacmi / Diyastol sonu hacim."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::05. Kardiyovasküler Sistem Fizyolojisi::02. Kardiyak Siklus, Kalp Debisi ve Frank-Starling Yasası",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::05_Kardiyovasküler_Sistem_Fizyolojisi::02_Kardiyak_Siklus_Kalp_Debisi_ve_Frank_Starling_Yasası"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-530700C5",
+  "anki_guid": "oJe(**h`Xs",
+  "upstream_nid": 1793915105537,
+  "status": "raw",
+  "text": "Atriyal fibrilasyon durumunda, atriyumların organize kasılması kaybolduğu için {{c1::S4::Kalp sesi}} duyulmaz.",
+  "spot": "S4 sesi, atriyal sistolün ventriküle kan itmesiyle oluşan titreşimdir.",
+  "ayirici": [
+   {
+    "terim": "S3",
+    "aciklama": "Ventriküler doluşun hızlı fazında oluşur."
+   },
+   {
+    "terim": "S1",
+    "aciklama": "AV kapakların kapanması."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::05. Kardiyovasküler Sistem Fizyolojisi::02. Kardiyak Siklus, Kalp Debisi ve Frank-Starling Yasası",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::05_Kardiyovasküler_Sistem_Fizyolojisi::02_Kardiyak_Siklus_Kalp_Debisi_ve_Frank_Starling_Yasası",
+   "tus_king::07_Dahiliye::01_Kardiyoloji::01_Kardiyak_Semiyoloji_Kalp_Sesleri_EKG_ve_Aritmiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-C441EC84",
+  "anki_guid": "I4;ki&u^#2",
+  "upstream_nid": 1793915105565,
+  "status": "raw",
+  "text": "Kalp siklusunda 'a' dalgası, atriyumun kasılması sonucu atriyal basınçta oluşan {{c1::artışı::Hemodinamik değişim}} ifade eder.",
+  "spot": "Atriyal sistol, ventrikülün diyastolik doluşuna katkıda bulunur.",
+  "ayirici": [
+   {
+    "terim": "x inişi",
+    "aciklama": "Atriyal gevşeme."
+   },
+   {
+    "terim": "y inişi",
+    "aciklama": "Triküspit kapağın açılması."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::05. Kardiyovasküler Sistem Fizyolojisi::02. Kardiyak Siklus, Kalp Debisi ve Frank-Starling Yasası",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::05_Kardiyovasküler_Sistem_Fizyolojisi::02_Kardiyak_Siklus_Kalp_Debisi_ve_Frank_Starling_Yasası"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-F685FCB3",
+  "anki_guid": "FE1SkFYs?l",
+  "upstream_nid": 1793915105574,
+  "status": "raw",
+  "text": "Periferik direncin artması, arteriyel sistemde {{c1::diyastolik::Kan basıncı tipi}} kan basıncını yükseltir.",
+  "spot": "Vazokonstrüksiyon, kanın arteriyel sistemden çıkışını zorlaştırarak diyastol sonu basıncı artırır.",
+  "ayirici": [
+   {
+    "terim": "Total periferik direnç",
+    "aciklama": "Arteriyollerin çapı ile belirlenir."
+   },
+   {
+    "terim": "Baroreseptörler",
+    "aciklama": "Kan basıncı regülasyonunda görevli."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::05. Kardiyovasküler Sistem Fizyolojisi::02. Kardiyak Siklus, Kalp Debisi ve Frank-Starling Yasası",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::05_Kardiyovasküler_Sistem_Fizyolojisi::02_Kardiyak_Siklus_Kalp_Debisi_ve_Frank_Starling_Yasası"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-E4CD7263",
+  "anki_guid": "y)g^9&s7(",
+  "upstream_nid": 1793915128412,
+  "status": "raw",
+  "text": "Otonom sinir sistemi, kalp hızını ve kontraktilitesini düzenleyerek {{c1::kardiyak debi::Fizyolojik parametre}}yi kontrol eder.",
+  "spot": "Sempatik aktivasyon beta-1 reseptörleri üzerinden inotropik ve kronotropik etkiyi artırır.",
+  "ayirici": [
+   {
+    "terim": "Parasempatik",
+    "aciklama": "Vagus üzerinden bradikardi"
+   },
+   {
+    "terim": "Sempatik",
+    "aciklama": "Norepinefrin üzerinden taşikardi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::05. Kardiyovasküler Sistem Fizyolojisi::02. Kardiyak Siklus, Kalp Debisi ve Frank-Starling Yasası",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::05_Kardiyovasküler_Sistem_Fizyolojisi::02_Kardiyak_Siklus_Kalp_Debisi_ve_Frank_Starling_Yasası"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-4DEEA7C7",
+  "anki_guid": "KdZjj(XC6A",
+  "upstream_nid": 1793915148574,
+  "status": "raw",
+  "text": "Arteriyel kan basıncı, {{c1::kardiyak debi::Hemodinamik Parametre}} ile toplam periferik direncin çarpımına eşittir.",
+  "spot": "Bu temel hemodinamik formül, vücudun kan basıncını regüle etmek için kullandığı iki ana değişkeni tanımlar.",
+  "ayirici": [
+   {
+    "terim": "Debi artışı",
+    "aciklama": "Basıncı artırır"
+   },
+   {
+    "terim": "Direnç artışı",
+    "aciklama": "Basıncı artırır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::05. Kardiyovasküler Sistem Fizyolojisi::02. Kardiyak Siklus, Kalp Debisi ve Frank-Starling Yasası",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::05_Kardiyovasküler_Sistem_Fizyolojisi::02_Kardiyak_Siklus_Kalp_Debisi_ve_Frank_Starling_Yasası"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-74614E3D",
+  "anki_guid": "veCZkqK>bF",
+  "upstream_nid": 1793915148670,
+  "status": "raw",
+  "text": "İskelet kası pompası, alt ekstremitelerdeki venöz dönüşü artırarak {{c1::preload::Kardiyak Dinamik}} değerini yükseltir.",
+  "spot": "Kasların kasılması, venöz kapakçıklar sayesinde kanın kalbe doğru tek yönlü ilerlemesini sağlar.",
+  "ayirici": [
+   {
+    "terim": "Preload",
+    "aciklama": "Kalbe gelen kan"
+   },
+   {
+    "terim": "Afterload",
+    "aciklama": "Kalbin karşılaştığı direnç"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::05. Kardiyovasküler Sistem Fizyolojisi::02. Kardiyak Siklus, Kalp Debisi ve Frank-Starling Yasası",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::05_Kardiyovasküler_Sistem_Fizyolojisi::02_Kardiyak_Siklus_Kalp_Debisi_ve_Frank_Starling_Yasası"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-333241DD",
+  "anki_guid": "Bsr1BQ;M+j",
+  "upstream_nid": 1793915198519,
+  "status": "raw",
+  "text": "Atriyal natriüretik peptid (ANP), {{c1::sodyum atılımını::İyon dengesi}} artırarak kan basıncını düşürücü etki gösterir.",
+  "spot": "Gerilen kulakçıklardan salınan ANP, böbreklerden sodyum ve su atılımını uyararak hacmi azaltır.",
+  "ayirici": [
+   {
+    "terim": "ANP",
+    "aciklama": "Atriyum gerilince salınır, sodyum ve su atar."
+   },
+   {
+    "terim": "BNP",
+    "aciklama": "Ventrikül gerilince salınır, kalp yetmezliği belirtecidir."
+   }
+  ],
+  "kodlama": "Natriürezis = Sodyumun idrarla atılması",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::05. Kardiyovasküler Sistem Fizyolojisi::02. Kardiyak Siklus, Kalp Debisi ve Frank-Starling Yasası",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::05_Kardiyovasküler_Sistem_Fizyolojisi::02_Kardiyak_Siklus_Kalp_Debisi_ve_Frank_Starling_Yasası"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-179A537F",
+  "anki_guid": "uG2}I8T$D!",
+  "upstream_nid": 1793915259007,
+  "status": "raw",
+  "text": "Adrenal medulladan salınan {{c1::katekolaminler::Hormon grubu}}, stres anında sempatik sinir sistemi aktivasyonu ile hızlı bir yanıt oluşturur.",
+  "spot": "Katekolaminler, sempatik sinir sistemi aracılığıyla glikojenoliz ve kardiyak debiyi hızla artırır.",
+  "ayirici": [
+   {
+    "terim": "Kortizol",
+    "aciklama": "Stres yanıtında geç ve uzun süreli etkiler oluşturur."
+   },
+   {
+    "terim": "Glukagon",
+    "aciklama": "Sadece kan şekerini yükseltmeye odaklı metabolik hormondur."
+   }
+  ],
+  "kodlama": "Katekolamin = Hızlı yanıt (Fight or Flight).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::05. Kardiyovasküler Sistem Fizyolojisi::02. Kardiyak Siklus, Kalp Debisi ve Frank-Starling Yasası",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::05_Kardiyovasküler_Sistem_Fizyolojisi::02_Kardiyak_Siklus_Kalp_Debisi_ve_Frank_Starling_Yasası"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-B3B6BC1A",
+  "anki_guid": "c%e<qI3IAX",
+  "upstream_nid": 1793959841804,
+  "status": "raw",
+  "text": "Sodyum nitroprussid hem arteriyel hem de venöz yatakta {{c1::venüler ve arteriyoler gevşeme::İlaç / Reseptör / Etki}} oluşturarak önyük ve artarḑ yükü azaltır.",
+  "spot": "Siyanür zehirlenmesine neden olabilir, bu durumda hidroksikobalamin tercih edilir.",
+  "ayirici": [
+   {
+    "terim": "Damar Tipi",
+    "aciklama": "Hem arter hem ven"
+   },
+   {
+    "terim": "Toksisite",
+    "aciklama": "Siyanür ve tiyosiyanat birikimi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::05. Kardiyovasküler Sistem Fizyolojisi::02. Kardiyak Siklus, Kalp Debisi ve Frank-Starling Yasası",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::05_Kardiyovasküler_Sistem_Fizyolojisi::02_Kardiyak_Siklus_Kalp_Debisi_ve_Frank_Starling_Yasası"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-06F0F6EC",
+  "anki_guid": "x>8wSs@a:s",
+  "upstream_nid": 1794003751608,
+  "status": "raw",
+  "text": "{{c1::Mitral yetmezlik::Klinik tanı / Belirteç / Tedavi}} durumunda sol atriyuma kaçan kan nedeniyle ventrikül diyastol sonu volümü artar, bu da {{c2::ön yükü (preload)::Klinik tanı / Belirteç / Tedavi}} yükseltir.",
+  "spot": "Kapak yetmezliği nedeniyle geriye kaçan kan, bir sonraki diyastolde ventriküle dönerek volüm yükünü artırır.",
+  "ayirici": [
+   {
+    "terim": "Aort Yetmezliği",
+    "aciklama": "Diyastolde aorttan ventriküle kan kaçışıdır."
+   },
+   {
+    "terim": "Aort Darlığı",
+    "aciklama": "Sistolde ventrikülün boşalmasını zorlaştıran bir engeldir."
+   }
+  ],
+  "kodlama": "Mitral Yetmezlik = Volüm yükü (Preload artışı).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::05. Kardiyovasküler Sistem Fizyolojisi::02. Kardiyak Siklus, Kalp Debisi ve Frank-Starling Yasası",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::05_Kardiyovasküler_Sistem_Fizyolojisi::02_Kardiyak_Siklus_Kalp_Debisi_ve_Frank_Starling_Yasası"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-99C76EC1",
+  "anki_guid": "Jp.a:;vgTM",
+  "upstream_nid": 1794003751627,
+  "status": "raw",
+  "text": "{{c1::S1::Segment / Kranial seviye}} sesi, atriyoventriküler kapakların kapanmasıyla oluşurken, {{c2::S2::Segment / Kranial seviye}} sesi semilunar kapakların kapanmasıyla meydana gelir.",
+  "spot": "S1 mitral ve triküspit kapanması, S2 ise aort ve pulmoner kapak kapanmasıdır.",
+  "ayirici": [
+   {
+    "terim": "S3",
+    "aciklama": "Ventrikül doluşunun hızlı fazında oluşan patolojik veya fizyolojik ses."
+   },
+   {
+    "terim": "S4",
+    "aciklama": "Atriyal sistol sırasında ventrikülün sertleşmiş duvarına çarpma sesi."
+   }
+  ],
+  "kodlama": "S1-S2 = Kapakların kapanma sesi, açılma sesi değil.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::05. Kardiyovasküler Sistem Fizyolojisi::02. Kardiyak Siklus, Kalp Debisi ve Frank-Starling Yasası",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::05_Kardiyovasküler_Sistem_Fizyolojisi::02_Kardiyak_Siklus_Kalp_Debisi_ve_Frank_Starling_Yasası"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-B69F42A3",
+  "anki_guid": "qBnB}64H3M",
+  "upstream_nid": 1794003751640,
+  "status": "raw",
+  "text": "{{c1::S4::Segment / Kranial seviye}} sesi, ventrikül kompliyansının azaldığı durumlarda atriyal sistolün ventriküle kanı zorla itmesiyle oluşan {{c2::patolojik::Klinik tanı / Belirteç / Tedavi}} bir sestir.",
+  "spot": "Ventrikülün esnekliğini yitirdiği durumlarda atriyal kasılma kanı sert duvara çarptırır.",
+  "ayirici": [
+   {
+    "terim": "S3",
+    "aciklama": "Ventrikülün aşırı dolduğu veya genişlediği durumlarda duyulan ses."
+   },
+   {
+    "terim": "Perikardiyal Vuru",
+    "aciklama": "Konstrüktif perikarditte ventrikül doluşunun aniden durmasıyla oluşur."
+   }
+  ],
+  "kodlama": "S4 = Sert ventrikül, atriyal sistol, patolojik ses.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::05. Kardiyovasküler Sistem Fizyolojisi::02. Kardiyak Siklus, Kalp Debisi ve Frank-Starling Yasası",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::05_Kardiyovasküler_Sistem_Fizyolojisi::02_Kardiyak_Siklus_Kalp_Debisi_ve_Frank_Starling_Yasası"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-5523C6B4",
+  "anki_guid": "w0BO@{fU7|",
+  "upstream_nid": 1794003811626,
+  "status": "raw",
+  "text": "{{c1::A dalgası::Klinik tanı / Belirteç / Tedavi}}, atriyumun sistolü sırasında oluşur ve {{c2::atriyal sistol::Klinik tanı / Belirteç / Tedavi}} ile doğrudan ilişkilidir.",
+  "spot": "Atriyum kasılması sonucu sağ atriyum basıncının artması ve bu basıncın boyun venlerine yansıması.",
+  "ayirici": [
+   {
+    "terim": "C dalgası",
+    "aciklama": "Triküspid kapağın sağ atriyuma bombelenmesi."
+   },
+   {
+    "terim": "V dalgası",
+    "aciklama": "Venöz dönüşün atriyumu doldurması."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::05. Kardiyovasküler Sistem Fizyolojisi::02. Kardiyak Siklus, Kalp Debisi ve Frank-Starling Yasası",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::05_Kardiyovasküler_Sistem_Fizyolojisi::02_Kardiyak_Siklus_Kalp_Debisi_ve_Frank_Starling_Yasası"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-D216BF06",
+  "anki_guid": "F+y`Uw`UL_",
+  "upstream_nid": 1794003811631,
+  "status": "raw",
+  "text": "{{c1::C dalgası::Klinik tanı / Belirteç / Tedavi}}, sağ ventrikül sistolü sırasında {{c2::triküspid kapağın::Klinik tanı / Belirteç / Tedavi}} sağ atriyuma bombelenmesi ile oluşur.",
+  "spot": "Ventrikül sistolü esnasında kapağın atriyuma doğru yer değiştirmesi sonucu oluşan basınç artışı.",
+  "ayirici": [
+   {
+    "terim": "X inişi",
+    "aciklama": "Sağ atriyumun gevşemesi ve ventrikülün apeksinin aşağı çekilmesi."
+   },
+   {
+    "terim": "Y inişi",
+    "aciklama": "Triküspid kapağın açılması."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::05. Kardiyovasküler Sistem Fizyolojisi::02. Kardiyak Siklus, Kalp Debisi ve Frank-Starling Yasası",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::05_Kardiyovasküler_Sistem_Fizyolojisi::02_Kardiyak_Siklus_Kalp_Debisi_ve_Frank_Starling_Yasası"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-94228318",
+  "anki_guid": "iswXYamV}w",
+  "upstream_nid": 1794053017348,
+  "status": "raw",
+  "text": "Nodal kardiyak kas hücreleri çalışma prensibi olarak {{c1::Atriyal kardiyak kas hücrelerinden daha küçük::Kas}} yapıdadır ve {{c2::Diskusu interkalaris::Hücre Bağlantısı}} az sayıda içerir.",
+  "spot": "Nodal hücreler (P hücreleri) kasılma elemanlarından yoksun olup otoritmi sağlayan özelleşmiş myositlerdir.",
+  "ayirici": [
+   {
+    "terim": "Nodal Hücreler",
+    "aciklama": "Küçük boyutlu, az miyofibrilli."
+   },
+   {
+    "terim": "Çalışan Miyosit",
+    "aciklama": "Büyük boyutlu, bol miyofibrilli."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::05. Kardiyovasküler Sistem Fizyolojisi::02. Kardiyak Siklus, Kalp Debisi ve Frank-Starling Yasası",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::05_Kardiyovasküler_Sistem_Fizyolojisi::02_Kardiyak_Siklus_Kalp_Debisi_ve_Frank_Starling_Yasası"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-692121D4",
+  "anki_guid": "q_18bmX&vP",
+  "upstream_nid": 1794057131742,
+  "status": "raw",
+  "text": "Pulmoner kapiller {{c1::wedge::Basınç Parametresi}} basıncı, sol atriyum basıncını yansıttığı için {{c2::sol ventrikül diyastol sonu::Kardiyak Basınç}} basıncının dolaylı göstergesidir.",
+  "spot": "Pulmoner venlerde kapakçık olmaması, sol atriyum basıncının pulmoner artere yansımasını sağlar.",
+  "ayirici": [
+   {
+    "terim": "Sağ atriyum",
+    "aciklama": "Santral venöz basınç ile ölçülür"
+   },
+   {
+    "terim": "Sağ ventrikül",
+    "aciklama": "Sağ kalp kateterizasyonu ile ölçülür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::05. Kardiyovasküler Sistem Fizyolojisi::02. Kardiyak Siklus, Kalp Debisi ve Frank-Starling Yasası",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum",
+   "tus_king::02_Fizyoloji_Histo_Embriyo::05_Kardiyovasküler_Sistem_Fizyolojisi::02_Kardiyak_Siklus_Kalp_Debisi_ve_Frank_Starling_Yasası"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-B1C4A5B1",
+  "anki_guid": "A51)@Q.>a`",
+  "upstream_nid": 1794673425687,
+  "status": "raw",
+  "text": "İleoçekal valvin kompetan olduğu distal kolon tıkanıklıklarında, Laplace yasası gereği en yüksek perforasyon riski {{c1::çekum::Anatomik Bölge}} bölgesindedir.",
+  "spot": "Laplace yasasına göre çapı en geniş olan çekum, tıkanıklıkta en yüksek duvar gerilimine maruz kalır.",
+  "ayirici": [
+   {
+    "terim": "Sigmoid volvulus",
+    "aciklama": "Tıkanıklık değil, dönme sonucu oluşan iskemi ve perforasyondur."
+   },
+   {
+    "terim": "İleoçekal valv",
+    "aciklama": "Kompetan ise çekumda kapalı loop obstrüksiyonu oluşturur."
+   }
+  ],
+  "kodlama": "Çap geniş = Duvar gerilimi yüksek = Çekum perforasyonu.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::05. Kardiyovasküler Sistem Fizyolojisi::02. Kardiyak Siklus, Kalp Debisi ve Frank-Starling Yasası",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-B8173736",
+  "anki_guid": "b/k+%N<,ck",
+  "upstream_nid": 1794673436268,
+  "status": "raw",
+  "text": "{{c1::İzovolümetrik gevşeme::Klinik tanı / Belirteç / Tedavi}} fazında, ventrikül içi basınç düştüğü halde hacim değişmez ve tüm {{c2::kapaklar::Klinik tanı / Belirteç / Tedavi}} kapalıdır.",
+  "spot": "Semilunar kapakların kapanmasıyla başlar, AV kapakların açılmasıyla sona erer.",
+  "ayirici": [
+   {
+    "terim": "İzovolümetrik gevşeme",
+    "aciklama": "Diyastol başlangıcı"
+   },
+   {
+    "terim": "İzovolümetrik kasılma",
+    "aciklama": "Sistol başlangıcı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::05. Kardiyovasküler Sistem Fizyolojisi::02. Kardiyak Siklus, Kalp Debisi ve Frank-Starling Yasası",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-3D6D3D11",
+  "anki_guid": "e8n#4te{}S",
+  "upstream_nid": 1794673437008,
+  "status": "raw",
+  "text": "Dördüncü kalp sesi (S4), {{c1::atriyal sistol::Kardiyak faz}} sırasında kanın ventriküle zorla itilmesiyle oluşur.",
+  "spot": "Diyastol sonunda atriyumların kasılarak ventriküle zorla kan itmesiyle oluşan S4 sesidir.",
+  "ayirici": [
+   {
+    "terim": "İzo-volümetrik kasılma",
+    "aciklama": "Ventrikül içi basıncın kapakları açmadan yükseldiği evredir."
+   },
+   {
+    "terim": "İzo-volümetrik gevşeme",
+    "aciklama": "Tüm kapakların kapalı olduğu gevşeme evresidir."
+   }
+  ],
+  "kodlama": "S4 = Atriyal sistol sesi (Her zaman patolojiktir)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::05. Kardiyovasküler Sistem Fizyolojisi::02. Kardiyak Siklus, Kalp Debisi ve Frank-Starling Yasası",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-3FF6EB62",
+  "anki_guid": "D2yX^Q_LVP",
+  "upstream_nid": 1794673437016,
+  "status": "raw",
+  "text": "Ventrikül içi basıncın hızla yükseldiği ancak hacmin değişmediği evre {{c1::izovolümetrik kontraksiyon::Kalp döngüsü evresi}} olarak tanımlanır.",
+  "spot": "Bu evrede tüm kalp kapakları kapalıdır ve ventrikül kasları izometrik olarak kasılır.",
+  "ayirici": [
+   {
+    "terim": "İzovolümetrik gevşeme",
+    "aciklama": "Tüm kapaklar kapalı, basınç düşer"
+   },
+   {
+    "terim": "Ejeksiyon",
+    "aciklama": "Semilunar kapaklar açık"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::05. Kardiyovasküler Sistem Fizyolojisi::02. Kardiyak Siklus, Kalp Debisi ve Frank-Starling Yasası",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-78894B72",
+  "anki_guid": "q3T9<Zv&X6",
+  "upstream_nid": 1794673437399,
+  "status": "raw",
+  "text": "İkinci kalp sesinin duyulması, semilunar kapakların kapanmasıyla eş zamanlıdır ve bu durum {{c1::izovolümetrik gevşeme::Kalp siklusu evresi}} evresinin başlangıcını işaret eder.",
+  "spot": "İzovolümetrik gevşeme evresinde tüm kapaklar kapalıdır ve ventrikül basıncı hızla düşer.",
+  "ayirici": [
+   {
+    "terim": "İzovolümetrik kasılma",
+    "aciklama": "1. kalp sesi."
+   },
+   {
+    "terim": "Fırlatma",
+    "aciklama": "Sistol evresi."
+   }
+  ],
+  "kodlama": "S2 = İzovolümetrik gevşeme başlangıcı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::05. Kardiyovasküler Sistem Fizyolojisi::02. Kardiyak Siklus, Kalp Debisi ve Frank-Starling Yasası",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-5707A2F1",
+  "anki_guid": "HK*Y~rueQO",
+  "upstream_nid": 1794673451957,
+  "status": "raw",
+  "text": "İzovolümetrik kasılma evresinde, ventrikül içi basınç hızla yükselirken {{c1::AV kapaklar::Fizyolojik mekanizma / Yapı}} kapalıdır.",
+  "spot": "Bu evrede ventrikül hacmi sabit kalır ve basınç aortik/pulmoner kapakları açacak seviyeye ulaşır.",
+  "ayirici": [
+   {
+    "terim": "Ejeksiyn evresi",
+    "aciklama": "Semilunar kapakların açılmasıyla başlar."
+   },
+   {
+    "terim": "Diyastol",
+    "aciklama": "Ventrikülün gevşediği evre."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::05. Kardiyovasküler Sistem Fizyolojisi::02. Kardiyak Siklus, Kalp Debisi ve Frank-Starling Yasası",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-D387A018",
+  "anki_guid": "ze]+)b`x1=",
+  "upstream_nid": 1794673451984,
+  "status": "raw",
+  "text": "Egzersiz yapan sağlıklı bir bireyde, maksimal oksijen tüketimini belirleyen en temel faktör {{c1::kalp debisi::Fizyolojik parametre}} kapasitesidir.",
+  "spot": "Dokuya oksijen sunumunun artırılması için kalp debisinin artırılması gerekir.",
+  "ayirici": [
+   {
+    "terim": "Kalp debisi",
+    "aciklama": "Atım hacmi x Kalp hızı."
+   },
+   {
+    "terim": "VO2 max",
+    "aciklama": "Maksimal oksijen tüketimi."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::05. Kardiyovasküler Sistem Fizyolojisi::02. Kardiyak Siklus, Kalp Debisi ve Frank-Starling Yasası",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-33E4F58C",
+  "anki_guid": "q-m]6MntV<",
+  "upstream_nid": 1794673451988,
+  "status": "raw",
+  "text": "İkinci kalp sesi (S2), {{c1::semilunar kapakların::Fizyolojik mekanizma / Yapı}} kapanmasıyla meydana gelen titreşimlerdir.",
+  "spot": "Ventrikül diyastolünün başlangıcında aort ve pulmoner kapakların kapanmasıyla oluşur.",
+  "ayirici": [
+   {
+    "terim": "S2",
+    "aciklama": "Aort ve pulmoner kapak kapanması."
+   },
+   {
+    "terim": "S1",
+    "aciklama": "Mitral ve triküspid kapak kapanması."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::05. Kardiyovasküler Sistem Fizyolojisi::02. Kardiyak Siklus, Kalp Debisi ve Frank-Starling Yasası",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

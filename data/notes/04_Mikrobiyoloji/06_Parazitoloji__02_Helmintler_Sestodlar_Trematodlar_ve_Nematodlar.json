@@ -1,0 +1,2427 @@
+[
+ {
+  "id": "TK-MIK-D84B638D",
+  "anki_guid": "ySvV@|u6xO",
+  "upstream_nid": 1793890554237,
+  "status": "raw",
+  "text": "İnsan derisinden aktif penetrasyon yoluyla bulaşan ve sistozomiyaz etkeni olan trematod {{c1::Schistosoma haematobium::Trematod türü}} olarak tanımlanır.",
+  "spot": "Serkaryaların derideki kıl foliküllerinden veya doğrudan epidermisten geçişi.",
+  "ayirici": [
+   {
+    "terim": "Fasciola",
+    "aciklama": "Oral yolla (su bitkisi) bulaşır"
+   },
+   {
+    "terim": "Schistosoma",
+    "aciklama": "Perkütan yolla bulaşır"
+   }
+  ],
+  "kodlama": "S harfi = Skin (deri) penetrasyonu",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-01021BFA",
+  "anki_guid": "tRNeE=n~sD",
+  "upstream_nid": 1793890554244,
+  "status": "raw",
+  "text": "İnsan dokularında sistiserkozis formuna (Cysticercus cellulosae) neden olan ve erişkini ince bağırsakta yaşayan sestod {{c1::Taenia solium::Sestod türü}}'dur.",
+  "spot": "İnsanın ara konak olduğu durumlarda doku kistleri (sistiserk) gelişimi.",
+  "ayirici": [
+   {
+    "terim": "T. solium",
+    "aciklama": "Hem erişkin hem larva (sistiserkozis) yapar"
+   },
+   {
+    "terim": "T. saginata",
+    "aciklama": "Sadece erişkin formu insanda bulunur"
+   }
+  ],
+  "kodlama": "Solium = Serebral sistiserkozis",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-4B3BB812",
+  "anki_guid": "jpnzpPRinV",
+  "upstream_nid": 1793892248943,
+  "status": "raw",
+  "text": "Dientamoeba fragilis trofozoitlerinin bulaşmasında, {{c1::Enterobius vermicularis::Mikroorganizma / Virülans / Tanı}} yumurtalarının taşıyıcı rol oynadığı düşünülmektedir.",
+  "spot": "D. fragilis'in kist formu yoktur; trofozoitlerin fekal-oral yolla bulaşında pinworm yumurtaları koruyucu bir araç görevi görür.",
+  "ayirici": [
+   {
+    "terim": "Endolimax nana",
+    "aciklama": "Kommensal amip"
+   },
+   {
+    "terim": "Blastocystis hominis",
+    "aciklama": "İntestinal protozoon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-D2252943",
+  "anki_guid": "N#J_*3yP7",
+  "upstream_nid": 1793892248957,
+  "status": "raw",
+  "text": "Dışkı incelemesinde çift çeperli, kutup başı çıkıntılarından uzanan polar filamentlere sahip yumurtalar saptanan parazit {{c1::Hymenolepis nana::Mikroorganizma / Virülans / Tanı}}'dır.",
+  "spot": "H. nana yumurtaları, onkosferi çevreleyen iki çeper arasında karakteristik polar filamentler içerir.",
+  "ayirici": [
+   {
+    "terim": "Taenia saginata",
+    "aciklama": "Polar filament içermez"
+   },
+   {
+    "terim": "Dipylidium caninum",
+    "aciklama": "Yumurta paketleri (egg packets) ile karakterizedir"
+   }
+  ],
+  "kodlama": "H. nana = Polar filamentli yumurta.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-41663149",
+  "anki_guid": "w+&mY={lXx",
+  "upstream_nid": 1793897506009,
+  "status": "raw",
+  "text": "Geniş spektrumlu bir benzimidazol türevi olan {{c1::albendazol::İlaç / Reseptör / Etki}}; Ascaris lumbricoides, Ancylostoma duodenale ve Echinococcus granulosus (hidatik kist) tedavisinde ilk seçeneklerden biridir.",
+  "spot": "Parazitin mikrotübül polimerizasyonunu inhibe ederek glukoz alımını ve enerji metabolizmasını bozar.",
+  "ayirici": [
+   {
+    "terim": "Prazikuantel",
+    "aciklama": "Sestod ve trematod tedavisinde kullanılır"
+   },
+   {
+    "terim": "Niklozamid",
+    "aciklama": "Tenya enfeksiyonlarında tercih edilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar",
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::03_Antifungal_Antiviral_Antiparaziter_Antineoplastik_ve_İmmünsüpresif_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-B8D5E0E0",
+  "anki_guid": "iG[5a^saL)",
+  "upstream_nid": 1793897715350,
+  "status": "raw",
+  "text": "Fasciola hepatica enfeksiyonu, parazitin metaserkaryalarını taşıyan su bitkilerinin {{c1::Çiğ::Tüketim Yolu}} olarak tüketilmesiyle insanlara bulaşır.",
+  "spot": "Metaserkaryalar ince bağırsakta açılır, karaciğer parankimine göç eder.",
+  "ayirici": [
+   {
+    "terim": "Ookist",
+    "aciklama": "Koksidiyaların enfektif formu"
+   },
+   {
+    "terim": "Trofozoit",
+    "aciklama": "Protozoonların aktif formu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-44B7F7C3",
+  "anki_guid": "r4?H>qz(dx",
+  "upstream_nid": 1793897868761,
+  "status": "raw",
+  "text": "Çocuklarda nokturnal perianal kaşıntı ile karakterize intestinal parazit enfeksiyonunun tedavisi {{c1::Mebendazol::Mikroorganizma / Virülans / Tanı}} ile yapılır.",
+  "spot": "Enterobius vermicularis, gece perianal kaşıntı yapan ve seloteyp yöntemiyle tanı konulan bir parazittir.",
+  "ayirici": [
+   {
+    "terim": "Ascaris",
+    "aciklama": "İnce bağırsakta yaşar, perianal kaşıntı yapmaz."
+   },
+   {
+    "terim": "Trichuris",
+    "aciklama": "Rektal prolapsus ile karakterize bir parazittir."
+   }
+  ],
+  "kodlama": "Enterobius = Gece kaşıntısı, seloteyp testi, Mebendazol.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar",
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::03_Antifungal_Antiviral_Antiparaziter_Antineoplastik_ve_İmmünsüpresif_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-B519AC25",
+  "anki_guid": "EuDC+j(Xb[",
+  "upstream_nid": 1793897938865,
+  "status": "raw",
+  "text": "Ekinokok kist sıvısının mikroskobik incelemesinde tanı koydurucu olan yapı {{c1::protoskoleks::Parazit Yapısı}}'tir.",
+  "spot": "Protoskoleks, Echinococcus granulosus kist sıvısında bulunan tanı koydurucu parazit yapısıdır.",
+  "ayirici": [
+   {
+    "terim": "Yumurta",
+    "aciklama": "Taenia türlerinde görülür, kist sıvısında bulunmaz."
+   },
+   {
+    "terim": "Proglotid",
+    "aciklama": "Taenia'nın vücut segmentidir."
+   }
+  ],
+  "kodlama": "Ekinokok = Protoskoleks, kist hidatik.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-4AFFDA19",
+  "anki_guid": "nCn+ggkC6$",
+  "upstream_nid": 1793898045212,
+  "status": "raw",
+  "text": "Çiğ balık tüketimi sonrası gelişen akut alerjik reaksiyonlar ve gastrointestinal semptomlarla karakterize paraziter enfeksiyon {{c1::Anisakis simplex::Mikroorganizma / Virülans / Tanı}} tarafından oluşturulur.",
+  "spot": "Larvaların mide veya bağırsak duvarına penetrasyonu sonucu inflamatuvar ve alerjik yanıt gelişir.",
+  "ayirici": [
+   {
+    "terim": "Anisakis",
+    "aciklama": "Balık kaynaklı"
+   },
+   {
+    "terim": "Diphyllobothrium",
+    "aciklama": "Balık kaynaklı (B12 eksikliği)"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-DAAC6ED8",
+  "anki_guid": "RcvsL-oMTI",
+  "upstream_nid": 1793898045220,
+  "status": "raw",
+  "text": "Safra yollarında tıkanıklık ve kolanjit tablosuna yol açan, yaprak şeklinde büyük bir trematod olan etken {{c1::Fasciola hepatica::Mikroorganizma / Virülans / Tanı}}'dir.",
+  "spot": "Fasciola hepatica, safra kanallarını tıkayarak kolanjit ve obstrüktif sarılık tablosuna neden olur.",
+  "ayirici": [
+   {
+    "terim": "Clonorchis sinensis",
+    "aciklama": "Çin karaciğer kelebeği olup safra yollarında karsinom riski artırır."
+   },
+   {
+    "terim": "Opisthorchis viverrini",
+    "aciklama": "Güneydoğu Asya'da yaygın, safra kanallarında kronik inflamasyon yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-33C70D7B",
+  "anki_guid": "D+6_ihqNWp",
+  "upstream_nid": 1793898155572,
+  "status": "raw",
+  "text": "Dipylidium caninum enfeksiyonunun insanlara bulaşmasında ara konak olan {{c1::Ctenocephalides felis::Artropod}} (kedi piresi) rol oynar.",
+  "spot": "Dipylidium caninum, kedi ve köpek piresinin yutulmasıyla insanlara bulaşan bir sestoddur.",
+  "ayirici": [
+   {
+    "terim": "Taenia solium",
+    "aciklama": "Domuz etiyle bulaşan, sistiserkoz yapan sestod."
+   },
+   {
+    "terim": "Echinococcus granulosus",
+    "aciklama": "Köpek dışkısıyla bulaşan, kist hidatik etkeni."
+   }
+  ],
+  "kodlama": "Dipylidium = Pire yutulması, çocuklarda sık görülür.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-E71DF9C5",
+  "anki_guid": "KkN!Cx]UF)",
+  "upstream_nid": 1793898155784,
+  "status": "raw",
+  "text": "İvermektin, hem pedikülozis hem de {{c1::skabiyes::İlaç / Reseptör / Etki}} tedavisinde oral yoldan kullanılabilen bir antiparaziterdir.",
+  "spot": "Parazitlerin sinir ve kas hücrelerindeki glutamat kapılı klor kanallarını aktive eder.",
+  "ayirici": [
+   {
+    "terim": "Permetrin",
+    "aciklama": "Sadece topikal kullanılır."
+   },
+   {
+    "terim": "Lindan",
+    "aciklama": "Nörotoksisite riski nedeniyle kısıtlıdır."
+   }
+  ],
+  "kodlama": "Oral skabisid = İvermektin",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar",
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::03_Antifungal_Antiviral_Antiparaziter_Antineoplastik_ve_İmmünsüpresif_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-E6770DDF",
+  "anki_guid": "NHc<MiD)ry",
+  "upstream_nid": 1793898265324,
+  "status": "raw",
+  "text": "İvermektin, parazitlerdeki {{c1::Glutamat aracılı klor kanalları::Reseptör/Kanal}} üzerine bağlanarak tonik paraliziye yol açar.",
+  "spot": "Klor kanallarının sürekli açık kalması hücre içi hiperpolarizasyona ve felce neden olur.",
+  "ayirici": [
+   {
+    "terim": "Prazikuantel",
+    "aciklama": "Kalsiyum geçirgenliğini artırır"
+   },
+   {
+    "terim": "Albendazol",
+    "aciklama": "Mikrotübül sentezini bozar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar",
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::03_Antifungal_Antiviral_Antiparaziter_Antineoplastik_ve_İmmünsüpresif_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-BA3AF073",
+  "anki_guid": "b:u2[t!@?c",
+  "upstream_nid": 1793898441640,
+  "status": "raw",
+  "text": "Enfektif formu 'sparganum' olan ve balık tüketimiyle bulaşan sestod {{c1::Diphyllobothrium latum::Parazit İsmi}}'dur.",
+  "spot": "Diphyllobothrium latum, çiğ balık tüketimiyle bulaşan ve B12 vitamini eksikliğine yol açan sestoddur.",
+  "ayirici": [
+   {
+    "terim": "Hymenolepis nana",
+    "aciklama": "İnsandan insana bulaşabilen, en küçük sestod."
+   },
+   {
+    "terim": "Taenia saginata",
+    "aciklama": "Sığır etiyle bulaşan, B12 eksikliği yapmayan sestod."
+   }
+  ],
+  "kodlama": "Diphyllobothrium = Balık, B12 eksikliği, megaloblastik anemi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-396C2FD4",
+  "anki_guid": "BluFlDk%hs",
+  "upstream_nid": 1793898441648,
+  "status": "raw",
+  "text": "Karaciğer sağ üst kadran ağrısı, eozinofili ve dışkıda kapaklı (operküllü) yumurtalarla karakterize enfeksiyonun tedavisi {{c1::Triklabendazol::Mikroorganizma / Virülans / Tanı}} ile yapılır.",
+  "spot": "Fasciola hepatica, safra yollarına yerleşen bir trematoddur.",
+  "ayirici": [
+   {
+    "terim": "Eozinofili",
+    "aciklama": "Paraziter enfeksiyon göstergesi"
+   },
+   {
+    "terim": "Operküllü yumurta",
+    "aciklama": "Trematod karakteristiği"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-997CF23D",
+  "anki_guid": "f/Xbrc*Q{k",
+  "upstream_nid": 1793952661930,
+  "status": "raw",
+  "text": "Dişi Anofeles sivrisinekleri biyolojik vektörlük yaparken hem bir protozoon olan Plasmodium spp. hem de bir nematod olan {{c1::Wuchereria bancrofti::Helmint Türü}} parazitinin insana taşınmasından sorumludur.",
+  "spot": "Sivrisineğin tükürük bezlerinde gelişen infektif larvalar beslenme sırasında insana aktarılır.",
+  "ayirici": [
+   {
+    "terim": "Wuchereria bancrofti",
+    "aciklama": "Lenfatik filaryaz etkeni, Anofeles/Culex/Aedes ile taşınır"
+   },
+   {
+    "terim": "Brugia malayi",
+    "aciklama": "Mansonia/Anofeles ile taşınır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-6F8648CC",
+  "anki_guid": "ifk)SQ&L2;",
+  "upstream_nid": 1793952940238,
+  "status": "raw",
+  "text": "Sestodlar, sindirim sistemi bulunmayan, {{c1::hermafrodit::Üreme}} yapıda, segmentli vücut yapısına sahip parazitlerdir.",
+  "spot": "Sindirim sistemi olmayan, segmentli ve hermafrodit yapıda olan yassı solucan grubudur.",
+  "ayirici": [
+   {
+    "terim": "Nematodlar",
+    "aciklama": "Sindirim sistemi olan, segmentli olmayan yuvarlak solucanlardır."
+   },
+   {
+    "terim": "Trematodlar",
+    "aciklama": "Yaprak şeklinde, segmentli olmayan, genellikle hermafrodit olmayanlardır."
+   }
+  ],
+  "kodlama": "Sestod = Şerit gibi segmentli, sindirim sistemi yok.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-06D25C85",
+  "anki_guid": "dmuXre#6*J",
+  "upstream_nid": 1793952940250,
+  "status": "raw",
+  "text": "Diphyllobothrium latum enfeksiyonu, {{c1::B12 vitamini::Mikroorganizma / Virülans / Tanı}} eksikliğine ve megaloblastik anemiye yol açabilir.",
+  "spot": "Parazit, ince bağırsakta B12 vitaminini bağlayarak konakta megaloblastik anemiye yol açar.",
+  "ayirici": [
+   {
+    "terim": "Taenia saginata",
+    "aciklama": "B12 eksikliği yapmaz, genellikle asemptomatiktir."
+   },
+   {
+    "terim": "Hymenolepis nana",
+    "aciklama": "B12 eksikliği yapmaz, doğrudan bulaş özelliği ile ayrılır."
+   }
+  ],
+  "kodlama": "Diphyllobothrium = D vitamini değil, B12 vitamini hırsızı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar",
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-B0AE2E28",
+  "anki_guid": "A|5.KSz|5b",
+  "upstream_nid": 1793952971567,
+  "status": "raw",
+  "text": "{{c1::Hymenolepis nana::Mikroorganizma / Virülans / Tanı}} enfeksiyonu, ara konak gerektirmeksizin doğrudan insan dışkısıyla bulaşabilen tek {{c2::sestod::Parazit grubu}} türüdür.",
+  "spot": "Ara konak gerektirmeden doğrudan dışkı-ağız yoluyla bulaşabilen en küçük sestoddur.",
+  "ayirici": [
+   {
+    "terim": "Taenia solium",
+    "aciklama": "Ara konak (domuz) gerektiren bir sestoddur."
+   },
+   {
+    "terim": "Echinococcus granulosus",
+    "aciklama": "Ara konak (koyun/insan) gerektiren bir sestoddur."
+   }
+  ],
+  "kodlama": "Hymenolepis nana = Nana (cüce), ara konak gerektirmez.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-6A935BFB",
+  "anki_guid": "IIDB;#>jZq",
+  "upstream_nid": 1793952971590,
+  "status": "raw",
+  "text": "İnsanlarda {{c1::kist hidatik::Mikroorganizma / Virülans / Tanı}} tablosuna yol açan {{c2::Echinococcus granulosus::Mikroorganizma / Virülans / Tanı}}, köpek dışkısıyla atılan yumurtaların oral yolla alınmasıyla bulaşır.",
+  "spot": "Köpek dışkısıyla yayılan yumurtaların alınmasıyla karaciğer ve akciğerde kist oluşumuna neden olur.",
+  "ayirici": [
+   {
+    "terim": "Taenia solium",
+    "aciklama": "İnsanlarda sistiserkozis (doku kisti) yapan bir sestoddur."
+   },
+   {
+    "terim": "Fasciola hepatica",
+    "aciklama": "Karaciğerde kist değil, safra yollarında yerleşir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-ACE59DB2",
+  "anki_guid": "u`#iDyE,Da",
+  "upstream_nid": 1793952971825,
+  "status": "raw",
+  "text": "{{c1::Strongyloides stercoralis::Mikroorganizma / Virülans / Tanı}}, hem bağırsakta erişkin formda bulunabilen hem de doku göçü sırasında larval dönemde patolojiye yol açabilen bir {{c2::nematod::Parazit grubu}} türüdür.",
+  "spot": "Bağırsakta erişkin formda yaşarken, larvaların doku göçüyle otoenfeksiyon ve hiperenfeksiyon yapabilir.",
+  "ayirici": [
+   {
+    "terim": "Ascaris lumbricoides",
+    "aciklama": "Sadece akciğer göçü yapar, otoenfeksiyon yapmaz."
+   },
+   {
+    "terim": "Enterobius vermicularis",
+    "aciklama": "Otoenfeksiyon yapar ancak doku göçü yapmaz."
+   }
+  ],
+  "kodlama": "Strongyloides = Strong (güçlü) otoenfeksiyon ve hiperenfeksiyon yapar.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-9E824511",
+  "anki_guid": "rhUOS|QCJL",
+  "upstream_nid": 1793952971837,
+  "status": "raw",
+  "text": "{{c1::Taenia saginata::Mikroorganizma / Virülans / Tanı}} enfeksiyonunda, sığır etlerinin iyi pişirilmeden tüketilmesi sonucu {{c2::sistiserkus bovis::Larva formu}} insan bağırsağına geçer.",
+  "spot": "Sığır etindeki larvaların (sistiserkus) yenmesiyle bağırsakta erişkin forma dönüşen sestoddur.",
+  "ayirici": [
+   {
+    "terim": "Taenia solium",
+    "aciklama": "Domuz etiyle bulaşan, sistiserkozis riski taşıyan sestoddur."
+   },
+   {
+    "terim": "Diphyllobothrium latum",
+    "aciklama": "Balık etiyle bulaşan, B12 eksikliği yapan sestoddur."
+   }
+  ],
+  "kodlama": "Saginata = Sığır eti, Solium = Domuz eti.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-B3949215",
+  "anki_guid": "B6DjLZMMsu",
+  "upstream_nid": 1793952971850,
+  "status": "raw",
+  "text": "{{c1::Trichinella spiralis::Mikroorganizma / Virülans / Tanı}} enfeksiyonu, larvaların kas dokusuna yerleşmesiyle karakterize olup, şiddetli kas ağrısı ve ödemle seyreder.",
+  "spot": "Larvaların kas dokusuna yerleşmesiyle sistemik inflamasyon ve şiddetli kas ağrısı gelişir.",
+  "ayirici": [
+   {
+    "terim": "Taenia solium",
+    "aciklama": "Kaslarda kist yapar ancak inflamasyon daha azdır."
+   },
+   {
+    "terim": "Strongyloides",
+    "aciklama": "Kas değil, akciğer ve bağırsak göçü yapar."
+   }
+  ],
+  "kodlama": "Trichinella = Kaslarda trik-trik (ağrı) yapan nematod.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-523D412E",
+  "anki_guid": "b=`FAJ|48p",
+  "upstream_nid": 1793952971874,
+  "status": "raw",
+  "text": "{{c1::Echinococcus alveolaris::Mikroorganizma / Virülans / Tanı}}, karaciğerde infiltratif büyüme gösteren ve maligniteyi taklit edebilen kistik lezyonlara neden olan bir sestod türüdür.",
+  "spot": "Karaciğerde tümör infiltratif lezyonlar oluşturan, mortalitesi yüksek bir sestod enfeksiyonudur.",
+  "ayirici": [
+   {
+    "terim": "Echinococcus granulosus",
+    "aciklama": "İyi sınırlı, tek kistik lezyon yapar."
+   },
+   {
+    "terim": "Fasciola hepatica",
+    "aciklama": "Safra yollarında yerleşen, kist yapmayan trematoddur."
+   }
+  ],
+  "kodlama": "Alveolaris = Alveol gibi infiltratif, maligniteyi taklit eder.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-F05AF0BD",
+  "anki_guid": "yOut)uR[O^",
+  "upstream_nid": 1793952991789,
+  "status": "raw",
+  "text": "İnsanlarda kutanöz larva migrans tablosuna neden olan ve deri yoluyla penetre olan nematod {{c1::Strongyloides stercoralis::Mikroorganizma / Virülans / Tanı}}'tir.",
+  "spot": "Larvaların deri yoluyla vücuda girmesiyle oluşan kaşıntılı ve çizgisel deri lezyonlarıdır.",
+  "ayirici": [
+   {
+    "terim": "Ascaris lumbricoides",
+    "aciklama": "Deri yoluyla değil, ağız yoluyla bulaşır."
+   },
+   {
+    "terim": "Trichinella spiralis",
+    "aciklama": "Kas dokusuna yerleşen, deri lezyonu yapmayan nematoddur."
+   }
+  ],
+  "kodlama": "Kutanöz larva migrans = Deride göç eden larva.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-050AE266",
+  "anki_guid": "Ov8hFZ^553",
+  "upstream_nid": 1793952991812,
+  "status": "raw",
+  "text": "Köpek ve kedilerde bulunan pirelerin yutulmasıyla insanlara bulaşan sestod {{c1::Dipylidium caninum::Mikroorganizma / Virülans / Tanı}}'dur.",
+  "spot": "Pireler ara konak görevi görür ve sistiserkoid larva içerir.",
+  "ayirici": [
+   {
+    "terim": "Dipylidium caninum",
+    "aciklama": "Pire ile bulaşır."
+   },
+   {
+    "terim": "Echinococcus granulosus",
+    "aciklama": "Köpek dışkısı ile bulaşır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-477A0FA8",
+  "anki_guid": "sb0:Le-=?q",
+  "upstream_nid": 1793952991825,
+  "status": "raw",
+  "text": "Trematodların yaşam döngüsünde istisnasız olarak bulunan ilk ara konak {{c1::salyangoz::Ara Konak}}'tur.",
+  "spot": "Trematod yumurtalarından çıkan mirasidyumlar salyangoz dokusuna yerleşerek gelişir.",
+  "ayirici": [
+   {
+    "terim": "Fasciola hepatica",
+    "aciklama": "Salyangoz ara konaktır."
+   },
+   {
+    "terim": "Schistosoma",
+    "aciklama": "Salyangoz ara konaktır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-A987C54A",
+  "anki_guid": "vQIBl3l=gg",
+  "upstream_nid": 1793952991838,
+  "status": "raw",
+  "text": "Fasciola hepatica enfeksiyonunun kesin tanısında, dışkıda yumurta görülmediği erken dönemde {{c1::serolojik (ELISA)::Tanı Yöntemi}} testleri kullanılır.",
+  "spot": "Dışkıda yumurta görülmediği erken dönemde, antikor tespiti ile tanı konulur.",
+  "ayirici": [
+   {
+    "terim": "Schistosoma",
+    "aciklama": "İdrar veya dışkıda yumurta ile kolayca tanınır."
+   },
+   {
+    "terim": "Clonorchis sinensis",
+    "aciklama": "Dışkıda yumurta ile tanı konulan karaciğer trematodudur."
+   }
+  ],
+  "kodlama": "Fasciola = Erken dönemde seroloji (ELISA) şart.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-F70688F0",
+  "anki_guid": "G#0//si!/R",
+  "upstream_nid": 1793952991850,
+  "status": "raw",
+  "text": "Schistosoma haematobium enfeksiyonunun tanısında, yumurtaların idrarla atılması nedeniyle {{c1::idrar incelemesi::Tanı Yöntemi}} tercih edilir.",
+  "spot": "Yumurtaların idrarla atılması nedeniyle idrar sedimentinde parazit yumurtalarının görülmesi tanısaldır.",
+  "ayirici": [
+   {
+    "terim": "Schistosoma mansoni",
+    "aciklama": "Yumurtaları dışkı ile atılan bir trematoddur."
+   },
+   {
+    "terim": "Fasciola hepatica",
+    "aciklama": "Safra yollarında yerleşip dışkıda yumurta veren trematoddur."
+   }
+  ],
+  "kodlama": "Haematobium = İdrarda kan (hematüri) ve yumurta.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-A4A46047",
+  "anki_guid": "K[1mFe>?iB",
+  "upstream_nid": 1793952991874,
+  "status": "raw",
+  "text": "Echinococcus granulosus'un neden olduğu kist hidatik hastalığında, kist içeriğinin dışarı sızması {{c1::anafilaktik şok::Klinik Tablo}} riskini taşır.",
+  "spot": "Kist sıvısı yüksek oranda antijenik materyal içerir.",
+  "ayirici": [
+   {
+    "terim": "Casoni testi",
+    "aciklama": "Eski bir tanı yöntemi."
+   },
+   {
+    "terim": "USG",
+    "aciklama": "Güncel tanı yöntemi."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-2C44C1F2",
+  "anki_guid": "z$YKpVIL$%",
+  "upstream_nid": 1793952991910,
+  "status": "raw",
+  "text": "Taenia solium'un larval formu olan {{c1::sistiserkus::Larva Tipi}}'un insan dokularına yerleşmesiyle sistiserkoz tablosu oluşur.",
+  "spot": "İnsan, parazitin yumurtalarını yutarsa ara konak gibi davranır.",
+  "ayirici": [
+   {
+    "terim": "Sistiserkoz",
+    "aciklama": "Yumurta yutulması."
+   },
+   {
+    "terim": "Teniyaz",
+    "aciklama": "Erişkin parazit (kist yutulması)."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-F70A31EE",
+  "anki_guid": "m/9G&Iu|RV",
+  "upstream_nid": 1793952991935,
+  "status": "raw",
+  "text": "Doku nematodlarından olan Trichinella spiralis, insanlara enfekte {{c1::domuz eti::Bulaş Kaynağı}}'nin çiğ tüketilmesiyle bulaşır.",
+  "spot": "Enfekte domuz etindeki larvaların sindirilmesiyle kas dokusuna yerleşen bir nematoddur.",
+  "ayirici": [
+   {
+    "terim": "Taenia solium",
+    "aciklama": "Domuz etiyle bulaşan, bağırsakta yaşayan sestoddur."
+   },
+   {
+    "terim": "Ascaris lumbricoides",
+    "aciklama": "Toprakla bulaşan, bağırsak nematodudur."
+   }
+  ],
+  "kodlama": "Trichinella = Çiğ domuz eti, kaslarda kist.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-9CC9F153",
+  "anki_guid": "F_bJ*Qz+gP",
+  "upstream_nid": 1793953021797,
+  "status": "raw",
+  "text": "İnsan cildini doğrudan penetre ederek enfeksiyon başlatan {{c1::Strongyloides stercoralis::Nematod}} larvaları, {{c2::filariform::Larva formu}} aşamasındadır.",
+  "spot": "Bu parazitler toprakta serbest yaşayan formlardan enfektif larvalara dönüşerek deri yoluyla konağa girer.",
+  "ayirici": [
+   {
+    "terim": "Ancylostoma duodenale",
+    "aciklama": "Deriden giriş"
+   },
+   {
+    "terim": "Necator americanus",
+    "aciklama": "Deriden giriş"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-4F6DDDB2",
+  "anki_guid": "xNjSa9,lfq",
+  "upstream_nid": 1793953021810,
+  "status": "raw",
+  "text": "{{c1::Fasciola hepatica::Trematod}} enfeksiyonlarının tedavisinde ilk tercih edilen ajan {{c2::triklabendazol::Mikroorganizma / Virülans / Tanı}} olarak kabul edilir.",
+  "spot": "Triklabendazol, karaciğer trematodu olan Fasciola hepatica tedavisinde kullanılan en etkili ilaçtır.",
+  "ayirici": [
+   {
+    "terim": "Clonorchis sinensis",
+    "aciklama": "Çiğ balıkla bulaşır ve safra yollarında yerleşir."
+   },
+   {
+    "terim": "Opisthorchis viverrini",
+    "aciklama": "Güneydoğu Asya'da yaygın olup safra kanallarını tutar."
+   }
+  ],
+  "kodlama": "Fasciola = Fasulye yapraklı, triklabendazol ile tedavi edilir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-497B0195",
+  "anki_guid": "eCB$r]yQ*:",
+  "upstream_nid": 1793953021821,
+  "status": "raw",
+  "text": "Schistosoma türlerinin yaşam döngüsünde, tatlı su kaynaklarında bulunan ve insana deri yoluyla bulaşan enfektif form {{c1::serkarya::Larva formu}} olarak adlandırılır.",
+  "spot": "Salyangoz ara konakta gelişen serkaryalar, suya yayılarak insan derisini deler ve venöz dolaşıma girer.",
+  "ayirici": [
+   {
+    "terim": "Mirasidyum",
+    "aciklama": "Salyangozu enfekte eden form"
+   },
+   {
+    "terim": "Serkarya",
+    "aciklama": "İnsanı enfekte eden form"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-FBC7C432",
+  "anki_guid": "laiY(Xd`=V",
+  "upstream_nid": 1793953021833,
+  "status": "raw",
+  "text": "Schistosoma türleri arasında, erişkin formda hem erkek hem de dişi üreme organlarını aynı vücutta barındıran (hermafrodit) yapı {{c1::yoktur::Biyolojik özellik}}.",
+  "spot": "Schistosoma türleri ayrı eşeyli olup erkek ve dişi bireyler ayrı vücutlarda bulunur.",
+  "ayirici": [
+   {
+    "terim": "Fasciola hepatica",
+    "aciklama": "Hermafrodit yapıda olup kendi kendini dölleyebilir."
+   },
+   {
+    "terim": "Clonorchis sinensis",
+    "aciklama": "Hermafrodit olup safra yollarında yaşar."
+   }
+  ],
+  "kodlama": "Schistosoma = Ayrı eşeyli, diğer trematodlar genellikle hermafrodit.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-9CC0E64B",
+  "anki_guid": "d9sv^VgUGr",
+  "upstream_nid": 1793953021845,
+  "status": "raw",
+  "text": "Schistosoma mansoni enfeksiyonlarında, parazit erişkinleri genellikle {{c1::v. mesenterica inferior::Mikroorganizma / Virülans / Tanı}} dallarına yerleşerek yumurtalarını buraya bırakır.",
+  "spot": "Schistosoma mansoni erişkinleri mezenterik venlere yerleşerek yumurtalarını bağırsak duvarına bırakır.",
+  "ayirici": [
+   {
+    "terim": "S. haematobium",
+    "aciklama": "Vezikal pleksus venlerine yerleşerek idrarla atılır."
+   },
+   {
+    "terim": "S. japonicum",
+    "aciklama": "Mezenterik venlere yerleşip daha küçük yumurtalar üretir."
+   }
+  ],
+  "kodlama": "Mansoni = Mezenterik ven, Haematobium = Hematuri (idrar).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-0C5F2FD0",
+  "anki_guid": "o96(Qi+2&u",
+  "upstream_nid": 1793953021868,
+  "status": "raw",
+  "text": "Dışkı incelemesinde {{c1::kapaklı (operküllü)::Yumurta yapısı}} yumurtaların görülmesi, genellikle trematod enfeksiyonlarını düşündürür.",
+  "spot": "Operküllü yumurtalar, parazitin dış ortama çıkışını sağlayan özel bir kapak yapısına sahiptir.",
+  "ayirici": [
+   {
+    "terim": "Fasciola hepatica",
+    "aciklama": "Operküllü yumurta"
+   },
+   {
+    "terim": "Diphyllobothrium latum",
+    "aciklama": "Operküllü yumurta"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-9E639F58",
+  "anki_guid": "r@Nk^=m{b6",
+  "upstream_nid": 1793953021880,
+  "status": "raw",
+  "text": "Katayama sendromu, {{c1::Schistosoma::Trematod}} enfeksiyonlarının erken döneminde görülen, ateş, ürtiker ve eozinofili ile karakterize bir tablodur.",
+  "spot": "Katayama sendromu, Schistosoma larvalarının vücuda girişiyle oluşan akut hipersensitivite reaksiyonudur.",
+  "ayirici": [
+   {
+    "terim": "Serum hastalığı",
+    "aciklama": "Tip 3 aşırı duyarlılık ile gelişen sistemik tablo."
+   },
+   {
+    "terim": "Akut şistozomiyaz",
+    "aciklama": "Erken dönemde eozinofili ve ateşle seyreder."
+   }
+  ],
+  "kodlama": "Katayama = Kaşıntı, ateş, eozinofili (erken dönem).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-FB160ED7",
+  "anki_guid": "m(5V}9LK28",
+  "upstream_nid": 1793953021915,
+  "status": "raw",
+  "text": "Schistosoma haematobium yumurtalarının karakteristik özelliği, uç kısmında bulunan {{c1::diken (spina)::Yumurta yapısı}} yapısıdır.",
+  "spot": "Schistosoma haematobium yumurtaları, idrarla atılan karakteristik terminal dikenli yapıya sahiptir.",
+  "ayirici": [
+   {
+    "terim": "S. mansoni",
+    "aciklama": "Lateral (yan) dikenli yumurtalara sahiptir."
+   },
+   {
+    "terim": "S. japonicum",
+    "aciklama": "Çok küçük lateral çıkıntılı yumurtalara sahiptir."
+   }
+  ],
+  "kodlama": "Haematobium = Terminal diken, idrarda kan görülür.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-3D2441B4",
+  "anki_guid": "P^3P!wv3:G",
+  "upstream_nid": 1793953021927,
+  "status": "raw",
+  "text": "Echinococcus granulosus larvalarının neden olduğu {{c1::hidatik kist::Mikroorganizma / Virülans / Tanı}} hastalığı, genellikle karaciğer ve akciğerde yerleşim gösterir.",
+  "spot": "Echinococcus granulosus larvaları karaciğer ve akciğerde hidatik kist oluşumuna neden olur.",
+  "ayirici": [
+   {
+    "terim": "Entamoeba histolytica",
+    "aciklama": "Karaciğerde apse yapar, kist duvarı yoktur."
+   },
+   {
+    "terim": "Fasciola hepatica",
+    "aciklama": "Karaciğer parankiminde tüneller açar."
+   }
+  ],
+  "kodlama": "Echinococcus = Köpek dışkısı, hidatik kist, kist hidatik.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-26A52099",
+  "anki_guid": "ND9xOz/U02",
+  "upstream_nid": 1793953051640,
+  "status": "raw",
+  "text": "Strongyloides stercoralis enfeksiyonlarında görülen {{c1::oto-enfeksiyon::Patofizyoloji}} mekanizması, parazitin konak vücudunda uzun yıllar kalıcı olmasına olanak tanır.",
+  "spot": "Strongyloides stercoralis, bağırsak içinde tekrar enfektif forma dönüşerek otoenfeksiyon döngüsü oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Hymenolepis nana",
+    "aciklama": "İnsanlar arası doğrudan bulaş ve otoreenfeksiyon yapar."
+   },
+   {
+    "terim": "Enterobius vermicularis",
+    "aciklama": "Perianal bölgeden otoreenfeksiyon yapabilir."
+   }
+  ],
+  "kodlama": "Strongyloides = Otoenfeksiyon, immün baskılanmışlarda ölümcül.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-C11F1377",
+  "anki_guid": "K8S&QTRvbq",
+  "upstream_nid": 1793953051675,
+  "status": "raw",
+  "text": "Kancalı kurtların (Ancylostoma ve Necator) enfektif formu {{c1::filariform larva::Mikroorganizma / Virülans / Tanı}}'dır.",
+  "spot": "Kancalı kurtların enfektif formu olan filariform larvalar deriden aktif olarak vücuda girer.",
+  "ayirici": [
+   {
+    "terim": "Ascaris lumbricoides",
+    "aciklama": "Embriyonlu yumurta ile bulaşır."
+   },
+   {
+    "terim": "Trichuris trichiura",
+    "aciklama": "Embriyonlu yumurta ile bulaşır."
+   }
+  ],
+  "kodlama": "Filariform = Deriden giren enfektif larva.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-6F597EF1",
+  "anki_guid": "bzE_zFX^71",
+  "upstream_nid": 1793953051687,
+  "status": "raw",
+  "text": "Ascaris lumbricoides yumurtaları dış ortamda {{c1::embriyonlu::Yumurta yapısı}} hale gelerek enfektif özellik kazanır.",
+  "spot": "Ascaris lumbricoides yumurtaları dış ortamda embriyonlu hale gelerek enfektif özellik kazanır.",
+  "ayirici": [
+   {
+    "terim": "Enterobius vermicularis",
+    "aciklama": "Yumurtaları çok hızlı enfektif hale gelir."
+   },
+   {
+    "terim": "Trichuris trichiura",
+    "aciklama": "Toprakta embriyonlu hale gelerek bulaşır."
+   }
+  ],
+  "kodlama": "Ascaris = Embriyonlu yumurta, fekal-oral bulaş.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-01CF1F75",
+  "anki_guid": "yGhH}3]F*V",
+  "upstream_nid": 1793953083019,
+  "status": "raw",
+  "text": "{{c1::Strongyloides stercoralis::Nematod}} enfeksiyonlarında, immün baskılanmış konaklarda parazitin otoreenfeksiyon döngüsüyle aşırı çoğalması sonucu gelişen tabloya {{c2::hiperenfeksiyon sendromu::Klinik Tablo}} denir.",
+  "spot": "Strongyloides stercoralis, immün baskılanmışlarda kontrolsüz çoğalarak hiperenfeksiyon sendromuna yol açar.",
+  "ayirici": [
+   {
+    "terim": "Cryptosporidium",
+    "aciklama": "İmmün yetmezliklilerde kronik ishal yapar."
+   },
+   {
+    "terim": "CMV koliti",
+    "aciklama": "İmmün yetmezliklilerde ülseratif kolit tablosu yapar."
+   }
+  ],
+  "kodlama": "Strongyloides = Hiperenfeksiyon, immün yetmezlikte tehlikeli.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-B02E3BE7",
+  "anki_guid": "B1^wmv&t+w",
+  "upstream_nid": 1793953083055,
+  "status": "raw",
+  "text": "Nehir körlüğü olarak bilinen {{c1::Onchocerca volvulus::Nematod}} enfeksiyonunda, parazitin deri altı nodüllere yerleşmesi ve {{c2::Simulium::Vektör}} cinsi sineklerle bulaşması tipiktir.",
+  "spot": "Onchocerca volvulus, Simulium sineğiyle bulaşır ve deri altı nodülleriyle körlüğe neden olur.",
+  "ayirici": [
+   {
+    "terim": "Loa loa",
+    "aciklama": "Chrysops sineğiyle bulaşır, gözde hareket eder."
+   },
+   {
+    "terim": "Wuchereria bancrofti",
+    "aciklama": "Sivrisinekle bulaşır, fil hastalığı yapar."
+   }
+  ],
+  "kodlama": "Onchocerca = Nehir körlüğü, Simulium vektörü.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-55D595B3",
+  "anki_guid": "J^4@ZO^LPf",
+  "upstream_nid": 1793953111831,
+  "status": "raw",
+  "text": "Onchocerca volvulus, siyah sinekler aracılığıyla bulaşan ve deri altında nodüller ile {{c1::göz::Mikroorganizma / Virülans / Tanı}} tutulumuna bağlı körlüğe yol açabilen bir nematoddur.",
+  "spot": "Onchocerca volvulus, siyah sinek ısırığıyla bulaşarak deri ve göz dokularında hasar oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Loa loa",
+    "aciklama": "Gözde subkonjonktival göç eden filaryal parazittir."
+   },
+   {
+    "terim": "Wuchereria",
+    "aciklama": "Lenfatik sistemde tıkanıklığa yol açan filaryal parazittir."
+   }
+  ],
+  "kodlama": "Onchocerca = Gözü kör eden nehir körlüğü paraziti.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-9921E97D",
+  "anki_guid": "gd4U=n&tC5",
+  "upstream_nid": 1793953111877,
+  "status": "raw",
+  "text": "Filaryaz tedavisinde kullanılan {{c1::dietilkarbamazin::Mikroorganizma / Virülans / Tanı}} etken maddesi, özellikle Wuchereria bancrofti enfeksiyonlarında tercih edilen temel farmakolojik ajandır.",
+  "spot": "Dietilkarbamazin, Wuchereria bancrofti gibi filaryal parazitlerin mikrofilaryalarını öldürmek için kullanılan temel ilaçtır.",
+  "ayirici": [
+   {
+    "terim": "İvermektin",
+    "aciklama": "Onchocerca tedavisinde ilk tercih edilen ilaçtır."
+   },
+   {
+    "terim": "Albendazol",
+    "aciklama": "Bağırsak nematodlarında geniş spektrumlu kullanılan ilaçtır."
+   }
+  ],
+  "kodlama": "Wuchereria = Dietilkarbamazin ile tedavi edilen filaryaz.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-D74A6815",
+  "anki_guid": "Er^Lk%A<jx",
+  "upstream_nid": 1793956171645,
+  "status": "raw",
+  "text": "Portal hipertansiyonun {{c1::presinüzoidal::Anatomik sınıflandırma}} nedenleri arasında en sık karşılaşılan paraziter etken Schistosoma türleridir.",
+  "spot": "Schistosoma yumurtalarının portal ven dallarında oluşturduğu granülomatöz inflamasyon, portal kan akımını engelleyerek portal hipertansiyona yol açar.",
+  "ayirici": [
+   {
+    "terim": "Budd-Chiari Sendromu",
+    "aciklama": "Postsinüzoidal (hepatik ven) tıkanıklık nedenidir."
+   },
+   {
+    "terim": "Siroz",
+    "aciklama": "İntrahepatik portal hipertansiyonun en yaygın nedenidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-9067BF8E",
+  "anki_guid": "ysc^hteDBF",
+  "upstream_nid": 1793956499301,
+  "status": "raw",
+  "text": "Schistosoma haematobium enfeksiyonu, mesanede özellikle {{c1::skuamöz hücreli::Histolojik tip}} karsinom gelişimi ile ilişkilidir.",
+  "spot": "Kronik inflamasyon ve irritasyonun epitelde metaplastik değişikliklere yol açması.",
+  "ayirici": [
+   {
+    "terim": "Ürotelyal karsinom",
+    "aciklama": "Sigara ile ilişkili"
+   },
+   {
+    "terim": "Skuamöz hücreli karsinom",
+    "aciklama": "Kronik enfeksiyon/taş ile ilişkili"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-660219C4",
+  "anki_guid": "E@e/}=#`5e",
+  "upstream_nid": 1793961151994,
+  "status": "raw",
+  "text": "Schistosoma mansoni enfeksiyonlarında tercih edilen {{c1::oksamnikin::İlaç / Reseptör / Etki}}, trematodlara karşı etkili bir ajandır.",
+  "spot": "DNA sentezini bozarak parazit ölümüne neden olur.",
+  "ayirici": [
+   {
+    "terim": "Schistosoma türleri",
+    "aciklama": "Prazikuantel (ilk tercih)"
+   },
+   {
+    "terim": "S. mansoni",
+    "aciklama": "Oksamnikin (alternatif)"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-55640FAA",
+  "anki_guid": "gYfnC(Z1W!",
+  "upstream_nid": 1793961183343,
+  "status": "raw",
+  "text": "{{c1::Metrifonat::İlaç / Reseptör / Etki}}, {{c2::Schistosoma haematobium::İlaç / Reseptör / Etki}} tedavisinde kullanılan bir kolinesteraz inhibitörüdür.",
+  "spot": "Parazit kolinesteraz enzimini inhibe ederek nöromüsküler iletimi bozup paraziti felç eder.",
+  "ayirici": [
+   {
+    "terim": "Prazikuantel",
+    "aciklama": "Schistosoma tedavisinde ilk tercih edilen kalsiyum etkileyicidir."
+   },
+   {
+    "terim": "Piperazin",
+    "aciklama": "Asetilkolin etkisini bloke ederek flask felç yapar."
+   }
+  ],
+  "kodlama": "Metrifonat = M-K-S (Metrifonat Kolinesteraz Schistosoma)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-04D29D8A",
+  "anki_guid": "ND4DyS7R[w",
+  "upstream_nid": 1794001651598,
+  "status": "raw",
+  "text": "Kalıcı bir yapı olan {{c1::Taenia libera::Kalın bağırsak yapısı}}, sadece {{c2::kalın bağırsak::Sindirim sistemi bölümü}}'a özgü olup ince bağırsaklarda bulunmaz.",
+  "spot": "Kalın bağırsak dış yüzeyinde bulunan üç adet longitudinal kas şeridinden en belirgin olanıdır.",
+  "ayirici": [
+   {
+    "terim": "Plica circularis",
+    "aciklama": "İnce bağırsaklarda bulunur."
+   },
+   {
+    "terim": "Taenia libera",
+    "aciklama": "Kalın bağırsaklarda bulunur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-678D7AC1",
+  "anki_guid": "P~Esl.D[nO",
+  "upstream_nid": 1794003190184,
+  "status": "raw",
+  "text": "Mesane kanseri ile ilişkili en önemli infeksiyöz etken {{c1::Schistosoma haematobium::Klinik tanı / Belirteç / Tedavi}} iken, safra yolları kanserinde {{c2::Clonorchis sinensis::Klinik tanı / Belirteç / Tedavi}} suçlanır.",
+  "spot": "Kronik paraziter enfeksiyonlar lokal irritasyon ve inflamasyon yoluyla epitelyal displazi ve karsinogeneze neden olurlar.",
+  "ayirici": [
+   {
+    "terim": "Schistosoma haematobium",
+    "aciklama": "Mesane kanseri etkenidir"
+   },
+   {
+    "terim": "Clonorchis sinensis",
+    "aciklama": "Safra yolları kanseri etkenidir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar",
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::01_Ürolitiazis_BPH_Ürolojik_Kanserler_ve_Skrotal_Aciller"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-FD6A3697",
+  "anki_guid": "qUHT`{^-MX",
+  "upstream_nid": 1794005011624,
+  "status": "raw",
+  "text": "Karaciğer kist hidatiğinin rüptüre olup akciğere açılması sonucu balgamda {{c1::soğan zarı::Klinik Bulgular}} ve grafide {{c2::nilüfer çiçeği::Radyolojik Görünüm}} izlenir.",
+  "spot": "Echinococcus granulosus'un akciğer tutulumu, kistin rüptürü ile tip 1 aşırı duyarlılık reaksiyonlarına da yol açabilir.",
+  "ayirici": [
+   {
+    "terim": "Sestod",
+    "aciklama": "Etken sınıfı"
+   },
+   {
+    "terim": "Köpek",
+    "aciklama": "Son konak"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-A1A657B5",
+  "anki_guid": "jxmt.<alI0",
+  "upstream_nid": 1794008221747,
+  "status": "raw",
+  "text": "İnce bağırsakta {{c1::Necator americanus::Pediatrik sendrom / Bulgular}} ve {{c2::Ancylostoma duodenale::Pediatrik sendrom / Bulgular}} enfeksiyonları, deri yoluyla giriş yaparak anemi ve büyüme geriliğine yol açar.",
+  "spot": "Bu parazitler ince bağırsak mukozasına tutunarak kan emmek suretiyle demir eksikliği anemisi ve buna bağlı kalp yetmezliği tablosu oluşturabilirler.",
+  "ayirici": [
+   {
+    "terim": "Necator americanus",
+    "aciklama": "Deri yoluyla bulaşır"
+   },
+   {
+    "terim": "Ascaris lumbricoides",
+    "aciklama": "Bronşiyal semptomlar ve apandisit tablo yapabilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-CE219DAA",
+  "anki_guid": "EQ_$XCIkW|",
+  "upstream_nid": 1794009181758,
+  "status": "raw",
+  "text": "Çocuklarda Löffler pnömonisine yol açan en olası paraziter etken {{c1::Ascaris lumbricoides::Pediatrik sendrom / Bulgular}} olup, tedavi sürecinde {{c2::pirantel pamoat::Pediatrik sendrom / Bulgular}} tercih edilir.",
+  "spot": "Parazit larvalarının akciğer migrasyonu sırasında eozinofilik infiltrasyon gelişir.",
+  "ayirici": [
+   {
+    "terim": "Ancylostoma duodenale",
+    "aciklama": "Benzer Löffler tablosu yapar"
+   },
+   {
+    "terim": "Necator americanus",
+    "aciklama": "Benzer Löffler tablosu yapar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-F14F3ED0",
+  "anki_guid": "ET^rv)9#:C",
+  "upstream_nid": 1794015331647,
+  "status": "raw",
+  "text": "İnsan kist hidatiği (Echinococcus granulosus) yaşam döngüsünde {{c1::ara konak::Cerrahi patoloji / Yaklaşım}} konumunda yer alır.",
+  "spot": "Asıl son konak etobur hayvanlar (köpek, kurt) iken insan ve otçul memeliler larval evrenin yerleştiği ara konaktır.",
+  "ayirici": [
+   {
+    "terim": "Kesin konak",
+    "aciklama": "Parazitin erişkin formu bulunan canlı"
+   },
+   {
+    "terim": "Vektör konak",
+    "aciklama": "Etkeni mekanik taşıyan canlı"
+   },
+   {
+    "terim": "Rastlantısal konak",
+    "aciklama": "Döngü dışı sonlanan canlı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-C3E86939",
+  "anki_guid": "e{m%wIg_K,",
+  "upstream_nid": 1794015451632,
+  "status": "raw",
+  "text": "Karaciğer kist hidatiğinin en sık etkeni olan {{c1::Echinococcus granulosus::Cerrahi patoloji / Yaklaşım}}infestasyonunda primer tedavi cerrahi olup serbest rüptürü anafilaktik şoka yol açabilir.",
+  "spot": "Echinococcus granulosus, kist hidatiğin en sık etkeni olup cerrahi tedavi gerektiren bir parazittir.",
+  "ayirici": [
+   {
+    "terim": "Alveolar kist",
+    "aciklama": "Echinococcus multilocularis tarafından oluşturulan agresif formdur."
+   },
+   {
+    "terim": "Amip karaciğer apsesi",
+    "aciklama": "Entamoeba histolytica kaynaklı nekrotik lezyondur."
+   }
+  ],
+  "kodlama": "Granulosus = Kistik, Multilocularis = Alveolar.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-7631F952",
+  "anki_guid": "os.(YiZ-~s",
+  "upstream_nid": 1794053512718,
+  "status": "raw",
+  "text": "{{c1::Trichuris trichiura::Nematod}} enfeksiyonu, şiddetli vakalarda bağırsak mukozasında {{c2::rektal prolapsus::Mikroorganizma / Virülans / Tanı}} tablosuna yol açabilir.",
+  "spot": "Parazitin çekum bölgesine yerleşmesi ve kronik inflamasyon oluşturması sonucu rektal mukoza desteğinin zayıflaması.",
+  "ayirici": [
+   {
+    "terim": "Trichuris",
+    "aciklama": "Çekum yerleşimi, rektal prolapsus"
+   },
+   {
+    "terim": "Enterobius",
+    "aciklama": "Perianal kaşıntı, gece yumurtlama"
+   }
+  ],
+  "kodlama": "Trichuris = Kırbaç kurdu, rektal prolapsus.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-FCD81F3A",
+  "anki_guid": "I]OA}ikjz*",
+  "upstream_nid": 1794053512729,
+  "status": "raw",
+  "text": "{{c1::Trichinella spiralis::Nematod}} larvaları, insanlarda en sık {{c2::çizgili kas::Doku}} dokusuna yerleşerek kist oluşturur.",
+  "spot": "Larvaların kan yoluyla yayılıp kas lifleri içine girerek kapsüllenmesi ve kronik inflamatuar yanıt oluşturması.",
+  "ayirici": [
+   {
+    "terim": "Trichinella",
+    "aciklama": "Çizgili kas, periorbital ödem"
+   },
+   {
+    "terim": "Toxocara",
+    "aciklama": "Göz, visseral larva migrans"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-AB97219C",
+  "anki_guid": "tASuHx8Qp+",
+  "upstream_nid": 1794053512736,
+  "status": "raw",
+  "text": "{{c1::Wuchereria bancrofti::Nematod}} enfeksiyonu, lenfatik kanalları tıkayarak kronik evrede {{c2::elefantiyaz::Klinik tablo}} tablosuna neden olur.",
+  "spot": "Parazitin lenf damarlarında inflamasyon ve fibrozis yaparak lenfatik drenajı engellemesi.",
+  "ayirici": [
+   {
+    "terim": "Wuchereria",
+    "aciklama": "Lenfatik sistem, elefantiyaz"
+   },
+   {
+    "terim": "Onchocerca",
+    "aciklama": "Deri nodülleri, nehir körlüğü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-13660339",
+  "anki_guid": "Iz~Em[*c&8",
+  "upstream_nid": 1794053512741,
+  "status": "raw",
+  "text": "{{c1::Onchocerca volvulus::Nematod}} enfeksiyonu, gözde {{c2::koroidoretinit::Göz patolojisi}} yaparak kalıcı körlüğe yol açabilir.",
+  "spot": "Mikrofilaryaların göz dokusuna göçü ve burada kronik immün yanıt ile doku hasarı oluşturması.",
+  "ayirici": [
+   {
+    "terim": "Onchocerca",
+    "aciklama": "Similium sineği, nehir körlüğü"
+   },
+   {
+    "terim": "Loa loa",
+    "aciklama": "Gözde subkonjonktival göç"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-B4D7F8C3",
+  "anki_guid": "E6W0aIHz71",
+  "upstream_nid": 1794053512751,
+  "status": "raw",
+  "text": "{{c1::Ivermektin::Mikroorganizma / Virülans / Tanı}}, glutamat aracılı klor kanallarını aktive ederek {{c2::Strongyloides stercoralis::Nematod}} tedavisinde ilk seçenektir.",
+  "spot": "Parazitin nöromüsküler sisteminde tonik paralizi oluşturarak felç olması ve ölümü.",
+  "ayirici": [
+   {
+    "terim": "Ivermektin",
+    "aciklama": "Glutamat kapılı klor kanalları"
+   },
+   {
+    "terim": "Albendazol",
+    "aciklama": "Mikrotübül polimerizasyon inhibisyonu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar",
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::03_Antifungal_Antiviral_Antiparaziter_Antineoplastik_ve_İmmünsüpresif_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-2B01AEA5",
+  "anki_guid": "PRCCEJNhf[",
+  "upstream_nid": 1794053512757,
+  "status": "raw",
+  "text": "{{c1::Prazikuantel::Mikroorganizma / Virülans / Tanı}}, kalsiyum girişini artırarak {{c2::sistiserkoz::Mikroorganizma / Virülans / Tanı}} tedavisinde kullanılan bir antelmintiktir.",
+  "spot": "Parazit kaslarında spastik felç oluşturarak tutunma yeteneğini ortadan kaldırması.",
+  "ayirici": [
+   {
+    "terim": "Prazikuantel",
+    "aciklama": "Kalsiyum kanalları, sistiserkoz"
+   },
+   {
+    "terim": "Metronidazol",
+    "aciklama": "Anaerobik enfeksiyonlar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar",
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::03_Antifungal_Antiviral_Antiparaziter_Antineoplastik_ve_İmmünsüpresif_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-5ABF3052",
+  "anki_guid": "ja:3vMD{S|",
+  "upstream_nid": 1794054699324,
+  "status": "raw",
+  "text": "{{c1::Enterobius vermicularis::Mikroorganizma / Virülans / Tanı}} yumurtaları skotch-test yöntemi ile aranır ve {{c2::gece perianal kaşıntı::Klinik Bulgular}} tipik bulgusudur.",
+  "spot": "Dişi parazit gece perianal bölgeye göç ederek yumurtalarını bırakır.",
+  "ayirici": [
+   {
+    "terim": "Skotch-test",
+    "aciklama": "Tanı için altın standarttır."
+   },
+   {
+    "terim": "Albendazol",
+    "aciklama": "Tedavide kullanılan antihelmintiktir."
+   }
+  ],
+  "kodlama": "Enterobius = Selofan bant, gece kaşıntısı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-33440BD9",
+  "anki_guid": "H0@;HCKb=E",
+  "upstream_nid": 1794054699329,
+  "status": "raw",
+  "text": "{{c1::Ascaris lumbricoides::Mikroorganizma / Virülans / Tanı}} larvaları akciğer aşamasında {{c2::Loeffler sendromu ve eozinofili::Klinik Tablo}} tablosuna yol açar.",
+  "spot": "Larvalar alveol duvarını geçerek trakea yoluyla yutulur ve erişkin formuna dönüşür.",
+  "ayirici": [
+   {
+    "terim": "Eozinofili",
+    "aciklama": "Dolaşan larva göçü sırasında görülür."
+   },
+   {
+    "terim": "Mekanik tıkanıklık",
+    "aciklama": "İnce bağırsakta obstrüksiyona neden olabilir."
+   }
+  ],
+  "kodlama": "Ascaris = Akciğerde Loeffler, bağırsakta tıkanıklık.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-3CC81A63",
+  "anki_guid": "DjG8(4(*YA",
+  "upstream_nid": 1794054699337,
+  "status": "raw",
+  "text": "{{c1::Trichinella spiralis::Mikroorganizma / Virülans / Tanı}} kas dokusunda kistleşerek {{c2::şiddetli kas ağrısı ve periorbital ödem::Klinik Bulgular}} tablosuna neden olur.",
+  "spot": "İyi pişmemiş domuz etlerinin tüketilmesiyle kas içi larvalar insanlara bulaşır.",
+  "ayirici": [
+   {
+    "terim": "Kas biyopsisi",
+    "aciklama": "Kesin tanı yöntemidir."
+   },
+   {
+    "terim": "Eozinofili",
+    "aciklama": "Akut dönemde belirgin şekilde yükselir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-5766966D",
+  "anki_guid": "vVp9jsqXwU",
+  "upstream_nid": 1794054699377,
+  "status": "raw",
+  "text": "{{c1::Schistosoma haematobium::Mikroorganizma / Virülans / Tanı}} venöz pleksuslara yerleşerek {{c2::hematüri ve mesane karsinomu::Klinik Komplikasyon}} riskini artırır.",
+  "spot": "Yumurta dikenleri dokuyu delerek idrar yollarına geçer ve kanamaya neden olur.",
+  "ayirici": [
+   {
+    "terim": "Terminal hematüri",
+    "aciklama": "Tipik başvuru bulgusudur."
+   },
+   {
+    "terim": "Su teması",
+    "aciklama": "Enfeksiyonun temel bulaş yoludur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-8E2E06DF",
+  "anki_guid": "sYBb{/,D/c",
+  "upstream_nid": 1794054828536,
+  "status": "raw",
+  "text": "Karaciğerde {{c1::Echinococcus multilocularis::Patolojik bulgu / Gen / Tümör}} enfeksiyonu, nekroz ve kist membranları nedeniyle {{c2::metastatik karsinom::Klinik tablo / Hastalık}} ile radyolojik olarak karışabilir.",
+  "spot": "Alveolar ekinokokkozis, infiltratif büyüme paterni nedeniyle malign tümörleri taklit eder.",
+  "ayirici": [
+   {
+    "terim": "E. granulosus",
+    "aciklama": "Uniloküler kist hidatik"
+   },
+   {
+    "terim": "E. multilocularis",
+    "aciklama": "Multipl infiltratif odak"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-9398B678",
+  "anki_guid": "K,a!H2g6ye",
+  "upstream_nid": 1794057731759,
+  "status": "raw",
+  "text": "Echinococcus granulosus enfeksiyonu, akciğerde {{c1::nilüfer çiçeği manzarası::Radyolojik Bulgular}} ve rüptür durumunda {{c2::anafilaksi::Klinik Komplikasyon}} riski ile karakterizedir.",
+  "spot": "Kist rüptürü, kist içeriğindeki antijenlerin kana karışmasıyla şiddetli alerjik reaksiyon başlatır.",
+  "ayirici": [
+   {
+    "terim": "Amebik Karaciğer Apsesi",
+    "aciklama": "Çikolata rengi içerik ve ateşle seyreder, kist yapısı yoktur."
+   },
+   {
+    "terim": "Alveolar Ekinokokkoz",
+    "aciklama": "Kistik değil infiltratif karakterdedir, metastaz yapabilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::03_Pediatrik_Alerji_ve_Primer_İmmün_Yetmezlikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-8FFEF2C3",
+  "anki_guid": "wtgrWHD|RL",
+  "upstream_nid": 1794657251002,
+  "status": "raw",
+  "text": "Kalın bağırsağa özgü longitudinal kas şeritleri olan {{c1::taenia libera::Kalın bağırsak şeridi}}, ince bağırsaklarda {{c2::bulunmaz::Anatomik varlık}}.",
+  "spot": "Taenia libera, taenia mesocolica ve taenia omentalis kalın bağırsağın dış yüzünü longitudinal olarak şeritler halinde sarar.",
+  "ayirici": [
+   {
+    "terim": "Taenia libera",
+    "aciklama": "Hiçbir yapının tutunmadığı serbest şerit"
+   },
+   {
+    "terim": "Taenia mesocolica",
+    "aciklama": "Mesocolon transversum'un tutunduğu şerit"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-E5F387D6",
+  "anki_guid": "M,>Y_QVl4?",
+  "upstream_nid": 1794657251045,
+  "status": "raw",
+  "text": "Omentum majus'un arka iki yaprağının tutunduğu kalın bağırsak şeridi {{c1::taenia omentalis::Kalın bağırsak şeridi}} olarak adlandırılır.",
+  "spot": "Taenia omentalis, transvers kolonda ön-üst yüzde yer alırken diğer kolon segmentlerinde arka-dış yüzde bulunur.",
+  "ayirici": [
+   {
+    "terim": "Taenia mesocolica",
+    "aciklama": "Mesocolon transversum'un tutunduğu şerit"
+   },
+   {
+    "terim": "Taenia libera",
+    "aciklama": "Hiçbir yapının tutunmadığı serbest şerit"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::02_Helmintler_Sestodlar_Trematodlar_ve_Nematodlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-9889AC6A",
+  "anki_guid": "CJMZa1hgWp",
+  "upstream_nid": 1794673431534,
+  "status": "raw",
+  "text": "Çocuklarda cerrahi gerektirecek bağırsak obstrüksiyonuna ve yumak oluşturarak tıkanıklığa yol açan en sık paraziter ajan {{c1::Ascaris lumbricoides::Klinik spot kavram}} olarak saptanır.",
+  "spot": "Solucanların ince bağırsakta oluşturduğu mekanik kitle etkisi obstrüksiyona ve bazen perforasyona neden olur.",
+  "ayirici": [
+   {
+    "terim": "Amebiazis",
+    "aciklama": "Kanlı mukuslu ishalle seyreder."
+   },
+   {
+    "terim": "Enterobius vermicularis",
+    "aciklama": "Perianal kaşıntı yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-95634A87",
+  "anki_guid": "oQB3j>(mWZ",
+  "upstream_nid": 1794673431558,
+  "status": "raw",
+  "text": "Mesane venlerine yerleşerek fibrozis, ülserasyon ve terminal hematüriye yol açan paraziter etken {{c1::Schistosoma haematobium::Klinik spot kavram}} olarak adlandırılır.",
+  "spot": "Parazit yumurtaları ven duvarında granülom ve kalsifikasyon oluşturarak mesane hasarı yapar.",
+  "ayirici": [
+   {
+    "terim": "Trichomoniasis",
+    "aciklama": "Protozoon enfeksiyonu"
+   },
+   {
+    "terim": "Filariasis",
+    "aciklama": "Lenfatik tutulum yapan nematod"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-AE40F4C7",
+  "anki_guid": "F&rHZz)lea",
+  "upstream_nid": 1794673431918,
+  "status": "raw",
+  "text": "Wuchereria bancrofti (filaryaz) tedavisinde kullanılan {{c1::dietilkarbamazin::İlaç / Reseptör / Etki}}, parazit yüzeyinde değişiklik yaparak immün sistem tarafından tanınmasını kolaylaştırır.",
+  "spot": "Parazit yüzey antijenlerini değiştirerek konak immün sisteminin paraziti yok etmesini sağlar.",
+  "ayirici": [
+   {
+    "terim": "İvermektin",
+    "aciklama": "Onkoserkiyaz tedavisinde mikrofilaryaları öldüren temel ilaçtır."
+   },
+   {
+    "terim": "Albendazol",
+    "aciklama": "Geniş spektrumlu antelmintik olup parazitlerin glukoz alımını bozar."
+   }
+  ],
+  "kodlama": "Dietilkarbamazin = D-K-B (Dış Kapıdan Bağışıklığa)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-99FCACD7",
+  "anki_guid": "D>n<sRc`)R",
+  "upstream_nid": 1794673432493,
+  "status": "raw",
+  "text": "İnce bağırsak mukozasına tutunarak kronik kan kaybı ve buna bağlı demir eksikliği anemisine neden olan parazitler {{c1::Ancylostoma duodenale ve Necator americanus::Nematod}}'dur.",
+  "spot": "Kancalı kurtlar bağırsak mukozasına tutunarak kronik kan emip demir eksikliği anemisi yapar.",
+  "ayirici": [
+   {
+    "terim": "Trichuris trichiura",
+    "aciklama": "Kan kaybı yapabilir ama anemi daha azdır."
+   },
+   {
+    "terim": "Strongyloides stercoralis",
+    "aciklama": "İmmün baskılanmışlarda hiperenfeksiyon yapar."
+   }
+  ],
+  "kodlama": "Kancalı kurt = Kan kaybı, demir eksikliği anemisi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-DCDE7F6F",
+  "anki_guid": "j%^cCWOJU*",
+  "upstream_nid": 1794673432505,
+  "status": "raw",
+  "text": "Hymenolepis nana enfeksiyonlarının tedavisinde, {{c1::prazikuantel::Mikroorganizma / Virülans / Tanı}} ilk seçenek olarak tercih edilir.",
+  "spot": "Hymenolepis nana, doğrudan bulaşabilen ve otoreenfeksiyon yapabilen en küçük şeritli parazittir.",
+  "ayirici": [
+   {
+    "terim": "Taenia solium",
+    "aciklama": "Domuz etiyle bulaşır, sistiserkoz riski taşır."
+   },
+   {
+    "terim": "Diphyllobothrium latum",
+    "aciklama": "B12 vitamini eksikliğine yol açan balık şeridi."
+   }
+  ],
+  "kodlama": "H. nana = Nana (cüce), en küçük şeritli parazit.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-5F073358",
+  "anki_guid": "FfAxqU>ViT",
+  "upstream_nid": 1794673433402,
+  "status": "raw",
+  "text": "Karaciğer kist hidatiğinde {{c1::Echinococcus granulosus::Etken}} ana etkendir ve insan bu döngüde {{c2::ara konak::Klinik tanı / Belirteç / Tedavi}} rolü üstlenir.",
+  "spot": "Parazitin karaciğerde kistik yapılar oluşturması.",
+  "ayirici": [
+   {
+    "terim": "Perkütan aspirasyon",
+    "aciklama": "Anafilaksi riski nedeniyle kontrendikedir"
+   },
+   {
+    "terim": "Tanı",
+    "aciklama": "Seroloji ve görüntüleme"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-DE3AEC5A",
+  "anki_guid": "lw=$u<8W,]",
+  "upstream_nid": 1794673433418,
+  "status": "raw",
+  "text": "Kronik mesane enfeksiyonları ve buna bağlı skuamöz metaplazi ile ilişkili en önemli paraziter karsinojen {{c1::Schistosoma haematobium::Mikroorganizma / Virülans / Tanı}} türüdür.",
+  "spot": "Kronik inflamasyon ve irritasyon, mesane epitelinde malign transformasyonu tetikler.",
+  "ayirici": [
+   {
+    "terim": "Karaciğer kanseri",
+    "aciklama": "Clonorchis sinensis"
+   },
+   {
+    "terim": "Kolon kanseri",
+    "aciklama": "Schistosoma mansoni"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-37963D88",
+  "anki_guid": "jbD7497Kh<",
+  "upstream_nid": 1794673433758,
+  "status": "raw",
+  "text": "Schistosoma, Taenia ve Hymenolepis türlerinin tedavisinde kullanılan geniş spektrumlu antelmintik ajan {{c1::Prazikuantel::Mikroorganizma / Virülans / Tanı}}'dir.",
+  "spot": "Prazikuantel, trematod ve sestodların kalsiyum geçirgenliğini artırarak felç olmalarını sağlayan bir antelmintiktir.",
+  "ayirici": [
+   {
+    "terim": "Albendazol",
+    "aciklama": "Nematod tedavisinde daha etkilidir."
+   },
+   {
+    "terim": "Niklozamid",
+    "aciklama": "Sadece Taenia türlerinde kullanılır, sistemik etkisi yoktur."
+   }
+  ],
+  "kodlama": "Prazikuantel = Sestod ve trematodların kalsiyumunu bozar.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-D0A21D16",
+  "anki_guid": "p?(^urZU]4",
+  "upstream_nid": 1794673445040,
+  "status": "raw",
+  "text": "Enterobius vermicularis tedavisinde kullanılan {{c1::pirantel pamoat::Fizyolojik mekanizma / Yapı}}, nöromüsküler kavşakta {{c2::nikotinik reseptör::Fizyolojik mekanizma / Yapı}} aktivasyonu ile spastik felç oluşturur.",
+  "spot": "Parazitlerin nikotinik reseptörlerini uyararak spastik felç oluşturan antihelmintiktir.",
+  "ayirici": [
+   {
+    "terim": "Mebendazol",
+    "aciklama": "Hücre içi mikrotübül sentezini inhibe ederek etki gösterir."
+   },
+   {
+    "terim": "Albendazol",
+    "aciklama": "Geniş spektrumlu nematod ve kist hidatik ilacıdır."
+   },
+   {
+    "terim": "İvermektin",
+    "aciklama": "Glutamat kapalı klor kanal açılmasıyla flaks oluşturan ajandır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-C2C40604",
+  "anki_guid": "kq>a1^8a7*",
+  "upstream_nid": 1794673447168,
+  "status": "raw",
+  "text": "Deri yoluyla penetre olan {{c1::Ancylostoma duodenale::Nematod}} ve {{c2::Necator americanus::Nematod}}, bağırsak lümenine yerleşerek {{c3::demir eksikliği anemisi::Klinik Tablo}} tablosuna yol açan kancalı kurtlardır.",
+  "spot": "Parazitin bağırsak mukozasına tutunup kan emmesi.",
+  "ayirici": [
+   {
+    "terim": "Bulaş",
+    "aciklama": "Larvaların cildi delmesi"
+   },
+   {
+    "terim": "Tanı",
+    "aciklama": "Dışkıda yumurta görülmesi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-23093843",
+  "anki_guid": "uwRmpZJOOH",
+  "upstream_nid": 1794673447193,
+  "status": "raw",
+  "text": "Diphyllobothrium latum enfeksiyonu, B12 vitaminini bağlayarak {{c1::megaloblastik anemi::Hematolojik tablo}} tablosuna yol açabilen bir sestoddur.",
+  "spot": "Diphyllobothrium latum, B12 vitaminini bağlayarak megaloblastik anemiye yol açan sestoddur.",
+  "ayirici": [
+   {
+    "terim": "Diphyllobothrium latum",
+    "aciklama": "B12 vitamini eksikliğine bağlı megaloblastik anemi yapan balık şeritlisidir."
+   },
+   {
+    "terim": "Taenia saginata",
+    "aciklama": "Sığır etleriyle bulaşan ancak anemi yapmayan sestoddur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-EE7E39D1",
+  "anki_guid": "Qrp}}~V71c",
+  "upstream_nid": 1794673447210,
+  "status": "raw",
+  "text": "Hymenolepis nana enfeksiyonu, diğer sestodlardan farklı olarak ara konak gerektirmeden {{c1::insandan insana::Bulaş Yolu}} doğrudan bulaşabilir.",
+  "spot": "Yumurtalar dışkı ile atıldığı anda enfektiftir.",
+  "ayirici": [
+   {
+    "terim": "Hymenolepis nana",
+    "aciklama": "Otoinfeksiyon mümkün."
+   },
+   {
+    "terim": "Taenia saginata",
+    "aciklama": "Ara konak zorunlu."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-E5779360",
+  "anki_guid": "D(?9yhWN98",
+  "upstream_nid": 1794673447214,
+  "status": "raw",
+  "text": "Fasciola hepatica'nın insanlara bulaşması, metaserkarya içeren {{c1::su bitkileri::Bulaş Kaynağı}}'nın çiğ tüketilmesiyle gerçekleşir.",
+  "spot": "Metaserkaryalar bitki yüzeyinde kist formunda bulunur.",
+  "ayirici": [
+   {
+    "terim": "Su teresi",
+    "aciklama": "Fasciola için riskli bitki."
+   },
+   {
+    "terim": "Çiğ balık",
+    "aciklama": "Diphyllobothrium için riskli."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-72654646",
+  "anki_guid": "o#&B5x53H}",
+  "upstream_nid": 1794673447218,
+  "status": "raw",
+  "text": "İnsanlarda B12 vitamini eksikliğine ve buna bağlı megaloblastik anemiye yol açabilen en uzun {{c1::sestod::Parazit Grubu}} türü {{c2::Diphyllobothrium latum::Fizyolojik mekanizma / Yapı}}'dur.",
+  "spot": "Parazit, ince bağırsak lümeninde B12 vitaminini konakçıdan önce bağlayarak emilimini engeller.",
+  "ayirici": [
+   {
+    "terim": "Diphyllobothrium latum",
+    "aciklama": "B12 eksikliği yapar."
+   },
+   {
+    "terim": "Taenia saginata",
+    "aciklama": "B12 eksikliği yapmaz."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::06. Parazitoloji::02. Helmintler (Sestodlar, Trematodlar ve Nematodlar)",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

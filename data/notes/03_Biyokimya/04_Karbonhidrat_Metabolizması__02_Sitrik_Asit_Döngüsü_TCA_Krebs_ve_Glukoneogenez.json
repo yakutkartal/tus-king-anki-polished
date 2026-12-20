@@ -1,0 +1,2211 @@
+[
+ {
+  "id": "TK-FIZ-9B447B98",
+  "anki_guid": "w9m^gqBbo.",
+  "upstream_nid": 1793893165087,
+  "status": "raw",
+  "text": "Açlık durumunda glukoneogenezi hızlandırmak için karaciğerde aktivitesi artan kritik enzim {{c1::PEP karboksikinaz::Fizyolojik mekanizma / Yapı}} molekülüdür.",
+  "spot": "Oksaloasetatı fosfoenol pirüvata dönüştürerek glukoneogenezin hız kısıtlayıcı basamaklarından birini yönetir.",
+  "ayirici": [
+   {
+    "terim": "Pirüvat kinaz",
+    "aciklama": "Glikoliz enzimidir, açlıkta baskılanır."
+   },
+   {
+    "terim": "Glukokinaz",
+    "aciklama": "Glikoliz enzimidir, açlıkta baskılanır."
+   }
+  ],
+  "kodlama": "Açlık = PEPCK artışı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-A74C1CCD",
+  "anki_guid": "K}@ZQqhMh:",
+  "upstream_nid": 1793895695222,
+  "status": "raw",
+  "text": "Kaslardan karaciğere taşınan {{c1::alanin::Amino asit}}, glukoneogenez için en önemli karbon kaynağıdır.",
+  "spot": "Alanin-glukoz döngüsü (Cahill döngüsü) ile kaslardan karaciğere azot ve karbon taşınır.",
+  "ayirici": [
+   {
+    "terim": "Glutamin",
+    "aciklama": "Böbrek amonyakogenezinde daha aktiftir."
+   },
+   {
+    "terim": "Lizin",
+    "aciklama": "Ketojenik bir amino asittir, glukoneogeneze girmez."
+   }
+  ],
+  "kodlama": "Alanin = Glukoneogenezin ana yakıtı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-B23D5E31",
+  "anki_guid": "OyvBuNeZAH",
+  "upstream_nid": 1793897919298,
+  "status": "raw",
+  "text": "Sitrik asit döngüsünde izositrat dehidrogenaz ve alfa-ketoglutarat dehidrogenaz basamaklarında {{c1::karbondioksit::Molekül}} açığa çıkar.",
+  "spot": "Krebs döngüsündeki izositrat ve alfa-ketoglutarat dehidrogenaz basamaklarında karbondioksit açığa çıkar.",
+  "ayirici": [
+   {
+    "terim": "Süksinil KoA sintetaz",
+    "aciklama": "Bu basamakta doğrudan GTP üretilir."
+   },
+   {
+    "terim": "Süksinat dehidrogenaz",
+    "aciklama": "FADH2 üreten tek iç zar enzimidir."
+   }
+  ],
+  "kodlama": "CO2 verenler = 6 karbonludan 4 karbonluya inen decarboksilasyonlar.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-0E1EA58B",
+  "anki_guid": "P=KlH:=;AW",
+  "upstream_nid": 1793897919373,
+  "status": "raw",
+  "text": "Periferal dokularda asetoasetatın aktifleşerek kullanılabilmesi için {{c1::Süksinil-KoA::Molekül}} ile reaksiyona girmesi gerekir.",
+  "spot": "Ekstrahepatik dokularda keton cisimlerinin kullanımı için Süksinil-KoA'dan CoA transferi gereklidir.",
+  "ayirici": [
+   {
+    "terim": "HMG-CoA Redüktaz",
+    "aciklama": "Kolesterol sentezinin hız kısıtlayıcı enzimidir."
+   },
+   {
+    "terim": "HMG-CoA Sentaz",
+    "aciklama": "Karaciğerde keton cismi sentezinin hız kısıtlayıcı enzimidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-26DCB2CF",
+  "anki_guid": "F*n|Sz^24J",
+  "upstream_nid": 1793898025209,
+  "status": "raw",
+  "text": "Pirüvat karboksilaz enzimi, pirüvatı oksaloasetata dönüştürürken koenzim olarak {{c1::biyotin::Vitamin}} kullanır.",
+  "spot": "Pirüvat karboksilaz, glukoneogenez sırasında pirüvatı oksaloasetata dönüştürmek için biyotin (B7) koenzimini kullanır.",
+  "ayirici": [
+   {
+    "terim": "Biyotin (B7)",
+    "aciklama": "Karbondioksit bağlayarak karboksilasyon reaksiyonlarında görev alan koenzimdir."
+   },
+   {
+    "terim": "Piridoksal fosfat (B6)",
+    "aciklama": "Transaminasyon ve dekarboksilasyon reaksiyonlarının temel koenzimidir."
+   }
+  ],
+  "kodlama": "ABC enzimleri = ATP, Biyotin ve CO2 kullanır",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-5AEB3860",
+  "anki_guid": "kN6;kq10}>",
+  "upstream_nid": 1793898135228,
+  "status": "raw",
+  "text": "Glukagon, karaciğerde fruktoz 2,6-bisfosfat düzeylerini düşürerek {{c1::fruktoz 1,6-bisfosfataz::Enzim / Metabolit / Molekül}} aktivitesini artırır ve glukoneogenezi teşvik eder.",
+  "spot": "Glukagon, PFK-2'yi inhibe edip FBPaz-2'yi uyararak fruktoz 2,6-bisfosfatı azaltır ve glukoneogenezi başlatır.",
+  "ayirici": [
+   {
+    "terim": "Fruktoz 1,6-bisfosfataz",
+    "aciklama": "Glukoneogenezin hız kısıtlayıcı basamağını katalizleyen enzimdir."
+   },
+   {
+    "terim": "Fosfofruktokinaz-1 (PFK-1)",
+    "aciklama": "Glikolizin hız kısıtlayıcı basamağını katalizleyen enzimdir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas",
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-59B2568A",
+  "anki_guid": "fmGVyBPZSU",
+  "upstream_nid": 1793898135245,
+  "status": "raw",
+  "text": "Gliserolün glukoneogenezde substrat olarak kullanılıp glukoza dönüşmesi için {{c1::2::ATP miktarı}} mol ATP ve {{c2::2::NAD+ miktarı}} mol NAD+ gereklidir.",
+  "spot": "İki mol gliserolden bir mol glukoz sentezlenirken gliserol kinaz ve dehidrojenaz reaksiyonları kullanılır.",
+  "ayirici": [
+   {
+    "terim": "Gliserol kinaz",
+    "aciklama": "Gliserolü gliserol-3-fosfata dönüştüren, karaciğere özgü enzimdir."
+   },
+   {
+    "terim": "Piruvat karboksilaz",
+    "aciklama": "Piruvattan glukoza geçerken ATP harcayan mitokondriyal enzimdir."
+   }
+  ],
+  "kodlama": "1 glukoz = 2 gliserol = 2 ATP + 2 NAD+ gereksinimi",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-0EF54804",
+  "anki_guid": "uv/u0}iGY+",
+  "upstream_nid": 1793898233722,
+  "status": "raw",
+  "text": "Tokluk durumunda glukoneogenez enzimi olan {{c1::fosfoenolpirüvat karboksikinaz::Enzim / Metabolit / Molekül}} sentezi insülin tarafından baskılanır.",
+  "spot": "İnsülin, transkripsiyon faktörlerini etkileyerek PEPCK geninin ekspresyonunu transkripsiyonel düzeyde baskılar.",
+  "ayirici": [
+   {
+    "terim": "Glukokinaz",
+    "aciklama": "Toklukta insülin tarafından sentezi artırılan glukoz sensörüdür."
+   },
+   {
+    "terim": "PEPCK",
+    "aciklama": "Açlıkta glukagon ve kortizol ile sentezi artan glukoneogenez enzimidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-17A4E18F",
+  "anki_guid": "H.HnR7S_*d",
+  "upstream_nid": 1793898233776,
+  "status": "raw",
+  "text": "Metionin, sitrik asit döngüsüne süksinil-KoA olarak girer, pirüvata dönüşmez; bu nedenle {{c1::glukojenik::Metabolik Yol}} bir amino asittir.",
+  "spot": "Metionin, propiyonil-KoA ve metilmalonil-KoA üzerinden süksinil-KoA'ya dönüşerek glukoz sentezine hammadde sağlar.",
+  "ayirici": [
+   {
+    "terim": "Glukojenik Amino Asitler",
+    "aciklama": "Pirüvat veya TCA ara ürünlerine dönüşerek glukoz sentezletirler."
+   },
+   {
+    "terim": "Ketojenik Amino Asitler",
+    "aciklama": "Asetil-KoA veya asetoasetat oluşturarak keton cismi sentezletirler."
+   }
+  ],
+  "kodlama": "Metionin -> Süksinil-KoA -> Glukojenik yol.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-BB6361D9",
+  "anki_guid": "z)iS?WP&Se",
+  "upstream_nid": 1793898233793,
+  "status": "raw",
+  "text": "Bir tampon çözeltide zayıf asit ve konjuge baz konsantrasyonları birbirine eşitlendiğinde, ortamın pH değeri {{c1::pKa::Kimyasal Eşitlik}} değerine eşit olur.",
+  "spot": "Henderson-Hasselbalch denklemine göre pH = pKa + log([Baz]/[Asit]) formülünde oran 1 olduğunda log(1)=0 olur.",
+  "ayirici": [
+   {
+    "terim": "Henderson-Hasselbalch",
+    "aciklama": "Tampon kapasitesini belirler"
+   },
+   {
+    "terim": "pKa",
+    "aciklama": "Asidin iyonizasyon sabitidir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-F9CDC03F",
+  "anki_guid": "n}bv%1k9&Q",
+  "upstream_nid": 1793898389439,
+  "status": "raw",
+  "text": "Üre döngüsünün sitozolik basamağında oluşan fumarat, sitrik asit döngüsüne girmek üzere {{c1::malat::Molekül}}'e dönüştürülerek mitokondriye taşınır.",
+  "spot": "Bu olay, üre döngüsü ile TCA döngüsü arasındaki bağlantıyı (Krebs bisikleti) sağlar.",
+  "ayirici": [
+   {
+    "terim": "Arjinin",
+    "aciklama": "Üre döngüsü ara ürünü"
+   },
+   {
+    "terim": "Ornitin",
+    "aciklama": "Döngüye giriş molekülü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-6C431E81",
+  "anki_guid": "nqxwk&<dCa",
+  "upstream_nid": 1793898521763,
+  "status": "raw",
+  "text": "Mide mukozasında yer alan paryetal hücreler, asit sekresyonu için özelleşmiş {{c1::tübüloveziküler membran sistemi::Hücresel Yapı}} yapısına sahiptir.",
+  "spot": "Bu sistem, stimülasyonla birlikte apikal membranda kanaliküllere dönüşerek H+/K+ ATPaz pompalarını yüzeye taşır.",
+  "ayirici": [
+   {
+    "terim": "Esas hücreler",
+    "aciklama": "Pepsinojen sentezi"
+   },
+   {
+    "terim": "Paryetal hücreler",
+    "aciklama": "HCl ve İntrinsik faktör"
+   }
+  ],
+  "kodlama": "Paryetal hücre = Tübüloveziküler sistem",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-12CA1FAE",
+  "anki_guid": "E$G)bU/CjE",
+  "upstream_nid": 1793898621784,
+  "status": "raw",
+  "text": "Proteinlerin alfa-heliks yapısını bozması en az olası olan amino asit, yapısal olarak esnek ve stabilizasyona katkı sağlayan {{c1::alanin::Amino asit}} amino asididir.",
+  "spot": "Alanin, heliks yapısını bozmaz; aksine heliks oluşumunu destekler.",
+  "ayirici": [
+   {
+    "terim": "Prolin",
+    "aciklama": "Heliks kırıcıdır"
+   },
+   {
+    "terim": "Glisin",
+    "aciklama": "Esnekliği nedeniyle heliks yapısını bozar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-ED474ABF",
+  "anki_guid": "dgCgTv;>=2",
+  "upstream_nid": 1793898621907,
+  "status": "raw",
+  "text": "Arjinaz, pirüvat karboksilaz ve izositrat dehidrogenaz gibi enzimler aktivite için {{c1::Mangan::Metal}} iyonuna ihtiyaç duyar.",
+  "spot": "Mangan, birçok enzimatik reaksiyonda kofaktör olarak görev yapan ve hücresel metabolizmada kritik rol oynayan bir metaldir.",
+  "ayirici": [
+   {
+    "terim": "Magnezyum",
+    "aciklama": "ATP kullanan enzimlerin çoğunda kofaktör olarak görev yapar."
+   },
+   {
+    "terim": "Çinko",
+    "aciklama": "Karbonik anhidraz gibi birçok enzimin yapısında bulunan metaldir."
+   }
+  ],
+  "kodlama": "Arjinaz, pirüvat karboksilaz = Mangan bağımlı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-E2ABC899",
+  "anki_guid": "q]^ef?o6Yw",
+  "upstream_nid": 1793915963767,
+  "status": "raw",
+  "text": "Süksinat dehidrojenaz (Kompleks II) enzimi, {{c1::malonat::Enzim / Metabolit / Molekül}} tarafından kompetitif olarak inhibe edilir.",
+  "spot": "Malonat, süksinata olan yapısal benzerliği nedeniyle süksinat dehidrojenazı yarışmalı olarak bloke eder.",
+  "ayirici": [
+   {
+    "terim": "Karboksit",
+    "aciklama": "Kompleks II düzeyinde elektron akışını bloke eden spesifik inhibitördür."
+   },
+   {
+    "terim": "Rotenon",
+    "aciklama": "Kompleks I'i inhibe ederek NADH'tan elektron akışını keser."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-321AE6D7",
+  "anki_guid": "uuq~w8p|*m",
+  "upstream_nid": 1793915981992,
+  "status": "raw",
+  "text": "Glutatyonun amino asit döngüsünde (gamma-glutamil döngüsü) rol alarak amino asitlerin hücre içine taşınmasını sağlayan mekanizma {{c1::gamma-glutamil döngüsü::Metabolik yol}}'dür.",
+  "spot": "Bu döngü, böbrek tübüllerinde amino asitlerin reabsorbsiyonu için kritik bir öneme sahiptir.",
+  "ayirici": [
+   {
+    "terim": "Gamma-glutamil transferaz",
+    "aciklama": "Döngü enzimi"
+   },
+   {
+    "terim": "Böbrek",
+    "aciklama": "Amino asit transportu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-01575CE1",
+  "anki_guid": "p%W8J7]8#}",
+  "upstream_nid": 1793916041955,
+  "status": "raw",
+  "text": "Kronik alkol tüketimi, karaciğerde {{c1::NADH/NAD+::Redoks oranı}} oranını artırarak glukoneogenezi baskılar ve {{c1::hipoglisemi::Enzim / Metabolit / Molekül}} riskini tetikler.",
+  "spot": "Yüksek NADH seviyeleri pirüvatı laktata, oksaloasetatı malata çevirerek glukoneogenez substratlarını tüketir.",
+  "ayirici": [
+   {
+    "terim": "Alkol",
+    "aciklama": "Karaciğerde yağlanmaya neden olur."
+   },
+   {
+    "terim": "GGT",
+    "aciklama": "Alkol kullanımının biyokimyasal belirtecidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-53A04FD5",
+  "anki_guid": "xnb1yd:%V[",
+  "upstream_nid": 1793916041994,
+  "status": "raw",
+  "text": "Egzersiz sırasında iskelet kaslarında oluşan {{c1::laktat::Metabolit}}, karaciğere taşınarak {{c1::glukoneogenez::Metabolik yol}} ile tekrar glukoza dönüştürülür.",
+  "spot": "Kaslarda oluşan laktat karaciğere gider ve glukoneogenez ile tekrar glukoza dönüştürülür.",
+  "ayirici": [
+   {
+    "terim": "Glukoz-Alanin Döngüsü",
+    "aciklama": "Kas azotunu karaciğere taşıyan amino asit döngüsüdür."
+   },
+   {
+    "terim": "Krebs Döngüsü",
+    "aciklama": "Enerji üretimi için asetil-KoA'nın oksidasyonunu sağlar."
+   }
+  ],
+  "kodlama": "Cori döngüsü = Kas-Karaciğer arası laktat trafiği.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-646040AC",
+  "anki_guid": "oQbc],H:ms",
+  "upstream_nid": 1793916086643,
+  "status": "raw",
+  "text": "Trikarboksilik asit döngüsünde substrat düzeyinde fosforilasyon ile {{c1::GTP::Yüksek enerjili molekül}} sentezleyen basamak, {{c2::Süksinil-KoA sentetaz::Enzim}} tarafından katalize edilir.",
+  "spot": "Süksinil-KoA'daki yüksek enerjili tiyoester bağının kırılması, GDP'nin GTP'ye fosforillenmesi için gerekli enerjiyi sağlar.",
+  "ayirici": [
+   {
+    "terim": "Tiyoester bağı",
+    "aciklama": "Yüksek enerji potansiyeli"
+   },
+   {
+    "terim": "Süksinil-KoA",
+    "aciklama": "TCA döngüsündeki tek yüksek enerjili tiyoester ara ürünü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-41AED353",
+  "anki_guid": "mkG/vbuwHH",
+  "upstream_nid": 1793916086679,
+  "status": "raw",
+  "text": "Trikarboksilik asit döngüsü enzimleri arasında yer alan {{c1::Alfa-ketoglutarat dehidrojenaz::Enzim / Metabolit / Molekül}}, kalsiyum iyonları tarafından {{c2::Aktive::Regülasyon}} edilir.",
+  "spot": "Kalsiyum, mitokondriyal enzim aktivitesini artırarak enerji üretimini kas kasılmasıyla senkronize eder.",
+  "ayirici": [
+   {
+    "terim": "İzositrat Dehidrojenaz",
+    "aciklama": "ADP ile aktive olan Krebs enzimidir."
+   },
+   {
+    "terim": "Alfa-ketoglutarat Dehidrojenaz",
+    "aciklama": "Kalsiyum ile aktive olan Krebs enzimidir."
+   }
+  ],
+  "kodlama": "Kalsiyum = Kas kasılması = Enerji ihtiyacı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-5853771C",
+  "anki_guid": "PzM83vJfk)",
+  "upstream_nid": 1793916086689,
+  "status": "raw",
+  "text": "Trikarboksilik asit döngüsünde {{c1::İzositrat dehidrojenaz::Enzim / Metabolit / Molekül}} reaksiyonu sırasında karbondioksit açığa çıkar ve {{c2::NAD+::Koenzim}} indirgenerek NADH oluşur.",
+  "spot": "Bu basamak döngünün ilk oksidatif dekarboksilasyon basamağıdır.",
+  "ayirici": [
+   {
+    "terim": "Oksidatif dekarboksilasyon",
+    "aciklama": "CO2 çıkışı ve NADH üretimi"
+   },
+   {
+    "terim": "İzositrat",
+    "aciklama": "Sitratın izomeri"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-2E2FAF65",
+  "anki_guid": "z_`_MPd0?B",
+  "upstream_nid": 1793916086745,
+  "status": "raw",
+  "text": "Trikarboksilik asit döngüsü, karbon iskeletlerinin {{c1::Anaplerotik::Metabolik yol}} reaksiyonları ile beslenmesi sayesinde amino asit metabolizması ile doğrudan bağlantılıdır.",
+  "spot": "Örneğin, glutamat transaminasyon yoluyla alfa-ketoglutarat'a dönüşerek döngüye girebilir.",
+  "ayirici": [
+   {
+    "terim": "Anaplerotik reaksiyonlar",
+    "aciklama": "Döngü ara ürünlerini yenileyen yollar"
+   },
+   {
+    "terim": "Glutamat",
+    "aciklama": "Alfa-ketoglutarat kaynağı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-5029126A",
+  "anki_guid": "eYQD{WbQX!",
+  "upstream_nid": 1793916086756,
+  "status": "raw",
+  "text": "Trikarboksilik asit döngüsünde {{c1::Sitrat sentaz::Enzim}} enzimi, asetil-KoA ve okzaloasetatı birleştirerek {{c2::Sitrat::Ara ürün}} sentezini katalize eder.",
+  "spot": "Sitrat sentaz, Krebs döngüsünün ilk ve hız kısıtlayıcı basamağını katalize eder.",
+  "ayirici": [
+   {
+    "terim": "İzositrat Dehidrojenaz",
+    "aciklama": "Krebs'in en önemli hız kısıtlayıcı enzimidir."
+   },
+   {
+    "terim": "Alfa-ketoglutarat Dehidrojenaz",
+    "aciklama": "Krebs'in ikinci hız kısıtlayıcı enzimidir."
+   }
+  ],
+  "kodlama": "Sitrat = Asetil-KoA + Oksaloasetat birleşimi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-D7CFEB52",
+  "anki_guid": "B1z/L,0:>/",
+  "upstream_nid": 1793916101945,
+  "status": "raw",
+  "text": "Glukoneogenezde, {{c1::gliserol::Molekül}} trigliseridlerin yıkımıyla açığa çıkar ve dihidroksiaseton fosfat üzerinden glukoz sentezine katılır.",
+  "spot": "Gliserol, gliserol kinaz ile gliserol-3-fosfata dönüşüp DHAP üzerinden glukoneogeneze girer.",
+  "ayirici": [
+   {
+    "terim": "Laktat",
+    "aciklama": "Pirüvat üzerinden glukoneogeneze girer."
+   },
+   {
+    "terim": "Alanin",
+    "aciklama": "Pirüvat üzerinden glukoneogeneze girer."
+   }
+  ],
+  "kodlama": "Gliserol = Yağ dokusundan gelen glukoz kaynağı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-51818728",
+  "anki_guid": "N6mAaKE.e_",
+  "upstream_nid": 1793916101964,
+  "status": "raw",
+  "text": "Glukoneogenezde fosfoenolpirüvat karboksikinaz enzimi, {{c1::oksaloasetat::Metabolit}} molekülünü fosfoenolpirüvata dönüştürür.",
+  "spot": "PEP karboksikinaz, GTP kullanarak oksaloasetatı PEP'e çeviren glukoneogenez basamağıdır.",
+  "ayirici": [
+   {
+    "terim": "Pirüvat Karboksilaz",
+    "aciklama": "Pirüvatı oksaloasetata çevirir."
+   },
+   {
+    "terim": "Pirüvat Kinaz",
+    "aciklama": "PEP'i pirüvata çevirir (glikoliz)."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-7350A558",
+  "anki_guid": "wIiso88+}A",
+  "upstream_nid": 1793916101974,
+  "status": "raw",
+  "text": "İnsülin, glikolizdeki anahtar enzimleri aktive ederken, {{c1::glukoneogenez::Metabolik Yol}} enzimlerinin ekspresyonunu baskılar.",
+  "spot": "İnsülin, glikolitik enzimleri indüklerken glukoneojenik enzimlerin gen transkripsiyonunu baskılar.",
+  "ayirici": [
+   {
+    "terim": "Glukagon",
+    "aciklama": "Glukoneojenik enzimleri indükler."
+   },
+   {
+    "terim": "Kortizol",
+    "aciklama": "Glukoneojenik enzimleri indükler."
+   }
+  ],
+  "kodlama": "İnsülin = Glikoliz dostu, glukoneogenez düşmanı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas",
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-6A19B443",
+  "anki_guid": "vaodS?ZB2r",
+  "upstream_nid": 1793916102023,
+  "status": "raw",
+  "text": "Glukoneogenezde {{c1::ATP::Enerji Molekülü}} ve GTP, pirüvatın glukoza çevrilmesi için gerekli olan yüksek enerjili fosfat bağlarını sağlar.",
+  "spot": "Glukoneogenez, pirüvatı glukoza çevirmek için yüksek miktarda ATP ve GTP enerjisi harcar.",
+  "ayirici": [
+   {
+    "terim": "Glikoliz",
+    "aciklama": "ATP üretimi ile glukozun pirüvata yıkıldığı katabolik yoldur."
+   },
+   {
+    "terim": "Glikojenoliz",
+    "aciklama": "Glikojenin glukoz-1-fosfata yıkıldığı depolama boşaltım yoludur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-24E0CDA4",
+  "anki_guid": "FdoQ_]A-:/",
+  "upstream_nid": 1793916127883,
+  "status": "raw",
+  "text": "Karaciğerde glukoneogenez için en önemli substratlardan biri olan {{c1::laktat::Molekül}}, Cori döngüsü aracılığıyla periferik dokulardan taşınır.",
+  "spot": "Laktat, kaslarda oluşan anaerobik son ürün olup karaciğerde glukoza dönüştürülerek geri kazanılır.",
+  "ayirici": [
+   {
+    "terim": "Alanin döngüsü",
+    "aciklama": "Kaslardan karaciğere amino grubu taşıyan glukoz-alanin döngüsüdür."
+   },
+   {
+    "terim": "Pentoz fosfat yolu",
+    "aciklama": "NADPH ve riboz üreten alternatif glukoz yoludur."
+   }
+  ],
+  "kodlama": "Cori döngüsü: Kas (Laktat) -> Karaciğer (Glukoz).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-33DB53C6",
+  "anki_guid": "xu2D/7z,5>",
+  "upstream_nid": 1793916127933,
+  "status": "raw",
+  "text": "Glikoliz ve glukoneogenez arasındaki en önemli fark, glikolizde ATP harcayan {{c1::glukokinaz::Enzim / Metabolit / Molekül}} basamağının, glukoneogenezde {{c2::glukoz-6-fosfataz::Enzim}} tarafından hidrolizle aşılmasıdır.",
+  "spot": "Glukoz-6-fosfataz sadece karaciğer ve böbrek korteksinde bulunur, bu sayede kan glukozunu yükseltebilirler.",
+  "ayirici": [
+   {
+    "terim": "Glukokinaz",
+    "aciklama": "Karaciğerde glukoz sensörüdür."
+   },
+   {
+    "terim": "Glukoz-6-fosfataz",
+    "aciklama": "Endoplazmik retikulum lümeninde yerleşiktir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-EA6CBF10",
+  "anki_guid": "iu?/3a@xnA",
+  "upstream_nid": 1793916187048,
+  "status": "raw",
+  "text": "Hiyalüronik asit dışındaki tüm glikozaminoglikanlar, proteine {{c1::kovalent::Bağ tipi}} bağlarla bağlanarak proteoglikanları oluşturur.",
+  "spot": "Hiyalüronik asit, proteoglikan agregatlarının merkezinde yer alır ancak proteine doğrudan kovalent bağlı değildir.",
+  "ayirici": [
+   {
+    "terim": "Keratan sülfat",
+    "aciklama": "Proteine kovalent bağlıdır."
+   },
+   {
+    "terim": "Dermatan sülfat",
+    "aciklama": "Proteine kovalent bağlıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-EB49C3C6",
+  "anki_guid": "m*&Cy|({mW",
+  "upstream_nid": 1793916187069,
+  "status": "raw",
+  "text": "Sialik asit (N-asetilnöraminik asit), glikoproteinlerin oligosakkarit zincirlerinin {{c1::terminal::Konum}} ucunda yer alan, negatif yüklü bir şeker türevidir.",
+  "spot": "Sialik asit, glikoproteinlerin yarı ömrünü ve hücreler arası etkileşimlerini düzenler.",
+  "ayirici": [
+   {
+    "terim": "CMP-NANA",
+    "aciklama": "Sialik asidin aktif formudur."
+   },
+   {
+    "terim": "N-asetilnöraminik asit",
+    "aciklama": "9 karbonlu bir şekerdir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-770D5010",
+  "anki_guid": "gomZy;u!7k",
+  "upstream_nid": 1793916229184,
+  "status": "raw",
+  "text": "Hücre dışı matrikste bulunan ve sülfat grubu içermeyen tek glikozaminoglikan {{c1::Hiyalüronik asit::Glikozaminoglikan}} türüdür.",
+  "spot": "Hiyalüronik asit, sülfat grubu içermeyen ve hücre dışı matrikste yapısal destek sağlayan GAG'dır.",
+  "ayirici": [
+   {
+    "terim": "Heparin",
+    "aciklama": "En yüksek sülfat yoğunluğuna sahip GAG'dır."
+   },
+   {
+    "terim": "Keratan sülfat",
+    "aciklama": "Korneada bulunan sülfatlı bir GAG'dır."
+   }
+  ],
+  "kodlama": "Hiyalüronik = Sülfatsız, en büyük GAG.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-849DC267",
+  "anki_guid": "NbcWzBQa4)",
+  "upstream_nid": 1793916310694,
+  "status": "raw",
+  "text": "Süksinil-KoA, {{c1::Krebs::Döngü}} döngüsüne katılarak enerji üretimine katkı sağlar.",
+  "spot": "Tek karbonlu yağ asitlerinin yıkım ürünü olan süksinil-KoA, anaplerotik bir moleküldür.",
+  "ayirici": [
+   {
+    "terim": "Anaplerotik",
+    "aciklama": "Döngü ara ürünlerini tamamlayan madde."
+   },
+   {
+    "terim": "Asetil-KoA",
+    "aciklama": "Krebs'e sitrat olarak girer."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-798DC5AF",
+  "anki_guid": "h8RFCl`!^K",
+  "upstream_nid": 1793916351396,
+  "status": "raw",
+  "text": "Glukojenik amino asitlerin yıkımı sonucu oluşan süksinil-CoA, {{c1::Propionil-CoA karboksilaz::Enzim}} enzimi ile metabolize edilir.",
+  "spot": "Propionil-CoA karboksilaz, süksinil-CoA oluşumu için biyotin kullanan bir enzimdir.",
+  "ayirici": [
+   {
+    "terim": "Pirüvat karboksilaz",
+    "aciklama": "Pirüvatı oksaloasetata çevirir."
+   },
+   {
+    "terim": "Asetil-KoA karboksilaz",
+    "aciklama": "Yağ asidi sentezini başlatır."
+   }
+  ],
+  "kodlama": "Propionil-CoA = Biyotin bağımlı karboksilasyon.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-DC354D25",
+  "anki_guid": "l9>#vA`,lw",
+  "upstream_nid": 1793916609007,
+  "status": "raw",
+  "text": "Yüksek amonyak düzeyleri, TCA döngüsünde {{c1::alfa-ketoglutarat::Molekül}} miktarını azaltarak ATP üretimini kısıtlar.",
+  "spot": "Yüksek amonyak, alfa-ketoglutaratı glutamata çevirerek TCA döngüsü için gerekli ara ürünü tüketir.",
+  "ayirici": [
+   {
+    "terim": "Sitrat sentaz",
+    "aciklama": "TCA döngüsünün hız kısıtlayıcı enzimidir."
+   },
+   {
+    "terim": "İzositrat dehidrojenaz",
+    "aciklama": "TCA döngüsünde NADH üreten ana enzimdir."
+   }
+  ],
+  "kodlama": "Amonyak = Alfa-ketoglutarat hırsızı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-EA3C6AF9",
+  "anki_guid": "fJoB,(s8.{",
+  "upstream_nid": 1793917031802,
+  "status": "raw",
+  "text": "Süksinilkolin gibi kas gevşeticilerin etkisinin uzamasına ve apneye neden olan genetik enzim eksikliği {{c1::psödokolinesteraz::Enzim / Metabolit / Molekül}} eksikliğidir.",
+  "spot": "Atipik psödokolinesteraz varlığında süksinilkolin hidroliz edilemez ve nöromüsküler blokaj süresi anormal şekilde uzar.",
+  "ayirici": [
+   {
+    "terim": "Asetilkolinesteraz",
+    "aciklama": "Sinaptik aralıkta asetilkolini yıkan gerçek kolinesteraz enzimi."
+   },
+   {
+    "terim": "Psödokolinesteraz",
+    "aciklama": "Plazmada sentezlenen ve dışarıdan alınan ester ilaçları yıkan enzim."
+   }
+  ],
+  "kodlama": "Süksinilkolin apnesi = Psödokolinesteraz eksikliği.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-39988AA4",
+  "anki_guid": "lWDVy//5)t",
+  "upstream_nid": 1793917592493,
+  "status": "raw",
+  "text": "İdrar örneklerinde {{c1::borik asit::Kimyasal Madde}}, pH'ı korumak ve bakteri üremesini engellemek amacıyla kullanılan bir koruyucudur.",
+  "spot": "Borik asit idrar örneklerinde pH'ı koruyarak bakteri üremesini engelleyen bir koruyucudur.",
+  "ayirici": [
+   {
+    "terim": "HCl",
+    "aciklama": "İdrar katekolamin analizi için asitlendirmede kullanılır."
+   },
+   {
+    "terim": "Timol",
+    "aciklama": "İdrar koruyucusu olarak kullanılan diğer bir kimyasaldır."
+   }
+  ],
+  "kodlama": "Borik asit = Bakteri düşmanı, idrarın asit koruyucusu.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-629258B4",
+  "anki_guid": "z;gwm;z`oz",
+  "upstream_nid": 1793917612627,
+  "status": "raw",
+  "text": "Kortizolün katabolik etkileri arasında, {{c1::kas::Doku}} dokusunda protein yıkımını artırarak amino asit havuzunu genişletmesi yer alır.",
+  "spot": "Kortizol kas dokusunda protein yıkımını artırarak glukoneogenez için amino asit sağlar.",
+  "ayirici": [
+   {
+    "terim": "İnsülin",
+    "aciklama": "Kas dokusunda protein sentezini ve anabolizmayı artırır."
+   },
+   {
+    "terim": "Büyüme hormonu",
+    "aciklama": "Kas kütlesini artıran anabolik bir hormondur."
+   }
+  ],
+  "kodlama": "Kortizol = Kasları erit, şekeri yükselt.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas",
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-50F0F2E7",
+  "anki_guid": "K0qk~41-]-",
+  "upstream_nid": 1793917661901,
+  "status": "raw",
+  "text": "İnsülin eksikliğinde {{c1::protein katabolizması::Metabolik Durum}} artarak plazma amino asit düzeylerinde yükselme görülür.",
+  "spot": "İnsülin yokluğunda vücut enerji için proteinleri yıkarak amino asitleri glukoneogenezde kullanır.",
+  "ayirici": [
+   {
+    "terim": "Diyabetik ketoasidoz",
+    "aciklama": "Yağ asidi oksidasyonu artarak keton cisimleri birikir."
+   },
+   {
+    "terim": "Kas atrofisi",
+    "aciklama": "Uzun süreli insülin eksikliğinde protein kaybına bağlı gelişir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas",
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-0517EF80",
+  "anki_guid": "eF2Ay[kta4",
+  "upstream_nid": 1793917706288,
+  "status": "raw",
+  "text": "Ester bağı, bir {{c1::karboksilik asit::Kimyasal grup}} ile bir alkolün kondenzasyon reaksiyonu sonucu oluşur.",
+  "spot": "Reaksiyon sırasında bir molekül su açığa çıkar.",
+  "ayirici": [
+   {
+    "terim": "Amid bağı",
+    "aciklama": "Karboksilik asit ve amin"
+   },
+   {
+    "terim": "Anhidrit bağı",
+    "aciklama": "İki asit grubu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-BFDE5A9A",
+  "anki_guid": "L%#GvO>cuv",
+  "upstream_nid": 1793960042080,
+  "status": "raw",
+  "text": "Glukokortikoidler karaciğerde {{c1::glukoneogenez::Metabolik yol}} yolağını uyararak hiperglisemi ve diabetojenik etki oluştururlar.",
+  "spot": "Karaciğerde glikoz üretimini artırırken periferik dokularda glikoz kullanımını azaltırlar.",
+  "ayirici": [
+   {
+    "terim": "Lipoliz",
+    "aciklama": "Artış gösterir"
+   },
+   {
+    "terim": "Protein sentezi",
+    "aciklama": "Kaslarda azalır, katabolizma artar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-1B6259AD",
+  "anki_guid": "s]V/n]/yX:",
+  "upstream_nid": 1794010351671,
+  "status": "raw",
+  "text": "{{c1::Fruktoz-1,6-difosfataz eksikliği::Pediatrik sendrom / Bulgular}}'nda {{c2::glukoneogenez::Metabolik yol}} bozulması sonucu laktik asidoz gelişir.",
+  "spot": "Fruktoz-1,6-difosfataz eksikliği glukoneogenezi durdurarak açlıkta ciddi hipoglisemi ve laktik asidoza neden olur.",
+  "ayirici": [
+   {
+    "terim": "Herediter Fruktoz İntoleransı",
+    "aciklama": "Aldolaz B eksikliği ile fruktoz alımı sonrası kusma yapar."
+   },
+   {
+    "terim": "Glikojen Depo Hastalıkları",
+    "aciklama": "Karaciğerde glikojen yıkım bozukluğu ile hipoglisemi yapar."
+   }
+  ],
+  "kodlama": "Fruktoz-1,6-difosfataz = Açlıkta laktik asidoz ve hipoglisemi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-38AE7422",
+  "anki_guid": "Lv_cQzRn-L",
+  "upstream_nid": 1794012121817,
+  "status": "raw",
+  "text": "Salisilat zehirlenmesinde temel patofizyolojik mekanizma {{c1::oksidatif fosforilasyonu bozmak::Pediatrik sendrom / Bulgular}} olup, bu durum Krebs siklusu enzimlerini inhibe ederek {{c2::metabolik asidoz::Klinik Tablo}} tablosuna yol açar.",
+  "spot": "Salisilatlar hücresel düzeyde oksidatif fosforilasyonu bozarak laktik asit birikimine ve doğrudan solunum merkezini uyararak respiratuvar alkalouza neden olur.",
+  "ayirici": [
+   {
+    "terim": "Hipoglisemi",
+    "aciklama": "Salisilat toksisitesinde görülebilen metabolik bulgulardandır."
+   },
+   {
+    "terim": "Konvülsiyon",
+    "aciklama": "Şiddetli intoksikasyonlarda ortaya çıkabilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-68062718",
+  "anki_guid": "yE)eN^52U0",
+  "upstream_nid": 1794012542045,
+  "status": "raw",
+  "text": "Posttravmatik dönemde salınan epinefrinin etkisiyle karaciğer ve periferik dokularda lipogenez azalırken, kas dokusunda insülin rezistansı uyarılır ve {{c1::glukoneogenez::Metabolik Yol}} artırılır.",
+  "spot": "Epinefrin ve kortizol gibi stres hormonları, akut dönemde enerji substratlarının mobilizasyonunu sağlayarak metabolik hızı artırır.",
+  "ayirici": [
+   {
+    "terim": "Lipogenez",
+    "aciklama": "Epinefrin etkisiyle karaciğer ve periferde azalan süreç."
+   },
+   {
+    "terim": "İnsülin salınımı",
+    "aciklama": "Stres döneminde baskılanan anabolik hormon yanıtı."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas",
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-0F1D2A31",
+  "anki_guid": "v`N5l~Qe6C",
+  "upstream_nid": 1794052552275,
+  "status": "raw",
+  "text": "Prostat bezinin salgısında yoğun olarak bulunan ve histolojik incelemede asit fosfataz enzimi yanında dikkat çeken belirteç {{c1::Sitrik asit::Fizyolojik mekanizma / Yapı}} ve patolojik kesitlerde izlenen {{c2::Corpora amylacea::Fizyolojik mekanizma / Yapı}} yapısıdır.",
+  "spot": "Prostat bezi lümeninde yaşla birlikte kalsifiye glikoprotein yapıları (corpora amylacea) birikebilir.",
+  "ayirici": [
+   {
+    "terim": "Sitrik asit",
+    "aciklama": "Prostat sıvısı belirteci"
+   },
+   {
+    "terim": "Corpora amylacea",
+    "aciklama": "Prostat lümeninde kalsifiye cisimcik"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-CF066865",
+  "anki_guid": "j]h.i]Q`}C",
+  "upstream_nid": 1794053373542,
+  "status": "raw",
+  "text": "{{c1::Malonat::İnhibitör}}, süksinata yapısal benzerliği nedeniyle {{c2::Kompleks II (Süksinat dehidrojenaz)::Enzim / Metabolit / Molekül}} ile yarışmalı inhibisyon yapar.",
+  "spot": "Malonat, süksinat dehidrojenaz enzimine bağlanarak Krebs döngüsünü yarışmalı olarak inhibe eder.",
+  "ayirici": [
+   {
+    "terim": "Floroasetat",
+    "aciklama": "Aconitaz enzimini inhibe ederek döngüyü durdurur."
+   },
+   {
+    "terim": "Arsenit",
+    "aciklama": "Alfa-ketoglutarat dehidrojenaz kompleksini inhibe eder."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-7A9480EA",
+  "anki_guid": "g:6w}Y3T{X",
+  "upstream_nid": 1794053411987,
+  "status": "raw",
+  "text": "Karaciğerde {{c1::Glukoz-6-fosfataz::Enzim}}, {{c2::Endoplazmik retikulum::Organel}} lümeninde bulunarak glikozun kana salınmasını sağlar.",
+  "spot": "Glukoz-6-fosfataz, karaciğerde glikozun serbest kalarak kana geçmesini sağlayan son enzimdir.",
+  "ayirici": [
+   {
+    "terim": "Hekzokinaz",
+    "aciklama": "Glikozu hücre içinde tutar."
+   },
+   {
+    "terim": "Glikojen fosforilaz",
+    "aciklama": "Glikojeni glikoz-1-fosfata çevirir."
+   }
+  ],
+  "kodlama": "G6Paz = Karaciğerde kan şekerini yükselten son kapı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::02_Hücre_Organelleri_Hücre_İskeleti_ve_Hücre_Döngüsü",
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-ED1A2E0E",
+  "anki_guid": "rS;$gthWus",
+  "upstream_nid": 1794053426812,
+  "status": "raw",
+  "text": "Cori döngüsünde {{c1::laktat::Metabolit}}, kas dokusundan kana geçerek {{c2::karaciğer::Enzim / Metabolit / Molekül}} tarafından glukoza dönüştürülür.",
+  "spot": "Kaslarda anaerobik glikolizle oluşan laktat, karaciğerde glukoneogenez ile tekrar glukoza çevrilerek kaslara geri gönderilir.",
+  "ayirici": [
+   {
+    "terim": "Cori döngüsü",
+    "aciklama": "Kas-Karaciğer arası laktat-glukoz döngüsü."
+   },
+   {
+    "terim": "Glukoneogenez",
+    "aciklama": "Karaciğerde gerçekleşen glukoz yapım süreci."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez",
+   "tus_king::08_Pediatri::03_Genetik_ve_Kalıtsal_Metabolizma_Hastalıkları::02_Aminoasit_Organik_Asit_Üre_Döngüsü_ve_Karbonhidrat_Metabolizma_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-564F11F4",
+  "anki_guid": "D[t@KEo/t;",
+  "upstream_nid": 1794053426814,
+  "status": "raw",
+  "text": "Kronik alkol kullanımı, {{c1::NADH/NAD+::Oran}} oranını artırarak {{c2::glukoneogenez::Metabolik Yol}} sürecini inhibe eder.",
+  "spot": "Alkol metabolizması sonucu oluşan yüksek NADH, pirüvatı laktata, oksaloasetatı malata kaydırarak glukoneogenez için gerekli substratları tüketir.",
+  "ayirici": [
+   {
+    "terim": "Alkol",
+    "aciklama": "Hipoglisemiye neden olur."
+   },
+   {
+    "terim": "NADH artışı",
+    "aciklama": "Glukoneogenezi baskılar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-3690089A",
+  "anki_guid": "b;~<o*&tlP",
+  "upstream_nid": 1794053426845,
+  "status": "raw",
+  "text": "Pirüvat karboksilaz enzimi, {{c1::asetil-KoA::Aktivatör}} varlığında aktive olarak {{c2::glukoneogenez::Metabolik Yol}} yolunu başlatır.",
+  "spot": "Asetil-KoA, pirüvatın asetil-KoA'ya dönüşümünü (pirüvat dehidrojenaz) inhibe ederken, pirüvat karboksilazı aktive ederek glukoneogenezi destekler.",
+  "ayirici": [
+   {
+    "terim": "Pirüvat karboksilaz",
+    "aciklama": "Pirüvatı oksaloasetata çevirir."
+   },
+   {
+    "terim": "Asetil-KoA",
+    "aciklama": "Pirüvat karboksilazın zorunlu aktivatörü."
+   }
+  ],
+  "kodlama": "Asetil-KoA = Pirüvatın yönünü değiştirir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-6F80DBA9",
+  "anki_guid": "RgtAJZ!`Dw",
+  "upstream_nid": 1794053441108,
+  "status": "raw",
+  "text": "Glukoneogenezde pirüvatın ilk dönüşümü {{c1::pirüvat karboksilaz::Enzim}} ile {{c2::oksaloasetat::Metabolit}} oluşumudur.",
+  "spot": "Bu reaksiyon mitokondriyal matrikste gerçekleşir ve biyotin kofaktörüne ihtiyaç duyar.",
+  "ayirici": [
+   {
+    "terim": "Glukoz-6-fosfataz",
+    "aciklama": "Glukoneogenezin son basamağıdır (ER'de)."
+   },
+   {
+    "terim": "Fruktoz-1,6-bifosfataz",
+    "aciklama": "Glukoneogenezin hız kısıtlayıcı basamağıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-F8E32917",
+  "anki_guid": "s#Twk|H8%3",
+  "upstream_nid": 1794053459922,
+  "status": "raw",
+  "text": "TCA döngüsünde {{c1::Süksinil-KoA::Tiyoester}} ve {{c2::Asetil-KoA::Tiyoester}} yüksek enerjili tiyoester bağı içeren moleküllerdir.",
+  "spot": "Tiyoester bağlarının hidrolizi, yüksek negatif serbest enerji değişimi (delta G) sağlayarak döngünün ilerlemesi için gerekli enerjiyi açığa çıkarır.",
+  "ayirici": [
+   {
+    "terim": "Süksinil-KoA",
+    "aciklama": "Yüksek enerjili tiyoester bağı"
+   },
+   {
+    "terim": "Asetil-KoA",
+    "aciklama": "Yüksek enerjili tiyoester bağı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-5D5CBF3C",
+  "anki_guid": "e&+CZGcJ@G",
+  "upstream_nid": 1794053459932,
+  "status": "raw",
+  "text": "TCA döngüsünde {{c1::Süksinat tiyokinaz::Enzim / Metabolit / Molekül}} enzimi, süksinil-KoA'daki tiyoester bağının kırılmasıyla {{c2::GTP::Nükleotid}} sentezini katalize eder.",
+  "spot": "Süksinat tiyokinaz, TCA döngüsünde substrat düzeyinde fosforilasyon ile GTP üreten tek basamaktır.",
+  "ayirici": [
+   {
+    "terim": "Pirüvat kinaz",
+    "aciklama": "Glikolizde ATP üretir."
+   },
+   {
+    "terim": "Fosfogliserat kinaz",
+    "aciklama": "Glikolizde ATP üretir."
+   }
+  ],
+  "kodlama": "Süksinil-KoA = GTP üretimi, enerji deposu.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-8AC50F4C",
+  "anki_guid": "m]0mybm[x-",
+  "upstream_nid": 1794053459938,
+  "status": "raw",
+  "text": "TCA döngüsünde {{c1::İzositrat dehidrojenaz::Enzim / Metabolit / Molekül}} ve {{c2::Alfa-ketoglutarat dehidrojenaz::Enzim / Metabolit / Molekül}} enzimleri oksidatif dekarboksilasyon yaparak CO2 açığa çıkarır.",
+  "spot": "İzositrat ve alfa-ketoglutarat dehidrojenaz enzimleri, TCA döngüsünde CO2 çıkışını sağlayan oksidatif dekarboksilasyon basamaklarını yönetir.",
+  "ayirici": [
+   {
+    "terim": "Pirüvat dehidrojenaz",
+    "aciklama": "Mitokondri girişinde CO2 çıkarır."
+   },
+   {
+    "terim": "İzositrat dehidrojenaz",
+    "aciklama": "TCA'nın hız kısıtlayıcı basamağıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-28E69C8D",
+  "anki_guid": "sX;PK,%~3z",
+  "upstream_nid": 1794053459943,
+  "status": "raw",
+  "text": "TCA döngüsünde {{c1::Fumaraz::Enzim / Metabolit / Molekül}} enzimi, fumaratı {{c2::Malat::Metabolit}} molekülüne hidrasyon reaksiyonu ile dönüştürür.",
+  "spot": "Fumaraz enzimi, fumarat molekülüne su ekleyerek onu malata dönüştüren hidrasyon basamağını gerçekleştirir.",
+  "ayirici": [
+   {
+    "terim": "Akonitaz",
+    "aciklama": "Sitratı izositrata çevirir."
+   },
+   {
+    "terim": "Enolaz",
+    "aciklama": "Glikolizde su çıkarır."
+   }
+  ],
+  "kodlama": "Fumaraz = Su ekler, malat yapar.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-E6A5F35F",
+  "anki_guid": "h*|7dXoIN[",
+  "upstream_nid": 1794053459948,
+  "status": "raw",
+  "text": "TCA döngüsünde {{c1::Malat dehidrojenaz::Enzim / Metabolit / Molekül}} enzimi, malatı {{c2::Okzaloasetat::Metabolit}} molekülüne yükseltgeyerek NADH üretir.",
+  "spot": "Malat dehidrojenaz, NAD+ kullanarak malatı okzaloasetata yükseltger ve döngünün devamlılığını sağlar.",
+  "ayirici": [
+   {
+    "terim": "İzositrat dehidrojenaz",
+    "aciklama": "TCA döngüsünün hız kısıtlayıcı basamağı olup CO2 açığa çıkarır."
+   },
+   {
+    "terim": "Alfa-ketoglutarat dehidrojenaz",
+    "aciklama": "Tiamin bağımlı olup oksidatif dekarboksilasyon ile NADH üretir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-49430A71",
+  "anki_guid": "A&A*6Kt-Y,",
+  "upstream_nid": 1794053459983,
+  "status": "raw",
+  "text": "TCA döngüsünde {{c1::Alfa-ketoglutarat dehidrojenaz::Enzim / Metabolit / Molekül}} kompleksi, pirüvat dehidrojenaz kompleksi ile benzer şekilde {{c2::Tiamin::Vitamin}} koenzimine ihtiyaç duyar.",
+  "spot": "Alfa-ketoglutarat dehidrojenaz, tiamin bağımlı bir kompleks olup TCA döngüsünde oksidatif dekarboksilasyon yapar.",
+  "ayirici": [
+   {
+    "terim": "Pirüvat dehidrojenaz",
+    "aciklama": "Tiamin gerektiren diğer komplekstir."
+   },
+   {
+    "terim": "Transketolaz",
+    "aciklama": "Tiamin gerektiren pentoz fosfat enzimidir."
+   }
+  ],
+  "kodlama": "Tiamin eksikliği = Enerji üretimi durur.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-409CAD38",
+  "anki_guid": "G`|ocbi0f`",
+  "upstream_nid": 1794053459988,
+  "status": "raw",
+  "text": "TCA döngüsünde {{c1::Okzaloasetat::Metabolit}} seviyesinin düşmesi, sitrat sentezini azaltarak {{c2::TCA döngüsü::Metabolik Yol}} hızını yavaşlatır.",
+  "spot": "Okzaloasetat, döngünün devamlılığı için gerekli olan temel substrattır ve sürekli yenilenmelidir.",
+  "ayirici": [
+   {
+    "terim": "Okzaloasetat",
+    "aciklama": "Sınırlayıcı substrat"
+   },
+   {
+    "terim": "Sitrat sentaz",
+    "aciklama": "İlk basamak"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-FD6F9A83",
+  "anki_guid": "rhi6zyeI)L",
+  "upstream_nid": 1794053459999,
+  "status": "raw",
+  "text": "TCA döngüsünde {{c1::Fluoroasetat::İnhibitör}} maddesi, {{c2::Akonitaz::Enzim / Metabolit / Molekül}} enzimini inhibe ederek sitrat birikimine yol açar.",
+  "spot": "Fluoroasetat, akonitaz enzimini inhibe ederek sitratın birikmesine ve TCA döngüsünün tıkanmasına neden olur.",
+  "ayirici": [
+   {
+    "terim": "Arsenit",
+    "aciklama": "Alfa-ketoglutarat dehidrojenazı inhibe eder."
+   },
+   {
+    "terim": "Malonat",
+    "aciklama": "Süksinat dehidrojenazı inhibe eder."
+   }
+  ],
+  "kodlama": "Fluoroasetat = Sitrat birikimi, zehirli etki.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-CF3A4985",
+  "anki_guid": "x^V[=K]^YU",
+  "upstream_nid": 1794053460003,
+  "status": "raw",
+  "text": "TCA döngüsünde {{c1::Malonat::İnhibitör}} maddesi, {{c2::Süksinat dehidrojenaz::Enzim / Metabolit / Molekül}} enziminin kompetitif inhibitörüdür.",
+  "spot": "Malonat, süksinat dehidrojenazın aktif bölgesine bağlanarak kompetitif inhibisyon yapan bir moleküldür.",
+  "ayirici": [
+   {
+    "terim": "Arsenit",
+    "aciklama": "Non-kompetitif inhibisyon yapar."
+   },
+   {
+    "terim": "Fluoroasetat",
+    "aciklama": "Akonitazı inhibe eder."
+   }
+  ],
+  "kodlama": "Malonat = Süksinatın ikizi, rekabet eder.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-7551C119",
+  "anki_guid": "CHG{e$q21d",
+  "upstream_nid": 1794055550446,
+  "status": "raw",
+  "text": "{{c1::Plazma psödokolinesteraz::İlaç / Reseptör / Etki}} eksikliği olan hastalarda {{c2::süksinilkolin::İlaç / Reseptör / Etki}} etkisi uzayarak apneye neden olur.",
+  "spot": "İlacın metabolize edilememesi sonucu nöromusküler kavşakta uzun süreli blokaj devam eder.",
+  "ayirici": [
+   {
+    "terim": "Mivaküryum",
+    "aciklama": "Psödokolinesteraz ile yıkılır."
+   },
+   {
+    "terim": "Atraküryum",
+    "aciklama": "Spontan (Hofman) eliminasyon ile yıkılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-DD5764B2",
+  "anki_guid": "iPWJ:u7pZ[",
+  "upstream_nid": 1794673434017,
+  "status": "raw",
+  "text": "TCA döngüsünde {{c1::Süksinat dehidrojenaz::Enzim / Metabolit / Molekül}} enzimi, süksinatı fumarata yükseltgerken {{c2::FADH2::Elektron Taşıyıcı}} molekülünü üretir.",
+  "spot": "Süksinat dehidrojenaz, TCA döngüsünde FADH2 üreten ve aynı zamanda Elektron Taşıma Zinciri'nin parçası olan enzimdir.",
+  "ayirici": [
+   {
+    "terim": "NADH dehidrojenaz",
+    "aciklama": "Kompleks I'dir."
+   },
+   {
+    "terim": "Sitokrom oksidaz",
+    "aciklama": "Kompleks IV'tür."
+   }
+  ],
+  "kodlama": "Süksinat dehidrojenaz = Kompleks II.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-5DA9CCED",
+  "anki_guid": "q.]Jc5s]FW",
+  "upstream_nid": 1794673434025,
+  "status": "raw",
+  "text": "TCA döngüsü {{c1::Sitrat sentaz::Enzim}} enzimi tarafından kontrol edilirken, {{c2::ATP::İnhibitör}} ve NADH bu enzimi allosterik olarak inhibe eder.",
+  "spot": "Sitrat sentaz, TCA döngüsünün hızını belirleyen ilk basamaktır ve yüksek enerji yüküyle inhibe edilir.",
+  "ayirici": [
+   {
+    "terim": "İzositrat dehidrojenaz",
+    "aciklama": "TCA'nın ikinci kontrol noktasıdır."
+   },
+   {
+    "terim": "Alfa-ketoglutarat dehidrojenaz",
+    "aciklama": "Üçüncü kontrol noktasıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-1B819956",
+  "anki_guid": "n^jDLreM+0",
+  "upstream_nid": 1794673434037,
+  "status": "raw",
+  "text": "Alfa-ketoglutarat dehidrojenaz kompleksi, {{c1::alfa-ketoasit::Substrat}} yapısındaki molekülleri okside ederken {{c2::lipoik asit::Koenzim}} gereksinimi duyar.",
+  "spot": "Bu kompleks, TCA döngüsünde yer alan ve pirüvat dehidrojenaz ile benzer kofaktörleri kullanan bir enzimdir.",
+  "ayirici": [
+   {
+    "terim": "İzositrat dehidrojenaz",
+    "aciklama": "TCA döngüsünün hız kısıtlayıcı enzimidir."
+   },
+   {
+    "terim": "Sitrat sentaz",
+    "aciklama": "TCA döngüsünün ilk basamağıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-D5DCE10C",
+  "anki_guid": "Bcjff)w?A6",
+  "upstream_nid": 1794673434041,
+  "status": "raw",
+  "text": "Glukagon, {{c1::fruktoz-2,6-bifosfat::Regülatör}} seviyesini azaltarak {{c2::glukoneogenez::Metabolik Yol}} sürecini aktive eder.",
+  "spot": "Glukagon, fruktoz-2,6-bifosfat seviyesini düşürerek glikolizi durdurur ve glikoneogenezi teşvik eder.",
+  "ayirici": [
+   {
+    "terim": "İnsülin",
+    "aciklama": "F-2,6-BP seviyesini artırır."
+   },
+   {
+    "terim": "Epinefrin",
+    "aciklama": "Karaciğerde glikoneogenezi uyarır."
+   }
+  ],
+  "kodlama": "Glukagon = Açlık hormonu, glikoz üretimine odaklanır.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-0C068F78",
+  "anki_guid": "D+jOOwhbD[",
+  "upstream_nid": 1794673434112,
+  "status": "raw",
+  "text": "{{c1::Glisin::Amino Asit}} ve {{c2::Süksinil-KoA::Metabolit}}, porfirin biyosentezinin ilk basamağında {{c3::Delta-aminolevülinik asit::Enzim ürünü}} sentezini başlatmak üzere birleşir.",
+  "spot": "Porfirin sentezinin hız kısıtlayıcı basamağı mitokondride gerçekleşir ve piridoksal fosfat koenzimine ihtiyaç duyar.",
+  "ayirici": [
+   {
+    "terim": "Glisin",
+    "aciklama": "Porfirin halkasındaki tüm karbon ve azot atomlarını sağlar."
+   },
+   {
+    "terim": "Süksinil-KoA",
+    "aciklama": "TCA döngüsü ara ürünüdür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-0BBE711B",
+  "anki_guid": "l|$~F&([SA",
+  "upstream_nid": 1794673434429,
+  "status": "raw",
+  "text": "Von Gierke hastalığında {{c1::glukoz-6-fosfataz::Enzim}} eksikliği nedeniyle hepatomegali, hipoglisemi ve hiperlipidemi gelişir.",
+  "spot": "Glikojenin glukoza dönüşememesi, karaciğerde glikojen birikimi ve kan şekeri regülasyon bozukluğu ile sonuçlanır.",
+  "ayirici": [
+   {
+    "terim": "Hipoglisemi",
+    "aciklama": "Açlık durumunda belirginleşir"
+   },
+   {
+    "terim": "Hiperlipidemi",
+    "aciklama": "İnsülin direnci ve metabolik kayma"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-44DC70AA",
+  "anki_guid": "sy,to1r&7C",
+  "upstream_nid": 1794673434478,
+  "status": "raw",
+  "text": "Glukagon, karaciğerde {{c1::fosfoenolpirüvat karboksikinaz::Enzim / Metabolit / Molekül}} ekspresyonunu artırarak glukoneogenezi hızlandırır.",
+  "spot": "Bu enzim, oksaloasetatı fosfoenolpirüvata dönüştüren glukoneogenezin hız kısıtlayıcı basamağıdır.",
+  "ayirici": [
+   {
+    "terim": "Pirüvat karboksilaz",
+    "aciklama": "Glukoneogenezin diğer kritik enzimi."
+   },
+   {
+    "terim": "İnsülin",
+    "aciklama": "Bu enzimi baskılar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-E360E619",
+  "anki_guid": "M[Kh>],8lE",
+  "upstream_nid": 1794673434502,
+  "status": "raw",
+  "text": "İnsülin, glukoneogenezin anahtar enzimi olan {{c1::fruktoz-1,6-bifosfataz::Enzim / Metabolit / Molekül}} aktivitesini baskılayarak glukoz üretimini durdurur.",
+  "spot": "İnsülin, glukoneogenez enzimlerini baskılayarak karaciğerin glukoz üretimini durdurur ve anabolizmayı destekler.",
+  "ayirici": [
+   {
+    "terim": "Glukagon",
+    "aciklama": "Fruktoz-1,6-bifosfatazı aktive ederek glukoneogenezi hızlandırır."
+   },
+   {
+    "terim": "Kortizol",
+    "aciklama": "Glukoneogenez enzimlerinin sentezini artırarak kan şekerini yükseltir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-1A6E83D1",
+  "anki_guid": "K6+si@N+~Q",
+  "upstream_nid": 1794673434509,
+  "status": "raw",
+  "text": "Kortizol, karaciğerde {{c1::glukoneogenez::Metabolik yolak}} hızını artırarak kan glukoz düzeyini yükseltir.",
+  "spot": "Kortizol karaciğerde glukoneogenezi artırarak kan şekerini yükselten temel glukokortikoiddir.",
+  "ayirici": [
+   {
+    "terim": "Glukagon",
+    "aciklama": "Hızlı kan şekeri artışı için glikojenolizi uyarır."
+   },
+   {
+    "terim": "Epinefrin",
+    "aciklama": "Stres anında glikojenolizi hızla aktive eder."
+   }
+  ],
+  "kodlama": "Kortizol = Uzun süreli stresin şeker yükseltici hormonu.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-7518C82D",
+  "anki_guid": "eN>}fvsEV6",
+  "upstream_nid": 1794673435121,
+  "status": "raw",
+  "text": "Olgun eritrositlerde {{c1::mitokondri::Organel}} bulunmadığı için sitrik asit döngüsü ve oksidatif fosforilasyon gibi enerji üretim süreçleri gerçekleşemez.",
+  "spot": "Eritrositler mitokondri içermediği için enerjilerini sadece anaerobik glikolizle üretirler.",
+  "ayirici": [
+   {
+    "terim": "Retikülosit",
+    "aciklama": "Mitokondri ve ribozom içeren olgunlaşmamış eritrosit formudur."
+   },
+   {
+    "terim": "Hepatosit",
+    "aciklama": "Çok sayıda mitokondri içeren yüksek metabolik kapasiteli hücredir."
+   }
+  ],
+  "kodlama": "Eritrosit = Mitokondrisiz, sadece glikolizle yaşayan hücre.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-17D3CF0D",
+  "anki_guid": "u]fSPAN8YZ",
+  "upstream_nid": 1794673435300,
+  "status": "raw",
+  "text": "Trikarboksilik asit döngüsünün başlaması için gerekli olan {{c1::Asetil-KoA::Substrat}}, pirüvatın oksidatif dekarboksilasyonu ile mitokondri matriksinde üretilir.",
+  "spot": "Pirüvat dehidrojenaz kompleksi, glikoliz son ürünü olan pirüvatı TCA döngüsüne bağlayan köprü enzimdir.",
+  "ayirici": [
+   {
+    "terim": "Pirüvat",
+    "aciklama": "Glikoliz son ürünü"
+   },
+   {
+    "terim": "Asetil-KoA",
+    "aciklama": "TCA döngüsü girişi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-4E11332B",
+  "anki_guid": "b;n{]},AXj",
+  "upstream_nid": 1794673435499,
+  "status": "raw",
+  "text": "Hiperamonemi durumunda, üre döngüsü ara ürünlerinin eksikliği sitrik asit döngüsünü bozar; özellikle {{c1::alfa-ketoglutarat::Ara ürün}} miktarının azalması döngünün yavaşlamasına neden olur.",
+  "spot": "Amonyak detoksifikasyonu için alfa-ketoglutarat tüketilir, bu da TCA döngüsünü sekteye uğratır.",
+  "ayirici": [
+   {
+    "terim": "Sitrat",
+    "aciklama": "TCA döngüsünün ilk ürünü"
+   },
+   {
+    "terim": "Fumarat",
+    "aciklama": "Üre döngüsü ile TCA döngüsü arasındaki köprü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-B9808880",
+  "anki_guid": "F)W!a5ga4S",
+  "upstream_nid": 1794673435507,
+  "status": "raw",
+  "text": "Glikoliz ve glukoneogenez yollarında ortak olmayan, sadece glukoneogenezde görev alan anahtar enzim {{c1::fosfoenolpirüvat karboksikinaz::Enzim / Metabolit / Molekül}} olarak bilinir.",
+  "spot": "Fosfoenolpirüvat karboksikinaz, oksaloasetatı fosfoenolpirüvata çevirerek glukoneogenezin hız kısıtlayıcı basamaklarından birini gerçekleştirir.",
+  "ayirici": [
+   {
+    "terim": "Pirüvat Karboksilaz",
+    "aciklama": "Pirüvatı oksaloasetata çeviren ilk glukoneogenez enzimidir."
+   },
+   {
+    "terim": "Fruktoz-1,6-bisfosfataz",
+    "aciklama": "Glukoneogenezin en önemli hız kısıtlayıcı düzenleyici enzimidir."
+   }
+  ],
+  "kodlama": "PEPCK = Glukoneogenezde pirüvatı geri döndüren anahtar enzim.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-96AD9BD7",
+  "anki_guid": "wIoOxFRJEu",
+  "upstream_nid": 1794673435569,
+  "status": "raw",
+  "text": "Karaciğerde glikoliz ve glukoneogenez hızını belirleyen en güçlü regülatör molekül {{c1::Fruktoz-2,6-bisfosfat::Metabolit}}'tır.",
+  "spot": "Bu molekül PFK-1'i aktive ederek glikolizi hızlandırır, fruktoz-1,6-bisfosfatazı inhibe ederek glukoneogenezi yavaşlatır.",
+  "ayirici": [
+   {
+    "terim": "İnsülin",
+    "aciklama": "F-2,6-BP artışı"
+   },
+   {
+    "terim": "Glukagon",
+    "aciklama": "F-2,6-BP azalışı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-2ED247A0",
+  "anki_guid": "LO$R&E6fcl",
+  "upstream_nid": 1794673435737,
+  "status": "raw",
+  "text": "Sitrik asit döngüsünde alfa-ketoglutarat dehidrogenaz kompleksi tarafından katalize edilen reaksiyon sonucunda oluşan yüksek enerjili tiyoester bileşiği {{c1::Süksinil-KoA::Metabolit}}tir.",
+  "spot": "Oksidatif dekarboksilasyon reaksiyonu ile yüksek enerjili bağ içeren bir ara ürün oluşur.",
+  "ayirici": [
+   {
+    "terim": "Asetil-KoA",
+    "aciklama": "Döngüye giriş maddesi"
+   },
+   {
+    "terim": "Fumarat",
+    "aciklama": "Döngünün son evreleri"
+   }
+  ],
+  "kodlama": "Alfa-ketoglutarat dehidrogenaz = Süksinil-KoA üretimi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-2E238BF4",
+  "anki_guid": "q]]_&c}:t{",
+  "upstream_nid": 1794673449049,
+  "status": "raw",
+  "text": "Mangan, mitokondriyal {{c1::süperoksit dismutaz::Fizyolojik mekanizma / Yapı}} ve pirüvat karboksilaz gibi enzimlerin kofaktörü olarak görev yapan bir eser elementtir.",
+  "spot": "Mangan eksikliği nadirdir ancak kemik gelişimi ve glukoneogenez üzerinde olumsuz etkiler oluşturabilir.",
+  "ayirici": [
+   {
+    "terim": "Pirüvat Karboksilaz",
+    "aciklama": "Glukoneogenez basamağı"
+   },
+   {
+    "terim": "Süperoksit Dismutaz",
+    "aciklama": "Antioksidan savunma"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-2D96220E",
+  "anki_guid": "vTr=$iNIIE",
+  "upstream_nid": 1794673449881,
+  "status": "raw",
+  "text": "Miyokard enfarktüsü tanısında kullanılan ve Mn+2 iyonuna ihtiyaç duyan enzim {{c1::izositrat dehidrojenaz::Fizyolojik mekanizma / Yapı}}tir.",
+  "spot": "İzositrat dehidrojenaz, Krebs döngüsünde yer alan ve doku hasarında serum düzeyi artabilen bir enzimdir.",
+  "ayirici": [
+   {
+    "terim": "CK",
+    "aciklama": "Miyokard hasarında en erken yükselenlerden."
+   },
+   {
+    "terim": "AST",
+    "aciklama": "Miyokard hasarında yükselir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-B27B47B3",
+  "anki_guid": "kM}!px+@4[",
+  "upstream_nid": 1794673450661,
+  "status": "raw",
+  "text": "Pirüvat karboksilaz enzimi, {{c1::biotin::Kofaktör}} kofaktörünü kullanarak pirüvatı oksaloasetata dönüştürür.",
+  "spot": "Bu reaksiyon mitokondriyal matrikste gerçekleşir ve glukoneogenezin ilk adımını oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Asetil-KoA",
+    "aciklama": "Pirüvat karboksilazın allosterik aktivatörüdür."
+   },
+   {
+    "terim": "ATP",
+    "aciklama": "Reaksiyon için gerekli enerji kaynağıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-3230CAFE",
+  "anki_guid": "hViZv[[yIR",
+  "upstream_nid": 1794673450683,
+  "status": "raw",
+  "text": "Trikarboksilik asit döngüsünde {{c1::Süksinat dehidrojenaz::Fizyolojik mekanizma / Yapı}} reaksiyonu sonucunda {{c2::FADH2::Elektron taşıyıcısı}} üretilir.",
+  "spot": "Bu enzim, TCA döngüsünde doğrudan FAD'ı koenzim olarak kullanan tek enzimdir.",
+  "ayirici": [
+   {
+    "terim": "FAD",
+    "aciklama": "Süksinat dehidrojenazın kovalent bağlı kofaktörü"
+   },
+   {
+    "terim": "FADH2",
+    "aciklama": "Elektron transport zincirine giriş yapar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::02. Sitrik Asit Döngüsü (TCA / Krebs) ve Glukoneogenez",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

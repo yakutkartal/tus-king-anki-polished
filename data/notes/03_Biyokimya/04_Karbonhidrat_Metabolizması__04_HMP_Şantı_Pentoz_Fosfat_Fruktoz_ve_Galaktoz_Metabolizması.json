@@ -1,0 +1,1290 @@
+[
+ {
+  "id": "TK-FIZ-1C8E5FCF",
+  "anki_guid": "N;QgnW)yk=",
+  "upstream_nid": 1793887954807,
+  "status": "raw",
+  "text": "Diyabetik hastalarda hiperglisemi durumunda, lenslerde biriken ve ozmotik basıncı artırarak katarakt oluşumuna yol açan poliol yolu ürünü {{c1::Sorbitol::Şeker alkolü}}dür.",
+  "spot": "Aldoz redüktaz enzimi glukozu sorbitole dönüştürür; sorbitol hücre dışına çıkamaz ve su çeker.",
+  "ayirici": [
+   {
+    "terim": "Mannoz",
+    "aciklama": "Heksoz şeker"
+   },
+   {
+    "terim": "Galaktoz",
+    "aciklama": "Galaktokinaz eksikliğinde birikir"
+   }
+  ],
+  "kodlama": "Diyabet + Lens = Sorbitol birikimi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::04. HMP Şantı (Pentoz Fosfat), Fruktoz ve Galaktoz Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::04_HMP_Şantı_Pentoz_Fosfat_Fruktoz_ve_Galaktoz_Metabolizması",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-A85F8929",
+  "anki_guid": "e+P1TNhEK?",
+  "upstream_nid": 1793892025032,
+  "status": "raw",
+  "text": "Pentoz fosfat yolunda transketolaz enziminin kofaktörü olarak görev yapan ve eksikliğinde yolun işleyişinin aksadığı vitamin türevi {{c1::Tiamin pirofosfat::Koenzim}}'dir.",
+  "spot": "Tiamin pirofosfat, transketolaz enziminin kofaktörü olarak pentoz fosfat yolunun işleyişini sağlar.",
+  "ayirici": [
+   {
+    "terim": "B6 Vitamini",
+    "aciklama": "Transaminasyon reaksiyonlarında kofaktör olarak görev yapar."
+   },
+   {
+    "terim": "Biyotin",
+    "aciklama": "Karboksilasyon reaksiyonlarında kofaktör olarak görev yapar."
+   }
+  ],
+  "kodlama": "Tiamin eksikliği = Beriberi ve Wernicke-Korsakoff sendromu.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::04. HMP Şantı (Pentoz Fosfat), Fruktoz ve Galaktoz Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::04_HMP_Şantı_Pentoz_Fosfat_Fruktoz_ve_Galaktoz_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-48535391",
+  "anki_guid": "PY@X*n~0RY",
+  "upstream_nid": 1793897650948,
+  "status": "raw",
+  "text": "Heksoz monofosfat yolunun hız kısıtlayıcı ve ilk enzimi {{c1::Glukoz-6-fosfat dehidrogenaz::Enzim}} olarak bilinir.",
+  "spot": "Glukoz-6-fosfat dehidrogenaz, pentoz fosfat yolunun ilk basamağını katalizleyerek hücreyi oksidatif hasardan koruyan NADPH'ı üretir.",
+  "ayirici": [
+   {
+    "terim": "Transketolaz",
+    "aciklama": "Pentoz fosfat yolunda tiamin pirofosfat (TPP) kullanan non-oksidatif enzimdir."
+   },
+   {
+    "terim": "Glukokinaz",
+    "aciklama": "Karaciğerde glukozun hücre içinde tutulmasını sağlayan yüksek Km'li enzimdir."
+   }
+  ],
+  "kodlama": "G6PD = NADPH üretimi ve antioksidan savunma",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::04. HMP Şantı (Pentoz Fosfat), Fruktoz ve Galaktoz Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::04_HMP_Şantı_Pentoz_Fosfat_Fruktoz_ve_Galaktoz_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-807A3F12",
+  "anki_guid": "B.KRs<`]?z",
+  "upstream_nid": 1793898522173,
+  "status": "raw",
+  "text": "Pentoz fosfat yolağının non-oksidatif fazında transketolaz ve transaldolaz reaksiyonları sonucu oluşan ara ürünlerden biri {{c1::Eritroz-4-fosfat::Karbonhidrat}}'tır.",
+  "spot": "Non-oksidatif faz, glikolitik ara ürünlerin geri dönüşümünü sağlar.",
+  "ayirici": [
+   {
+    "terim": "NADPH",
+    "aciklama": "Oksidatif faz ürünü"
+   },
+   {
+    "terim": "Ribüloz-5-fosfat",
+    "aciklama": "Oksidatif faz ürünü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::04. HMP Şantı (Pentoz Fosfat), Fruktoz ve Galaktoz Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::04_HMP_Şantı_Pentoz_Fosfat_Fruktoz_ve_Galaktoz_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-0E0201C2",
+  "anki_guid": "gP`:=eKQXi",
+  "upstream_nid": 1793898621734,
+  "status": "raw",
+  "text": "Pentoz fosfat yolunun ana ürünü olan NADPH, yağ asidi sentezi, steroid sentezi ve glutatyonun indirgenmesi gibi süreçlerde kullanılırken {{c1::serotonin::Molekül}} sentezinde doğrudan görev almaz.",
+  "spot": "NADPH, biyosentetik reaksiyonlarda indirgeyici güç olarak kullanılır.",
+  "ayirici": [
+   {
+    "terim": "Hidrojen peroksit",
+    "aciklama": "Glutatyon peroksidaz ile temizlenir"
+   },
+   {
+    "terim": "Nitrik oksit",
+    "aciklama": "NADPH gerektirir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::04. HMP Şantı (Pentoz Fosfat), Fruktoz ve Galaktoz Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::04_HMP_Şantı_Pentoz_Fosfat_Fruktoz_ve_Galaktoz_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-03AFBA06",
+  "anki_guid": "rz4-Pu(?m:",
+  "upstream_nid": 1793898731902,
+  "status": "raw",
+  "text": "Aldoz redüktaz enzimi, glukozu sorbitole dönüştürür ve lens, retina gibi dokularda {{c1::NADPH::Koenzim}} kullanarak çalışır.",
+  "spot": "Bu yolak, diyabetik komplikasyonların patogenezinde rol oynar.",
+  "ayirici": [
+   {
+    "terim": "Sorbitol",
+    "aciklama": "Ozmotik hasar yapar"
+   },
+   {
+    "terim": "Galaktitol",
+    "aciklama": "Galaktozemide birikir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::04. HMP Şantı (Pentoz Fosfat), Fruktoz ve Galaktoz Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::04_HMP_Şantı_Pentoz_Fosfat_Fruktoz_ve_Galaktoz_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-0686ECB3",
+  "anki_guid": "E+~mO./o`[",
+  "upstream_nid": 1793916146900,
+  "status": "raw",
+  "text": "Pentoz fosfat yolu, {{c1::yağ asidi::Biyomolekül}} sentezi için gerekli olan NADPH'ın en önemli kaynağıdır.",
+  "spot": "Sitozolde gerçekleşen bu yol, nükleotit sentezi için riboz-5-fosfat sağlar.",
+  "ayirici": [
+   {
+    "terim": "Steroid sentezi",
+    "aciklama": "NADPH gerektirir."
+   },
+   {
+    "terim": "Detoksifikasyon",
+    "aciklama": "Sitokrom P450 sistemi NADPH kullanır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::04. HMP Şantı (Pentoz Fosfat), Fruktoz ve Galaktoz Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::04_HMP_Şantı_Pentoz_Fosfat_Fruktoz_ve_Galaktoz_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-7DC290F0",
+  "anki_guid": "Kao/][tRcz",
+  "upstream_nid": 1793916146934,
+  "status": "raw",
+  "text": "Pentoz fosfat yolunun non-oksidatif fazında {{c1::transketolaz::Enzim / Metabolit / Molekül}} enzimi, şeker fosfatları arasında karbon transferi yapar.",
+  "spot": "Bu basamakta kofaktör olarak tiamin pirofosfat (TPP) kullanılır.",
+  "ayirici": [
+   {
+    "terim": "Reaksiyon",
+    "aciklama": "Geri dönüşümlü bir süreçtir."
+   },
+   {
+    "terim": "Fonksiyon",
+    "aciklama": "Riboz-5-fosfatın glikolitik ara ürünlere dönüşümü."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::04. HMP Şantı (Pentoz Fosfat), Fruktoz ve Galaktoz Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::04_HMP_Şantı_Pentoz_Fosfat_Fruktoz_ve_Galaktoz_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-5C977816",
+  "anki_guid": "IdFqh>9>S[",
+  "upstream_nid": 1793916168426,
+  "status": "raw",
+  "text": "Glukoz-6-fosfat dehidrojenaz eksikliğinde eritrositlerde NADPH üretimi azaldığı için {{c1::glutatyon::Molekül}} redükte formda tutulamaz ve hemolitik anemi gelişir.",
+  "spot": "Redükte glutatyon eksikliği, eritrosit membranındaki lipitlerin peroksidasyonuna ve Heinz cisimciklerinin oluşumuna yol açar.",
+  "ayirici": [
+   {
+    "terim": "Heinz Cisimcikleri",
+    "aciklama": "Denatüre hemoglobin çökeltileridir."
+   },
+   {
+    "terim": "Hemoliz",
+    "aciklama": "Membran bütünlüğünün bozulması sonucu oluşur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::04. HMP Şantı (Pentoz Fosfat), Fruktoz ve Galaktoz Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::04_HMP_Şantı_Pentoz_Fosfat_Fruktoz_ve_Galaktoz_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-7713B2B2",
+  "anki_guid": "D?<J@TNM4<",
+  "upstream_nid": 1793916168460,
+  "status": "raw",
+  "text": "Pentoz fosfat yolunun non-oksidatif evresinde üretilen beş karbonlu şekerler arasında {{c1::riboz-5-fosfat::Molekül}}, ribüloz-5-fosfat ve ksilüloz-5-fosfat bulunur.",
+  "spot": "Bu şekerler nükleotid sentezi veya glikolitik ara ürünlere dönüşüm için kullanılır.",
+  "ayirici": [
+   {
+    "terim": "Riboz-5-fosfat",
+    "aciklama": "Nükleik asit sentezi için temel öncüdür."
+   },
+   {
+    "terim": "Ksilüloz-5-fosfat",
+    "aciklama": "Pentoz fosfat yolunun regülasyonunda rol oynar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::04. HMP Şantı (Pentoz Fosfat), Fruktoz ve Galaktoz Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::04_HMP_Şantı_Pentoz_Fosfat_Fruktoz_ve_Galaktoz_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-0FFA2ABC",
+  "anki_guid": "cB;[0YsN/l",
+  "upstream_nid": 1793916168482,
+  "status": "raw",
+  "text": "Pentoz fosfat yolu, glikolizden farklı olarak {{c1::CO2::Molekül}} çıkışının olduğu oksidatif bir evre içerir.",
+  "spot": "Oksidatif evrede 6-fosfoglukonat dehidrojenaz reaksiyonu ile dekarboksilasyon gerçekleşir.",
+  "ayirici": [
+   {
+    "terim": "Oksidatif Evre",
+    "aciklama": "NADPH üretimi gerçekleşir."
+   },
+   {
+    "terim": "Non-oksidatif Evre",
+    "aciklama": "Karbon iskeleti yeniden düzenlenir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::04. HMP Şantı (Pentoz Fosfat), Fruktoz ve Galaktoz Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::04_HMP_Şantı_Pentoz_Fosfat_Fruktoz_ve_Galaktoz_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-749C2C31",
+  "anki_guid": "jS6sECIFR<",
+  "upstream_nid": 1793916168505,
+  "status": "raw",
+  "text": "Pentoz fosfat yolu, hücrede {{c1::NADPH::Koenzim}} ihtiyacı arttığında (örneğin lipogenez sırasında) hızlanır.",
+  "spot": "NADPH, yağ asidi sentezi, kolesterol sentezi ve steroid hormon sentezi gibi redüktif biyosentez yollarında kullanılır.",
+  "ayirici": [
+   {
+    "terim": "NADPH",
+    "aciklama": "Anabolik yolların ana indirgeyicisidir."
+   },
+   {
+    "terim": "NADH",
+    "aciklama": "Genellikle katabolik yollarda ATP üretimi için kullanılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::04. HMP Şantı (Pentoz Fosfat), Fruktoz ve Galaktoz Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::04_HMP_Şantı_Pentoz_Fosfat_Fruktoz_ve_Galaktoz_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-3B85FAE9",
+  "anki_guid": "J-@nIcJFXB",
+  "upstream_nid": 1793916168535,
+  "status": "raw",
+  "text": "Glukoz-6-fosfat dehidrojenaz eksikliği olan hastalarda {{c1::fava fasulyesi::Besin}} tüketimi hemolitik krizi tetikleyebilir.",
+  "spot": "Bu besinlerde bulunan oksidan maddeler, eritrositlerdeki glutatyon depolarını tüketerek hemolize neden olur.",
+  "ayirici": [
+   {
+    "terim": "Favizm",
+    "aciklama": "G6PD eksikliğinde görülen klinik tablo."
+   },
+   {
+    "terim": "Oksidan Stres",
+    "aciklama": "Eritrosit membranını zayıflatır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::04. HMP Şantı (Pentoz Fosfat), Fruktoz ve Galaktoz Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::04_HMP_Şantı_Pentoz_Fosfat_Fruktoz_ve_Galaktoz_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-DC4B8619",
+  "anki_guid": "rPHx:IJT1m",
+  "upstream_nid": 1793916187079,
+  "status": "raw",
+  "text": "İnülin, sadece {{c1::fruktoz::Şeker}} birimlerinden oluşan bir homopolisakkarittir.",
+  "spot": "İnülin, fruktoz birimlerinden oluşan ve böbrek fonksiyon testlerinde kullanılan bir homopolisakkarittir.",
+  "ayirici": [
+   {
+    "terim": "Glikojen",
+    "aciklama": "Glukoz birimlerinden oluşan hayvansal depo polisakkarittir."
+   },
+   {
+    "terim": "Nişasta",
+    "aciklama": "Glukoz birimlerinden oluşan bitkisel depo polisakkarittir."
+   }
+  ],
+  "kodlama": "İnülin = Fruktoz zinciri (İnülin-Fruktoz).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::04. HMP Şantı (Pentoz Fosfat), Fruktoz ve Galaktoz Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::04_HMP_Şantı_Pentoz_Fosfat_Fruktoz_ve_Galaktoz_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-5CD187E1",
+  "anki_guid": "lH7,vbdfGj",
+  "upstream_nid": 1793916187131,
+  "status": "raw",
+  "text": "Glukoz-6-fosfat dehidrojenaz eksikliği, eritrositlerde {{c1::NADPH::Koenzim}} seviyesinin azalmasına ve oksidatif strese karşı duyarlılığa yol açar.",
+  "spot": "G6PD eksikliği, NADPH üretimini azaltarak eritrositleri oksidatif hasara karşı savunmasız bırakır.",
+  "ayirici": [
+   {
+    "terim": "Pirüvat kinaz eksikliği",
+    "aciklama": "Eritrositlerde ATP eksikliği ile hemolize yol açar."
+   },
+   {
+    "terim": "Herediter sferositoz",
+    "aciklama": "Membran protein defekti ile hemolize yol açar."
+   }
+  ],
+  "kodlama": "G6PD = NADPH yok, Heinz cisimciği, hemoliz.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::04. HMP Şantı (Pentoz Fosfat), Fruktoz ve Galaktoz Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::04_HMP_Şantı_Pentoz_Fosfat_Fruktoz_ve_Galaktoz_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-BC12BFF6",
+  "anki_guid": "c5rS$C+BpL",
+  "upstream_nid": 1793916249894,
+  "status": "raw",
+  "text": "Fruktoz metabolizmasında, fruktozu fruktoz-1-fosfata çeviren ve glikolizden bağımsız çalışan enzim {{c1::fruktokinaz::Enzim / Metabolit / Molekül}}tir.",
+  "spot": "Fruktokinaz, fruktozu glikoliz basamaklarını atlayarak doğrudan fruktoz-1-fosfata çeviren hızlı bir enzimdir.",
+  "ayirici": [
+   {
+    "terim": "Heksokinaz",
+    "aciklama": "Fruktozu fruktoz-6-fosfata çevirir ancak fruktoz için afinitesi düşüktür."
+   },
+   {
+    "terim": "Aldolaz B",
+    "aciklama": "Fruktoz-1-fosfatı parçalayan enzimdir, eksikliği intoleransa yol açar."
+   }
+  ],
+  "kodlama": "Fruktokinaz = Fruktoz-1-fosfat (F-1-P)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::04. HMP Şantı (Pentoz Fosfat), Fruktoz ve Galaktoz Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::04_HMP_Şantı_Pentoz_Fosfat_Fruktoz_ve_Galaktoz_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-AB44903F",
+  "anki_guid": "LN/ma{FvK!",
+  "upstream_nid": 1793916249904,
+  "status": "raw",
+  "text": "Sorbitolün fruktoza dönüşümünü sağlayan ve karaciğer, over ve seminal veziküllerde yüksek oranda bulunan enzim {{c1::sorbitol dehidrojenaz::Enzim / Metabolit / Molekül}}tir.",
+  "spot": "Sorbitol dehidrojenaz, sorbitolü fruktoza çevirerek hücre içi ozmotik basıncı dengeleyen bir enzimdir.",
+  "ayirici": [
+   {
+    "terim": "Aldoz redüktaz",
+    "aciklama": "Glukozu sorbitole çevirerek birikime neden olan enzimdir."
+   },
+   {
+    "terim": "Laktat dehidrojenaz",
+    "aciklama": "Pirüvatı laktata çeviren, redoks dengesini sağlayan enzimdir."
+   }
+  ],
+  "kodlama": "Sorbitol dehidrojenaz = Fruktoz üretimi (S-F)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::04. HMP Şantı (Pentoz Fosfat), Fruktoz ve Galaktoz Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::04_HMP_Şantı_Pentoz_Fosfat_Fruktoz_ve_Galaktoz_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-22CFA450",
+  "anki_guid": "FErV9}!(Ql",
+  "upstream_nid": 1793916249954,
+  "status": "raw",
+  "text": "Esansiyel fruktozüri, {{c1::fruktokinaz::Enzim / Metabolit / Molekül}} eksikliği sonucu idrarda fruktoz atılımı ile karakterize benign bir durumdur.",
+  "spot": "Fruktokinaz eksikliği, fruktozun metabolize edilemeyip idrarla atılmasına neden olan klinik olarak sessiz bir durumdur.",
+  "ayirici": [
+   {
+    "terim": "Herediter fruktoz intoleransı",
+    "aciklama": "Aldolaz B eksikliği ile ağır hipoglisemi yapar."
+   },
+   {
+    "terim": "Galaktozemi",
+    "aciklama": "Galaktoz-1-fosfat üridil transferaz eksikliği ile ağır seyreder."
+   }
+  ],
+  "kodlama": "Esansiyel fruktozüri = İdrarda fruktoz (Benign)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::04. HMP Şantı (Pentoz Fosfat), Fruktoz ve Galaktoz Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::04_HMP_Şantı_Pentoz_Fosfat_Fruktoz_ve_Galaktoz_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-87E02823",
+  "anki_guid": "Abdy)CsP,=",
+  "upstream_nid": 1793916249987,
+  "status": "raw",
+  "text": "Diyabetik hastalarda aldoz redüktaz aktivitesinin artışı, {{c1::glutatyon::Antioksidan}} seviyelerinin azalmasına ve oksidatif strese neden olur.",
+  "spot": "Aldoz redüktaz aktivitesi, NADPH tüketerek glutatyonun indirgenmiş formunu azaltır ve oksidatif hasarı artırır.",
+  "ayirici": [
+   {
+    "terim": "Glutatyon peroksidaz",
+    "aciklama": "Glutatyonu kullanarak hidrojen peroksidi temizleyen enzimdir."
+   },
+   {
+    "terim": "Glukoz-6-fosfat dehidrojenaz",
+    "aciklama": "NADPH üreterek glutatyonu koruyan enzimdir."
+   }
+  ],
+  "kodlama": "NADPH azlığı = Glutatyon tükenmesi = Oksidatif stres",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::04. HMP Şantı (Pentoz Fosfat), Fruktoz ve Galaktoz Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::04_HMP_Şantı_Pentoz_Fosfat_Fruktoz_ve_Galaktoz_Metabolizması",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-39778772",
+  "anki_guid": "kGdor]g=6$",
+  "upstream_nid": 1793916270057,
+  "status": "raw",
+  "text": "Yağ asidi sentezinde NADPH gereksinimi temel olarak {{c1::pentoz fosfat yolu::Metabolik Yolak}} ve {{c2::malik enzim::Enzim}} tarafından karşılanır.",
+  "spot": "Sitozolik NADPH, yağ asidi zincirinin uzaması sırasında gerçekleşen redüksiyon basamakları için zorunludur.",
+  "ayirici": [
+   {
+    "terim": "G6PDH",
+    "aciklama": "Pentoz fosfat yolunun hız kısıtlayıcı enzimi."
+   },
+   {
+    "terim": "Malik Enzim",
+    "aciklama": "Malatı pirüvata çevirirken NADPH üretir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::04. HMP Şantı (Pentoz Fosfat), Fruktoz ve Galaktoz Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::04_HMP_Şantı_Pentoz_Fosfat_Fruktoz_ve_Galaktoz_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-8EBFD33F",
+  "anki_guid": "uTxFYt:`Vl",
+  "upstream_nid": 1793917319608,
+  "status": "raw",
+  "text": "Eritrositlerde {{c1::transketolaz::Enzim / Metabolit / Molekül}} aktivitesinin ölçülmesi, vücuttaki {{c2::tiamin::Vitamin}} düzeyinin fonksiyonel göstergesi olarak kullanılır.",
+  "spot": "Tiamin pirofosfat, pentoz fosfat yolunda transketolaz enziminin zorunlu kofaktörüdür; eksikliğinde enzim aktivitesi belirgin şekilde azalır.",
+  "ayirici": [
+   {
+    "terim": "Tiamin Eksikliği",
+    "aciklama": "Beriberi ve Wernicke-Korsakoff sendromu ile karakterizedir."
+   },
+   {
+    "terim": "Transketolaz",
+    "aciklama": "Pentoz fosfat yolunun non-oksidatif fazında görev alır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::04. HMP Şantı (Pentoz Fosfat), Fruktoz ve Galaktoz Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::04_HMP_Şantı_Pentoz_Fosfat_Fruktoz_ve_Galaktoz_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-4F702578",
+  "anki_guid": "fWcvFcQ23p",
+  "upstream_nid": 1793961031611,
+  "status": "raw",
+  "text": "Glikoz-6-fosfat dehidrojenaz (G6PD) eksikliği olan hastalarda, {{c1::oksidan::Kimyasal özellik}} potansiyeli yüksek olan sülfonamidler ve primakin gibi ilaçlar {{c2::hemolitik anemi::Klinik tablo / Hastalık}} riskini artırır.",
+  "spot": "G6PD eksikliğinde glutatyon rejenerasyonu bozulduğu için, ilaç kaynaklı oksidatif stres eritrosit membran hasarına ve hemolize yol açar.",
+  "ayirici": [
+   {
+    "terim": "Nitrofurantoin",
+    "aciklama": "G6PD eksikliğinde dikkatli kullanılmalı"
+   },
+   {
+    "terim": "Fenilhidralazin",
+    "aciklama": "Hemoliz yapabilen diğer ajan"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::04. HMP Şantı (Pentoz Fosfat), Fruktoz ve Galaktoz Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::04_HMP_Şantı_Pentoz_Fosfat_Fruktoz_ve_Galaktoz_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-5A80821A",
+  "anki_guid": "cjOZ{_0CoS",
+  "upstream_nid": 1793961151965,
+  "status": "raw",
+  "text": "Glikoz-6-fosfat dehidrojenaz (G6PD) eksikliği olan bireylerde {{c1::primakin::İlaç / Reseptör / Etki}} kullanımı şiddetli hemolitik anemiye yol açar.",
+  "spot": "Oksidatif stresle tetiklenen hemoliz, NADPH eksikliği nedeniyle eritrosit membranını hızla parçalar.",
+  "ayirici": [
+   {
+    "terim": "Sülfonamidler",
+    "aciklama": "G6PD eksikliğinde hemolizi tetikleyen diğer önemli ilaç grubudur."
+   },
+   {
+    "terim": "Nitrofurantoin",
+    "aciklama": "G6PD eksikliğinde hemoliz riski taşıyan bir diğer antibiyotiktir."
+   }
+  ],
+  "kodlama": "Primakin = P-R-I-M (Palyatif değil, Riskli İlaç, Mutlaka bak)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::04. HMP Şantı (Pentoz Fosfat), Fruktoz ve Galaktoz Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::04_HMP_Şantı_Pentoz_Fosfat_Fruktoz_ve_Galaktoz_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-764A10FE",
+  "anki_guid": "vx}Z23Y2Iz",
+  "upstream_nid": 1794002791869,
+  "status": "raw",
+  "text": "Eritrositlerde heksoz-monofosfat yolağının ilk reaksiyonunu katalizleyen ve hücreyi oksidatif strese karşı koruyan temel NADPH kaynağı olan enzim {{c1::glukoz-6-fosfat dehidrogenaz::Enzim}} eksikliğinde X'e bağlı geçiş gösteren {{c2::akut intravasküler hemoliz::Hastalık tablosu}} tetiklenebilir.",
+  "spot": "G6PD eksikliği, NADPH yetersizliği nedeniyle eritrositlerin oksidatif hasara uğramasına ve hemolize yol açar.",
+  "ayirici": [
+   {
+    "terim": "İnfeksiyonlar",
+    "aciklama": "G6PD eksikliğinde hemolizi en sık tetikleyen etkendir."
+   },
+   {
+    "terim": "Antimalaryaller",
+    "aciklama": "Primakin, tafenokin ve klorokin hemoliz yapabilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::04. HMP Şantı (Pentoz Fosfat), Fruktoz ve Galaktoz Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::04_HMP_Şantı_Pentoz_Fosfat_Fruktoz_ve_Galaktoz_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-CFD3DDAA",
+  "anki_guid": "bv#`D1H#iK",
+  "upstream_nid": 1794005420149,
+  "status": "raw",
+  "text": "Diyabetik komplikasyon patogenezinde {{c1::aldoz redüktaz::Enzim}} aktivitesi, glukozu {{c2::sorbitol::Metabolit}} yapısına çevirerek hücre içi ozmotik stres oluşturur.",
+  "spot": "Sorbitol birikimi hücre içi antioksidan kapasiteyi azaltarak doku hasarına yol açar.",
+  "ayirici": [
+   {
+    "terim": "Protein kinaz C",
+    "aciklama": "TGF-beta üzerinden fibrozisi artırır"
+   },
+   {
+    "terim": "İleri glikasyon ürünleri",
+    "aciklama": "Protein yapısını bozarak inflamasyon başlatır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::04. HMP Şantı (Pentoz Fosfat), Fruktoz ve Galaktoz Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::04_HMP_Şantı_Pentoz_Fosfat_Fruktoz_ve_Galaktoz_Metabolizması",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-D1E3862B",
+  "anki_guid": "wols1?^MR:",
+  "upstream_nid": 1794007651608,
+  "status": "raw",
+  "text": "Tiamin eksikliğinin kesin tanısı için {{c1::eritrosit transketolaz::Pediatrik sendrom / Bulgular}} aktivitesinin düşüklüğü ve yüksek idrar glioksilat seviyesi gösterilir.",
+  "spot": "Tiamin eksikliği eritrosit transketolaz enzim aktivitesini azaltarak karbonhidrat metabolizmasını ve nöral iletimi bozar.",
+  "ayirici": [
+   {
+    "terim": "B6 eksikliği",
+    "aciklama": "Sideroblastik anemi ve konvülsiyon ile karakterize nörolojik tablodur."
+   },
+   {
+    "terim": "B12 eksikliği",
+    "aciklama": "Subakut kombine dejenerasyon ve megaloblastik anemi ile seyreder."
+   }
+  ],
+  "kodlama": "Tiamin = T-amin (Transketolaz aktivitesi azalır).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::04. HMP Şantı (Pentoz Fosfat), Fruktoz ve Galaktoz Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::04_HMP_Şantı_Pentoz_Fosfat_Fruktoz_ve_Galaktoz_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-0723C214",
+  "anki_guid": "d.[o,VK^L/",
+  "upstream_nid": 1794010081839,
+  "status": "raw",
+  "text": "{{c1::Galaktozemi::Pediatrik sendrom / Bulgular}} hastalarında {{c2::Galaktoz-1-Fosfat Üridiltransferaz::Pediatrik sendrom / Bulgular}} eksikliği, yenidoğanda E. coli sepsisi ve katarakt ile prezente olur.",
+  "spot": "Galaktoz-1-fosfat birikimi karaciğer, böbrek ve beyin dokusunda toksik etki gösterir.",
+  "ayirici": [
+   {
+    "terim": "Galaktozemi",
+    "aciklama": "E. coli sepsisi riski"
+   },
+   {
+    "terim": "Herediter Fruktoz İntoleransı",
+    "aciklama": "Fruktoz alımı sonrası hipoglisemi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::04. HMP Şantı (Pentoz Fosfat), Fruktoz ve Galaktoz Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::04_HMP_Şantı_Pentoz_Fosfat_Fruktoz_ve_Galaktoz_Metabolizması",
+   "tus_king::08_Pediatri::03_Genetik_ve_Kalıtsal_Metabolizma_Hastalıkları::02_Aminoasit_Organik_Asit_Üre_Döngüsü_ve_Karbonhidrat_Metabolizma_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-446D5B91",
+  "anki_guid": "rjyTW[CIr`",
+  "upstream_nid": 1794010351644,
+  "status": "raw",
+  "text": "{{c1::Esansiyel fruktozüri::Pediatrik sendrom / Bulgular}}'nda {{c2::fruktokinaz::Pediatrik sendrom / Bulgular}} eksikliği vardır ve klinik olarak asemptomatiktir.",
+  "spot": "Fruktoz metabolize edilemez ancak alternatif yollarla vücuttan atılır.",
+  "ayirici": [
+   {
+    "terim": "Herediter fruktoz intoleransı",
+    "aciklama": "Semptomatik, karaciğer yetmezliği"
+   },
+   {
+    "terim": "Galaktozemi",
+    "aciklama": "Katarakt, karaciğer yetmezliği"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::04. HMP Şantı (Pentoz Fosfat), Fruktoz ve Galaktoz Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::04_HMP_Şantı_Pentoz_Fosfat_Fruktoz_ve_Galaktoz_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-6FD2799B",
+  "anki_guid": "GntypO(KN$",
+  "upstream_nid": 1794010621767,
+  "status": "raw",
+  "text": "G6PD eksikliğinde {{c1::NADPH::Molekül}} üretilemediği için eritrositler oksidan stresle karşılaşınca {{c2::Heinz cisimcikleri::Patolojik Yapı}} oluşur ve hemoliz gelişir.",
+  "spot": "G6PD, glutatyonun redükte kalmasını sağlayan NADPH kaynağıdır; eksikliğinde hemoglobin okside olur.",
+  "ayirici": [
+   {
+    "terim": "Favizm",
+    "aciklama": "Bakla yenmesi sonrası ağır hemoliz"
+   },
+   {
+    "terim": "Tanı",
+    "aciklama": "Enzim düzeyi ölçümü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::04. HMP Şantı (Pentoz Fosfat), Fruktoz ve Galaktoz Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::04_HMP_Şantı_Pentoz_Fosfat_Fruktoz_ve_Galaktoz_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-38AE3AD9",
+  "anki_guid": "zD|mkr@u%`",
+  "upstream_nid": 1794053148236,
+  "status": "raw",
+  "text": "Yağ asidi sentezinde gereken indirgeyici güç (NADPH) temel olarak pentoz fosfat yolunda görev yapan {{c1::Glukoz-6-fosfat dehidrojenaz::Enzim / Metabolit / Molekül}} ve {{c2::6-fosfoglukonolakton dehidrojenaz::Enzim / Metabolit / Molekül}} enzimleri vasıtasıyla sağlanır.",
+  "spot": "Pentoz fosfat yolu sitozolde gerçekleşir ve üretilen NADPH molekülleri lipit ile kolesterol biyosentezindeki indirgeme basamaklarında tüketilir.",
+  "ayirici": [
+   {
+    "terim": "G6PD",
+    "aciklama": "Pentoz fosfat yolunun hız kısıtlayıcı ilk enzimidir."
+   },
+   {
+    "terim": "6-fosfoglukonolakton dehidrojenaz",
+    "aciklama": "İkinci NADPH üreten basamaktır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::04. HMP Şantı (Pentoz Fosfat), Fruktoz ve Galaktoz Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::04_HMP_Şantı_Pentoz_Fosfat_Fruktoz_ve_Galaktoz_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-9C6761B0",
+  "anki_guid": "h-mM`D^vc0",
+  "upstream_nid": 1794053385978,
+  "status": "raw",
+  "text": "{{c1::İnülin::Polisakkarit}}, {{c2::fruktoz::Monosakkarit}} polimeri olup insan vücudunda sindirilemediği için böbrek fonksiyon testlerinde kullanılır.",
+  "spot": "İnülin, vücutta metabolize edilmediği için glomerüler filtrasyon hızını ölçmekte kullanılır.",
+  "ayirici": [
+   {
+    "terim": "Kreatinin",
+    "aciklama": "Endojen olarak üretilen ve GFR ölçümünde kullanılan maddedir."
+   },
+   {
+    "terim": "PAH",
+    "aciklama": "Renal plazma akımını ölçmek için kullanılan maddedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::04. HMP Şantı (Pentoz Fosfat), Fruktoz ve Galaktoz Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::04_HMP_Şantı_Pentoz_Fosfat_Fruktoz_ve_Galaktoz_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-3BA8CE45",
+  "anki_guid": "y`/]xUPKP/",
+  "upstream_nid": 1794053459970,
+  "status": "raw",
+  "text": "TCA döngüsü dışındaki {{c1::Pentoz fosfat yolu::Metabolik Yol}} ve {{c2::Üre döngüsü::Metabolik Yol}} elektron transport zinciri için doğrudan elektron kaynağı değildir.",
+  "spot": "Bu yollar biyosentetik veya atık uzaklaştırma süreçleri olup, TCA döngüsü gibi doğrudan NADH/FADH2 üretimi ile solunum zincirini beslemezler.",
+  "ayirici": [
+   {
+    "terim": "Pentoz fosfat yolu",
+    "aciklama": "NADPH üretimi"
+   },
+   {
+    "terim": "Üre döngüsü",
+    "aciklama": "Amonyak detoksifikasyonu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::04. HMP Şantı (Pentoz Fosfat), Fruktoz ve Galaktoz Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::04_HMP_Şantı_Pentoz_Fosfat_Fruktoz_ve_Galaktoz_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-4B554C4B",
+  "anki_guid": "k[@#5Y>{{6",
+  "upstream_nid": 1794058025748,
+  "status": "raw",
+  "text": "Aspirin, sülfonamid veya primakin alımı sonrasında akut intravasküler hemoliz gelişimine neden olan enzim eksikliği {{c1::glikoz-6-fosfat dehidrogenaz (G6PD)::Enzim}}, bu durumun tetiklediği metabolik yol ise {{c2::pentoz fosfat yolağı::Metabolik Yol}} üzerindeki NADPH üretim yetersizliğidir.",
+  "spot": "Eritrosit içi oksidatif stresi kaldıramayan glutatyon depoları tükenir ve Heinz cisimcikleri oluşarak hemoliz başlar.",
+  "ayirici": [
+   {
+    "terim": "Favizm",
+    "aciklama": "Bakla alımı ile tetiklenen klasik tablodur."
+   },
+   {
+    "terim": "Piruvat kinaz eksikliği",
+    "aciklama": "Ekstravasküler hemoliz ve kronik non-sferositik anemi yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::04. HMP Şantı (Pentoz Fosfat), Fruktoz ve Galaktoz Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::04_HMP_Şantı_Pentoz_Fosfat_Fruktoz_ve_Galaktoz_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-FF114300",
+  "anki_guid": "vORrt[Qs$/",
+  "upstream_nid": 1794673434315,
+  "status": "raw",
+  "text": "G6PD eksikliği ve HbH hastalığında eritrosit içinde {{c1::heinz cisimciği::Morfolojik bulgu}} izlenir.",
+  "spot": "Oksidan hasara uğrayan hemoglobin moleküllerinin çöreklenerek eritrosit zar tutunmasıyla oluşur.",
+  "ayirici": [
+   {
+    "terim": "Howell-Jolly",
+    "aciklama": "Nükleer artık"
+   },
+   {
+    "terim": "Basofilik noktalama",
+    "aciklama": "RNA kalıntısı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::04. HMP Şantı (Pentoz Fosfat), Fruktoz ve Galaktoz Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::04_HMP_Şantı_Pentoz_Fosfat_Fruktoz_ve_Galaktoz_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-F8EDA5E7",
+  "anki_guid": "e<ONj=%|cW",
+  "upstream_nid": 1794673434447,
+  "status": "raw",
+  "text": "Glukoz-6-fosfat dehidrogenaz (G6PD) eksikliği olan hastalarda, oksidatif stresi artıran antimalaryal ilaçlar kullanıldığında en sık gelişen hematolojik komplikasyon {{c1::akut hemolitik anemi::Hematolojik Patoloji}}dir.",
+  "spot": "NADPH yetersizliği nedeniyle eritrositlerin indirgenmiş glutatyon üretememesi ve serbest radikallerle parçalanması.",
+  "ayirici": [
+   {
+    "terim": "Akut Hemolitik Anemi",
+    "aciklama": "Heinz cisimcikleri ve eritrosit yıkımı"
+   },
+   {
+    "terim": "Kemik İliği Aplazisi",
+    "aciklama": "Hücre üretiminin durması"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::04. HMP Şantı (Pentoz Fosfat), Fruktoz ve Galaktoz Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::04_HMP_Şantı_Pentoz_Fosfat_Fruktoz_ve_Galaktoz_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-6E071DDF",
+  "anki_guid": "ok]KbTeCF?",
+  "upstream_nid": 1794673434470,
+  "status": "raw",
+  "text": "İnsan vücudunda fizyolojik pH'a en yakın pKa değerine sahip olan ve hücre içi tamponlamada kritik rol oynayan sistem {{c1::fosfat::Tampon Sistemi}} tamponudur.",
+  "spot": "H2PO4- / HPO4-2 çifti, yaklaşık 6.86 pKa değeri ile fizyolojik pH (7.4) civarında etkili bir tamponlama sağlar.",
+  "ayirici": [
+   {
+    "terim": "Bikarbonat Sistemi",
+    "aciklama": "Ekstraselüler sıvıda baskındır."
+   },
+   {
+    "terim": "Protein Sistemi",
+    "aciklama": "Hemoglobin ve plazma proteinleri ile tamponlama yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::04. HMP Şantı (Pentoz Fosfat), Fruktoz ve Galaktoz Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::04_HMP_Şantı_Pentoz_Fosfat_Fruktoz_ve_Galaktoz_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-377C067C",
+  "anki_guid": "j@9~fXE/oL",
+  "upstream_nid": 1794673435243,
+  "status": "raw",
+  "text": "Diyabetik hastalarda lens, retina ve periferik sinirlerde glukozun sorbitole dönüşümünü katalizleyen enzim {{c1::aldoz redüktaz::Enzim}}tir.",
+  "spot": "Aldoz redüktaz, yüksek glukoz seviyelerinde glukozu sorbitole çevirerek dokularda ozmotik stres ve hasar oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Sorbitol dehidrojenaz",
+    "aciklama": "Sorbitolü fruktoza çevirerek hücreden atılmasını kolaylaştıran enzimdir."
+   },
+   {
+    "terim": "Heksokinaz",
+    "aciklama": "Glukozu glukoz-6-fosfata çevirerek glikolize sokan ana enzimdir."
+   }
+  ],
+  "kodlama": "Diyabetik komplikasyonlar = Sorbitol birikimi + Ozmotik hasar",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::04. HMP Şantı (Pentoz Fosfat), Fruktoz ve Galaktoz Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::04_HMP_Şantı_Pentoz_Fosfat_Fruktoz_ve_Galaktoz_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-E08AE705",
+  "anki_guid": "M-kgEvWNt4",
+  "upstream_nid": 1794673435263,
+  "status": "raw",
+  "text": "Pentoz fosfat yolunda transketolaz enzimi için gerekli olan kofaktör {{c1::tiamin pirofosfat::Kofaktör}} molekülüdür.",
+  "spot": "Tiamin eksikliğinde transketolaz aktivitesi azalır, bu durum pentoz fosfat yolunun non-oksidatif evresini kısıtlar.",
+  "ayirici": [
+   {
+    "terim": "Tiamin (B1)",
+    "aciklama": "Eksikliğinde Wernicke-Korsakoff sendromu görülür."
+   },
+   {
+    "terim": "Transketolaz",
+    "aciklama": "İki karbonlu grupları transfer eder."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::04. HMP Şantı (Pentoz Fosfat), Fruktoz ve Galaktoz Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::04_HMP_Şantı_Pentoz_Fosfat_Fruktoz_ve_Galaktoz_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-1E182B1A",
+  "anki_guid": "N|$s),D~2j",
+  "upstream_nid": 1794673435490,
+  "status": "raw",
+  "text": "Pentoz fosfat yolunda glukoz 6-fosfat dehidrogenaz ve sitozolik malik enzim, {{c1::NADPH::Koenzim}} oluşumunu sağlayan temel basamakları katalizler.",
+  "spot": "NADPH, biyosentetik reaksiyonlar ve antioksidan savunma için gereklidir.",
+  "ayirici": [
+   {
+    "terim": "Gliseraldehit 3-fosfat dehidrogenaz",
+    "aciklama": "NADH üretir"
+   },
+   {
+    "terim": "Pentoz fosfat yolu",
+    "aciklama": "NADPH kaynağıdır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::04. HMP Şantı (Pentoz Fosfat), Fruktoz ve Galaktoz Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::04_HMP_Şantı_Pentoz_Fosfat_Fruktoz_ve_Galaktoz_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-3973D0A4",
+  "anki_guid": "ly#0bIBQ|b",
+  "upstream_nid": 1794673435524,
+  "status": "raw",
+  "text": "Pentoz fosfat yolunun oksidatif fazında, 6-fosfoglukonatın dekarboksilasyonu ile ribuloz-5-fosfatı oluşturan enzim {{c1::6-fosfoglukonat dehidrogenaz::Enzim}}'dır.",
+  "spot": "Bu reaksiyon NADPH üretimi ile sonuçlanan oksidatif bir basamaktır.",
+  "ayirici": [
+   {
+    "terim": "Transketolaz",
+    "aciklama": "Non-oksidatif faz"
+   },
+   {
+    "terim": "G6PD",
+    "aciklama": "İlk hız kısıtlayıcı basamak"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::04. HMP Şantı (Pentoz Fosfat), Fruktoz ve Galaktoz Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::04_HMP_Şantı_Pentoz_Fosfat_Fruktoz_ve_Galaktoz_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-05C1E7F2",
+  "anki_guid": "w_@vgwmy9)",
+  "upstream_nid": 1794673435557,
+  "status": "raw",
+  "text": "Hiperglisemik durumlarda glukozun poliol yoluna girmesiyle {{c1::aldoz redüktaz::Enzim}} aktivitesi artar ve oksidatif stres gelişir.",
+  "spot": "Aldoz redüktaz, glukozu sorbitole çevirirken NADPH tüketir, bu da glutatyon redüksiyonunu bozar.",
+  "ayirici": [
+   {
+    "terim": "Sorbitol dehidrogenaz",
+    "aciklama": "Sorbitolü fruktoza çevirir"
+   }
+  ],
+  "kodlama": "Aldoz redüktaz = Diyabetik komplikasyon.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::04. HMP Şantı (Pentoz Fosfat), Fruktoz ve Galaktoz Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::04_HMP_Şantı_Pentoz_Fosfat_Fruktoz_ve_Galaktoz_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-59627811",
+  "anki_guid": "pfcM>#qbxp",
+  "upstream_nid": 1794673435671,
+  "status": "raw",
+  "text": "Herediter fruktoz intoleransı, {{c1::aldolaz B::Enzim / Metabolit / Molekül}} enziminin genetik eksikliği sonucu ortaya çıkar.",
+  "spot": "Aldolaz B eksikliğinde fruktoz-1-fosfat birikir ve fosfat tükenmesine yol açar.",
+  "ayirici": [
+   {
+    "terim": "Fruktokinaz",
+    "aciklama": "Esansiyel fruktozüri."
+   },
+   {
+    "terim": "Aldolaz B",
+    "aciklama": "Herediter fruktoz intoleransı."
+   }
+  ],
+  "kodlama": "Aldolaz B = İntolerans",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::04. HMP Şantı (Pentoz Fosfat), Fruktoz ve Galaktoz Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::04_HMP_Şantı_Pentoz_Fosfat_Fruktoz_ve_Galaktoz_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-FAA67759",
+  "anki_guid": "x~Hv3JaHYI",
+  "upstream_nid": 1794673443490,
+  "status": "raw",
+  "text": "Metilen mavisi tedavisi sonrası hemolitik anemi gelişen bir hastada, metilen mavisinin redüksiyonu için gerekli olan NADPH'ı üretemeyen {{c1::glukoz-6-fosfat dehidrogenaz eksikliği::Pediatrik sendrom / Bulgular}} en olası altta yatan nedendir.",
+  "spot": "G6PD eksikliğinde oksidatif stres altında eritrositler parçalanır.",
+  "ayirici": [
+   {
+    "terim": "G6PD",
+    "aciklama": "Oksidatif stresle hemoliz"
+   },
+   {
+    "terim": "Pirüvat Kinaz",
+    "aciklama": "Glikoliz defekti"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::04. HMP Şantı (Pentoz Fosfat), Fruktoz ve Galaktoz Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::04_HMP_Şantı_Pentoz_Fosfat_Fruktoz_ve_Galaktoz_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-1F6A4F94",
+  "anki_guid": "ziW}2KoAtD",
+  "upstream_nid": 1794673448665,
+  "status": "raw",
+  "text": "Paratiroid hormon, böbreklerde {{c1::fosfat::İyon}} atılımını artırarak fosfatüriye neden olur.",
+  "spot": "Proksimal tübülde sodyum-fosfat kotransportörlerinin apikal membrandan çekilmesini sağlar.",
+  "ayirici": [
+   {
+    "terim": "Kalsiyum",
+    "aciklama": "Geri emilim artar"
+   },
+   {
+    "terim": "Fosfat",
+    "aciklama": "Geri emilim azalır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::04. HMP Şantı (Pentoz Fosfat), Fruktoz ve Galaktoz Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::04_HMP_Şantı_Pentoz_Fosfat_Fruktoz_ve_Galaktoz_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-DC0C732D",
+  "anki_guid": "wDR3c]1F;i",
+  "upstream_nid": 1794673450520,
+  "status": "raw",
+  "text": "Fruktoz metabolizmasında, fruktoz-1-fosfatı dihidroksiaseton fosfat ve gliseraldehite parçalayan enzim {{c1::aldolaz B::Fizyolojik mekanizma / Yapı}}tir.",
+  "spot": "Bu enzim fruktoz metabolizmasının hız kısıtlayıcı basamağıdır.",
+  "ayirici": [
+   {
+    "terim": "Aldolaz A",
+    "aciklama": "Glikolizde görev alır."
+   },
+   {
+    "terim": "Aldolaz B",
+    "aciklama": "Fruktoz metabolizmasında görev alır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::04. HMP Şantı (Pentoz Fosfat), Fruktoz ve Galaktoz Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::04_HMP_Şantı_Pentoz_Fosfat_Fruktoz_ve_Galaktoz_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-12260151",
+  "anki_guid": "ccX}xjw2n*",
+  "upstream_nid": 1794673450556,
+  "status": "raw",
+  "text": "Pentoz fosfat yolunun oksidatif olmayan fazında, {{c1::transketolaz::Fizyolojik mekanizma / Yapı}} enzimi kofaktör olarak tiamin pirofosfat (TPP) kullanır.",
+  "spot": "Bu enzim, iki karbonlu birimlerin transferini katalizleyerek pentoz fosfatları glikolitik ara ürünlere dönüştürür.",
+  "ayirici": [
+   {
+    "terim": "Tiamin eksikliği",
+    "aciklama": "Transketolaz aktivitesini düşürerek pentoz fosfat yolunu bozar."
+   },
+   {
+    "terim": "Transaldolaz",
+    "aciklama": "TPP gerektirmez."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::04. HMP Şantı (Pentoz Fosfat), Fruktoz ve Galaktoz Metabolizması",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::04_HMP_Şantı_Pentoz_Fosfat_Fruktoz_ve_Galaktoz_Metabolizması"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

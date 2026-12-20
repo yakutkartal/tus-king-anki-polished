@@ -1,0 +1,2687 @@
+[
+ {
+  "id": "TK-DAH-99FF2781",
+  "anki_guid": "HWp;>hW/X}",
+  "upstream_nid": 1793886787224,
+  "status": "raw",
+  "text": "Pulmoner emboli şüphesi olan hastalarda tanıda duyarlılığı en yüksek olan görüntüleme yöntemi {{c1::bilgisayarlı tomografi anjiyografi::Görüntüleme yöntemi}}dir.",
+  "spot": "Pulmoner arterlerdeki dolum defektlerinin doğrudan görüntülenmesi.",
+  "ayirici": [
+   {
+    "terim": "Takipne/Taşikardi",
+    "aciklama": "Embolinin klasik bulguları"
+   },
+   {
+    "terim": "Hemoptizi",
+    "aciklama": "Pulmoner infarktüs belirtisi"
+   }
+  ],
+  "kodlama": "BT Anjiyo = Pulmoner Embolide altın standart.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A7142CE1",
+  "anki_guid": "g`S]J/LUr-",
+  "upstream_nid": 1793887284910,
+  "status": "raw",
+  "text": "Yoğun bakım ünitesindeki hastalarda stres gastritine bağlı majör kanama riskini artıran iki temel bağımsız risk faktöründen biri koagülopati, diğeri {{c1::48 saatten uzun mekanik ventilasyon::Klinik Risk Faktörü}} desteğidir.",
+  "spot": "Mekanik ventilasyonun 48 saati aşması ve koagülopati varlığı stres ülseri profilaksisi için kesin mutlak endikasyon oluşturan ana risk etmenleridir.",
+  "ayirici": [
+   {
+    "terim": "Koagülopati & >48 saat ventilasyon",
+    "aciklama": "Primer majör risk faktörleri."
+   },
+   {
+    "terim": "Mukoza İskemisi",
+    "aciklama": "Hipotansiyon, metabolik asidoz ve hipotermi risk artırırken; normal/yüksek kan basıncı koruyucudur."
+   }
+  ],
+  "kodlama": "Stres gastriti majör kuralı: Kanama bozukluğu + 48 saat ventilatör",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-45E36453",
+  "anki_guid": "c}#SOK[wVn",
+  "upstream_nid": 1793887285045,
+  "status": "raw",
+  "text": "Areolada tedaviye dirençli ekzematöz ve ülsere lezyonla başvurup biyopsisinde epidermiste soluk sitoplazmalı, iri nukleoluslu hücresel infiltrasyon görülen tablo {{c1::Paget hastalığı::Meme Patolojisi}}'dır.",
+  "spot": "Meme başı Paget hastalığında, alttaki duktuslarda yer alan karsinom hücreleri (Paget hücreleri) lakuna hatlar boyunca meme başı epidermisine göç eder.",
+  "ayirici": [
+   {
+    "terim": "Paget Hastalığı",
+    "aciklama": "Meme başı epidermisinde soluk sitoplazmalı, büyük çekirdekçikli Paget hücreleri ile karakterizedir."
+   },
+   {
+    "terim": "Fibroadenom",
+    "aciklama": "Benign stromal ve epitelyal proliferasyonlu mobil kitle."
+   },
+   {
+    "terim": "Medüller karsinom",
+    "aciklama": "Belirgin lenfositik infiltrat içeren insitu bileşeni az invaziv karsinom."
+   }
+  ],
+  "kodlama": "Meme başı ekzeması + Soluk iri hücreler = Paget.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-544AC5C9",
+  "anki_guid": "LP,C#,iLpA",
+  "upstream_nid": 1793888674856,
+  "status": "raw",
+  "text": "Amerikan Anesteziyoloji Derneği (ASA) sınıflamasına göre, ameliyat edilmediği takdirde yaşamını sürdürmesi beklenmeyen, çok ağır yandaş hastalığı olan hasta {{c1::ASA-5::Sınıflandırma}} kategorisinde yer alır.",
+  "spot": "ASA sınıflaması hastanın operasyon öncesi fiziksel durumunu ve mortalite riskini öngörmek için kullanılır.",
+  "ayirici": [
+   {
+    "terim": "ASA-1",
+    "aciklama": "Sağlıklı hasta."
+   },
+   {
+    "terim": "ASA-4",
+    "aciklama": "Yaşamı tehdit eden sistemik hastalık."
+   }
+  ],
+  "kodlama": "ASA 5 = Moribund hasta.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-09B3D93B",
+  "anki_guid": "E&yy@-vGN6",
+  "upstream_nid": 1793889154902,
+  "status": "raw",
+  "text": "Gaucher hastalığında glukoserebrozidlerin birikmesine neden olan eksik enzim {{c1::beta-glukozidaz::Enzim / Metabolit / Molekül}} yapısıdır.",
+  "spot": "Lizozomal bir enzim olan beta-glukozidaz eksikliğinde glukoserebrozid parçalanamaz ve makrofajlarda birikir.",
+  "ayirici": [
+   {
+    "terim": "Hekzosaminidaz A",
+    "aciklama": "Tay-Sachs hastalığı"
+   },
+   {
+    "terim": "Alfa-galaktozidaz",
+    "aciklama": "Fabry hastalığı"
+   }
+  ],
+  "kodlama": "Gaucher = Glukozidaz.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-98638847",
+  "anki_guid": "kG/DOz}OnC",
+  "upstream_nid": 1793889850652,
+  "status": "raw",
+  "text": "IGF-1, TGF-beta, PDGF ve askorbik asit kollajen sentezini uyarırken, {{c1::İnterferon-gama::Sitokin}} kollajen sentezini baskılayıcı etki gösterir.",
+  "spot": "Fibroblast aktivasyonu ve kollajen gen ekspresyonu regülasyonu.",
+  "ayirici": [
+   {
+    "terim": "Askorbik asit",
+    "aciklama": "Prolin ve lizin hidroksilasyonu için kofaktördür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-429390CB",
+  "anki_guid": "p(._mA?$}-",
+  "upstream_nid": 1793889850694,
+  "status": "raw",
+  "text": "Travma öyküsü olan ve mamografide spiküler uzantılar ile mikrokalsifikasyon gösteren sert meme kitlelerinde, maligniteyi taklit edebilen en önemli ayırıcı tanı {{c1::yağ nekrozu::Klinik tanı / Belirteç / Tedavi}} olmalıdır.",
+  "spot": "Travma sonrası yağ dokusunun hasar görmesi ve buna bağlı gelişen inflamatuar süreç, radyolojik olarak meme kanseri ile karışabilen kitleler oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Sklerozan adenozis",
+    "aciklama": "Benign meme hastalığıdır."
+   },
+   {
+    "terim": "Radial skar",
+    "aciklama": "Malignite riski taşır."
+   }
+  ],
+  "kodlama": "Travma + Sert kitle + Spiküler görüntü = Yağ nekrozu.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::01_Hücre_Hasarı_İnflamasyon_Onarım_ve_Hemodinamik_Bozukluklar::01_Hücresel_Adaptasyonlar_Hücre_Hasarı_Nekroz_Apoptoz_ve_Birikimler",
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-9010BBFB",
+  "anki_guid": "Md:%h(33;8",
+  "upstream_nid": 1793889850700,
+  "status": "raw",
+  "text": "Ultrasonografide tamamen kistik olduğu ve solid komponent içermediği doğrulanan basit meme kistlerinde ilk ve en uygun yaklaşım {{c1::iğne ile kistin boşaltılması::Tedavi Yöntemi}} işlemidir.",
+  "spot": "Basit kistler genellikle semptomatikse aspire edilir; aspiratın kanlı olması veya kistin tekrarlaması durumunda ileri tetkik gerekir.",
+  "ayirici": [
+   {
+    "terim": "Eksizyonel biyopsi",
+    "aciklama": "Solid kitlelerde tercih edilir."
+   },
+   {
+    "terim": "İnsizyonel biyopsi",
+    "aciklama": "Genellikle büyük malign şüpheli kitlelerde yapılır."
+   }
+  ],
+  "kodlama": "Basit kist = Aspirasyon.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A424F85D",
+  "anki_guid": "j}s~Mhc2L%",
+  "upstream_nid": 1793897490976,
+  "status": "raw",
+  "text": "Kilo kaybı, anemi, disfaji ve tekrarlayan kusmalar üst GİS endoskopisi için {{c1::alarm::Klinik durum}} semptomları kabul edilirken, izole bulantı acil endoskopi endikasyonu değildir.",
+  "spot": "Alarm semptomları malignite veya ciddi yapısal patolojileri dışlamak için endoskopi gerektirir.",
+  "ayirici": [
+   {
+    "terim": "Disfaji",
+    "aciklama": "Obstrüksiyon şüphesi"
+   },
+   {
+    "terim": "Anemi",
+    "aciklama": "Gizli kanama şüphesi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-9C687BE8",
+  "anki_guid": "l<HD-${dCn",
+  "upstream_nid": 1793897490981,
+  "status": "raw",
+  "text": "Peptik ülser perforasyonunda prognozu belirleyen temel faktörler arasında hastanın yaşı, başvuru anındaki hemodinamik durum ve {{c1::semptom süresi::Zaman}} yer alırken, ameliyat süresi doğrudan bir prognostik belirteç değildir.",
+  "spot": "Perforasyon sonrası geçen süre, peritoneal kontaminasyonun derecesini belirler.",
+  "ayirici": [
+   {
+    "terim": "Hipotansiyon",
+    "aciklama": "Sepsis göstergesi"
+   },
+   {
+    "terim": "Perforasyon yeri",
+    "aciklama": "Gastrik vs duodenal prognoz farkı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-4A91DF27",
+  "anki_guid": "gW[>/&m7rA",
+  "upstream_nid": 1793897635140,
+  "status": "raw",
+  "text": "Sigara içen kadınlarda tekrarlayan meme başı çevresi inflamasyonu ve duktal ektazi ile seyreden tablo {{c1::periduktal mastit::Klinik tanı / Belirteç / Tedavi}} olarak tanımlanır.",
+  "spot": "Periduktal mastit, sigara içimi ile ilişkili keratinizan skuamöz metaplazi sonucu laktiferöz duktusların tıkanması ve periareolar obstrüktif inflamasyonla karakterize tablodur.",
+  "ayirici": [
+   {
+    "terim": "Periduktal mastit",
+    "aciklama": "Sigara içen genç kadınlarda periareolar kitle, fistül ve meme başı çekintisi yapan benign obstrüktif tablodur."
+   },
+   {
+    "terim": "Granülomatöz mastit",
+    "aciklama": "Gebelik ve emzirme öyküsü olan kadınlarda görülen, otoimmün veya enfeksiyöz kökenli otoreaktif lobüler granulomatöz inflamasyondur."
+   },
+   {
+    "terim": "Duktal ektazi",
+    "aciklama": "Paröz, multipar yaşlı kadınlarda duktus dilatasyonu ve yeşil-kahverengi meme başı akıntısı ile seyreden steril inflamasyondur."
+   }
+  ],
+  "kodlama": "Sigara + Periareolar fistül/kitle + Laktiferöz kanalda skuamöz metaplazi = Periduktal Mastit!",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-B07F7E77",
+  "anki_guid": "PIY)E<@E[2",
+  "upstream_nid": 1793898010993,
+  "status": "raw",
+  "text": "Semptomatik periferik arter hastalığında, fosfodiesteraz-3 inhibitörü etkisiyle vazodilatasyon ve antiagregan özellik göstererek yürüme mesafesini artıran ilaç {{c1::Silostazol::Klinik tanı / Belirteç / Tedavi}} grubudur.",
+  "spot": "Trombosit agregasyonunun inhibisyonu ve vasküler düz kas gevşemesi.",
+  "ayirici": [
+   {
+    "terim": "İlgili Ayırıcı Kavram 1",
+    "aciklama": "Asetilsalisilik asit"
+   },
+   {
+    "terim": "İlgili Ayırıcı Kavram 2",
+    "aciklama": "HMG-KoA redüktaz inhibitörü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-103358F0",
+  "anki_guid": "sJ9fV&$bcd",
+  "upstream_nid": 1793898115112,
+  "status": "raw",
+  "text": "Standart HCC'den farklı olarak fibrolamellar varyant, genellikle genç erişkinlerde görülür ve {{c1::6-7. dekatlar::yaş grubu}} gibi ileri yaşlarda görülmesi beklenmez.",
+  "spot": "Genç hastalarda, siroz zemininde gelişmeyen, AFP düzeyi genellikle normal olan bir varyanttır.",
+  "ayirici": [
+   {
+    "terim": "Standart HCC",
+    "aciklama": "Siroz zemininde, yaşlı"
+   },
+   {
+    "terim": "Fibrolamellar HCC",
+    "aciklama": "Sirozsuz, genç"
+   }
+  ],
+  "kodlama": "Fibrolamellar = Genç hasta, iyi prognoz.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-CC212BEF",
+  "anki_guid": "HZEZQSY@I4",
+  "upstream_nid": 1793898215138,
+  "status": "raw",
+  "text": "İntraduktal papiller müsinöz neoplazmlar (IPMN) premalign potansiyel taşır ve zamanla {{c1::malign::Patolojik Durum}} transformasyon gösterebilir.",
+  "spot": "IPMN, pankreas ana duktusunda veya yan dallarında müsin salgılayan epitelin papiller proliferasyonu ile seyreden kistik neoplazmdır; duktal obstrüksiyon, yüksek müsin üretimi ve zamanla invaziv pankreas karsinomuna dönüşüm riski taşır.",
+  "ayirici": [
+   {
+    "terim": "Müsinöz kistik neoplazm (MKN)",
+    "aciklama": "Sıklıkla kadınlarda pankreas gövde/kuyruğunda görülür, ovarian stroma içerir ve duktal sistemle bağlantısı yoktur."
+   },
+   {
+    "terim": "Seröz kistik adenom",
+    "aciklama": "Pankreas baş/gövdesinde yerleşen, santral stellat skar ve mikrokistler içeren, malign potansiyeli olmayan benign kistik lezyondur."
+   },
+   {
+    "terim": "İntraduktal papiller müsinöz neoplazm (IPMN)",
+    "aciklama": "Pankreas ana kanalında genişleme ve papilla ampullasından müsin çıkışı (balık gözü görünümü) ile karakterize premalign lezyondur."
+   }
+  ],
+  "kodlama": "IPMN = Pankreas kanalı ile bağlantılı + Müsin üreten + Malignite potansiyeli yüksek kistik tümör.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-BEC9BBC7",
+  "anki_guid": "OwB5|Xz#(9",
+  "upstream_nid": 1793898292160,
+  "status": "raw",
+  "text": "Hastalık oluşmadan önce risk faktörlerini ortadan kaldırmayı hedefleyen uygulamalar {{c1::birincil koruma::Halk sağlığı}} kapsamında değerlendirilir.",
+  "spot": "Hastalık başlamadan önce risk faktörlerini yok ederek insidansı azaltmayı hedefler.",
+  "ayirici": [
+   {
+    "terim": "İkincil Koruma",
+    "aciklama": "Erken tanı ve tarama testleri ile hastalık yönetimi."
+   },
+   {
+    "terim": "Üçüncül Koruma",
+    "aciklama": "Rehabilitasyon ve komplikasyonların önlenmesi."
+   }
+  ],
+  "kodlama": "Birincil = Hastalık yok, risk faktörünü yok et.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-66FE4764",
+  "anki_guid": "L#rDz#Hrs@",
+  "upstream_nid": 1793898362408,
+  "status": "raw",
+  "text": "Desmoid tümörler histolojik olarak yoğun {{c1::fibroblast::Hücre Tipi}} demetleri ve fibröz stroma içerirler.",
+  "spot": "Lokal agresif seyirli, metastaz yapmayan ancak nüks oranı yüksek tümörlerdir.",
+  "ayirici": [
+   {
+    "terim": "Sporadik veya genetik",
+    "aciklama": "FAP sendromu ile ilişkili olabilir"
+   },
+   {
+    "terim": "Risk faktörleri",
+    "aciklama": "Gebelik ve östrojen maruziyeti"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-6C7C0DED",
+  "anki_guid": "Vzkgxxf-g",
+  "upstream_nid": 1793898582021,
+  "status": "raw",
+  "text": "Mamografi raporunda \"BIRADS 0\" kategorisi, mevcut görüntülerin yetersiz olduğunu ve {{c1::ek görüntüleme::Tanısal Yöntem}} yapılması gerektiğini ifade eder.",
+  "spot": "BIRADS 0 kategorisi, mevcut mamografik verilerin yetersiz olduğunu ve ek tetkik gerektiğini belirtir.",
+  "ayirici": [
+   {
+    "terim": "BIRADS 1",
+    "aciklama": "Negatif, normal mamografi bulgusu."
+   },
+   {
+    "terim": "BIRADS 2",
+    "aciklama": "Benign, kanser riski taşımayan bulgular."
+   }
+  ],
+  "kodlama": "0 = Oku (ek görüntüleme), 1 = Normal.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-69044275",
+  "anki_guid": "HdYDPuQUt4",
+  "upstream_nid": 1793898582029,
+  "status": "raw",
+  "text": "Meme patolojileri arasında invaziv kanser gelişme riski en düşük olan lezyon {{c1::intraduktal papillom::Klinik tanı / Belirteç / Tedavi}} olarak kabul edilir.",
+  "spot": "İntraduktal papillom, meme başı akıntısının en sık benign nedeni olup kanser riski düşüktür.",
+  "ayirici": [
+   {
+    "terim": "Duktal karsinoma in situ",
+    "aciklama": "Preinvaziv olup invaziv kansere dönüşme riski yüksektir."
+   },
+   {
+    "terim": "Lobüler karsinoma in situ",
+    "aciklama": "İnvaziv kanser için önemli bir risk belirtecidir."
+   }
+  ],
+  "kodlama": "Papillom = Akıntı yapar, kanser riski düşüktür.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::03_Meme_Patolojisi_Benign_Hastalıklar_ve_Meme_Karsinomları",
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-74890D56",
+  "anki_guid": "pS}k=qU~>#",
+  "upstream_nid": 1793898582053,
+  "status": "raw",
+  "text": "NSAİİ veya aspirin kullanan hastalarda statin grubu ilaçların kullanımı, peptik ülser ve kanama riskini {{c1::artırmaz::Risk Faktörü}}.",
+  "spot": "Statinlerin anti-inflamatuar etkileri, NSAİİ kaynaklı ülser riskini artırmaz, aksine koruyucu olabilir.",
+  "ayirici": [
+   {
+    "terim": "Kortikosteroidler",
+    "aciklama": "NSAİİ ile birlikte kullanıldığında ülser riskini belirgin artırır."
+   },
+   {
+    "terim": "SSRI grubu ilaçlar",
+    "aciklama": "NSAİİ ile birlikte kullanıldığında kanama riskini artırır."
+   }
+  ],
+  "kodlama": "Statin = Güvenli, NSAİİ ile etkileşmez.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-961671C8",
+  "anki_guid": "JV&U#GSoWU",
+  "upstream_nid": 1793898599102,
+  "status": "raw",
+  "text": "Karaciğerin en sık görülen benign solid lezyonu {{c1::hemanjiyom::Lezyon}} iken, ikinci en sık görülen lezyon {{c2::fokal nodüler hiperplazi::Lezyon}}'dir.",
+  "spot": "Adenomlarda malignite ve rüptür riski nedeniyle cerrahi yaklaşım daha agresif olabilir.",
+  "ayirici": [
+   {
+    "terim": "Adenom",
+    "aciklama": "Spontan rüptür riski taşır."
+   },
+   {
+    "terim": "FNH",
+    "aciklama": "Tipik santral skar ile karakterizedir."
+   }
+  ],
+  "kodlama": "FNH = Santral skar",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-6F41F8B7",
+  "anki_guid": "fFwQPSresi",
+  "upstream_nid": 1793898689098,
+  "status": "raw",
+  "text": "Hiperglisemik hastalarda sodyum değerini düzeltmek için her 100 mg/dL glukoz artışı için sodyum değerine {{c1::1,6::Katsayı}} mEq/L eklenerek hesaplama yapılır.",
+  "spot": "Hiperglisemiye bağlı ozmotik su geçişi sodyumu dilüe eder.",
+  "ayirici": [
+   {
+    "terim": "300 mg/dL glukoz",
+    "aciklama": "200 mg/dL bazal üstü"
+   },
+   {
+    "terim": "Düzeltme",
+    "aciklama": "128 + (2 * 1,6) = 131,2"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-32A371C0",
+  "anki_guid": "t9p.M,;IcY",
+  "upstream_nid": 1793898709117,
+  "status": "raw",
+  "text": "Semptomsuz, küçük boyutlu ve sesil adenomiyomatozis saptanan hastalarda en uygun yaklaşım {{c1::takip::Tedavi Yaklaşımı}} edilmesidir.",
+  "spot": "Adenomiyomatozis premalign bir lezyon değildir, semptom yoksa cerrahi endikasyon yoktur.",
+  "ayirici": [
+   {
+    "terim": "Kolesistektomi Endikasyonu",
+    "aciklama": "Semptomatik taşlar"
+   },
+   {
+    "terim": "Takip",
+    "aciklama": "Asemptomatik küçük lezyonlar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-B82F9036",
+  "anki_guid": "P+8W2c5Q&_",
+  "upstream_nid": 1793898925365,
+  "status": "raw",
+  "text": "Eklem yuvasını derinleştirerek temas alanını artıran fibröz kıkırdak yapı {{c1::labrum articulare::Fizyolojik mekanizma / Yapı}} olarak adlandırılır.",
+  "spot": "Labrum, eklem yüzeyini çevreleyen fibröz kıkırdak bir halkadır; eklem yuvasını derinleştirerek stabiliteyi artırır ve eklem yüzeyleri arasındaki temas alanını genişletir.",
+  "ayirici": [
+   {
+    "terim": "Labrum glenoidale",
+    "aciklama": "Articulatio humeri'de bulunur ve omuz ekleminin stabilitesini artırır."
+   },
+   {
+    "terim": "Labrum acetabuli",
+    "aciklama": "Articulatio coxae'de bulunur ve femur başının yuvaya tam oturmasını sağlar."
+   }
+  ],
+  "kodlama": "Labrum = 'L' harfi ile 'L'okasyon (yuva) derinleştirici olarak kodlanabilir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-B542BBFE",
+  "anki_guid": "fUwD-O48mk",
+  "upstream_nid": 1793957011624,
+  "status": "raw",
+  "text": "Meme biyopsisinde duktusların genişlediği, içerisinde proteinöz sekresyonların biriktiği ve çevresinde kronik inflamasyonun izlendiği durum {{c1::duktal ektazi::Lezyon}} olarak tanımlanır.",
+  "spot": "Duktusların dilatasyonu ve lümen içi sekresyon birikimi, duktal sistemin tıkanması ve buna bağlı gelişen periduktal inflamasyonla ilişkilidir.",
+  "ayirici": [
+   {
+    "terim": "Yağ nekrozu",
+    "aciklama": "Travma sonrası gelişir, köpüklü makrofajlar izlenir."
+   },
+   {
+    "terim": "Akut mastit",
+    "aciklama": "Akut inflamatuar hücre infiltrasyonu baskındır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-21A2A4F8",
+  "anki_guid": "E-Z&1eFQ&c",
+  "upstream_nid": 1793957011678,
+  "status": "raw",
+  "text": "Meme başı kanlı akıntısı olan hastalarda en olası tanı {{c1::intraduktal papillom::Lezyon}}'dur.",
+  "spot": "Duktus lümeni içinde gelişen, vasküler saplı epiteliyal proliferasyonun duktus duvarını irite etmesi sonucu kanama gelişir.",
+  "ayirici": [
+   {
+    "terim": "Duktal ektazi",
+    "aciklama": "Genellikle yeşilimsi veya koyu renkli akıntı yapar."
+   },
+   {
+    "terim": "Meme karsinomu",
+    "aciklama": "Kanlı akıntı ile prezente olabilir ancak papillom daha sıktır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::03_Meme_Patolojisi_Benign_Hastalıklar_ve_Meme_Karsinomları",
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-F798A2D3",
+  "anki_guid": "kGZMel3|[*",
+  "upstream_nid": 1793957011705,
+  "status": "raw",
+  "text": "Meme dokusunda radyolojik olarak 'popcorn' kalsifikasyonları ile karakterize, kapsüllü benign lezyon {{c1::fibroadenom::Tümör}}'dur.",
+  "spot": "Fibroadenom, meme dokusunun en sık görülen benign tümörü olup östrojen duyarlılığı ile karakterizedir.",
+  "ayirici": [
+   {
+    "terim": "Filoid Tümör",
+    "aciklama": "Yaprak yapılar gösterir ve daha hızlı büyür."
+   },
+   {
+    "terim": "İntraduktal Papillom",
+    "aciklama": "Genellikle kanlı meme başı akıntısı ile prezente olur."
+   }
+  ],
+  "kodlama": "Popcorn kalsifikasyon = Fibroadenomun involüsyonu.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::03_Meme_Patolojisi_Benign_Hastalıklar_ve_Meme_Karsinomları",
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-3F91F6D2",
+  "anki_guid": "h!%~ue`~Ec",
+  "upstream_nid": 1794007531606,
+  "status": "raw",
+  "text": "{{c1::Kız ergenlerde::Hasta Grubu}} meme dokusunda en sık görülen solid kitle {{c2::fibroadenom::Kitle Türü}} olarak bilinmektedir.",
+  "spot": "Fibroadenom düzgün sınırlı, lastikimsimobil ve ağrısız bir karakter gösterir; genellikle üst dış kadranda yerleşir.",
+  "ayirici": [
+   {
+    "terim": "İntraduktal papillom",
+    "aciklama": "Kanlı akıntı ile karakterizedir"
+   },
+   {
+    "terim": "Juvenil papillomatozis",
+    "aciklama": "Farklı bir histolojik lezyondur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::03_Meme_Patolojisi_Benign_Hastalıklar_ve_Meme_Karsinomları",
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-CB170ECA",
+  "anki_guid": "Cu6!!3u^=/",
+  "upstream_nid": 1794009971775,
+  "status": "raw",
+  "text": "Adölesan kızlarda en sık görülen meme kitlesi {{c1::fibroadenom::Kitle Tipi}} olup, genellikle {{c2::üst dış kadran::Lokalizasyon}} yerleşimli, mobil ve ağrısızdır.",
+  "spot": "Fibroadenomlar iyi huylu, iyi sınırlı ve hormon duyarlı kitlelerdir.",
+  "ayirici": [
+   {
+    "terim": "Fibroadenom",
+    "aciklama": "En sık adölesan meme kitlesi"
+   },
+   {
+    "terim": "Cystosarcoma phyllodes",
+    "aciklama": "Nadir görülen malign potansiyelli kitle"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::03_Meme_Patolojisi_Benign_Hastalıklar_ve_Meme_Karsinomları",
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-AB5028D9",
+  "anki_guid": "wiNc`BQQ.%",
+  "upstream_nid": 1794012301779,
+  "status": "raw",
+  "text": "İntravenöz potasyum replasmanı yapılırken periferik damar yolu kullanılması durumunda saatlik maksimum verilebilecek miktar {{c1::40 mEq::Doz Limiti}} sınırını geçmemelidir.",
+  "spot": "Yüksek konsantrasyonda potasyum infüzyonu damar duvarında skleroz ve ağrıya yol açabileceği için sıkı EKG monitorizasyonu gerektirir.",
+  "ayirici": [
+   {
+    "terim": "Günlük toplam doz",
+    "aciklama": "160 mEq sınırını aşmamalıdır."
+   },
+   {
+    "terim": "Maksimum hız",
+    "aciklama": "EKG monitorizasyonu ile saatte 40 mEq aşılmamalıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-240BA9BA",
+  "anki_guid": "i=f>Mq@*T9",
+  "upstream_nid": 1794012751607,
+  "status": "raw",
+  "text": "Fibroblastlar için en güçlü kemotaktik faktör olarak bilinen ve trombositlerden salgılanan büyüme faktörü {{c1::PDGF::Sitokin}} iken, fibroblastik kollajen sentezini ve matriks üretimini en güçlü artıran sitokin {{c2::TGF-beta::Sitokin}}'dir.",
+  "spot": "PDGF hücre göçünü uyarırken, TGF-beta ekstraselüler matriks ve kollajen birikimini doğrudan stimüle eder.",
+  "ayirici": [
+   {
+    "terim": "PDGF",
+    "aciklama": "Trombosit kökenli güçlü kemotaktik faktördür."
+   },
+   {
+    "terim": "TGF-beta",
+    "aciklama": "Matriks sentezini artıran ana sitokindir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-7EC82B28",
+  "anki_guid": "NE0=@q)=0l",
+  "upstream_nid": 1794012841802,
+  "status": "raw",
+  "text": "Dissemine intravasküler koagülasyon tablosunda tüketim koagülasyonu nedeniyle {{c1::fibrinojen::Koagülasyon Faktörü}} ve trombosit düzeyleri düşerken laboratuvarda {{c2::Fibrin Yıkım Ürünleri (FYÜ)::Laboratuvar Belirteci}} artışı saptanır.",
+  "spot": "Yaygın damar içi pıhtılaşma tablosunda pıhtılaşma faktörleri hızla tükenerek ciddi kanamalara neden olur.",
+  "ayirici": [
+   {
+    "terim": "TTP",
+    "aciklama": "Normal koagülasyon testleri ve belirgin nörolojik bulgular ile karakterizedir."
+   },
+   {
+    "terim": "İTP",
+    "aciklama": "Sadece izole trombositopeni görülür ve pıhtılaşma faktörleri tamamen normaldir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-F98F426A",
+  "anki_guid": "fOux.p8ps_",
+  "upstream_nid": 1794012992084,
+  "status": "raw",
+  "text": "Karbonmonoksit zehirlenmelerinde hastanın teninin normalden açık ve pembe renkte görünmesi, gazın {{c1::hemoglobine::Klinik Molekül}} yüksek afinitesiyle bağlanarak karboksihemoglobin oluşturmasından kaynaklanır.",
+  "spot": "Oksijenin dokulara salınımını engelleyen ve hücresel solunumu bozan sistemik bir toksisitedir.",
+  "ayirici": [
+   {
+    "terim": "Kalp Yetersizliği",
+    "aciklama": "Siyanoz veya solukluk yapar, pembe renk görülmez."
+   },
+   {
+    "terim": "Elektrik Çarpması",
+    "aciklama": "Farklı cilt bulguları oluşturur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-7AA809B4",
+  "anki_guid": "Ou:-L+MuYu",
+  "upstream_nid": 1794013051585,
+  "status": "raw",
+  "text": "Meme dokusunun hiç gelişmeyerek yok olması durumu {{c1::amasti::Meme Anomalisi}} olarak adlandırılırken, aksesuar meme dokusunun bulunması durumu {{c2::polimasti::Meme Anomalisi}} olarak tanımlanır.",
+  "spot": "Konjenital meme anomalileri arasında en sık görüleni aksesuar meme başı varlığı olan politeledir.",
+  "ayirici": [
+   {
+    "terim": "Amasti",
+    "aciklama": "Hiç meme dokusu bulunmamasıdır."
+   },
+   {
+    "terim": "Polimasti",
+    "aciklama": "Aksesuar meme dokusu varlığıdır."
+   },
+   {
+    "terim": "Ateli",
+    "aciklama": "Meme başının gelişmemesidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-DF9FC337",
+  "anki_guid": "xo*mVegKr3",
+  "upstream_nid": 1794013051589,
+  "status": "raw",
+  "text": "Kırk yaş üstü kadınlarda semptomu olmayan meme kanseri taraması için en etkin ve ilk yapılması gereken radyolojik tetkik {{c1::bilateral mamografi::Radyoloji}} yöntemidir.",
+  "spot": "Mamografi, palpabl hale gelmeden erken dönemde mikrokalsifikasyonları saptayarak erken tanı sağlar.",
+  "ayirici": [
+   {
+    "terim": "Kendi kendine meme muayenesi",
+    "aciklama": "Tarama yöntemidir ancak mamografi kadar erken tanısal üstünlüğü yoktur."
+   },
+   {
+    "terim": "Meme ultrasonografisi",
+    "aciklama": "Taramada rutin tek başına kullanılmaz."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-4BF0AB1F",
+  "anki_guid": "P^{Dx/r=4`",
+  "upstream_nid": 1794013051594,
+  "status": "raw",
+  "text": "Mamografi raporlama sisteminde yetersiz değerlendirme ve ek inceleme gereksinimi durumunu belirten kategori {{c1::BIRADS 0::Radyoloji Kategorisi}} iken, negatif bulguları ifade eden kategori {{c2::BIRADS 1::Radyoloji Kategorisi}}dir.",
+  "spot": "BI-RADS ortak dili, meme lezyonlarının standardizasyonunu ve malignite risk sınıflandırmasını sağlar.",
+  "ayirici": [
+   {
+    "terim": "BIRADS 2",
+    "aciklama": "Benign bulgular, yıllık rutin takip."
+   },
+   {
+    "terim": "BIRADS 3",
+    "aciklama": "Olası benign bulgular, kısa aralıklı kontrol."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-62D48D85",
+  "anki_guid": "JU2_2/_S]+",
+  "upstream_nid": 1794013051599,
+  "status": "raw",
+  "text": "Mamografide malignite açısından yüksek olasılık (>%95) içeren ve doğrudan biyopsi endikasyonu koyduran kategori {{c1::BIRADS 5::Radyoloji Kategorisi}} olarak raporlanır.",
+  "spot": "BI-RADS 5 lezyonlarda doku tanısı için kalın iğne (Tru-Cut) biyopsisi şarttır.",
+  "ayirici": [
+   {
+    "terim": "BIRADS 4",
+    "aciklama": "Düşük, orta veya yüksek malignite olasılığı (doku tanısı gerekir)."
+   },
+   {
+    "terim": "BIRADS 6",
+    "aciklama": "Patolojik olarak kanıtlanmış malignite."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-02FFABD4",
+  "anki_guid": "FaX>AUO/UZ",
+  "upstream_nid": 1794013051608,
+  "status": "raw",
+  "text": "Mamografide saptanan muhtemelen benign (kanser riski <%2) lezyonlarda en uygun yaklaşım {{c1::6 ay sonra kontrol::Klinik Yaklaşım}} veya {{c2::iki yıllık süre için 6 aylık mamografi::Klinik Yaklaşım}} takibidir.",
+  "spot": "BI-RADS 3 lezyonlar kısa aralıklarla yakın takip edilerek malignite dönüşümü açısından izlenir.",
+  "ayirici": [
+   {
+    "terim": "Yıllık rutin takip",
+    "aciklama": "BIRADS 1 ve 2 için uygundur."
+   },
+   {
+    "terim": "Biyopsi",
+    "aciklama": "BIRADS 4 ve 5 için endikedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-E3D4462F",
+  "anki_guid": "LMdmT)z,-i",
+  "upstream_nid": 1794013051613,
+  "status": "raw",
+  "text": "Mamografide primer kanser bulgusu olarak kabul edilen ve maligniteyi doğrudan düşündüren kalsifikasyon tipi {{c1::saçılmış mikrokalsifikasyonlar::Radyoloji Bulgusu}} ve {{c2::spiküler uzantılı lezyon::Radyoloji Bulgusu}}dur.",
+  "spot": "Küme oluşturmuş, pleomorfik ve ince lineer mikrokalsifikasyonlar malignite şüphesini artırır.",
+  "ayirici": [
+   {
+    "terim": "Küresel kalsifikasyon",
+    "aciklama": "Genellikle benign karakterlidir."
+   },
+   {
+    "terim": "Yumurta kabuğu kalsifikasyon",
+    "aciklama": "Benign lezyonları düşündürür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-2D738648",
+  "anki_guid": "z]_RGJUKHW",
+  "upstream_nid": 1794013051623,
+  "status": "raw",
+  "text": "Mamografide malignite açısından şüpheli mikrokalsifikasyon bulunan ve ele gelmeyen lezyonlarda total eksizyon için {{c1::stereotaktik mamografi::Radyolojik Girişim}} eşliğinde {{c2::tel ile işaretleme::Radyolojik Girişim}} yöntemi uygulanır.",
+  "spot": "Bu yöntem, cerrahın lezyonun yerini tam olarak saptamasını ve güvenli eksizyon yapmasını sağlar.",
+  "ayirici": [
+   {
+    "terim": "Rutin insizyon",
+    "aciklama": "Ele gelmeyen lezyonlarda yetersiz kalır."
+   },
+   {
+    "terim": "İğne aspirasyonu",
+    "aciklama": "Kalsifikasyon eksizyonunda kullanılmaz."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-A8AAECF8",
+  "anki_guid": "K5SgMmQ4J`",
+  "upstream_nid": 1794013051627,
+  "status": "raw",
+  "text": "Yetersiz değerlendirme ve ek inceleme ihtiyacı bildiren BI-RADS kategorisi {{c1::0::BI-RADS Kategori}} iken, malignite açısından yüksek olasılık (>%95) bildiren kategori {{c2::5::BI-RADS Kategori}}dir.",
+  "spot": "BI-RADS sistemi radyologlar ve klinisyenler arasında ortak bir dil oluşturarak tedavi yönetimini standardize eder.",
+  "ayirici": [
+   {
+    "terim": "BIRADS 1",
+    "aciklama": "Negatif bulgu."
+   },
+   {
+    "terim": "BIRADS 2",
+    "aciklama": "Benign bulgu."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-67E41F1D",
+  "anki_guid": "N3k!!y%eA3",
+  "upstream_nid": 1794013081798,
+  "status": "raw",
+  "text": "Mamografide saptanan mikrokalsifikasyonlar ve non-palpabl şüpheli lezyonlar için en uygun yaklaşım {{c1::tel ile işaretleme sonrasında eksizyonel biyopsi::Cerrahi yaklaşım}} yapılmasıdır.",
+  "spot": "Ele gelmeyen lezyonlarda radyoloji eşliğinde tel yerleştirilerek lezyonun tam olarak çıkarılması sağlanır.",
+  "ayirici": [
+   {
+    "terim": "Tru-cut biyopsi",
+    "aciklama": "Genellikle palpabl kitleler için uygundur."
+   },
+   {
+    "terim": "Takip",
+    "aciklama": "Mikrokalsifikasyonlar izlenemez."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-D5F4F907",
+  "anki_guid": "Q(EaBO&I19",
+  "upstream_nid": 1794013081824,
+  "status": "raw",
+  "text": "Adölesan ve genç kadınlarda en sık görülen benign meme tümörü {{c1::fibroadenom::Benign lezyon}} olarak bilinmektedir.",
+  "spot": "Fibroadenom hem epitel hem stromal elemanlar içeren, hareketli ve düzgün sınırları olan iyi huylu bir kitlektir.",
+  "ayirici": [
+   {
+    "terim": "Lipom",
+    "aciklama": "Meme dokusunda nadirdir."
+   },
+   {
+    "terim": "İntraduktal papillom",
+    "aciklama": "Daha çok ilerleyen yaşlarda akıntı ile görülür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::03_Meme_Patolojisi_Benign_Hastalıklar_ve_Meme_Karsinomları",
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-AF85C927",
+  "anki_guid": "De,Wh1c;33",
+  "upstream_nid": 1794013081829,
+  "status": "raw",
+  "text": "Genç hastada saptanan çapı {{c1::3 cm::Boyut kriteri}} üzerinde olan fibroadenomlar için cerrahi {{c2::eksizyon::Cerrahi yaklaşım}} uygulanması önerilir.",
+  "spot": "Büyük boyutlu fibroadenomlar dev fibroadenom olarak değerlendirilir ve malignite dışlamak veya kozmetik amaçla çıkarılır.",
+  "ayirici": [
+   {
+    "terim": "Takip",
+    "aciklama": "Küçük asemptomatik lezyonlarda tercih edilir."
+   },
+   {
+    "terim": "Mastektomi",
+    "aciklama": "Benign lezyonda yapılmaz."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::03_Meme_Patolojisi_Benign_Hastalıklar_ve_Meme_Karsinomları",
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-AFB89C7B",
+  "anki_guid": "M_|C#%hP-o",
+  "upstream_nid": 1794013081834,
+  "status": "raw",
+  "text": "Kadınlarda en sık görülen meme hastalığı ve ağrılı meme tablosu genellikle {{c1::fibrokistik hastalık::Benign lezyon}} olarak izlenir.",
+  "spot": "Hormonal dalgalanmalar meme dokusunda ağrılı nodüler fibrokistik değişikliklere yol açar.",
+  "ayirici": [
+   {
+    "terim": "Meme Kanseri",
+    "aciklama": "Genellikle ağrısız, sert ve fikse kitle şeklinde kendini gösterir."
+   },
+   {
+    "terim": "Mastit",
+    "aciklama": "Emzirme döneminde görülen akut enfeksiyöz ve ağrılı tablodur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-12E7721A",
+  "anki_guid": "eP:%putk>Z",
+  "upstream_nid": 1794013081839,
+  "status": "raw",
+  "text": "Tamamen kistik yapıda olan ve solid komponent içermeyen ağrısız meme kitlelerinde ilk tercih edilen yaklaşım {{c1::aspirasyon ve takip::Tedavi yaklaşımı}} şeklindedir.",
+  "spot": "Basit meme kistleri iğne ile boşaltılarak rahatlatılabilir ve sonrasında rutin takibe alınır.",
+  "ayirici": [
+   {
+    "terim": "Eksizyonel biyopsi",
+    "aciklama": "Basit kistler için gereksizdir."
+   },
+   {
+    "terim": "Radyofrekans",
+    "aciklama": "Kist tedavisinde kullanılmaz."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-D30E9262",
+  "anki_guid": "FlmrPeF/rK",
+  "upstream_nid": 1794013111597,
+  "status": "raw",
+  "text": "Meme ve ön göğüs duvarının yüzeyel venlerinin tromboflebit durumu {{c1::Mondor hastalığı::Cerrahi patoloji / Yaklaşım}} olarak tanımlanır ve kanser riski taşımaz.",
+  "spot": "Meme yüzeyel toplardamarlarının aseptik iltihabı deride gerginlik ve ip gibi sertlik yapar.",
+  "ayirici": [
+   {
+    "terim": "İnflamatuar Meme Kanseri",
+    "aciklama": "Ciltte portakal kabuğu görünümü yapan agresif tümördür."
+   },
+   {
+    "terim": "Periduktal Mastit",
+    "aciklama": "Meme başı çevresinde tekrarlayan apselerle karakterize enfeksiyondur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-6AEF27FC",
+  "anki_guid": "sETr9h1EWq",
+  "upstream_nid": 1794013111607,
+  "status": "raw",
+  "text": "Sarkom yapısında olan ve lenf nodu metastazı son derece nadir görüldüğü için rutin koltuk altı diseksiyonu gerektirmeyen meme tümörü {{c1::filloides tümör::Cerrahi patoloji / Yaklaşım}} olarak adlandırılır.",
+  "spot": "Hematolojik yolla metastaz yapabilen, stromal komponenti baskın büyük boyutlu kitleler oluşturabilen bir lezyondur.",
+  "ayirici": [
+   {
+    "terim": "Medüller karsinom",
+    "aciklama": "Epitelyal kökenlidir."
+   },
+   {
+    "terim": "Lobüler karsinom",
+    "aciklama": "Lenf nodu metastazı yapabilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::03_Meme_Patolojisi_Benign_Hastalıklar_ve_Meme_Karsinomları",
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-9C1BF04C",
+  "anki_guid": "k|$x`J+!%]",
+  "upstream_nid": 1794013111632,
+  "status": "raw",
+  "text": "Meme dokusunda ortasında yer alan nekroz ve dışarıya doğru yayılan hiperplazi odakları ile karakterize lezyon {{c1::radial skar::Meme Lezyonu}} olarak tanımlanır.",
+  "spot": "İnvasiv karsinoma benzeyen sklerozan yapıda bir lezyon olup mamografide spiküler uzantılar verebilir.",
+  "ayirici": [
+   {
+    "terim": "Duktal ektazi",
+    "aciklama": "Genişlemiş kanallardır."
+   },
+   {
+    "terim": "Papillom",
+    "aciklama": "Kanal içinde poliptir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::01_Hücre_Hasarı_İnflamasyon_Onarım_ve_Hemodinamik_Bozukluklar::01_Hücresel_Adaptasyonlar_Hücre_Hasarı_Nekroz_Apoptoz_ve_Birikimler",
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-6BA3525C",
+  "anki_guid": "d,u3]Lmt4Z",
+  "upstream_nid": 1794013141934,
+  "status": "raw",
+  "text": "Histolojik olarak meme kanseri riskini artırmayan benign lezyonlar arasında {{c1::duktal ektazi::Benign Lezyon}} ve {{c2::kistler::Benign Lezyon}} yer alır.",
+  "spot": "Histolojik incelemede kanser riskini artırmayan, riski 1 kat olan benign meme lezyonları",
+  "ayirici": [
+   {
+    "terim": "Atipik duktal hiperplazi",
+    "aciklama": "Orta riskli lezyondur"
+   },
+   {
+    "terim": "Lobüler karsinoma in situ",
+    "aciklama": "Yüksek riskli lezyondur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-0EFA4421",
+  "anki_guid": "by}5Qv=V:X",
+  "upstream_nid": 1794013171858,
+  "status": "raw",
+  "text": "Non-invaziv meme lezyonlarından duktal karsinoma in situ (DCIS) mamografide en sık {{c1::küme oluşturan kireçlenme::Radyoloji}} bulgusu ile kendini gösterir.",
+  "spot": "Kalsiyum birikimleri nekrotik duktal içeriğin mamografik olarak saptanmasını sağlar.",
+  "ayirici": [
+   {
+    "terim": "LCIS",
+    "aciklama": "Genellikle mamografide spesifik bulgu vermez"
+   },
+   {
+    "terim": "Asimetrik dansite",
+    "aciklama": "İnvaziv kitlelerde görülür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::03_Meme_Patolojisi_Benign_Hastalıklar_ve_Meme_Karsinomları",
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-E61EEE6F",
+  "anki_guid": "e^xG0>u1Qz",
+  "upstream_nid": 1794013201796,
+  "status": "raw",
+  "text": "Meme dokusunda tümör hücrelerinin lenf damarlarını tıkaması ve lenf akımının ters yönünde ilerlemesiyle oluşan deri bulgusuna {{c1::permeasyon::Yayılım mekanizması}} adı verilir ve bu mekanizma {{c2::portakal kabuğu::Cerrahi patoloji / Yaklaşım}} görünümüne neden olur.",
+  "spot": "Derideki ödem ve subkutan lenf damarlarının tıkanması peloid görünüm ile birlikte satelit deri nodüllerinin gelişimini tetikler.",
+  "ayirici": [
+   {
+    "terim": "Emboli",
+    "aciklama": "Kan yoluyla uzak organ metastazlarında görülen mekanizmadır."
+   },
+   {
+    "terim": "Koagülasyon nekrozu",
+    "aciklama": "İskemik doku harabiyetini tanımlar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-F5BC73A7",
+  "anki_guid": "B=40a_C+l=",
+  "upstream_nid": 1794013261805,
+  "status": "raw",
+  "text": "Premenopozal meme kanserli hastalarda östrojen düzeylerini baskılamak amacıyla kullanılan LHRH agonistlerinin prototipi {{c1::goserelin::Cerrahi patoloji / Yaklaşım}} veya {{c2::leuprolide::Cerrahi patoloji / Yaklaşım}} ajanlarıdır.",
+  "spot": "Premenopozal dönemde over fonksiyonlarını baskılayarak östrojen üretimini azaltmak için kullanılırlar.",
+  "ayirici": [
+   {
+    "terim": "Tamoksifen",
+    "aciklama": "Selektif östrojen reseptör modülatörü."
+   },
+   {
+    "terim": "Aromatase inhibitörleri",
+    "aciklama": "Sadece postmenopozal dönemde etkindir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-F1F87741",
+  "anki_guid": "M*E]03Xt&U",
+  "upstream_nid": 1794013291601,
+  "status": "raw",
+  "text": "Meme başı olduğu halde normal memenin gelişmemesi durumu {{c1::amazi::Klinik Terim}} olarak adlandırılır.",
+  "spot": "Meme gelişim anomalileri arasında yer alan amazi, meme parankimi ve dokusunun konjenital yokluğunu ifade eder.",
+  "ayirici": [
+   {
+    "terim": "Amastia",
+    "aciklama": "Meme başı dahil meme dokusunun yokluğu"
+   },
+   {
+    "terim": "Ateli",
+    "aciklama": "Sadece meme başının olmaması"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-9E4FA96F",
+  "anki_guid": "bQx%OzqA@+",
+  "upstream_nid": 1794013291621,
+  "status": "raw",
+  "text": "Elli yaş altı ve yoğun meme yapısına sahip premenopozal kadınlarda tarama amaçlı ilk tercih edilen görüntüleme yöntemi {{c1::dijital mamografi::Görüntüleme}} ve ultrasonografi kombinasyonudur.",
+  "spot": "Yoğun meme dokusunda dansite maskelemesi nedeniyle ultrasonografi mamografiye önemli bir tamamlayıcıdır.",
+  "ayirici": [
+   {
+    "terim": "MR",
+    "aciklama": "Yüksek riskli hastalarda tarama"
+   },
+   {
+    "terim": "Mamografi",
+    "aciklama": "40 yaş üstü rutin tarama"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-3E7B74FC",
+  "anki_guid": "v-N?No<<p@",
+  "upstream_nid": 1794013291636,
+  "status": "raw",
+  "text": "Meme fibroadenomlarının epitel içeriğinde gelişme olasılığı en yüksek olan malign neoplazm {{c1::lobüler karsinoma in situ::Cerrahi patoloji / Yaklaşım}} türüdür.",
+  "spot": "Fibroadenom zemininde nadiren de olsa in situ karsinomlar gelişebilir ve en sık lobüler tip görülür.",
+  "ayirici": [
+   {
+    "terim": "İnvaziv duktal karsinom",
+    "aciklama": "En sık genel meme kanseri"
+   },
+   {
+    "terim": "Lobüler CIS",
+    "aciklama": "Fibroadenom içinden çıkan en sık in situ lezyon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::03_Meme_Patolojisi_Benign_Hastalıklar_ve_Meme_Karsinomları",
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-C1B27EB5",
+  "anki_guid": "gN1-1e1cQ%",
+  "upstream_nid": 1794013291663,
+  "status": "raw",
+  "text": "Memenin Paget hastalığında karakteristik histolojik bulgu {{c1::intraduktal karsinom::Histopatoloji}} hücrelerinin epidermis içine göç etmesidir.",
+  "spot": "Meme başı egzamatoz lezyonu ile karakterize Paget hastalığı alttaki süt kanallarının in situ karsinomu ile birliktedir.",
+  "ayirici": [
+   {
+    "terim": "İntraduktal karsinom",
+    "aciklama": "Paget temel lezyonu"
+   },
+   {
+    "terim": "Lobüler karsinoma in situ",
+    "aciklama": "Multisentrik lezyon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-0E19C79A",
+  "anki_guid": "kboCO#o+1m",
+  "upstream_nid": 1794013291691,
+  "status": "raw",
+  "text": "Duktal karsinoma in situ (DCIS) olgularında en kötü prognostik ve histolojik alt tip {{c1::komedo tip::Histopatoloji}} karsinomdur.",
+  "spot": "Nekroz ve yüksek nükleer grade ile karakterize komedo DCIS, lokal nüks ve invazyon açısından yüksek risk taşır.",
+  "ayirici": [
+   {
+    "terim": "Komedo tip",
+    "aciklama": "Nekroz ve yüksek grade"
+   },
+   {
+    "terim": "Kribriform tip",
+    "aciklama": "Düzenli glandüler yapılar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-52C89B18",
+  "anki_guid": "yW~<RGgulj",
+  "upstream_nid": 1794013777070,
+  "status": "raw",
+  "text": "AMES ve AGES skorlama sistemlerine göre yüksek riskli yaş sınırı erkeklerde {{c1::40::Yaş}}, kadınlarda ise {{c2::50::Yaş}} üzeridir.",
+  "spot": "AMES ve AGES skorları, hastanın yaş ve tümör özelliklerine göre prognoz belirleyen sistemlerdir.",
+  "ayirici": [
+   {
+    "terim": "TNM evreleme",
+    "aciklama": "Tümör boyutu ve yayılımına göre yapılan evrelemedir."
+   },
+   {
+    "terim": "MACIS skoru",
+    "aciklama": "Metastaz ve cerrahi sonrası prognozu değerlendiren sistemdir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-43D90956",
+  "anki_guid": "*F6Y&}H&u",
+  "upstream_nid": 1794013777079,
+  "status": "raw",
+  "text": "Papiller karsinomda {{c1::mikrokarsinom (okküll)::Kanser tipi}} tanımı, çapı {{c2::1 cm::Boyut}} altında olan ve invazyon yapmayan tümörler için kullanılır.",
+  "spot": "Bu küçük odaklı tümörler genellikle rastlantısal saptanır ve düşük risk grubunda lobektomi ile tedavi edilebilir.",
+  "ayirici": [
+   {
+    "terim": "Multisentrisite",
+    "aciklama": "PTC'de %85 oranında görülür."
+   },
+   {
+    "terim": "Radyasyon öyküsü",
+    "aciklama": "Varsa mikrokarsinom olsa dahi total tiroidektomi önerilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-7C733328",
+  "anki_guid": "s>spdS1l_.",
+  "upstream_nid": 1794014021411,
+  "status": "raw",
+  "text": "Nakil sonrası dakikalar içinde gelişen {{c1::hiperakut rejeksiyon::Cerrahi patoloji / Yaklaşım}}, alıcıda önceden var olan {{c2::donör HLA veya ABO antikorları::Cerrahi patoloji / Yaklaşım}} nedeniyle tetiklenir.",
+  "spot": "Antikor-antijen etkileşimi kompleman aktivasyonuna ve yaygın intravasküler koagülasyona yol açar.",
+  "ayirici": [
+   {
+    "terim": "Tedavi",
+    "aciklama": "Hiperakut rejeksiyonun tedavisi yoktur, greft çıkarılmalıdır."
+   },
+   {
+    "terim": "Önlem",
+    "aciklama": "Cross-match testi ile önlenebilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-3433D1D2",
+  "anki_guid": "g9_;0Zs}?g",
+  "upstream_nid": 1794014161782,
+  "status": "raw",
+  "text": "Özofagusun en sık görülen benign tümörü olan {{c1::leiyomiyom::Benign tümör}}, düz kas kökenli olup sıklıkla {{c2::alt 2/3 özofagusta::Lokalizasyon}} yerleşir.",
+  "spot": "Leiyomiyom, özofagusun düz kas tabakasından köken alan en yaygın benign tümördür.",
+  "ayirici": [
+   {
+    "terim": "GİST",
+    "aciklama": "Özofagusta görülebilen malign potansiyelli mezenkimal tümördür."
+   },
+   {
+    "terim": "Skuamöz papillom",
+    "aciklama": "Özofagusun nadir görülen benign epitel tümörüdür."
+   }
+  ],
+  "kodlama": "Leiyomiyom = Düz kas = Benign.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-B789C231",
+  "anki_guid": "Nl/G5,e1wT",
+  "upstream_nid": 1794014281830,
+  "status": "raw",
+  "text": "Peptik ülser perforasyonlarında prognostik başarıyı etkileyen kritik faktörler arasında {{c1::hastanın yaşı::Klinik Parametre}}, {{c2::semptomların başlamasıyla geçen süre::Klinik Parametre}} ve başvuru anındaki hipotansiyon yer alır.",
+  "spot": "Ülser perforasyonu tedavisinde ameliyat süresi doğrudan prognozu belirleyen bir faktör olmasa da, hastanın yaşlılığı, başvuru gecikmesine bağlı gelişen peritonit tablosu ve hipotansiyon prognozu kötüleştirir.",
+  "ayirici": [
+   {
+    "terim": "Başvuru anında hipotansiyon",
+    "aciklama": "Prognozu kötüleştirir"
+   },
+   {
+    "terim": "Semptom süresi",
+    "aciklama": "Uzadıkça peritonit şiddetlenir"
+   },
+   {
+    "terim": "Ameliyat süresi",
+    "aciklama": "Doğrudan prognostik etken değildir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-E5C9D70E",
+  "anki_guid": "fT)Ng,>i;$",
+  "upstream_nid": 1794014471593,
+  "status": "raw",
+  "text": "Üst gastrointestinal sistem lezyonlarında üstünlük sağlayan {{c1::Endoskopik inceleme::Tanı yöntemi}}, baryumlu grafiye kıyasla mukozadan {{c2::Biyopsi alma::Uygulama}} olanağı vererek benign-malign ayrımını kesinleştirir.",
+  "spot": "Radyolojik lümen dolum defektleri mukozal histopatolojiyi gösteremez; direkt vizüalizasyon ve doku örneklemesi tek kesin tanı aracıdır.",
+  "ayirici": [
+   {
+    "terim": "Baryumlu kontrastlı grafi",
+    "aciklama": "Motilite ve anatomik konturları gösterir, doku tanısı veremez"
+   },
+   {
+    "terim": "Gastroskopi",
+    "aciklama": "Şüpheli her ülserden multipl biyopsi alma olanağı sağlar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-09D30A8D",
+  "anki_guid": "nT^CYJc1Bd",
+  "upstream_nid": 1794014671760,
+  "status": "raw",
+  "text": "Epigastrik ağrı, kilo kaybı ve hipoproteinemi ile karakterize, proksimal midede mukozal kıvrımlarda aşırı kabarma gösteren tablo {{c1::Menetrier hastalığı::Gastrik Patoloji}} olarak adlandırılır.",
+  "spot": "Foveolar hücre hiperplazisi ve protein kaybeden gastropati tablosu ile seyreder.",
+  "ayirici": [
+   {
+    "terim": "Hipertrofik Gastrit",
+    "aciklama": "Farklı bir endoskopik görünüm sunar."
+   },
+   {
+    "terim": "Mide Karsinomu",
+    "aciklama": "Üseratif lezyonlarla karışabilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-69F44BC9",
+  "anki_guid": "Q&G*l@Xf;F",
+  "upstream_nid": 1794014671765,
+  "status": "raw",
+  "text": "Portal hipertansiyon eşlik etmeyen, midede watermelon stomach görünümüne neden olan vasküler ektazi tablosunun tıbbi tedavisinde {{c1::beta blokerler ve nitratlar::İlaç Grubu}} yetersiz kalmaktadır.",
+  "spot": "Gastrik antral vasküler ektazi tedavisinde endoskopik ablasyon yöntemleri ve hormonal ajanlar ön plandadır.",
+  "ayirici": [
+   {
+    "terim": "Portal Hipertansif Gastropati",
+    "aciklama": "Beta blokerlerden fayda görür."
+   },
+   {
+    "terim": "Hormonal Tedavi",
+    "aciklama": "Östrojen ve progesteron preparatları denenebilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-BE5B274D",
+  "anki_guid": "epvyy>Nbm%",
+  "upstream_nid": 1794014671769,
+  "status": "raw",
+  "text": "Antrektomi ve Billroth 2 rekonstrüksiyonu yapılan bir hastada operasyon sonrasında emilimi en çok bozulan temel makrobesin grubu {{c1::yağlar::Besin Grubu}} olmaktadır.",
+  "spot": "Biliopankreatik sekresyonların gıda ile karışma zamanlamasının bozulması steatoreye yol açar.",
+  "ayirici": [
+   {
+    "terim": "Proteinler",
+    "aciklama": "Kısmen emilim bozukluğu yaşar."
+   },
+   {
+    "terim": "Karbonhidratlar",
+    "aciklama": "Erken dumping sendromunu tetikler."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-D79ACBDA",
+  "anki_guid": "u#bjRP)$g:",
+  "upstream_nid": 1794014690696,
+  "status": "raw",
+  "text": "Crohn hastalarının baryumlu grafilerinde terminal ileumun aşırı derecede incelmiş görünümü {{c1::Kantor ip işareti::Radyolojik Bulgu}} olarak adlandırılır.",
+  "spot": "Crohn hastalarında radyolojik olarak incelmiş terminal ileum segmenti Kantor'un ip işareti olarak adlandırılan bulguyu oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Kurşun boru manzarası",
+    "aciklama": "Ülseratif kolit radyolojisidir"
+   },
+   {
+    "terim": "Haustral kaybolması",
+    "aciklama": "Kolit bulgusudur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-63C37B78",
+  "anki_guid": "M(-(1m0wQ?",
+  "upstream_nid": 1794014710752,
+  "status": "raw",
+  "text": "Crohn hastalarında görülebilen ekstraintestinal komplikasyonlardan biri olan göz tutulumu genellikle {{c1::üveit::Göz bulgusu}} tablosu ile kendini gösterir.",
+  "spot": "Crohn hastalığında görülen üveit, sistemik inflamasyonun gözdeki immün aracılı yansımasıdır.",
+  "ayirici": [
+   {
+    "terim": "Episklerit",
+    "aciklama": "Crohn ile ilişkili, daha hafif ve ağrısız kızarıklık."
+   },
+   {
+    "terim": "Keratit",
+    "aciklama": "Genellikle enfeksiyöz veya travmatik, Crohn ile ilişkisi zayıf."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-256B76E9",
+  "anki_guid": "cj>%qhzTjU",
+  "upstream_nid": 1794014736050,
+  "status": "raw",
+  "text": "Yaygın yüzde kızarıklık, diyare ve sağ kalp kapaklarında fibrotik kalınlaşma bulgularıyla başvuran bir hastada öncelikle {{c1::karsinoid sendrom::Klinik Sendrom}} düşünülmelidir.",
+  "spot": "Nöroendokrin hücrelerden salınan seratonin ve diğer vasoaktif maddelerin sistemik dolaşıma geçmesiyle tablolara yol açar.",
+  "ayirici": [
+   {
+    "terim": "Feokromositoma",
+    "aciklama": "Katekolamin salgılayan tümör"
+   },
+   {
+    "terim": "Atrial Miksoma",
+    "aciklama": "Kalp içi benign tümör"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-E6B1A956",
+  "anki_guid": "r~ZG[}3y(J",
+  "upstream_nid": 1794014912049,
+  "status": "raw",
+  "text": "Lamina propria fibroblastik stroması içinde yer alan kistik genişlemelerle karakterize polip grubu {{c1::hamartomatöz polipler::Cerrahi patoloji / Yaklaşım}} olarak adlandırılır.",
+  "spot": "Hamartomatöz polipler, normal dokuların düzensiz büyümesiyle oluşan iyi huylu lezyonlardır.",
+  "ayirici": [
+   {
+    "terim": "Adenomatöz Polip",
+    "aciklama": "Premalign potansiyeli yüksek olan polip türü."
+   },
+   {
+    "terim": "İnflamatuar Polip",
+    "aciklama": "İyileşme sonrası oluşan yalancı polip."
+   }
+  ],
+  "kodlama": "Hamartom = Normal dokunun düzensiz büyümesi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-A0F4B32C",
+  "anki_guid": "O,;U^eKYWR",
+  "upstream_nid": 1794015121776,
+  "status": "raw",
+  "text": "Erkek hastalarda ve klasik semptomlu vakalarda ilk tanı şüpheli değilse BT çekmeden doğrudan {{c1::ameliyata::Tedavi yaklaşımı}} alınabilir.",
+  "spot": "Tipik klinik bulgular ve lokalize peritonit varlığında ek görüntüleme maliyeti ve gecikmeyi artırır.",
+  "ayirici": [
+   {
+    "terim": "Kadın hastalar",
+    "aciklama": "Komplike anatomik yapılar ve gebelik ihtimali nedeniyle tetkik gerektirir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-E55DFAEE",
+  "anki_guid": "C-/oK&VGKs",
+  "upstream_nid": 1794015361773,
+  "status": "raw",
+  "text": "Karaciğerin en sık görülen solid benign tümörü {{c1::hemanjiom::Lezyon}}, sıklıkla {{c2::asemptomatik::Klinik seyir}} seyreden ve tedavi gerektirmeyen lezyonlardır.",
+  "spot": "Kavernöz hemanjiomlar genellikle tesadüfen saptanır, malign transformasyon potansiyelleri yoktur ve kanama riskleri çok düşüktür.",
+  "ayirici": [
+   {
+    "terim": "Hepatik adenom",
+    "aciklama": "OKS ile ilişkilidir, rüptür riski taşır"
+   },
+   {
+    "terim": "FNH",
+    "aciklama": "Santral skarı bulunur, malignleşmez"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-29B70ECD",
+  "anki_guid": "K*x[y*J:7_",
+  "upstream_nid": 1794015361782,
+  "status": "raw",
+  "text": "Etiyopatogenezinde oral kontraseptif kullanımının rol oynadığı ve spontan rüptür riski en yüksek olan karaciğer benign tümörü {{c1::hepatik adenom::Lezyon}} olarak bilinir.",
+  "spot": "Östrojen bağımlı büyüyen hepatik adenomlar premenopozal kadınlarda görülür ve intratümöral ya da intraperitoneal kanama riski yüksektir.",
+  "ayirici": [
+   {
+    "terim": "FNH",
+    "aciklama": "Oral kontraseptif kullanımı ile ilişkisi yoktur"
+   },
+   {
+    "terim": "Hemanjiom",
+    "aciklama": "OKS ile büyümez, kanama riski düşüktür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-E622036A",
+  "anki_guid": "JJWd(g!!DI",
+  "upstream_nid": 1794015361787,
+  "status": "raw",
+  "text": "Abdominal ultrasonografi veya tomografide makroskopik incelemede karakteristik {{c1::santral fibroz skar::Radyolojik bulgu}} görünümü olan benign karaciğer tümörü {{c2::fokal nodüler hiperplazi::Lezyon}} olarak adlandırılır.",
+  "spot": "FNH, anormal bir artere karşı verilen hiperplastik yanıt sonucu gelişir, malignleşme riski yoktur ve takibi esastır.",
+  "ayirici": [
+   {
+    "terim": "Hepatik adenom",
+    "aciklama": "Santral skarı bulunmaz, rüptür riski vardır"
+   },
+   {
+    "terim": "Hemanjiom",
+    "aciklama": "Periferal nodüler kontrastlanma gösterir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-BE0A33AC",
+  "anki_guid": "moKlePNO8V",
+  "upstream_nid": 1794015361792,
+  "status": "raw",
+  "text": "Biliyer hamartomlar olarak da bilinen {{c1::Von Meyenburg kompleksi::Lezyon}}, dezorganize safra kanallarından ve fibrokolajenöz stromadan oluşan benign lezyonlardır.",
+  "spot": "Görüntülemede metastazı taklit edebilen bu lezyonlar tamamen benign seyirlidir ve ek tedavi gerektirmez.",
+  "ayirici": [
+   {
+    "terim": "Kist hidatik",
+    "aciklama": "Paraziter kistik lezyondur"
+   },
+   {
+    "terim": "Adenom",
+    "aciklama": "Hepatosit kökenlidir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-4CDACE91",
+  "anki_guid": "PoH{{xPN&@",
+  "upstream_nid": 1794015421763,
+  "status": "raw",
+  "text": "Karaciğerin en sık görülen benign solid lezyonu {{c1::hemanjiyomdur::Benign lezyon}}, adenomlarda ise en önemli ve korkulan risklerden biri {{c2::spontan rüptür::Klinik komplikasyon}} riskidir.",
+  "spot": "Hemanjiyomlar en sık karşılaşılan iyi huylu vasküler kitleler olup genellikle asemptomatiktir; adenomlar ise hormon ilişkili büyüyerek kanama yapabilir.",
+  "ayirici": [
+   {
+    "terim": "Fokal Nodüler Hiperplazi",
+    "aciklama": "İkinci sıklıkta görülen lezyon"
+   },
+   {
+    "terim": "Santral Skar",
+    "aciklama": "Fokal nodüler hiperplazide tipik görüntüleme bulgusudur"
+   },
+   {
+    "terim": "Malign Transformasyon",
+    "aciklama": "Adenomlarda nadir fakat olası bir risktir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-BC4B0D90",
+  "anki_guid": "pOc3e3.>v@",
+  "upstream_nid": 1794015451641,
+  "status": "raw",
+  "text": "Hepatoselüler karsinom gelişiminde en sık rastlanan viral etkenlerden biri {{c1::Hepatit B virüsü::Viral etken}} olup, fibrolamellar varyantta alfa-fetoprotein yüksekliği genellikle beklenmez.",
+  "spot": "HCV ve HBV'nin kronik inflamasyon ve siklik sikatrizasyon süreçleri hepatosit malign трансформаsyonunu tetikler.",
+  "ayirici": [
+   {
+    "terim": "Fibrolamellar HCC",
+    "aciklama": "Genç yaş, sirozsuz zemin"
+   },
+   {
+    "terim": "Hemokromatozis",
+    "aciklama": "Karaciğerde en sık metabolik risk faktörü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-F8F48A42",
+  "anki_guid": "N5UF7.UA97",
+  "upstream_nid": 1794015481783,
+  "status": "raw",
+  "text": "Veno-oklüziv hastalık, küçük intrahepatik venüllerin tutulumu ile karakterize tipik bir {{c1::intrahepatik postsinüzoidal::Cerrahi patoloji / Yaklaşım}} portal hipertansiyon {{c2::nedeni::Cerrahi patoloji / Yaklaşım}} olarak sınıflandırılır.",
+  "spot": "Veno-oklüziv hastalık, sinüzoid sonrası venüllerin tıkanmasıyla gelişen bir portal hipertansiyon tipidir.",
+  "ayirici": [
+   {
+    "terim": "Budd-Chiari",
+    "aciklama": "Hepatik venlerin tıkanmasıyla oluşan postsinüzoidal durumdur."
+   },
+   {
+    "terim": "Siroz",
+    "aciklama": "İntrahepatik sinüzoidal portal hipertansiyon nedenidir."
+   }
+  ],
+  "kodlama": "Veno-oklüziv = Postsinüzoidal.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-7CCBA5A9",
+  "anki_guid": "feQ9txHgx~",
+  "upstream_nid": 1794040690862,
+  "status": "raw",
+  "text": "İdrarda {{c1::tripsinojen aktivasyon peptidi::Laboratuvar parametresi}} seviyesinin yükselmesi, hastada {{c2::şiddetli pankreatit::Klinik tablo}} geliştiğinin hassas bir göstergesidir.",
+  "spot": "Tripsinojenin aktif tripsine dönüşümü esnasında ayrılan N-terminal peptid (TAP) idrara geçer; yüksekliği intraatriyal zedelenmeyi ve nekroz şiddetini yansıtır.",
+  "ayirici": [
+   {
+    "terim": "TAP Yüksekliği",
+    "aciklama": "İdrarda erken dönemde şiddetli/nekrotizan pankreatiti öngörür."
+   },
+   {
+    "terim": "Serum Amilaz",
+    "aciklama": "Pankreatit şiddetiyle korele değildir."
+   }
+  ],
+  "kodlama": "İdrarda TAP artışı = Şiddetli pankreatit.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-773257E3",
+  "anki_guid": "rMM]Nwn@I",
+  "upstream_nid": 1794040690928,
+  "status": "raw",
+  "text": "Erişkinlerde {{c2::kronik kalsifik pankreatit::Cerrahi patoloji / Yaklaşım}} gelişiminin dünyada en sık görülen etiyolojik nedeni uzun süreli {{c1::alkol kullanımı::Etiyolojik faktör}}'dür.",
+  "spot": "Kronik alkol maruziyeti pankreas sekresyonundaki protein/su oranını bozarak duktal tıkaçlara ve ardından distrofik kalsifikasyonlara yol açar.",
+  "ayirici": [
+   {
+    "terim": "Alkol Kullanımı",
+    "aciklama": "Kronik kalsifik pankreatitin en sık nedenidir."
+   },
+   {
+    "terim": "Safra Taşları",
+    "aciklama": "Akut pankreatitin en sık nedenidir (kronikleşme nadirdir)."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-6D3E9040",
+  "anki_guid": "Ol<2IqhD?n",
+  "upstream_nid": 1794041041611,
+  "status": "raw",
+  "text": "Pankreasın en sık görülen nöroendokrin tümörü {{c1::insülinoma::Nöroendokrin tümör}} olup olguların yaklaşık %90'ı {{c2::benign ve soliter::Histopatolojik özellik}} karakterdedir.",
+  "spot": "Aşırı ve kontrolsüz otonom insülin salınımı plazma glukoz düzeylerini tehlikeli şekilde düşürerek nöroglikopenik belirtilere neden olur.",
+  "ayirici": [
+   {
+    "terim": "Gastrinoma (ZES)",
+    "aciklama": "İkinci en sık fonksiyonel nöroendokrin tümör olup %60'ı maligndir."
+   },
+   {
+    "terim": "Glukagonoma",
+    "aciklama": "Nekrolitik gezici eritem ve diyabet tablosuyla seyreder."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-CBC6A6F9",
+  "anki_guid": "N!NR{$UH,F",
+  "upstream_nid": 1794041285626,
+  "status": "raw",
+  "text": "Görüntülemede pankreas kuyruğunda santral {{c1::yıldız scar::Görüntüleme Bulgusu}} ve glikojenden zengin hücreler içeren benign lezyon {{c2::seröz kistadenom::Tümör}} olarak değerlendirilir.",
+  "spot": "Seröz kistadenom mikroskobik kistlerle karakterize, glikojen zengini epitele sahip, hemen her zaman benign seyreden bir neoplazmdır.",
+  "ayirici": [
+   {
+    "terim": "Seröz Kistadenom",
+    "aciklama": "Benign, glikojen zengin, mikrokistik, santral skar."
+   },
+   {
+    "terim": "Müsinöz Kistik Neoplazm",
+    "aciklama": "Premalign, müsin üreten, makrokistik, kadın baskın."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-26241EA7",
+  "anki_guid": "Ji9UHGtvKj",
+  "upstream_nid": 1794041429168,
+  "status": "raw",
+  "text": "Orak hücreli anemi hastalarında erken çocukluk döneminde {{c1::splenomegali ve sekestrasyon krizleri::Klinik tablo}} görülürken, tekrarlayan mikroinfarktlar sonucunda erişkin dönemde {{c2::otosplenektomi::Patolojik süreç}} gelişir.",
+  "spot": "Oraklaşan eritrositlerin mikrosirkülasyonu tıkaması önce organ büyümesine ve kan birikimine, zamanla doku anoksisi ve fibrozis ile dalağın küçülüp işlevsizleşmesine (otosplenektomi) yol açar.",
+  "ayirici": [
+   {
+    "terim": "Erken Dönem",
+    "aciklama": "Sekestrasyon krizleri ve hipersplenizm."
+   },
+   {
+    "terim": "Geç Dönem",
+    "aciklama": "Otosplenektomi (Fibrotik güdük dalak)."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-21646E2C",
+  "anki_guid": "KsTcW{HXkW",
+  "upstream_nid": 1794041531246,
+  "status": "raw",
+  "text": "Postsplenektomik ameliyat sonrası ilk 24 saat içinde gelişen en sık ateş nedeni {{c1::sol alt lob atelektazisi::Komplikasyon}} olup, tedavisinde öncelikli yaklaşım {{c2::solunum fizyoterapisi::Tedavi Yöntemi}} uygulamaktır.",
+  "spot": "Sol üst kadran insizyonu ve sol diyafram irritasyonu hastanın derin nefes almasını engelleyerek alt loblarda mikro-atelektazilere ve ateşe yol açar.",
+  "ayirici": [
+   {
+    "terim": "Postop Erken Ateş (<24 saat)",
+    "aciklama": "Sol alt lob atelektazisi"
+   },
+   {
+    "terim": "Postop Geç Ateş (>72 saat)",
+    "aciklama": "Derin ven trombozu veya apse"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-AB42ED85",
+  "anki_guid": "E%;IHF^m>/",
+  "upstream_nid": 1794041831812,
+  "status": "raw",
+  "text": "İdiyopatik retroperitoneal fibrozis hastalığı literatürde {{c1::Ormond hastalığı::Klinik tablo / Hastalık}} olarak adlandırılır ve sıklıkla {{c2::Üreterler::Cerrahi patoloji / Yaklaşım}}'i kuşatarak bilateral hidronefroza yol açar.",
+  "spot": "Ormond hastalığı, retroperitoneal dokuda fibrozis yaparak üreterleri sıkıştıran idiyopatik bir inflamatuar süreçtir.",
+  "ayirici": [
+   {
+    "terim": "Retroperitoneal sarkom",
+    "aciklama": "Genellikle kitle etkisiyle bası yapar, fibrozis daha azdır."
+   },
+   {
+    "terim": "Lenfoma",
+    "aciklama": "Retroperitoneal lenfadenopati ile üreter basısı yapabilir."
+   }
+  ],
+  "kodlama": "Ormond = Üreterleri kuşatan fibrotik kılıf.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-AEB9B795",
+  "anki_guid": "Epgr1.8uXQ",
+  "upstream_nid": 1794042715902,
+  "status": "raw",
+  "text": "Aydınlatılmış onam sürecinde hastanın bilgilendirilmesi gereken unsurlar arasında tanı yöntemleri, tedavi metotları ve {{c1::alternatif tedavi metotları::Onam Kriteri}} yer alır.",
+  "spot": "Hastanın kendi vücudu hakkında özgürce karar verebilmesi için tüm seçenekleri bilmesi gerekir.",
+  "ayirici": [
+   {
+    "terim": "Yer Almayanlar",
+    "aciklama": "Hastanın kararlılığının düşünülmesi, ekonomik problemler"
+   },
+   {
+    "terim": "Yer Alanlar",
+    "aciklama": "Riskler, başarı oranı, olası yan etkiler"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-17B6340C",
+  "anki_guid": "PEG,BT4XH>",
+  "upstream_nid": 1794042731768,
+  "status": "raw",
+  "text": "Ani başlangıçlı solunum sıkıntısı, hipotansiyon ve tek taraflı solunum seslerinin alınmaması bulgularıyla başvuran hastada en olası tanı {{c1::pnömotoraks::Cerrahi patoloji / Yaklaşım}} tablosudur.",
+  "spot": "Plevral boşlukta biriken hava akciğer kompresyonuna ve venöz dönüşün azalmasına neden olur.",
+  "ayirici": [
+   {
+    "terim": "Akut Bronkospazm",
+    "aciklama": "Genellikle iki taraflı wheezing ile karakterize hava yolu darlığıdır."
+   },
+   {
+    "terim": "Özofagus Perforasyonu",
+    "aciklama": "Göğüs ağrısı ve ateş yapar ancak solunum sesleri eşittir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-6486263C",
+  "anki_guid": "mm>$*2m<#`",
+  "upstream_nid": 1794050681713,
+  "status": "raw",
+  "text": "Meme kanseri tarama ve tanı raporlamalarında kullanılan {{c1::BIRADS 6::Raporlama Sınıflaması}}, patolojik tanısı önceden bilinen ve {{c2::malign kitle::Klinik Durum}} içeren lezyonları tanımlar.",
+  "spot": "BIRADS sınıflaması 0'dan 6'ya kadar derecelendirilir; 6 numara biyopsi ile tanısı kesinleşmiş maligniteyi ifade eder.",
+  "ayirici": [
+   {
+    "terim": "BIRADS 0",
+    "aciklama": "Ek tetkik gerektiren durumlar."
+   },
+   {
+    "terim": "BIRADS 2",
+    "aciklama": "Benign lezyonlar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-281DB783",
+  "anki_guid": "Plr5P#@hAE",
+  "upstream_nid": 1794050681781,
+  "status": "raw",
+  "text": "{{c1::BIRADS 4::Raporlama Sınıflaması}}, meme lezyonlarında malignite şüphesi uyandıran ancak {{c2::kesin malignite bulgusu::Radyolojik Tanı}} göstermeyen ve biyopsi gerektiren durumdur.",
+  "spot": "Malignite olasılığı düşük ile yüksek arasında değişen şüpheli lezyon grubudur, histolojik tanılama şarttır.",
+  "ayirici": [
+   {
+    "terim": "BIRADS 5",
+    "aciklama": "Yüksek olasılıkla malign lezyonlardır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-55059933",
+  "anki_guid": "AdgL?qoYR4",
+  "upstream_nid": 1794054910172,
+  "status": "raw",
+  "text": "Meme kanseri taramasında {{c1::fibroadenom::Meme lezyonu}} varlığında görülen tipik kalsifikasyon paterni {{c2::popcorn::Kalsifikasyon tipi}} olarak tanımlanır.",
+  "spot": "Fibroadenomlar involüsyon sürecinde kaba ve düzensiz kalsifikasyonlar oluşturabilir.",
+  "ayirici": [
+   {
+    "terim": "Duktal Karsinom",
+    "aciklama": "İnce, pleomorfik ve lineer kalsifikasyon paterni."
+   },
+   {
+    "terim": "Meme Kisti",
+    "aciklama": "Süt kalsiyumu şeklinde görülen süt kalsifikasyonu."
+   }
+  ],
+  "kodlama": "Popcorn = Fibroadenom (iyi huylu).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::03_Meme_Patolojisi_Benign_Hastalıklar_ve_Meme_Karsinomları",
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-2590DC71",
+  "anki_guid": "bCI0kp/Sns",
+  "upstream_nid": 1794060390383,
+  "status": "raw",
+  "text": "Diyafram yaralanmalarının tanısında direkt grafide toraks içinde intraabdominal organların görülmesi spesifik bulgu iken, görülmemesi durumunda tanıyı dışlamak için {{c1::bilgisayarlı tomografi::Görüntüleme Yöntemi}} veya {{c2::laparoskopi/torakoskopi::Cerrahi Yöntem}} yapılmalıdır.",
+  "spot": "Direkt grafiler diyafram rüptürlerini her zaman göstermez, ileri tetkik şarttır.",
+  "ayirici": [
+   {
+    "terim": "Akciğer grafisi",
+    "aciklama": "Tek başına yetersiz kalabilir."
+   },
+   {
+    "terim": "Ultrasonografi",
+    "aciklama": "Diyafram için sınırlı bilgi verir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-7B219B6F",
+  "anki_guid": "m:Yx,aY}iI",
+  "upstream_nid": 1794673425272,
+  "status": "raw",
+  "text": "Duktus içerisinde polipoid büyüme gösteren ve meme başı akıntısına neden olabilen lezyon {{c1::intraduktal papillom::Benign Lezyon}} olarak adlandırılır.",
+  "spot": "Duktus içinde polipoid büyüme gösteren, genç kadınlarda meme başı akıntısına yol açabilen lezyon",
+  "ayirici": [
+   {
+    "terim": "Lobüler karsinom",
+    "aciklama": "İnvaziv kanser öncüsüdür"
+   },
+   {
+    "terim": "Duktal ektazi",
+    "aciklama": "Dilate kanallarla karakterizedir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-4A4EE1C7",
+  "anki_guid": "C&e9aSz$rJ",
+  "upstream_nid": 1794673425288,
+  "status": "raw",
+  "text": "Tek duktustan spontan kanlı meme başı akıntısının en sık benign sebebi {{c1::intraduktal papillom::Benign lezyon}} olarak karşımıza çıkar.",
+  "spot": "Intraduktal papillomlar küçük benign tümörler olup sıklıkla tek kanaldan gelen kanlı akıntıya yol açarlar.",
+  "ayirici": [
+   {
+    "terim": "Duktal ektazi",
+    "aciklama": "Genellikle yeşilimsi veya çok kanallı akıntı yapar."
+   },
+   {
+    "terim": "Lobüler karsinoma",
+    "aciklama": "Malign bir nedendir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-C22EEE81",
+  "anki_guid": "P7^Q^8Urw5",
+  "upstream_nid": 1794673425296,
+  "status": "raw",
+  "text": "Mamografide saptanan lezyonun malign olma olasılığının %50 ile %95 arasında çok yüksek olduğu kategori {{c1::BIRADS 4c::Radyoloji Kategorisi}} olarak adlandırılır.",
+  "spot": "BI-RADS 4 alt kategorileri (4A, 4B, 4C) artan malignite risk oranlarını gösterir.",
+  "ayirici": [
+   {
+    "terim": "BIRADS 4A",
+    "aciklama": "Düşük malignite olasılığı (%2 - %10)."
+   },
+   {
+    "terim": "BIRADS 4B",
+    "aciklama": "Orta düzey malignite olasılığı (>%10 - %50)."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-EDE1A5ED",
+  "anki_guid": "rR}ly##[I2",
+  "upstream_nid": 1794673425729,
+  "status": "raw",
+  "text": "Mamografide {{c1::BIRADS 6::Sınıflandırma}} kategorisi, biyopsi ile tanısı kesinleşmiş maligniteyi ifade eder.",
+  "spot": "BIRADS 6, biyopsi ile kanıtlanmış maligniteyi ifade eden en yüksek sınıftır.",
+  "ayirici": [
+   {
+    "terim": "BIRADS 0",
+    "aciklama": "Ek görüntüleme gerektirir."
+   },
+   {
+    "terim": "BIRADS 5",
+    "aciklama": "Yüksek malignite şüphesi taşır."
+   }
+  ],
+  "kodlama": "6 = '6'nı çizilmiş (tanısı kesinleşmiş) kanser.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::03. Meme Hastalıkları ve Meme Cerrahisi::01. Benign Meme Hastalıkları, Semptomlar ve BI-RADS",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::01_Benign_Meme_Hastalıkları_Semptomlar_ve_BI_RADS"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

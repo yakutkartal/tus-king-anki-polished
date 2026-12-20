@@ -1,0 +1,1824 @@
+[
+ {
+  "id": "TK-FIZ-E09A486A",
+  "anki_guid": "Ok>H8OYhqT",
+  "upstream_nid": 1793893165119,
+  "status": "raw",
+  "text": "Vücutta sirkadiyen ritimden bağımsız olarak bazal düzeyde salgılanan ve öğünlerle regüle edilen temel hormon {{c1::insülin::Fizyolojik mekanizma / Yapı}}'dür.",
+  "spot": "Melatonin, kortizol ve büyüme hormonu belirgin bir diurnal ritim sergilerken, insülin glukoz yüküne yanıt verir.",
+  "ayirici": [
+   {
+    "terim": "Kortizol",
+    "aciklama": "Sabah saatlerinde pik yapar."
+   },
+   {
+    "terim": "Melatonin",
+    "aciklama": "Gece karanlığında artar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-F0611E42",
+  "anki_guid": "lzSXCX&ywA",
+  "upstream_nid": 1793897635358,
+  "status": "raw",
+  "text": "{{c1::[Fizyoloji Klinik Spot] Adrenal korteksin dıştan içe doğru tabakalanması; zona glomerulosa, zona fasciculata ve zona reticularis şeklindedir.::Fizyolojik mekanizma / Yapı}}",
+  "spot": "Adrenal korteks dıştan içe zona glomerulosa, zona fasciculata ve zona reticularis olarak tabakalanır; bu katmanlar sırasıyla mineralokortikoid (aldosteron), glukokortikoid (kortizol) ve androjen (DHEA) sentezinden sorumludur.",
+  "ayirici": [
+   {
+    "terim": "Zona glomerulosa",
+    "aciklama": "En dış katmandır; anjiyotensin II ve potasyum uyarısıyla vücut sodyum ve su dengesini düzenleyen aldosteron üretir."
+   },
+   {
+    "terim": "Zona fasciculata",
+    "aciklama": "En kalın orta katmandır; ACTH uyarısıyla glukoneojenez ve immünsüpresyon sağlayan kortizol sentezler."
+   },
+   {
+    "terim": "Zona reticularis",
+    "aciklama": "En iç korteks katmanıdır; ACTH uyarısıyla sekonder seks karakterlerini etkileyen dehidroepiandrosteron (DHEA) üretir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-2F21913D",
+  "anki_guid": "b{V/vy2/P(",
+  "upstream_nid": 1793898135161,
+  "status": "raw",
+  "text": "Eritrositlerde glukozun hücre içine taşınması, insülinden bağımsız olan {{c1::GLUT 1::Taşıyıcı protein}} aracılığıyla gerçekleşir.",
+  "spot": "Eritrositler ve kan-beyin bariyeri, glukoz alımı için insülinden bağımsız yüksek afiniteli GLUT 1 kullanır.",
+  "ayirici": [
+   {
+    "terim": "GLUT 4",
+    "aciklama": "İskelet kası ve adipositlerde çalışan insüline bağımlı taşıyıcıdır."
+   },
+   {
+    "terim": "GLUT 2",
+    "aciklama": "Karaciğer ve pankreasta çalışan yüksek kapasiteli, düşük afiniteli taşıyıcıdır."
+   }
+  ],
+  "kodlama": "GLUT 1 = Beyin ve Eritrosit",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-7D636D43",
+  "anki_guid": "kE{T%RU8HJ",
+  "upstream_nid": 1793898521997,
+  "status": "raw",
+  "text": "Uzun süreli açlık durumunda insülin düzeyi düşerken glukagon düzeyi artar, bu nedenle {{c1::insülin/glukagon oranı::Fizyolojik mekanizma / Yapı}} azalır.",
+  "spot": "Açlıkta insülin azalması ve glukagon artışı, glukoneogenez ve lipolizi tetikleyen metabolik bir geçiştir.",
+  "ayirici": [
+   {
+    "terim": "İnsülin",
+    "aciklama": "Anabolik süreçleri artırıp glukagonu baskılayan temel hormondur."
+   },
+   {
+    "terim": "Glukagon",
+    "aciklama": "Katabolik süreçleri artırıp kan şekerini yükselten temel hormondur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-453A674F",
+  "anki_guid": "z6N+1L+J/!",
+  "upstream_nid": 1793898621693,
+  "status": "raw",
+  "text": "Yaşlanma ile birlikte adrenal korteks fonksiyonlarında değişiklikler görülür; ancak {{c1::DHEA-S::Fizyolojik mekanizma / Yapı}} düzeyi yaşla birlikte belirgin şekilde azalma eğilimindedir.",
+  "spot": "Yaşlanma süreci, büyüme hormonu ve IGF-1 eksikliği ile de ilişkilidir.",
+  "ayirici": [
+   {
+    "terim": "Aldosteron",
+    "aciklama": "Yaşla azalabilir"
+   },
+   {
+    "terim": "LH",
+    "aciklama": "Gonadal fonksiyon kaybı nedeniyle artabilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-515C20C1",
+  "anki_guid": "v->JH;q2nv",
+  "upstream_nid": 1793898731868,
+  "status": "raw",
+  "text": "Pankreas beta hücrelerinde glukoz metabolizması sonucu artan ATP, {{c1::ATP duyarlı K+ kanalı::Fizyolojik mekanizma / Yapı}} yapısını kapatarak hücreyi depolarize eder.",
+  "spot": "Depolarizasyon, voltaj kapılı kalsiyum kanallarını açarak insülin salınımını başlatır.",
+  "ayirici": [
+   {
+    "terim": "Voltaj kapılı Ca+2 kanalı",
+    "aciklama": "İnsülin salınımı için açılır"
+   },
+   {
+    "terim": "Na+/K+ ATPaz",
+    "aciklama": "Membran potansiyelini korur"
+   }
+  ],
+  "kodlama": "K+ kanallarının kapanması depolarizasyonun anahtarıdır.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-50EE4966",
+  "anki_guid": "g4+[8h$aK2",
+  "upstream_nid": 1793915258948,
+  "status": "raw",
+  "text": "Kortizolün glukoneogenezi artırıcı etkisi, karaciğerde {{c1::protein::Makromolekül}} sentezini artırıp periferik dokularda katabolizmayı hızlandırarak substrat sağlamasıyla gerçekleşir.",
+  "spot": "Kortizol, periferik protein yıkımıyla açığa çıkan amino asitleri karaciğerde glikoza dönüştürür.",
+  "ayirici": [
+   {
+    "terim": "Glukagon",
+    "aciklama": "Glikojenoliz ile kan şekerini yükseltir, protein yıkımı yapmaz."
+   },
+   {
+    "terim": "Epinefrin",
+    "aciklama": "Hızlı glikojenoliz sağlar, uzun süreli glukoneogenezde etkisizdir."
+   }
+  ],
+  "kodlama": "Kortizol = Katabolik (protein yıkımı) + Anabolik (karaciğerde glukoneogenez).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas",
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::02_Sitrik_Asit_Döngüsü_TCA_Krebs_ve_Glukoneogenez"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-C715A906",
+  "anki_guid": "I]WfW41mop",
+  "upstream_nid": 1793915273106,
+  "status": "raw",
+  "text": "İnsülinin periferik dokulardaki etkisi, hedef hücrelerin membranında {{c1::GLUT-4::Taşıyıcı Protein}} translokasyonunu artırarak glukoz alımını hızlandırmaktır.",
+  "spot": "İnsülin reseptör aktivasyonu, hücre içi veziküllerde depolanan glukoz taşıyıcılarının membran yüzeyine taşınmasını sağlar.",
+  "ayirici": [
+   {
+    "terim": "İskelet kası",
+    "aciklama": "İnsülin bağımlı glukoz alımı"
+   },
+   {
+    "terim": "Yağ dokusu",
+    "aciklama": "İnsülin bağımlı glukoz alımı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-1DB1DF31",
+  "anki_guid": "D.MLF[DWSj",
+  "upstream_nid": 1793915289081,
+  "status": "raw",
+  "text": "Glukagon salınımını uyaran en önemli faktörlerden biri {{c1::hipoglisemi::Durum}} durumudur.",
+  "spot": "Kan glukoz düzeyi düştüğünde, pankreas alfa hücrelerinden glukagon salınımı artarak karaciğer glikojen depoları mobilize edilir.",
+  "ayirici": [
+   {
+    "terim": "Amino asitler",
+    "aciklama": "Glukagonu uyarır"
+   },
+   {
+    "terim": "Somatostatin",
+    "aciklama": "Glukagonu inhibe eder"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-BB30E314",
+  "anki_guid": "q8sW?4cKRD",
+  "upstream_nid": 1793915289090,
+  "status": "raw",
+  "text": "İnsülin, hücre içine {{c1::potasyum::İyon}} girişini artırarak plazma potasyum düzeyini düşürücü etki gösterir.",
+  "spot": "İnsülin, Na-K ATPaz pompasını aktive ederek potasyumu hücre içine çeker.",
+  "ayirici": [
+   {
+    "terim": "Beta-2 Agonistler",
+    "aciklama": "Potasyumu hücre içine sokarak hipokalemi yapar."
+   },
+   {
+    "terim": "Aldosteron",
+    "aciklama": "Potasyumu hücre dışına (idrara) atar."
+   }
+  ],
+  "kodlama": "İnsülin = Potasyum düşürücü (Hipokalemi riski).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-0DDAC649",
+  "anki_guid": "v:?sYiJ81~",
+  "upstream_nid": 1793915289151,
+  "status": "raw",
+  "text": "İnsülin salınımı, beta hücrelerinde {{c1::ATP/ADP::Oran}} oranının artmasıyla tetiklenir.",
+  "spot": "Glukozun hücreye girişi ve metabolizması sonucu artan ATP, potasyum kanallarını kapatarak depolarizasyona ve kalsiyum girişine yol açar.",
+  "ayirici": [
+   {
+    "terim": "Sülfonilüre",
+    "aciklama": "K kanallarını kapatarak insülin salgılatır"
+   },
+   {
+    "terim": "Diazoksit",
+    "aciklama": "K kanallarını açarak insülin salınımını inhibe eder"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-7E368C10",
+  "anki_guid": "E3[j2EMCDj",
+  "upstream_nid": 1793915306785,
+  "status": "raw",
+  "text": "İnsülinin aksine {{c1::glukagon::Fizyolojik mekanizma / Yapı}} hormonu, karaciğerde glikojenoliz ve glukoneogenezi stimüle ederek kan glukoz seviyesini yükseltir.",
+  "spot": "Glukagon, hepatositlerde cAMP yolağını aktive ederek glikojen yıkımını ve yeni glukoz sentezini artırır.",
+  "ayirici": [
+   {
+    "terim": "İnsülin",
+    "aciklama": "Anabolik, hipoglisemik"
+   },
+   {
+    "terim": "Glukagon",
+    "aciklama": "Katabolik, hiperglisemik"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas",
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::03_Glikojen_Metabolizması_ve_Glikojen_Depo_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-338281AB",
+  "anki_guid": "gOD]K=Mz|Z",
+  "upstream_nid": 1793915306794,
+  "status": "raw",
+  "text": "İnsülin eksikliğinde gelişen kontrolsüz lipoliz, kanda {{c1::keton cisimleri::Metabolit}} artışına ve metabolik asidoza yol açar.",
+  "spot": "İnsülinin antilipolitik etkisi ortadan kalkınca yağ asitleri serbest kalır ve karaciğerde ketogenez hızlanır.",
+  "ayirici": [
+   {
+    "terim": "Ketonemi",
+    "aciklama": "Kanda keton artışı"
+   },
+   {
+    "terim": "Ketonüri",
+    "aciklama": "İdrarda keton atılımı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas",
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::01_Yağ_Asidi_Sentezi_Beta_Oksidasyon_ve_Keton_Cisimleri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-739FD6C8",
+  "anki_guid": "Qdi8a!pXwN",
+  "upstream_nid": 1793915306860,
+  "status": "raw",
+  "text": "Pankreasın endokrin kısmında yer alan {{c1::beta::Hücre Tipi}} hücreleri insülin, alfa hücreleri ise glukagon sentezler.",
+  "spot": "Pankreas adacıklarındaki beta hücreleri insülin, alfa hücreleri ise glukagon salgılar.",
+  "ayirici": [
+   {
+    "terim": "Delta hücreleri",
+    "aciklama": "Somatostatin salgılayarak insülin ve glukagonu baskılar."
+   },
+   {
+    "terim": "F hücreleri",
+    "aciklama": "Pankreatik polipeptit salgılar."
+   }
+  ],
+  "kodlama": "Alfa = Artırır (Glukagon), Beta = Bastırır (İnsülin).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-F4724F09",
+  "anki_guid": "L}b#Y/of?H",
+  "upstream_nid": 1793915306879,
+  "status": "raw",
+  "text": "İnsülin, protein sentezini uyarırken aynı zamanda protein yıkımını {{c1::inhibe::Fizyolojik mekanizma / Yapı}} ederek anabolik bir süreç başlatır.",
+  "spot": "İnsülin, protein yıkımını durdurup amino asit alımını artırarak anabolik etki gösterir.",
+  "ayirici": [
+   {
+    "terim": "Kortizol",
+    "aciklama": "Protein yıkımını artırarak katabolik etki gösterir."
+   },
+   {
+    "terim": "Büyüme Hormonu",
+    "aciklama": "Protein sentezini artırarak doku büyümesini sağlar."
+   }
+  ],
+  "kodlama": "İnsülin = Anabolik (Yapıcı).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-43D91279",
+  "anki_guid": "j[M7QD$2(|",
+  "upstream_nid": 1793915682136,
+  "status": "raw",
+  "text": "Sadece sempatik innervasyon alan yapılar arasında {{c1::adrenal medulla::Fizyolojik mekanizma / Yapı}}, {{c2::piloerektör kaslar::Fizyolojik mekanizma / Yapı}} ve çoğu periferik kan damarı bulunur.",
+  "spot": "Adrenal medulla, piloerektör kaslar ve kan damarları sadece sempatik innervasyon alır.",
+  "ayirici": [
+   {
+    "terim": "İris",
+    "aciklama": "Hem sempatik hem parasempatik innervasyon alan yapı."
+   },
+   {
+    "terim": "Kalp",
+    "aciklama": "Hem sempatik hem parasempatik innervasyon alan yapı."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-044DCA3B",
+  "anki_guid": "bS_Os/._Q4",
+  "upstream_nid": 1793915752894,
+  "status": "raw",
+  "text": "Uykuya geçişte ve uyanıklığın sürdürülmesinde, {{c1::histamin::Nörotransmitter}} salgısının azalması talamus ve korteks aktivitesini baskılayarak uykuya zemin hazırlar.",
+  "spot": "Histaminerjik nöronların aktivitesinin azalması talamokortikal iletimi durdurarak uyanıklık halini sonlandırır.",
+  "ayirici": [
+   {
+    "terim": "Oksin",
+    "aciklama": "Hipotalamustan salınır, uyanıklığı sürdüren temel nöropeptiddir."
+   },
+   {
+    "terim": "Asetilkolin",
+    "aciklama": "REM uykusu sırasında kortikal aktiviteyi artırır."
+   }
+  ],
+  "kodlama": "Histamin = Her an uyanık, azalınca uykuya dal.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-927C0789",
+  "anki_guid": "wPhdVp|QD~",
+  "upstream_nid": 1793917646986,
+  "status": "raw",
+  "text": "Stres durumunda salınan {{c1::kortizol::Enzim / Metabolit / Molekül}}, insülinin etkilerine karşıt (anti-insülin) etki göstererek kan glukozunu yükseltir.",
+  "spot": "Kortizol, glukoneogenezi artırıp periferik dokularda glukoz kullanımını azaltarak kan şekerini yükseltir.",
+  "ayirici": [
+   {
+    "terim": "Glukagon",
+    "aciklama": "Karaciğerde glikojenolizi artırarak kan şekerini hızla yükseltir."
+   },
+   {
+    "terim": "Epinefrin",
+    "aciklama": "Stres anında glikojen yıkımını uyararak ani enerji sağlar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-B2A81607",
+  "anki_guid": "FVf/|e,M$c",
+  "upstream_nid": 1793917647033,
+  "status": "raw",
+  "text": "İnsülin, protein sentezini artırmak için amino asit alımını ve {{c1::mRNA::Molekül}} transkripsiyonunu uyarır.",
+  "spot": "İnsülin, anabolik bir hormon olarak hem protein yıkımını azaltır hem de sentezini teşvik eder.",
+  "ayirici": [
+   {
+    "terim": "Anabolizma",
+    "aciklama": "İnsülinin temel etkisidir."
+   },
+   {
+    "terim": "Katabolizma",
+    "aciklama": "Glukagonun temel etkisidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-235297E7",
+  "anki_guid": "JCDMZCA`D",
+  "upstream_nid": 1793917661823,
+  "status": "raw",
+  "text": "Kanda yüksek {{c1::C-peptid::Molekül}} düzeyi, endojen insülin sekresyonunun varlığını gösteren en güvenilir parametredir.",
+  "spot": "Proinsülin, Golgi aygıtında C-peptid ve insüline bölünür; ekzojen insülin tedavisi alanlarda C-peptid artmaz.",
+  "ayirici": [
+   {
+    "terim": "HbA1c",
+    "aciklama": "Son 2-3 aylık ortalama kan glukoz düzeyini yansıtır."
+   },
+   {
+    "terim": "Fruktozamin",
+    "aciklama": "Son 2-3 haftalık glukoz düzeyini yansıtır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-CB9F3F9C",
+  "anki_guid": "yYYFC<i$f0",
+  "upstream_nid": 1793954406222,
+  "status": "raw",
+  "text": "Epidermiste yerleşen ve antijen yakalama kapasitesi yüksek olan, sitoplazmalarında karakteristik {{c1::Birbeck granülleri::Organel / Yapı}} bulunduran hücre tipi {{c2::Langerhans hücresi::Mikroorganizma / Virülans / Tanı}}dir.",
+  "spot": "Langerhans hücreleri, epidermiste antijen sunan dendritik hücrelerdir ve antijenleri endositoz ile alıp lenf nodlarına taşırlar.",
+  "ayirici": [
+   {
+    "terim": "Langerin (CD207)",
+    "aciklama": "Birbeck granüllerinin temel yapısal proteinidir."
+   },
+   {
+    "terim": "MHC Class II",
+    "aciklama": "Langerhans hücrelerinde antijen sunumu için eksprese edilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-36AA3E78",
+  "anki_guid": "Q})80]}NaS",
+  "upstream_nid": 1793955271811,
+  "status": "raw",
+  "text": "Adiponektin, yağ dokusundan salgılanan ve {{c1::insülin direnci::Metabolik süreç}} üzerinde azaltıcı etkiye sahip bir adipokindir.",
+  "spot": "Yağ dokusundan salgılanan bu hormon, karaciğerde glukoz üretimini baskılayarak insülin duyarlılığını artırır.",
+  "ayirici": [
+   {
+    "terim": "Leptin",
+    "aciklama": "Yağ dokusundan salgılanıp iştahı baskılayan ve enerji harcanmasını artıran hormondur."
+   },
+   {
+    "terim": "Rezistin",
+    "aciklama": "Obezitede artan ve insülin direncini tetikleyerek diyabet riskini yükselten adipokindir."
+   }
+  ],
+  "kodlama": "Adiponektin = Adipozun 'İyi' hormonu, direnci düşürür.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-BBEB64FC",
+  "anki_guid": "P#k8L^nq,#",
+  "upstream_nid": 1793960103213,
+  "status": "raw",
+  "text": "İnsülin sekresyonunun tetiklenmesinde en kritik fizyolojik adım, beta hücrelerindeki {{c1::ATP duyarlı potasyum::Kanal}} kanallarının kapanmasıdır.",
+  "spot": "Potasyum çıkışının durması hücreyi depolarize eder ve voltaj bağımlı kalsümyum kanallarını açar.",
+  "ayirici": [
+   {
+    "terim": "Sülfonilüreler",
+    "aciklama": "Bu kanalları kapatarak insülin salgılatan ajanlar"
+   },
+   {
+    "terim": "Meglitinidler",
+    "aciklama": "Benzer mekanizmalı kısa etkili insülin secretagogları"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-20CE2F84",
+  "anki_guid": "G]IR*HB=&6",
+  "upstream_nid": 1793960163151,
+  "status": "raw",
+  "text": "Glukagon peptid-1 reseptörüne bağlanarak insülin salınımını artıran ve iştah baskılanması ile kilo kaybı sağlayan parenteral ajanlara {{c1::GLP-1 reseptör agonistleri::İlaç sınıfı}} denir.",
+  "spot": "GLP-1 reseptörlerini uyararak insülin salınımını artırır ve mide boşalmasını geciktirir.",
+  "ayirici": [
+   {
+    "terim": "DPP-4 İnhibitörleri",
+    "aciklama": "Oral kullanılır, kilo kaybı yapmaz."
+   },
+   {
+    "terim": "İnsülin",
+    "aciklama": "Doğrudan kan şekerini düşürür."
+   }
+  ],
+  "kodlama": "-glutid = GLP-1 agonisti, kilo kaybı sağlar.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-70EE3572",
+  "anki_guid": "xk.<~.3C[:",
+  "upstream_nid": 1793961211784,
+  "status": "raw",
+  "text": "{{c1::Streptozosin::İlaç / Reseptör / Etki}}, pankreas {{c2::Langerhans adacık::İlaç / Reseptör / Etki}} hücrelerine selektif toksisite gösterir.",
+  "spot": "DNA alkilasyonu yaparak insülinoma tedavisinde kullanılır.",
+  "ayirici": [
+   {
+    "terim": "İnsülinoma",
+    "aciklama": "Tedavi endikasyonu."
+   },
+   {
+    "terim": "Nefrotoksisite",
+    "aciklama": "Önemli yan etkisi."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-10FBAE2D",
+  "anki_guid": "GntZx_((]9",
+  "upstream_nid": 1794005401764,
+  "status": "raw",
+  "text": "{{c1::Büyüme hormonu::Kontr-insüliner hormon}} ve {{c2::kortizol::Kontr-insüliner hormon}} artışı, vücutta insülin etkisini antagonize ederek hiperglisemiye yol açar.",
+  "spot": "Bu hormonlar glukoneogenezi ve glikojenolizi artırarak kan şekerini yükseltir.",
+  "ayirici": [
+   {
+    "terim": "Glukagon",
+    "aciklama": "Karaciğerde glikojenolizi uyarır."
+   },
+   {
+    "terim": "Adrenalin",
+    "aciklama": "İnsülin sekresyonunu baskılar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-56516CC8",
+  "anki_guid": "A1aLz;S>)i",
+  "upstream_nid": 1794005401818,
+  "status": "raw",
+  "text": "{{c1::Sülfonilüreler::İlaç grubu}}, pankreas beta hücrelerinden insülin salınımını artırarak etki eder ve yan etki olarak {{c2::kilo alımı::Yan etki}} yapabilir.",
+  "spot": "İnsülin sekresyonunu artırdıkları için hipoglisemi riski de taşırlar.",
+  "ayirici": [
+   {
+    "terim": "Repaglinid",
+    "aciklama": "Meglitinid grubu, benzer etki."
+   },
+   {
+    "terim": "Metformin",
+    "aciklama": "Kilo aldırmaz."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas",
+   "tus_king::06_Farmakoloji::06_Endokrin_Sistem_Farmakolojisi::02_Gonadal_Hormonlar_Antidiyabetikler_ve_Kemik_Kalsiyum_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-6D9C7EA6",
+  "anki_guid": "OSI~3D@F3}",
+  "upstream_nid": 1794005470028,
+  "status": "raw",
+  "text": "Dışarıdan insülin alımı ile oluşan factitious hipoglisemide {{c1::C-peptid düzeyi::Laboratuvar}} düşük iken, insülinoma gibi endojen insülin fazlalığında {{c2::C-peptid düzeyi::Laboratuvar}} yüksek saptanır.",
+  "spot": "C-peptid, proinsülinin insüline dönüşümü sırasında açığa çıkar ve endojen insülin üretiminin göstergesidir.",
+  "ayirici": [
+   {
+    "terim": "Sülfonilüre kullanımı",
+    "aciklama": "Endojen insülin salınımını artırdığı için C-peptid yüksektir."
+   },
+   {
+    "terim": "Ekzojen insülin",
+    "aciklama": "C-peptid baskılanmıştır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C35DBE78",
+  "anki_guid": "L2$jvita42",
+  "upstream_nid": 1794005496521,
+  "status": "raw",
+  "text": "Plazma glukoz düzeyi {{c1::80-85 mg/dL::Glisemik Eşik}} altına düştüğünde vücudun ilk fizyolojik yanıtı {{c2::insülin salgısının azalması::Fizyolojik Yanıt}} ile gerçekleşir.",
+  "spot": "İnsülinin baskılanması, glukozun periferik dokulara geçişini azaltarak kan şekerini korumaya yönelik ilk savunma hattıdır.",
+  "ayirici": [
+   {
+    "terim": "Glukagon",
+    "aciklama": "65-70 mg/dL eşiğinde ikinci yanıt"
+   },
+   {
+    "terim": "Epinefrin",
+    "aciklama": "65-70 mg/dL eşiğinde üçüncü yanıt"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-99C62277",
+  "anki_guid": "z6]3KVO}wv",
+  "upstream_nid": 1794012151814,
+  "status": "raw",
+  "text": "Beta bloker zehirlenmesine bağlı gelişen dirençli hipotansiyon ve bradikardi tedavisinde ilk tercih edilen antidot {{c1::glukagon::Antidot}}, kalsiyum kanal blokerleri için ise {{c2::insülin::Antidot}} uygulanır.",
+  "spot": "Glukagon adenilat siklazı aktive ederek CAMP düzeyini artırır ve katekolaminlerden bağımsız inotrop etki sağlar.",
+  "ayirici": [
+   {
+    "terim": "Protamin sülfat",
+    "aciklama": "Heparin zehirlenmesinin antidotudur."
+   },
+   {
+    "terim": "Flumazenil",
+    "aciklama": "Benzodiazepin zehirlenmesinde antagonist olarak kullanılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-CDB1008E",
+  "anki_guid": "HHZ=g,+Cxz",
+  "upstream_nid": 1794012512927,
+  "status": "raw",
+  "text": "Major travmaya sekonder gelişen metabolik yanıtta etkisi en fazla azalan ve başlangıçta salınımı baskılanan hormon {{c1::insülin::Endokrin Sistem}}, bifazik karakter gösteren ise {{c2::glukagon::Endokrin Sistem}} hormondur.",
+  "spot": "Travma sonrasında erken dönemde kanda düzeyi en çok azalan ve doku enerjisi için sakınan hormon insülindir.",
+  "ayirici": [
+   {
+    "terim": "Glukagon",
+    "aciklama": "Bifazik seyir izler"
+   },
+   {
+    "terim": "Kortizol",
+    "aciklama": "Sürekli artar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-0EE54EF1",
+  "anki_guid": "d(TV^V8gCw",
+  "upstream_nid": 1794012541924,
+  "status": "raw",
+  "text": "Travma sonrasında enerji kullanımının artmasıyla birlikte erken dönemde {{c1::insülin azalır::Hormonal Yanıt}}, daha sonra gelişen periferik insülin direnci nedeniyle insülin seviyeleri normale döner veya artar.",
+  "spot": "Travmaya akut metabolik yanıt olarak katabolik hormonların baskın çıkmasıyla erken dönemde insülin salınımı baskılanırken, ilerleyen evrede insülin direnci gelişir.",
+  "ayirici": [
+   {
+    "terim": "Erken dönem yanıt",
+    "aciklama": "İnsülin düzeylerinde azalma ve glikoneogenezde artış."
+   },
+   {
+    "terim": "Geç dönem yanıt",
+    "aciklama": "Periferik insülin direnci ve normal/yüksek insülin seviyeleri."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-1FFB888D",
+  "anki_guid": "k}4h,ZCO7%",
+  "upstream_nid": 1794013992094,
+  "status": "raw",
+  "text": "Adrenal korteksin {{c1::zona glomerüloza::Tabaka}} tabakasından aldosteron, {{c2::zona fasikülata::Tabaka}} tabakasından ise kortizol salgılanır.",
+  "spot": "Adrenal korteks katmanları özelleşmiş hormonlar üreterek vücut homeostazını sağlar.",
+  "ayirici": [
+   {
+    "terim": "Zona Glomerüloza",
+    "aciklama": "Aldosteron üretir, renin-anjiyotensin sistemiyle kontrol edilir."
+   },
+   {
+    "terim": "Zona Fasikülata",
+    "aciklama": "Kortizol üretir, ACTH ile kontrol edilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-53DDBFE6",
+  "anki_guid": "sy)5|kwIO^",
+  "upstream_nid": 1794041041586,
+  "status": "raw",
+  "text": "Langerhans adacıklarının {{c1::delta hücrelerinden::Cerrahi patoloji / Yaklaşım}} salgılanan peptit hormon {{c2::somatostatin::Cerrahi patoloji / Yaklaşım}} olup temel görevi gastrointestinal ve diğer endokrin sekresyonları parakrin olarak inhibe etmektir.",
+  "spot": "Somatostatin motiliteyi azaltır, enzim ve bikarbonat sekresyonlarını baskılar, insülin ve glukagon düzeylerini düşürür.",
+  "ayirici": [
+   {
+    "terim": "Alfa hücreleri",
+    "aciklama": "Karaciğerde glikojenolizi ve glukoneojenezi artıran glukagonu salgılar."
+   },
+   {
+    "terim": "Beta hücreleri",
+    "aciklama": "Anabolik etkili insülin, amilin ve pankreastatin hormonlarını salgılar."
+   }
+  ],
+  "kodlama": "Delta hücresi = Somatostatin = Evrensel gastrointestinal frenleyici.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-4CC7F8EB",
+  "anki_guid": "tht%{sP*&i",
+  "upstream_nid": 1794041041627,
+  "status": "raw",
+  "text": "Açlık hipoglisemisi olan bir hastada plazma {{c1::insülin/glukoz oranının 0.4'ün üzerinde::Laboratuvar bulgusu}} olması ve artmış {{c2::C-peptid düzeyi::Biyobelirteç}}, eksojen insülin alımını dışlayarak insülinomayı kanıtlar.",
+  "spot": "Eksojen insülin uygulamasında plazma insülini yüksekken C-peptid baskılanmıştır; otonom insülinomada ise endojen proinsülin yıkımı nedeniyle her ikisi de artar.",
+  "ayirici": [
+   {
+    "terim": "Tolbutamid ve kalsiyum infüzyon testleri",
+    "aciklama": "İnsülin sekresyonunu tetikleyen provokatif testlerdir."
+   },
+   {
+    "terim": "Proinsülin >%50 bulunması",
+    "aciklama": "İnsülinomada malignite riskinin arttığına işaret eder."
+   }
+  ],
+  "kodlama": "Yüksek insülin + yüksek C-peptid = Endojen hiperinsülinizm (insülinoma).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-2BF91574",
+  "anki_guid": "pt>,{(L.`;",
+  "upstream_nid": 1794041223799,
+  "status": "raw",
+  "text": "Hipoglisemi atağı sırasında kan şekerinin düşük tespiti ile birlikte {{c1::C-peptid::Laboratuvar Bulgusu}} düzeyinin yüksek bulunması, eksojen alımı dışlayarak {{c2::İnsülinoma::Tümör}} tanısını doğrular.",
+  "spot": "C-peptid, proinsülinin insüline dönüşümü sırasında eşit oranda açığa çıkan endojen insülin salgılanma göstergesidir. Dışarıdan insülin alımında C-peptid baskılanırken endojen insülinomada yüksek kalır.",
+  "ayirici": [
+   {
+    "terim": "Endojen İnsülin Yüksekliği",
+    "aciklama": "C-peptid ve insülin artmıştır."
+   },
+   {
+    "terim": "Eksojen İnsülin Alımı",
+    "aciklama": "İnsülin yüksek ancak C-peptid baskılanmıştır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-956FA68C",
+  "anki_guid": "ji}cbDW%#~",
+  "upstream_nid": 1794042912025,
+  "status": "raw",
+  "text": "Glukokortikoidlerin yanı sıra adrenal korteks kaynaklı progesteron hormonu yüksek oranda transkortin yani {{c1::kortikosteroid bağlayıcı globulin::Taşıyıcı Protein}} molekülüne bağlanarak taşınır.",
+  "spot": "Plazma taşıyıcı proteinleri hormonların metabolik klirensini yavaşlatır.",
+  "ayirici": [
+   {
+    "terim": "Albümin",
+    "aciklama": "Düşük afiniteli taşıyıcı"
+   },
+   {
+    "terim": "SHBG",
+    "aciklama": "Seks steroid taşıyıcısı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-F4E68838",
+  "anki_guid": "dcRkY3q=67",
+  "upstream_nid": 1794044672365,
+  "status": "raw",
+  "text": "Hiperandrojenemik bir hastada over kaynaklı androjen üretimini değerlendirmede en hassas belirteç {{c1::total testosteron::Obstetrik / Jinekolojik spot}} iken, adrenal korteks kökenini dışlamada en özgül belirteç {{c2::DHEA-S::Laboratuvar testi}} düzeyidir.",
+  "spot": "DHEA sülfatlanması neredeyse tamamen adrenal korteksin zona retikülarisinde gerçekleştiğinden adrenal beze özgüdür.",
+  "ayirici": [
+   {
+    "terim": "Androstenedion",
+    "aciklama": "Hem over hem adrenal bez tarafından eşit oranlara yakın salınır, kaynak ayırımında yetersizdir."
+   },
+   {
+    "terim": "17-OH Progesteron",
+    "aciklama": "Konjenital adrenal hiperplazi taramasında kullanılan spesifik öncül steroiddir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-A36A454B",
+  "anki_guid": "mv[4m<An`@",
+  "upstream_nid": 1794052803858,
+  "status": "raw",
+  "text": "Mononükleer fagosit sistem (MPS) üyesi olan {{c1::Langerhans hücreleri::Fizyolojik mekanizma / Yapı}} deride yer alan ve {{c2::antijen sunucu::İmmünolojik Fonksiyon}} görevi üstlenen dendritik hücrelerdir.",
+  "spot": "Derideki Langerhans hücreleri, yabancı antijenleri yakalayıp lenf düğümlerindeki T hücrelerine sunan özelleşmiş makrofajlardır.",
+  "ayirici": [
+   {
+    "terim": "Dendritik Hücreler",
+    "aciklama": "Lenfoid dokularda bulunan en güçlü profesyonel antijen sunan hücre grubudur."
+   },
+   {
+    "terim": "Merkel Hücreleri",
+    "aciklama": "Deride bulunan ve dokunma duyusundan sorumlu olan nöroendokrin reseptör hücrelerdir."
+   }
+  ],
+  "kodlama": "Langerhans = Derinin bekçi makrofajı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-128D5EC1",
+  "anki_guid": "C<O6Lj$J,8",
+  "upstream_nid": 1794052838486,
+  "status": "raw",
+  "text": "Lenf düğümlerinde subkapsüler sinüsten sonra lenf sıvısının aktığı kortikal sinüsler doğrudan {{c1::parakortikal alan::Lenf Düğümü Bölgesi}} ve {{c2::medüller sinüsler::Lenf Düğümü Bölgesi}} üzerinden drenaja devam eder.",
+  "spot": "Lenf sıvısı filtrasyon için subkapsüler sinüsten kortikal sinüslere oradan medüller sinüslere ilerler.",
+  "ayirici": [
+   {
+    "terim": "Subkapsüler sinüs",
+    "aciklama": "İlk durak"
+   },
+   {
+    "terim": "Medüller sinüs",
+    "aciklama": "En içteki drenaj ağı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-83F483B8",
+  "anki_guid": "CnlxZcBL`s",
+  "upstream_nid": 1794053148300,
+  "status": "raw",
+  "text": "Adipoz dokuda triaçilgliserol lipolizini uyaran temel hormon {{c1::Epinefrin::Enzim / Metabolit / Molekül}} ve {{c2::Glukagon::Enzim / Metabolit / Molekül}} iken, bu süreci güçlü bir şekilde baskılayan ana anabolic hormon ise insülindir.",
+  "spot": "Hormona duyarlı lipaz (HSL) enzimi protein kinaz A aracılığıyla fosforile edilerek aktive olur ve depo yağları hidrolize eder.",
+  "ayirici": [
+   {
+    "terim": "Epinefrin",
+    "aciklama": "Akut stres durumunda lipolizi tetikler."
+   },
+   {
+    "terim": "Glukagon",
+    "aciklama": "Açlık durumunda depolardan yağ salınımını artırır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas",
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::02_Adrenerjik_Agonistler_Sempatomimetikler_ve_Adrenerjik_Blokerler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-2CE6E9A4",
+  "anki_guid": "m)ps>jZp3v",
+  "upstream_nid": 1794053400520,
+  "status": "raw",
+  "text": "İnsülinin uyardığı {{c1::GLUT-4::Taşıyıcı}} proteini, özellikle {{c2::iskelet kası ve yağ dokusu::Kas}} hücrelerinde glikozun hücre içine alınmasını sağlar.",
+  "spot": "İnsülin, GLUT-4 taşıyıcılarını hücre yüzeyine taşıyarak kas ve yağ dokusuna glikoz girişini sağlar.",
+  "ayirici": [
+   {
+    "terim": "GLUT-1",
+    "aciklama": "Beyin ve eritrositlerde glikoz taşır."
+   },
+   {
+    "terim": "GLUT-2",
+    "aciklama": "Karaciğer ve pankreasta glikoz sensörüdür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-09AF4EF5",
+  "anki_guid": "h,F3V^QL`T",
+  "upstream_nid": 1794055174441,
+  "status": "raw",
+  "text": "Hipofiz bezinde {{c1::Crooke hyalini::Hücre içi birikim}} görülmesi, vücutta {{c2::kortizol::Patolojik bulgu / Gen / Tümör}} seviyesinin kronik olarak yüksek seyrettiği durumlarda ortaya çıkar.",
+  "spot": "Crooke hyalini kronik yüksek kortizol seviyelerinde hipofiz hücrelerinde sitokeratin birikimi ile oluşur.",
+  "ayirici": [
+   {
+    "terim": "Russell cisimciği",
+    "aciklama": "Plazma hücrelerinde immünoglobulin birikimidir."
+   },
+   {
+    "terim": "Mallory cisimciği",
+    "aciklama": "Karaciğerde sitokeratin birikimidir."
+   }
+  ],
+  "kodlama": "Crooke = Cushing sendromu, hipofiz hyalinizasyonu.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-B4480D26",
+  "anki_guid": "D:Hzs-D.Hi",
+  "upstream_nid": 1794055263292,
+  "status": "raw",
+  "text": "{{c1::Birkbeck granülleri::Organel}} Langerhans hücrelerinin karakteristik sitoplazmik yapısıyken, {{c2::Langerhans hücreleri::Patolojik bulgu / Gen / Tümör}} deri kaynaklı antijen sunan dendritik hücrelerdir.",
+  "spot": "Langerhans hücreleri deri antijenlerini yakalayıp lenf noduna taşıyan özelleşmiş dendritik hücrelerdir.",
+  "ayirici": [
+   {
+    "terim": "Dendritik hücre",
+    "aciklama": "Lenfoid dokuda antijen sunan hücredir."
+   },
+   {
+    "terim": "Makrofaj",
+    "aciklama": "Doku içinde fagositoz yapan hücredir."
+   }
+  ],
+  "kodlama": "Birkbeck = Tenis raketi görünümlü granül.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-58C8FCCA",
+  "anki_guid": "ggIEj<f=u~",
+  "upstream_nid": 1794055713082,
+  "status": "raw",
+  "text": "Noradrenalinin adrenal medulla tarafından adrenaline dönüştürülmesinde {{c1::PNMT::İlaç / Reseptör / Etki}} enzimi görev alır ve bu süreç {{c2::kortizol::İlaç / Reseptör / Etki}} tarafından indüklenir.",
+  "spot": "Sadece adrenal medullada bulunan bu enzim, noradrenaline metil grubu ekleyerek adrenalin üretir.",
+  "ayirici": [
+   {
+    "terim": "Kortizol",
+    "aciklama": "PNMT enzimini indükleyerek adrenalin sentezini artıran steroid hormon."
+   },
+   {
+    "terim": "SAM",
+    "aciklama": "PNMT reaksiyonunda metil vericisi olarak görev yapan molekül."
+   }
+  ],
+  "kodlama": "PNMT = Noradrenalini Adrenalin yapan son metilasyon basamağı",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas",
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::02_Adrenerjik_Agonistler_Sempatomimetikler_ve_Adrenerjik_Blokerler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-4AF944D5",
+  "anki_guid": "z8rc_+pnyv",
+  "upstream_nid": 1794056245444,
+  "status": "raw",
+  "text": "{{c1::Dipeptidil peptidaz-4::İlaç / Reseptör / Etki}} inhibitörleri, dolaşımdaki {{c2::GLP-1::İnkreten}} hormonunun yıkımını engelleyerek insülin sekresyonunu artırır.",
+  "spot": "İnkreten hormonların yıkımını durdurarak postprandiyal insülin salınımını ve glukoz kontrolünü sağlar.",
+  "ayirici": [
+   {
+    "terim": "GLP-1 Analogları",
+    "aciklama": "Enjekte edilirler ve kilo kaybı sağlarlar."
+   },
+   {
+    "terim": "Sülfonilüreler",
+    "aciklama": "İnsülin salınımını doğrudan artırıp hipoglisemi riski taşırlar."
+   }
+  ],
+  "kodlama": "Gliptinler (gliptin) = GLP-1'i korur, kilo nötrdür.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C3B7F1C4",
+  "anki_guid": "c26-?&-OP<",
+  "upstream_nid": 1794057282929,
+  "status": "raw",
+  "text": "Hipoglisemi şüphesi olan hastada {{c1::düşük C-peptid::Laboratuvar}} düzeyi dışarıdan alınan {{c2::ekzojen insülin::Klinik tanı / Belirteç / Tedavi}} kullanımını, yüksek C-peptid ise endojen insülin fazlalığını gösterir.",
+  "spot": "C-peptid, proinsülinin insüline dönüşümü sırasında açığa çıkan bir yan üründür.",
+  "ayirici": [
+   {
+    "terim": "İnsülinoma",
+    "aciklama": "Yüksek insülin ve yüksek C-peptid."
+   },
+   {
+    "terim": "Sülfonilüre kullanımı",
+    "aciklama": "Yüksek insülin ve yüksek C-peptid."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-F90FFDE0",
+  "anki_guid": "c<#BWJQuer",
+  "upstream_nid": 1794057282933,
+  "status": "raw",
+  "text": "Hipoglisemiye karşı gelişen ilk kontr-regülatör yanıt {{c1::insülin salınımının azalması::Klinik tanı / Belirteç / Tedavi}} iken, ikinci yanıt {{c2::glukagon düzeyinde artış::Klinik tanı / Belirteç / Tedavi}} olarak ortaya çıkar.",
+  "spot": "Vücut, kan şekerini yükseltmek için insülin etkisini durdurup glukagon ve epinefrin gibi hiperglisemik hormonları aktive eder.",
+  "ayirici": [
+   {
+    "terim": "Adrenerjik semptomlar",
+    "aciklama": "Taşikardi, terleme, titreme."
+   },
+   {
+    "terim": "Nöroglukopenik semptomlar",
+    "aciklama": "Konfüzyon, koma, konvülziyon."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-2702CF7D",
+  "anki_guid": "BLtAWTX&7*",
+  "upstream_nid": 1794673435794,
+  "status": "raw",
+  "text": "Adrenal korteksin {{c1::zona fasikülatası::Anatomik bölge}} kortizol sentezinden, {{c2::zona retikülarisi::Anatomik bölge}} ise androjen sentezinden sorumludur.",
+  "spot": "Zona fasikülata glukokortikoid, zona retikülaris ise adrenal androjen üretimi yapar.",
+  "ayirici": [
+   {
+    "terim": "Zona Glomerulosa",
+    "aciklama": "Aldosteron sentezinden sorumlu dış tabaka."
+   },
+   {
+    "terim": "Zona Retikülaris",
+    "aciklama": "Androjen sentezinden sorumlu iç tabaka."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-DC5EC1C9",
+  "anki_guid": "vkVTG}.[Of",
+  "upstream_nid": 1794673436239,
+  "status": "raw",
+  "text": "Beta-blokör kullanan hastalarda gelişen anafilakside epinefrin etkisiz kalırsa, tedaviye {{c1::glukagon infüzyonu::Klinik tanı / Belirteç / Tedavi}} eklenmelidir.",
+  "spot": "Glukagon, beta-blokörlerin reseptör blokajından bağımsız olarak adenilat siklazı aktive eder.",
+  "ayirici": [
+   {
+    "terim": "Adrenalin",
+    "aciklama": "Beta-blokör varlığında alfa etkisi baskın kalabilir."
+   },
+   {
+    "terim": "Atropin",
+    "aciklama": "Bradikardi için kullanılır ancak anafilakside yetersizdir."
+   }
+  ],
+  "kodlama": "Beta-blokör + Anafilaksi = Glukagon.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-EB55EC94",
+  "anki_guid": "Apv^QyML1<",
+  "upstream_nid": 1794673436244,
+  "status": "raw",
+  "text": "Hipoglisemiye karşı gelişen vücut yanıtında ilk olarak {{c1::endojen insülin salınımının azalması::Klinik tanı / Belirteç / Tedavi}}, ikinci olarak ise {{c2::glukagon düzeyinde artış::Klinik tanı / Belirteç / Tedavi}} meydana gelir.",
+  "spot": "Vücut, kan şekerini yükseltmek için insülin salgısını durdurur ve kontr-regülatör hormonları aktive eder.",
+  "ayirici": [
+   {
+    "terim": "Epinefrin",
+    "aciklama": "Adrenerjik semptomlardan sorumludur."
+   },
+   {
+    "terim": "Büyüme hormonu/Kortizol",
+    "aciklama": "Uzun süreli yanıt mekanizmalarında etkilidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-8B29EEC0",
+  "anki_guid": "ntib%h-,7H",
+  "upstream_nid": 1794673436671,
+  "status": "raw",
+  "text": "İnsülin, hücre içine {{c1::potasyum::İyon}} girişini de stimüle ederek hipokalemiye yol açabilir.",
+  "spot": "İnsülinin Na+/K+ ATPaz aktivitesini artırması, hücre içi potasyum birikimi ile sonuçlanır.",
+  "ayirici": [
+   {
+    "terim": "Glukoz",
+    "aciklama": "İnsülin ile hücre içine girer."
+   },
+   {
+    "terim": "Fosfat",
+    "aciklama": "İnsülin ile hücre içine girer."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-12FE85E6",
+  "anki_guid": "k3^,~2`u,n",
+  "upstream_nid": 1794673436676,
+  "status": "raw",
+  "text": "Adrenal kortekste kortizol sentezini uyaran temel hipofizer hormon {{c1::ACTH::Enzim / Metabolit / Molekül}}tir.",
+  "spot": "Hipofizden salınan ACTH, adrenal kortekste kolesterolün kortizole dönüşümünü hızlandırarak sentezi uyarır.",
+  "ayirici": [
+   {
+    "terim": "CRH",
+    "aciklama": "Hipotalamustan salınarak hipofizi ACTH salgılaması için uyarır."
+   },
+   {
+    "terim": "POMC",
+    "aciklama": "ACTH'ın öncül molekülü olup MSH ve endorfinleri de içerir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-4EE7E142",
+  "anki_guid": "A,MtS?^&<1",
+  "upstream_nid": 1794673436935,
+  "status": "raw",
+  "text": "Somatostatin, hem insülin hem de {{c1::glukagon::Fizyolojik mekanizma / Yapı}} salınımını inhibe eden parakrin bir düzenleyicidir.",
+  "spot": "Delta hücrelerinden salgılanan somatostatin, pankreas adacıklarındaki hormonal yanıtları baskılar.",
+  "ayirici": [
+   {
+    "terim": "İnsülin",
+    "aciklama": "Beta hücresi"
+   },
+   {
+    "terim": "Glukagon",
+    "aciklama": "Alfa hücresi"
+   },
+   {
+    "terim": "Somatostatin",
+    "aciklama": "Delta hücresi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-6ACB6E1C",
+  "anki_guid": "tQ*XF1aIj}",
+  "upstream_nid": 1794673436982,
+  "status": "raw",
+  "text": "Adrenal korteks hormonlarının salgılanması, hipofizden salınan {{c1::ACTH::Fizyolojik mekanizma / Yapı}} tarafından uyarılır.",
+  "spot": "ACTH, adrenal kortekste glukokortikoid ve androjen sentezini stimüle eder.",
+  "ayirici": [
+   {
+    "terim": "ACTH",
+    "aciklama": "Adrenal korteks uyarımı"
+   },
+   {
+    "terim": "Kortizol",
+    "aciklama": "Negatif feedback"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-DBE708A0",
+  "anki_guid": "exCpf7L}r[",
+  "upstream_nid": 1794673437041,
+  "status": "raw",
+  "text": "GLUT-4 taşıyıcısı, özellikle {{c1::İskelet kası ve yağ dokusu::Kas}} hücrelerinde insülin uyarısıyla glikoz girişini sağlar.",
+  "spot": "GLUT-4, insülin uyarısıyla veziküllerden hücre membranına transloke olarak insüline bağımlı glukoz alımını sağlayan tek taşıyıcıdır.",
+  "ayirici": [
+   {
+    "terim": "GLUT-1",
+    "aciklama": "Alyuvar ve beyin-kan bariyerinde insülinden bağımsız bazal glukoz alımı."
+   },
+   {
+    "terim": "GLUT-2",
+    "aciklama": "Karaciğer ve pankreas beta hücrelerinde yüksek kapasiteli iki yönlü taşıyıcı."
+   },
+   {
+    "terim": "GLUT-3",
+    "aciklama": "Nöronlarda yüksek afiniteli insülinden bağımsız glukoz taşıyıcısı."
+   },
+   {
+    "terim": "GLUT-4",
+    "aciklama": "İskelet kası, kalp ve yağ dokusunda insüline bağımlı glukoz taşıyıcısı."
+   },
+   {
+    "terim": "GLUT-5",
+    "aciklama": "İnce bağırsak ve spermde fruktoz taşınmasından sorumlu kanal."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-FD5D203C",
+  "anki_guid": "H;V:EL6:~_",
+  "upstream_nid": 1794673437250,
+  "status": "raw",
+  "text": "Epidermiste yer alan ve T lenfositlere antijen sunma yeteneğine sahip olan hücre tipi {{c1::Langerhans hücresi::Fizyolojik mekanizma / Yapı}}dir.",
+  "spot": "Stratum spinozum tabakasında yoğunlaşan bu hücreler, deri immün sisteminin öncü savunma hattıdır.",
+  "ayirici": [
+   {
+    "terim": "Melanosit",
+    "aciklama": "Pigment sentezi"
+   },
+   {
+    "terim": "Merkel hücresi",
+    "aciklama": "Dokunma duyusu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-6975EAFA",
+  "anki_guid": "C0nR[<qn~f",
+  "upstream_nid": 1794673437317,
+  "status": "raw",
+  "text": "Beta hücrelerinde insülin salgısını uyaran K+ kanal blokörleri, hücreyi depolarize ederek {{c1::voltaja duyarlı Ca+2 kanalları::Fizyolojik mekanizma / Yapı}} kapılarının açılmasını sağlar.",
+  "spot": "Hücre içi kalsiyum artışı, insülin granüllerinin ekzositozunu tetikler.",
+  "ayirici": [
+   {
+    "terim": "ATP artışı",
+    "aciklama": "K+ kanalını kapatır"
+   },
+   {
+    "terim": "Depolarizasyon",
+    "aciklama": "Ca+2 girişi"
+   }
+  ],
+  "kodlama": "K+ kanalı kapanması = Depolarizasyon",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-9D83B918",
+  "anki_guid": "lOhO9qCX0R",
+  "upstream_nid": 1794673443759,
+  "status": "raw",
+  "text": "Beta blokör kullanan hastalarda gelişen anafilakside epinefrine dirençli hipotansiyon ve bradikardi durumunda {{c1::glukagon::Fizyolojik mekanizma / Yapı}} tedavisi uygulanmalıdır.",
+  "spot": "Glukagon, beta reseptörlerinden bağımsız olarak adenilat siklazı aktive ederek inotropik ve kronotropik etki gösterir.",
+  "ayirici": [
+   {
+    "terim": "Epinefrin",
+    "aciklama": "İlk basamak tedavidir"
+   },
+   {
+    "terim": "Salbutamol",
+    "aciklama": "Bronkospazm için kullanılır"
+   }
+  ],
+  "kodlama": "Beta blokör dirençli anafilaksi = Glukagon",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-9018D6A7",
+  "anki_guid": "Mu4oop}[Ln",
+  "upstream_nid": 1794673445434,
+  "status": "raw",
+  "text": "Incretin bazlı tedavilerden glukagon peptid-1 reseptör agonistleri, meduller tiroid kanseri riskini artırma potansiyeli taşır ve {{c1::pankreatit::Enzim / Patoloji}} gelişimine zemin hazırlayabilir.",
+  "spot": "GLP-1 reseptör agonistlerinin farmakodinamik etkileri arasında insülin salınımını glukoz bağımlı artırma ve gastrik boşalmayı geciktirme yer alır.",
+  "ayirici": [
+   {
+    "terim": "Albiglutid",
+    "aciklama": "Uzun etkili GLP-1 agonisti"
+   },
+   {
+    "terim": "Pramlintid",
+    "aciklama": "Amilin analogu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-EEF82D26",
+  "anki_guid": "G<ayLq{:f@",
+  "upstream_nid": 1794673451142,
+  "status": "raw",
+  "text": "İnsülinin hücre içine glukoz girişini sağlayan temel taşıyıcısı {{c1::GLUT-4::Taşıyıcı Protein}} olup, bu taşıyıcı insüline bağımlı dokularda bulunur.",
+  "spot": "İnsülin reseptör aktivasyonu, veziküllerde depolanan GLUT-4'ün plazma membranına translokasyonunu sağlar.",
+  "ayirici": [
+   {
+    "terim": "GLUT-1",
+    "aciklama": "Bazal glukoz alımı"
+   },
+   {
+    "terim": "GLUT-2",
+    "aciklama": "Karaciğer ve pankreas beta hücresi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-30375D56",
+  "anki_guid": "f.,,SeK4xq",
+  "upstream_nid": 1794673451164,
+  "status": "raw",
+  "text": "Fruktoz molekülünün hücre içine taşınması, insülin bağımsız olan {{c1::GLUT-5::Taşıyıcı Protein}} aracılığıyla gerçekleşir.",
+  "spot": "GLUT-5, özellikle ince bağırsak epitelinde fruktozun lümenden emiliminden sorumludur.",
+  "ayirici": [
+   {
+    "terim": "GLUT-2",
+    "aciklama": "Glukoz, galaktoz ve fruktoz taşınması"
+   },
+   {
+    "terim": "GLUT-4",
+    "aciklama": "Sadece glukoz taşınması"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-A7B90645",
+  "anki_guid": "Ih%B+{F>a&",
+  "upstream_nid": 1794673451182,
+  "status": "raw",
+  "text": "Pankreas beta hücrelerinde glukozun hücre içine girişi, insülin bağımsız bir mekanizma olan {{c1::GLUT-2::Taşıyıcı Protein}} aracılığıyla gerçekleşir.",
+  "spot": "Beta hücrelerinde glukoz girişi, hücre içi glukoz sensörü görevi gören yüksek kapasiteli ve düşük afiniteli taşıyıcılar ile sağlanır.",
+  "ayirici": [
+   {
+    "terim": "GLUT-1",
+    "aciklama": "Bazal glukoz alımı"
+   },
+   {
+    "terim": "GLUT-4",
+    "aciklama": "İnsülin bağımlı glukoz alımı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-C3A1F94D",
+  "anki_guid": "KAk,).S4p*",
+  "upstream_nid": 1794673451187,
+  "status": "raw",
+  "text": "POMC (Pro-opiomelanokortin) öncül molekülünden sentezlenen {{c1::ACTH::Fizyolojik mekanizma / Yapı}}, adrenal korteksten glukokortikoid salınımını uyarır.",
+  "spot": "ACTH, adrenal korteksin zona fasikülat ve retikülaris tabakalarını trofik olarak etkiler.",
+  "ayirici": [
+   {
+    "terim": "MSH",
+    "aciklama": "Melanosit stimüle edici hormon"
+   },
+   {
+    "terim": "Beta-endorfin",
+    "aciklama": "Endojen opioid"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-842BA81D",
+  "anki_guid": "H~SgP]+v1T",
+  "upstream_nid": 1794673464608,
+  "status": "raw",
+  "text": "Adrenal korteksin zona glomerüloza tabakasında kortikosteronu aldosterona dönüştüren mitokondriyal enzim {{c1::18-hidroksilaz::Enzim}}'dir.",
+  "spot": "Aldosteron sentaz yani 18-hidroksilaz, sadece zona glomerülozada bulunarak mineralokortikoid sentezinin son adımlarını katalizler.",
+  "ayirici": [
+   {
+    "terim": "18-Hidroksilaz (Aldosteron Sentaz)",
+    "aciklama": "Sadece zona glomerülozada kortikosterondan aldosteron sentezleyen son adım enzimdir."
+   },
+   {
+    "terim": "21-Hidroksilaz",
+    "aciklama": "Glukokortikoid ve mineralokortikoid yollarında ortak olan, eksikliğinde KAH görülen ana enzimdir."
+   },
+   {
+    "terim": "11β-Hidroksilaz",
+    "aciklama": "Deoksikortikosterondan kortikosteron ve 11-deoksikortizolden kortizol oluşturan adrenal steroid enzimdir."
+   },
+   {
+    "terim": "17α-Hidroksilaz",
+    "aciklama": "Pregnenolondan seksi steroidleri ve kortizol öncüllerini sentezleyen, zona glomerülozada bulunmayan enzimdir."
+   }
+  ],
+  "kodlama": "18-hidroksilaz = Zona Glomerüloza'nın (en dış tabaka) tek tabanca enzimi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::10. Endokrin ve Üreme Sistemi Fizyolojisi::03. Adrenal Korteks, Adrenal Medulla ve Endokrin Pankreas",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

@@ -1,0 +1,1769 @@
+[
+ {
+  "id": "TK-BIY-F025197E",
+  "anki_guid": "F,2.urdBt1",
+  "upstream_nid": 1793887954843,
+  "status": "raw",
+  "text": "Monooksijenaz enzim sistemleri genellikle kofaktör olarak {{c1::sitokrom P450::Enzim sistemi}} ve moleküler oksijen kullanır, Koenzim A bu reaksiyonların temel kofaktörü değildir.",
+  "spot": "Sitokrom P450 enzimleri, ilaç metabolizması ve steroid sentezinde hidroksilasyon reaksiyonlarını gerçekleştirir.",
+  "ayirici": [
+   {
+    "terim": "Koenzim A",
+    "aciklama": "Karboksilik asitlerin aktivasyonu ve açil grubu transferinde rol oynar."
+   },
+   {
+    "terim": "Tetrahidrobiyopterin",
+    "aciklama": "Aromatik aminoasitlerin hidroksilasyonunda kullanılan kofaktördür."
+   }
+  ],
+  "kodlama": "P450 = Monooksijenaz (hidroksilasyon) reaksiyonlarında NADPH kullanır.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-FEE92ADB",
+  "anki_guid": "xv_D&x0hxz",
+  "upstream_nid": 1793887954885,
+  "status": "raw",
+  "text": "Biotin, karboksilaz enzimlerinin kofaktörü olarak görev yapar ve {{c1::karbondioksit::Molekül}} transferinde rol oynar.",
+  "spot": "Biotin (B7), ATP gerektiren karboksilasyon reaksiyonlarında karbondioksiti bağlayarak aktive eder.",
+  "ayirici": [
+   {
+    "terim": "Tetrahidrofolat (THF)",
+    "aciklama": "Tek karbonlu grupların transferinde görevli koenzimdir."
+   },
+   {
+    "terim": "Piridoksal fosfat (PLP)",
+    "aciklama": "Transaminasyon ve dekarboksitasyon reaksiyonlarında görev yapan B6 koenzimidir."
+   }
+  ],
+  "kodlama": "ABC = ATP, Biotin, CO2 bir arada karboksilasyon yapar.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-8AEE3517",
+  "anki_guid": "II*sf!2XY3",
+  "upstream_nid": 1793889154891,
+  "status": "raw",
+  "text": "Oksidoredüktaz sınıfı enzimlerin reaksiyonlarında koenzim olarak {{c1::NAD ve FAD::Koenzim}} yapıları görev alır.",
+  "spot": "Oksidoredüktazlar elektron transferi yaparlar; NAD, NADP ve FAD bu süreçte elektron taşıyıcı olarak işlev görür.",
+  "ayirici": [
+   {
+    "terim": "NAD",
+    "aciklama": "Niasin türevi"
+   },
+   {
+    "terim": "FAD",
+    "aciklama": "Riboflavin türevi"
+   }
+  ],
+  "kodlama": "Oksidoredüktaz = Elektron transferi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-C645F8ED",
+  "anki_guid": "HO>|vg5m~[",
+  "upstream_nid": 1793897650942,
+  "status": "raw",
+  "text": "Allosterik enzimler, {{c1::Michaelis-Menten::Kinetik model}} kinetiğine uymazlar ve genellikle sigmoidal bir hız-substrat eğrisi sergilerler.",
+  "spot": "Allosterik enzimlerde kooperatif bağlanma söz konusudur, bu nedenle hiperbolik değil sigmoidal eğri çizerler.",
+  "ayirici": [
+   {
+    "terim": "Pozitif efektör",
+    "aciklama": "Eğriyi sola kaydırır"
+   },
+   {
+    "terim": "Negatif efektör",
+    "aciklama": "Eğriyi sağa kaydırır"
+   }
+  ],
+  "kodlama": "Sigmoidal eğri = Kooperatiflik.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-2782BD6C",
+  "anki_guid": "m_#A[->cR:",
+  "upstream_nid": 1793897650955,
+  "status": "raw",
+  "text": "Niasin (B3) türevi olan koenzimler, {{c1::2 elektron ve 1 proton::Transfer}} transferi yaparak redoks reaksiyonlarında görev alırlar.",
+  "spot": "Niasin kaynaklı NAD+ ve NADP+ koenzimleri, redoks reaksiyonlarında substrattan hidrit iyonu alarak indirgenirler.",
+  "ayirici": [
+   {
+    "terim": "FAD (B2 türevi)",
+    "aciklama": "Reaksiyonlarda iki elektron ve iki proton taşıyan koenzimdir."
+   },
+   {
+    "terim": "Koenzim Q",
+    "aciklama": "Mitokondriyal elektron taşıma zincirinde elektron ve proton transferi yapar."
+   }
+  ],
+  "kodlama": "NAD+ = 2 elektron ve 1 proton (hidrit)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-DD42F282",
+  "anki_guid": "g8b{HaVA)~",
+  "upstream_nid": 1793897715209,
+  "status": "raw",
+  "text": "Androstenedionun östrona dönüşümünü sağlayan ve aromatik halka oluşumunu katalizleyen enzim {{c1::Aromataz::Enzim / Metabolit / Molekül}}'dir.",
+  "spot": "Bu enzim sitokrom P450 ailesindendir.",
+  "ayirici": [
+   {
+    "terim": "5-alfa redüktaz",
+    "aciklama": "Testosteronu DHT'ye çevirir"
+   },
+   {
+    "terim": "Desmolaz",
+    "aciklama": "Kolesterolü pregnenolona çevirir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-FF35D42C",
+  "anki_guid": "lyL3V,uleH",
+  "upstream_nid": 1793898135332,
+  "status": "raw",
+  "text": "Adrenal kortekste deoksikortikosteronun kortikosterona dönüşümü, {{c1::11β-hidroksilaz::Enzim}} enzimi tarafından katalize edilir.",
+  "spot": "Bu enzim mitokondriyal sitokrom P450 sisteminin bir parçasıdır.",
+  "ayirici": [
+   {
+    "terim": "21-hidroksilaz",
+    "aciklama": "Progesterondan deoksikortikosterona geçiş"
+   },
+   {
+    "terim": "11β-hidroksilaz",
+    "aciklama": "Kortizol sentezinin son basamağı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-321D389B",
+  "anki_guid": "b3p1ZX!UXS",
+  "upstream_nid": 1793898135376,
+  "status": "raw",
+  "text": "Kompetitif inhibisyonda inhibitör, enzimin {{c1::aktif bölge::Enzim Bölgesi}} için substrat ile yarışır.",
+  "spot": "Kompetitif inhibitör, enzimin aktif bölgesine bağlanarak substratın bağlanmasını fiziksel olarak engeller.",
+  "ayirici": [
+   {
+    "terim": "Non-kompetitif",
+    "aciklama": "İnhibitör aktif bölge dışına bağlanarak Vmax'ı düşürür."
+   },
+   {
+    "terim": "Unkompetitif",
+    "aciklama": "İnhibitör sadece enzim-substrat kompleksine bağlanır."
+   }
+  ],
+  "kodlama": "Kompetitif = Yarışmalı, Km artar, Vmax değişmez.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-21CD8E57",
+  "anki_guid": "M]H6k*oopK",
+  "upstream_nid": 1793898233873,
+  "status": "raw",
+  "text": "Serum üre değerinden kan üre azotu (BUN) değerini hesaplamak için üre konsantrasyonu {{c1::2,14::Katsayı}} değerine bölünür.",
+  "spot": "Üre molekül ağırlığı ile azot ağırlığı arasındaki orandan kaynaklanır.",
+  "ayirici": [
+   {
+    "terim": "Kreatinin",
+    "aciklama": "Böbrek fonksiyon göstergesidir"
+   },
+   {
+    "terim": "BUN/Kreatinin oranı",
+    "aciklama": "Prerenal azotemide artar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-7C0C6C71",
+  "anki_guid": "L*}3ZmoW)-",
+  "upstream_nid": 1793898522060,
+  "status": "raw",
+  "text": "Koenzim A, FAD ve aktif metionin (SAM) gibi moleküllerin yapısında, nükleotid türevi olan {{c1::adenin::Baz}} bazı bulunur.",
+  "spot": "Adenin nükleotidi, birçok önemli koenzimin yapısında yer alarak biyokimyasal reaksiyonlarda yapısal iskelet görevi görür.",
+  "ayirici": [
+   {
+    "terim": "NAD/NADP",
+    "aciklama": "Yapısında nikotinamid (B3) ve adenin bulunur."
+   },
+   {
+    "terim": "FAD",
+    "aciklama": "Yapısında riboflavin (B2) ve adenin bulunur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-0547FF22",
+  "anki_guid": "Q>4=%{XpJS",
+  "upstream_nid": 1793898522197,
+  "status": "raw",
+  "text": "Michaelis-Menten kinetiğinde substrat konsantrasyonunun Michaelis sabitine (Km) eşit olduğu durumda reaksiyon hızı, maksimum hızın {{c1::Yarısına::Oran}} eşittir.",
+  "spot": "Michaelis sabiti (Km), reaksiyon hızının maksimum hızın yarısına ulaştığı substrat konsantrasyonunu ifade eder.",
+  "ayirici": [
+   {
+    "terim": "Vmax",
+    "aciklama": "Enzimin tüm aktif bölgelerinin substratla doygun olduğu hızdır."
+   },
+   {
+    "terim": "Kcat",
+    "aciklama": "Enzimin katalitik verimliliğini gösteren dönüşüm sayısıdır."
+   }
+  ],
+  "kodlama": "Km = Vmax/2'deki substrat miktarı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-59E06C8B",
+  "anki_guid": "d7JDGpN_H|",
+  "upstream_nid": 1793898621916,
+  "status": "raw",
+  "text": "Substratın çift bağlarını kopararak veya ekleyerek yeni gruplar oluşturan {{c1::Aldolaz::Enzim / Metabolit / Molekül}}, liyaz sınıfında yer alır.",
+  "spot": "Liyazlar hidroliz veya oksidasyon olmaksızın bağ koparır.",
+  "ayirici": [
+   {
+    "terim": "Transferaz",
+    "aciklama": "Grup transferi"
+   },
+   {
+    "terim": "Oksidoredüktaz",
+    "aciklama": "Elektron transferi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-7FBB70A0",
+  "anki_guid": "I:Z0$(m<ac",
+  "upstream_nid": 1793898621924,
+  "status": "raw",
+  "text": "Koenzim A, yapısında bulunan tiyol grubu sayesinde {{c1::Açil::Grup}} gruplarının taşınmasında görev alır.",
+  "spot": "Koenzim A, tiyol grubu sayesinde yağ asidi ve asetil gruplarını taşır.",
+  "ayirici": [
+   {
+    "terim": "Lipoik asit",
+    "aciklama": "Pirüvat dehidrojenaz kompleksinde açil grubu taşır."
+   },
+   {
+    "terim": "Biyotin",
+    "aciklama": "Karboksilasyon reaksiyonlarında CO2 taşınmasını sağlar."
+   }
+  ],
+  "kodlama": "CoA = Açil taşıyan kargo gemisi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-1AB2314D",
+  "anki_guid": "D(O7KyPu$A",
+  "upstream_nid": 1793900332163,
+  "status": "raw",
+  "text": "Kasılma sırasında miyozin başlarının ATPaz aktivitesi için gerekli olan kofaktör {{c1::magnezyum::İyon}}dur.",
+  "spot": "Miyozin başındaki ATPaz aktivitesi kasılma için gerekli olan enerjiyi sağlar.",
+  "ayirici": [
+   {
+    "terim": "Kalsiyum",
+    "aciklama": "Troponin C'ye bağlanarak kasılmayı başlatır."
+   },
+   {
+    "terim": "Sodyum",
+    "aciklama": "Aksiyon potansiyelinin yayılmasını sağlayan iyon akışıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-64AD2912",
+  "anki_guid": "e![!mz?;.}",
+  "upstream_nid": 1793914982915,
+  "status": "raw",
+  "text": "Pankreasın salgıladığı tripsinojeni aktif tripsine dönüştüren, bağırsak mukozasından salgılanan enzim {{c1::Enterokinaz::Fizyolojik mekanizma / Yapı}} olarak adlandırılır.",
+  "spot": "Duodenum mukozasından salgılanarak inaktif tripsinojeni aktif tripsine dönüştüren ve sindirimi başlatan enzimdir.",
+  "ayirici": [
+   {
+    "terim": "Pepsin",
+    "aciklama": "Midede proteinleri sindiren asidik ortam enzimidir."
+   },
+   {
+    "terim": "Kimotripsinojen",
+    "aciklama": "Tripsin tarafından bağırsakta aktifleştirilen zimojendir."
+   }
+  ],
+  "kodlama": "Enterokinaz = Entero (Bağırsak) kaynaklı tripsin aktivatörü",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-F563FD09",
+  "anki_guid": "tH})eJ}e5P",
+  "upstream_nid": 1793914982924,
+  "status": "raw",
+  "text": "Pankreastan salgılanan proteolitik enzimler arasında en güçlü olan ve diğer zimojenleri aktive eden enzim {{c1::Tripsin::Fizyolojik mekanizma / Yapı}}tir.",
+  "spot": "Pankreastan salgılanan ve diğer tüm pankreatik zimojenleri aktive eden merkezi proteolitik enzimdir.",
+  "ayirici": [
+   {
+    "terim": "Kimotripsin",
+    "aciklama": "Tripsin tarafından aktive edilen endopeptidazdır."
+   },
+   {
+    "terim": "Karboksipeptidaz",
+    "aciklama": "Peptit zincirinin karboksil ucundan koparan eksopeptidazdır."
+   }
+  ],
+  "kodlama": "Tripsin = Diğer tüm enzimleri tetikleyen lokomotif enzim",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-DDB13197",
+  "anki_guid": "C}S::qCG,;",
+  "upstream_nid": 1793916005420,
+  "status": "raw",
+  "text": "Karaciğerde glukozun hücre içine girişinden sorumlu olan ve yüksek Km değerine sahip {{c1::GLUT-2::Taşıyıcı Protein}}, kandaki glukoz düzeyi yükseldiğinde hızlı alımı sağlar.",
+  "spot": "Düşük afinite ve yüksek kapasite sayesinde kan şekeri regülasyonunda sensör görevi görür.",
+  "ayirici": [
+   {
+    "terim": "GLUT-1",
+    "aciklama": "Bazal glukoz alımı"
+   },
+   {
+    "terim": "GLUT-4",
+    "aciklama": "İnsülin bağımlı alım"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-77A96CE8",
+  "anki_guid": "B0#).<2fJ+",
+  "upstream_nid": 1793916127903,
+  "status": "raw",
+  "text": "Glikojen sentezinde dallanmayı sağlayan {{c1::glikozil-(4→6)-transferaz::Enzim}}, glikojen zincirine {{c2::α-1,6-glikozidik::Bağ Tipi}} bağlar ekler.",
+  "spot": "Dallandırıcı enzim, glikojen zincirine alfa-1,6 bağları ekleyerek glikojenin çözünürlüğünü ve yıkım hızını artırır.",
+  "ayirici": [
+   {
+    "terim": "Glikojen sentaz",
+    "aciklama": "Alfa-1,4 bağları ile düz zincir uzatan ana enzimdir."
+   },
+   {
+    "terim": "Glikojen fosforilaz",
+    "aciklama": "Alfa-1,4 bağlarını yıkan glikojenoliz ana enzimidir."
+   }
+  ],
+  "kodlama": "Dallanma = 1,6 (Dallı ağaç 16 yaşındadır).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-988A8C9D",
+  "anki_guid": "NDQDmiWpEX",
+  "upstream_nid": 1793916249864,
+  "status": "raw",
+  "text": "Klasik galaktozemide, galaktoz-1-fosfatın glukoz-1-fosfata dönüşümünü engelleyen eksik enzim {{c1::galaktoz-1-fosfat üridil transferaz::Enzim}}tir.",
+  "spot": "Galaktoz-1-fosfat üridil transferaz eksikliği, galaktozun toksik metabolitlerinin birikerek organ hasarına yol açmasına neden olur.",
+  "ayirici": [
+   {
+    "terim": "Galaktokinaz eksikliği",
+    "aciklama": "Sadece katarakt ile seyreden daha hafif klinik tablodur."
+   },
+   {
+    "terim": "Epimeraz eksikliği",
+    "aciklama": "Galaktozemiye benzer ancak daha nadir görülen bir enzimdir."
+   }
+  ],
+  "kodlama": "GALT eksikliği = Galaktozemi (Katarakt + Karaciğer + Zeka)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar",
+   "tus_king::08_Pediatri::03_Genetik_ve_Kalıtsal_Metabolizma_Hastalıkları::02_Aminoasit_Organik_Asit_Üre_Döngüsü_ve_Karbonhidrat_Metabolizma_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-5A1535A9",
+  "anki_guid": "g#p75#KUo#",
+  "upstream_nid": 1793916596096,
+  "status": "raw",
+  "text": "Pankreatik zimojenlerin aktivasyonunda ilk basamak olan tripsinojeni tripsine dönüştüren enzim {{c1::enteropeptidaz::Enzim / Metabolit / Molekül}} olarak adlandırılır.",
+  "spot": "İnce bağırsak mukozasından salgılanan bu enzim, tripsinojenin N-terminalinden heksapeptid kopararak aktif tripsini oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Tripsinojen",
+    "aciklama": "Tripsinin inaktif formu"
+   },
+   {
+    "terim": "Enteropeptidaz",
+    "aciklama": "İnce bağırsak kaynaklı aktivatör"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-48927624",
+  "anki_guid": "f/dxT.?fZy",
+  "upstream_nid": 1793916921313,
+  "status": "raw",
+  "text": "Enzimlerin substratı ürüne dönüştürürken izlediği reaksiyon hızını belirleyen temel enerji bariyeri {{c1::aktivasyon enerjisi::Fiziksel kavram}}'dir.",
+  "spot": "Enzimler, reaksiyonun aktivasyon enerjisini düşürerek hızı artırır.",
+  "ayirici": [
+   {
+    "terim": "Denge sabiti",
+    "aciklama": "Enzimler tarafından değiştirilmez."
+   },
+   {
+    "terim": "Vmax",
+    "aciklama": "Substrat doygunluğunda ulaşılan maksimum hız."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-257F49D3",
+  "anki_guid": "f`[|Lq_2R%",
+  "upstream_nid": 1793916921365,
+  "status": "raw",
+  "text": "İki molekülü ATP enerjisi kullanarak birleştiren enzim sınıfı {{c1::ligazlar::Enzim sınıfı}} olarak tanımlanır.",
+  "spot": "Ligazlar, yeni kovalent bağ oluşumunu katalizler.",
+  "ayirici": [
+   {
+    "terim": "Hidrolazlar",
+    "aciklama": "Su ekleyerek bağ koparanlar."
+   },
+   {
+    "terim": "İzomerazlar",
+    "aciklama": "Geometrik izomer değişimi yapanlar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-5B90D180",
+  "anki_guid": "rsf&mu)}sX",
+  "upstream_nid": 1793916941508,
+  "status": "raw",
+  "text": "Moleküllerden çift bağ oluşturmak amacıyla atom gruplarını uzaklaştıran veya tersi yönde çift bağa atom ekleyen enzim grubu {{c1::liyazlar::Enzim Sınıfı}} olarak adlandırılır.",
+  "spot": "Liyazlar, hidroliz veya oksidasyon olmaksızın C-C, C-O veya C-N bağlarını kırarak veya oluşturarak reaksiyonu katalize ederler.",
+  "ayirici": [
+   {
+    "terim": "Hidrolazlar",
+    "aciklama": "Su kullanarak bağ koparır"
+   },
+   {
+    "terim": "Oksidoredüktazlar",
+    "aciklama": "Elektron transferi yapar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-438F84E8",
+  "anki_guid": "x*p2N*0LM(",
+  "upstream_nid": 1793916941935,
+  "status": "raw",
+  "text": "Enzimin protein kısmına {{c1::apoenzim::Enzim Bileşeni}}, kofaktör ile birleşmiş tam aktif haline ise {{c2::holoenzim::Enzim Bileşeni}} denir.",
+  "spot": "Enzimlerin çoğu protein yapısındadır ancak bazı RNA molekülleri de katalitik aktivite gösterebilir.",
+  "ayirici": [
+   {
+    "terim": "Ribozim",
+    "aciklama": "Katalitik RNA"
+   },
+   {
+    "terim": "Kofaktör",
+    "aciklama": "Yardımcı molekül"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-4DD71B92",
+  "anki_guid": "C8gRpu5a$z",
+  "upstream_nid": 1793916941966,
+  "status": "raw",
+  "text": "Metil gruplarının bir molekülden diğerine aktarılmasını katalize eden enzimler {{c1::transferazlar::Enzim Sınıfı}} sınıfında yer alır.",
+  "spot": "S-adenozil metiyonin (SAM), biyolojik sistemlerde en yaygın metil vericisidir.",
+  "ayirici": [
+   {
+    "terim": "Kinazlar",
+    "aciklama": "Fosfat transferi"
+   },
+   {
+    "terim": "Transaminazlar",
+    "aciklama": "Amino grubu transferi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-1B1CFC37",
+  "anki_guid": "GKX=>@pUXg",
+  "upstream_nid": 1793916942007,
+  "status": "raw",
+  "text": "Enzim inhibisyonunda, inhibitörün enzime geri dönüşümsüz (irreversibl) bağlanması durumunda {{c1::Vmax::Enzim Kinetik Parametresi}} değeri her zaman azalır.",
+  "spot": "Aktif enzim miktarı azaldığı için reaksiyon hızı kapasitesi düşer.",
+  "ayirici": [
+   {
+    "terim": "Reversibl",
+    "aciklama": "Bağlanma çözülebilir"
+   },
+   {
+    "terim": "İrreversibl",
+    "aciklama": "Bağlanma çözülemez"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-9B396B92",
+  "anki_guid": "jUd&!TFjvW",
+  "upstream_nid": 1793917015407,
+  "status": "raw",
+  "text": "Akut miyokard enfarktüsü sonrası serumda en erken yükselen ve en uzun süre yüksek kalan {{c1::Gamma-glutamil transferaz::Enzim}} düzeyi, karaciğer hasarını göstermede transaminazlardan daha duyarlıdır.",
+  "spot": "GGT, mikrozomal bir enzim olup alkol alımı ve ilaç indüksiyonu ile sentezi artar.",
+  "ayirici": [
+   {
+    "terim": "GGT",
+    "aciklama": "Alkolik hepatitte ilk yükselen enzimdir."
+   },
+   {
+    "terim": "ALP",
+    "aciklama": "Kemik ve karaciğer kaynaklıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-363F472B",
+  "anki_guid": "H|$1(lMC,N",
+  "upstream_nid": 1793917061777,
+  "status": "raw",
+  "text": "Laboratuvar ortamında kanın pıhtılaşmasını engellemek için kullanılan {{c1::EDTA::Enzim / Metabolit / Molekül}}, kalsiyum iyonlarını şelatlayarak ortamdan uzaklaştırır.",
+  "spot": "Kalsiyum, koagülasyon kaskadındaki birçok basamak için zorunlu bir kofaktördür.",
+  "ayirici": [
+   {
+    "terim": "Sitrat",
+    "aciklama": "Kalsiyum şelatörü"
+   },
+   {
+    "terim": "Heparin",
+    "aciklama": "Antitrombin III aktivatörü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-465E6CA8",
+  "anki_guid": "w(U>kM[(ty",
+  "upstream_nid": 1793917217341,
+  "status": "raw",
+  "text": "HIV tedavisinde kullanılan {{c1::Azidotimidin (AZT)::Enzim / Metabolit / Molekül}}, revers transkriptaz enzimini inhibe ederek viral DNA sentezini durdurur.",
+  "spot": "Revers transkriptazı inhibe ederek viral DNA sentezini durduran nükleozit analogudur.",
+  "ayirici": [
+   {
+    "terim": "Asiklovir",
+    "aciklama": "Viral DNA polimerazı inhibe eder."
+   },
+   {
+    "terim": "Proteaz inhibitörleri",
+    "aciklama": "Viral proteinlerin kesilmesini engeller."
+   }
+  ],
+  "kodlama": "AZT = Revers transkriptazın 'A'zılı düşmanı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-FCF5B659",
+  "anki_guid": "jb3MrXV<m]",
+  "upstream_nid": 1793917238089,
+  "status": "raw",
+  "text": "Sitoplazmada Dicer enzimi tarafından işlenerek çift iplikli kısa RNA'lara dönüştürülen ve mRNA yıkımını tetikleyen molekül {{c1::miRNA::Molekül}}'dür.",
+  "spot": "Dicer tarafından işlenip mRNA'ya bağlanarak gen ifadesini susturan küçük RNA'dır.",
+  "ayirici": [
+   {
+    "terim": "siRNA",
+    "aciklama": "mRNA'yı parçalayarak susturur."
+   },
+   {
+    "terim": "tRNA",
+    "aciklama": "Amino asit taşıyıcıdır."
+   }
+  ],
+  "kodlama": "miRNA = 'm'ikro (susturucu) RNA.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-C2CB97FF",
+  "anki_guid": "P<=n6`%g*r",
+  "upstream_nid": 1793917268832,
+  "status": "raw",
+  "text": "DNA ligaz enzimi, rekombinant DNA çalışmalarında iki DNA parçasını {{c1::fosfodiester::Kimyasal bağ}} bağı ile birleştirerek bütünlük sağlar.",
+  "spot": "Ligazlar, DNA zincirindeki kırıkları onarmak veya farklı kaynaklardan gelen DNA parçalarını birleştirmek için kullanılır.",
+  "ayirici": [
+   {
+    "terim": "DNA polimeraz",
+    "aciklama": "DNA sentezinde görev alır."
+   },
+   {
+    "terim": "Ekzonükleaz",
+    "aciklama": "Uçlardan nükleotid çıkarır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-268B5DA2",
+  "anki_guid": "g!&NGI3Z[v",
+  "upstream_nid": 1793917268854,
+  "status": "raw",
+  "text": "DNA molekülünün 3'-OH ucuna nükleotid eklemek için {{c1::terminal transferaz::Enzim}} enzimi kullanılır.",
+  "spot": "Bu enzim, kalıp bağımlı olmaksızın DNA uçlarına homopolimer kuyruklar ekleyebilir.",
+  "ayirici": [
+   {
+    "terim": "DNA polimeraz I",
+    "aciklama": "DNA onarımında görevlidir."
+   },
+   {
+    "terim": "Alkalen fosfataz",
+    "aciklama": "5' uçtaki fosfatı uzaklaştırır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-6A403EFD",
+  "anki_guid": "BP5%E0Sn0W",
+  "upstream_nid": 1793917268864,
+  "status": "raw",
+  "text": "Pantotenik asit, {{c1::Koenzim A::Biyomolekül}} yapısında yer alarak yağ asidi ve enerji metabolizmasında merkezi bir rol oynar.",
+  "spot": "Pantotenik asit, Koenzim A'nın yapısına katılarak yağ asidi ve enerji metabolizmasında görev alır.",
+  "ayirici": [
+   {
+    "terim": "B1",
+    "aciklama": "Tiamin pirofosfat yapısına katılır."
+   },
+   {
+    "terim": "B2",
+    "aciklama": "FAD yapısına katılır."
+   }
+  ],
+  "kodlama": "B5 = Pantotenik = Koenzim A",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-B6619ADD",
+  "anki_guid": "G@XYJsFm=@",
+  "upstream_nid": 1793917319617,
+  "status": "raw",
+  "text": "Hidrit iyonu transferi gerçekleştiren {{c1::oksidoredüktazlar::Enzim Sınıfı}}, biyolojik oksidasyon-redüksiyon tepkimelerinde temel rol oynar.",
+  "spot": "Bu enzimler, substrattan ayrılan iki elektron ve bir protonu (hidrit iyonu) NAD veya NADP gibi koenzimlere aktararak indirgenme sağlar.",
+  "ayirici": [
+   {
+    "terim": "Dehidrojenazlar",
+    "aciklama": "Oksidoredüktaz sınıfının en önemli temsilcileridir."
+   },
+   {
+    "terim": "NAD/NADP",
+    "aciklama": "Niasin türevi olup elektron taşıyıcı koenzimlerdir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-885B9C9B",
+  "anki_guid": "yo9@XQ]wxL",
+  "upstream_nid": 1793917319635,
+  "status": "raw",
+  "text": "Biyotin, {{c1::karboksilasyon::Enzim Reaksiyonu}} tepkimelerinde aktif karbondioksit taşıyıcısı olarak görev yapan bir koenzimdir.",
+  "spot": "Biyotin, karboksilaz enzimlerinin kofaktörü olarak karbondioksit transferini sağlayan bir vitamindir.",
+  "ayirici": [
+   {
+    "terim": "Pirüvat karboksilaz",
+    "aciklama": "Biyotin bağımlı glukoneogenez enzimidir."
+   },
+   {
+    "terim": "Asetil-CoA karboksilaz",
+    "aciklama": "Biyotin bağımlı yağ asidi sentez enzimidir."
+   }
+  ],
+  "kodlama": "Biyotin = Karboksilasyon = CO2 taşıyıcı",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-E082F825",
+  "anki_guid": "OdJrU?az@f",
+  "upstream_nid": 1793917319751,
+  "status": "raw",
+  "text": "Substrattan ayrılan hidrojen atomlarını başka bir moleküle aktaran enzimler {{c1::oksidoredüktazlar::Enzim Sınıfı}} olarak sınıflandırılır.",
+  "spot": "Bu enzimler, biyolojik sistemlerdeki redoks potansiyelini dengeleyen temel katalizörlerdir.",
+  "ayirici": [
+   {
+    "terim": "Dehidrojenazlar",
+    "aciklama": "Hidrojen uzaklaştıran spesifik oksidoredüktazlardır."
+   },
+   {
+    "terim": "Peroksidazlar",
+    "aciklama": "Hidrojen peroksidi parçalayan oksidoredüktazlardır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-246EEBB0",
+  "anki_guid": "nV/*(U.]&e",
+  "upstream_nid": 1793917721774,
+  "status": "raw",
+  "text": "Serumdaki 5 mEq/L kalsiyum düzeyi, mg/dL biriminde {{c1::10::Dönüşüm Değeri}} mg/dL olarak ifade edilir.",
+  "spot": "Değerlik (valans) sayısı 2 olan kalsiyum için mEq/L'den mg/dL'ye geçişte atom ağırlığı ve valans dikkate alınarak hesaplama yapılır.",
+  "ayirici": [
+   {
+    "terim": "Eşdeğerlik",
+    "aciklama": "1 mmol Ca+2 = 2 mEq Ca+2."
+   },
+   {
+    "terim": "Moleküler Ağırlık",
+    "aciklama": "Kalsiyum için 40 g/mol."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-EC9272DE",
+  "anki_guid": "s0PX8?B6;S",
+  "upstream_nid": 1793917721818,
+  "status": "raw",
+  "text": "Respiratuar alkalozda temel patoloji {{c1::hiperventilasyon::Patofizyoloji}} sonucu oluşan CO2 kaybıdır.",
+  "spot": "Hiperventilasyon ile kandan aşırı CO2 atılması kan pH değerini yükselterek alkaloz yapar.",
+  "ayirici": [
+   {
+    "terim": "Metabolik Alkaloz",
+    "aciklama": "HCO3 artışı veya H kaybı ile oluşur."
+   },
+   {
+    "terim": "Respiratuar Asidoz",
+    "aciklama": "Hipoventilasyon ile CO2 birikimi sonucu oluşur."
+   }
+  ],
+  "kodlama": "Hızlı nefes = CO2 düşer = pH yükselir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-5ADB0C40",
+  "anki_guid": "Ipy.sx`n^=",
+  "upstream_nid": 1793917721829,
+  "status": "raw",
+  "text": "Serum sodyum konsantrasyonu 140 mmol/L ise, bu değer {{c1::140::Konsantrasyon}} mEq/L'ye eşittir.",
+  "spot": "Sodyum gibi tek değerli iyonlarda mmol/L ve mEq/L değerleri birbirine eşittir.",
+  "ayirici": [
+   {
+    "terim": "Kalsiyum",
+    "aciklama": "İki değerli olduğu için mmol/L değeri mEq/L'nin yarısıdır."
+   },
+   {
+    "terim": "Magnezyum",
+    "aciklama": "İki değerli olduğu için mmol/L değeri mEq/L'nin yarısıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-84951337",
+  "anki_guid": "u4OY4S^sMc",
+  "upstream_nid": 1793917735487,
+  "status": "raw",
+  "text": "İdrar strip testlerinde lökosit varlığını saptamak için kullanılan temel enzim {{c1::lökosit esteraz::Enzim}} aktivitesidir.",
+  "spot": "Lökosit esteraz, nötrofillerin granüllerinde bulunan bir enzimdir ve idrarda lökosit varlığında pozitif sonuç verir.",
+  "ayirici": [
+   {
+    "terim": "İdrar Strip Testi",
+    "aciklama": "Lökosit esteraz aktivitesine dayanır."
+   },
+   {
+    "terim": "Mikroskobik İnceleme",
+    "aciklama": "Lökositlerin doğrudan sayımını sağlar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-CCF09E90",
+  "anki_guid": "j?<I,|!#yF",
+  "upstream_nid": 1793959272319,
+  "status": "raw",
+  "text": "Yedek reseptörlerin varlığı, {{c1::non-kompetitif::Antagonizma tipi}} antagonizmada agonist yanıtının korunmasına veya daha az azalmasına olanak sağlar.",
+  "spot": "Maksimum yanıt için tüm reseptörlerin işgal edilmesine gerek kalmadığı durumlarda, bir kısım reseptör bloke edilse bile tam yanıt alınabilir.",
+  "ayirici": [
+   {
+    "terim": "Yedek reseptör",
+    "aciklama": "Maksimum yanıt için gerekli olandan fazla reseptör varlığı."
+   },
+   {
+    "terim": "EC50",
+    "aciklama": "Yedek reseptör varlığında azalır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-E393E1C8",
+  "anki_guid": "j!H&{Im43J",
+  "upstream_nid": 1793960103186,
+  "status": "raw",
+  "text": "Benzen ring içeren antifungallerden {{c1::ketokonazol::İlaç / Reseptör / Etki}}, yüksek dozlarda adrenal steroid sentezindeki {{c2::17-20 liyaz::Enzim}} enzimini baskılar.",
+  "spot": "Steroidogenez basamaklarını inhibe ederek antiandrojenik etki ortaya çıkarır.",
+  "ayirici": [
+   {
+    "terim": "Abirateron",
+    "aciklama": "Selektif 17-alfa hidroksilaz inhibitörü"
+   },
+   {
+    "terim": "Spironolakton",
+    "aciklama": "Mineralokortikoid ve androjen reseptör antagonisti"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-B7F4D0A3",
+  "anki_guid": "Iamd!8sC%r",
+  "upstream_nid": 1793961183384,
+  "status": "raw",
+  "text": "{{c1::Alkilleyici ajanlara direnç::İlaç / Reseptör / Etki}}, genellikle {{c2::glutatyon S-transferaz::Enzim}} aktivitesinin artmasıyla ilişkilidir.",
+  "spot": "Glutatyon S-transferaz artışı, alkilleyici ajanları detoksifiye ederek hücreyi korur.",
+  "ayirici": [
+   {
+    "terim": "P-glikoprotein",
+    "aciklama": "İlaçları hücre dışına pompalayarak direnç oluşturan pompa sistemidir."
+   },
+   {
+    "terim": "DNA tamir enzimleri",
+    "aciklama": "Alkilleyici hasarı onararak hücreyi dirençli kılar."
+   }
+  ],
+  "kodlama": "Direnç = Glutatyon ile İlaç Etkisizleşir",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-6B0729E4",
+  "anki_guid": "e5i^3C{-4@",
+  "upstream_nid": 1794053127885,
+  "status": "raw",
+  "text": "Kolera toksini, Gs proteininin alfa alt birimine {{c1::ADP-ribozil transferaz::Enzim Aktivitesi}} aktivitesi ile ADP-riboz bağlayarak adenilat siklazı {{c2::sürekli aktif::Enzim Durumu}} hale getirir.",
+  "spot": "Gs alfa alt biriminin GTPaz aktivitesini bloke ederek bağırsaklardan aşırı sıvı ve elektrolit kaybına yol açar.",
+  "ayirici": [
+   {
+    "terim": "Metil transferaz",
+    "aciklama": "Epigenetik modifikasyon yapar"
+   },
+   {
+    "terim": "Protein kinaz",
+    "aciklama": "Fosforilasyon yapar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-79A7854A",
+  "anki_guid": "l}ok9U:*>#",
+  "upstream_nid": 1794053148243,
+  "status": "raw",
+  "text": "Sitozolde malatın pirüvata dönüşümünü katalize ederek NADPH açığa çıkaran ve yağ asidi sentezine katkı sağlayan kritik enzim {{c1::Malik enzim::Enzim}} olarak bilinirken, bu enzim aynı zamanda {{c2::NADP bağımlı::Kofaktör}} koenzimini kullanır.",
+  "spot": "Malik enzim, pirüvat ile NADPH üretimini dengeleyerek lipogenez için gereken ek NADPH ihtiyacının karşılanmasında alternatif bir yol oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Malik enzim",
+    "aciklama": "Sitozolik izoenzimi NADPH üretir."
+   },
+   {
+    "terim": "Sitozolik malat dehidrojenaz",
+    "aciklama": "Farklı bir ara basamakta görev yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-3076D641",
+  "anki_guid": "b<@!|$*/$O",
+  "upstream_nid": 1794053312652,
+  "status": "raw",
+  "text": "İskelet kası hasarını en iyi gösteren enzim {{c1::Kreatin Fosfakinaz (CPK)::Enzim / Metabolit / Molekül}} iken, {{c2::Aldolaz::Enzim / Metabolit / Molekül}} enzimi de kas hastalıklarında yüksek düzeyde saptanır.",
+  "spot": "Kas dokusunda bulunan enzimlerin serumdaki artışı, miyopatilerin ve kas nekrozunun tanısında kullanılır.",
+  "ayirici": [
+   {
+    "terim": "CPK",
+    "aciklama": "Kas hasarında en duyarlı gösterge"
+   },
+   {
+    "terim": "Aldolaz",
+    "aciklama": "Kas distrofisi ve polimiyozitte artar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-AE2BB1F3",
+  "anki_guid": "pUXdLiwOgN",
+  "upstream_nid": 1794053351577,
+  "status": "raw",
+  "text": "{{c1::Atraktilozit::Toksin}} maddesi, mitokondri iç zarındaki {{c2::ADP/ATP translokaz::Taşıyıcı Protein}} sistemini inhibe ederek ATP üretimini durdurur.",
+  "spot": "Sitoplazmik ADP'nin matrikse girişini ve matris içi ATP'nin sitoplazmaya çıkışını engelleyerek enerji transferini bloke eder.",
+  "ayirici": [
+   {
+    "terim": "Oligomisin",
+    "aciklama": "ATP sentaz F0 kanalını kapatır"
+   },
+   {
+    "terim": "Dinitrofenol",
+    "aciklama": "Proton gradyanını bozar"
+   }
+  ],
+  "kodlama": "Atraktilozit = Adenin nukleotid taşıyıcısının ezeli düşmanıdır.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-6FAD3586",
+  "anki_guid": "wnA36aL&V!",
+  "upstream_nid": 1794053386072,
+  "status": "raw",
+  "text": "{{c1::Trehaloz::Disakkarit}}, iki {{c2::glukoz::Monosakkarit}} molekülünün alfa 1-1 bağı ile bağlanması sonucu oluşur.",
+  "spot": "İnce bağırsak mukozasından salgılanan trehalaz enzimi ile hidrolize edilen bir disakkarittir.",
+  "ayirici": [
+   {
+    "terim": "Trehaloz",
+    "aciklama": "Glukoz + Glukoz"
+   },
+   {
+    "terim": "Laktoz",
+    "aciklama": "Glukoz + Galaktoz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-CAD77C90",
+  "anki_guid": "K-xVZB4s%e",
+  "upstream_nid": 1794053951567,
+  "status": "raw",
+  "text": "{{c1::Aminoglikozitler::İlaç grubu}} direnç gelişiminde en sık görülen mekanizma, bakterinin ürettiği {{c2::adenilaz, fosforilaz ve asetil transferaz::Enzim grubu}} enzimleri ile ilacı inaktive etmesidir.",
+  "spot": "Bakteri, modifiye edici enzimler üreterek aminoglikozit molekülünü kimyasal olarak inaktive eder.",
+  "ayirici": [
+   {
+    "terim": "Tetrasiklin",
+    "aciklama": "Efluks pompaları ile direnç geliştirir."
+   },
+   {
+    "terim": "Kinolon",
+    "aciklama": "Hedef enzim mutasyonu ile direnç geliştirir."
+   }
+  ],
+  "kodlama": "Aminoglikozit = Adenilaz, Fosforilaz, Asetiltransferaz (AFA).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::01_Enzim_Sınıfları_Kinetiği_Michaelis_Menten_ve_İnhibisyonlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-035FBE26",
+  "anki_guid": "NO325Hv%;.",
+  "upstream_nid": 1794673428423,
+  "status": "raw",
+  "text": "Adrenal medullaya özgü olan ve glukokortikoidler ile aktivitesi artan enzim {{c1::Feniletanolamin N-metil transferaz::Enzim}}dir.",
+  "spot": "Bu enzim norepinefrini epinefrine dönüştürür ve adrenal medullada yüksek konsantrasyonda bulunur.",
+  "ayirici": [
+   {
+    "terim": "Dopamin hidroksilaz",
+    "aciklama": "Vezikül içinde bulunur"
+   },
+   {
+    "terim": "DOPA dekarboksilaz",
+    "aciklama": "Sitoplazmada bulunur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-D4609B49",
+  "anki_guid": "w*vv!!B-8F",
+  "upstream_nid": 1794673434417,
+  "status": "raw",
+  "text": "Pıhtılaşma faktörleri olan 2, 7, 9 ve 10'un karaciğerde gamma-karboksilasyonu için {{c1::K vitamini::Patolojik bulgu / Gen / Tümör}} kofaktör olarak gereklidir.",
+  "spot": "Karaciğerde sentezlenen pıhtılaşma faktörlerinin fonksiyonel hale gelmesi için glutamat kalıntılarının modifikasyonunu sağlar.",
+  "ayirici": [
+   {
+    "terim": "Protein C ve S",
+    "aciklama": "K vitaminine bağımlı olan ancak antikoagülan etki gösteren proteinlerdir."
+   },
+   {
+    "terim": "Warfarin",
+    "aciklama": "K vitamini epoksit redüktaz enzimini inhibe ederek pıhtılaşmayı engelleyen ilaçtır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-57E52492",
+  "anki_guid": "OFY^9DEL?X",
+  "upstream_nid": 1794673434538,
+  "status": "raw",
+  "text": "D vitamini biyosentezinde karaciğerde gerçekleşen 25-hidroksilasyon basamağını katalize eden enzim {{c1::25-hidroksilaz::Enzim}} olup, bu süreçte oluşan metabolit dolaşımda en yüksek konsantrasyona sahiptir.",
+  "spot": "Karaciğerde üretilen 25-hidroksivitamin D, uzun yarı ömrü nedeniyle vücut D vitamini deposunu gösterir.",
+  "ayirici": [
+   {
+    "terim": "25-hidroksivitamin D",
+    "aciklama": "Karaciğerde sentezlenen ve kanda en bol bulunan formdur."
+   },
+   {
+    "terim": "1,25-dihidroksivitamin D",
+    "aciklama": "Böbrekte sentezlenen en aktif D vitamini formudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-DCB0AF29",
+  "anki_guid": "pkJBzyZoro",
+  "upstream_nid": 1794673434554,
+  "status": "raw",
+  "text": "Bakır, sitokrom c oksidaz ve {{c1::süperoksit dismutaz::Enzim / Metabolit / Molekül}} gibi oksidoredüktaz enzimlerinin yapısında bulunan bir kofaktördür.",
+  "spot": "Bakır, antioksidan savunma ve elektron taşıma zincirinde yer alan kritik enzimlerin katalitik merkezidir.",
+  "ayirici": [
+   {
+    "terim": "Sitoplazmik SOD",
+    "aciklama": "Yapısında bakır ve çinko barındıran antioksidan enzimdir."
+   },
+   {
+    "terim": "Mitokondriyal SOD",
+    "aciklama": "Yapısında manganez barındıran antioksidan enzimdir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-335EA7C2",
+  "anki_guid": "NToKJM_a!g",
+  "upstream_nid": 1794673434672,
+  "status": "raw",
+  "text": "Plazmada fonksiyonel olarak bulunan ve pıhtılaşma faktörleri ile lipoproteinlerin metabolizmasında rol alan enzim {{c1::psödokolinesteraz::Enzim / Metabolit / Molekül}}tir.",
+  "spot": "Psödokolinesteraz, karaciğerde sentezlenip plazmaya salgılanan ve yabancı ester bileşiklerini temizleyen fonksiyonel bir plazma enzimidir.",
+  "ayirici": [
+   {
+    "terim": "LCAT",
+    "aciklama": "HDL yüzeyinde kolesterolü esterleştirerek olgunlaşmasını sağlayan plazma enzimi."
+   },
+   {
+    "terim": "Lipoprotein Lipaz",
+    "aciklama": "Kılcal damarlarda şilomikron ve VLDL trigliseritlerini yıkan enzim."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-CEC47DDA",
+  "anki_guid": "i{*z1pz?gL",
+  "upstream_nid": 1794673434680,
+  "status": "raw",
+  "text": "Alkolik karaciğer hastalıklarında ve kolestazda serum düzeyleri belirgin artış gösteren, karaciğer membranlarında lokalize enzim {{c1::gama-glutamil transferaz::Enzim}}tir.",
+  "spot": "Alkol, enzim sentezini indükler; kolestaz ise enzimin kana salınımını artırır.",
+  "ayirici": [
+   {
+    "terim": "ALP",
+    "aciklama": "Kemik hastalıklarında da artar."
+   },
+   {
+    "terim": "GGT",
+    "aciklama": "Kemik hastalıklarında artmaz."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-269EFAF0",
+  "anki_guid": "rPu%<{5(g+",
+  "upstream_nid": 1794673434700,
+  "status": "raw",
+  "text": "Alkolik hepatit ve kronik alkol kullanımında indüklenen, mikrozomal kaynaklı ilk yükselen enzim {{c1::gama-glutamil transferaz::Enzim}}tir.",
+  "spot": "GGT, hepatositlerin plazma membranında bulunur ve alkol gibi ilaçların indüksiyonu ile sentezi artar.",
+  "ayirici": [
+   {
+    "terim": "ALP",
+    "aciklama": "GGT ile birlikte yükselirse karaciğer kökenlidir."
+   },
+   {
+    "terim": "AST/ALT",
+    "aciklama": "Alkolik hepatitte AST/ALT oranı genellikle >2'dir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-C262C95A",
+  "anki_guid": "nndBEQXK._",
+  "upstream_nid": 1794673435271,
+  "status": "raw",
+  "text": "Anderson hastalığında {{c1::glikozil 4:6 transferaz::Enzim}} eksikliği nedeniyle glikojenin dallanma yapısı bozulur.",
+  "spot": "Dallanmamış veya az dallanmış glikojen yapısı, dokularda birikerek siroza ve karaciğer yetmezliğine yol açar.",
+  "ayirici": [
+   {
+    "terim": "Klinik",
+    "aciklama": "Juvenil tipte siroz."
+   },
+   {
+    "terim": "Patoloji",
+    "aciklama": "Amilopektin polisakkarit birikimi."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-7F76D606",
+  "anki_guid": "gg;JAxE%/",
+  "upstream_nid": 1794673435312,
+  "status": "raw",
+  "text": "Glikolizde trioz şekerlerin birbirine dönüşümünü sağlayan enzim {{c1::trioz fosfat izomeraz::Enzim}}'dır.",
+  "spot": "Trioz fosfat izomeraz, DHAP ve G3P arasında hızlı bir denge kurar.",
+  "ayirici": [
+   {
+    "terim": "Aldolaz",
+    "aciklama": "Fruktoz-1,6-BP'yi iki trioz şekere böler."
+   },
+   {
+    "terim": "Gliserol-3-fosfat dehidrojenaz",
+    "aciklama": "DHAP'ı gliserol-3-fosfata çevirir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-1FC7FF6B",
+  "anki_guid": "L+3a]IFu<J",
+  "upstream_nid": 1794673435380,
+  "status": "raw",
+  "text": "Beyin dokusunda glukoz alımından sorumlu olan ve yüksek afiniteye sahip {{c1::GLUT-3::Taşıyıcı Protein}}, düşük kan şekeri seviyelerinde bile glukozun nöronlara geçişini sağlar.",
+  "spot": "Düşük Km değeri sayesinde glukozun beyne öncelikli olarak taşınmasını sağlar.",
+  "ayirici": [
+   {
+    "terim": "GLUT-3",
+    "aciklama": "Nöronal glukoz alımı"
+   },
+   {
+    "terim": "GLUT-1",
+    "aciklama": "Kan-beyin bariyeri"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-524146D2",
+  "anki_guid": "EMSYDArQH!",
+  "upstream_nid": 1794673435503,
+  "status": "raw",
+  "text": "Elektron transferi gerçekleştiren ve redoks reaksiyonlarını katalizleyen enzimler {{c1::Oksidoredüktazlar::Enzim Sınıfı}} sınıfında yer alır.",
+  "spot": "Hidrojen veya elektron transferi temel özellikleridir.",
+  "ayirici": [
+   {
+    "terim": "Transferaz",
+    "aciklama": "Grup transferi"
+   },
+   {
+    "terim": "Liyaz",
+    "aciklama": "Bağ koparma (su/amonyak çıkışı)"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-F74CCAFC",
+  "anki_guid": "KFW$hM#6kS",
+  "upstream_nid": 1794673435711,
+  "status": "raw",
+  "text": "Enzimler, reaksiyonun {{c1::aktivasyon enerjisini::Fiziksel parametre}} düşürerek katalitik etki gösterirler ancak reaksiyonun denge sabitine etki etmezler.",
+  "spot": "Enzimler reaksiyon hızını artırır, aktivasyon enerjisini düşürür fakat termodinamik dengeyi değiştirmezler.",
+  "ayirici": [
+   {
+    "terim": "Apoenzim",
+    "aciklama": "Protein kısım"
+   },
+   {
+    "terim": "Holoenzim",
+    "aciklama": "Apoenzim + Kofaktör/Koenzim"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-E4075086",
+  "anki_guid": "lD7NA9b`}U",
+  "upstream_nid": 1794673449914,
+  "status": "raw",
+  "text": "Michaelis-Menten kinetiğinde, substrat konsantrasyonu Km değerine eşit olduğunda reaksiyon hızı {{c1::Vmax/2::Matematiksel Değer}} seviyesindedir.",
+  "spot": "Bu nokta enzimin yarı doygunluk seviyesini ifade eder.",
+  "ayirici": [
+   {
+    "terim": "[S] << Km",
+    "aciklama": "Hız substrat konsantrasyonu ile doğru orantılıdır"
+   },
+   {
+    "terim": "[S] >> Km",
+    "aciklama": "Hız Vmax'a yaklaşır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-A0F46653",
+  "anki_guid": "bsAJW]JO-u",
+  "upstream_nid": 1794673449925,
+  "status": "raw",
+  "text": "Non-kompetitif (yarışmasız) inhibisyonda inhibitör, enzimin aktif bölgesi dışındaki bir yere bağlanarak {{c1::Vmax::Enzim Kinetik Parametresi}} değerini düşürür.",
+  "spot": "Non-kompetitif inhibitör serbest enzim ve ES kompleksine eşit ilgiyle bağlanıp Vmax'i düşürür, Km'yi değiştirmez.",
+  "ayirici": [
+   {
+    "terim": "Kompetitif (Yarışmalı)",
+    "aciklama": "Aktif bölgeye bağlanır; Km artar, Vmax değişmez (Substrat artışı ile yenilebilir)."
+   },
+   {
+    "terim": "Non-kompetitif (Yarışmasız)",
+    "aciklama": "Aktif dışı allosterik bölgeye bağlanır; Km değişmez, Vmax azalır."
+   },
+   {
+    "terim": "Unkompetitif (Yarışmasız-Yarı)",
+    "aciklama": "Sadece ES kompleksine bağlanır; hem Km hem de Vmax azalır (Eğri paralel kayar)."
+   }
+  ],
+  "kodlama": "Non-kompetitif = K-m sabit (N-on/N-ormal), Vmax D-üşer.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-7215C88D",
+  "anki_guid": "O_6ob-up<M",
+  "upstream_nid": 1794673450739,
+  "status": "raw",
+  "text": "Metanol zehirlenmesi tedavisinde kullanılan {{c1::fomepizol::Fizyolojik mekanizma / Yapı}}, alkol dehidrojenaz enzimini {{c1::kompetitif::İnhibisyon tipi}} olarak inhibe eder.",
+  "spot": "Fomepizol, metanolün formaldehite dönüşmesini engelleyerek toksik birikimi önler.",
+  "ayirici": [
+   {
+    "terim": "Etanol",
+    "aciklama": "Alternatif tedavi olarak kullanılabilir."
+   },
+   {
+    "terim": "Optik nöropati",
+    "aciklama": "Metanol zehirlenmesinin tipik sonucudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::02. Enzimler, Koenzimler ve Klinik Enzimoloji::01. Enzim Sınıfları, Kinetiği (Michaelis-Menten) ve İnhibisyonlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

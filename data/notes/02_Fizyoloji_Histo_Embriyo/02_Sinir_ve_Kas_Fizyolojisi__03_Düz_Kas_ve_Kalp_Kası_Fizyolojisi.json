@@ -1,0 +1,1083 @@
+[
+ {
+  "id": "TK-FIZ-65EEB307",
+  "anki_guid": "i/]YyP}r+&",
+  "upstream_nid": 1793887574858,
+  "status": "raw",
+  "text": "Düz kas kasılmasında kalsiyumun bağlandığı ve miyozin hafif zincir kinazı (MLCK) aktive eden protein {{c1::kalmodulin::Protein}}'dir.",
+  "spot": "Düz kasta troponin C bulunmadığı için kalsiyum sinyali kalmodulin üzerinden iletilir.",
+  "ayirici": [
+   {
+    "terim": "MLCK",
+    "aciklama": "Miyozin başını fosforilleyerek kasılmayı başlatır"
+   },
+   {
+    "terim": "Miyozin Fosfataz",
+    "aciklama": "Kasılmayı sonlandırır (gevşeme)"
+   }
+  ],
+  "kodlama": "Düz kasın 'kalsiyum modülatörü' = Kalmodulin.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::02. Sinir ve Kas Fizyolojisi::03. Düz Kas ve Kalp Kası Fizyolojisi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::03_Düz_Kas_ve_Kalp_Kası_Fizyolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-6CD04B8B",
+  "anki_guid": "CqL#G4`00:",
+  "upstream_nid": 1793887574890,
+  "status": "raw",
+  "text": "Düz kas hücrelerinde kalsiyum seviyesi düştüğünde miyozini defosforille ederek gevşemeyi sağlayan enzim {{c1::miyozin hafif zincir fosfataz::Moleküler yapı / Protein}}'dır.",
+  "spot": "Kasılmanın devam etmesi veya gevşemenin olması MLCK ve MLCP (fosfataz) arasındaki aktivite dengesine bağlıdır.",
+  "ayirici": [
+   {
+    "terim": "Latch (Mandal) Mekanizması",
+    "aciklama": "Düşük enerjiyle uzun süreli kasılı kalma durumu"
+   }
+  ],
+  "kodlama": "Fosfataz = Fosfatı 'at'ar, kası gevşetir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::02. Sinir ve Kas Fizyolojisi::03. Düz Kas ve Kalp Kası Fizyolojisi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::03_Düz_Kas_ve_Kalp_Kası_Fizyolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-9B9B3EB5",
+  "anki_guid": "jMz<5s3FTg",
+  "upstream_nid": 1793894461785,
+  "status": "raw",
+  "text": "Vasküler yaralanma sonrası hemostaz sürecini başlatan ilk fizyolojik yanıt {{c1::damar spazmı::Hemostaz basamağı}} oluşumudur.",
+  "spot": "Damar düz kaslarının kontraksiyonu, kan kaybını azaltmak için ilk ve en hızlı mekanizmadır.",
+  "ayirici": [
+   {
+    "terim": "Primer tıkaç",
+    "aciklama": "Trombosit agregasyonu"
+   },
+   {
+    "terim": "Sekonder tıkaç",
+    "aciklama": "Fibrin ağı oluşumu"
+   }
+  ],
+  "kodlama": "Hemostaz sırası: Spazm -> Primer -> Sekonder",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::02. Sinir ve Kas Fizyolojisi::03. Düz Kas ve Kalp Kası Fizyolojisi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::03_Düz_Kas_ve_Kalp_Kası_Fizyolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-32FF8AEE",
+  "anki_guid": "L%T;4EfZ[.",
+  "upstream_nid": 1793898135198,
+  "status": "raw",
+  "text": "Antidiüretik hormonun damar düz kaslarındaki vazokonstriktör etkisi, {{c1::V1::Fizyolojik mekanizma / Yapı}} reseptörü ve {{c2::fosfolipaz C / IP3 / kalsiyum::İkincil haberci}} yolağı üzerinden gerçekleşir.",
+  "spot": "ADH, damarlarda V1 reseptörüyle kasılma yaparken böbrek toplayıcı kanallarında V2 ile su tutulumu sağlar.",
+  "ayirici": [
+   {
+    "terim": "V1 reseptörü",
+    "aciklama": "Fosfolipaz C/IP3 yolağını kullanarak vazokonstriksiyon yapar."
+   },
+   {
+    "terim": "V2 reseptörü",
+    "aciklama": "Gs/adenilat siklaz/cAMP yolağını kullanarak akuaporin-2'yi membranlara taşır."
+   }
+  ],
+  "kodlama": "V1 = Vazokonstriksiyon (Gq), V2 = Volüm (Gs)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::02. Sinir ve Kas Fizyolojisi::03. Düz Kas ve Kalp Kası Fizyolojisi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::03_Düz_Kas_ve_Kalp_Kası_Fizyolojisi",
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-FD527183",
+  "anki_guid": "oT~A)3eaGe",
+  "upstream_nid": 1793898731569,
+  "status": "raw",
+  "text": "Düz kas hücrelerinde iskelet kasından farklı olarak kasılma mekanizmasında {{c1::troponin::Protein Kompleksi}} kompleksi bulunmaz.",
+  "spot": "Düz kaslarda kalsiyum, kalmoduline bağlanarak miyozin hafif zincir kinazı aktive eder.",
+  "ayirici": [
+   {
+    "terim": "Kaveol",
+    "aciklama": "Düz kasta T-tübül yerine bulunur"
+   },
+   {
+    "terim": "Yoğun cisimcik",
+    "aciklama": "Z çizgisi analoğudur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::02. Sinir ve Kas Fizyolojisi::03. Düz Kas ve Kalp Kası Fizyolojisi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::03_Düz_Kas_ve_Kalp_Kası_Fizyolojisi",
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::02_İzoenzimler_ve_Klinik_Tanıda_Enzimler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-2CEB4186",
+  "anki_guid": "P6J4hZM-:^",
+  "upstream_nid": 1793899221810,
+  "status": "raw",
+  "text": "Malpighian cisimciği, {{c1::glomerulus::Damar yumağı}} ve onu çevreleyen {{c2::Bowman kapsülü::Fizyolojik mekanizma / Yapı}} yapılarından oluşur.",
+  "spot": "Malpighian cisimciği (renal korpüskül), kanın süzüldüğü temel birimdir. Glomerulus (kapiller yumak) ve onu çevreleyen Bowman kapsülünden oluşur.",
+  "ayirici": [
+   {
+    "terim": "Tubulus contortus proximalis",
+    "aciklama": "Glomerulustan gelen filtratın büyük kısmının geri emildiği ilk tübüler yapıdır."
+   },
+   {
+    "terim": "Henle kulpu",
+    "aciklama": "İdrarın konsantre edildiği, korteks ve medulla arasında uzanan U şeklindeki kanaldır."
+   }
+  ],
+  "kodlama": "Malpighian cisimciği = Glomerulus + Bowman kapsülü; böbreğin fonksiyonel filtrasyon birimidir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::02. Sinir ve Kas Fizyolojisi::03. Düz Kas ve Kalp Kası Fizyolojisi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::03_Düz_Kas_ve_Kalp_Kası_Fizyolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-F40E907C",
+  "anki_guid": "LM5p?$-^@Z",
+  "upstream_nid": 1793900858692,
+  "status": "raw",
+  "text": "Düz kaslarda ince filamentlerin sarkolemmaya tutunduğu özelleşmiş yapılar {{c1::Dens plaklar::Fizyolojik mekanizma / Yapı}} olarak adlandırılır.",
+  "spot": "Düz kas hücrelerinde aktin filamentlerini birbirine ve hücre zarına sabitleyen yapısal bağlantı noktalarıdır.",
+  "ayirici": [
+   {
+    "terim": "Z çizgisi",
+    "aciklama": "İskelet kasında aktinlerin tutunduğu ve sarkomeri sınırlayan yapıdır."
+   },
+   {
+    "terim": "Gap junction",
+    "aciklama": "Hücreler arası hızlı iyon geçişini sağlayan elektriksel köprülerdir."
+   }
+  ],
+  "kodlama": "Dens plaklar = Düz kasın dağınık Z çizgileri.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::02. Sinir ve Kas Fizyolojisi::03. Düz Kas ve Kalp Kası Fizyolojisi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::01_Kemikler_Osteoloji::05_Omurga_Columna_Vertebralis_ve_Toraks_İskeleti",
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::03_Düz_Kas_ve_Kalp_Kası_Fizyolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-1033788D",
+  "anki_guid": "y~Ijf#|9R{",
+  "upstream_nid": 1793900858705,
+  "status": "raw",
+  "text": "Düz kaslarda kasılmanın sonlanmasından sorumlu olan ve miyozin üzerindeki fosfat grubunu ayıran enzim {{c1::Miyozin fosfataz::Moleküler yapı / Protein}} enzimidir.",
+  "spot": "Miyozin başındaki fosfatı kopararak kasın gevşemesini sağlar ve enerji harcanmasını durdurur.",
+  "ayirici": [
+   {
+    "terim": "MLCK",
+    "aciklama": "Miyozini fosforilleyerek düz kasta kasılmayı başlatan temel enzimdir."
+   },
+   {
+    "terim": "Nitrik Oksit",
+    "aciklama": "Guanilat siklazı uyararak dolaylı yoldan gevşemeyi tetikler."
+   }
+  ],
+  "kodlama": "Fosfataz = Fosfatı at-az (at) ve kası gevşet.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::02. Sinir ve Kas Fizyolojisi::03. Düz Kas ve Kalp Kası Fizyolojisi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::03_Düz_Kas_ve_Kalp_Kası_Fizyolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-3277A7A7",
+  "anki_guid": "tfe7ZsV1fC",
+  "upstream_nid": 1793900858929,
+  "status": "raw",
+  "text": "Düz kas hücrelerinde kalsiyumun hücre dışından veya sarkoplazmik retikulumdan sitoplazmaya geçişi ile başlayan süreç {{c1::Kasılma::Fizyolojik olay}} olarak tanımlanır.",
+  "spot": "Kalsiyumun kalmoduline bağlanmasıyla miyozin hafif zincir kinaz aktive olur ve çapraz köprüler kurulur.",
+  "ayirici": [
+   {
+    "terim": "İskelet kası kasılması",
+    "aciklama": "Kalsiyum troponin C'ye bağlanarak aktin üzerindeki bölgeleri açar."
+   },
+   {
+    "terim": "Kalp kası kasılması",
+    "aciklama": "Hücre dışı kalsiyum girişiyle tetiklenen kalsiyum salınımı mekanizmasıdır."
+   }
+  ],
+  "kodlama": "Düz kas = Kalmodulin (Troponin yoktur)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::02. Sinir ve Kas Fizyolojisi::03. Düz Kas ve Kalp Kası Fizyolojisi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::03_Düz_Kas_ve_Kalp_Kası_Fizyolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-487D58ED",
+  "anki_guid": "E;SR{sqS:[",
+  "upstream_nid": 1793900858967,
+  "status": "raw",
+  "text": "Düz kaslarda kaveola adı verilen yapılar, iskelet kasındaki {{c1::T-tübül::Fizyolojik mekanizma / Yapı}} sisteminin fonksiyonel analoğudur.",
+  "spot": "Aksiyon potansiyelini hücrenin derinliklerine ileterek sarkoplazmik retikulumdan kalsiyum salınımını tetikleyen kanallardır.",
+  "ayirici": [
+   {
+    "terim": "Kaveola",
+    "aciklama": "Düz kaslarda kalsiyum girişini sağlayan membran girintili yapılardır."
+   },
+   {
+    "terim": "L-tipi kalsiyum kanalları",
+    "aciklama": "T-tübül membranında bulunan voltaj duyarlı dihidropiridin reseptörleridir."
+   }
+  ],
+  "kodlama": "T-tübül = Transverse (enine) iletim sistemi",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::02. Sinir ve Kas Fizyolojisi::03. Düz Kas ve Kalp Kası Fizyolojisi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::03_Düz_Kas_ve_Kalp_Kası_Fizyolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-9A0A9917",
+  "anki_guid": "NP|YnD[4fe",
+  "upstream_nid": 1793914896862,
+  "status": "raw",
+  "text": "Özofagusun üst 1/3 kısmı {{c1::çizgili::Kas tipi}} kaslardan, alt 1/3 kısmı ise {{c2::düz::Kas tipi}} kaslardan oluşur.",
+  "spot": "Yutmanın başlangıcı istemli çizgili kaslarla, devamı ise otonom düz kaslarla gerçekleşir.",
+  "ayirici": [
+   {
+    "terim": "Üst 1/3 Özofagus",
+    "aciklama": "Somatik motor liflerle uyarılan istemli çizgili kaslardır."
+   },
+   {
+    "terim": "Alt 1/3 Özofagus",
+    "aciklama": "Otonom sistemle kontrol edilen istemsiz düz kaslardır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::02. Sinir ve Kas Fizyolojisi::03. Düz Kas ve Kalp Kası Fizyolojisi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::01_Ağız_Boşluğu_Dil_Tükrük_Bezleri_ve_Özofagus",
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::03_Düz_Kas_ve_Kalp_Kası_Fizyolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-E6784782",
+  "anki_guid": "bCIr78&i9;",
+  "upstream_nid": 1793915001369,
+  "status": "raw",
+  "text": "Fetal dolaşımda sağ ve sol ventrikülün kalp debileri doğum öncesi dönemde birbirine {{c1::eşittir::Fizyolojik durum}}.",
+  "spot": "Doğum öncesinde sağ ve sol ventrikül debileri birbirine eşit olup paralel çalışırlar.",
+  "ayirici": [
+   {
+    "terim": "Doğum sonrası dolaşım",
+    "aciklama": "Ventriküllerin seri çalıştığı ve debilerin eşitlendiği dönemdir."
+   },
+   {
+    "terim": "Fetal şantlar",
+    "aciklama": "Ventrikül debilerinin paralel yürütülmesini sağlayan geçitlerdir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::02. Sinir ve Kas Fizyolojisi::03. Düz Kas ve Kalp Kası Fizyolojisi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::03_Düz_Kas_ve_Kalp_Kası_Fizyolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-607E2D38",
+  "anki_guid": "C2hR:.;.bl",
+  "upstream_nid": 1793915064993,
+  "status": "raw",
+  "text": "Kalp kapakçıkları, avasküler yapılar olup beslenmelerini doğrudan {{c1::subendokardiyal::Anatomik bölge}} tabakasındaki kapiller ağdan difüzyonla sağlarlar.",
+  "spot": "Kalp kapakçıklarının beslenmesini difüzyon yoluyla sağlayan iç katmandır.",
+  "ayirici": [
+   {
+    "terim": "Epikardiyum",
+    "aciklama": "Kalbin dışını saran gevşek bağ dokusu tabakasıdır."
+   },
+   {
+    "terim": "Miyokardiyum",
+    "aciklama": "Kalbin kas tabakası olup koroner arterlerce beslenir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::02. Sinir ve Kas Fizyolojisi::03. Düz Kas ve Kalp Kası Fizyolojisi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::03_Düz_Kas_ve_Kalp_Kası_Fizyolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-478F145A",
+  "anki_guid": "lyIy;|0&:G",
+  "upstream_nid": 1793915065037,
+  "status": "raw",
+  "text": "Miyokard hücrelerinde gevşeme hızını artıran (pozitif lusitropi) mekanizma, {{c1::fosfolamban::Protein}} proteininin fosforillenmesi ile SERCA pompasının aktive edilmesidir.",
+  "spot": "SERCA, kalsiyumu sarkoplazmik retikuluma geri pompalayarak sitozolik kalsiyum düzeyini düşürür ve gevşemeyi sağlar.",
+  "ayirici": [
+   {
+    "terim": "SERCA",
+    "aciklama": "Kalsiyum geri alım pompası"
+   },
+   {
+    "terim": "Fosfolamban",
+    "aciklama": "SERCA inhibitörü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::02. Sinir ve Kas Fizyolojisi::03. Düz Kas ve Kalp Kası Fizyolojisi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::03_Düz_Kas_ve_Kalp_Kası_Fizyolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-BE8E187D",
+  "anki_guid": "B:`j2H+b+Y",
+  "upstream_nid": 1793915148485,
+  "status": "raw",
+  "text": "Endotel hücreleri tarafından sentezlenen {{c1::nitrik oksit::Endotel Ürünü}}, düz kas hücrelerinde cGMP yolağını aktive ederek güçlü bir vazodilatasyon sağlar.",
+  "spot": "Nitrik oksit guanilat siklazı aktive ederek cGMP üzerinden düz kası gevşetir.",
+  "ayirici": [
+   {
+    "terim": "Prostasiklin (PGI2)",
+    "aciklama": "cAMP üzerinden çalışan diğer bir vazodilatördür."
+   },
+   {
+    "terim": "Endotelin-1",
+    "aciklama": "ET reseptörleri üzerinden güçlü vazokonstriksiyon yapar."
+   }
+  ],
+  "kodlama": "NO -> cGMP -> Gevşeme (Vazodilatasyon)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::02. Sinir ve Kas Fizyolojisi::03. Düz Kas ve Kalp Kası Fizyolojisi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::03_Düz_Kas_ve_Kalp_Kası_Fizyolojisi",
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-35B60337",
+  "anki_guid": "m%f#2I-N~p",
+  "upstream_nid": 1793915148618,
+  "status": "raw",
+  "text": "Endotel kaynaklı en güçlü vazokonstriktör madde {{c1::endotelin-1::Vazokonstriktör}} olarak bilinir.",
+  "spot": "Hasarlı endotelden salınan endotelin-1, damar düz kasında kalsiyum artışıyla güçlü kasılma yapar.",
+  "ayirici": [
+   {
+    "terim": "Nitrik oksit",
+    "aciklama": "Endotelden salınan en güçlü lokal vazodilatördür."
+   },
+   {
+    "terim": "Tromboksan A2",
+    "aciklama": "Trombositlerden salınan vazokonstriktör ve agregandır."
+   }
+  ],
+  "kodlama": "Endotelin = \"End of dilation\" (Vazokonstriksiyon)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::02. Sinir ve Kas Fizyolojisi::03. Düz Kas ve Kalp Kası Fizyolojisi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::03_Düz_Kas_ve_Kalp_Kası_Fizyolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-46C5ED77",
+  "anki_guid": "z*nGxJ@-`r",
+  "upstream_nid": 1793915174509,
+  "status": "raw",
+  "text": "Sistemik arteriyel direncin en yüksek olduğu bölge olan {{c1::arteriyoller::damar tipi}}, kan basıncının düzenlenmesinde temel rol oynar.",
+  "spot": "Düz kas tabakası yoğun olan arteriyoller çaplarını değiştirerek sistemik kan akımına en büyük direnci gösterir.",
+  "ayirici": [
+   {
+    "terim": "Arteriyoller",
+    "aciklama": "Direnç damarları olarak sistemik basıncı belirler."
+   },
+   {
+    "terim": "Venüller",
+    "aciklama": "Kapasitans damarları olarak kanın büyük kısmını depolar."
+   }
+  ],
+  "kodlama": "Arteriyoller = Kan basıncını ayarlayan musluklar",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::02. Sinir ve Kas Fizyolojisi::03. Düz Kas ve Kalp Kası Fizyolojisi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::03_Düz_Kas_ve_Kalp_Kası_Fizyolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-E226DDFD",
+  "anki_guid": "EV`#{;F~NK",
+  "upstream_nid": 1793960763227,
+  "status": "raw",
+  "text": "Anjiyotensin II'nin vazokonstriktör etkisi, özellikle {{c1::arteriyol::Damar yapısı}} düzeyindeki düz kaslarda bulunan {{c2::AT1::İlaç / Reseptör / Etki}} reseptörleri üzerinden gerçekleşir.",
+  "spot": "Arteriyollerdeki AT1 reseptörlerine bağlanarak kalsiyum artışı üzerinden vazokonstriksiyon yapar.",
+  "ayirici": [
+   {
+    "terim": "ACE inhibitörleri",
+    "aciklama": "Anjiyotensin II oluşumunu engelleyen antihipertansiflerdir."
+   },
+   {
+    "terim": "ARB",
+    "aciklama": "AT1 reseptörlerini doğrudan bloke eden ilaç grubudur."
+   }
+  ],
+  "kodlama": "AT1 = Vazokonstriksiyon, Aldosteron salınımı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::02. Sinir ve Kas Fizyolojisi::03. Düz Kas ve Kalp Kası Fizyolojisi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::03_Düz_Kas_ve_Kalp_Kası_Fizyolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-36C54637",
+  "anki_guid": "jb0%S]ra>J",
+  "upstream_nid": 1794052492310,
+  "status": "raw",
+  "text": "Kas dokusunda oksijen depolayarak oksidatif fosforilasyon için hazır tutan molekül {{c1::myoglobin::Fizyolojik mekanizma / Yapı}} iken düz kas yapısında kalsiyum bağlayan benzer protein {{c2::kalmodulin::Fizyolojik mekanizma / Yapı}} molekülüdür.",
+  "spot": "Myoglobin iskelet kasında oksijen bağlayarak ani enerji ihtiyaçlarında oksidatif fosforilasyonu destekler.",
+  "ayirici": [
+   {
+    "terim": "Hemoglobin",
+    "aciklama": "Oksijeni akciğerlerden dokulara taşıyan tetramerik kanda bulunan proteindir."
+   },
+   {
+    "terim": "Kalmodulin",
+    "aciklama": "Düz kas kasılmasında kalsiyum bağlayarak düzenleyici rol oynar."
+   }
+  ],
+  "kodlama": "Myo-globin = Kas içi oksijen deposu.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::02. Sinir ve Kas Fizyolojisi::03. Düz Kas ve Kalp Kası Fizyolojisi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::03_Düz_Kas_ve_Kalp_Kası_Fizyolojisi",
+   "tus_king::03_Biyokimya::03_Biyoenerjetik_ETZ_ve_Oksidatif_Fosforilasyon::02_Serbest_Radikaller_Reaktif_Oksijen_Türleri_ve_Antioksidanlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-6E44F41A",
+  "anki_guid": "Ij5H;oMNm[",
+  "upstream_nid": 1794052492323,
+  "status": "raw",
+  "text": "Düz kas kasılması mekanizmasında kalsiyum artışı {{c1::kalmodulin::Fizyolojik mekanizma / Yapı}} ile birleşerek {{c2::miyozin hafif zincir kinaz::Moleküler yapı / Protein}} enzimini aktive eder.",
+  "spot": "Sitoplazmik kalsiyum artışı kalmoduline bağlanarak miyozin hafif zincir kinazı aktive eder ve düz kas kasılmasını başlatır.",
+  "ayirici": [
+   {
+    "terim": "Troponin C",
+    "aciklama": "İskelet ve kalp kasında kalsiyum bağlayan düzenleyici alt birimdir."
+   },
+   {
+    "terim": "Miyozin fosfataz",
+    "aciklama": "Düz kas gevşemesini sağlayan enzimatik yapıdır."
+   }
+  ],
+  "kodlama": "Düz kas = Kalmodulin + MLCK bağımlı kasılma.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::02. Sinir ve Kas Fizyolojisi::03. Düz Kas ve Kalp Kası Fizyolojisi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::03_Düz_Kas_ve_Kalp_Kası_Fizyolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-B58E7DDB",
+  "anki_guid": "tMaM(J__V7",
+  "upstream_nid": 1794052492344,
+  "status": "raw",
+  "text": "Düz kas kasılmasında iskelet kasındaki troponin C proteininin işlevini düz kasta {{c1::kalmodulin::Fizyolojik mekanizma / Yapı}} proteini görürken troponin proteini düz kasta {{c2::bulunmaz::Fizyolojik mekanizma / Yapı}}.",
+  "spot": "Düz kasta ince filamentler üzerinde troponin kompleksi bulunmaz; kalsiyum doğrudan kalmodulin üzerinden etki eder.",
+  "ayirici": [
+   {
+    "terim": "Troponin C",
+    "aciklama": "İskelet kasına özgüdür"
+   },
+   {
+    "terim": "Kalmodulin",
+    "aciklama": "Düz kas kalsiyum bağlayıcısıdır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::02. Sinir ve Kas Fizyolojisi::03. Düz Kas ve Kalp Kası Fizyolojisi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::03_Düz_Kas_ve_Kalp_Kası_Fizyolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-A61C7EE1",
+  "anki_guid": "qDbxU;hEY#",
+  "upstream_nid": 1794052513470,
+  "status": "raw",
+  "text": "Multi-unit düz kasların aksine {{c1::visseral düz kaslar::Kas Tipi}} hücreler arasında çok sayıda {{c2::gap junction::Fizyolojik mekanizma / Yapı}} bulunması elektriksel senkronizasyon sağlar.",
+  "spot": "Tek birimlik (visseral) düz kaslar elektriksel olarak birbirine bağlıdır ve organ boyunca dalga halinde kasılır.",
+  "ayirici": [
+   {
+    "terim": "Multi-unit",
+    "aciklama": "Tek bağımsız lifler"
+   },
+   {
+    "terim": "Visseral",
+    "aciklama": "Gap junction içeren yapı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::02. Sinir ve Kas Fizyolojisi::03. Düz Kas ve Kalp Kası Fizyolojisi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::03_Düz_Kas_ve_Kalp_Kası_Fizyolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-4D27D611",
+  "anki_guid": "ALf?.eXi&l",
+  "upstream_nid": 1794052552267,
+  "status": "raw",
+  "text": "Penil ereksiyon mekanizmasında parasempatik postgangliyonik uçlardan salınan ana vazodilatatör gaz {{c1::Nitrik oksit::Fizyolojik mekanizma / Yapı}} olup, düz kasları gevşeten ikincil haberci {{c2::cGMP::Fizyolojik mekanizma / Yapı}} artışına yol açar.",
+  "spot": "NO/cGMP yolağı korpus kavernozum düz kaslarında relaksasyon sağlayarak ereksiyonu başlatır.",
+  "ayirici": [
+   {
+    "terim": "Nitrik oksit",
+    "aciklama": "Endotel ve sinir uçlarından salınır"
+   },
+   {
+    "terim": "cGMP",
+    "aciklama": "Düz kas gevşemesini sağlar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::02. Sinir ve Kas Fizyolojisi::03. Düz Kas ve Kalp Kası Fizyolojisi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::03_Düz_Kas_ve_Kalp_Kası_Fizyolojisi",
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-60482045",
+  "anki_guid": "D52@8q^G~:",
+  "upstream_nid": 1794053017363,
+  "status": "raw",
+  "text": "Arter duvarındaki tabakalar incelendiğinde en kalın tabakanın {{c1::Tunika media::Damar Tabakası}} olduğu damar tipi {{c2::Arter orta boy arter::Damar Tipi}} olarak sınıflandırılır.",
+  "spot": "Orta boy müsküler arterlerin tunika mediasında çok sayıda düz kas katmanı bulunarak vazokonstriksiyon ve vazodilatasyonu sağlar.",
+  "ayirici": [
+   {
+    "terim": "Müsküler Arter",
+    "aciklama": "Tunika media en kalın tabakadır."
+   },
+   {
+    "terim": "Elastik Arter",
+    "aciklama": "Elastik laminalar ön plandadır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::02. Sinir ve Kas Fizyolojisi::03. Düz Kas ve Kalp Kası Fizyolojisi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::03_Düz_Kas_ve_Kalp_Kası_Fizyolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-5B2AE9D9",
+  "anki_guid": "I)zZXP:t{Q",
+  "upstream_nid": 1794055509364,
+  "status": "raw",
+  "text": "{{c1::H1 reseptörü::İlaç / Reseptör / Etki}}, alerjik reaksiyonlarda {{c2::kapiller permeabilite artışı::Patofizyoloji}} ve düz kas kontraksiyonundan sorumludur.",
+  "spot": "H1 aktivasyonu vasküler endotelde boşluklar oluşturarak ödem ve vazodilatasyona yol açar.",
+  "ayirici": [
+   {
+    "terim": "H1",
+    "aciklama": "Vazodilatasyon, ödem, bronkokonstriksiyon"
+   },
+   {
+    "terim": "H2",
+    "aciklama": "Mide asit salgısı artışı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::02. Sinir ve Kas Fizyolojisi::03. Düz Kas ve Kalp Kası Fizyolojisi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::03_Düz_Kas_ve_Kalp_Kası_Fizyolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-D27FF123",
+  "anki_guid": "b{CF!ie{%0",
+  "upstream_nid": 1794055734372,
+  "status": "raw",
+  "text": "Parasempatik sistemin damar düz kasları üzerindeki etkisi {{c1::vazodilatasyon::İlaç / Reseptör / Etki}} iken, bu etki doğrudan değil {{c2::endotelden NO salınımı::İlaç / Reseptör / Etki}} ile gerçekleşir.",
+  "spot": "Damar düz kasında doğrudan parasempatik inervasyon yoktur, etki endotel üzerinden dolaylıdır.",
+  "ayirici": [
+   {
+    "terim": "Bronş",
+    "aciklama": "Direkt kasılma"
+   },
+   {
+    "terim": "Damar",
+    "aciklama": "Endotel bağımlı gevşeme"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::02. Sinir ve Kas Fizyolojisi::03. Düz Kas ve Kalp Kası Fizyolojisi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::03_Düz_Kas_ve_Kalp_Kası_Fizyolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-EEF2BAF3",
+  "anki_guid": "IInX]7:&N<",
+  "upstream_nid": 1794055836317,
+  "status": "raw",
+  "text": "{{c1::Pilomotor::İlaç / Reseptör / Etki}} düz kasları {{c2::Alfa-1::İlaç / Reseptör / Etki}} reseptörleri aracılığıyla kasılarak piloereksiyona neden olur.",
+  "spot": "Sempatik aktivasyon sonucu kıl köklerindeki düz kasların kasılmasıdır.",
+  "ayirici": [
+   {
+    "terim": "Sfinkter kasları",
+    "aciklama": "Alfa-1 ile kasılır."
+   },
+   {
+    "terim": "Detrusor kası",
+    "aciklama": "Beta-3 ile gevşer."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::02. Sinir ve Kas Fizyolojisi::03. Düz Kas ve Kalp Kası Fizyolojisi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::03_Düz_Kas_ve_Kalp_Kası_Fizyolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-269AD309",
+  "anki_guid": "Ix2[jaY3QU",
+  "upstream_nid": 1794658691129,
+  "status": "raw",
+  "text": "Endotel bütünlüğü korunduğunda M3 üzerinden vazodilatasyon yapan asetilkolin, endotel hasarında doğrudan damar düz kasını uyararak {{c2::vazokonstriksiyon::İlaç / Reseptör / Etki}} yapar.",
+  "spot": "Asetilkolin, sağlıklı endotelde NO salgılatarak gevşeme sağlarken, hasarlı endotelde doğrudan düz kası kasıcı etki gösterir.",
+  "ayirici": [
+   {
+    "terim": "Sağlıklı Endotel",
+    "aciklama": "M3 reseptörleri üzerinden NO salınımı ile vazodilatasyon oluşturur."
+   },
+   {
+    "terim": "Hasarlı Endotel",
+    "aciklama": "Doğrudan düz kas uyarımı ile vazokonstriksiyon oluşturur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::02. Sinir ve Kas Fizyolojisi::03. Düz Kas ve Kalp Kası Fizyolojisi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::03_Düz_Kas_ve_Kalp_Kası_Fizyolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-D8871C5D",
+  "anki_guid": "n}SVUb:WVG",
+  "upstream_nid": 1794673435880,
+  "status": "raw",
+  "text": "Özofagusun üst üçte birlik kısmı {{c1::çizgili kas::Kas Tipi}}, alt üçte birlik kısmı ise {{c2::düz kas::Kas Tipi}} yapısındadır.",
+  "spot": "Yutma eyleminin başlangıcında istemli somatik kontrol varken, distale doğru otonom düz kas motor aktivitesi devreye girer.",
+  "ayirici": [
+   {
+    "terim": "Üst 1/3",
+    "aciklama": "Çizgili kas ve somatik innervasyon"
+   },
+   {
+    "terim": "Alt 1/3",
+    "aciklama": "Düz kas ve enterik sinir sistemi kontrolü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::02. Sinir ve Kas Fizyolojisi::03. Düz Kas ve Kalp Kası Fizyolojisi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-41446501",
+  "anki_guid": "fgH~_V8XB1",
+  "upstream_nid": 1794673435921,
+  "status": "raw",
+  "text": "Damar yaralanmalarında damar duvarı düz kasının kasılması ile oluşan ve kan kaybını azaltan erken mekanizma {{c1::damar spazmı::Fizyolojik Mekanizma}} olarak adlandırılır.",
+  "spot": "Travmatize olan damar duvarının düz kas tabakasının lokal miyojenik kasılmasıyla kan akımı anında yavaşlatılır.",
+  "ayirici": [
+   {
+    "terim": "Primer Trombosit Tıkacı",
+    "aciklama": "Subendotelyal kollajene adezyon"
+   },
+   {
+    "terim": "Sekonder Tıkac",
+    "aciklama": "Fibrin formasyonu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::02. Sinir ve Kas Fizyolojisi::03. Düz Kas ve Kalp Kası Fizyolojisi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-909EB7CE",
+  "anki_guid": "LZb6wNzn=%",
+  "upstream_nid": 1794673436013,
+  "status": "raw",
+  "text": "İskelet kası sarkoplazmik retikulumunda kalsiyum depolama görevini üstlenen ana protein {{c1::kalsekuestrin::Protein}} iken, hücre içi kalsiyum iyonlarını bağlayan sitozolik protein {{c2::kalmodulin::Protein}} adını alır.",
+  "spot": "Kalsekuestrin SR lümeninde kalsiyumu bağlayarak serbest kalsiyum konsantrasyonunu ve osmotik yükü düşürür.",
+  "ayirici": [
+   {
+    "terim": "Kalsekuestrin",
+    "aciklama": "SR lümen içi kalsiyum bağlar."
+   },
+   {
+    "terim": "Kalmodulin",
+    "aciklama": "Düz kas ve sitoplazmada kalsiyum bağlar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::02. Sinir ve Kas Fizyolojisi::03. Düz Kas ve Kalp Kası Fizyolojisi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-42CFC4D2",
+  "anki_guid": "D*w@b,{EqY",
+  "upstream_nid": 1794673436580,
+  "status": "raw",
+  "text": "Sempatik sinir sistemi aktivasyonu, {{c1::beta-2::İlaç / Reseptör / Etki}} reseptörleri üzerinden bronşlarda dilatasyon ve iskelet kası damarlarında genişleme sağlar.",
+  "spot": "Beta-2 reseptör aktivasyonu, düz kaslarda adenilil siklazı aktive ederek cAMP artışı ve gevşeme sağlar.",
+  "ayirici": [
+   {
+    "terim": "Beta-1",
+    "aciklama": "Kalp hızını ve kontraktilitesini artırır."
+   },
+   {
+    "terim": "Alfa-1",
+    "aciklama": "Damar düz kaslarında kontraksiyon ve vazokonstriksiyon yapar."
+   }
+  ],
+  "kodlama": "Beta-2 = 2 akciğerin var, bronşları genişletir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::02. Sinir ve Kas Fizyolojisi::03. Düz Kas ve Kalp Kası Fizyolojisi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-4BEB31C4",
+  "anki_guid": "bFZu8fCu.N",
+  "upstream_nid": 1794673436738,
+  "status": "raw",
+  "text": "Düz kas kasılmasında kalsiyum-kalmodulin kompleksi ile aktive olan ve miyozin hafif zincirini fosforilleyen enzim {{c1::miyozin hafif zincir kinaz::Moleküler yapı / Protein}} olarak adlandırılır.",
+  "spot": "Miyozin hafif zincir kinaz, miyozini fosforilleyerek onun aktinle etkileşime girmesini ve düz kasın kasılmasını sağlar.",
+  "ayirici": [
+   {
+    "terim": "Kalmodulin",
+    "aciklama": "Düz kasta troponin yerine kalsiyumu bağlayan düzenleyici protein."
+   },
+   {
+    "terim": "Miyozin Hafif Zincir Fosfataz",
+    "aciklama": "Miyozinden fosfatı kopararak düz kasın gevşemesini sağlayan enzim."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::02. Sinir ve Kas Fizyolojisi::03. Düz Kas ve Kalp Kası Fizyolojisi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-080A1A70",
+  "anki_guid": "t0ElhMpw72",
+  "upstream_nid": 1794673437395,
+  "status": "raw",
+  "text": "Gastrointestinal sistemde anal yönde düz kas gevşemesini sağlayan inhibitör nörotransmitterler arasında {{c1::vazoaktif intestinal peptid::Nörotransmitter}} ön plandadır.",
+  "spot": "GİS'te anal yönde düz kasların gevşemesini vazoaktif intestinal peptid sağlar.",
+  "ayirici": [
+   {
+    "terim": "Asetilkolin",
+    "aciklama": "GİS düz kaslarında kasılmayı tetikler."
+   },
+   {
+    "terim": "Somatostatin",
+    "aciklama": "Sindirim salgılarını genel olarak baskılar."
+   }
+  ],
+  "kodlama": "VIP = Valide (rahatlatıcı) inhibitör sindirim peptididir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::02. Sinir ve Kas Fizyolojisi::03. Düz Kas ve Kalp Kası Fizyolojisi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-516670A5",
+  "anki_guid": "t9_2;RwHm5",
+  "upstream_nid": 1794673437480,
+  "status": "raw",
+  "text": "Hem iskelet kası hem de düz kasın kasılma mekanizmasında ortak olan temel kontraktil protein {{c1::aktin::Protein}}'dir.",
+  "spot": "İskelet kası troponin-tropomiyozin regülasyonu ile, düz kas ise miyozin hafif zincir fosforilasyonu ile kasılır.",
+  "ayirici": [
+   {
+    "terim": "Miyozin hafif zincir kinaz",
+    "aciklama": "Sadece düz kasta özgündür."
+   },
+   {
+    "terim": "Troponin",
+    "aciklama": "Sadece çizgili kaslarda bulunur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::02. Sinir ve Kas Fizyolojisi::03. Düz Kas ve Kalp Kası Fizyolojisi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-43DF4CD1",
+  "anki_guid": "k6!xB7pWO`",
+  "upstream_nid": 1794673437493,
+  "status": "raw",
+  "text": "Hücre içi kalsiyum iyonları ile kompleks oluşturarak çeşitli protein kinazları aktive eden düzenleyici protein {{c1::kalmodulin::Protein}} olarak adlandırılır.",
+  "spot": "Kalsiyum-kalmodulin kompleksi, CaM-kinazları aktive ederek hücre içi sinyal iletimini sağlar.",
+  "ayirici": [
+   {
+    "terim": "Kalmodulin",
+    "aciklama": "Ca2+ bağlayıcı protein."
+   },
+   {
+    "terim": "Aktin",
+    "aciklama": "Yapısal protein."
+   }
+  ],
+  "kodlama": "Ca2+ sinyalinin hücre içi tercümanı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::02. Sinir ve Kas Fizyolojisi::03. Düz Kas ve Kalp Kası Fizyolojisi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-35A5D81A",
+  "anki_guid": "mQAK%<Z_V^",
+  "upstream_nid": 1794673449033,
+  "status": "raw",
+  "text": "Kalsiyumun hücre içi etkileri genellikle {{c1::kalmodulin::Protein}} ile kompleks oluşturarak gerçekleştirilir.",
+  "spot": "Kalsiyum-kalmodulin kompleksi, hücredeki çeşitli enzim ve taşıyıcı proteinlerin aktivitesini düzenler.",
+  "ayirici": [
+   {
+    "terim": "Kalsiyum",
+    "aciklama": "İkincil haberci"
+   },
+   {
+    "terim": "Kalmodulin",
+    "aciklama": "Kalsiyum bağlayıcı protein"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::02. Sinir ve Kas Fizyolojisi::03. Düz Kas ve Kalp Kası Fizyolojisi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-B439FBC1",
+  "anki_guid": "N-kv}?<Xw]",
+  "upstream_nid": 1794673451225,
+  "status": "raw",
+  "text": "Vazopressin hormonunun vasküler düz kas hücrelerindeki vazokonstrüktör etkisi, {{c1::Gq::G-protein tipi}} proteini aracılığıyla {{c2::fosfolipaz C::Fizyolojik mekanizma / Yapı}} aktivasyonu üzerinden gerçekleşir.",
+  "spot": "V1 reseptörü damar düz kasında fosfolipaz C'yi uyararak IP3-DAG ve hücre içi serbest kalsiyum artışıyla vazokonstriksiyon üretir.",
+  "ayirici": [
+   {
+    "terim": "V1 (V1a) Reseptörü",
+    "aciklama": "Vasküler düz kasta Gq/PLC yolağı ile hücre içi serbest Ca2+ artışı yaparak güçlü vazokonstriksiyon oluşturur."
+   },
+   {
+    "terim": "V2 Reseptörü",
+    "aciklama": "Böbrek toplayıcı tübüllerinde Gs/cAMP yolağı ile akvaporin-2 kanallarını apikal zara ekzozite eder."
+   },
+   {
+    "terim": "V3 (V1b) Reseptörü",
+    "aciklama": "Adenohipofiz kortikotrop hücrelerinde Gq yolağı üzerinden ACTH salgılanmasını tetikler."
+   }
+  ],
+  "kodlama": "V1 = 1 damar (Damar düz kası, Gq), V2 = 2 böbrek (Toplayıcı kanal, Gs).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::02. Sinir ve Kas Fizyolojisi::03. Düz Kas ve Kalp Kası Fizyolojisi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-E0847207",
+  "anki_guid": "p2T&*e>jZk",
+  "upstream_nid": 1794673463621,
+  "status": "raw",
+  "text": "Düz kaslarda kasılma-gevşeme döngüsünü kontrol eden miyozin hafif zincir kinazın aktivasyonu {{c1::Kalsiyum-Kalmodulin::Kompleks}} kompleksi ile sağlanır.",
+  "spot": "Düz kaslarda troponin bulunmadığından kasılma, Ca2+-kalmodulin kompleksinin miyozin hafif zincir kinazı aktive etmesiyle başlar.",
+  "ayirici": [
+   {
+    "terim": "Düz Kas Kasılması",
+    "aciklama": "Ca2+-kalmodulin kompleksi MLCK enzimlini aktive ederek miyozin başını fosforiller."
+   },
+   {
+    "terim": "Çizgili Kas Kasılması",
+    "aciklama": "Ca2+ doğrudan troponin C'ye bağlanarak miyozin-aktin etkileşim bölgesini açar."
+   },
+   {
+    "terim": "Miyozin Hafif Zincir Fosfataz",
+    "aciklama": "Düz kasta miyozini deklase ederek gevşemeyi sağlayan temel enzimdir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::02. Sinir ve Kas Fizyolojisi::03. Düz Kas ve Kalp Kası Fizyolojisi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

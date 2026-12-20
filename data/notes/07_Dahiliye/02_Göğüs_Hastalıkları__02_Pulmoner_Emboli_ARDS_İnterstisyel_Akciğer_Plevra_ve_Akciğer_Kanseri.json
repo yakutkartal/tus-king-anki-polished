@@ -1,0 +1,4192 @@
+[
+ {
+  "id": "TK-DAH-B45428E4",
+  "anki_guid": "e<_X54M!8z",
+  "upstream_nid": 1793886787213,
+  "status": "raw",
+  "text": "Genç-orta yaş kadın hastada nefes darlığı, ciltte morumsu lezyonlar ve hiperkalsemi varlığında, sistemik tutulumu değerlendirmek için ilk yapılması gereken tetkik {{c1::akciğer radyografisi::Görüntüleme yöntemi}}dir.",
+  "spot": "Sarkoidozun en sık intratorasik tutulumla (hiler lenfadenopati) kendini göstermesi.",
+  "ayirici": [
+   {
+    "terim": "Hiperkalsemi",
+    "aciklama": "Sarkoidozda granülomların 1-alfa hidroksilaz aktivitesi ile D vitamini üretimi"
+   },
+   {
+    "terim": "Tanı",
+    "aciklama": "Dışlama tanısıdır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::04_Solunum_Sistemi_ve_Hematopatoloji::01_Obstrüktif_Restriktif_Akciğer_Hastalıkları_ve_Akciğer_Tümörleri",
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-ADCAA897",
+  "anki_guid": "D`O5s:5F)7",
+  "upstream_nid": 1793886787219,
+  "status": "raw",
+  "text": "Ani başlayan nefes darlığı, etkilenen hemitoraksta vibrasyon torasikte azalma, hipersonorite ve solunum seslerinin kaybı {{c1::pnömotoraks::Klinik tanı / Belirteç / Tedavi}} tablosunu işaret eder.",
+  "spot": "Plevral boşluğa hava girişi ile akciğerin kollabe olması.",
+  "ayirici": [
+   {
+    "terim": "Atelektazi",
+    "aciklama": "Matite ve solunum seslerinde azalma"
+   },
+   {
+    "terim": "Plevral efüzyon",
+    "aciklama": "Matite ve solunum seslerinde azalma"
+   }
+  ],
+  "kodlama": "Hipersonorite = Hava (Pnömotoraks).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-299B15F7",
+  "anki_guid": "L?>qH<?ufn",
+  "upstream_nid": 1793888434799,
+  "status": "raw",
+  "text": "Santral yerleşimli akciğer kitlelerinde, özellikle vasküler yapıya yakınlık ve kanama riski nedeniyle {{c1::transtorasik ince iğne aspirasyonu::Tanısal girişim}} yöntemi, pnömotoraks ve kanama riski nedeniyle ilk tercih edilmemelidir.",
+  "spot": "Santral kitlelerde bronkoskopik yöntemlerin (biyopsi, fırçalama) tanısal değeri daha yüksektir.",
+  "ayirici": [
+   {
+    "terim": "Balgam sitolojisi",
+    "aciklama": "Non-invaziv, santral kitlelerde değerlidir."
+   },
+   {
+    "terim": "Bronkoskopi",
+    "aciklama": "Santral kitlelerde altın standarttır."
+   }
+  ],
+  "kodlama": "Santral kitle = Bronkoskopi; Periferik kitle = İnce iğne aspirasyonu.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-8F380631",
+  "anki_guid": "y`%pNI&gT%",
+  "upstream_nid": 1793891567000,
+  "status": "raw",
+  "text": "Pulmoner emboli şüphesi olan ve kontrast madde alerjisi veya böbrek yetmezliği bulunan hastalarda öncelikli görüntüleme yöntemi {{c1::Ventilasyon-perfüzyon sintigrafisi::Görüntüleme}} yöntemidir.",
+  "spot": "Radyofarmasötiklerin inhalasyon ve intravenöz yolla dağılımının karşılaştırılmasına dayanır.",
+  "ayirici": [
+   {
+    "terim": "Galyum-67",
+    "aciklama": "İnflamasyon ve tümör görüntülemede kullanılır."
+   },
+   {
+    "terim": "MIBG",
+    "aciklama": "Nöroendokrin tümörlerin görüntülenmesinde kullanılır."
+   }
+  ],
+  "kodlama": "Böbrek yetmezliği + PE şüphesi = V/Q sintigrafisi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri",
+   "tus_king::11_Kucuk_Stajlar::09_Halk_Sağlığı_Biyoistatistik_Radyoloji_Acil_Tıp_ve_Adli_Tıp::02_Radyoloji_Nükleer_Tıp_Acil_Tıp_ve_Adli_Tıp"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-66ADFC2A",
+  "anki_guid": "I+@`eP!&[;",
+  "upstream_nid": 1793892483451,
+  "status": "raw",
+  "text": "Bakteriyel pnömoni sonrası gelişen ve akciğer parankimi veya plevral boşlukla doğrudan ilişkili olmayan, hematojen yayılım sonucu uzak organlarda oluşan tablolara {{c1::metastatik enfeksiyöz komplikasyonlar::Patoloji türü}} adı verilir.",
+  "spot": "Bakteriyel pnömonide plörit, ampiyem veya parapnömonik efüzyon lokal komplikasyon iken; endokardit, artrit veya menenjit uzak odaklı metastatik komplikasyonlardır.",
+  "ayirici": [
+   {
+    "terim": "Lokal komplikasyon",
+    "aciklama": "Plörit, ampiyem"
+   },
+   {
+    "terim": "Metastatik komplikasyon",
+    "aciklama": "Endokardit, artrit, menenjit"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-3EB7CF44",
+  "anki_guid": "xF>y5aDLyz",
+  "upstream_nid": 1793897670553,
+  "status": "raw",
+  "text": "Trastuzumab, meme kanseri hücrelerinde aşırı eksprese edilen {{c1::HER2::Klinik tanı / Belirteç / Tedavi}} proteinine karşı geliştirilmiş monoklonal antikordur.",
+  "spot": "Tirozin kinaz sinyal yolunu bloke eder.",
+  "ayirici": [
+   {
+    "terim": "Östrojen reseptörü",
+    "aciklama": "Tamoksifen hedefi"
+   },
+   {
+    "terim": "KRAS",
+    "aciklama": "Kolorektal kanser mutasyonu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-FC7B5134",
+  "anki_guid": "pEKx0lFd.)",
+  "upstream_nid": 1793897868860,
+  "status": "raw",
+  "text": "Pulmoner arteriyel hipertansiyon tedavisinde vazodilatör ve antiagregan olarak kullanılan PGI2 analoğu {{c1::Epoprostenol::İlaç / Reseptör / Etki}}tur.",
+  "spot": "Vasküler düz kaslarda cAMP artışı ile vazodilatasyon sağlar.",
+  "ayirici": [
+   {
+    "terim": "İloprost",
+    "aciklama": "İnhalasyon yoluyla kullanılan PGI2 analoğu"
+   },
+   {
+    "terim": "Latanoprost",
+    "aciklama": "PGF2a analoğu, glokom tedavisi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-1050880F",
+  "anki_guid": "A#7z!eN*55",
+  "upstream_nid": 1793897985295,
+  "status": "raw",
+  "text": "Akciğer parankimindeki milimetrik nodüler metastazların saptanmasında {{c1::BT::Görüntüleme yöntemi}} yüksek çözünürlüğü nedeniyle MRG'ye tercih edilir.",
+  "spot": "MRG, yumuşak doku kontrastında üstün olsa da akciğer parankimindeki küçük nodüllerin saptanmasında solunum artefaktları nedeniyle kısıtlıdır.",
+  "ayirici": [
+   {
+    "terim": "Süperior sulkus tümörü",
+    "aciklama": "MRG ile vasküler/nöral invazyon değerlendirilir"
+   },
+   {
+    "terim": "Posterior mediasten",
+    "aciklama": "Spinal kanal ilişkisi için MRG altın standarttır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-70905080",
+  "anki_guid": "oN}TJXlnVz",
+  "upstream_nid": 1793898071025,
+  "status": "raw",
+  "text": "İdiyopatik pulmoner fibroziste HRCT'de {{c1::Sentrilobüler nodüller::Radyolojik Bulgular}} görülmesi beklenmez; bu bulgu daha çok hipersensitivite pnömonisi ile ilişkilidir.",
+  "spot": "İdiyopatik pulmoner fibrozis parankimal fibrozis ve bal peteği akciğer görüntüsü ile karakterize olup nodül içermez.",
+  "ayirici": [
+   {
+    "terim": "Sentrilobüler nodüller",
+    "aciklama": "Subakut hipersensitivite pnömonisinde tipik olan radyolojik bulgudur."
+   },
+   {
+    "terim": "Bal peteği görünümü",
+    "aciklama": "İdiyopatik pulmoner fibrozisin periferik ve bazal yerleşimli tipik bulgusudur."
+   }
+  ],
+  "kodlama": "İPF = Bal peteği (IPF honey)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::04_Solunum_Sistemi_ve_Hematopatoloji::01_Obstrüktif_Restriktif_Akciğer_Hastalıkları_ve_Akciğer_Tümörleri",
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-B883714F",
+  "anki_guid": "NoL{,/{k59",
+  "upstream_nid": 1793898071055,
+  "status": "raw",
+  "text": "Küçük hücreli dışı akciğer kanserinde hedefe yönelik tedavide {{c1::p53 gen mutasyonları::Genetik Belirteç}} prediktif bir değer taşımaz.",
+  "spot": "p53 tümör baskılayıcı gen mutasyonu prognostiktir ancak tedavi seçimi için belirleyici değildir.",
+  "ayirici": [
+   {
+    "terim": "EGFR mutasyonu",
+    "aciklama": "Tirozin kinaz inhibitörleri"
+   },
+   {
+    "terim": "ALK yeniden düzenlenmesi",
+    "aciklama": "ALK inhibitörleri"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-3F99F06D",
+  "anki_guid": "kk6sc]f$D1",
+  "upstream_nid": 1793898291869,
+  "status": "raw",
+  "text": "Pulmoner fibrozis riski en düşük olan ve bu yan etkiyle ilişkilendirilmeyen antineoplastik ajan {{c1::Tamoksifen::İlaç / Reseptör / Etki}}'tır.",
+  "spot": "Tamoksifen selektif östrojen reseptör modülatörü olup pulmoner toksisite riski taşımamaktadır.",
+  "ayirici": [
+   {
+    "terim": "Bleomisin",
+    "aciklama": "Akciğerde fibrozis ve interstisyel pnömoni riski yüksektir."
+   },
+   {
+    "terim": "Busulfan",
+    "aciklama": "Uzun süreli kullanımda pulmoner fibrozis yapabilir."
+   }
+  ],
+  "kodlama": "Tamoksifen = Meme kanseri koruyucu, akciğer dostu.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-BDC485B6",
+  "anki_guid": "cUF8?|a:5u",
+  "upstream_nid": 1793898291914,
+  "status": "raw",
+  "text": "Nötropenik hastada BT'de 'halo sign' (buzlu cam halosu) görülmesi {{c1::İnvaziv pulmoner aspergilloz::Klinik tanı / Belirteç / Tedavi}} tanısını düşündürür.",
+  "spot": "İnvaziv aspergillozda anjiyoinvazyon sonucu oluşan nekroz çevresinde hemorajik halo görülür.",
+  "ayirici": [
+   {
+    "terim": "Mukormikoz",
+    "aciklama": "Halo sign nadirdir, doku invazyonu daha hızlıdır."
+   },
+   {
+    "terim": "Kriptokokkoz",
+    "aciklama": "Genellikle nodül ve kavitasyon ile seyreder."
+   }
+  ],
+  "kodlama": "Nötropenik + Halo sign = İnvaziv Aspergilloz.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-59E04BB3",
+  "anki_guid": "pnwYByYoxj",
+  "upstream_nid": 1793898479133,
+  "status": "raw",
+  "text": "Diferansiye tiroid karsinomu nedeniyle radyoaktif iyot tedavisi alan hastalarda {{c1::pulmoner fibrozis::Akciğer Komplikasyonu}} gelişimi, erken dönemde beklenen bir yan etki değildir.",
+  "spot": "Radyoaktif iyotun erken dönem yan etkileri genellikle tükürük bezlerinde inflamasyon, gastrointestinal irritasyon ve boyun bölgesinde lokal ödem/ağrı ile sınırlıdır.",
+  "ayirici": [
+   {
+    "terim": "Erken Yan Etkiler",
+    "aciklama": "Sialadenit, bulantı, kusma, boyun ağrısı"
+   },
+   {
+    "terim": "Geç Yan Etkiler",
+    "aciklama": "Pulmoner fibrozis, kemik iliği baskılanması, sekonder malignite"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-87C369C0",
+  "anki_guid": "F&A5h^1/aO",
+  "upstream_nid": 1793898561773,
+  "status": "raw",
+  "text": "Serum-asit albumin farkının 1,1 g/dL'den küçük olması, asidin {{c1::Eksüda::Sıvı Tipi}} karakterinde olduğunu ve portal hipertansiyon dışı nedenleri (nefrotik sendrom, tüberküloz vb.) düşündürür.",
+  "spot": "Portal hipertansiyona bağlı asitlerde fark 1,1 g/dL'den büyüktür (transüda).",
+  "ayirici": [
+   {
+    "terim": "Alkolik siroz",
+    "aciklama": "Portal hipertansiyon yapar (fark >1,1)."
+   },
+   {
+    "terim": "Nefrotik sendrom",
+    "aciklama": "Onkotik basınç düşüklüğü ile eksüda asit yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-01FE153B",
+  "anki_guid": "gpoMYT6-AF",
+  "upstream_nid": 1793898561790,
+  "status": "raw",
+  "text": "Retrosternal guatrın bası bulgularını ortaya koymak için hastanın kollarını havaya kaldırmasıyla yüzde kızarma ve dispne gelişmesi {{c1::Pemberton belirtisi::Klinik Bulgusu}} olarak adlandırılır.",
+  "spot": "Torasik girişin guatr tarafından daraltılması sonucu venöz dönüşün engellenmesi ile oluşur.",
+  "ayirici": [
+   {
+    "terim": "Stellwag belirtisi",
+    "aciklama": "Graves hastalığında göz kırpma azalması."
+   },
+   {
+    "terim": "Pendred belirtisi",
+    "aciklama": "Guatr ve işitme kaybı birlikteliği."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-203ACA7B",
+  "anki_guid": "U:ot:[**:",
+  "upstream_nid": 1793955041942,
+  "status": "raw",
+  "text": "Transüda tipi efüzyonlarda sıvı içeriğinin düşük proteinli olması nedeniyle {{c1::1012::Dansite değeri}} altındaki dansite değerleri ile karakterizedir.",
+  "spot": "Transüda, düşük protein içeriği nedeniyle düşük dansite ve düşük özgül ağırlık gösterir.",
+  "ayirici": [
+   {
+    "terim": "Eksüda",
+    "aciklama": "Yüksek protein ve hücre içeriği ile yüksek dansite gösterir."
+   },
+   {
+    "terim": "Lenf",
+    "aciklama": "Yüksek trigliserit içeriği ile karakterize özel efüzyondur."
+   }
+  ],
+  "kodlama": "Transüda = Düşük protein, düşük dansite (1012 altı).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-283A2900",
+  "anki_guid": "m,r$gm$7wp",
+  "upstream_nid": 1793955062170,
+  "status": "raw",
+  "text": "Pulmoner emboli vakalarında en sık kaynak {{c1::derin alt ekstremite venleri::Venöz sistem}} olarak kabul edilir.",
+  "spot": "Alt ekstremite derin venlerinde oluşan trombüslerin koparak sağ kalbe ve oradan pulmoner arterlere ulaşmasıyla gerçekleşir.",
+  "ayirici": [
+   {
+    "terim": "Yüzeyel venler",
+    "aciklama": "Pulmoner emboli riski düşüktür"
+   },
+   {
+    "terim": "Pelvik venler",
+    "aciklama": "Gebelik ve cerrahi sonrası risk faktörüdür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::02_İzoenzimler_ve_Klinik_Tanıda_Enzimler",
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-6C52036F",
+  "anki_guid": "irKqKBg&3{",
+  "upstream_nid": 1793955062271,
+  "status": "raw",
+  "text": "Masif pulmoner emboli, sağ ventrikül üzerindeki {{c1::basınç yükü::Hemodinamik parametre}} artışına bağlı akut sağ kalp yetmezliği ile karakterizedir.",
+  "spot": "Pulmoner vasküler direncin ani yükselmesi sonucu sağ ventrikülün kanı pompalayamaması.",
+  "ayirici": [
+   {
+    "terim": "Hipovolemik şok",
+    "aciklama": "Venöz dönüş azalması"
+   },
+   {
+    "terim": "Kardiyojenik şok",
+    "aciklama": "Pompa yetmezliği"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-C92ACA85",
+  "anki_guid": "O*XJXE<5Jd",
+  "upstream_nid": 1793955362358,
+  "status": "raw",
+  "text": "Sarkoidoz hastalarında görülen {{c1::Heerfordt::Patolojik bulgu / Gen / Tümör}} sendromu; üveit, parotit ve fasiyal sinir paralizisi ile karakterizedir.",
+  "spot": "Sistemik granülomatöz inflamasyonun kranial sinirleri ve bezleri tutması.",
+  "ayirici": [
+   {
+    "terim": "Löfgren sendromu",
+    "aciklama": "Bilateral hiler lenfadenopati, eritema nodozum, artralji"
+   },
+   {
+    "terim": "Heerfordt sendromu",
+    "aciklama": "Üveoparotit ateş"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::04_Solunum_Sistemi_ve_Hematopatoloji::01_Obstrüktif_Restriktif_Akciğer_Hastalıkları_ve_Akciğer_Tümörleri",
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-F8671E5D",
+  "anki_guid": "d@|-=]/r)x",
+  "upstream_nid": 1793955391655,
+  "status": "raw",
+  "text": "Akciğerin apeksinde yerleşen ve {{c1::Horner sendromu::Klinik tablo}}'na yol açan tümörler genellikle {{c1::Pancoast::Tümör tipi}} tümörler olarak adlandırılır.",
+  "spot": "Apikal yerleşimli kitlenin brakiyal pleksus ve sempatik zinciri invaze etmesi sonucu pitozis, miyozis ve anhidrozis gelişir.",
+  "ayirici": [
+   {
+    "terim": "Brakiyal pleksus invazyonu",
+    "aciklama": "Kol ağrısı"
+   },
+   {
+    "terim": "Sempatik zincir invazyonu",
+    "aciklama": "Horner sendromu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-07055C5A",
+  "anki_guid": "v1<Isl;l@p",
+  "upstream_nid": 1793955421855,
+  "status": "raw",
+  "text": "Konjestif kalp yetmezliğine bağlı gelişen plevral efüzyon, biyokimyasal olarak {{c1::transüda::Efüzyon Tipi}} karakterindedir.",
+  "spot": "Hidrostatik basınç artışı sonucu oluşan düşük protein içerikli plevral sıvı birikimidir.",
+  "ayirici": [
+   {
+    "terim": "Eksüda",
+    "aciklama": "İnflamasyon veya malignite kaynaklı yüksek protein."
+   },
+   {
+    "terim": "Şilotoraks",
+    "aciklama": "Lenfatik obstrüksiyon kaynaklı yüksek trigliserid."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-62C54D67",
+  "anki_guid": "dlM4_AWkM",
+  "upstream_nid": 1793960651920,
+  "status": "raw",
+  "text": "Kapalı vücut boşluklarında (akut intestinal obstrüksiyon, pnömotoraks) hızla birikerek içi boş organlarda basınç artışına yol açabilen inhalasyon ajanı {{c1::nitröz oksit::İlaç / Reseptör / Etki}} tır.",
+  "spot": "Kan-gaz katsayısı çok düşük olduğu için kandan azot gazının yerine hızla geçerek boşlukların hacmini ve basıncını tehlikeli düzeyde artırır.",
+  "ayirici": [
+   {
+    "terim": "Özellik",
+    "aciklama": "Güçlü analjezik ancak zayıf genel anestezik"
+   },
+   {
+    "terim": "Komplikasyon",
+    "aciklama": "Diffüzyon hipoksisi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-6F140FD2",
+  "anki_guid": "lBs{kgWJP#",
+  "upstream_nid": 1794002251655,
+  "status": "raw",
+  "text": "{{c1::Horner sendromu::Klinik Tablo}}, {{c2::T1::Segment / Kranial seviye}} kökünün zedelenmesi veya sempatik zincir basısı sonucu ortaya çıkar.",
+  "spot": "Sempatik zincir veya T1 kök hasarı, gözde sempatik tonusun kaybına yol açar.",
+  "ayirici": [
+   {
+    "terim": "Oculomotorius felci",
+    "aciklama": "Göz dışa aşağı bakar, pitozis ve midriyazis görülür."
+   },
+   {
+    "terim": "Karotis diseksiyonu",
+    "aciklama": "Horner sendromunun vasküler ayırıcı tanısında düşünülmelidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-4FA8FDA2",
+  "anki_guid": "fl5.P+Ju;O",
+  "upstream_nid": 1794002791893,
+  "status": "raw",
+  "text": "Orak hücre anemisi tanısı olan bir hastada akut gelişen göğüs ağrısı, ateş, öksürük ve pulmoner infiltratlarla karakterize ölümcül komplikasyon {{c1::akut göğüs sendromu::Klinik tablo}}, bu tablodaki en uygun acil yaklaşım ise {{c2::exchange transfüzyon ve eritrosit aferezidir::Tedavi yaklaşımı}}.",
+  "spot": "Pulmoner kapillerlerin tıkanması ve hipoksi ile seyreden akut göğüs sendromu acil müdahale gerektirir.",
+  "ayirici": [
+   {
+    "terim": "Hidroksiüre",
+    "aciklama": "Kronik kriz profilaksisinde kullanılır."
+   },
+   {
+    "terim": "Opioid analjezik",
+    "aciklama": "Ağrı kontrolünde destekleyicidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-4C12F389",
+  "anki_guid": "IQ*M&?0z4C",
+  "upstream_nid": 1794003121798,
+  "status": "raw",
+  "text": "Posttransfüzyon purpurası tablosu, multipar kadın alıcılara verilen kanda bulunan {{c1::antitrombosit antikorları::Klinik tanı / Belirteç / Tedavi}} varlığına bağlı olarak gelişir.",
+  "spot": "Transfüzyondan günler sonra ani trombositopeni ve kanama bulguları ortaya çıkar.",
+  "ayirici": [
+   {
+    "terim": "TRALI",
+    "aciklama": "Antinötrofil antikorları ile ilişkilidir."
+   },
+   {
+    "terim": "TACO",
+    "aciklama": "Hacim fazlalığına bağlıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-DD608166",
+  "anki_guid": "Q-005Og-mR",
+  "upstream_nid": 1794003190088,
+  "status": "raw",
+  "text": "Amerikan kanser cemiyetinin taranmasını önerdiği kanserler arasında meme, kolorektal, serviks, prostat, akciğer ve {{c1::cilt::Klinik tanı / Belirteç / Tedavi}} yer almaktadır.",
+  "spot": "Erken teşhis, mortaliteyi düşüren kanser türlerinde tarama programlarının temelidir.",
+  "ayirici": [
+   {
+    "terim": "Pankreas kanseri",
+    "aciklama": "Tarama programı yoktur."
+   },
+   {
+    "terim": "Over kanseri",
+    "aciklama": "Genel popülasyonda tarama önerilmez."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-F198EE3C",
+  "anki_guid": "dH!Aj4K[@P",
+  "upstream_nid": 1794003213694,
+  "status": "raw",
+  "text": "Metastatik kolon kanseri tedavisinde hedefli ajan seçimi yapılmadan önce mutlaka bakılması gereken ve mutant varlığında anti-EGFR ajanların kullanılmadığı genler {{c1::KRAS::Klinik tanı / Belirteç / Tedavi}} ve {{c2::NRAS::Klinik tanı / Belirteç / Tedavi}} molekülleridir.",
+  "spot": "Wild tip RAS varlığında setuksimab gibi anti-EGFR ajanlar etkili olurken, mutasyon varlığında direnç gelişir.",
+  "ayirici": [
+   {
+    "terim": "KRAS mutasyonu",
+    "aciklama": "Anti-EGFR direnci yapar."
+   },
+   {
+    "terim": "NRAS mutasyonu",
+    "aciklama": "Anti-EGFR direnci yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-531BBF18",
+  "anki_guid": "IFnL<EplRo",
+  "upstream_nid": 1794003213713,
+  "status": "raw",
+  "text": "Tamoksifen tedavisinin en sık görülen yan etkisi {{c1::sıcak basması::Yan Etki}}, en tehlikeli ve ciddi dezavantajı ise {{c2::endometriyum kanseri::Komplikasyon}} riskinde artıştır.",
+  "spot": "İlacın endometriyal dokudaki östrojen reseptörlerini uyarıcı etkisi malignite riskini tetikler.",
+  "ayirici": [
+   {
+    "terim": "Tromboemboli",
+    "aciklama": "Önemli bir vasküler yan etkidir."
+   },
+   {
+    "terim": "Retinotoksisite",
+    "aciklama": "Nadir görülen bir komplikasyondur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-1D454543",
+  "anki_guid": "rYaVx4Yh1A",
+  "upstream_nid": 1794003251802,
+  "status": "raw",
+  "text": "Akciğer kanserinde çomak parmak ve hipertrofik osteoartropati bulgusu en sık {{c1::adenokarsinom::Malignite}} ile ilişkili olarak karşımıza çıkar.",
+  "spot": "Periferik akciğer tümörlerinin salgıladığı büyüme faktörleri periosteal kemik formasyonunu uyarır.",
+  "ayirici": [
+   {
+    "terim": "Küçük hücreli kanser",
+    "aciklama": "SIADH ve ektopik Cushing yapar"
+   },
+   {
+    "terim": "Epidermoid kanser",
+    "aciklama": "Hiperkalsemi ile ilişkilidir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-37319412",
+  "anki_guid": "-KniG>3yo",
+  "upstream_nid": 1794003721770,
+  "status": "raw",
+  "text": "Sarkopeni tanısı; kas kütlesinde azalma ile birlikte {{c1::kas gücünde azalma::Klinik Bulgusu}} veya {{c2::fiziksel performans düşüklüğü::Klinik Bulgusu}} varlığı ile konulur.",
+  "spot": "Yaşlanma ile anabolik hormonların (IGF-1, testosteron) azalması ve proinflamatuvar sitokinlerin artması sarkopeniyi tetikler.",
+  "ayirici": [
+   {
+    "terim": "Kırılganlık (frailty)",
+    "aciklama": "Sarkopeni ile örtüşen ancak daha geniş bir sendromdur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C0808D2B",
+  "anki_guid": "qWkZXtuA~b",
+  "upstream_nid": 1794003751593,
+  "status": "raw",
+  "text": "İnspirasyon sırasında pulmoner kapağın daha geç kapanması sonucu oluşan {{c1::fizyolojik::Klinik tanı / Belirteç / Tedavi}} çiftleşme, {{c2::S2::Segment / Kranial seviye}} sesinde gözlenir.",
+  "spot": "İnspirasyonla artan venöz dönüş, sağ kalbin doluş süresini uzatarak pulmoner kapağın kapanmasını geciktirir.",
+  "ayirici": [
+   {
+    "terim": "Sabit Çiftleşme",
+    "aciklama": "ASD'de inspirasyondan bağımsız olarak duyulur."
+   },
+   {
+    "terim": "Paradoksik Çiftleşme",
+    "aciklama": "Aort darlığında ekspirasyonda duyulur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-9909A3B7",
+  "anki_guid": "y]=W`jO<+G",
+  "upstream_nid": 1794003751645,
+  "status": "raw",
+  "text": "{{c1::Pulmoner hipertansiyon::Klinik tanı / Belirteç / Tedavi}} varlığında, pulmoner arter basıncının artması {{c2::S2::Segment / Kranial seviye}} sesinin pulmoner komponentini sertleştirir.",
+  "spot": "Pulmoner arter basıncı yükseldiğinde pulmoner kapak daha sert ve erken kapanır.",
+  "ayirici": [
+   {
+    "terim": "Fizyolojik Çiftleşme",
+    "aciklama": "İnspirasyonla pulmoner kapak kapanmasının gecikmesi sonucu oluşur."
+   },
+   {
+    "terim": "Sabit Çiftleşme",
+    "aciklama": "ASD'de sol-sağ şant nedeniyle S2'nin sürekli çift duyulması."
+   }
+  ],
+  "kodlama": "Pulmoner HT = Sert ve şiddetli P2 sesi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::05_Kardiyovasküler_Sistem_Fizyolojisi::02_Kardiyak_Siklus_Kalp_Debisi_ve_Frank_Starling_Yasası",
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-FD0B89F0",
+  "anki_guid": "H!GSu{[cR/",
+  "upstream_nid": 1794003811616,
+  "status": "raw",
+  "text": "{{c1::Vena kava süperior sendromu::Klinik Durum}} hastalarında boyun venöz dolgunluğu artmasına rağmen {{c2::boyun venöz dalgalarının pulsasyonları::Klinik Bulgular}} izlenmez.",
+  "spot": "Vena kava süperiorun obstrüksiyonu, sağ atriyumdaki basınç değişikliklerinin boyun venlerine iletilmesini engeller.",
+  "ayirici": [
+   {
+    "terim": "Konjestif kalp yetmezliği",
+    "aciklama": "Boyun venöz dolgunluğu artar ve dalgalar izlenir."
+   },
+   {
+    "terim": "Triküspid yetmezliği",
+    "aciklama": "Boyun venlerinde belirgin V dalgaları izlenir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-7DA4B555",
+  "anki_guid": "iOlfI/<p9M",
+  "upstream_nid": 1794003879322,
+  "status": "raw",
+  "text": "Pulmoner hipertansiyon tanısının kesinleştirilmesi ve vazoreaktivite testinin yapılması için {{c1::sağ kalp kateterizasyonu::Tanı Yöntemi}} gereklidir.",
+  "spot": "Sağ kalp kateterizasyonu, pulmoner arter basıncını doğrudan ölçen tek invaziv yöntemdir.",
+  "ayirici": [
+   {
+    "terim": "PET BT",
+    "aciklama": "Miyokard canlılığı için kullanılır"
+   },
+   {
+    "terim": "Dobutamin stres eko",
+    "aciklama": "Miyokard performansı için kullanılır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-DE94BC32",
+  "anki_guid": "ec`^0T`$mm",
+  "upstream_nid": 1794004173651,
+  "status": "raw",
+  "text": "Mitral darlıkta pulmoner hipertansiyon geliştiğinde fizik muayenede {{c1::pulmoner kapak::Klinik tanı / Belirteç / Tedavi}} komponentinde sertleşme ve {{c2::juguler ven::Vasküler Yapı}} dolgunluğu izlenir.",
+  "spot": "Sol atriyal basınç artışı pulmoner venöz konjesyona ve sağ kalp yüklenmesine yol açar.",
+  "ayirici": [
+   {
+    "terim": "Pulmoner hipertansiyon",
+    "aciklama": "Sağ kalp yükü"
+   },
+   {
+    "terim": "Mitral darlık",
+    "aciklama": "Sol atriyal dilatasyon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-E94CE23A",
+  "anki_guid": "B)azCO:tog",
+  "upstream_nid": 1794004201765,
+  "status": "raw",
+  "text": "Mitral darlıkta pulmoner arter genişlemesine bağlı gelişen pulmoner yetmezlik üfürümüne {{c1::Graham-Steell::Üfürüm}} adı verilir.",
+  "spot": "Pulmoner hipertansiyonun pulmoner anülüsü genişletmesi sonucu pulmoner kapak yetmezliği gelişir.",
+  "ayirici": [
+   {
+    "terim": "Austin Flint",
+    "aciklama": "Aort yetmezliğinde fonksiyonel mitral darlık"
+   },
+   {
+    "terim": "Carey Coombs",
+    "aciklama": "Akut romatizmal ateşte mitral valvülit"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-7EADAB54",
+  "anki_guid": "xv3cblz56B",
+  "upstream_nid": 1794004271563,
+  "status": "raw",
+  "text": "{{c1::Pulmoner darlık::Kapak Hastalığı}} durumunda sağ ventrikül boşalma süresinin uzamasına bağlı olarak {{c2::S2'de geniş çiftleşme::Oskültasyon}} izlenir.",
+  "spot": "Sağ ventrikül çıkış yolu obstrüksiyonu, pulmoner kapağın kapanmasını geciktirerek fizyolojik çiftleşmeyi belirginleştirir.",
+  "ayirici": [
+   {
+    "terim": "Aort darlığı",
+    "aciklama": "S2'de paradoksik çiftleşme"
+   },
+   {
+    "terim": "ASD",
+    "aciklama": "S2'de sabit geniş çiftleşme"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-E9DEF6AE",
+  "anki_guid": "nIG77P3}|;",
+  "upstream_nid": 1794004271654,
+  "status": "raw",
+  "text": "İzole {{c1::mitral darlık::Kapak Hastalığı}} hastalarında sağ kalp bulguları beklenmezken, pulmoner hipertansiyon geliştiğinde {{c2::Graham Steel::Üfürüm}} üfürümü duyulabilir.",
+  "spot": "Pulmoner hipertansiyon, pulmoner kapak yetmezliğine yol açarak Graham Steel üfürümünü oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Austin Flint",
+    "aciklama": "Aort yetmezliğinde duyulan mitral darlık üfürümü."
+   },
+   {
+    "terim": "Carey Coombs",
+    "aciklama": "Akut romatizmal ateşte duyulan mitral darlık üfürümü."
+   }
+  ],
+  "kodlama": "Graham Steel = Pulmoner yetmezlik (diyastolik üfürüm).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A05804C4",
+  "anki_guid": "EmUfiSz_9}",
+  "upstream_nid": 1794004271755,
+  "status": "raw",
+  "text": "Pulmoner darlıkta basınç gradiyenti {{c1::50 mmHg::Basınç Değeri}} ve üzerinde saptandığında ilk tercih edilen tedavi yöntemi {{c2::balon valvüloplasti::Klinik tanı / Belirteç / Tedavi}} işlemidir.",
+  "spot": "Ciddi darlıklarda cerrahi öncesi minimal invaziv yöntem olarak balon dilatasyonu uygulanır.",
+  "ayirici": [
+   {
+    "terim": "Mitral darlık",
+    "aciklama": "Balon valvüloplasti endikasyonu"
+   },
+   {
+    "terim": "Aort darlığı",
+    "aciklama": "TAVİ veya cerrahi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C6759661",
+  "anki_guid": "o#AWGEc;2Y",
+  "upstream_nid": 1794004271766,
+  "status": "raw",
+  "text": "Erişkinlerde en sık {{c1::balon valvüloplasti::Klinik tanı / Belirteç / Tedavi}} endikasyonu {{c2::mitral darlık::Kapak Hastalığı}} iken, çocuklarda en sık endikasyon pulmoner darlıktır.",
+  "spot": "Balon valvüloplasti, kalsifik olmayan darlıklarda kapağı genişletmek için tercih edilir.",
+  "ayirici": [
+   {
+    "terim": "Cerrahi Komissürotomi",
+    "aciklama": "Kalsifik kapaklarda tercih edilir."
+   },
+   {
+    "terim": "Kapak Replasmanı",
+    "aciklama": "İleri evre kalsifik kapaklarda tek seçenektir."
+   }
+  ],
+  "kodlama": "Erişkin = Mitral, Çocuk = Pulmoner darlık.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-DCA764EF",
+  "anki_guid": "wknJGcO6#8",
+  "upstream_nid": 1794004501789,
+  "status": "raw",
+  "text": "Akciğer grafisinde {{c1::tahta ayakkabı (sabo)::Radyolojik Bulgular}} görünümü, {{c2::Fallot tetrolojisi::Konjenital Kalp Hastalığı}} için tipik bir bulgudur.",
+  "spot": "Sağ ventrikül hipertrofisi ve pulmoner darlığın yarattığı morfolojik değişiklikler kalbin apeksini yukarı doğru yer değiştirir.",
+  "ayirici": [
+   {
+    "terim": "Büyük arter transpozisyonu",
+    "aciklama": "Yumurta görünümü"
+   },
+   {
+    "terim": "Total anormal pulmoner venöz dönüş",
+    "aciklama": "Kardan adam görünümü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-B6882FC9",
+  "anki_guid": "fzk?Sok!.W",
+  "upstream_nid": 1794004531593,
+  "status": "raw",
+  "text": "Akciğer grafisinde {{c1::hiperrezonans::Klinik tanı / Belirteç / Tedavi}} saptanan bir hastada, perküsyon bulgusu {{c2::azalmış vokal fremitus::Klinik tanı / Belirteç / Tedavi}} ile birlikte görülüyorsa bu durum havalanma artışını gösterir.",
+  "spot": "Akciğer parankiminin aşırı havalanması veya plevral boşlukta hava birikimi ses iletimini azaltır.",
+  "ayirici": [
+   {
+    "terim": "Pnömoni",
+    "aciklama": "Matite ve artmış vokal fremitus"
+   },
+   {
+    "terim": "Plevral efüzyon",
+    "aciklama": "Matite ve azalmış vokal fremitus"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-E1D98EDC",
+  "anki_guid": "Fi}KF!lK{+",
+  "upstream_nid": 1794004531598,
+  "status": "raw",
+  "text": "Akciğer grafisinde {{c1::matite::Klinik tanı / Belirteç / Tedavi}} saptanan bir hastada, perküsyon bulgusu {{c2::artmış vokal fremitus::Klinik tanı / Belirteç / Tedavi}} ile birlikte görülüyorsa bu durum konsolidasyonu gösterir.",
+  "spot": "Alveollerin eksüda ile dolması ses titreşimlerinin iletimini artırır.",
+  "ayirici": [
+   {
+    "terim": "Akciğer ödemi",
+    "aciklama": "Matite ve artmış vokal fremitus"
+   },
+   {
+    "terim": "Kanser",
+    "aciklama": "Matite ve artmış vokal fremitus"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-057B045F",
+  "anki_guid": "xM1bh32S#f",
+  "upstream_nid": 1794004561765,
+  "status": "raw",
+  "text": "Akciğer grafisinde {{c1::hava bronkogramı::Radyolojik Bulgular}} varlığı, alveollerin hava yerine {{c2::eksüda::Patolojik İçerik}} ile dolduğu lober pnömoni gibi durumlarda izlenir.",
+  "spot": "Alveollerin iltihabi eksüda ile dolması, çevredeki havalı bronşların grafide koyu zemin üzerinde görünmesini sağlar.",
+  "ayirici": [
+   {
+    "terim": "İnterstisyel Ödem",
+    "aciklama": "Alveol içi yerine interlobüler septalarda sıvı birikimi izlenir."
+   },
+   {
+    "terim": "Bal peteği görünümü",
+    "aciklama": "Kronik fibroziste kistik boşlukların oluşmasıyla ortaya çıkar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri",
+   "tus_king::08_Pediatri::02_Yenidoğan_Neonatoloji::01_Yenidoğan_Muayenesi_Doğum_Travmaları_ve_Yenidoğan_Solunum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-8AA178AB",
+  "anki_guid": "kt5zdvJtRG",
+  "upstream_nid": 1794004561779,
+  "status": "raw",
+  "text": "Akciğer fonksiyon testlerinde {{c1::amfizem::Akciğer Hastalığı}} gibi obstrüktif durumlarda rezidüel hacim artarken, {{c2::interstisyel akciğer fibrozisi::Klinik tanı / Belirteç / Tedavi}} gibi restriktif durumlarda rezidüel hacim azalır.",
+  "spot": "Hava hapsi rezidüel hacmi artırırken, fibrotik katılık akciğer hacimlerinin tamamının küçülmesine yol açar.",
+  "ayirici": [
+   {
+    "terim": "Astım",
+    "aciklama": "Geri dönüşümlü obstrüksiyon ve rezidüel hacim artışı ile seyreder."
+   },
+   {
+    "terim": "Sarkoidoz",
+    "aciklama": "Granülomatöz yapısıyla tipik restriktif hacim azalması yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A50C60A0",
+  "anki_guid": "b$EkHQ%P6x",
+  "upstream_nid": 1794004592014,
+  "status": "raw",
+  "text": "Alveolar-arteryel oksijen gradyentinin {{c1::arttığı::Patofizyoloji}} durumlar arasında {{c2::İdiyopatik Pulmoner Fibrozis::Klinik tanı / Belirteç / Tedavi}} ve şant mekanizmaları yer alırken, hipoventilasyonda bu gradyent normaldir.",
+  "spot": "Alveolden pulmoner kapillere oksijen geçiş bozuklukları ve sağdan sola şantlar A-a gradyentini yükseltir.",
+  "ayirici": [
+   {
+    "terim": "Alveolar Hipoventilasyon",
+    "aciklama": "Gaz değişim mekanizmaları bozulmadığı için A-a gradyeni normaldir."
+   },
+   {
+    "terim": "Pulmoner Emboli",
+    "aciklama": "V/Q uyumsuzluğu yaparak A-a gradyentini artıran önemli bir sebeptir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::04_Solunum_Sistemi_ve_Hematopatoloji::01_Obstrüktif_Restriktif_Akciğer_Hastalıkları_ve_Akciğer_Tümörleri",
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-CDB5FD3F",
+  "anki_guid": "d8!KBkY/K4",
+  "upstream_nid": 1794004592023,
+  "status": "raw",
+  "text": "Pulmoner kapiller kama basıncı (PCWP), {{c1::sol atriyum::Kardiyak Yapı}} basıncını dolaylı olarak yansıtan ve {{c2::Swan-Ganz kateteri::Tıbbi Cihaz}} ile ölçülen bir değerdir.",
+  "spot": "PCWP, sol ventrikül diyastol sonu basıncını tahmin etmek için kullanılan hemodinamik bir parametredir.",
+  "ayirici": [
+   {
+    "terim": "Sağ Atriyum",
+    "aciklama": "Santral venöz basınç ile ölçülür"
+   },
+   {
+    "terim": "Sol Ventrikül",
+    "aciklama": "PCWP ile dolaylı tahmin edilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-FB349751",
+  "anki_guid": "K(;_AFe/(c",
+  "upstream_nid": 1794004711601,
+  "status": "raw",
+  "text": "Akut respiratuar distres sendromu (ARDS) tanısında kullanılan {{c1::PaO2/FiO2::Parametre}} oranı {{c2::300'ün altında::Klinik kriter}} olması kritik bir eşik değerdir.",
+  "spot": "Arteriyel oksijen basıncının inhale oksijen oranına bölünmesi ile elde edilen değerin üç yüz altı olması ARDS düşündürür.",
+  "ayirici": [
+   {
+    "terim": "Akut solunum yetmezliği",
+    "aciklama": "PaO2 değerinin 60 mmHg altında olmasıdır."
+   },
+   {
+    "terim": "Kronik tip 2 solunum yetmezliği",
+    "aciklama": "PaCO2 yüksekliği ile karakterize tablodur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-71B1EB45",
+  "anki_guid": "N)HN9idqA<",
+  "upstream_nid": 1794004711606,
+  "status": "raw",
+  "text": "ARDS etiyolojisinde en sık görülen {{c1::indirekt akciğer hasarı::Etiyoloji}} nedeni {{c2::sepsis::Klinik tanı / Belirteç / Tedavi}} iken, en sık {{c3::direkt akciğer hasarı::Etiyoloji}} nedeni {{c4::pnömoni::Klinik tablo / Hastalık}} olarak bilinir.",
+  "spot": "Sistemik inflamatuar yanıt sendromu indirekt akciğer hasarı yaparken, pnömoni doğrudan parankimal hasara yol açar.",
+  "ayirici": [
+   {
+    "terim": "Travma",
+    "aciklama": "İndirek yoldan ARDS gelişimine tetikleyici olabilir."
+   },
+   {
+    "terim": "Gastrik aspirasyon",
+    "aciklama": "Direkt kimyasal hasar ile ARDS yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-4471D136",
+  "anki_guid": "L=r6(8W|O#",
+  "upstream_nid": 1794004711610,
+  "status": "raw",
+  "text": "ARDS'nin patogenezinde tüm nedenlerin ortak olarak başlattığı temel olay {{c1::yaygın alveolokapiller membran hasarı::Patofizyoloji}} ve buna bağlı {{c2::hiyalen membran::Patolojik bulgu}} oluşumudur.",
+  "spot": "Alveol duvarındaki bu hasar, protein açısından zengin sıvının alveol içine sızmasına ve gaz değişiminin bozulmasına neden olur.",
+  "ayirici": [
+   {
+    "terim": "Fibrin eksüdasyonu",
+    "aciklama": "Erken dönem"
+   },
+   {
+    "terim": "Nötrofilik infiltrasyon",
+    "aciklama": "İnflamatuar yanıt"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-0FAA54AA",
+  "anki_guid": "I0Z#-a&P%x",
+  "upstream_nid": 1794004711615,
+  "status": "raw",
+  "text": "Kardiyojenik pulmoner ödem ile ARDS ayrımında {{c1::pulmoner kapiller uç basıncı::Tanısal yöntem}} ölçümü kullanılır; ARDS'de bu değer {{c2::18 mmHg'nin altında::Klinik kriter}} olmalıdır.",
+  "spot": "Kardiyojenik ödemde sol kalp yetmezliği nedeniyle basınç yükselirken, ARDS'de kapiller basınç normaldir ancak geçirgenlik artmıştır.",
+  "ayirici": [
+   {
+    "terim": "BNP",
+    "aciklama": "Kardiyojenik ödemde yüksek"
+   },
+   {
+    "terim": "EKO",
+    "aciklama": "Sol ventrikül fonksiyonu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-4841D4DE",
+  "anki_guid": "N2jrFonH(i",
+  "upstream_nid": 1794004711666,
+  "status": "raw",
+  "text": "Pulmoner embolide akciğer grafisinde görülen {{c1::Westermark işareti::Radyolojik bulgu}}, emboli distalinde {{c2::oligemi::Patolojik bulgu}} yani damarlanmanın azalmasıdır.",
+  "spot": "Tıkanan damar bölgesinde kan akımı azaldığı için o alanda akciğer grafisinde hiperlüsensi (koyulaşma) izlenir.",
+  "ayirici": [
+   {
+    "terim": "Hampton hörgücü",
+    "aciklama": "Üçgen infarkt"
+   },
+   {
+    "terim": "Flechner çizgileri",
+    "aciklama": "Lineer atelektazi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-16BB9E48",
+  "anki_guid": "DU8m1Y[V%f",
+  "upstream_nid": 1794004741870,
+  "status": "raw",
+  "text": "ARDS'nin eksüdatif fazında, {{c1::tip 1 pnömosit::Hücre Tipi}} hasarı ve protein zengini sıvı birikimi sonucu {{c2::hyalen membran::Patolojik Yapı}} oluşumu gözlenir.",
+  "spot": "Alveolokapiller membran bütünlüğünün bozulması ve surfaktan kaybı, intrapulmoner şant ve dirençli hipoksiye yol açar.",
+  "ayirici": [
+   {
+    "terim": "Eksüdatif faz",
+    "aciklama": "İlk 7 gün"
+   },
+   {
+    "terim": "Proliferatif faz",
+    "aciklama": "7-21 gün arası"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C5434540",
+  "anki_guid": "n<o]7@<:QA",
+  "upstream_nid": 1794004741875,
+  "status": "raw",
+  "text": "ARDS'nin fibrotik fazında, alveoler ödem ve inflamatuar eksüdanın yerini {{c1::fibrozis::Patolojik Süreç}} alarak {{c2::akciğer kompliyansı::Fizyolojik Parametre}} azalmasına neden olur.",
+  "spot": "Fibrotik değişiklikler amfizem büyük büllere, pulmoner hipertansiyona ve mekanik ventilasyon bağımlılığına yol açar.",
+  "ayirici": [
+   {
+    "terim": "Fibrotik faz",
+    "aciklama": "3-4. haftadan sonra"
+   },
+   {
+    "terim": "Sonuç",
+    "aciklama": "Pulmoner ölü boşluk artışı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::01_Solunum_Mekaniği_Akciğer_Hacimleri_Kompliyans_ve_Sürfaktan",
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-30C19C80",
+  "anki_guid": "ps0)+9bs2Y",
+  "upstream_nid": 1794004741885,
+  "status": "raw",
+  "text": "İdiyopatik pulmoner fibrozis tanısında {{c1::yüksek rezolüsyonlu bilgisayarlı tomografi::Tanı Yöntemi}} ile bazallerde {{c2::bal peteği görünümü::Radyolojik Bulgular}} saptanması karakteristiktir.",
+  "spot": "İPF, restriktif patern gösteren, tedavisi zor ve prognozu kötü bir interstisyel akciğer hastalığıdır.",
+  "ayirici": [
+   {
+    "terim": "HRCT bulgusu",
+    "aciklama": "Subplevral baskın tutulum"
+   },
+   {
+    "terim": "Fizik muayene",
+    "aciklama": "İnspiryum sonu ince raller"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::04_Solunum_Sistemi_ve_Hematopatoloji::01_Obstrüktif_Restriktif_Akciğer_Hastalıkları_ve_Akciğer_Tümörleri",
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-33463A54",
+  "anki_guid": "gWc0k#Slxs",
+  "upstream_nid": 1794004741889,
+  "status": "raw",
+  "text": "{{c1::Hipersensitivite pnömonisi::Klinik tanı / Belirteç / Tedavi}}, organik tozlara karşı gelişen {{c2::tip 3 ve tip 4::İmmün Reaksiyon}} aşırı duyarlılık reaksiyonu ile karakterizedir.",
+  "spot": "Akciğerde granülomatöz inflamasyon ve restriktif patern gelişir, etkenle temas kesilmelidir.",
+  "ayirici": [
+   {
+    "terim": "Tanı",
+    "aciklama": "Serum presipitinleri (IgG)"
+   },
+   {
+    "terim": "Klinik",
+    "aciklama": "Ateş, nefes darlığı, öksürük"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri",
+   "tus_king::11_Kucuk_Stajlar::09_Halk_Sağlığı_Biyoistatistik_Radyoloji_Acil_Tıp_ve_Adli_Tıp::01_Halk_Sağlığı_Epidemiyoloji_ve_Biyoistatistik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-6D932C5F",
+  "anki_guid": "gN24:{Yqox",
+  "upstream_nid": 1794004741894,
+  "status": "raw",
+  "text": "Çiftçi akciğeri, {{c1::Termofilik aktinomiçesler::Etken}} maruziyeti sonucu gelişen bir {{c2::hipersensitivite pnömonisi::Klinik tanı / Belirteç / Tedavi}} formudur.",
+  "spot": "Termofilik aktinomiçesler, tarımsal ürünlerin depolanması sırasında oluşan sporlarla bulaşır.",
+  "ayirici": [
+   {
+    "terim": "Kuş besleyicisi akciğeri",
+    "aciklama": "Kuş antijenleri"
+   },
+   {
+    "terim": "Löffler pnömonisi",
+    "aciklama": "Eozinofilik infiltrasyon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::02_Hücre_Organelleri_Hücre_İskeleti_ve_Hücre_Döngüsü",
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-8C11563A",
+  "anki_guid": "l#sEKG4mRd",
+  "upstream_nid": 1794004741898,
+  "status": "raw",
+  "text": "Sarkoidoz, {{c1::CD4+ lenfosit::Hücre Tipi}} artışı ile karakterize, en sık {{c2::bilateral hiler lenfadenopati::Radyolojik Bulgular}} ile seyreden sistemik bir hastalıktır.",
+  "spot": "Sarkoidoz granülomatöz bir hastalıktır ve en sık akciğer tutulumu gösterir.",
+  "ayirici": [
+   {
+    "terim": "Cilt bulgusu",
+    "aciklama": "Lupus pernio"
+   },
+   {
+    "terim": "Göz bulgusu",
+    "aciklama": "Anterior üveit"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::04_Solunum_Sistemi_ve_Hematopatoloji::01_Obstrüktif_Restriktif_Akciğer_Hastalıkları_ve_Akciğer_Tümörleri",
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-07F9A3FF",
+  "anki_guid": "Cgx<f.Ku04",
+  "upstream_nid": 1794004741912,
+  "status": "raw",
+  "text": "Deskuamatif interstisyel pnömoni, {{c1::sigara::Risk Faktörü}} kullanımı ile güçlü ilişkisi olan bir {{c2::restriktif akciğer hastalığı::Hastalık Grubu}} türüdür.",
+  "spot": "Alveol boşluklarında pigment yüklü makrofajların birikimi ile karakterizedir.",
+  "ayirici": [
+   {
+    "terim": "Hipersensitivite pnömonisi",
+    "aciklama": "Organik tozlar"
+   },
+   {
+    "terim": "İPF",
+    "aciklama": "Nedeni bilinmeyen fibrozis"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-3D453040",
+  "anki_guid": "ntU|KxLwtJ",
+  "upstream_nid": 1794004771762,
+  "status": "raw",
+  "text": "Sarkoidozun radyolojik evrelemesinde {{c1::Evre 1::Klinik tanı / Belirteç / Tedavi}} bilateral hiler adenopati ile karakterize iken, {{c2::Evre 2::Klinik tanı / Belirteç / Tedavi}} buna ek olarak parankimal tutulumu ifade eder.",
+  "spot": "Sarkoidozun akciğer tutulumu, lenfadenopatiden parankimal infiltrasyona ve nihayetinde fibrozise ilerleyen bir evreleme sistemine sahiptir.",
+  "ayirici": [
+   {
+    "terim": "Evre 0",
+    "aciklama": "Normal akciğer grafisi"
+   },
+   {
+    "terim": "Evre 3",
+    "aciklama": "Diffüz parankimal infiltrasyon"
+   },
+   {
+    "terim": "Evre 4",
+    "aciklama": "Büllöz değişiklikler ve ileri dönem fibrozis"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::04_Solunum_Sistemi_ve_Hematopatoloji::01_Obstrüktif_Restriktif_Akciğer_Hastalıkları_ve_Akciğer_Tümörleri",
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-8FE5C704",
+  "anki_guid": "I|D1x/lG@`",
+  "upstream_nid": 1794004771771,
+  "status": "raw",
+  "text": "Akut sarkoidozun bir formu olan {{c1::Löfgren sendromu::Klinik Sendrom}}, {{c2::eritema nodosum::Klinik Bulgusu}}, bilateral hiler adenopati ve artrit ile karakterizedir.",
+  "spot": "Löfgren sendromu, sarkoidozun iyi prognozlu ve akut başlangıçlı bir alt tipidir.",
+  "ayirici": [
+   {
+    "terim": "Heerfordt sendromu",
+    "aciklama": "Ateş, üveit, parotis bezi tutulumu ve fasial sinir paralizisi ile karakterizedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-2A83696A",
+  "anki_guid": "DA`ax1RfV[",
+  "upstream_nid": 1794004771775,
+  "status": "raw",
+  "text": "Sarkoidoz tanısında bronkoalveoler lavaj sıvısında {{c1::CD4/CD8::Hücre Oranı}} oranının {{c2::3.5::Sayısal Değer}} üzerinde olması hastalığı destekleyen önemli bir bulgudur.",
+  "spot": "Sarkoidozda alveoler düzeyde T-lenfosit aktivasyonu ve CD4 baskınlığı görülür.",
+  "ayirici": [
+   {
+    "terim": "Kveim Siltzbach testi",
+    "aciklama": "Günümüzde artık kullanılmayan bir tanı yöntemidir."
+   },
+   {
+    "terim": "ACE düzeyi",
+    "aciklama": "Tanıda yardımcı ancak spesifik olmayan bir belirteçtir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::01_Doğal_İmmünite_Kompleman_Sistemi_MHC_ve_Lenfositler",
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-F8ED2813",
+  "anki_guid": "egLpfU]{e",
+  "upstream_nid": 1794004771794,
+  "status": "raw",
+  "text": "Bronkoalveoler lavajda {{c1::lenfositik::Hücre Tipi}} alveolit sarkoidoz ve berilyoziste görülürken, {{c2::eozinofilik::Hücre Tipi}} alveolit Churg-Strauss sendromunda izlenir.",
+  "spot": "BAL sıvısındaki hücre dağılımı, interstisyel akciğer hastalıklarının ayırıcı tanısında kritik rol oynar.",
+  "ayirici": [
+   {
+    "terim": "Nötrofilik alveolit",
+    "aciklama": "İdiyopatik akciğer fibrozisi ve asbestoziste görülür."
+   },
+   {
+    "terim": "T4/T8 oranı artışı",
+    "aciklama": "Sarkoidoz için tipiktir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::04_Solunum_Sistemi_ve_Hematopatoloji::01_Obstrüktif_Restriktif_Akciğer_Hastalıkları_ve_Akciğer_Tümörleri",
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-5012DC6F",
+  "anki_guid": "b1xN~.>BwP",
+  "upstream_nid": 1794004801762,
+  "status": "raw",
+  "text": "Pulmoner embolide hipoksinin temel mekanizması {{c1::ventilasyon-perfüzyon uyumsuzluğu::Patofizyoloji}} iken, ARDS'de hipoksinin en önemli mekanizması {{c2::intrapulmoner şant::Patofizyoloji}} gelişimidir.",
+  "spot": "Pulmoner embolide perfüzyon bozulup ventilasyon devam ederken, ARDS'de dolan alveoller nedeniyle şant gelişir.",
+  "ayirici": [
+   {
+    "terim": "Pulmoner ödem",
+    "aciklama": "Kardiyojenik nedenli ödemde de temel mekanizma şanttır."
+   },
+   {
+    "terim": "KOAH",
+    "aciklama": "Havayolu darlığına bağlı ağırlıklı olarak V/Q dengesizliği görülür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-62862F16",
+  "anki_guid": "M1PfNkK_^4",
+  "upstream_nid": 1794004801767,
+  "status": "raw",
+  "text": "Sarkoidozda en sık görülen organ tutulumu {{c1::akciğer::Klinik tanı / Belirteç / Tedavi}} olup, en sık görülen lenf nodu tutulumu {{c2::hiler lenf nodu::Lenf nodu / Lenfatik yapı}} bölgesindedir.",
+  "spot": "Sarkoidoz, non-kazeifiye granülomlarla karakterize sistemik bir hastalıktır.",
+  "ayirici": [
+   {
+    "terim": "Hiler Lenf Nodları",
+    "aciklama": "En sık lenf nodu tutulumu"
+   },
+   {
+    "terim": "Anterior Üveit",
+    "aciklama": "Sarkoidozda en sık göz tutulumu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::04_Solunum_Sistemi_ve_Hematopatoloji::01_Obstrüktif_Restriktif_Akciğer_Hastalıkları_ve_Akciğer_Tümörleri",
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C9BA71A9",
+  "anki_guid": "mU67<5T>o{",
+  "upstream_nid": 1794004801781,
+  "status": "raw",
+  "text": "ARDS'nin eksüdatif fazında hakim olan inflamatuar hücre {{c1::nötrofiller::Hücre}} iken, proliferatif fazda hakim olan hücre tipi {{c2::lenfositler::Hücre}} olarak değişir.",
+  "spot": "ARDS patolojisinde erken dönemde nötrofil infiltrasyonu baskınken, ilerleyen evrede onarım için lenfositler hakim olur.",
+  "ayirici": [
+   {
+    "terim": "Akut bronşit",
+    "aciklama": "Nötrofillerin baskın olduğu akut solunum yolu enfeksiyonudur."
+   },
+   {
+    "terim": "İdiyopatik pulmoner fibrozis",
+    "aciklama": "Kronik fibrotik süreçte fibroblast proliferasyonu görülür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::06_Kan_ve_İmmün_Sistem_Fizyolojisi::01_Eritropoez_Lökositler_ve_Kan_Grupları",
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C7176EAE",
+  "anki_guid": "M@bKnAk6zU",
+  "upstream_nid": 1794004801802,
+  "status": "raw",
+  "text": "Sarkoidoz tanısında biyopsi örneklerinde görülen tipik patolojik bulgular {{c1::non-kazeifiye granülom::Klinik tanı / Belirteç / Tedavi}}, {{c2::asteroid cisimcik::Klinik tanı / Belirteç / Tedavi}} ve Schaumann cisimciğidir.",
+  "spot": "Sarkoidoz granülamatöz hastalık olup biyopsilerde kazeifikasyon içermeyen epitelioid hücreli odaklar görülür.",
+  "ayirici": [
+   {
+    "terim": "Tüberküloz",
+    "aciklama": "Kazeifiye nekroz içeren granülasyon dokusu ile karakterizedir."
+   },
+   {
+    "terim": "Beraiberi",
+    "aciklama": "Granülamatöz hastalık tablosu oluşturmaz."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::04_Solunum_Sistemi_ve_Hematopatoloji::01_Obstrüktif_Restriktif_Akciğer_Hastalıkları_ve_Akciğer_Tümörleri",
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-986E23F6",
+  "anki_guid": "D|!6P1GkXC",
+  "upstream_nid": 1794004801821,
+  "status": "raw",
+  "text": "Löfgren sendromu, sarkoidozun akut bir formu olup {{c1::eritema nodozum::Klinik}}, hiler lenfadenopati ve {{c2::artrit::Klinik}} üçlüsü ile karakterizedir.",
+  "spot": "Löfgren sendromu, sarkoidozun iyi prognozlu ve genellikle kendiliğinden iyileşen bir alt tipidir.",
+  "ayirici": [
+   {
+    "terim": "Eritema Nodozum",
+    "aciklama": "Granülom içermez"
+   },
+   {
+    "terim": "Löfgren Sendromu",
+    "aciklama": "İyi prognozlu sarkoidoz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::04_Solunum_Sistemi_ve_Hematopatoloji::01_Obstrüktif_Restriktif_Akciğer_Hastalıkları_ve_Akciğer_Tümörleri",
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-AEAC2A7D",
+  "anki_guid": "fGKu>IW:Uj",
+  "upstream_nid": 1794004831612,
+  "status": "raw",
+  "text": "Hemodinamik olarak {{c1::stabil::Klinik Durum}} kabul edilen pulmoner emboli şüpheli hastalarda ilk tercih edilen görüntüleme yöntemi {{c2::toraks BT anjiyografi::Görüntüleme}} yöntemidir.",
+  "spot": "BT anjiyografi, pulmoner arterlerdeki pıhtıyı doğrudan görüntüleyerek yüksek duyarlılık ve özgüllük sağlar.",
+  "ayirici": [
+   {
+    "terim": "Ventilasyon-perfüzyon sintigrafisi",
+    "aciklama": "Kontrast kontrendikasyonu varsa tercih edilir."
+   },
+   {
+    "terim": "Pulmoner anjiyografi",
+    "aciklama": "Kesin tanı yöntemidir ancak invazivdir."
+   }
+  ],
+  "kodlama": "Stabil hasta = BT anjiyografi",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri",
+   "tus_king::11_Kucuk_Stajlar::09_Halk_Sağlığı_Biyoistatistik_Radyoloji_Acil_Tıp_ve_Adli_Tıp::01_Halk_Sağlığı_Epidemiyoloji_ve_Biyoistatistik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-019D2B22",
+  "anki_guid": "Ha44.-)S**",
+  "upstream_nid": 1794004831617,
+  "status": "raw",
+  "text": "Hemodinamik olarak {{c1::stabil olmayan::Klinik Durum}} pulmoner emboli şüpheli hastalarda, BT anjiyografiye götürülemeyecek durumda ilk yapılması gereken tetkik {{c2::yatak başı ekokardiyografi::Görüntüleme}} yöntemidir.",
+  "spot": "Sağ ventrikül yüklenme bulguları (Mc Connell bulgusu, triküspid yetmezliği) emboli tanısını destekler.",
+  "ayirici": [
+   {
+    "terim": "Toraks BT anjiyografi",
+    "aciklama": "Stabil hastalarda ilk tercih."
+   },
+   {
+    "terim": "Sağ kalp kateterizasyonu",
+    "aciklama": "Kesin tanı yöntemidir."
+   }
+  ],
+  "kodlama": "Stabil değil = Yatak başı EKO",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-8187EA1E",
+  "anki_guid": "GZs,F-N%}j",
+  "upstream_nid": 1794004831623,
+  "status": "raw",
+  "text": "Pulmoner emboli tanısında altın standart ve {{c1::kesin tanı::Tanı Yöntemi}} koyduran invaziv yöntem {{c2::sağ kalp kateterizasyonu::Görüntüleme}} yöntemidir.",
+  "spot": "Pulmoner arter içerisinde trombüsün doğrudan gösterilmesi ile kesin tanı konur.",
+  "ayirici": [
+   {
+    "terim": "BT anjiyografi",
+    "aciklama": "Tanıda en sık kullanılan yöntem."
+   },
+   {
+    "terim": "V/Q sintigrafisi",
+    "aciklama": "Radyasyon riski düşük alternatif."
+   }
+  ],
+  "kodlama": "Kesin tanı = Kateterizasyon",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A3FA2660",
+  "anki_guid": "b}k[nl6rau",
+  "upstream_nid": 1794004831627,
+  "status": "raw",
+  "text": "Pulmoner emboli hastalarında EKG'de en sık görülen bulgu {{c1::sinüs taşikardisi::EKG Bulgusu}} iken, klasik ancak nadir görülen bulgu {{c2::S1Q3T3 paterni::EKG Bulgusu}} olarak adlandırılır.",
+  "spot": "Sağ ventrikül yüklenmesi ve akut dilatasyon EKG'de karakteristik değişikliklere yol açar.",
+  "ayirici": [
+   {
+    "terim": "Sağ dal bloğu",
+    "aciklama": "Sağ ventrikül yüklenmesi sonucu oluşabilir."
+   },
+   {
+    "terim": "AV bloklar",
+    "aciklama": "İleti sistemi etkilenmesi sonucu görülebilir."
+   }
+  ],
+  "kodlama": "S1Q3T3 = Klasik ama nadir",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-88F0264E",
+  "anki_guid": "d:l+Aj[Od<",
+  "upstream_nid": 1794004831632,
+  "status": "raw",
+  "text": "Wells skorlamasına göre {{c1::4 puan ve altı::Risk Skoru}} düşük riskli, {{c2::4 puandan yüksek::Risk Skoru}} ise yüksek riskli pulmoner emboli grubunu ifade eder.",
+  "spot": "Wells klinik skorlama sisteminde dört puan altı düşük risk kabul edilirken, üstü ileri tetkik gerektirir.",
+  "ayirici": [
+   {
+    "terim": "Geneva skoru",
+    "aciklama": "Pulmoner emboli olasılığını değerlendiren alternatif bir skorlama sistemidir."
+   },
+   {
+    "terim": "CURB-65",
+    "aciklama": "Pnömoni hastalarının hastane yatış endikasyonunu belirler."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-E842B277",
+  "anki_guid": "flmlG;cKf{",
+  "upstream_nid": 1794004831637,
+  "status": "raw",
+  "text": "Pulmoner emboli şüphesinde {{c1::D-dimer::Laboratuvar}} testi, düşük riskli hastalarda pulmoner emboliyi {{c2::ekarte etmek::Tanısal Yaklaşım}} amacıyla kullanılır.",
+  "spot": "D-dimer negatifliği, tromboembolik süreci dışlamak için yüksek negatif prediktif değere sahiptir.",
+  "ayirici": [
+   {
+    "terim": "BT anjiyografi",
+    "aciklama": "Tanı koydurucudur."
+   },
+   {
+    "terim": "EKO",
+    "aciklama": "Sağ ventrikül fonksiyonlarını değerlendirir."
+   }
+  ],
+  "kodlama": "D-dimer = Ekarte etme",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::06_Kan_ve_İmmün_Sistem_Fizyolojisi::02_Trombositler_Hemostaz_Koagülasyon_ve_Fibrinoliz",
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-0E29E505",
+  "anki_guid": "s|-CkXL#GD",
+  "upstream_nid": 1794004831642,
+  "status": "raw",
+  "text": "Gebelerde pulmoner emboli tedavisinde plasentayı geçmediği için {{c1::düşük molekül ağırlıklı heparin::Klinik tanı / Belirteç / Tedavi}} tercih edilirken, {{c2::warfarin::Klinik tanı / Belirteç / Tedavi}} teratojenik etkileri nedeniyle kontrendikedir.",
+  "spot": "LMWH, gebelikte güvenli ve etkili bir antikoagülan seçeneğidir.",
+  "ayirici": [
+   {
+    "terim": "Rivoraksaban",
+    "aciklama": "Gebelikte kullanılmaz."
+   },
+   {
+    "terim": "Dabigatran",
+    "aciklama": "Gebelikte kullanılmaz."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::07_Kan_Hematopoietik_Farmakolojisi::01_Antikoagülan_İlaçlar_Heparin_DMAH_Varfarin_ve_DOAK_lar",
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-84A73E2A",
+  "anki_guid": "fSJ019tB>M",
+  "upstream_nid": 1794004831657,
+  "status": "raw",
+  "text": "Massif pulmoner emboli ve hemodinamik instabilite varlığında ilk seçenek {{c1::trombolitik tedavi::Fizyolojik mekanizma / Yapı}} iken, hemodinamik olarak stabil hastalarda {{c2::antikoagülan tedavi::Fizyolojik mekanizma / Yapı}} uygulanır.",
+  "spot": "Trombolitikler pıhtıyı eriterek sağ ventrikül üzerindeki yükü hızla azaltır.",
+  "ayirici": [
+   {
+    "terim": "Heparin",
+    "aciklama": "Stabil hastalarda standart tedavi."
+   },
+   {
+    "terim": "Embolektomi",
+    "aciklama": "Trombolitik kontrendike ise uygulanır."
+   }
+  ],
+  "kodlama": "Instabil = Trombolitik",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-96716CD8",
+  "anki_guid": "Q<*(M^.qeE",
+  "upstream_nid": 1794004831662,
+  "status": "raw",
+  "text": "Pulmoner embolide akciğer grafisinde görülen kama şeklindeki infarkt alanına {{c1::Hampton hörgücü::Radyolojik Bulgusu}}, periferik oligemi alanına ise {{c2::Westermark işareti::Radyolojik Bulgusu}} denir.",
+  "spot": "Bu bulgular pulmoner emboliye özgüdür ancak duyarlılıkları düşüktür.",
+  "ayirici": [
+   {
+    "terim": "Lineer atelektazi",
+    "aciklama": "Emboli sonrası görülebilir."
+   },
+   {
+    "terim": "Plevral efüzyon",
+    "aciklama": "Emboli sonrası gelişebilir."
+   }
+  ],
+  "kodlama": "Hampton = Üçgen infarkt",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-1FF30CFD",
+  "anki_guid": "rCs,sf#}2!",
+  "upstream_nid": 1794004831667,
+  "status": "raw",
+  "text": "Pulmoner emboli tanısında kullanılan {{c1::Wells skoru::Klinik tanı / Belirteç / Tedavi}} sisteminde DVT bulguları ve {{c2::immobilizasyon::Risk Faktörü}} gibi parametreler puanlanarak risk sınıflandırması yapılır.",
+  "spot": "Klinik olasılık tahmini, ileri tetkik stratejisini belirlemek için kritiktir.",
+  "ayirici": [
+   {
+    "terim": "PESI",
+    "aciklama": "Mortalite tahmini için kullanılır."
+   },
+   {
+    "terim": "D-dimer",
+    "aciklama": "Düşük riskli hastaları ekarte etmek için kullanılır."
+   }
+  ],
+  "kodlama": "Wells = Risk sınıflandırması",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-408B781B",
+  "anki_guid": "w#c8%0xhI<",
+  "upstream_nid": 1794004831672,
+  "status": "raw",
+  "text": "Pulmoner emboli hastalarında {{c1::sağ ventrikül fonksiyon bozukluğu::EKO Bulgusu}} ve {{c2::interventriküler septum deviasyonu::EKO Bulgusu}} varlığı, sağ kalp yüklenmesinin göstergesidir.",
+  "spot": "Akut pulmoner hipertansiyon, sağ ventrikülün genişlemesine ve septumun sola itilmesine neden olur.",
+  "ayirici": [
+   {
+    "terim": "Mc Connell bulgusu",
+    "aciklama": "Sağ ventrikül serbest duvar hipokinezi."
+   },
+   {
+    "terim": "Triküspid yetmezliği",
+    "aciklama": "Sağ ventrikül dilatasyonu sonucu gelişir."
+   }
+  ],
+  "kodlama": "Septum deviasyonu = Sağ yüklenme",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-41EBA20D",
+  "anki_guid": "i`v8@nd+S@",
+  "upstream_nid": 1794004831682,
+  "status": "raw",
+  "text": "Pulmoner emboli şüphesinde akciğer grafisi genellikle {{c1::normal::Radyolojik Bulgusu}} saptanır, bu nedenle grafinin tanısal değeri {{c2::düşüktür::Tanısal Değer}}.",
+  "spot": "Akciğer grafisi daha çok ayırıcı tanıda (pnömotoraks, pnömoni) kullanılır.",
+  "ayirici": [
+   {
+    "terim": "BT anjiyografi",
+    "aciklama": "Tanıda altın standart."
+   },
+   {
+    "terim": "V/Q sintigrafisi",
+    "aciklama": "Alternatif tanı yöntemi."
+   }
+  ],
+  "kodlama": "Grafi = Normal olabilir",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-2E3FDC96",
+  "anki_guid": "of1T4>qbzU",
+  "upstream_nid": 1794004831691,
+  "status": "raw",
+  "text": "Pulmoner emboli şüphesi olan bir hastada {{c1::immobilizasyon::Risk Faktörü}} ve {{c2::cerrahi öyküsü::Risk Faktörü}} tromboemboli riskini artıran önemli faktörlerdir.",
+  "spot": "Virchow triadı (staz, hiperkoagülasyon, endotel hasarı) emboli gelişimini tetikler.",
+  "ayirici": [
+   {
+    "terim": "Oral kontraseptif",
+    "aciklama": "Hiperkoagülasyon yapar."
+   },
+   {
+    "terim": "Malignite",
+    "aciklama": "Hiperkoagülasyon yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-CD9121D4",
+  "anki_guid": "nJ;j|d];`L",
+  "upstream_nid": 1794004831696,
+  "status": "raw",
+  "text": "Pulmoner emboli tedavisinde antikoagülasyon kontrendike ise veya antikoagülan altında tekrarlayan emboli oluyorsa {{c1::vena cava filtresi::Ven / Venöz sinüs}} uygulanması {{c2::endikedir::Klinik Yaklaşım}}.",
+  "spot": "Filtre, alt ekstremiteden gelen pıhtıların pulmoner artere ulaşmasını mekanik olarak engeller.",
+  "ayirici": [
+   {
+    "terim": "Trombolitik",
+    "aciklama": "Massif embolide kullanılır."
+   },
+   {
+    "terim": "Embolektomi",
+    "aciklama": "Cerrahi seçenek."
+   }
+  ],
+  "kodlama": "Kontrendikasyon = Vena cava filtresi",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-17AEF21B",
+  "anki_guid": "JsnOChJCW8",
+  "upstream_nid": 1794004854526,
+  "status": "raw",
+  "text": "İdiyopatik pulmoner hipertansiyon hastalarında vazoreaktivite testi için {{c1::adenozin::Klinik tanı / Belirteç / Tedavi}}, {{c2::nitrik oksit::Klinik tanı / Belirteç / Tedavi}} veya prostoglandin analogları kullanılır.",
+  "spot": "Vazoreaktivite testi, pulmoner arter basıncında anlamlı düşüş sağlayarak kalsiyum kanal blokörlerinin tedaviye yanıt vereceğini öngörür.",
+  "ayirici": [
+   {
+    "terim": "Vazoreaktivite testi pozitifliği",
+    "aciklama": "Ortalama pulmoner arter basıncında en az 10 mmHg düşüş ve 40 mmHg altına inmesi."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::03_Kardiyovasküler_ve_Renal_Sistem_Farmakolojisi::02_Anjina_Pektoris_Kalp_Yetmezliği_Antiaritmik_ve_Dislipidemi_İlaçları",
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-B354E0E3",
+  "anki_guid": "b.pqVE0#jN",
+  "upstream_nid": 1794004854530,
+  "status": "raw",
+  "text": "Pulmoner hipertansiyon tanısı için sağ kalp kateterizasyonunda istirahatte ölçülen ortalama pulmoner arter basıncı {{c1::20 mmHg::Basınç Değeri}} ve üzerindedir.",
+  "spot": "Pulmoner vasküler direncin artması ve vasküler yeniden şekillenme sonucu gelişen heterojen bir klinik tablodur.",
+  "ayirici": [
+   {
+    "terim": "Sağ kalp yetmezliği bulgusu",
+    "aciklama": "Boyun venöz dolgunluğu ve triküspit yetmezliği."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-5D0B6333",
+  "anki_guid": "v!8}|ekmz,",
+  "upstream_nid": 1794004854537,
+  "status": "raw",
+  "text": "Kronik tromboembolik pulmoner hipertansiyon (KTEP) vakalarında öncelikli tedavi yöntemi {{c1::pulmoner endarterektomi::Klinik tanı / Belirteç / Tedavi}} işlemidir.",
+  "spot": "Pulmoner arterdeki fibrotik darlıkların cerrahi olarak temizlenmesi, pulmoner vasküler direnci düşürür.",
+  "ayirici": [
+   {
+    "terim": "Cerrahi yapılamayan KTEP",
+    "aciklama": "Medikal tedavide riociguat tercih edilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-9F6EA91C",
+  "anki_guid": "qnlrB%pAA)",
+  "upstream_nid": 1794004854545,
+  "status": "raw",
+  "text": "Pulmoner emboli tanısı konulan hastada antikoagülan tedaviye kontrendikasyon varsa {{c1::vena kava inferior filtresi::Ven / Venöz sinüs}} takılması gerekir.",
+  "spot": "Alt ekstremiteden kaynaklanan trombüslerin pulmoner artere ulaşmasını mekanik olarak engeller.",
+  "ayirici": [
+   {
+    "terim": "Antikoagülan tedavi süresi",
+    "aciklama": "En az 6 ay."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-3866A02A",
+  "anki_guid": "o=U`#614A2",
+  "upstream_nid": 1794004854559,
+  "status": "raw",
+  "text": "PPD testinde endürasyon çapının {{c1::5 mm::Ölçü Birimi}} altında olması, hücresel bağışıklığın baskılandığı {{c2::anerji::Klinik Durum}} olarak adlandırılır.",
+  "spot": "Hücresel immün yetmezlik durumlarında (HIV, sarkoidoz, ağır malnütrisyon) PPD testi negatif sonuç verir.",
+  "ayirici": [
+   {
+    "terim": "PPD testi",
+    "aciklama": "Tip 4 aşırı duyarlılık reaksiyonu prensibiyle çalışır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-7C01FD08",
+  "anki_guid": "w<r0$jDyBi",
+  "upstream_nid": 1794005041807,
+  "status": "raw",
+  "text": "Plevral efüzyonun transuda veya eksuda ayrımında kullanılan {{c1::Light kriterleri::Klinik tanı / Belirteç / Tedavi}} temel olarak plevral sıvı ve serum {{c2::protein ve LDH::Biyokimyasal Parametreler}} oranlarını değerlendirir.",
+  "spot": "Light kriterleri plevral sıvının protein ve LDH oranlarını kullanarak eksuda ayrımı yapar.",
+  "ayirici": [
+   {
+    "terim": "Wells Skoru",
+    "aciklama": "Pulmoner emboli olasılığını belirleyen klinik skor."
+   },
+   {
+    "terim": "CURB-65",
+    "aciklama": "Pnömoni ciddiyetini belirleyen klinik skor."
+   }
+  ],
+  "kodlama": "Light = LDH",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-974846E7",
+  "anki_guid": "M8B/)![5;Y",
+  "upstream_nid": 1794005041817,
+  "status": "raw",
+  "text": "Şilotoraks tanısında plevral sıvıda {{c1::trigliserid::Biyokimyasal Parametre}} düzeyinin 110 mg/dL üzerinde olması {{c2::duktus torasikus::Klinik tanı / Belirteç / Tedavi}} hasarını gösterir.",
+  "spot": "Duktus torasikusun travma veya malignite nedeniyle rüptüre olması sonucu lenfatik sıvı plevral boşluğa dolar.",
+  "ayirici": [
+   {
+    "terim": "Psödoşilotoraks",
+    "aciklama": "Kronik süreç, kolesterol kristalleri yüksek"
+   },
+   {
+    "terim": "Şilöz sıvı",
+    "aciklama": "Akut süreç, trigliserid yüksek"
+   }
+  ],
+  "kodlama": "Süt görünümü + Yüksek trigliserid = Şilotoraks",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A4258DAF",
+  "anki_guid": "xQ9Q5jb%Rw",
+  "upstream_nid": 1794005071591,
+  "status": "raw",
+  "text": "Yüksek volümlü plevral efüzyonların tek seferde hızlı boşaltılması, plevral basınç değişikliği nedeniyle {{c1::reekspansiyon pulmoner ödemi::Klinik tanı / Belirteç / Tedavi}} tablosuna yol açabilir.",
+  "spot": "Akciğerin hızla genişlemesi, kapiller geçirgenliğin artması ve sıvı ekstravazasyonu ile sonuçlanır.",
+  "ayirici": [
+   {
+    "terim": "Bronkoplevral fistül",
+    "aciklama": "Torasentez komplikasyonu"
+   },
+   {
+    "terim": "Pnömotoraks",
+    "aciklama": "İşlem sonrası risk"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-0CDBB0FD",
+  "anki_guid": "AE]LNl;qYE",
+  "upstream_nid": 1794005071600,
+  "status": "raw",
+  "text": "Tansiyon pnömotoraks kliniğinde mediastinal {{c1::shift::Radyoloji}} ve {{c2::hipotansiyon::Klinik}} geliştiğinde, tanı için vakit kaybetmeden acil dekompresyon yapılmalıdır.",
+  "spot": "Plevral alandaki pozitif basınç venöz dönüşü engelleyerek kardiyak debiyi düşürür.",
+  "ayirici": [
+   {
+    "terim": "İğne torakostomi",
+    "aciklama": "Acil müdahale"
+   },
+   {
+    "terim": "Tüp torakostomi",
+    "aciklama": "Kesin tedavi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::02_Solunum_Döküntü_GİS_ve_Zoonotik_RNA_Virüsleri",
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A28C5636",
+  "anki_guid": "L-ZqT`vP`!",
+  "upstream_nid": 1794005071605,
+  "status": "raw",
+  "text": "Pnömomediastinum tanısında {{c1::posteroanterior akciğer grafisi::Görüntüleme}} ilk tercih edilen yöntem iken, {{c2::toraks bilgisayarlı tomografisi::Görüntüleme}} altın standarttır.",
+  "spot": "Mediastinal alanda serbest hava birikimi, perivasküler diseksiyon ile cilt altı amfizeme yol açabilir.",
+  "ayirici": [
+   {
+    "terim": "Çift bronşial duvar görünümü",
+    "aciklama": "Pnömomediastinum bulgusu"
+   },
+   {
+    "terim": "Tübüler görünüm",
+    "aciklama": "Pnömomediastinum bulgusu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-5D018019",
+  "anki_guid": "e&jhE.WXq0",
+  "upstream_nid": 1794005071610,
+  "status": "raw",
+  "text": "Genç kadın hastalarda tekrarlayan pnömotoraks, {{c1::şilotorak::Klinik tanı / Belirteç / Tedavi}} ve akciğerde kistik lezyonlar varlığında öncelikle {{c2::lenfanjiyoleiyomiyomatozis::Klinik tanı / Belirteç / Tedavi}} düşünülmelidir.",
+  "spot": "Düz kas hücrelerinin proliferasyonu lenfatik tıkanıklığa ve kistik akciğer değişikliklerine neden olur.",
+  "ayirici": [
+   {
+    "terim": "Tüberoskleroz",
+    "aciklama": "LAM ile birliktelik gösterebilir"
+   },
+   {
+    "terim": "Sirolimus",
+    "aciklama": "Tedavide kullanılan ajan"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-88D52ECC",
+  "anki_guid": "cig;l+:op0",
+  "upstream_nid": 1794005071615,
+  "status": "raw",
+  "text": "Pulmoner Langerhans hücreli histiyositoz, genellikle {{c1::sigara içen::Risk Faktörü}} genç erkeklerde görülürken, {{c2::lenfanjiyoleiyomiyomatozis::Klinik tanı / Belirteç / Tedavi}} pre-menopozal kadınlarda görülür.",
+  "spot": "Langerhans hücreli histiyositoz, anormal immün yanıt sonucu oluşan kistik akciğer hastalığıdır.",
+  "ayirici": [
+   {
+    "terim": "Alveolar mikrolitiyazis",
+    "aciklama": "Kalsiyum birikimi"
+   },
+   {
+    "terim": "Lenfositik interstisyel pnömoni",
+    "aciklama": "Sjögren sendromu ile ilişkili"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-BF7C3310",
+  "anki_guid": "gG^O#Qhp{I",
+  "upstream_nid": 1794005101768,
+  "status": "raw",
+  "text": "Horner sendromu, {{c1::apikal akciğer tümörü::Klinik tanı / Belirteç / Tedavi}} nedeniyle sempatik zincirin basıya uğraması sonucu {{c2::miyozis, pitozis ve anhidrozis::Klinik Bulgusu}} ile karakterizedir.",
+  "spot": "Sempatik sinirlerin (ganglion stellatum düzeyi) kesintiye uğraması göz ve yüz bulgularına yol açar.",
+  "ayirici": [
+   {
+    "terim": "Pancoast sendromu",
+    "aciklama": "Brakial pleksus basısı ile kol ağrısı"
+   },
+   {
+    "terim": "Vena kava süperior sendromu",
+    "aciklama": "Küçük hücreli akciğer kanseri ile ilişkili"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-016615E5",
+  "anki_guid": "zWhk^P),HD",
+  "upstream_nid": 1794005101779,
+  "status": "raw",
+  "text": "İnsidental akciğer nodüllerinde malignite riskini belirlemek için {{c1::kontrastlı toraks BT::Görüntüleme}} kullanılırken, kesin tanı için {{c2::biyopsi::Tanı Yöntemi}} gereklidir.",
+  "spot": "Nodülün boyutu, kalsifikasyon paterni ve sınır özellikleri malignite riskini belirlemede kritiktir.",
+  "ayirici": [
+   {
+    "terim": "PET BT",
+    "aciklama": "Malign-benign ayrımında yardımcıdır ancak kesin tanı değildir"
+   },
+   {
+    "terim": "Balgam sitolojisi",
+    "aciklama": "Santral kitlelerde duyarlılığı düşüktür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-D7333DAB",
+  "anki_guid": "MHk~Aqb7[.",
+  "upstream_nid": 1794005131597,
+  "status": "raw",
+  "text": "Akciğer kanserli bir hastada {{c1::lokal göğüs duvarı invazyonu::Cerrahi Kontrendikasyon}} cerrahi için mutlak değil rölatif bir kontrendikasyon iken, {{c2::toraks dışı uzak metastaz::Cerrahi Kontrendikasyon}} mutlak kontrendikasyondur.",
+  "spot": "Uzak metastaz evre 4 hastalığı gösterir ve cerrahi küratif şansı ortadan kaldırır.",
+  "ayirici": [
+   {
+    "terim": "Mutlak",
+    "aciklama": "Karaciğer, beyin, kemik metastazı"
+   },
+   {
+    "terim": "Rölatif",
+    "aciklama": "Göğüs duvarı invazyonu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-B2DCAC2F",
+  "anki_guid": "Bi.Bk5q74`",
+  "upstream_nid": 1794005311604,
+  "status": "raw",
+  "text": "Pemberton bulgusu, hastanın kollarını yukarı kaldırmasıyla {{c1::substernal guatr::Klinik Durum}} kaynaklı {{c2::venöz dolgunluk ve yüzde kızarma::Klinik Bulgusu}} oluşmasıdır.",
+  "spot": "Torasik girişin daralması sonucu venöz dönüşün engellenmesiyle oluşur.",
+  "ayirici": [
+   {
+    "terim": "Tilt belirtisi",
+    "aciklama": "Genellikle kardiyak patolojilerle ilişkilidir."
+   },
+   {
+    "terim": "Stellwag belirtisi",
+    "aciklama": "Graves hastalığında görülen göz bulgusudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-EC435176",
+  "anki_guid": "P$0<}JRDWG",
+  "upstream_nid": 1794005420021,
+  "status": "raw",
+  "text": "{{c1::Thiazolidinedionlar::Klinik tanı / Belirteç / Tedavi}} grubu ajanlar, etkilerini {{c2::PPAR-gamma::Klinik tanı / Belirteç / Tedavi}} reseptörlerini aktive ederek insülin duyarlılığını artırıp gösterirler.",
+  "spot": "PPAR-gamma reseptörleri üzerinden gen transkripsiyonunu değiştirerek periferik dokularda insülin duyarlılığını belirgin artırırlar.",
+  "ayirici": [
+   {
+    "terim": "Metformin",
+    "aciklama": "Karaciğerde glukoz üretimini azaltan ilk seçenek oral antidiyabetiktir."
+   },
+   {
+    "terim": "Sülfonilüreler",
+    "aciklama": "Pankreastan insülin salgılanmasını doğrudan stimüle eden sekretagog ilaçlardır."
+   }
+  ],
+  "kodlama": "Glitazonlar = PPAR-gamma ile insülin direncini kırar.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-DA65560D",
+  "anki_guid": "z^vB$*KRqo",
+  "upstream_nid": 1794005731615,
+  "status": "raw",
+  "text": "Romatoid artritli hastalarda en sık görülen pulmoner tutulum {{c1::Plevrit::Akciğer Tutulumu}} iken, en mortal olanı {{c2::Diffüz alveolar hemoraji::Akciğer Tutulumu}}'dir.",
+  "spot": "RA'da plevral efüzyon eksüda vasfındadır ve glukoz düzeyi oldukça düşüktür.",
+  "ayirici": [
+   {
+    "terim": "Kaplan sendromu",
+    "aciklama": "Romatoid nodül + pnömokonyoz"
+   },
+   {
+    "terim": "Felty sendromu",
+    "aciklama": "RA + splenomegali + nötropeni"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A9C773D3",
+  "anki_guid": "h&Wx!)9z<{",
+  "upstream_nid": 1794005851607,
+  "status": "raw",
+  "text": "Primer osteoartritte en sık tutulan eklem {{c1::distal interfalangeal (DİF)::Klinik tanı / Belirteç / Tedavi}} eklemleridir.",
+  "spot": "Osteoartrit dejeneratif bir süreçtir; inflamatuar artritlerden farklı olarak istirahatle ağrı azalır.",
+  "ayirici": [
+   {
+    "terim": "Heberden nodülleri",
+    "aciklama": "DİF eklemde görülür."
+   },
+   {
+    "terim": "Bouchard nodülleri",
+    "aciklama": "Proksimal interfalangeal eklemde görülür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-FD4CF3D9",
+  "anki_guid": "v7JFc,+<k?",
+  "upstream_nid": 1794006031970,
+  "status": "raw",
+  "text": "{{c1::Sarkoidoz::Sistemik Hastalık}} karaciğer tutulumunda {{c2::İntrahepatik kolestaz::Klinik}} tablosu ve hepatomegali görülebilir.",
+  "spot": "Granülomatöz bir hastalık olup karaciğerde duktopeni ve fibrozise yol açabilir.",
+  "ayirici": [
+   {
+    "terim": "Primer Bilyer Kolanjit",
+    "aciklama": "İnterlobüler kanallarda yıkım yapar."
+   },
+   {
+    "terim": "Primer Sklerozan Kolanjit",
+    "aciklama": "Büyük safra yollarında darlık yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::04_Solunum_Sistemi_ve_Hematopatoloji::01_Obstrüktif_Restriktif_Akciğer_Hastalıkları_ve_Akciğer_Tümörleri",
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-DA8B3303",
+  "anki_guid": "kx{LNvI%)`",
+  "upstream_nid": 1794006163276,
+  "status": "raw",
+  "text": "Mide perforasyonu şüphesi olan bir hastada, diyafram altı serbest havayı göstermek için ilk tercih edilecek tetkik {{c1::ayakta direkt batın grafisi::Görüntüleme Yöntemi}} veya {{c2::PA akciğer grafisidir::Görüntüleme Yöntemi}}.",
+  "spot": "Perforasyon sonucu mide içeriği ve hava periton boşluğuna çıkarak diyafram altında birikir.",
+  "ayirici": [
+   {
+    "terim": "Baryumlu grafi",
+    "aciklama": "Perforasyon şüphesinde kontrendikedir."
+   },
+   {
+    "terim": "BT",
+    "aciklama": "Daha ileri aşamada kullanılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-862BFF4C",
+  "anki_guid": "L;-,`?NWM$",
+  "upstream_nid": 1794006163310,
+  "status": "raw",
+  "text": "Endosonografi (EUS), özellikle {{c1::pankreas kanserlerinin::Klinik Durum}} tanısında ve {{c2::çöliak pleksus sinir bloğu::Tedavi Yöntemi}} ile ağrı yönetiminde yüksek başarıya sahiptir.",
+  "spot": "EUS, lümen dışındaki komşu yapıların ve derin dokuların yüksek çözünürlüklü görüntülenmesini sağlar.",
+  "ayirici": [
+   {
+    "terim": "ERCP",
+    "aciklama": "Safra yolları tedavisi için kullanılır."
+   },
+   {
+    "terim": "MRCP",
+    "aciklama": "Safra yollarının görüntülenmesi için kullanılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-430F900A",
+  "anki_guid": "JoYi7WP|MF",
+  "upstream_nid": 1794006331594,
+  "status": "raw",
+  "text": "{{c1::Lynch sendromu::Herediter Kolon Kanseri}} tanısı için Amsterdam kriterlerine göre en az üç akrabada kolon kanseri ve {{c2::iki ardışık kuşakta::Kalıtım Örüntüsü}} etkilenim şarttır.",
+  "spot": "DNA mismatch repair genlerindeki (MLH1, MSH2) mutasyonlar sonucu gelişen otozomal dominant geçişli sendrom.",
+  "ayirici": [
+   {
+    "terim": "Li-Fraumeni sendromu",
+    "aciklama": "TP53 mutasyonu ile ilişkilidir."
+   },
+   {
+    "terim": "FAP",
+    "aciklama": "APC geni mutasyonu ile karakterizedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-37267367",
+  "anki_guid": "E8k!dwz))&",
+  "upstream_nid": 1794006481874,
+  "status": "raw",
+  "text": "İnterstisyel pnömoni paterni genellikle {{c1::viral::Etken grubu}} enfeksiyonlarda görülürken, {{c2::lober pnömoni::Radyolojik patern}} genellikle bakteriyel (S. pneumoniae) kaynaklıdır.",
+  "spot": "Viral enfeksiyonlar interstisyel dokuyu tutarken, bakteriyel enfeksiyonlar alveolleri doldurur.",
+  "ayirici": [
+   {
+    "terim": "Lober Pnömokok",
+    "aciklama": "Alveol içi eksüda ile radyolojik konsolidasyon yapar."
+   },
+   {
+    "terim": "İnterstisyel Viral",
+    "aciklama": "Yaygın buzlu cam veya retiküler patern yapar."
+   }
+  ],
+  "kodlama": "Bakteri = Lober, Viral = İnterstisyel.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-B97C04E5",
+  "anki_guid": "j]{QCY@;Ae",
+  "upstream_nid": 1794006661777,
+  "status": "raw",
+  "text": "Streptokokal toksik şok sendromu tanısında klinik kriterlere ek olarak, {{c1::steril alan::bölge}} veya {{c2::steril olmayan alan::bölge}} kültüründe grup A streptokok izolasyonu kesin veya olası vaka ayrımını sağlar.",
+  "spot": "Streptokok pirojenik ekzotoksinlerinin süperantijen etkisiyle sistemik sitokin fırtınası ve şok tablosu oluşur.",
+  "ayirici": [
+   {
+    "terim": "Kesin vaka",
+    "aciklama": "Steril alan izolasyonu"
+   },
+   {
+    "terim": "Olası vaka",
+    "aciklama": "Steril olmayan alan izolasyonu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-7820E45F",
+  "anki_guid": "fRyLUE+O*x",
+  "upstream_nid": 1794006721771,
+  "status": "raw",
+  "text": "Akciğer şarbonu, {{c1::sporların solunması::Bulaş Yolu}} ile gelişir ve radyolojik olarak {{c2::mediyastinal genişleme::Radyoloji}} ile seyreden hemorajik mediyastinit tablosuna yol açar.",
+  "spot": "Sporların alveollere ulaşması sonrası mediastinal lenf nodlarında şiddetli inflamasyon ve hemoraji gelişir.",
+  "ayirici": [
+   {
+    "terim": "Cilt şarbonu",
+    "aciklama": "Temasla bulaşır."
+   },
+   {
+    "terim": "Bağırsak şarbonu",
+    "aciklama": "Kontamine gıda ile bulaşır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A38C47F1",
+  "anki_guid": "t.J}=Onp_K",
+  "upstream_nid": 1794006751601,
+  "status": "raw",
+  "text": "Enterik ateşin ikinci haftasında karın cildinde görülen makülopapüler döküntülere {{c1::rozeol::Klinik Bulgusu}} adı verilir.",
+  "spot": "Enterik ateşin ilerleyen dönemlerinde gövdede görülen küçük, soluk pembe döküntülerdir.",
+  "ayirici": [
+   {
+    "terim": "Kızamık",
+    "aciklama": "Yüzden başlayıp aşağı yayılan makülopapüler döküntüdür."
+   },
+   {
+    "terim": "Sekonder Sifiliz",
+    "aciklama": "Avuç içi ve ayak tabanını tutan döküntüdür."
+   }
+  ],
+  "kodlama": "Rozeol = R-ose (gül) rengi, karın cildi",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-4E65385F",
+  "anki_guid": "d[EP+AR![{",
+  "upstream_nid": 1794009211596,
+  "status": "raw",
+  "text": "Plevral efüzyon ayırıcı tanısında {{c1::transuda::Plevra sıvısı}} için plevra/serum protein oranı {{c2::≤ 0,5::Kriter}} olarak kabul edilir.",
+  "spot": "Transuda, hidrostatik basınç artışı veya onkotik basınç azalması sonucu oluşur.",
+  "ayirici": [
+   {
+    "terim": "Eksuda",
+    "aciklama": "Plevra/serum protein oranı > 0,5'tir."
+   },
+   {
+    "terim": "Tüberküloz",
+    "aciklama": "Eksuda karakterindedir ve lenfosit hakimiyeti görülür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-DA2B3680",
+  "anki_guid": "m}5plI[Mbn",
+  "upstream_nid": 1794011581842,
+  "status": "raw",
+  "text": "Eritema nodosum etiyolojisinde yer alan enfeksiyöz ajanlar arasında streptokokal farenjit ve tüberküloz bulunurken, diğer sistemik nedenler arasında {{c1::sarkoidoz::Sistemik Hastalık}} ve {{c2::inflamatuvar bağırsak hastalıkları::Sistemik Hastalık}} sayılabilir.",
+  "spot": "Hipersensitivite reaksiyonu olarak gelişen subkütan yağ dokusu inflamasyonudur.",
+  "ayirici": [
+   {
+    "terim": "Wilms tümörü",
+    "aciklama": "Nedenleri arasında yer almaz"
+   },
+   {
+    "terim": "Fenitoin",
+    "aciklama": "İlaç nedenleri arasındadır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-403DEED3",
+  "anki_guid": "p(p%~d/RR5",
+  "upstream_nid": 1794012841813,
+  "status": "raw",
+  "text": "Bilateral alt ekstremite kırıkları ve hipotansiyon ile acil servise getirilen hastada solunum seslerinin bir tarafta alınamaması durumunda en olası tanı {{c1::tansiyon pnömotoraks::Travma Tanısı}}, acil yapılacak ilk girişim ise {{c2::göğüs tüpü takılması::Tedavi Girişimi}} olmalıdır.",
+  "spot": "Solunum sıkıntısı ve hemodinamik bozukluk yaratan pnömotoraks acil dekompresyon ve tüp torakostomi gerektirir.",
+  "ayirici": [
+   {
+    "terim": "Perikardiyosentez",
+    "aciklama": "Kalp tamponadı için yapılır"
+   },
+   {
+    "terim": "Endotrakeal entübasyon",
+    "aciklama": "Havayolu güvenliği içindir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-C659FFB5",
+  "anki_guid": "ik)$9+}Qk5",
+  "upstream_nid": 1794042731756,
+  "status": "raw",
+  "text": "Altta yatan akciğer patolojisi olmaksızın gelişen, sigara içen erkeklerde daha sık görülen ve rekürrens riski bulunan pnömotoraks tipi {{c1::primer spontan pnömotoraks::Cerrahi patoloji / Yaklaşım}} olarak bilinir.",
+  "spot": "Viseral plevra altındaki küçük bül veya bleplerin rüptürü sonucu plevral boşluğa hava kaçağı olur.",
+  "ayirici": [
+   {
+    "terim": "Sekonder Spontan Pnömotoraks",
+    "aciklama": "KOAH, kistik fibrozis gibi altta yatan parankimal hastalık zemininde gelişir."
+   },
+   {
+    "terim": "Travmatik Pnömotoraks",
+    "aciklama": "Künt veya penetran göğüs travmaları sonrasında oluşur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-63C3C10D",
+  "anki_guid": "h(tq:)C(Tw",
+  "upstream_nid": 1794050661729,
+  "status": "raw",
+  "text": "Pulmoner tromboemboli olgularında arter düzeyinde tıkanma sonucu gelişen periferik yerleşimli infarkt alanına {{c1::Hampton hörgücü::Pulmoner Emboli}} adı verilir.",
+  "spot": "Akciğer parankiminde tıkalı arterin beslediği alanda gelişen bazkısı plevraya dönük koni şeklindeki opasitedir.",
+  "ayirici": [
+   {
+    "terim": "Kerley B çizgileri",
+    "aciklama": "Akciğer stazı ve interstisyel ödemi gösterir"
+   },
+   {
+    "terim": "Hava bronkogramı",
+    "aciklama": "Pnömoni ve alveoler ödemde izlenir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar",
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-3142D13B",
+  "anki_guid": "t5MM*Ct6^A",
+  "upstream_nid": 1794051638686,
+  "status": "raw",
+  "text": "Plevral sıvının eksüda niteliğinde olduğuna karar vermek amacıyla kullanılan Light kriterlerine göre, plevral sıvı protein değerinin serum protein değerine oranı {{c1::0.5::Oran eşiği}} değerinden büyük olmalıdır.",
+  "spot": "Light kriterleri plevra sıvısının transüda-eksüda ayrımını yüksek doğrulukla yapar; protein oranı 0.5, LDH oranı 0.6 ve LDH serum üst sınırının 2/3'ünü aşması eksüda lehinedir.",
+  "ayirici": [
+   {
+    "terim": "Transüda",
+    "aciklama": "Genellikle sistemik faktörlere bağlı gelişir."
+   },
+   {
+    "terim": "Eksüda",
+    "aciklama": "Kapiler geçirgenlik artışı veya lenfatik drenaj bozukluğu ile oluşur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-227A38C1",
+  "anki_guid": "dr*u,Wi1!w",
+  "upstream_nid": 1794054747226,
+  "status": "raw",
+  "text": "{{c1::Diz üstü derin bacak venleri::Patolojik bulgu / Gen / Tümör}} trombozları, klinik pratikte {{c2::pulmoner tromboemboli::Patolojik bulgu / Gen / Tümör}} gelişiminin en sık kaynağını oluşturur.",
+  "spot": "Alt ekstremite derin venlerindeki pıhtılar sağ kalbe ve oradan pulmoner arterlere embolize olur.",
+  "ayirici": [
+   {
+    "terim": "Pelvis venleri",
+    "aciklama": "İkinci sıklıkta kaynak"
+   },
+   {
+    "terim": "Yüzeyel venler",
+    "aciklama": "Pulmoner emboli yapmaz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-B84E2C86",
+  "anki_guid": "ntXh+,#>=N",
+  "upstream_nid": 1794056453567,
+  "status": "raw",
+  "text": "{{c1::Nitröz Oksit::İlaç / Reseptör / Etki}}, vücuttaki gaz dolu boşluklara (pnömotoraks, hava embolisi) diffüze olarak {{c2::difüzyon hipoksisi::Komplikasyon}} riskini artırır.",
+  "spot": "Kanda çözünürlüğü çok düşük olduğu için alveollerden kana hızla geçer ve diğer gazların parsiyel basıncını düşürür.",
+  "ayirici": [
+   {
+    "terim": "Halotan",
+    "aciklama": "Hepatotoksik ve kardiyotoksik etkileri belirgindir."
+   },
+   {
+    "terim": "Metoksifluran",
+    "aciklama": "Nefrotoksik etkisi en yüksek olan ajandır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-B6A2B145",
+  "anki_guid": "vW!RmJH*bQ",
+  "upstream_nid": 1794056576910,
+  "status": "raw",
+  "text": "İnvaziv pulmoner aspergillozis tanısında toraks tomografisinde izlenen {{c1::halo bulgusu::radyolojik bulgu}}, nodül etrafındaki {{c2::buzlu cam görünümü::radyolojik bulgu}} ile karakterizedir.",
+  "spot": "İnvaziv aspergillozda damar invazyonu sonucu oluşan infarkt alanı, etrafındaki kanama ile halo görünümü oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Tüberküloz",
+    "aciklama": "Genellikle kaviter lezyonlar ve üst lob tutulumu yapar."
+   },
+   {
+    "terim": "Kanser",
+    "aciklama": "Spiküle kenarlı nodüller ve lenfadenopati ile karakterizedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A4A76186",
+  "anki_guid": "jFC8xQcokn",
+  "upstream_nid": 1794056576917,
+  "status": "raw",
+  "text": "Plevral sıvıda {{c1::LDH oranı::Light kriteri}} > 0.6 veya {{c2::protein oranı::Light kriteri}} > 0.5 olması sıvının eksüda olduğunu gösterir.",
+  "spot": "Plevral sıvıdaki protein ve LDH değerlerinin serum değerlerine oranı, sıvının eksüda olduğunu kanıtlar.",
+  "ayirici": [
+   {
+    "terim": "Transüda",
+    "aciklama": "Hidrostatik basınç artışı veya onkotik basınç azalmasıyla oluşur."
+   },
+   {
+    "terim": "Eksüda",
+    "aciklama": "İnflamasyon veya malignite kaynaklı kapiller geçirgenlik artışıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::02_Enzimler_Koenzimler_ve_Klinik_Enzimoloji::02_İzoenzimler_ve_Klinik_Tanıda_Enzimler",
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-83788036",
+  "anki_guid": "dt^qbTiVH`",
+  "upstream_nid": 1794056576928,
+  "status": "raw",
+  "text": "Plevral sıvıda {{c1::trigliserid düzeyi::biyokimyasal parametre}} > 110 mg/dL olması {{c2::şilotoraks::Klinik tanı / Belirteç / Tedavi}} tanısını koydurur.",
+  "spot": "Duktus torasikusun travmatik veya malign nedenlerle hasar görmesi sonucu lenf sıvısının plevral boşluğa sızmasıdır.",
+  "ayirici": [
+   {
+    "terim": "Şilöz sıvı",
+    "aciklama": "Trigliserid > 110, kolesterol < 250"
+   },
+   {
+    "terim": "Psödoşilöz sıvı",
+    "aciklama": "Trigliserid < 110, kolesterol > 250"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-187856EE",
+  "anki_guid": "q[vALecdT0",
+  "upstream_nid": 1794056576939,
+  "status": "raw",
+  "text": "Parapnömonik efüzyonun {{c1::komplike::klinik evre}} olduğunu gösteren en önemli bulgular {{c2::pH < 7.20::biyokimyasal bulgu}} ve glukoz düşüklüğüdür.",
+  "spot": "Bakteriyel metabolizma sonucu plevral boşlukta asidoz ve glukoz tüketimi, enfeksiyonun komplike olduğunu gösterir.",
+  "ayirici": [
+   {
+    "terim": "Basit Parapnömonik",
+    "aciklama": "pH > 7.20, glukoz normal, tedaviye yanıt verir."
+   },
+   {
+    "terim": "Ampiyem",
+    "aciklama": "Plevral boşlukta pürülan sıvı birikimi ile karakterizedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-E06299F7",
+  "anki_guid": "N4dG!6<RZu",
+  "upstream_nid": 1794056711745,
+  "status": "raw",
+  "text": "Makrofaj aktivasyon sendromunda (MAS) {{c1::trombositopeni::Laboratuvar}} ve {{c2::hiperferritinemi::Laboratuvar}} tanı kriterleri arasında yer alır.",
+  "spot": "Kontrolsüz makrofaj aktivasyonu sonucu gelişen sitokin fırtınası ve organ yetmezliği tablosudur.",
+  "ayirici": [
+   {
+    "terim": "Nötrofili",
+    "aciklama": "MAS'ta beklenmez, aksine sitopeniler görülür"
+   },
+   {
+    "terim": "Hemofagositoz",
+    "aciklama": "Kemik iliğinde saptanması tanısal değer taşır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-675D3957",
+  "anki_guid": "8/^se<oq*",
+  "upstream_nid": 1794056939800,
+  "status": "raw",
+  "text": "Vena kava superior sendromunda en sık malign neden {{c1::akciğer kanseri::Klinik tanı / Belirteç / Tedavi}} iken, en sık görülen benign neden {{c2::intravasküler cihazlar::Etiyoloji}} kaynaklı trombozlardır.",
+  "spot": "VKS, mediastinal kitlelerin basısı veya invazyonu sonucu venöz dönüşün engellenmesiyle oluşur.",
+  "ayirici": [
+   {
+    "terim": "Hodgkin lenfoma",
+    "aciklama": "VKS'ye neden olabilen malignitelerdendir."
+   },
+   {
+    "terim": "Histoplazmozis",
+    "aciklama": "VKS'ye yol açabilen nadir enfeksiyöz nedenlerdendir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-0F4938B0",
+  "anki_guid": "x,N^|N7]U8",
+  "upstream_nid": 1794057131563,
+  "status": "raw",
+  "text": "Alveoloarteryel oksijen gradyentinin {{c1::arttığı::Patofizyoloji}} durumlar arasında {{c2::interstisyel akciğer hastalıkları::Hastalık Grubu}} ve pulmoner ödem gibi difüzyon bozuklukları yer alır.",
+  "spot": "Alveol-kapiller membran kalınlaşması veya hasarı, gaz değişimini bozarak A-a gradyentini artırır.",
+  "ayirici": [
+   {
+    "terim": "Hipoventilasyon",
+    "aciklama": "A-a gradyenti normaldir"
+   },
+   {
+    "terim": "Şant",
+    "aciklama": "A-a gradyenti artmıştır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-43EE5CB6",
+  "anki_guid": "e3?hh+^|:^",
+  "upstream_nid": 1794057131747,
+  "status": "raw",
+  "text": "Akciğer grafisinde {{c1::mediastinal::Anatomik Bölge}} yapıları karşı tarafa iten ve {{c2::diyafram kubbesini::Klinik tanı / Belirteç / Tedavi}} düzleştiren patoloji plevral efüzyondur.",
+  "spot": "Plevral boşluktaki sıvı birikimi, intratorasik basıncı artırarak komşu yapıları yer değiştirir.",
+  "ayirici": [
+   {
+    "terim": "Atelektazi",
+    "aciklama": "Mediasteni aynı tarafa çeker"
+   },
+   {
+    "terim": "Pnömotoraks",
+    "aciklama": "Mediasteni karşıya iter"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-55C0883A",
+  "anki_guid": "H[Ch5[Yf)k",
+  "upstream_nid": 1794057131764,
+  "status": "raw",
+  "text": "Trepopne, hastanın {{c1::lateral dekübit::Pozisyon}} pozisyonunda nefes darlığı hissetmesi olup genellikle {{c2::unilateral::Tutulum Tipi}} akciğer hastalıklarında görülür.",
+  "spot": "Sağlıklı akciğerin bağımlı pozisyonda kalması, ventilasyon-perfüzyon uyumunu bozarak dispneye yol açar.",
+  "ayirici": [
+   {
+    "terim": "Platipne",
+    "aciklama": "Dik pozisyonda nefes darlığı"
+   },
+   {
+    "terim": "Ortopne",
+    "aciklama": "Yatar pozisyonda nefes darlığı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-686BCA27",
+  "anki_guid": "xMTbFS8F4%",
+  "upstream_nid": 1794057169451,
+  "status": "raw",
+  "text": "Sarkoidozda görülen {{c1::Heerfordt sendromu::Klinik Tablo}}, ateş, üveit, parotis bezi tutulumu ve {{c2::fasial sinir paralizisi::Klinik Bulgular}} ile karakterize bir tablodur.",
+  "spot": "Sarkoidozun multisistemik tutulum gösteren özel klinik formlarından biridir.",
+  "ayirici": [
+   {
+    "terim": "Löfgren sendromu",
+    "aciklama": "Artralji, eritema nodozum, hiler adenopati"
+   },
+   {
+    "terim": "Sarkoidoz",
+    "aciklama": "Non-kazeifiye granülom"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::04_Solunum_Sistemi_ve_Hematopatoloji::01_Obstrüktif_Restriktif_Akciğer_Hastalıkları_ve_Akciğer_Tümörleri",
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-5EB76381",
+  "anki_guid": "cO|[kAnyhZ",
+  "upstream_nid": 1794057169480,
+  "status": "raw",
+  "text": "Berilyozis, kronik maruziyet sonrası sarkoidoza benzer şekilde {{c1::akciğere sınırlı::Tutulum}} granülomatöz bir tabloya yol açan {{c2::mesleki akciğer hastalığı::Klinik tablo / Hastalık}} türüdür.",
+  "spot": "Berilyum maruziyeti nükleer ve uzay sanayii çalışanlarında görülür.",
+  "ayirici": [
+   {
+    "terim": "Silikozis",
+    "aciklama": "En sık görülen pnömokonyoz"
+   },
+   {
+    "terim": "Antrakoz",
+    "aciklama": "Kömür işçisi hastalığı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::04_Solunum_Sistemi_ve_Hematopatoloji::01_Obstrüktif_Restriktif_Akciğer_Hastalıkları_ve_Akciğer_Tümörleri",
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-5756EB64",
+  "anki_guid": "K[eO6$U29q",
+  "upstream_nid": 1794057169484,
+  "status": "raw",
+  "text": "BAL sıvısında {{c1::lenfositik alveolit::Hücre Tipi}} sarkoidoz, berilyozis ve asbestozda görülürken, {{c2::nötrofilik alveolit::Hücre Tipi}} idiyopatik akciğer fibrozisi ve ARDS'de görülür.",
+  "spot": "Granülomatöz hastalıklar akciğerde lenfosit infiltrasyonunu tetikler.",
+  "ayirici": [
+   {
+    "terim": "İdiyopatik pulmoner fibrozis",
+    "aciklama": "Nötrofilik alveolit ile giden tablodur."
+   },
+   {
+    "terim": "Hipersensitivite pnömonisi",
+    "aciklama": "Lenfositik alveolit yapan diğer etkendir."
+   }
+  ],
+  "kodlama": "Sarkoidoz = Lenfositik alveolit",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::04_Solunum_Sistemi_ve_Hematopatoloji::01_Obstrüktif_Restriktif_Akciğer_Hastalıkları_ve_Akciğer_Tümörleri",
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-D574CCEB",
+  "anki_guid": "wxxt+iEnu>",
+  "upstream_nid": 1794057250791,
+  "status": "raw",
+  "text": "Substernal guatra bağlı trakeal basıyı gösteren {{c1::Pemberton belirtisi::Fizik Muayene}}, hastanın kollarını yukarı kaldırmasıyla {{c2::yüzde kızarma ve venöz dolgunluk::Klinik tanı / Belirteç / Tedavi}} gelişmesidir.",
+  "spot": "Torasik girişin daralması nedeniyle kolların kaldırılması venöz dönüşü engeller ve boyun venlerinde distansiyona yol açar.",
+  "ayirici": [
+   {
+    "terim": "Pemberton",
+    "aciklama": "Substernal guatr basısı."
+   },
+   {
+    "terim": "Pendred",
+    "aciklama": "Guatr ve sensörinöral işitme kaybı."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-1E57E8A1",
+  "anki_guid": "k%b!&F)NCa",
+  "upstream_nid": 1794057456357,
+  "status": "raw",
+  "text": "Difteri farenjitinde tipik klinik bulgu {{c1::tonsillayı aşan psödomembran::Fizik Muayene}} ve {{c2::bull neck (boğa boynu)::Görünüm}} görünümüdür.",
+  "spot": "Toksin üretimi doku nekrozu ve fibrinöz eksüda oluşumuna neden olur.",
+  "ayirici": [
+   {
+    "terim": "Streptokoksik farenjit",
+    "aciklama": "Noktavi eksüda, tek taraflı LAP"
+   },
+   {
+    "terim": "EBV",
+    "aciklama": "Atipik lenfositoz, splenomegali"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-33F349A5",
+  "anki_guid": "pFZ?0n^<v~",
+  "upstream_nid": 1794057718434,
+  "status": "raw",
+  "text": "Akciğer muayenesinde {{c1::hiperrezonans::Perküsyon}} saptanması, akciğerde {{c2::havalanma artışı::Patofizyoloji}} olduğunu gösteren önemli bir fizik muayene bulgusudur.",
+  "spot": "Akciğer parankiminde hava hapsi veya plevral boşlukta hava birikimi hiperrezonansa yol açar.",
+  "ayirici": [
+   {
+    "terim": "Pnömotoraks",
+    "aciklama": "Tek taraflı hiperrezonans ve solunum seslerinin azalması ile karakterizedir."
+   },
+   {
+    "terim": "Amfizem",
+    "aciklama": "İki taraflı hiperrezonans ve fıçı göğüs görünümü ile karakterizedir."
+   }
+  ],
+  "kodlama": "Hiperrezonans = Hava çok, doku az.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-ECF779B1",
+  "anki_guid": "qV<V3?6FC#",
+  "upstream_nid": 1794057718439,
+  "status": "raw",
+  "text": "Lober pnömonide alveollerin {{c1::eksüda::Klinik tanı / Belirteç / Tedavi}} ile dolması sonucu oluşan konsolidasyon, oskültasyonda {{c2::tuber sufl::Oskültasyon}} duyulmasına neden olur.",
+  "spot": "Alveollerin sıvı ile dolması, ses iletimini artırarak bronşiyal solunum sesine neden olur.",
+  "ayirici": [
+   {
+    "terim": "Plevral efüzyon",
+    "aciklama": "Sıvı plevrada olduğu için ses iletimi azalır ve matite duyulur."
+   },
+   {
+    "terim": "Atelektazi",
+    "aciklama": "Hava yolu tıkalı olduğu için ses iletimi azalır veya kaybolur."
+   }
+  ],
+  "kodlama": "Konsolidasyon = Ses iletimi artar, matite alınır.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-54155427",
+  "anki_guid": "B?yrNSCUf]",
+  "upstream_nid": 1794057718444,
+  "status": "raw",
+  "text": "Trakeanın lezyon tarafına çekilmesi {{c1::atelektazi::Klinik tanı / Belirteç / Tedavi}} ile uyumluyken, trakeanın karşı tarafa itilmesi {{c2::plevral efüzyon veya pnömotoraks::Klinik tanı / Belirteç / Tedavi}} varlığını düşündürür.",
+  "spot": "Hacim kaybı trakeayı kendine çekerken, yer kaplayan lezyonlar trakeayı karşıya iter.",
+  "ayirici": [
+   {
+    "terim": "Plevral efüzyon",
+    "aciklama": "Trakeayı karşıya iter, perküsyonla matite alınır."
+   },
+   {
+    "terim": "Atelektazi",
+    "aciklama": "Trakeayı kendine çeker, perküsyonla matite alınır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::04_Solunum_Sistemi_ve_Hematopatoloji::01_Obstrüktif_Restriktif_Akciğer_Hastalıkları_ve_Akciğer_Tümörleri",
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-5A0CE5F1",
+  "anki_guid": "NiF.<qjK1j",
+  "upstream_nid": 1794057759260,
+  "status": "raw",
+  "text": "Parapnömonik efüzyonda {{c1::pH < 7.20::Plevral sıvı kriteri}} veya {{c2::glukoz < 60 mg/dL::Plevral sıvı kriteri}} varlığı, torasentezden daha invaziv bir girişim olan {{c3::tüp torakostomi::Klinik tanı / Belirteç / Tedavi}} endikasyonudur.",
+  "spot": "Plevral boşluktaki enfeksiyonun şiddetini gösteren biyokimyasal parametreler, drenaj gerekliliğini belirler.",
+  "ayirici": [
+   {
+    "terim": "Loküle plevral sıvı",
+    "aciklama": "Tüp torakostomi gerektirir."
+   },
+   {
+    "terim": "Plevral sıvıda pozitif kültür",
+    "aciklama": "Tüp torakostomi gerektirir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-F31E6387",
+  "anki_guid": "noiRLp=.p;",
+  "upstream_nid": 1794057759283,
+  "status": "raw",
+  "text": "Alveollerde kalsiyum birikimi ile karakterize hastalık {{c1::alveolar mikrolitiyazis::Klinik tanı / Belirteç / Tedavi}} iken, bronş çevresinde lenfosit toplanması ile seyreden hastalık {{c2::lenfositik interstisyel pnömoni::Klinik tablo / Hastalık}} olarak adlandırılır.",
+  "spot": "İnterstisyel akciğer hastalıkları, histopatolojik ve radyolojik özelliklerine göre sınıflandırılır.",
+  "ayirici": [
+   {
+    "terim": "Langerhans hücreli histiyositozis",
+    "aciklama": "Sigara içen genç erkeklerde sıktır."
+   },
+   {
+    "terim": "Eozinofilik granülomatöz anjiit",
+    "aciklama": "Astım ve kronik ürtiker öyküsü eşlik edebilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-F85FC7D1",
+  "anki_guid": "rN$|rw6G]%",
+  "upstream_nid": 1794057779746,
+  "status": "raw",
+  "text": "Eksüda vasfındaki plevral efüzyonlarda en sık görülen nedenler {{c1::malignite::Etiyoloji}} ve {{c2::pnömoni::Etiyoloji}} olarak karşımıza çıkar.",
+  "spot": "Plevral yüzeylerdeki inflamasyon veya lenfatik drenaj bozukluğu sıvı birikimine neden olur.",
+  "ayirici": [
+   {
+    "terim": "Transüda",
+    "aciklama": "Kalp yetmezliği veya siroz gibi sistemik nedenlerle oluşur."
+   },
+   {
+    "terim": "Eksüda",
+    "aciklama": "Enfeksiyon veya malignite gibi lokal inflamasyonla oluşur."
+   }
+  ],
+  "kodlama": "Eksüda = Malignite ve Pnömoni (En sık).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-3D5156AE",
+  "anki_guid": "AAuCEu:F<~",
+  "upstream_nid": 1794057779751,
+  "status": "raw",
+  "text": "Horner sendromu gelişimine neden olan en sık akciğer tümörü {{c1::apikal yerleşimli pancoast tümörü::Klinik tanı / Belirteç / Tedavi}} olup, vena kava süperior sendromunun en sık nedeni ise {{c2::küçük hücreli dışı akciğer kanseri::Tümör Tipi}} olgusudur.",
+  "spot": "Gangliyon stellatum basısı miyozis ve pitoza yol açarken, mediastinal büyük damar basısı VKS bulguları yapar.",
+  "ayirici": [
+   {
+    "terim": "Skuamöz hücreli karsinom",
+    "aciklama": "Keratin incileri ve interselüler köprüleşme gösterir."
+   },
+   {
+    "terim": "Adenokarsinom",
+    "aciklama": "Periferik yerleşimli ve en sık görülen tiptir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-30E592CD",
+  "anki_guid": "Dnh$%:Jj[)",
+  "upstream_nid": 1794057779756,
+  "status": "raw",
+  "text": "Küçük hücreli akciğer kanseri olgularında {{c1::nöroendokrin belirteçler::Fizyolojik mekanizma / Yapı}} pozitifliği ve {{c2::tuz-biber görünümü::Nükleer Özellik}} saptanması tipiktir.",
+  "spot": "Hızlı bölünen, agresif seyirli ve erken metastaz yapan nöröendokrin kökenli bir malignitedir.",
+  "ayirici": [
+   {
+    "terim": "Adenokarsinom",
+    "aciklama": "Müsin üretimi ve glandüler formasyon gösterir."
+   },
+   {
+    "terim": "Büyük hücreli karsinom",
+    "aciklama": "Glandüler veya skuamöz özellik taşımayan undiferansiye tümördür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-9E1C98DB",
+  "anki_guid": "rl>djORkYg",
+  "upstream_nid": 1794058001708,
+  "status": "raw",
+  "text": "Herediter non-polipozis kolon kanseri olarak da bilinen Lynch sendromunda en sık mutasyona uğrayan genler {{c1::MLH1::Klinik tanı / Belirteç / Tedavi}} ve {{c2::MSH2::Klinik tanı / Belirteç / Tedavi}} DNA onarım genleridir.",
+  "spot": "DNA mismatch repair (uyumsuzluk tamiri) genlerindeki kusurlar nedeniyle mikrosatelit instabilitesi ve erken yaşta kolon kanseri gelişir.",
+  "ayirici": [
+   {
+    "terim": "APC geni",
+    "aciklama": "FAP tablosunda sorumludur"
+   },
+   {
+    "terim": "TP53 geni",
+    "aciklama": "Li-Fraumeni sendromu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-9274297B",
+  "anki_guid": "jaEm-X*{)C",
+  "upstream_nid": 1794060410614,
+  "status": "raw",
+  "text": "Ani başlayan sağ göğüs ağrısı ile başvuran hastada solunum seslerinin alınamadığı saptandığında öncelikle {{c1::tansiyon pnömotoraks::Acil Patoloji}} düşünülürken, mediastinal şift gelişmesi {{c2::hemotoraks::Cerrahi patoloji / Yaklaşım}} tablosunda da görülebilir.",
+  "spot": "Tansiyon pnömotoraks venöz dönüşü engelleyerek akut hipotansiyon ve trakeal deviasyona yol açar.",
+  "ayirici": [
+   {
+    "terim": "Basit pnömotoraks",
+    "aciklama": "Hemodinamiyi hızla bozmaz"
+   },
+   {
+    "terim": "Masif hemotoraks",
+    "aciklama": "Matite ve solunum sesi azalması yapar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-B7BA87EB",
+  "anki_guid": "G7<`~{ayjJ",
+  "upstream_nid": 1794673424603,
+  "status": "raw",
+  "text": "Posterior interosseöz sinir tuzaklanması, dirsek bölgesinde ağrı ve ekstansör kaslarda güçsüzlük yaparak {{c1::lateral epikondilit::Klinik}} tablosunu taklit edebilir.",
+  "spot": "Sinirin supinator kas içindeki kompresyonu.",
+  "ayirici": [
+   {
+    "terim": "Anterior İnterosseöz",
+    "aciklama": "Fleksör kas tutulumu"
+   },
+   {
+    "terim": "Ulnar Sinir",
+    "aciklama": "El içi kas atrofisi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-F6B7CFBB",
+  "anki_guid": "z1uHkm!eh1",
+  "upstream_nid": 1794673425679,
+  "status": "raw",
+  "text": "Meme cerrahisinde aksiller diseksiyon sırasında {{c1::interkostobrakiyal::Klinik tanı / Belirteç / Tedavi}} sinirin kesilmesi üst kolun medial yüzünde duyu kaybına yol açar.",
+  "spot": "İkinci interkostal sinirin lateral kutanöz dalı.",
+  "ayirici": [
+   {
+    "terim": "Torasikus longus",
+    "aciklama": "Serratus anterior felci"
+   },
+   {
+    "terim": "Üçüncü interkostal",
+    "aciklama": "Aksiller bölge duyusu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-75B9820D",
+  "anki_guid": "QEdW6*-a?=",
+  "upstream_nid": 1794673427281,
+  "status": "raw",
+  "text": "Plevral efüzyon şüphesinde, sağ kostodiyafragmatik sinüste görülen opasitenin sıvı olduğunu doğrulamak için {{c1::lateral dekübit grafisi::Tanı Yöntemi}} öncelikle tercih edilmelidir.",
+  "spot": "Sıvı yerçekimi ile hareket eder, dekübit grafisi sıvının serbest olduğunu kanıtlar.",
+  "ayirici": [
+   {
+    "terim": "Lateral dekübit",
+    "aciklama": "Sıvı hareketini gösterir"
+   },
+   {
+    "terim": "Torasentez",
+    "aciklama": "Tanısal ve tedavi edici"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-BFECE07C",
+  "anki_guid": "qCH:Y).B=G",
+  "upstream_nid": 1794673427676,
+  "status": "raw",
+  "text": "Parapnömonik efüzyonun {{c1::ampiyem::Klinik Durum}} olarak tanımlanması için plevral sıvıda pH'nın {{c2::7.20::Eşik Değer}} altında olması gerekir.",
+  "spot": "Bakteriyel enfeksiyonun plevral boşlukta lokalize olması ve asidoz gelişmesi, drenaj gerektiren komplike bir durumu işaret eder.",
+  "ayirici": [
+   {
+    "terim": "Nötrofil hakimiyeti",
+    "aciklama": "Parapnömonik efüzyon"
+   },
+   {
+    "terim": "Lenfosit hakimiyeti",
+    "aciklama": "Tüberküloz plörezisi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-9741407C",
+  "anki_guid": "x9Xb9Uyi1x",
+  "upstream_nid": 1794673427947,
+  "status": "raw",
+  "text": "Eksüdatif plevral efüzyonun en sık görülen iki nedeni {{c1::mikrobiyal plörit ve malignite::Etyoloji}} olarak kabul edilir.",
+  "spot": "Vasküler geçirgenlik artışı veya lenfatik drenaj bozukluğu ile oluşan yüksek proteinli sıvıdır.",
+  "ayirici": [
+   {
+    "terim": "Transüda",
+    "aciklama": "Kalp yetmezliği gibi basınç değişiklikleri ile oluşur."
+   },
+   {
+    "terim": "Hidrotoraks",
+    "aciklama": "Genellikle transüda karakterinde sıvı birikimidir."
+   }
+  ],
+  "kodlama": "Enfeksiyon ve malignite = Eksüda.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-6691D4C6",
+  "anki_guid": "Mn,JfPW0cG",
+  "upstream_nid": 1794673427978,
+  "status": "raw",
+  "text": "Kronik sarkoidozda görülen, burun, yanaklar ve kulaklarda mor-kırmızı plaklarla karakterize cilt tutulumuna {{c1::Lupus pernio::Dermatolojik Bulgusu}} denir.",
+  "spot": "Granülomatöz inflamasyonun deri dokusuna infiltrasyonu sonucu oluşur.",
+  "ayirici": [
+   {
+    "terim": "Kelebek raş",
+    "aciklama": "SLE'nin tipik bulgusudur."
+   },
+   {
+    "terim": "Heliotropik erüpsiyon",
+    "aciklama": "Dermatomiyozit ile ilişkilidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-CC5F4594",
+  "anki_guid": "iGUy_@fmg#",
+  "upstream_nid": 1794673443032,
+  "status": "raw",
+  "text": "Akciğer apsesinde medikal tedaviye yanıt alınamayan, ciddi hemoptizi, ampiyem veya {{c1::bronkoplevral fistül::komplikasyon}} gelişen olgularda cerrahi tedavi endikedir.",
+  "spot": "Enfeksiyonun plevral boşluğa yayılması veya vasküler erozyon.",
+  "ayirici": [
+   {
+    "terim": "Cerrahi Endikasyon",
+    "aciklama": "Hemoptizi, ampiyem, fistül"
+   },
+   {
+    "terim": "Medikal Tedavi",
+    "aciklama": "İlk tercih"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-359A069D",
+  "anki_guid": "OFB/n1iok/",
+  "upstream_nid": 1794673443900,
+  "status": "raw",
+  "text": "Pulmoner emboli şüphesi olan düşük klinik olasılıklı hastalarda, tanıyı dışlamak amacıyla kullanılan ilk basamak tarama testi {{c1::D-Dimer::Laboratuvar Testi}} değeridir.",
+  "spot": "Fibrin yıkım ürünlerinin kanda artışı.",
+  "ayirici": [
+   {
+    "terim": "Spiral BT",
+    "aciklama": "Pulmoner emboli tanısında altın standart"
+   },
+   {
+    "terim": "V/Q sintigrafisi",
+    "aciklama": "Kontrast alerjisi olanlarda tercih edilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-9F6DC29A",
+  "anki_guid": "m(X]eZdYou",
+  "upstream_nid": 1794673464548,
+  "status": "raw",
+  "text": "Nabızsız elektriksel aktivite (NEA) nedenleri arasında hipoksi, hipovolemi, tansiyon pnömotoraks ve toksinler yer alırken, {{c1::hiperglisemi::Fizyolojik mekanizma / Yapı}} doğrudan bir neden değildir.",
+  "spot": "Kardiyak outputun durmasına rağmen EKG'de elektriksel aktivitenin devam etmesi.",
+  "ayirici": [
+   {
+    "terim": "5H",
+    "aciklama": "Hipovolemi, Hipoksi, H+ (asidoz), Hipokalemi/Hiperkalemi, Hipotermi"
+   },
+   {
+    "terim": "5T",
+    "aciklama": "Tansiyon pnömotoraks, Tamponad, Toksinler, Tromboz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::02. Göğüs Hastalıkları::02. Pulmoner Emboli, ARDS, İnterstisyel Akciğer, Plevra ve Akciğer Kanseri",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

@@ -1,0 +1,1589 @@
+[
+ {
+  "id": "TK-DAH-48CC09F0",
+  "anki_guid": "FRmT;T+qOx",
+  "upstream_nid": 1793888674890,
+  "status": "raw",
+  "text": "Antikoagülan tedavi alan hastalarda şiddetli öksürük sonrası gelişen akut karın ağrısı ve ele gelen kitle varlığında öncelikle {{c1::rektus kılıfı hematomu::Klinik tablo}} düşünülmelidir.",
+  "spot": "Karın içi basınç artışı, epigastrik arterlerin rüptürüne ve rektus kılıfı içine kanamaya yol açar.",
+  "ayirici": [
+   {
+    "terim": "Risk Faktörü",
+    "aciklama": "Warfarin/Heparin kullanımı"
+   },
+   {
+    "terim": "Tetikleyici",
+    "aciklama": "Öksürük, hapşırık, ıkınma"
+   }
+  ],
+  "kodlama": "Öksürük + Kan sulandırıcı = Rektus Hematomu",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C9AF7975",
+  "anki_guid": ".J]cD}zIz",
+  "upstream_nid": 1793888674896,
+  "status": "raw",
+  "text": "Apendektomi gibi kontamine cerrahiler sonrası 1. haftada gelişen ateş, taşikardi ve diyare semptomları {{c1::intraabdominal apse::Komplikasyon}} gelişimi açısından uyarıcı olmalıdır.",
+  "spot": "Pelvik yerleşimli apseler rektumu irrite ederek diyare ve tenesmus semptomlara yol açabilir.",
+  "ayirici": [
+   {
+    "terim": "Lökositoz",
+    "aciklama": "Genellikle 15.000/mm3 üzerindedir"
+   },
+   {
+    "terim": "Fizik Muayene",
+    "aciklama": "Defans ve lokal hassasiyet eşlik eder"
+   }
+  ],
+  "kodlama": "Post-op 1. hafta ateşi + diyare = Pelvik Apse",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-1079A17F",
+  "anki_guid": "b{D,]Hgn^t",
+  "upstream_nid": 1793889850682,
+  "status": "raw",
+  "text": "Toplam kan hacminin %10'una kadar olan kayıplar (Evre 1 hemoraji) genellikle kompanse edilir ve bu hastalarda saatlik idrar çıkışı {{c1::>30 mL/saat::Fizyolojik Parametre}} seviyesinde korunur.",
+  "spot": "Vücut, %10'luk kan kaybında sempatik aktivasyon ve vazokonstrüksiyon ile hemodinamik stabiliteyi sürdürür.",
+  "ayirici": [
+   {
+    "terim": "Hipotansiyon",
+    "aciklama": "Genellikle %30 ve üzeri kayıplarda görülür."
+   },
+   {
+    "terim": "Taşikardi",
+    "aciklama": "%15-30 kayıpta belirginleşir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-B5A4603C",
+  "anki_guid": "n?f8Iyh+>M",
+  "upstream_nid": 1793891799577,
+  "status": "raw",
+  "text": "Laparoskopik apendektomi sonrası erken dönemde ateş, lökositoz ve lokalize hassasiyet ile başvuran hastada öncelikle {{c1::intraabdominal apse::Klinik tanı / Belirteç / Tedavi}} düşünülmelidir.",
+  "spot": "Cerrahi alanda kontaminasyon veya yetersiz drenaj sonucu gelişen lokalize enfeksiyon.",
+  "ayirici": [
+   {
+    "terim": "Yaygın peritonit",
+    "aciklama": "Genellikle daha ağır klinik tablo ve rebound ile seyreder."
+   },
+   {
+    "terim": "İleus",
+    "aciklama": "Genellikle gaz-gaita çıkışında duraksama ile karakterizedir."
+   }
+  ],
+  "kodlama": "Postop ateş + lökositoz = Apse şüphesi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-B2DB49AB",
+  "anki_guid": "DBzGbQz/r$",
+  "upstream_nid": 1793891799718,
+  "status": "raw",
+  "text": "İntraabdominal apse şüphesinde, tanıyı kesinleştirmek ve drenaj planlamak için tercih edilen ilk görüntüleme yöntemi {{c1::bilgisayarlı tomografi::Görüntüleme}} yöntemidir.",
+  "spot": "Bilgisayarlı tomografi, intraabdominal apselerin yerini ve drenaj yolunu belirlemede en hassas yöntemdir.",
+  "ayirici": [
+   {
+    "terim": "Ultrasonografi",
+    "aciklama": "Safra yolu ve pelvik apselerde ilk tercih edilebilir."
+   },
+   {
+    "terim": "MR",
+    "aciklama": "Yumuşak doku çözünürlüğü yüksek, ancak acilde yavaştır."
+   }
+  ],
+  "kodlama": "Apse = BT ile tanı ve drenaj planı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-D6646AE4",
+  "anki_guid": "xexlq:Ie!b",
+  "upstream_nid": 1793897490998,
+  "status": "raw",
+  "text": "Genç bir hastada rektumun ön duvarında, anal girime yakın, ülsere ve kanamalı lezyon saptanması {{c1::soliter rektal ülser::Klinik tanı / Belirteç / Tedavi}} sendromunu düşündürmelidir.",
+  "spot": "Rektal prolapsus veya defekasyon disfonksiyonuna bağlı kronik travma sonucu gelişir.",
+  "ayirici": [
+   {
+    "terim": "Rektal kanser",
+    "aciklama": "Genellikle kitle formundadır"
+   },
+   {
+    "terim": "Ülseratif kolit",
+    "aciklama": "Yaygın mukozal tutulum gösterir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A300B001",
+  "anki_guid": "nwTPQ`8J>1",
+  "upstream_nid": 1793897635172,
+  "status": "raw",
+  "text": "Anal fissür cerrahisinde internal sfinkterin bir kısmının kesilmesi olan {{c1::lateral internal sfinkterotomi::Cerrahi yöntem}} uygulanır.",
+  "spot": "Kronik anal fissürde temel patoloji m. sphincter ani internus hypertonisitesine bağlı iskemi olduğundan, lateral internal sfinkterotomi kas tonusunu azaltarak anodermin iyileşmesini sağlar.",
+  "ayirici": [
+   {
+    "terim": "Lateral internal sfinkterotomi",
+    "aciklama": "Kronik tıbbi tedaviye dirençli anal fissürlerde altın standart cerrahi tedavi yöntemidir."
+   },
+   {
+    "terim": "Anoplasti",
+    "aciklama": "Sfinkterotomiden kaçınılan veya hipotansik sfinkter yapısı olan hastalarda defektin doku flebi ile kapatılması işlemidir."
+   },
+   {
+    "terim": "İnternal anal sfinkter",
+    "aciklama": "Düz kas yapısında olup otonom olarak kontrol edilen ve istirahat anal tonusunun büyük kısmını sağlayan yapıdır."
+   }
+  ],
+  "kodlama": "Kronik Anal Fissür = İnternal sfinkter hipertonisi → Altın standart cerrahi: Lateral Internal Sfinkterotomi!",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-8C0A337E",
+  "anki_guid": "B8GcnVfQ0L",
+  "upstream_nid": 1793897759999,
+  "status": "raw",
+  "text": "Akut stres ülseri kanaması için en düşük risk faktörü {{c1::vücut yüzey alanının %20'sinin yanmış olması::Risk Faktörü}} olarak kabul edilir.",
+  "spot": "Stres ülseri genellikle yoğun bakım hastalarında, mekanik ventilasyon veya koagülopati gibi ağır sistemik stres durumlarında gelişir.",
+  "ayirici": [
+   {
+    "terim": "Koagülopati",
+    "aciklama": "Stres ülseri için majör risk faktörü"
+   },
+   {
+    "terim": "Akut Böbrek Yetmezliği",
+    "aciklama": "Asidite ve stres yükünü artırır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-DDC1CDA2",
+  "anki_guid": "ljBf-dbjWP",
+  "upstream_nid": 1793897760034,
+  "status": "raw",
+  "text": "Grade I ve Grade II internal hemoroidal hastalıklar genellikle ağrısız seyretmesiyle karakterizedir; ağrı varlığı {{c1::tromboze::Klinik tanı / Belirteç / Tedavi}} hemoroidi düşündürür.",
+  "spot": "İnternal hemoroidler dentat hattın üzerinde yerleştiği için somatik ağrı duyusu almazlar.",
+  "ayirici": [
+   {
+    "terim": "Skleroterapi",
+    "aciklama": "Grade I-II için tedavi seçeneği"
+   },
+   {
+    "terim": "Üriner Retansiyon",
+    "aciklama": "Hemoroidektomi sonrası sık görülen komplikasyon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-05501E7B",
+  "anki_guid": "Fe,AaRr:W#",
+  "upstream_nid": 1793897760065,
+  "status": "raw",
+  "text": "Koledok taşlarının duodenuma geçişi için her vakada {{c1::sfinkterotomi::Cerrahi Prosedür}} yapılması zorunlu değildir.",
+  "spot": "Taşlar kendiliğinden geçebileceği gibi, endoskopik yöntemlerle de çıkarılabilir.",
+  "ayirici": [
+   {
+    "terim": "Kolanjit",
+    "aciklama": "Koledokolitiazisin ciddi komplikasyonu"
+   },
+   {
+    "terim": "Obstrüktif Sarılık",
+    "aciklama": "Koledok taşının tipik bulgusu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-68D4C760",
+  "anki_guid": "y`ZXByd^dD",
+  "upstream_nid": 1793897896224,
+  "status": "raw",
+  "text": "Periampuller bölge tümörlerinde cerrahi öncesi {{c1::biyopsi::Tanı Yöntemi}} ile patolojik tanı zorunlu değildir, görüntüleme ve klinik yeterlidir.",
+  "spot": "Biyopsi, tümörün yayılımına veya kanamaya neden olabileceği için rutin önerilmez.",
+  "ayirici": [
+   {
+    "terim": "CA19-9",
+    "aciklama": "Tümör belirteci"
+   },
+   {
+    "terim": "Pankreatikoduodenektomi",
+    "aciklama": "Whipple operasyonu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-D76CD1CF",
+  "anki_guid": "b->*NosFKl",
+  "upstream_nid": 1793898097541,
+  "status": "raw",
+  "text": "Birinci derece hemoroid tedavisinde ilk seçenek medikal tedavi veya {{c1::skleroterapi::Klinik tanı / Belirteç / Tedavi}} gibi minimal invaziv yöntemlerdir.",
+  "spot": "Cerrahi (hemoroidektomi) daha ileri evreler için saklanır.",
+  "ayirici": [
+   {
+    "terim": "Band ligasyonu",
+    "aciklama": "İç hemoroidlerde etkili"
+   },
+   {
+    "terim": "Hemoroidektomi",
+    "aciklama": "Cerrahi tedavi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-8F8B52E2",
+  "anki_guid": "uo:/>ZpXRm",
+  "upstream_nid": 1793898599078,
+  "status": "raw",
+  "text": "Lateral yerleşimli anal fissür varlığında, altta yatan sistemik hastalıklar arasında {{c1::HIV/AIDS::Klinik tanı / Belirteç / Tedavi}}, {{c2::Tüberküloz::Klinik tanı / Belirteç / Tedavi}}, {{c3::Lösemi::Klinik tablo / Hastalık}} ve {{c4::Sifiliz::Klinik tanı / Belirteç / Tedavi}} gibi patolojilerin olasılığı, primer idiyopatik fissüre göre daha yüksektir.",
+  "spot": "Lateral fissürler, tipik posterior/anterior yerleşimli primer fissürlerin aksine, altta yatan kronik veya immün yetmezlik durumlarını düşündürmelidir.",
+  "ayirici": [
+   {
+    "terim": "Primer Fissür",
+    "aciklama": "Genellikle posterior yerleşimlidir."
+   },
+   {
+    "terim": "Atipik Fissür",
+    "aciklama": "Lateral yerleşimli olup sistemik hastalıkları akla getirir."
+   }
+  ],
+  "kodlama": "Lateral = Şüpheli",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::01_SFT_Astım_KOAH_Bronşiektazi_ve_Solunum_Enfeksiyonları",
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-0126638B",
+  "anki_guid": "Khm}h%hbwn",
+  "upstream_nid": 1794012939983,
+  "status": "raw",
+  "text": "Pankreas yaralanmalarında mortalite ve morbiditeyi en çok etkileyen faktör {{c1::büyük damar yaralanmaları::Komplikasyon}} olup, en sık görülen komplikasyon ise {{c2::fistül::Komplikasyon}} gelişimidir.",
+  "spot": "Pankreasın anatomik komşuluğu nedeniyle eşlik eden vasküler yaralanmalar hayati risk oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Fistül",
+    "aciklama": "En sık komplikasyon"
+   },
+   {
+    "terim": "Damar yaralanması",
+    "aciklama": "En sık ölüm nedeni"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-58072AAF",
+  "anki_guid": "sC*EY1p!%H",
+  "upstream_nid": 1794013291616,
+  "status": "raw",
+  "text": "Aksiller lenf nodu seviyelerinden {{c1::1. seviye::Lenf Nodu}} aksiller ven ve pektoralis minor dışındaki lateral grubu, {{c2::2. seviye::Lenf Nodu}} ise pektoralis minor altındaki interpektoral grubu tanımlar.",
+  "spot": "Berg sınıflamasına göre aksiller lenf nodları pektoralis minor kasına göre anatomik seviyelere ayrılır.",
+  "ayirici": [
+   {
+    "terim": "Seviye 1",
+    "aciklama": "Pektoralis minor lateralinde kalan nodlar"
+   },
+   {
+    "terim": "Seviye 3",
+    "aciklama": "Subklaviküler bölgedeki apikal nodlar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-3D6C1C91",
+  "anki_guid": "hn;HR_j-mF",
+  "upstream_nid": 1794014617125,
+  "status": "raw",
+  "text": "Mide cerrahisi sonrasında gelişen marjinal ülserlerin ilerleyerek gastrojejunosistostomi veya kolon ile birleşmesiyle {{c1::gastrokolik fistül::Komplikasyon}} tablosu ortaya çıkabilir.",
+  "spot": "Gastrojejunostomi hattındaki ülserin komşu organlara penetre olması sonucu anormal geçiş yolu oluşur.",
+  "ayirici": [
+   {
+    "terim": "Enterokolik fistül",
+    "aciklama": "Genellikle Crohn hastalığı veya malignite kaynaklıdır."
+   },
+   {
+    "terim": "Gastrojejunokolik fistül",
+    "aciklama": "İyatrojenik cerrahi komplikasyon olarak daha sık görülür."
+   }
+  ],
+  "kodlama": "Gastro-kolik = Mide ve kolon arasında istenmeyen köprü.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-E7BA1AA0",
+  "anki_guid": "KA.gH=ZGGl",
+  "upstream_nid": 1794014761804,
+  "status": "raw",
+  "text": "Crohn hastalarında ileokolik bölge tutulumunun en sık görülen ürolojik komplikasyonu {{c1::Üreter tıkanıklığı::Ürolojik Komplikasyon}} iken, ekstraintestinal bulgular arasında {{c2::Eritema nodozum::Deri Bulgusu}} sıklıkla izlenir.",
+  "spot": "Crohn'da inflamasyonun üreter basısı yapması veya deri bulguları sistemik tutulumu gösterir.",
+  "ayirici": [
+   {
+    "terim": "Pyoderma Gangrenozum",
+    "aciklama": "Crohn ile ilişkili daha ciddi deri lezyonu."
+   },
+   {
+    "terim": "Nefrolitiazis",
+    "aciklama": "Crohn hastalarında artmış oksalat emilimine bağlı taş."
+   }
+  ],
+  "kodlama": "Crohn = Üreter basısı + Eritema nodozum.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-6CF93278",
+  "anki_guid": "QNFFaZcG~f",
+  "upstream_nid": 1794014821786,
+  "status": "raw",
+  "text": "Ülseratif kolit hastalarında inflamasyon tipik olarak rektumda başlar ve kolon boyunca devamlılık göstererek ilerler; bu durum {{c1::kontinü tutulum::Patolojik özellik}} olarak adlandırılır.",
+  "spot": "Crohn hastalığından farklı olarak ülseratif kolitte segmental atlamalı lezyonlar görülmez ve tutulum her zaman rektumu içerir.",
+  "ayirici": [
+   {
+    "terim": "Crohn hastalığı",
+    "aciklama": "Transmural ve atlamalı lezyonlar"
+   },
+   {
+    "terim": "Terminal ileum tutulumu",
+    "aciklama": "Geri akım iliti şeklinde görülebilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-08DE9B0F",
+  "anki_guid": "Q`A~o5RPQQ",
+  "upstream_nid": 1794014851677,
+  "status": "raw",
+  "text": "Kolon iskemisinin kronik olduğunun en güvenilir göstergesi hastada semptomatik {{c1::kolon darlığı::Klinik Komplikasyon}} gelişmesi veya medikal tedaviye rağmen semptomların devam etmesidir.",
+  "spot": "Akut iskemi geçici mukozal hasar yaparken, kronik süreç fibrozis ve striktür/darlık oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Akut İskemi",
+    "aciklama": "Geçici pasaj bozukluğu ve kanama"
+   },
+   {
+    "terim": "Kronik İskemi",
+    "aciklama": "Semptomatik kolon darlığı ve striktür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-58F1F95E",
+  "anki_guid": "z,7e,d1.GW",
+  "upstream_nid": 1794014971771,
+  "status": "raw",
+  "text": "Familyal adenomatöz polipozis hastalarında en sık görülen genetik kusur {{c1::5::Kromozom}} kromozomunda yer alan {{c2::APC::Cerrahi patoloji / Yaklaşım}} tümör süpresör gen mutasyonudur.",
+  "spot": "APC geni, Wnt sinyal yolunu baskılayarak kolonik epitelin kontrolsüz büyümesini engeller.",
+  "ayirici": [
+   {
+    "terim": "MYH geni",
+    "aciklama": "AFAP'ta görülen otozomal resesif mutasyon."
+   },
+   {
+    "terim": "STK11 geni",
+    "aciklama": "Peutz-Jeghers sendromunda görülen hamartom geni."
+   }
+  ],
+  "kodlama": "APC = 5. kromozom (5 harf).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-77E5A0C5",
+  "anki_guid": "s$&sB:<J.&",
+  "upstream_nid": 1794015091653,
+  "status": "raw",
+  "text": "Perfore apandisit sonucu gelişen intraabdominal apse sıvısında üretilmesi en olası anaerobik bakteri {{c1::Bacteroides fragilis::Cerrahi patoloji / Yaklaşım}} türüdür.",
+  "spot": "Kolon ve apendiks normal florasında dominant bulunan anaerob, perforasyon sonrası apselerin ana sorumlusudur.",
+  "ayirici": [
+   {
+    "terim": "E. coli",
+    "aciklama": "En sık aerobik etken"
+   },
+   {
+    "terim": "Enterococcus",
+    "aciklama": "Eşlik eden bakteri"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-C662254E",
+  "anki_guid": "b,SQ5}]fWd",
+  "upstream_nid": 1794015091667,
+  "status": "raw",
+  "text": "Anorektal bölgenin parasempatik innervasyonu {{c1::S2-S4::Sinir Kökü}} spinal segmentlerinden kaynaklanan nervi erigentesi oluşturur.",
+  "spot": "Pelvik splanknik sinirler olarak da bilinen lifler alt üriner sistem ve rektum fonksiyonunu düzenler.",
+  "ayirici": [
+   {
+    "terim": "L1-L3",
+    "aciklama": "Sempatik lifler"
+   },
+   {
+    "terim": "Pudendal sinir",
+    "aciklama": "Somatik motor/duyu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-B2DB1E9E",
+  "anki_guid": "o$-Zt(Q|,R",
+  "upstream_nid": 1794015151622,
+  "status": "raw",
+  "text": "Rektum prolapsusu etiyolojisinde kronik konstipasyon ve bağ dokusu gevşekliği rol oynarken, {{c1::hemoroidal hastalık::Klinik Durum}} rektum prolapsusu etiyolojisinde {{c2::rol oynamaz::Etiyolojik Faktör}}.",
+  "spot": "Rektum prolapsusu pelvik taban zayıflığı ile ilişkiliyken hemoroidler vasküler pleksus patolojisidir.",
+  "ayirici": [
+   {
+    "terim": "Rektosel",
+    "aciklama": "Rektumun vajinaya doğru fıtıklaşmasıdır."
+   },
+   {
+    "terim": "İntussusepsiyon",
+    "aciklama": "Rektumun kendi içine katlanmasıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-F1C7DC33",
+  "anki_guid": "Z&~Zz]6&+",
+  "upstream_nid": 1794015151627,
+  "status": "raw",
+  "text": "Internal hemoroidal hastalıkta Grade I ve Grade II evreler genellikle {{c1::ağrısız::Klinik Belirti}} seyrederken, {{c2::anal fissür::Komlikasyon / Hastalık}} eşlik etmediği sürece ağrı beklenmez.",
+  "spot": "Dentat çizgi üstü mukozal yapılar otonom sinirlerle innere olduğu için ağrı duyusu alınmaz, ağrı fissür gibi anodermal lezyonlarda olur.",
+  "ayirici": [
+   {
+    "terim": "Grade III",
+    "aciklama": "Elle redükte edilen prolabe hemoroidlerdir."
+   },
+   {
+    "terim": "Grade IV",
+    "aciklama": "Redüke edilemeyen ve acil cerrahi gerektiren evredir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-47E4EF70",
+  "anki_guid": "uDn#||gDbh",
+  "upstream_nid": 1794015151633,
+  "status": "raw",
+  "text": "Hemoroidektomi ameliyatı sonrasında en sık görülen erken dönem lokal komplikasyon {{c1::üriner retansiyon::Komlikasyon}} iken, cerrahi sonrası en sık görülen geç dönem sorunlardan biri {{c2::anal striktür::Komlikasyon}} tablosudur.",
+  "spot": "Pelvik taban kaslarının spazmı ve cerrahi travma üriner retansiyona, aşırı mukoza çıkarılması ise striktüre yol açar.",
+  "ayirici": [
+   {
+    "terim": "Masif kanama",
+    "aciklama": "Postoperatif erken dönemde görülebilen acil tablodur."
+   },
+   {
+    "terim": "Fekal inkontinans",
+    "aciklama": "Sfinkter hasarına bağlı gelişebilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-664F847A",
+  "anki_guid": "dpZJ.dXp@e",
+  "upstream_nid": 1794015151638,
+  "status": "raw",
+  "text": "Prolebe olan ancak elle tekrar içeriye redüke edilemeyen, ağrılı kanama ile karakterize hemoroidal hastalık {{c1::Grade 4::Evreleme}} olarak sınıflandırılır ve kesin tedavi yaklaşımı {{c2::hemoroidektomi::Cerrahi Tedavi}} tedavisidir.",
+  "spot": "İredüktif ve tromboze olma riski yüksek olan en ileri evre hemoroid tablosudur.",
+  "ayirici": [
+   {
+    "terim": "Grade 1",
+    "aciklama": "Sadece defekasyon sonrası ağrısız kanama yapar."
+   },
+   {
+    "terim": "Grade 3",
+    "aciklama": "Elle redüke edilebilen prolabe hemoroiddir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-999E4FCA",
+  "anki_guid": "o@]6!FqJ5/",
+  "upstream_nid": 1794015151644,
+  "status": "raw",
+  "text": "Akut anal fissür tanısı hastaya yapılan {{c1::göz muayenesi::Tanı Yöntemi}} ile konulur; bu amaçla {{c2::anoskopi ve kolonoskopi::Tanı Yöntemi}} şiddetli ağrı nedeniyle başlangıçta uygun değildir.",
+  "spot": "Fissür spazm ve aşırı hassasiyet yarattığı için inspektif fizik muayene tanı için yeterlidir ve ek alet gerektirmez.",
+  "ayirici": [
+   {
+    "terim": "Dijital rektal tuşe",
+    "aciklama": "Şiddetli ağrı nedeniyle ilk muayenede kaçınılır."
+   },
+   {
+    "terim": "Anoskopi",
+    "aciklama": "Ağrı kontrolü sağlandıktan sonra ilerleyen aşamalarda yapılabilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-D9128C3A",
+  "anki_guid": "K]i,c>rIlw",
+  "upstream_nid": 1794015151649,
+  "status": "raw",
+  "text": "Anal fissürler sıklıkla anodermde ve {{c1::arka orta hatta::Anatomik Lokalizasyon}} yerleşir; bu durumun temel nedeni bu bölgenin {{c2::perfüzyonunun zayıf olması::Patofizyoloji}} ve lokal travmaya açık olmasıdır.",
+  "spot": "Posterior komissür kan akımının en az olduğu bölge olup anal kanal basıncının en çok bindiği yerdir.",
+  "ayirici": [
+   {
+    "terim": "Ön orta hat",
+    "aciklama": "Genellikle kadınlarda doğum sonrası fissürlerin yerleştiği yerdir."
+   },
+   {
+    "terim": "Lateral kadranlar",
+    "aciklama": "Atipik fissür düşündürmelidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-CB201959",
+  "anki_guid": "K)T,<vW6Nb",
+  "upstream_nid": 1794015151660,
+  "status": "raw",
+  "text": "Internal hemoroidal hastalıkta vasküler yastıkçıklar anal kanalda sırasıyla {{c1::saat 3, 7 ve 11::Anatomik Lokalizasyon}} hizalarında yer alır ve en önemli mekanizma {{c2::damar travması ve ıkınma::Patofizyoloji}} sürecidir.",
+  "spot": "Superior hemoroidal arter dallarının bu üç ana kadranda yer alması karakteristik lokalizasyonu belirler.",
+  "ayirici": [
+   {
+    "terim": "Saat 12, 5 ve 9",
+    "aciklama": "Jinekolojik pozisyonda hemoroidlerin yerleşim kuralı değildir."
+   },
+   {
+    "terim": "Saat 12",
+    "aciklama": "Genellikle anal fissürlerin arka veya ön yerleşim kuralıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-D06898DB",
+  "anki_guid": "I.lS`ua=?~",
+  "upstream_nid": 1794015151666,
+  "status": "raw",
+  "text": "Birinci ve ikinci derece internal hemoroid tedavisinde ilk basamak olarak {{c1::diyet düzenlemesi ve medikal tedavi::Cerrahi patoloji / Yaklaşım}} uygulanırken, dördüncü derece olgularda kesin endikasyon olarak {{c2::cerrahi hemoroidektomi::Fizyolojik mekanizma / Yapı}} uygulanır.",
+  "spot": "Lifli gıda alımı ve gaita yumuşatıcılar erken evrede yeterli olurken ileri evrede yapısal bozukluk cerrahi gerektirir.",
+  "ayirici": [
+   {
+    "terim": "Band ligasyonu",
+    "aciklama": "Grade 1 ve 2 için cerrahi dışı alternatiftir."
+   },
+   {
+    "terim": "Skleroterapi",
+    "aciklama": "Kanayan küçük internal hemoroidlerde kullanılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-8730D1ED",
+  "anki_guid": "KF%[YbBdLc",
+  "upstream_nid": 1794015181753,
+  "status": "raw",
+  "text": "Anal fissür hastalarında ağrılı dışkılama ve spazm kısır döngüsüne yol açan, dentat çizginin distalindeki anoderm yırtığı sıklıkla {{c1::arka orta hatta::Anatomik Konum}} yerleşimlidir.",
+  "spot": "Anal kanal istihbar basıncının yüksekliği ve bölge kan dolaşımının yetersizliği iskemik mukozal hasara ve fissür gelişimine neden olur.",
+  "ayirici": [
+   {
+    "terim": "Anterior Fissür",
+    "aciklama": "Daha nadir görülür"
+   },
+   {
+    "terim": "Atipik Fissür",
+    "aciklama": "Crohn, HIV ve sifiliz gibi sistemik hastalıklarla ilişkilidir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-E8DBBF47",
+  "anki_guid": "F/^E?B)A[)",
+  "upstream_nid": 1794015181762,
+  "status": "raw",
+  "text": "Kronik anal fissürün triadını oluşturan yapılar arasında hipertrofik anal papilla, fissür ve dış yüzde yer alan {{c1::skin tag (deri çıkıntısı)::Klinik Bulgular}} bulunur.",
+  "spot": "Kronik süreçte sürekli irritasyon ve ödem sonucunda bu karakteristik üçlü yapı (sentinel pil) ortaya çıkar.",
+  "ayirici": [
+   {
+    "terim": "Akut Fissür",
+    "aciklama": "Yüzeysel yırtık ile karakterizedir"
+   },
+   {
+    "terim": "Rektal Polip",
+    "aciklama": "Başka bir patolojidir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::01_Hücre_Hasarı_İnflamasyon_Onarım_ve_Hemodinamik_Bozukluklar::01_Hücresel_Adaptasyonlar_Hücre_Hasarı_Nekroz_Apoptoz_ve_Birikimler",
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-60A2C373",
+  "anki_guid": "iQ%;=sA<oH",
+  "upstream_nid": 1794015181766,
+  "status": "raw",
+  "text": "Anal fissürlerin arka orta hat dışına yerleşmesi, multipl olması veya tedaviye direnç göstermesi durumunda öncelikle {{c1::Crohn hastalığı::Altta Yatan Hastalık}} akla getirilmelidir.",
+  "spot": "Atipik yerleşimli fissürler sistemik inflamatuar bağırsak hastalıkları veya spesifik enfeksiyonların bulgusu olabilir.",
+  "ayirici": [
+   {
+    "terim": "Divertikülozis",
+    "aciklama": "Anal fissür etiyolojisinde yer almaz"
+   },
+   {
+    "terim": "Ülseratif Kolit",
+    "aciklama": "Perianal tutulumu nadirdir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::01_Özofagus_Mide_Peptik_Ülser_GİS_Kanama_Malabsorpsiyon_ve_İBH",
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-2240DADA",
+  "anki_guid": "oFRl$X8Enf",
+  "upstream_nid": 1794015181771,
+  "status": "raw",
+  "text": "Anorektal abse ve fistüllerin gelişiminde en temel etiyolojik faktör pararektal mesafenin {{c1::anal kripta::Cerrahi patoloji / Yaklaşım}} kaynaklı mikst bakteriyel enfeksiyonudur.",
+  "spot": "Kriptoglandüler enfeksiyonun abseleşmesi ve ardından spontan ya da cerrahi drenajla fistülizasyon gelişmesi klasik tablodur.",
+  "ayirici": [
+   {
+    "terim": "Divertikülozis",
+    "aciklama": "Perianal abse yapmaz"
+   },
+   {
+    "terim": "Hemoroid",
+    "aciklama": "Fistül nedeni değildir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-041CB4F5",
+  "anki_guid": "Btv4_iUAd;",
+  "upstream_nid": 1794015181776,
+  "status": "raw",
+  "text": "Anal fistüllerin anatomik sınıflamasına göre en sık görülen tip sfinkterler arasında ilerleyen {{c1::intersfinkterik::Fistül Tipi}} yerleşimdir.",
+  "spot": "İntersfinkterik yerleşimi sırasıyla transfinkterik, suprasfinkterik ve ekstrasfinkterik tipler takip eder.",
+  "ayirici": [
+   {
+    "terim": "Ekstrasfinkterik",
+    "aciklama": "En nadir görülen tiptir"
+   },
+   {
+    "terim": "Suprasfinkterik",
+    "aciklama": "Sfinkterleri yukarıdan sarar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-88375B23",
+  "anki_guid": "sz,XYed:B5",
+  "upstream_nid": 1794015181780,
+  "status": "raw",
+  "text": "Anorektumu besleyen ana damarlardan superior rektal arter {{c1::inferior mezenterik arter::Arteryal Kaynak}}, middle rektal arter ise {{c2::internal iliak arter::Arteryal Kaynak}} kökenlidir.",
+  "spot": "Anorektal bölge zengin bir kollateral dolaşım ağına sahip olup farklı sistemik damarlardan beslenir.",
+  "ayirici": [
+   {
+    "terim": "İnterior Pudaendal Arter",
+    "aciklama": "Inferior rektal arterin kökenidir"
+   },
+   {
+    "terim": "Eksternal İliak Arter",
+    "aciklama": "Rektum beslenmesinde rolü yoktur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-8557E5BD",
+  "anki_guid": "etUoU-Np1g",
+  "upstream_nid": 1794015181803,
+  "status": "raw",
+  "text": "Perianal fistül tedavisinden sonra akıntının devam etmesi durumunda öncelikle düşünülmesi gereken durum daha önce atlanan veya nüks eden {{c1::anal fistül::Komplikasyon / Nüks}} varlığıdır.",
+  "spot": "Kompleks fistüllerde sekonder traktların atlanması veya yetersiz drenaj akıntının sürmesine neden olur.",
+  "ayirici": [
+   {
+    "terim": "Pilonidal Sinüs",
+    "aciklama": "Farklı bir anatomik bölgededir"
+   },
+   {
+    "terim": "Hemoroid",
+    "aciklama": "Akıntı yapmaz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-517C1B24",
+  "anki_guid": "s)#j&4M[Lg",
+  "upstream_nid": 1794015211600,
+  "status": "raw",
+  "text": "Anal fissür hastalarının çok büyük bir kısmında lezyon tipik olarak {{c1::arka orta hat::Anatomik lokalizasyon}} üzerinde yerleşir ve tedavisinde ilk tercih edilen cerrahi yöntem {{c2::lateral internal sfinkterotomi::Cerrahi işlem}} uygulamasıdır.",
+  "spot": "Posterior komissürde kan akımının görece az olması iskemik iyileşmeme ve kronikleşmeye neden olur.",
+  "ayirici": [
+   {
+    "terim": "Anterior yerleşim",
+    "aciklama": "Altta yatan sistemik hastalık düşündürür."
+   },
+   {
+    "terim": "Sfinkter dilatasyonu",
+    "aciklama": "Günümüzde önerilmez."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-D2B9B0D4",
+  "anki_guid": "BgX{8f~V,7",
+  "upstream_nid": 1794015211604,
+  "status": "raw",
+  "text": "Anal fissür tedavisinde topikal olarak kullanılan {{c1::nitrogliserin::Cerrahi patoloji / Yaklaşım}} etken maddesi temel etkisini {{c2::nitrik oksit donörü::Cerrahi patoloji / Yaklaşım}} mekanizmasıyla internal anal sfinkter spazmını çözerek gösterir.",
+  "spot": "Düz kas relaksasyonu sağlayarak anoderm perfüzyonunu artırır ve yara iyileşmesini hızlandırır.",
+  "ayirici": [
+   {
+    "terim": "Kalsiyum kanal blokerleri",
+    "aciklama": "Alternatif topikal ajanlardır."
+   },
+   {
+    "terim": "Botulinum toksini",
+    "aciklama": "Kimyasal sfinkterotomi sağlar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-E4E082F0",
+  "anki_guid": "D!Z0?{M1(Z",
+  "upstream_nid": 1794015211609,
+  "status": "raw",
+  "text": "Perianal apse tedavisinde drenaj sonrasında gelişen fistüllerin seyrini tanımlayan {{c1::Goodsall kuralı::Cerrahi patoloji / Yaklaşım}}, anterior yerleşimli dış ağızların {{c2::radyar (direkt)::Fistül seyri}} hatta, posterior yerleşimli dış ağızların ise anal kanalın merkezine doğru eğri seyrettiğini belirtir.",
+  "spot": "Kriptoglandüler enfeksiyonların anal kanal lümeni ile ilişkisini anatomik olarak öngörmeyi sağlar.",
+  "ayirici": [
+   {
+    "terim": "Saat 6 hizası",
+    "aciklama": "Genellikle posterior çizgidedir."
+   },
+   {
+    "terim": "Transsfinkterik",
+    "aciklama": "En sık görülen karmaşık tiptir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-9ECCDE04",
+  "anki_guid": "AeI;|[|VAa",
+  "upstream_nid": 1794015211618,
+  "status": "raw",
+  "text": "Crohn hastalığına eşlik eden perianal fistüllerde aktif inflamasyon ve stenoz varlığında genel anestezi altında yapılan {{c1::parsiyel internal sfinkterotomi::Cerrahi girişim}} işlemi kontrendikedir ve tedavide öncelikle {{c2::medikal tedavi ve seton::Yaklaşım}} uygulanmalıdır.",
+  "spot": "İnkontinans riskini artıracağı ve yara iyileşmesini bozacağı için agresif cerrahilerden kaçınılır.",
+  "ayirici": [
+   {
+    "terim": "Fistülotomi",
+    "aciklama": "Kompleks olgularda uygulanmaz."
+   },
+   {
+    "terim": "Seton uygulaması",
+    "aciklama": "Drenajı devam ettirir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-35313ADF",
+  "anki_guid": "L8;U>ZGIpJ",
+  "upstream_nid": 1794015271615,
+  "status": "raw",
+  "text": "Akut üst gastrointestinal sistem kanaması şüphesiyle başvuran bir hastada kanama odağını ve üst-alt ayrımını netleştirmek için ilk yapılması gereken girişim {{c1::nazogastrik sonda takılması::Girişim}} işlemidir.",
+  "spot": "Nazogastrik aspirasyon ile kanlı içerik gelmesi kanamanın Treitz ligamentinin üzerinde olduğunu (üst GIS) kesin olarak kanıtlar.",
+  "ayirici": [
+   {
+    "terim": "Nazogastrik Sonda",
+    "aciklama": "Üst/alt GIS ayrımı için ilk adım"
+   },
+   {
+    "terim": "Üst Endoskopi",
+    "aciklama": "Hem tanısal hem tedavi edici altın standart"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-ED46127F",
+  "anki_guid": "JKOQiTY#Z3",
+  "upstream_nid": 1794015271654,
+  "status": "raw",
+  "text": "Enterik fistüllerin spontan kapanmasını olumsuz yönde etkileyen lokal faktörler arasında fistül traktının {{c1::2 cm'den kısa::Anatomik Özellik}} olması ve trakt çapının {{c2::geniş::Anatomik Özellik}} olması yer alır.",
+  "spot": "Uzun ve dar fistül traktları epitelizasyona fırsat vermeden granülasyon dokusuyla daha kolay kapanır.",
+  "ayirici": [
+   {
+    "terim": "Kısa Trakt",
+    "aciklama": "Spontan kapanmayı zorlaştırır"
+   },
+   {
+    "terim": "Geniş Çap",
+    "aciklama": "Spontan kapanmayı engeller"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-BA4306D0",
+  "anki_guid": "P7xQ(VmH[R",
+  "upstream_nid": 1794015271658,
+  "status": "raw",
+  "text": "Spontan kapanma ihtimalini azaltan durumlar arasında fistül distalinde {{c1::obstrüksiyon::Klinik Durum}} bulunması, radyasyon enteriti varlığı ve yüksek debili fistül olması sayılır.",
+  "spot": "Distal tıkanıklık intraluminal basıncı artırarak sıvının fistül ağzından dışarı akmaya devam etmesine neden olur.",
+  "ayirici": [
+   {
+    "terim": "Distal Obstrüksiyon",
+    "aciklama": "Kapanmayı önler"
+   },
+   {
+    "terim": "Yüksek Debi",
+    "aciklama": "Günlük sıvı kaybı fazladır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-E5335353",
+  "anki_guid": "r_;P>V/CqS",
+  "upstream_nid": 1794015331614,
+  "status": "raw",
+  "text": "Endemik bölgeye seyahat öyküsü olan hastada karaciğerde tek ve büyük kistik koleksiyon izlenmesi durumunda öncelikli düşünülmesi gereken tanı {{c1::amip apsesi::Paraziter Enfeksiyon}} olmalıdır.",
+  "spot": "Entamoeba histolytica enfeksiyonu sonrasında karaciğerde gelişen amip apsesi sıklıkla sol lobu tutma eğilimi gösterir.",
+  "ayirici": [
+   {
+    "terim": "Hidatik kist",
+    "aciklama": "Kestane rengi sıvı bulunmaz"
+   },
+   {
+    "terim": "Pyojenik abse",
+    "aciklama": "Çok sayıda ve küçük odaklı"
+   },
+   {
+    "terim": "Akut kolesistit",
+    "aciklama": "Safra kesesi patolojisi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-C5B301B3",
+  "anki_guid": "NsjvKAdaUt",
+  "upstream_nid": 1794040556417,
+  "status": "raw",
+  "text": "Akut hemorajik pankreatitte retroperitoneal kanamanın bel (flank) bölgesinde oluşturduğu mavimsi morarma {{c1::Grey Turner::Klinik belirti}}, göbek çevresindeki ekimoz ise {{c2::Cullen::Klinik belirti}} bulgusu olarak adlandırılır.",
+  "spot": "Retroperitoneal dokular boyunca sızan hemorajik eksüdanın fasyalar arası süzülerek cilt altına ulaşması sonucu oluşur.",
+  "ayirici": [
+   {
+    "terim": "Grey Turner",
+    "aciklama": "Bel/böğür bölgesinde ekimoz."
+   },
+   {
+    "terim": "Cullen",
+    "aciklama": "Periumbilikal/göbek çevresinde ekimoz."
+   }
+  ],
+  "kodlama": "Turn-er = Yan dön (Bel), Cull-en = Umbilicus (Göbek).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-7866AC04",
+  "anki_guid": "dt25~TNe#h",
+  "upstream_nid": 1794040608001,
+  "status": "raw",
+  "text": "Akut pankreatit tanısı alan bir hastada takipte 48. saatte gelişen {{c1::serum kalsiyum düşüklüğü (< 8 mg/dL)::Laboratuvar bulgusu}}, kötü prognoza işaret eden bir {{c2::Ranson::Skorlama sistemi}} kriteridir.",
+  "spot": "Hipokalsemi, pankreatitte nekroz ve sabunlaşma sonucu kalsiyumun dokuda çökmesiyle oluşur.",
+  "ayirici": [
+   {
+    "terim": "Ranson",
+    "aciklama": "Pankreatit şiddetini belirleyen klasik klinik skorlama sistemidir."
+   },
+   {
+    "terim": "BISAP",
+    "aciklama": "Pankreatit mortalitesini öngören daha güncel ve pratik skorlamadır."
+   }
+  ],
+  "kodlama": "Ca < 8 = Kötü prognoz.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-D77AD746",
+  "anki_guid": "fH$)rkn|J@",
+  "upstream_nid": 1794040608045,
+  "status": "raw",
+  "text": "Akut pankreatit değerlendirmesinde {{c1::PaO2 < 60 mmHg::Laboratuvar bulgusu}} parametresi hastanın ilk başvurusunda değil, {{c2::48. saat::Zaman dilimi}} Ranson kriterleri arasında yer alır.",
+  "spot": "Arteriyel oksijen basıncının düşmesi sistemik kapiller sızıntıyı ve akciğer tutulumunu gösterdiğinden 48. saat Ranson değerlendirmesinde kullanılır.",
+  "ayirici": [
+   {
+    "terim": "İlk Başvuru Ranson Kriterleri",
+    "aciklama": "Yaş, Lökosit, Glikoz, LDH, AST"
+   },
+   {
+    "terim": "48. Saat Ranson Kriterleri",
+    "aciklama": "Ca, PaO2, Hct düşüşü, BUN artışı, Baz açığı, Sıvı ihtiyacı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-A8153F10",
+  "anki_guid": "d4gk|FDKIF",
+  "upstream_nid": 1794040608602,
+  "status": "raw",
+  "text": "Akut pankreatit değerlendirmesinde {{c1::kalıcı organ yetmezliği::Klinik tablo}} varlığı hastalığın şiddetini {{c2::ciddi pankreatit::Klinik evre}} olarak tanımlatır.",
+  "spot": "48 saatten uzun süren organ yetmezliği (kalıcı organ yetmezliği) ciddi pankreatitin ana kriteridir; enfekte nekroz da eklenirse 'kritik' pankreatit adını alır.",
+  "ayirici": [
+   {
+    "terim": "Hafif Pankreatit",
+    "aciklama": "Organ yetmezliği yok, lokal komplikasyon yok"
+   },
+   {
+    "terim": "Orta Ciddi Pankreatit",
+    "aciklama": "Geçici organ yetmezliği (< 48 saat) veya steril lokal komplikasyon"
+   },
+   {
+    "terim": "Ciddi Pankreatit",
+    "aciklama": "Kalıcı organ yetmezliği (> 48 saat)"
+   },
+   {
+    "terim": "Kritik Pankreatit",
+    "aciklama": "Kalıcı organ yetmezliği + Enfekte nekroz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-1FE3FEF2",
+  "anki_guid": "Iw{ATWRns~",
+  "upstream_nid": 1794040690880,
+  "status": "raw",
+  "text": "Akut pankreatit atağında {{c1::Morfin::Analjezik ilaç}} kullanımı {{c2::Oddi sfinkteri::Cerrahi patoloji / Yaklaşım}} üzerinde spazma yol açabileceği gerekçesiyle klasik olarak kontrendike kabul edilir.",
+  "spot": "Morfin Oddi sfinkterinde tonus artışı ve spazm oluşturarak pankreatik/biliyer drenajı bozabilir; bu nedenle meperidin, buprenorfin veya procain tercih edilebilir.",
+  "ayirici": [
+   {
+    "terim": "Morfin",
+    "aciklama": "Oddi sfinkter spazmı riski nedeniyle klasik öğretiye göre tercih edilmez."
+   },
+   {
+    "terim": "Meperidin (Dolantin)",
+    "aciklama": "Oddi sfinkterine etkisi daha az olan alternatif analjeziktir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-03F44822",
+  "anki_guid": "J<P0G:Y$]x",
+  "upstream_nid": 1794042327192,
+  "status": "raw",
+  "text": "Rektus kası lateral kenarında semilunar çizgi boyunca ve sıklıkla {{c1::arkuat çizgi::Anatomik hat}} seviyesinde gelişen interpariyetal herniye {{c2::Spigel fıtığı::Cerrahi patoloji / Yaklaşım}} adı verilir.",
+  "spot": "Eksternal oblik aponevrozunun altında interpariyetal yerleştiği için ele gelen kitle oluşturmayabilir ve tanı çoğunlukla ultrason veya BT ile konur.",
+  "ayirici": [
+   {
+    "terim": "Epigastrik fıtık",
+    "aciklama": "Linea albanın ksifoid ile göbek arasındaki defektidir."
+   },
+   {
+    "terim": "Diastasis recti",
+    "aciklama": "Gerçek fıtık kesesi içermeyen rektus ayrılmasıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-5198038C",
+  "anki_guid": "N6&TF33u;*",
+  "upstream_nid": 1794042531680,
+  "status": "raw",
+  "text": "Rektus kasının arka fasyasının olmaması nedeniyle sıklıkla interpaparyetal gelişen küçük çaplı fıtık türü {{c1::Spiegel fıtığı::Cerrahi patoloji / Yaklaşım}} olarak adlandırılır ve inkarserasyon riski yüksektir.",
+  "spot": "Rektus kılıfının arkasındaki yapısal eksiklik, aponevrotik katlantıların zayıf olduğu bölgelerde bu özel interpaparyetal fıtığın oluşumuna zemin hazırlar.",
+  "ayirici": [
+   {
+    "terim": "Lumbar fıtık",
+    "aciklama": "Grynfeltt üçgeninde oluşur."
+   },
+   {
+    "terim": "Obturator fıtık",
+    "aciklama": "Howship-Romberg bulgusu ile karakterizedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-104B91B6",
+  "anki_guid": "qvVl2z~$Xu",
+  "upstream_nid": 1794042531885,
+  "status": "raw",
+  "text": "Akut hemorajik pankreatitte bel ve göbek çevresinde gelişen ekimotik alanlar sırasıyla {{c1::Grey Turner bulgusu::Cerrahi patoloji / Yaklaşım}} ve {{c2::Cullen bulgusu::Cerrahi patoloji / Yaklaşım}} olarak tanımlanır.",
+  "spot": "Retroperitoneal alandan sızan kanın fasya planları boyunca cilt yüzeyine ulaşması sonucunda tipik renk değişiklikleri oluşur.",
+  "ayirici": [
+   {
+    "terim": "Fothergill bulgusu",
+    "aciklama": "Rektus hematomunda pozitiftir."
+   },
+   {
+    "terim": "Kehr bulgusu",
+    "aciklama": "Hemoperitonda sol omuza yansıyan ağrıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-FB45A2F7",
+  "anki_guid": "AOZS5@mG9O",
+  "upstream_nid": 1794042634455,
+  "status": "raw",
+  "text": "Perfore apandisit veya anastomoz kaçağı gibi durumlarda, cerrahi operasyondan bir hafta sonra ortaya çıkan ateş tablosunda öncelikle {{c1::intraabdominal apse::Komplikasyon}} düşünülmelidir.",
+  "spot": "Geç dönem batın içi enfeksiyonlar genellikle lokalize abseler veya anastomoz kaçaklarına bağlı gelişir.",
+  "ayirici": [
+   {
+    "terim": "Atelektazi",
+    "aciklama": "İlk 24 saatte görülür"
+   },
+   {
+    "terim": "Üriner sistem enfeksiyonu",
+    "aciklama": "3-5 günde görülür"
+   }
+  ],
+  "kodlama": "1 haftadan sonra ateş = Apse / Kaçak",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-F62D8398",
+  "anki_guid": "P@cb1sU{Z[",
+  "upstream_nid": 1794060390394,
+  "status": "raw",
+  "text": "Pankreas travmalarında mortalite ve morbiditeyi en çok etkileyen faktörlerin başında {{c1::birlikte bulunan major damar yaralanmaları::Komplikasyon}} gelirken, en sık görülen geç komplikasyon ise {{c2::fistül::Komplikasyon}} geliimidir.",
+  "spot": "Pankreasın majör vasküler yapılara komşuluğu ve enzim salgı kapasitesi komplikasyon oranını artırır.",
+  "ayirici": [
+   {
+    "terim": "Apse",
+    "aciklama": "Pankreatik sıvının enfekte olmasıyla oluşur."
+   },
+   {
+    "terim": "Psödokist",
+    "aciklama": "Sık görülen ancak en ölümcül olmayan sekredir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-983DBA37",
+  "anki_guid": "kne#}RtQz;",
+  "upstream_nid": 1794657251022,
+  "status": "raw",
+  "text": "Linea pectinata'nın üst kısmında yer alan venöz genişlemeler {{c1::internal hemoroid::Vasküler patoloji}} patolojilerini oluştururken, alt kısmındaki duyarlı dokular {{c2::eksternal hemoroid::Vasküler patoloji}} gelişimine zemin hazırlar.",
+  "spot": "Üst kısım otonom sinir sistemi ve portal sistemle ilişkiliyken, alt kısım somatik pudendal sinir dallarıyla beslenir ve ağrıya duyarlıdır.",
+  "ayirici": [
+   {
+    "terim": "İnternal hemoroid",
+    "aciklama": "Ağrısız, kolumnar epitel örtülü üst segment"
+   },
+   {
+    "terim": "Eksternal hemoroid",
+    "aciklama": "Ağrılı, çok katlı yassı epitel örtülü alt segment"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::06. Akut Apandisit, Kolon, Rektum ve Anal Bölge Cerrahisi::02. Anorektal Hastalıklar (Hemoroid, Anal Fissür, Perianal Apse ve Fistül)",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::06_Akut_Apandisit_Kolon_Rektum_ve_Anal_Bölge_Cerrahisi::02_Anorektal_Hastalıklar_Hemoroid_Anal_Fissür_Perianal_Apse_ve_Fistül"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

@@ -1,0 +1,3194 @@
+[
+ {
+  "id": "TK-DAH-26B8AC74",
+  "anki_guid": "gE2^GA&=K3",
+  "upstream_nid": 1793887284905,
+  "status": "raw",
+  "text": "Akut kolesistit tablosundaki bir hastada lökosit sayısının 20.000/mm³ seviyesinin üzerine çıkması öncelikle {{c1::gangrenöz kolesistit::Komplikasyon / Klinik Tablo}} gibi komplike bir süreci akla getirmelidir.",
+  "spot": "Komplike olmamış akut kolesistitte lökositoz genellikle 12.000-15.000/mm³ civarındadır. İşaretli yüksek lökositoz (>15.000-20.000/mm³) doku nekrozu (gangren), ampiyem veya perforasyon göstergesidir.",
+  "ayirici": [
+   {
+    "terim": "Biliyer kolik",
+    "aciklama": "Ağrı geçicidir, lökositoz ve inflamasyon bulgusu yoktur."
+   },
+   {
+    "terim": "Gangrenöz kolesistit",
+    "aciklama": "İskemi ve nekroz nedeniyle yüksek lökositoz ve peritoneal irritasyon ile seyreder."
+   },
+   {
+    "terim": "Kolesterolozis",
+    "aciklama": "Safra kesesi duvarında lipid birikimidir, akut inflamasyon yapmaz."
+   }
+  ],
+  "kodlama": ">20 bin lökosit = Dokuda gangren/nekroz",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::01_Hücre_Hasarı_İnflamasyon_Onarım_ve_Hemodinamik_Bozukluklar::01_Hücresel_Adaptasyonlar_Hücre_Hasarı_Nekroz_Apoptoz_ve_Birikimler",
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A4A1FC1F",
+  "anki_guid": "x&(p<l1u@W",
+  "upstream_nid": 1793887574722,
+  "status": "raw",
+  "text": "Asemptomatik safra kesesi taşlarında; porselen safra kesesi, taş boyutunun 3 cm'den büyük olması veya safra kesesi kanseri riskini artıran durumlar {{c1::profilaktik kolesistektomi::Cerrahi Endikasyon}} için mutlak gerekçedir.",
+  "spot": "Kanser gelişme riski veya komplikasyon potansiyeli yüksek olan asemptomatik taşlarda cerrahi profilaksi uygulanır.",
+  "ayirici": [
+   {
+    "terim": "İTP",
+    "aciklama": "Kolesistektomi endikasyonu değildir."
+   },
+   {
+    "terim": "Diyabetik nöropati",
+    "aciklama": "Kolesistektomi endikasyonudur."
+   }
+  ],
+  "kodlama": "Porselen safra kesesi = Kanser riski.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-00DDBEE8",
+  "anki_guid": "ERsZ=0pcrZ",
+  "upstream_nid": 1793891074911,
+  "status": "raw",
+  "text": "Safra kesesi duvarında gaz varlığı ve perikolesistik sıvı ile karakterize, özellikle diyabetik hastalarda mortalitesi yüksek olan tablo {{c1::amfizematöz kolesistit::Klinik tanı / Belirteç / Tedavi}} olarak adlandırılır.",
+  "spot": "Gaz üreten mikroorganizmaların (Clostridium, E. coli) safra kesesi duvarına invazyonu ve iskemi sonucu gelişen nekrotizan kolesistit formudur.",
+  "ayirici": [
+   {
+    "terim": "Piyojenik apse",
+    "aciklama": "Karaciğer parankiminde lokalize enfeksiyon"
+   },
+   {
+    "terim": "Mirizzi sendromu",
+    "aciklama": "Sistik kanal taşının ana hepatik kanala basısı"
+   }
+  ],
+  "kodlama": "Diyabetik + Gaz = Amfizematöz",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A9FE61AD",
+  "anki_guid": "pcB0KwVXvz",
+  "upstream_nid": 1793891799609,
+  "status": "raw",
+  "text": "Kronik kolesistit öyküsü olan yaşlı bir hastada gelişen mekanik ince barsak tıkanıklığı tablosunda, safra kesesinin ultrasonografide izlenememesi {{c1::safra taşı ileusu::Klinik tanı / Belirteç / Tedavi}} lehinedir.",
+  "spot": "Safra taşı ileusu, kolesistoenterik fistül yoluyla taşınan taşın ileoçekal valvi tıkamasıdır.",
+  "ayirici": [
+   {
+    "terim": "İntussusepsiyon",
+    "aciklama": "Barsağın kendi içine girmesi, çocuklarda daha sıktır."
+   },
+   {
+    "terim": "Volvulus",
+    "aciklama": "Barsağın kendi etrafında dönmesi, tıkanıklık yapar."
+   }
+  ],
+  "kodlama": "Rigler triadı: Pnömobili, ektopik taş, barsak tıkanıklığı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-4E9D7D81",
+  "anki_guid": "c8iSBZWI0*",
+  "upstream_nid": 1793894195053,
+  "status": "raw",
+  "text": "Caroli hastalığı, {{c1::intrahepatik safra yollarının kistik dilatasyonu::Hepatobiliyer patoloji}} ile karakterize olup, sıklıkla otozomal resesif polikistik böbrek hastalığı ile birliktelik gösterir.",
+  "spot": "İntrahepatik safra yollarının kistik genişlemesi, tekrarlayan kolanjit ve taş oluşumuna neden olur.",
+  "ayirici": [
+   {
+    "terim": "Koledok kisti",
+    "aciklama": "Ekstrahepatik safra yollarının dilatasyonu ile karakterizedir."
+   },
+   {
+    "terim": "Polikistik böbrek",
+    "aciklama": "Caroli ile sık birliktelik gösteren renal patoloji."
+   }
+  ],
+  "kodlama": "Caroli = Kistik dilatasyon + Tekrarlayan kolanjit.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A21485C5",
+  "anki_guid": "t;hiX|B-_!",
+  "upstream_nid": 1793897896220,
+  "status": "raw",
+  "text": "Akut kolesistit tanısında ultrasonografide en spesifik bulgular duvar kalınlaşması ve {{c1::perikolesistik sıvı::Radyolojik Bulgular}} varlığıdır.",
+  "spot": "Safra kesesi duvarındaki inflamasyon ve ödem, ultrasonografide hipoekoik alanlar olarak izlenir.",
+  "ayirici": [
+   {
+    "terim": "Frigyalı şapkası",
+    "aciklama": "Anatomik varyasyon"
+   },
+   {
+    "terim": "Safra kesesi taşı",
+    "aciklama": "Kolesistiti tek başına kanıtlamaz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-EDA49F7F",
+  "anki_guid": "G3aHpVfJc",
+  "upstream_nid": 1793897896230,
+  "status": "raw",
+  "text": "Gerçek dalak kistlerinin tanısında ve tedavi planlamasında sadece ultrasonografi yeterli olmayıp, {{c1::bilgisayarlı tomografi::Görüntüleme}} gereklidir.",
+  "spot": "Kistin karakteri, çevre organlarla ilişkisi ve solid komponent varlığı BT ile daha iyi değerlendirilir.",
+  "ayirici": [
+   {
+    "terim": "Asemptomatik",
+    "aciklama": "Küçük kistlerde sık görülür"
+   },
+   {
+    "terim": "Sol omuz ağrısı",
+    "aciklama": "Diyafram irritasyonu (Kehr bulgusu)"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-433AEE26",
+  "anki_guid": "rA}|cCy~s3",
+  "upstream_nid": 1793898010959,
+  "status": "raw",
+  "text": "Ekstrahepatik safra yollarının fusiform veya kistik dilatasyonu ile karakterize, en sık görülen koledok kisti tipi {{c1::Tip I::Sınıflandırma}} olarak tanımlanır.",
+  "spot": "Pankreatikobiliyer kanal birleşim anomalisi sonucu safra yolu duvarında zayıflık.",
+  "ayirici": [
+   {
+    "terim": "İlgili Ayırıcı Kavram 1",
+    "aciklama": "Tip II (Divertiküler)"
+   },
+   {
+    "terim": "İlgili Ayırıcı Kavram 2",
+    "aciklama": "Tip III (Koledokosel)"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::03_Karaciğer_Safra_Yolları_Pankreas_Dalak_ve_Periton",
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-41607969",
+  "anki_guid": "N#2!8/8Zz6",
+  "upstream_nid": 1793898010966,
+  "status": "raw",
+  "text": "Safra yolu girişimleri sonrası gelişen sarılık, sağ üst kadran ağrısı ve gastrointestinal kanama (melena) triadı {{c1::Hemobilia::Klinik Tablo}} varlığını düşündürür.",
+  "spot": "Safra yollarındaki vasküler hasar, kanın safra yollarına akarak gastrointestinal kanamaya yol açmasıdır.",
+  "ayirici": [
+   {
+    "terim": "Kolanjit",
+    "aciklama": "Ateş, sarılık ve sağ üst kadran ağrısı (Charcot)."
+   },
+   {
+    "terim": "Hemobilia",
+    "aciklama": "Charcot triadı üzerine melena eklenmesi ile ayrılır."
+   }
+  ],
+  "kodlama": "Hemobilia = Charcot triadı + Melena.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-3A788B26",
+  "anki_guid": "Hx,}tk.ju2",
+  "upstream_nid": 1793898215130,
+  "status": "raw",
+  "text": "Ciddi komorbiditesi olan ve cerrahi riski yüksek (ASA-4) hastalarda gelişen akalkülöz kolesistitte ilk tercih edilen tedavi {{c1::perkütan kolesistostomi::Girişimsel İşlem}} yöntemidir.",
+  "spot": "Perkütan kolesistostomi, cerrahiyi kaldıramayacak kadar ağır hastalarda safra kesesini dekomprese eder.",
+  "ayirici": [
+   {
+    "terim": "Kolesistektomi",
+    "aciklama": "Sağlıklı hastalarda altın standart tedavi yöntemidir."
+   },
+   {
+    "terim": "ERCP",
+    "aciklama": "Koledok taşı varlığında tercih edilen girişimdir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-1DCD12A6",
+  "anki_guid": "NmX=]057XH",
+  "upstream_nid": 1793898362424,
+  "status": "raw",
+  "text": "Kolesterol taşları genellikle {{c1::radyolüsent::Klinik tanı / Belirteç / Tedavi}} oldukları için direkt grafide görülmezler.",
+  "spot": "Safra içeriğindeki kolesterolün aşırı doygunluğu taş oluşumunu tetikler.",
+  "ayirici": [
+   {
+    "terim": "Siyah taşlar",
+    "aciklama": "Hemolitik hastalıklar"
+   },
+   {
+    "terim": "Kahverengi taşlar",
+    "aciklama": "Biliyer enfeksiyon ve staz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-72CB8D5F",
+  "anki_guid": "E8gk[g-*GE",
+  "upstream_nid": 1793898362432,
+  "status": "raw",
+  "text": "ERCP sonrası en sık görülen ciddi komplikasyonlardan biri {{c1::pankreatit::Komplikasyon}}tir.",
+  "spot": "İşlem sırasında papilla girişinde yapılan manipülasyonlar pankreas kanalında ödeme yol açar.",
+  "ayirici": [
+   {
+    "terim": "Sfinkterotomi",
+    "aciklama": "Kanama riski taşır"
+   },
+   {
+    "terim": "Stentleme",
+    "aciklama": "Malign biliyer obstrüksiyonlarda palyasyon sağlar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-7BD89050",
+  "anki_guid": "lI&Q*+3;BL",
+  "upstream_nid": 1793899192002,
+  "status": "raw",
+  "text": "Safra kesesi taşlarına bağlı yansıyan ağrı, genellikle {{c1::T7-T9::Segment / Kranial seviye}} spinal segmentleri üzerinden hissedilir.",
+  "spot": "Safra kesesi ağrısı, viseral sinirler aracılığıyla T7-T9 dermatomlarına yansır. Bu nedenle ağrı genellikle sağ hipokondrium veya epigastriumda hissedilir.",
+  "ayirici": [
+   {
+    "terim": "Apandisit ağrısı",
+    "aciklama": "T10 dermatomu (periumbilikal bölge)."
+   },
+   {
+    "terim": "Miyokard infarktüsü",
+    "aciklama": "T1-T5 dermatomları (sol kol ve göğüs)."
+   }
+  ],
+  "kodlama": "Safra kesesi (T7-T9) = Epigastrik/Sağ hipokondrium; Apandisit (T10) = Umbilikal.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A23FCA3E",
+  "anki_guid": "q)y05!xM-t",
+  "upstream_nid": 1794005941923,
+  "status": "raw",
+  "text": "Benign biliyer obstrüksiyonların en sık nedeni {{c1::koledokolitiazis::Hepatobiliyer Patoloji}} olup, bu durum genellikle {{c2::safra taşları::Etiyoloji}} kaynaklıdır.",
+  "spot": "Safra taşlarının safra yollarına düşmesi sonucu mekanik tıkanıklık oluşur.",
+  "ayirici": [
+   {
+    "terim": "Kolanjit",
+    "aciklama": "Obstrüksiyonun komplikasyonudur."
+   },
+   {
+    "terim": "Akut kolesistit",
+    "aciklama": "Safra kesesi iltihabıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::03_Karaciğer_Safra_Yolları_Pankreas_Dalak_ve_Periton",
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-EBD60838",
+  "anki_guid": "N^k?W@?t.k",
+  "upstream_nid": 1794012451652,
+  "status": "raw",
+  "text": "Santral venöz kateter takılması sürecinde ortaya çıkabilen teknik komplikasyonlar arasında {{c1::pnömotoraks::Teknik Komplikasyon}} ve {{c2::subklavyen arter yaralanması::Vasküler Komplikasyon}} yer alırken karaciğer yağlanması yer almaz.",
+  "spot": "Pnömotoraks ve damar yaralanmaları doğrudan girişim sırasında mekanik hasarla oluşurken, karaciğer yağlanması metabolik bir sorundur.",
+  "ayirici": [
+   {
+    "terim": "Karaciğer yağlanması",
+    "aciklama": "Uzun süreli TPN metabolik sonucudur"
+   },
+   {
+    "terim": "Hava embolisi",
+    "aciklama": "Kateter teknik komplikasyonudur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-760404DB",
+  "anki_guid": "M/Qlk1z3Xs",
+  "upstream_nid": 1794012961798,
+  "status": "raw",
+  "text": "Ampullayı içine alan proksimal pankreas transeksiyonu veya yaralanması {{c1::Evre IV::Cerrahi patoloji / Yaklaşım}} olarak sınıflandırılır.",
+  "spot": "Pankreas yaralanmalarının evrelemesi, cerrahi stratejiyi ve prognozu belirler.",
+  "ayirici": [
+   {
+    "terim": "Grade II",
+    "aciklama": "Duktal yaralanma veya doku kaybı olmayan majör laserasyon"
+   },
+   {
+    "terim": "Distal rezeksiyon",
+    "aciklama": "Genellikle Grade III yaralanmalarda düşünülür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-A8B344E3",
+  "anki_guid": "f4&ZKZsj7}",
+  "upstream_nid": 1794014671784,
+  "status": "raw",
+  "text": "Vagal denervasyonun postgastrektomi döneminde uzun vadede artmış insidansla ilişkilendirdiği safra sistemi patolojisi {{c1::safra kesesi taşları::Biliyer Patoloji}} olmaktadır.",
+  "spot": "Safra kesesi motilitesinin bozulması ve staz lithogenez riskini belirgin şekilde artırır.",
+  "ayirici": [
+   {
+    "terim": "Koledokolitiazis",
+    "aciklama": "Genellikle sekonder gelişir."
+   },
+   {
+    "terim": "Akut Kolesistit",
+    "aciklama": "Taş komplikasyonudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-D7A60E3A",
+  "anki_guid": "zaxy0VJ(:Y",
+  "upstream_nid": 1794015241766,
+  "status": "raw",
+  "text": "Safra taşı ileusu patofizyolojisinde en sık görülen geçiş yolu kolesistoenterik fistül olup, taşın en sık takıldığı yer {{c1::terminal ileum::Anatomik bölge}} iken, duodenum veya pilorda sıkışmasıyla oluşan tablo {{c2::Bouveret sendromu::Klinik sendrom}} olarak adlandırılır.",
+  "spot": "Kolesistoduodenal fistül yoluyla gastrointestinal sisteme geçen büyük safra taşları ince bağırsak lümenini tıkadığında mekanik obstrüksiyona neden olur.",
+  "ayirici": [
+   {
+    "terim": "Bouveret sendromu",
+    "aciklama": "Taşın duodenum veya pilorda takılmasıdır"
+   },
+   {
+    "terim": "Enterolitotomi",
+    "aciklama": "Distal yerleşimli safra taşlarında cerrahi tedavidir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::02_Mide_İnce_Bağırsaklar_Kolon_Apendiks_ve_Rektum",
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-48BA5767",
+  "anki_guid": "i73VMt14-t",
+  "upstream_nid": 1794015301789,
+  "status": "raw",
+  "text": "Karaciğın sağ ve sol lobunu ayıran, suprahepatik vena kava ile safra kesesi fundusunun alt kenarını birleştiren hayali çizgiye {{c1::Cantlie çizgisi::Cerrahi patoloji / Yaklaşım}} adı verilir.",
+  "spot": "Bu çizgi karaciğerin fonksiyonel sağ ve sol lobunu birbirinden ayırır.",
+  "ayirici": [
+   {
+    "terim": "Falciform ligaman",
+    "aciklama": "Anatomik olarak sola yakın ayırır"
+   },
+   {
+    "terim": "Cantlie çizgisi",
+    "aciklama": "Fonksiyonel sınır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-4C6E7B3B",
+  "anki_guid": "mOi.Y4;{oT",
+  "upstream_nid": 1794015301799,
+  "status": "raw",
+  "text": "Hepatoduodenal ligaman içerisinde yer alan portal triad yapısı {{c1::portal ven, hepatik arter ve ana safra kanalı::Arter}} elemanlarından oluşmaktadır.",
+  "spot": "Portal triad, hepatoduodenal ligaman içinde seyreden üç ana yapıdan oluşmaktadır.",
+  "ayirici": [
+   {
+    "terim": "Hepatik venler",
+    "aciklama": "Portal triadın parçası değildir, doğrudan VCI'ya açılır."
+   },
+   {
+    "terim": "Safra kanalları",
+    "aciklama": "Portal triadın en anteriorunda yer alır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-713CCDEB",
+  "anki_guid": "CLTN.ZGvPl",
+  "upstream_nid": 1794015512230,
+  "status": "raw",
+  "text": "Safra kesesinin infindibulum bölgesine verilen özel anatomik isim {{c1::Hartmann poşu::Cerrahi patoloji / Yaklaşım}} olup, taş sıkışmasının en sık görüldüğü yerlerden biridir.",
+  "spot": "Safra kesesi fundus, korpus, boyun ve infindibulum olmak üzere 4 kısımdan oluşur; infindibulumdaki genişleme Hartmann poşunu oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Fundus",
+    "aciklama": "Safra kesesinin en distal kör ucudur"
+   },
+   {
+    "terim": "Sistik kanal",
+    "aciklama": "Koledok ile keseyi birleştirir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-2106097D",
+  "anki_guid": "ACnaWg,F.A",
+  "upstream_nid": 1794015512234,
+  "status": "raw",
+  "text": "Laporoskopik kolesistektomi sonrası sarılık ve peritoneal irritasyon bulgularıyla başvuran hastada öncelikle uygulanması gereken görüntüleme yöntemi {{c1::transabdominal ultrasonografi::Görüntüleme}} veya endoskopik kolanjiyopankreatografidir.",
+  "spot": "Safra yolu yaralanmaları veya kaçak şüphesinde erken dönemde USG ile koledok çapı ve sıvı koleksiyonları değerlendirilir.",
+  "ayirici": [
+   {
+    "terim": "Biyokimyasal testler",
+    "aciklama": "Tanı koydurucu tek başına yetmez"
+   },
+   {
+    "terim": "Direkt grafi",
+    "aciklama": "Biliyer komplikasyonlarda yetersizdir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::03_Karaciğer_Safra_Yolları_Pankreas_Dalak_ve_Periton",
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-C48B4400",
+  "anki_guid": "h{D~<Si`pq",
+  "upstream_nid": 1794015541768,
+  "status": "raw",
+  "text": "Asemptomatik {{c1::kolesistit::Cerrahi patoloji / Yaklaşım}} veya safra taşı durumunda, hastada {{c2::idiopatik trombositopenik purpuranın::Cerrahi patoloji / Yaklaşım}} bulunması durumunda rutin profilaktik kolesistektomi endikasyonu yoktur.",
+  "spot": "Asemptomatik safra kesesi taşlarında cerrahi endikasyonlar belirli yüksek risk durumları ile sınırlıdır; ITP varlığı bunlardan biri değildir.",
+  "ayirici": [
+   {
+    "terim": "Safra kesesi kanseri",
+    "aciklama": "Kesin cerrahi endikasyonudur."
+   },
+   {
+    "terim": "Diyabetik hastalar",
+    "aciklama": "Asemptomatik olsa dahi erken cerrahi düşünülebilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-CF120E4A",
+  "anki_guid": "z[iR98O@CX",
+  "upstream_nid": 1794015541772,
+  "status": "raw",
+  "text": "Tüm gastrointestinal sistem enfeksiyonlarında ve kolesistektomi sonrası gelişen en sık intraabdominal enfeksiyon etkeni {{c1::Escherichia coli::Cerrahi patoloji / Yaklaşım}} olarak bilinir.",
+  "spot": "GİS florasının en baskın gram-negatif aerobu olan enterik bakteri, biliyer enfeksiyonların da ana sorumlusudur.",
+  "ayirici": [
+   {
+    "terim": "Bacteroides fragilis",
+    "aciklama": "Anaerobik etkendir."
+   },
+   {
+    "terim": "Pseudomonas aeruginosa",
+    "aciklama": "Genellikle hastane enfeksiyonlarında görülür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-80881014",
+  "anki_guid": "KBI1U*6g5f",
+  "upstream_nid": 1794015541782,
+  "status": "raw",
+  "text": "Akut kolesistit tablosundan şüphelenilen bir hastada tanı doğrulamak ve anatomik değerlendirme yapmak için ilk tercih edilen modalite {{c1::ultrasonografi::Görüntüleme}} yöntemidir.",
+  "spot": "Ultrasonografi, safra kesesi duvar kalınlaşması, taş varlığı ve sonografik Murphy bulgusunu yüksek doğrulukla gösterir.",
+  "ayirici": [
+   {
+    "terim": "Bilgisayarlı tomografi",
+    "aciklama": "Komplikasyon ve apse şüphesinde ikinci basamaktır."
+   },
+   {
+    "terim": "Direkt grafi",
+    "aciklama": "Genellikle gaz veya kalsifikasyonlar için kullanılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-462C8095",
+  "anki_guid": "cAAe{n&,X#",
+  "upstream_nid": 1794015541786,
+  "status": "raw",
+  "text": "Safra kesesinin infindibulum veya hartman poşuna yerleşen taşın koledoka dıştan bası yapması sonucu oluşan sarılık tablosuna {{c1::Mirizzi sendromu::Klinik tablo / Hastalık}} adı verilir.",
+  "spot": "Mekanik dış bası ve lokal inflamasyon ana hepatik kanalda darlık ve obstrüktif sarılığa neden olur.",
+  "ayirici": [
+   {
+    "terim": "Murphy bulgusu",
+    "aciklama": "Akut kolesistitte görülen hassasiyet testidir."
+   },
+   {
+    "terim": "Courvoisier belirtisi",
+    "aciklama": "Ağrısız büyük safra kesesi ve sarılıktır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::03_Karaciğer_Safra_Yolları_Pankreas_Dalak_ve_Periton",
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-769C9244",
+  "anki_guid": "Q,_67:mo;d",
+  "upstream_nid": 1794015541796,
+  "status": "raw",
+  "text": "Genel durumu çok bozuk ve cerrahiyi kaldıramayacak akut kolesistit hastalarında acil girişim olarak {{c1::perkütan kolesistostomi::Girişim}} kateteri uygulanır.",
+  "spot": "Lokal anestezi eşliğinde USG rehberliğinde keseye girilerek enfekte safranın drenajı sağlanır.",
+  "ayirici": [
+   {
+    "terim": "Acil kolesistektomi",
+    "aciklama": "Cerrahi riski düşük olan stabil hastalarda tercih edilir."
+   },
+   {
+    "terim": "Endoskopik sfinkterotomi",
+    "aciklama": "Koledok taşlarında önceliklidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-2855548E",
+  "anki_guid": "B{2|5NV,h>",
+  "upstream_nid": 1794015541800,
+  "status": "raw",
+  "text": "Akut kolesistit seyrinde nadir görülen ve sıklıkla {{c1::Clostridium species::Cerrahi patoloji / Yaklaşım}} gibi gaz üreten mikroorganizmaların neden olduğu tabloya {{c2::amfizematöz kolesistit::Cerrahi patoloji / Yaklaşım}} denir.",
+  "spot": "Kesede gaz formasyonu ile karakterize olup yüksek perforasyon riski nedeniyle acil cerrahi gerektirir.",
+  "ayirici": [
+   {
+    "terim": "Akut safra taşı ileusu",
+    "aciklama": "Taşın bağırsak tıkanıklığı yapmasıdır."
+   },
+   {
+    "terim": "Kolanjiyokarsinom",
+    "aciklama": "Safra yolu malignitesidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-45CB5194",
+  "anki_guid": "O;sFH~(}?+",
+  "upstream_nid": 1794015571744,
+  "status": "raw",
+  "text": "Akut kolesistit tablosunda hastanın safra kesesi lümeninde veya duvarında gaz izlenmesi durumunda akla gelen öncelikli tanı {{c1::amfizematöz kolesistit::Cerrahi patoloji / Yaklaşım}} olarak bilinir.",
+  "spot": "Amfizematöz kolesistit genellikle diyabetik hastalarda daha sık görülen, gaz üreten mikroorganizmaların neden olduğu ağır bir kolesistit formudur.",
+  "ayirici": [
+   {
+    "terim": "Gangrönöz kolesistit",
+    "aciklama": "Duvar nekrozu ile karakterizedir"
+   },
+   {
+    "terim": "Biliyer kolik",
+    "aciklama": "Geçici obstrüksiyona bağlıdır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-32E2566A",
+  "anki_guid": "QgTH3Ro)S*",
+  "upstream_nid": 1794015571748,
+  "status": "raw",
+  "text": "Akut kolesistit atağı bulunan {{c1::diyabet mellitus::Hasta Grubu}} hastalarında mortaliteyi azaltmak ve komplikasyonları önlemek amacıyla {{c2::erken dönem kolesistektomi::Cerrahi patoloji / Yaklaşım}} uygulamak daha uygundur.",
+  "spot": "Diyabetik hastalarda iskemi ve amfizematöz kolesistit gelişme riski çok yüksek olduğundan erken cerrahi hayat kurtarıcıdır.",
+  "ayirici": [
+   {
+    "terim": "Kronik böbrek yetmezliği",
+    "aciklama": "Doğrudan erken cerrahi endikasyonu değildir"
+   },
+   {
+    "terim": "Hemofili",
+    "aciklama": "Koagülasyon bozukluğudur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-D584DBC6",
+  "anki_guid": "iakG/%959A",
+  "upstream_nid": 1794015571753,
+  "status": "raw",
+  "text": "Hiçbir safra yolları cerrahisi öyküsü olmayan bir hastada direkt batın grafisinde safra yollarında hava görülmesi durumu {{c1::pnömobili::Cerrahi patoloji / Yaklaşım}}, en olası neden ise {{c2::bilioenterik fistüller::Cerrahi patoloji / Yaklaşım}} olarak değerlendirilir.",
+  "spot": "Safra kesesinden bağırsaklara taş erozyonu ile geçen fistüller safra ağacına hava geçişine neden olur.",
+  "ayirici": [
+   {
+    "terim": "Kronik kolesistit",
+    "aciklama": "Pnömobili yapmaz"
+   },
+   {
+    "terim": "Safra yolları karsinomu",
+    "aciklama": "Kitle lezyonudur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::03_Karaciğer_Safra_Yolları_Pankreas_Dalak_ve_Periton",
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-9034543C",
+  "anki_guid": "y<g*(_W@p5",
+  "upstream_nid": 1794015571758,
+  "status": "raw",
+  "text": "Safra taşının duodenumu erode ederek bağırsak lumenine geçmesi ve bağırsak tıkanıklığı yapması tablosuna {{c1::safra taşı ileusu::Cerrahi patoloji / Yaklaşım}} denir ve en sık tıkandığı yer {{c2::terminal ileum::Anatomik Bölge}} olarak izlenir.",
+  "spot": "Bilioenterik fistül yoluyla sindirim kanalına geçen büyük safra taşları genellikle ince bağırsağın en dar yeri olan terminal ileumda tıkanıklık yapar.",
+  "ayirici": [
+   {
+    "terim": "Duodenum",
+    "aciklama": "Fistülün en sık geliştiği yerdir"
+   },
+   {
+    "terim": "Jejenum",
+    "aciklama": "Tıkanıklığın en sık görüldüğü yer değildir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::02_Mide_İnce_Bağırsaklar_Kolon_Apendiks_ve_Rektum",
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-019CD45B",
+  "anki_guid": "thvGsX$;Gu",
+  "upstream_nid": 1794015571763,
+  "status": "raw",
+  "text": "Safra taşı ileusuna bağlı mekanik intestinal obstrüksiyonda direkt karın grafisinde safra kesesinde hava olması ve mide-bağırsak sisteminde gaz sıvı seviyeleri görülmesine {{c1::Rigler triadı::Cerrahi patoloji / Yaklaşım}} adı verilir.",
+  "spot": "Pnömobili,ektoptik taş ve intestinal obstrüksiyon bulguları safra taşı ileusunun karakteristik radyolojik triadını oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Akut apandisit",
+    "aciklama": "Sağ alt kadran ağrısı yapar"
+   },
+   {
+    "terim": "Sigmoid obstrüksiyon",
+    "aciklama": "Distal kolon patolojisidir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-6C537852",
+  "anki_guid": "Is+?Sk2|QJ",
+  "upstream_nid": 1794015571772,
+  "status": "raw",
+  "text": "Koledok taşlarının kaynağı büyük oranda safra kesesi olup, primer koledok taşları sıklıkla {{c1::kahverengi pigment taşları::Taş Tipi}} yapısındadır ve koledok içinde oluşur.",
+  "spot": "Primer koledok taşları safra stazı ve enfeksiyon zemininde safra kanalı içerisinde de novo olarak gelişir.",
+  "ayirici": [
+   {
+    "terim": "Kolestektomi sonrası",
+    "aciklama": "Sekonder taş görülebilir"
+   },
+   {
+    "terim": "Safra kesesi kaynaklı",
+    "aciklama": "Sekonder taşlardır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-A7BD1751",
+  "anki_guid": "cslx(DW$o!",
+  "upstream_nid": 1794015571777,
+  "status": "raw",
+  "text": "Akut kolanjit tablosunda klinik tanıyı koymak için kullanılan klasik {{c1::Charcot triadı::Klinik Belirti}}; ateş, sarılık ve {{c2::sağ üst kadran ağrısı::Klinik Belirti}} semptomlarından oluşur.",
+  "spot": "Safra yolu basıncının artması ve bakteriyel proliferasyon klasik Charcot triadının ortaya çıkmasına neden olur.",
+  "ayirici": [
+   {
+    "terim": "Hipotansiyon",
+    "aciklama": "Pentad bulgusudur"
+   },
+   {
+    "terim": "Bilinç bulanıklığı",
+    "aciklama": "Pentad bulgusudur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-101B5649",
+  "anki_guid": "x}y?`xK(5s",
+  "upstream_nid": 1794015571782,
+  "status": "raw",
+  "text": "Akut süpüratif kolanjitte Charcot triadına ek olarak şok ve nörolojik bulguların (mental durum değişikliği) eklenmesiyle oluşan tabloya {{c1::Reynold pentadı::Klinik Belirti}} adı verilir.",
+  "spot": "Reynold pentadı hayatı tehdit eden obstrüktif kolanjit ve sepsis tablosunu gösteren acil müdahale gerektiren bir durumdur.",
+  "ayirici": [
+   {
+    "terim": "Sadece ateş ve sarılık",
+    "aciklama": "Kolanjit için yetersizdir"
+   },
+   {
+    "terim": "Sadece ağrı",
+    "aciklama": "Biliyer kolik bulgusudur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::08_Nöroanatomi_Merkezi_Sinir_Sistemi::04_Serebral_Korteks_Brodmann_Limbik_Sistem_ve_Beyin_Damarları",
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-DA0FB825",
+  "anki_guid": "y>Hc}(<r|C",
+  "upstream_nid": 1794015571786,
+  "status": "raw",
+  "text": "Koledokolithiazis tanısı kesinleşen ve koledok distalinde milimetrik taşlar saptanan hastada ilk aşamada en uygun tedavi yaklaşımı {{c1::Endoskopik retrograd kolanjiyopankreatografi::Girişimsel Yöntem}} uygulamaktır.",
+  "spot": "ERCP ve sfinkterotomi yapılarak koledok taşları temizlenir, ardından elektif kolesistektomi planlanır.",
+  "ayirici": [
+   {
+    "terim": "Perkütan kolesistostomi",
+    "aciklama": "Akut kolesistit içindir"
+   },
+   {
+    "terim": "Laparoskopik koledok eksplorasyonu",
+    "aciklama": "Alternatif cerrahidir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::03_Karaciğer_Safra_Yolları_Pankreas_Dalak_ve_Periton",
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-D5F137D6",
+  "anki_guid": "Cc%kx&(%3b",
+  "upstream_nid": 1794015571791,
+  "status": "raw",
+  "text": "Tıkanma sarılılığına ve akut kolanjite en sık neden olan etiyolojik faktör {{c1::safra taşları::Etiyoloji}} olarak karşımıza çıkmaktadır.",
+  "spot": "Koledokolithiazis safra akımını engelleyerek staza ve bunu takiben bakteriyel kolanjite zemin hazırlar.",
+  "ayirici": [
+   {
+    "terim": "Benign darlıklar",
+    "aciklama": "Daha nadir nedenlerdir"
+   },
+   {
+    "terim": "Parazitler",
+    "aciklama": "Endemik bölgelerde görülür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::03_Karaciğer_Safra_Yolları_Pankreas_Dalak_ve_Periton",
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-9FAE1EAE",
+  "anki_guid": "kPh:wseHql",
+  "upstream_nid": 1794040418385,
+  "status": "raw",
+  "text": "Klasik {{c1::Charcot üçlemesi::Klinik triad}} (sağ üst kadran ağrısı, sarılık ve ateş) ile başvuran bir hastada akut kolanjite yol açan en sık etiyolojik neden {{c2::koledokolitiazis::Etiyolojik faktör}} olarak saptanır.",
+  "spot": "Koledok içi taş obstrüksiyonu safra stazına neden olur ve bakteriyel proliferasyonu tetikleyerek kolanjit tablosunu oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Charcot Üçlemesi",
+    "aciklama": "Ağrı, Sarılık, Ateş"
+   },
+   {
+    "terim": "Reynold Pentadı",
+    "aciklama": "Charcot + Konfüzyon ve Septik Şok"
+   }
+  ],
+  "kodlama": "Charcot üçlemesi + genişlemiş koledok gördüğünde ilk olarak koledokolitiazise bağlı kolanjit düşün.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::03_Karaciğer_Safra_Yolları_Pankreas_Dalak_ve_Periton",
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-7FEB94A7",
+  "anki_guid": "g*y,bi1]fT",
+  "upstream_nid": 1794040418397,
+  "status": "raw",
+  "text": "Akut kolanjit tablosundaki bir hastanın safra kültüründe en sık {{c1::Escherichia coli::Cerrahi patoloji / Yaklaşım}} izole edilir ve tedavide temel yaklaşım {{c2::endoskopik biliyer dekompresyon::Tedavi yöntemi}} uygulanmasıdır.",
+  "spot": "Safra yolundaki obstrüksiyona sekonder olarak gelişen Gram-negatif basillerin enfeksiyonu, ERCP ve sfinkterotomi ile basınç düşürülerek tedavi edilir.",
+  "ayirici": [
+   {
+    "terim": "Biliyoenterik Anastomoz Öyküsü",
+    "aciklama": "Kolanjit için bağımsız bir risk faktörüdür."
+   },
+   {
+    "terim": "İzolasyon",
+    "aciklama": "Safra kültürlerinde en sık izole edilen izolat E. coli'dir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-0C41F115",
+  "anki_guid": "HOB*Ue:@IC",
+  "upstream_nid": 1794040418407,
+  "status": "raw",
+  "text": "Akut kolesistit tanısı alan hastada tabloya {{c1::amfizematöz kolesistit::Komplikasyon}} veya {{c2::safra kesesi perforasyonu::Komplikasyon}} eşlik ettiğinde ilk 24-72 saat içinde acil kolesistektomi yapılması şarttır.",
+  "spot": "Doku nekrozu veya gaz oluşturan organizmaların varlığı sistemik sepsis ve serbest perforasyon riskini artırdığı için geciktirilmeden cerrahiye alınmalıdır.",
+  "ayirici": [
+   {
+    "terim": "Acil Kolesistektomi",
+    "aciklama": "Perforasyon, amfizematöz kolesistit, ampiyem, gangrenöz kolesistit"
+   },
+   {
+    "terim": "Elektif Kolesistektomi",
+    "aciklama": "Semptomatik kolelitiazis"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-9CEB8542",
+  "anki_guid": "ov;SGi4nCg",
+  "upstream_nid": 1794040418422,
+  "status": "raw",
+  "text": "Açık tekniğe göre {{c1::laparoskopik kolesistektomi::Cerrahi yöntem}} uygulamasında hastanın iyileşme süresi kısa olsa da {{c2::safra kanalı yaralanma::Komplikasyon}} riski belirgin şekilde daha yüksektir.",
+  "spot": "Laparoskopide iki boyutlu görüntüleme ve anatomik varyasyonların yanı sıra inflamasyon varlığı iatrojenik yaralanma riskini artırır.",
+  "ayirici": [
+   {
+    "terim": "Laparoskopik Kolesistektomi Avantajları",
+    "aciklama": "Düşük postop ileus riski, erken mobilizasyon, azalan iş gücü kaybı"
+   },
+   {
+    "terim": "Laparoskopik Kolesistektomi Dezavantajı",
+    "aciklama": "Biliyer yaralanma riskinde artış"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-A894A014",
+  "anki_guid": "AJ]x2e>vn5",
+  "upstream_nid": 1794040418431,
+  "status": "raw",
+  "text": "Kolesistektomi sırasında rastlanan küçük boyuttaki koledokolitiaziste ilk yapılması gereken müdahale {{c1::Oddi sfinkterinin glukagon ile gevşetilmesi::Medikal işlem}} ve ardından {{c2::sistik kanaldan salin irigasyonu::Cerrahi girişim}} yapılmasıdır.",
+  "spot": "Koledoka doğrudan kesi (koledokotomi) yapmadan önce düz kas gevşetici ve basınçlı yıkama ile taşın duodenuma düşürülmesi hedeflenir.",
+  "ayirici": [
+   {
+    "terim": "İkinci Aşama Seçenekleri",
+    "aciklama": "Koledok eksplorasyonu, T-tüp uygulaması, koledokoduodenostomi, açık transduodenal sfinkterotomi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::03_Karaciğer_Safra_Yolları_Pankreas_Dalak_ve_Periton",
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-E674676F",
+  "anki_guid": "LRb9C/tU6I",
+  "upstream_nid": 1794040418439,
+  "status": "raw",
+  "text": "Erişkinlerde benign safra yolu darlıklarına en sık yol açan etken {{c1::iatrojenik cerrahi yaralanmalar::Etiyolojik faktör}} iken, cerrahi öyküsü olmayan bir hastada primer darlık sebebi {{c2::Primer Sklerozan Kolanjit::Cerrahi patoloji / Yaklaşım}} olarak değerlendirilir.",
+  "spot": "Kolesistektomi sırasındaki koter veya klempleme hasarları kronik striktüre yol açar; otoimmün tutulumda ise intra ve ekstrahepatik kanallarda segmental darlıklar gelişir.",
+  "ayirici": [
+   {
+    "terim": "İatrojenik Nedenler",
+    "aciklama": "Geçirilmiş kolesistektomi, hepatikojejunostomi"
+   },
+   {
+    "terim": "Otoimmün Neden",
+    "aciklama": "Primer Sklerozan Kolanjit (PSK)"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit",
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-F1920139",
+  "anki_guid": "l,wG{lI)yh",
+  "upstream_nid": 1794040418454,
+  "status": "raw",
+  "text": "Koledok kisti tipleri arasında malignite gelişme riski en düşük olan ve tedavisinde {{c1::ERCP ve sfinkterotomi::Tedavi yöntemi}} uygulanan tip {{c2::Tip 3 (Koledokosel)::Cerrahi patoloji / Yaklaşım}} kisttir.",
+  "spot": "İntraduodenal ampuller bölgede yer alan bu kistlerde safra akışı endoskopik olarak kolayca sağlandığı için malignite dönüşüm oranı oldukça düşüktür.",
+  "ayirici": [
+   {
+    "terim": "Tip 3 Kist Özelliği",
+    "aciklama": "Malignite riski en düşük tiptir, intraduodenal yerleşimlidir."
+   },
+   {
+    "terim": "Tedavi Yaklaşımı",
+    "aciklama": "Cerrahi rezeksiyon yerine ERCP + sfinkterotomi yeterlidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::03_Karaciğer_Safra_Yolları_Pankreas_Dalak_ve_Periton",
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-F9805FC4",
+  "anki_guid": "O:EQsqgx^R",
+  "upstream_nid": 1794040418461,
+  "status": "raw",
+  "text": "İntrahepatik safra kanallarının sakküler dilatasyonu ile seyreden {{c1::Caroli hastalığı::Klinik tablo / Hastalık}} zemininde en sık gelişen bilier malignite {{c2::kolanjiyokarsinom::Malignite}} türüdür.",
+  "spot": "Durgun safra akımı, recurrent bakteriyel kolanjit ve taş oluşumu epitelde kronik irritasyon yaratarak displaziye ve kolanjiyokarsinoma neden olur.",
+  "ayirici": [
+   {
+    "terim": "Eşlik Eden Böbrek Patolojisi",
+    "aciklama": "Polikistik böbrek hastalığı"
+   },
+   {
+    "terim": "En İyi Tedavi",
+    "aciklama": "Karaciğer transplantasyonu (veya uygun vakalarda parsiyel hepatektomi)"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-B63F97D9",
+  "anki_guid": "qntGt+hz!A",
+  "upstream_nid": 1794040418477,
+  "status": "raw",
+  "text": "Safra kesesi poliplerinde kolesistektomi kararını destekleyen en önemli parametreler polip çapının {{c1::10 mm üzerinde::Ölçü parametresi}} olması ve hastanın {{c2::50 yaş üzerinde::Yaş parametresi}} bulunmasıdır.",
+  "spot": "10 mm'yi geçen sesil polipler ile ileri yaş grubundaki hastalarda neoplastik / adenokarsinom değişim riski belirgin şekilde arttığı için rezeksiyon uygulanır.",
+  "ayirici": [
+   {
+    "terim": "Safra Kesesi Polipleri Cerrahi Endikasyonları",
+    "aciklama": ">10 mm çap, takipte büyüme, semptomatik olma, eşlik eden safra taşı, >50 yaş"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::03_Karaciğer_Safra_Yolları_Pankreas_Dalak_ve_Periton",
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-65463196",
+  "anki_guid": "DW2D;x>{j}",
+  "upstream_nid": 1794040469505,
+  "status": "raw",
+  "text": "Malignite riski yüksek olan {{c1::10 mm üzerindeki safra kesesi polipleri::Ölçüt}} varlığında kolesistektomi endike olup en sık görülen histolojik tip {{c2::adenokarsinom::Histolojik tip}} olarak tanımlanır.",
+  "spot": "Safra kesesi kanserlerinde porselen safra kesesi ve büyük çaplı polipler mukozal irritasyon ve kronik inflamasyon üzerinden adenokarsinom gelişimini tetikler.",
+  "ayirici": [
+   {
+    "terim": "Porselen Safra Kesesi",
+    "aciklama": "Önemli bir premalign risk faktörüdür."
+   },
+   {
+    "terim": "Polip Çapı",
+    "aciklama": "10 mm altındaki poliplerde malignite riski son derece düşüktür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::03_Karaciğer_Safra_Yolları_Pankreas_Dalak_ve_Periton",
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-7E47D83A",
+  "anki_guid": "L)nX+h;pW`",
+  "upstream_nid": 1794040469528,
+  "status": "raw",
+  "text": "Karın içi kanama veya dalak rüptürlerinde kanın diyagramayı irrite etmesi sonucu ortaya çıkan sol omuz yansıyan ağrısı {{c1::Kehr belirtisi::Cerrahi patoloji / Yaklaşım}} olarak bilinir ve uyarı {{c2::frenik sinir::Sinir / Nöral yapı}} üzerinden iletilir.",
+  "spot": "Subdiafragmatik kan veya sıvı birikimi diafragmatik peritonu inerve eden sinir liflerini uyararak C3-C5 dermatomuna yansıyan ağrı oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Kehr Belirtisi",
+    "aciklama": "Sol omuz yansıyan ağrısı (dalak/kanama)."
+   },
+   {
+    "terim": "Murphy Bulgusu",
+    "aciklama": "Akut kolesistitte derin inspiryumda ağrı nedeniyle soluğun kesilmesidir."
+   }
+  ],
+  "kodlama": "Sol omuz ağrısı + Künt karın travması = Dalak rüptürü (Kehr).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-0EF8AA9D",
+  "anki_guid": "dVxbE|`57P",
+  "upstream_nid": 1794040469534,
+  "status": "raw",
+  "text": "Sağ üst kadran derin palpasyonu sırasında hastanın aniden nefesini tutmasıyla karakterize {{c1::Murphy bulgusu::Cerrahi patoloji / Yaklaşım}}, kliniğe sıklıkla {{c2::akut kolesistit::Klinik tablo}} tablosunda eşlik eder.",
+  "spot": "İnspiryumda aşağı inen inflamasyonlu safra kesesi, muayene eden elin basısıyla temas edince lokal periton irritasyonu sonucu inspiratuvar arrest gelişir.",
+  "ayirici": [
+   {
+    "terim": "Obturator Bulgusu",
+    "aciklama": "Pelvik yerleşimli akut apandisitte uyluğa iç rotasyon yaptırılmasıyla ağrı tetiklenmesidir."
+   },
+   {
+    "terim": "Murphy Bulgusu",
+    "aciklama": "Akut kolesistitin karakteristik fizik muayene bulgusudur."
+   }
+  ],
+  "kodlama": "İnspiratuvar arrest = Murphy bulgusu.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-194C8D4D",
+  "anki_guid": "BF~+Thl)%b",
+  "upstream_nid": 1794040469540,
+  "status": "raw",
+  "text": "Sağ ve sol hepatik kanalların birleşim yerinde yerleşen {{c1::Klatskin tümörü::Malignite}} vakalarında safra yollarının haritalandırılması ve proksimal lezyonların gösterilmesi için öncelikle {{c2::perkütan transhepatik kolanjiyografi::Görüntüleme yöntemi}} tercih edilir.",
+  "spot": "Hepatik bifurkasyon düzeyindeki tıkanıklıklarda retrograd yolla (ERCP) lezyon üstüne geçiş zor olduğundan antegrad perkütan yaklaşım anatomik değerlendirmede üstündür.",
+  "ayirici": [
+   {
+    "terim": "PTK",
+    "aciklama": "Proksimal/hiler biliyer lezyonlarda ve darlıklarda öncelikli invaziv girişimdir."
+   },
+   {
+    "terim": "ERCP",
+    "aciklama": "Distal biliyer tıkanıklıklarda ve taş çıkarılmasında ilk seçenektir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::06_Karaciğer_Safra_Yolları_ve_Pankreas_Patolojisi::02_Safra_Kesesi_ve_Pankreas_Patolojisi",
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-E116B370",
+  "anki_guid": "wC=]b$cT(+",
+  "upstream_nid": 1794040469548,
+  "status": "raw",
+  "text": "Safra yollarını anatomik olarak değerlendiren, kontrast madde gerektirmeyen tanısal tetkik {{c1::MRCP::Non-invaziv yöntem}} iken; hem tanı hem terapötik stentleme imkanı sunan girişim {{c2::ERCP::İnvaziv yöntem}} olarak uygulanır.",
+  "spot": "MRCP T2 ağırlıklı kesitlerde durağan sıvıyı görüntüleyerek invaziv olmayan haritalama sağlar; ERCP ise koterize ve kateterize girişimsel imkan sunar.",
+  "ayirici": [
+   {
+    "terim": "MRCP",
+    "aciklama": "Non-invazivdir, tedavi edici özelliği yoktur."
+   },
+   {
+    "terim": "ERCP",
+    "aciklama": "İnvazivdir, taş çıkarma ve stent koyma gibi tedavi imkanı sağlar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit",
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-5B5DBF0D",
+  "anki_guid": "f[Tp@Z.ASP",
+  "upstream_nid": 1794040469561,
+  "status": "raw",
+  "text": "Primer sklerozan kolanjit hastalarında yapılan kolanjiyografide safra yollarında segmenter darlık ve genişlemelerle izlenen görünüm {{c1::tespih dizilimi::Radyolojik bulgu}} olarak adlandırılır ve bu bulgu en iyi {{c2::ERCP::Görüntüleme yöntemi}} ile gösterilir.",
+  "spot": "Safra kanallarındaki multifokal submukozal fibrozis alanları darlıklara, aradaki korunmuş alanlar ise sakküler genişlemelere neden olarak tespih tanesi görüntüsü oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Soğan Zarı Fibrozis",
+    "aciklama": "Biyopsi materyalindeki periduktal fibrozis bulgusudur."
+   },
+   {
+    "terim": "Tespih Dizilimi",
+    "aciklama": "Safra kanallarının darlık-genişleme ardışıklığıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit",
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-01E2C17A",
+  "anki_guid": "G(61>l|mIf",
+  "upstream_nid": 1794040469576,
+  "status": "raw",
+  "text": "Biliyer kolik ağrısı, sarılık ve gastrointestinal kanamadan oluşan {{c1::Quincke tiradı::Klinik triad}}, safra yollarına kanama ile karakterize {{c2::hemobilia::Cerrahi patoloji / Yaklaşım}} tablosunun klasik bulgusudur.",
+  "spot": "Safra kanalı içine olan kanama koledokta pıhtı oluşturarak tıkanma sarılığı ve biliyer kolik ağrıya, duodenuma açılarak melena veya hematemeze yol açar.",
+  "ayirici": [
+   {
+    "terim": "Quincke Tiradı",
+    "aciklama": "Biliyer kolik + Sarılık + GİS Kanama."
+   },
+   {
+    "terim": "Charcot Tiradı",
+    "aciklama": "Ateş + Sarılık + Sağ üst kadran ağrısı."
+   }
+  ],
+  "kodlama": "GİS kanama + Sağ üst kadran ağrısı + Sarılık = Hemobilia.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-E51FC0B3",
+  "anki_guid": "bx?l+:{rDq",
+  "upstream_nid": 1794040469584,
+  "status": "raw",
+  "text": "Günümüzde hemobilia etiyolojisinde en sık rastlanan neden {{c1::iatrojenik girişimler::Etiyolojik faktör}} olup, klinik tabloda sıklıkla karaciğer biyopsisi ve {{c2::ERCP sfinkterotomi::Tıbbi prosedür}} öyküsü yer alır.",
+  "spot": "Karaciğer ve safra yollarına yönelik invaziv perkütan veya endoskopik müdahaleler sırasında damar-biliyer fistülizasyonlar meydana gelir.",
+  "ayirici": [
+   {
+    "terim": "Güncel En Sık Neden",
+    "aciklama": "İatrojenik yaralanmalar (biyopsi, PTK, ERCP)."
+   },
+   {
+    "terim": "Tarihsel En Sık Neden",
+    "aciklama": "Künt ve penetran karın travmaları."
+   }
+  ],
+  "kodlama": "Karaciğer biyopsisi sonrası melena ve sarılık = İatrojenik Hemobilia.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::03_Karaciğer_Safra_Yolları_Pankreas_Dalak_ve_Periton",
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-4AD2B1B8",
+  "anki_guid": "hClnYo6-Ty",
+  "upstream_nid": 1794040469596,
+  "status": "raw",
+  "text": "Büyük bir safra taşının bağırsağa geçmesiyle oluşan obstrüksiyonda temel patolojik mekanizma {{c1::kolesistoduodenal fistül::Patolojik geçit}} oluşumu olup, direkt grafide {{c2::aerobilia::Radyolojik bulgu}} saptanır.",
+  "spot": "Kolesistitle tekrarlayan inflamasyon safra kesesi ile duodenum arasında fistül oluşturur; taş bağırsağa geçerek genellikle ileoçekal kapakta tıkanma yapar.",
+  "ayirici": [
+   {
+    "terim": "Aerobilia",
+    "aciklama": "Safra yollarında gaz/hava görülmesidir (fistül göstergesi)."
+   },
+   {
+    "terim": "Rigler Tiradı",
+    "aciklama": "İnce bağırsak obstrüksiyonu + Ektopik taş + Aerobilia."
+   }
+  ],
+  "kodlama": "Safra yollarında hava + mekanik bağırsak tıkanıklığı = Safra taşı ileusu.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-D9E23B6C",
+  "anki_guid": "vh^+Qc#{7m",
+  "upstream_nid": 1794040469604,
+  "status": "raw",
+  "text": "Kolesistektomi sırasında anatomik olarak tanımlanan {{c1::Calot üçgeni::Anatomik bölge}} disseksiyonunda en çok yaralanma ve diseksiyon riski taşıyan yapı {{c2::sağ hepatik arter::Vasküler yapı}} olarak bilinir.",
+  "spot": "Sistik arter sıklıkla sağ hepatik arterden köken alır ve Calot üçgeni içinden geçer; anatomik varyasyonlar arter yaralanma riskini artırır.",
+  "ayirici": [
+   {
+    "terim": "Calot Üçgeni Sınırları",
+    "aciklama": "Sistik kanal, ana hepatik kanal ve karaciğer inferior yüzü."
+   },
+   {
+    "terim": "Yaralanmaya Hassas Damar",
+    "aciklama": "Sağ hepatik arter (sistik arter orijinine yakınlığı nedeniyle)."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::03_Karaciğer_Safra_Yolları_Pankreas_Dalak_ve_Periton",
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-DB72447F",
+  "anki_guid": "FPqgN6)j,q",
+  "upstream_nid": 1794040469615,
+  "status": "raw",
+  "text": "Akut kolesistit şüphesi olan bir hastada ultrasonografinin yetersiz kaldığı durumlarda en duyarlı nükleer tıp tanı yöntemi {{c1::HIDA sintigrafisi::Nükleer tıp yöntemi}} olup, pozitif testte {{c2::safra kesesinin görüntülenememesi::Radyolojik bulgu}} esastır.",
+  "spot": "Tc-99m iminodiasetik asit karaciğerden safraya atılır; sistik kanal tıkalıysa (akut kolesistit) radyoaktif madde safra kesesine giremez ve kese görünmez.",
+  "ayirici": [
+   {
+    "terim": "USG",
+    "aciklama": "Akut kolesistit tanısında ilk tercih edilen hızlı görüntüleme yöntemidir."
+   },
+   {
+    "terim": "HIDA Sintigrafisi",
+    "aciklama": "Sistik kanal obstrüksiyonunu gösteren en duyarlı tetkiktir."
+   }
+  ],
+  "kodlama": "HIDA sintigrafisinde safra kesesinin dolmaması = Akut Kolesistit.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-1C70E24B",
+  "anki_guid": "gCg8;Caq!?",
+  "upstream_nid": 1794040469621,
+  "status": "raw",
+  "text": "Yoğun bakımda yatan kritik hastalarda taş olmaksızın gelişen akut inflamasyonda ilk basamak dekompresyon tedavisi {{c1::perkütan kolesistostomi::Girişimsel işlem}} olup, tablo {{c2::akalkülöz kolesistit::Cerrahi patoloji / Yaklaşım}} olarak tanımlanır.",
+  "spot": "Uzamış açlık, iskemi ve safra stazı mukozal hasara yol açar; genel durumu kötü hastada cerrahi yerine perkütan drenaj hayat kurtarıcıdır.",
+  "ayirici": [
+   {
+    "terim": "Akalkülöz Kolesistit",
+    "aciklama": "Taşsız, staz ve iskemi kaynaklı kolesistittir."
+   },
+   {
+    "terim": "Perkütan Kolesistostomi",
+    "aciklama": "Genel durumu gübüz ve cerrahiye uygun olmayan hastalarda tüp drenajı tedavisidir."
+   }
+  ],
+  "kodlama": "Yoğun bakım hastasında taşsız kolesistit tedavisi = Perkütan Kolesistostomi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-CF1D6064",
+  "anki_guid": "p0MiB_8B)(",
+  "upstream_nid": 1794040501908,
+  "status": "raw",
+  "text": "Safra taşı ileusunda intralüminal obstrüksiyonun en sık meydana geldiği anatomik bölge {{c1::terminal ileum::Anatomik Bölge}} olup, direkt grafide görülen patognomonik bulgu {{c2::pnömobili::Görüntüleme bulgusu}} olarak tanımlanır.",
+  "spot": "Safra kesesi ile sindirim kanalı (en sık duodenum) arasında oluşan kolesistenterik fistül sonucu safra taşının barsak lümenine geçmesi ve en dar yer olan terminal ileumda tıkanıklık yapmasıdır.",
+  "ayirici": [
+   {
+    "terim": "Bouveret Sendromu",
+    "aciklama": "Safra taşının duodenal ampullada veya pilorda obstrüksiyon yapmasıdır."
+   },
+   {
+    "terim": "Pnömobili",
+    "aciklama": "Safra yollarında gaz görülmesidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::02_Mide_İnce_Bağırsaklar_Kolon_Apendiks_ve_Rektum",
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-9579A89D",
+  "anki_guid": "Am9Q.+>ud$",
+  "upstream_nid": 1794040501918,
+  "status": "raw",
+  "text": "Akut süpüratif kolanjit gelişiminden en sık sorumlu etiyolojik faktör {{c1::koledok taşı::Etiyolojik Etken}} olup, kliniğinde darlık ve enfeksiyona bağlı açılım için acil dekompresyonda {{c2::ERCP ve sfinkterotomi::Girişimsel Yöntem}} ilk seçenektir.",
+  "spot": "Koledok içi taş obstrüksiyonu bakteriyel proliferasyona ve içi basınç artışına yol açarak bakteriyemi ve sepsis tablosu doğurur.",
+  "ayirici": [
+   {
+    "terim": "Charcot Triadı",
+    "aciklama": "Ateş + Sarılık + Sağ üst kadran ağrısı."
+   },
+   {
+    "terim": "Reynolds Pentadı",
+    "aciklama": "Charcot triadı + Konfüzyon + Şok."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::03_Karaciğer_Safra_Yolları_Pankreas_Dalak_ve_Periton",
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-5F627BB7",
+  "anki_guid": "uXIAb&TreM",
+  "upstream_nid": 1794040501925,
+  "status": "raw",
+  "text": "Todani / Alonso-Lej sınıflamasına göre erişkinlerde en sık görülen koledok kisti tipi {{c1::Tip I (fuziform dilatasyon)::Kist Tipi}} iken, intrahepatik kanalların kistik genişlemesiyle seyreden formu {{c2::Tip V (Caroli hastalığı)::Kist Tipi}} olarak adlandırılır.",
+  "spot": "Koledok kistleri kongenital pankreatikobiliyer bileşke bozukluğu sonucu safra kanal duvarının zayıflaması ve genişlemesiyle meydana gelir.",
+  "ayirici": [
+   {
+    "terim": "Tip III",
+    "aciklama": "Koledokosel (duodenal lümende darlık/dilatasyon)."
+   },
+   {
+    "terim": "Tip II",
+    "aciklama": "Sakküler divertikül."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::03_Karaciğer_Safra_Yolları_Pankreas_Dalak_ve_Periton",
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-B0518098",
+  "anki_guid": "hscnPY2IQI",
+  "upstream_nid": 1794040501935,
+  "status": "raw",
+  "text": "Safra kesesinin en sık görülen benign kitlesi {{c1::kolesterol polipi::Benign Kitle Tipi}} olup, ultrasonografide arkasında gölge bırakmayan {{c2::kuyruklu yıldız eko paterni::Görüntüleme Bulgusu}} ile karakterizedir.",
+  "spot": "Kolesterol esterlerinin safra kesesi mukozasında makrofajlar içinde birikmesi (kolesterolozis) sonucu psödopolip oluşumudur.",
+  "ayirici": [
+   {
+    "terim": "Malignite riski artan boyut",
+    "aciklama": ">10 mm poliplere kolesistektomi önerilir."
+   },
+   {
+    "terim": "Gerçek polip",
+    "aciklama": "Adenomatöz polip (prekanseröz)."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-980C5F36",
+  "anki_guid": "O@s&dG]==N",
+  "upstream_nid": 1794040501942,
+  "status": "raw",
+  "text": "Safra kesesi kanseri tanısında patolojik incelemede muscularis propria invazyonu olmayan (T1a) vakalarda {{c1::yalnız kolesistektomi::Cerrahi Yaklaşım}} yeterli iken, subserozaya uzanan (T2) vakalarda {{c2::karaciğer 4b-5 rezeksiyonu ve lenfadenektomi::Cerrahi Yaklaşım}} uygulanmalıdır.",
+  "spot": "Lamina propriada sınırlı T1a evresinde lenfatik yayılım riski ihmal edilecek düzeyde düşüktür; derin doku tutulumunda radikal rezeksiyon şarttır.",
+  "ayirici": [
+   {
+    "terim": "T1a",
+    "aciklama": "Sadece kolesistektomi."
+   },
+   {
+    "terim": "T1b / T2",
+    "aciklama": "Genişletilmiş kolesistektomi (Segment 4b-5 + Rezeksiyon)."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::03_Karaciğer_Safra_Yolları_Pankreas_Dalak_ve_Periton",
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-54D32830",
+  "anki_guid": "ys6?oc.fFe",
+  "upstream_nid": 1794040501954,
+  "status": "raw",
+  "text": "Laparoskopik kolesistektomide CO2 insüflasyonu sırasında gelişen aniden hipotansiyon, taşikardi ve soluk sonu CO2 basıncında düşme durumunda şüphelenilmesi gereken komplikasyon {{c1::karbondioksit embolisi::Komplikasyon}} olup ilk yapılacak pozisyonel müdahale {{c2::sol lateral dekübitus ve Trendelenburg::Hastaya Verilecek Pozisyon}}'dur.",
+  "spot": "Açık Venöz kanallara geçen CO2 gazı sağ ventrikülde hava kilidi (air lock) oluşturarak venöz dönüşü ve sol ventrikül debisini engeller. Pozisyon gazı apeks bölgesinde tutar.",
+  "ayirici": [
+   {
+    "terim": "",
+    "aciklama": "Gaz insüflasyonu hemen kesilmeli."
+   },
+   {
+    "terim": "",
+    "aciklama": "%100 O2 verilmeli ve santral venöz kateter ile gaz aspire edilmelidir."
+   }
+  ],
+  "kodlama": "Sol lateral dekübitus + Trendelenburg gazın sağ ventrikül çıkış yolunu tıkamasını önler.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::09_Kraniyal_Sinirler_ve_Periferik_Sinir_Pleksusları::04_Plexus_Lumbosacralis_Alt_Ekstremite_Sinirleri_ve_Otonom_Sistem",
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-4FC85040",
+  "anki_guid": "N5R{<-4eO9",
+  "upstream_nid": 1794040501961,
+  "status": "raw",
+  "text": "Strasberg sınıflamasına göre safra yolu yaralanmasında sistik duktus veya küçük aberran kanallardan safra kaçağı olması {{c1::Tip A::Strasberg Tipi}} iken, ortak hepatik kanalın tam kesisi ve devamlılık kaybı {{c2::Tip E::Strasberg Tipi}} yaralanma olarak adlandırılır.",
+  "spot": "Laparoskopik kolesistektomide anatomik varyasyonlar veya yapışıklıklar nedeniyle ana safra kanallarının yanlış klemplenmesi veya kesilmesi evrelendirilir.",
+  "ayirici": [
+   {
+    "terim": "Tip D",
+    "aciklama": "Ana safra kanalında parsiyel lateral yaralanma (T-tüp ile tedavi edilebilir)."
+   },
+   {
+    "terim": "Tip E1-E5",
+    "aciklama": "Bismuth sınıflamasına paralel ana kanal darlığı ve kesileri."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-7041F26C",
+  "anki_guid": "QcA<+58[N{",
+  "upstream_nid": 1794040556406,
+  "status": "raw",
+  "text": "İyatrojenik kökenli akut pankreatitin en sık bilinen nedeni ve genel etiyolojide üçüncü sırada yer alan işlem {{c1::ERCP::Tıbbi işlem}}'dir.",
+  "spot": "Kanal kateterizasyonu ve kontrast madde enjeksiyonu duktal travma ve ödem oluşturarak obstrüksiyona ve pankreatite yol açar.",
+  "ayirici": [
+   {
+    "terim": "ERCP",
+    "aciklama": "İyatrojenik pankreatitlerin en sık nedeni."
+   },
+   {
+    "terim": "Akrep Sokması",
+    "aciklama": "Tityus trinitatis zehri ile tetiklenen nadir etken."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit",
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-4EE9F312",
+  "anki_guid": "prP)-Su{$2",
+  "upstream_nid": 1794040556423,
+  "status": "raw",
+  "text": "Akut pankreatit klinik tablosu olan bir hastada etiyolojide safra kesesi taşlarını göstermede ilk tercih edilecek görüntüleme {{c1::Abdominal USG::Görüntüleme yöntemi}}, pankreas parankimini ve nekrozu değerlendirmede en uygun radyolojik tetkik {{c2::Kontrastlı Abdominal BT::Görüntüleme yöntemi}}'dir.",
+  "spot": "Pankreas retroperitoneal organ olduğu için gaz superpozisyonu USG kalitesini düşürür, BT parankim nekrozunu tam gösterir. Ancak safra taşında USG sensitivitesi en yüksektir.",
+  "ayirici": [
+   {
+    "terim": "Abdominal USG",
+    "aciklama": "Biliyer etiyoloji araştırmasında ilk tetkik."
+   },
+   {
+    "terim": "Kontrastlı Abdominal BT",
+    "aciklama": "Pankreas nekrozu ve ekarte etmede altın standart/en uygun tetkik."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::03_Karaciğer_Safra_Yolları_Pankreas_Dalak_ve_Periton",
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-119EB4EB",
+  "anki_guid": "v,;Qwm%MzV",
+  "upstream_nid": 1794040608081,
+  "status": "raw",
+  "text": "Akut pankreatitli bir hastada sarılık ve safra yolu enfeksiyonu bulguları ile {{c1::kolanjit::Klinik tablo}} şüphesi doğarsa ilk tercih edilecek tanı/tedavi yöntemi BT değil, {{c2::MRCP ve/veya ERCP::Tanı / Tedavi yöntemi}}'dir.",
+  "spot": "BT abdominal komplikasyon ve nekrozu gösterir ancak safra yollarındaki obstrüksiyon ve kolanjit tedavisinde ERCP hem tanı hem de dekompresyon sağlayan terapötik standarttır.",
+  "ayirici": [
+   {
+    "terim": "Pankreatitte BT Endikasyonları",
+    "aciklama": "Klinik kötüleşme, yüksek CRP, abdominal kompartman şüphesi, lokal komplikasyon/nekroz şüphesi"
+   },
+   {
+    "terim": "Kolanjit Şüphesi",
+    "aciklama": "ERCP / MRCP"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit",
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-5C29C9FD",
+  "anki_guid": "yB~)rxZ!+E",
+  "upstream_nid": 1794040690847,
+  "status": "raw",
+  "text": "Gelişen {{c2::nekrotizan pankreatit::Klinik tablo}} durumunda tripsini bağlayarak serum düzeyi azalan ve kötü prognozu gösteren belirteç {{c1::alfa2-makroglobülin::Laboratuvar parametresi}}'dir.",
+  "spot": "Nekrotizan süreçte açığa çıkan yüksek miktardaki tripsin, bağlayıcı protein olan alfa2-makroglobülin tarafından tüketilir ve serum seviyesi düşer.",
+  "ayirici": [
+   {
+    "terim": "alfa2-makroglobülin",
+    "aciklama": "Kötü prognozda serum düzeyi AZALIR."
+   },
+   {
+    "terim": "CRP / IL-6 / TAP",
+    "aciklama": "Kötü prognozda serum/idrar düzeyi ARTAR."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-956D8970",
+  "anki_guid": "p-b~Xc*Y(Z",
+  "upstream_nid": 1794040690914,
+  "status": "raw",
+  "text": "Tekrarlayan atakları ve koledok obstrüksiyonuna bağlı nekroz riskini önlemek için {{c2::safra taşlı akut pankreatit::Cerrahi patoloji / Yaklaşım}} tablosunda klinik düzelmeyi takiben aynı yatışta {{c1::erken kolesistektomi::Cerrahi girişim}} yapılmalıdır.",
+  "spot": "Biliyer etiyolojili pankreatitte taş kaynağı ortadan kaldırılmazsa hastaların önemli kısmında kısa sürede nüks pankreatit atağı gelişir.",
+  "ayirici": [
+   {
+    "terim": "Erken Kolesistektomi",
+    "aciklama": "Safra taşlı hafif pankreatitte aynı yatışta uygulanır."
+   },
+   {
+    "terim": "Geciktirilmiş Kolesistektomi",
+    "aciklama": "Ağır lokal inflamasyon/flegmon varlığında tercih edilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit",
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-0DC89298",
+  "anki_guid": "m*8:,XmBk4",
+  "upstream_nid": 1794040690964,
+  "status": "raw",
+  "text": "İnsana ve pankreasa özgü bir endoproteazın gaitadaki seviyesini belirleyerek {{c2::pankreatik ekzokrin yetmezlik::Klinik tablo}} tanısı koyduran en spesifik indirekt test {{c1::fekal elastaz ölçümü::Laboratuvar testi}}'dir.",
+  "spot": "Elastaz-1 intestinal pasaj boyunca yıkılmadan gaitaya geçer; seviyesinin <100 µg/g gaita olması ağır ekzokrin yetmezliği gösterir.",
+  "ayirici": [
+   {
+    "terim": "Fekal Elastaz",
+    "aciklama": "Pankreasa özgüdür, dışarıdan enzim tedavisinden etkilenmez."
+   },
+   {
+    "terim": "Fekal Yağ Ölçümü",
+    "aciklama": "5 günlük diyet gerektiren zahmetli bir testtir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-8646CF32",
+  "anki_guid": "d3/kn)mwZ?",
+  "upstream_nid": 1794040690987,
+  "status": "raw",
+  "text": "Gelişen bir {{c2::pankreatik psödokist::Komplikasyon}} yapısının pankreas ana kanalı ile olan bağlantısını ve anatomik ilişkisini gösteren en güvenilir yöntem {{c1::ERCP::Görüntüleme / Tanı yöntemi}}'dir.",
+  "spot": "ERCP kanal haritalanmasını sağlayarak psödokistin ana kanalla komünikasyon halinde olup olmadığını belirler ve internal stentleme tedavisine yön verir.",
+  "ayirici": [
+   {
+    "terim": "ERCP",
+    "aciklama": "Kanal-kist ilişkisini göstermede en duyarlı yöntemdir."
+   },
+   {
+    "terim": "Bilgisayarlı Tomografi (BT)",
+    "aciklama": "Psödokist tanısında ve morfolojisinde ilk seçenektir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-C95461B8",
+  "anki_guid": "DdxhmaE5[P",
+  "upstream_nid": 1794040691010,
+  "status": "raw",
+  "text": "Ekzokrin pankreasın enzim salgılama kapasitesinin yaklaşık {{c1::%90::Yüzde / Kapasite kaybı}}'ından fazlası kaybedilmedikçe klinik olarak belirgin {{c2::Steatore::Cerrahi patoloji / Yaklaşım}} ortaya çıkmaz.",
+  "spot": "Pankreasın ekzokrin fonksiyonel rezervi oldukça geniş olduğundan, belirgin yağ malabsorbsiyonu ve steatore ancak doku yıkımı %90 aşamasına ulaştığında gözlenir.",
+  "ayirici": [
+   {
+    "terim": "%90 Kayıp",
+    "aciklama": "Steatore ve malabsorbsiyon gelişme eşiğidir."
+   },
+   {
+    "terim": "%25 Kayıp",
+    "aciklama": "Hafif fonksiyonel azalmada klinik steatore görülmez."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-07E8449A",
+  "anki_guid": "d5!nyh+;ci",
+  "upstream_nid": 1794040754619,
+  "status": "raw",
+  "text": "Sarılık ve ağrısız hidropik safra kesesi ile başvuran bir hastada ilk olarak istenmesi gereken tanısal görüntüleme yöntemi {{c1::Abdominal Ultrasonografi::Görüntüleme Yöntemi}} iken, kitlenin rezektabilite ve evrelemesinde en duyarlı yöntem {{c2::Kontrastlı Bilgisayarlı Tomografi::Görüntüleme Yöntemi}}'dir.",
+  "spot": "Ultrasonografi biliyer ağacın genişlemesini ve taş varlığını dışlamak için ilk adımdır. Ancak pankreas parankimini ve damarsal invazyonları net göstermek için ince kesitli kontrastlı BT altın standarttır.",
+  "ayirici": [
+   {
+    "terim": "İlk Yapılacak Tetkik",
+    "aciklama": "Abdominal USG"
+   },
+   {
+    "terim": "Evreleme ve Rezektabilite Değerlendirmesi",
+    "aciklama": "Kontrastlı BT / MR"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-1B29FEA3",
+  "anki_guid": "Go2ZU&qNO",
+  "upstream_nid": 1794040754627,
+  "status": "raw",
+  "text": "Pankreas başı kitlelerinde portal ven ve süperior mezenterik ven invazyonunu göstermede en hassas yöntem {{c1::Endoskopik Ultrasonografi::Görüntüleme Yöntemi}} iken, ERCP'de hem koledok hem pankreas ana kanalında darlık görülmesi {{c2::çift kanal bulgusu::Radyolojik Bulgu}} olarak adlandırılır.",
+  "spot": "EUS yüksek frekanslı probları sayesinde komşu vasküler yapılara tümör invazyonunu milimetrik boyutta değerlendirebilir. Pankreas başı kitlesi her iki kanalı birden sıktığında ERCP'de 'double duct sign' oluşur.",
+  "ayirici": [
+   {
+    "terim": "EUS",
+    "aciklama": "Damar invazyonu ve lokal evrelemede yüksek duyarlılık"
+   },
+   {
+    "terim": "Çift Kanal Bulgusu (Double Duct Sign)",
+    "aciklama": "Pankreas başı karsinomu düşündürür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::03_Karaciğer_Safra_Yolları_Pankreas_Dalak_ve_Periton",
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-467426C7",
+  "anki_guid": "ya;T,d[HP.",
+  "upstream_nid": 1794040754651,
+  "status": "raw",
+  "text": "Pankreas karsinomunun klinik takibinde ve nüks izleminde en sık kullanılan serum tümör belirteci {{c1::CA 19-9::Tümör Markırı}} iken, tanıda duyarlılığı daha düşük olan diğer belirteç {{c2::CEA::Tümör Markırı}}'dır.",
+  "spot": "CA 19-9 erken evre pankreas kanseri taramasında yetersizdir ancak tedavi yanıtını değerlendirmede ve cerrahi sonrası nüksleri yakalamada oldukça değerlidir. Kolestaz durumlarında yalancı pozitiflik verebilir.",
+  "ayirici": [
+   {
+    "terim": "CA 19-9",
+    "aciklama": "Pankreas kanseri tedavi cevabı ve nüks takibi"
+   },
+   {
+    "terim": "CEA",
+    "aciklama": "Yardımcı tümör belirteci"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-C75BAFEB",
+  "anki_guid": "y30/yj%ErD",
+  "upstream_nid": 1794041041520,
+  "status": "raw",
+  "text": "ERCP incelemesinde ampulla Vater'den mukus gelmesi ve {{c1::balık gözü görünümü::Endoskopik bulgu}}, pankreasın {{c2::intraduktal papiller müsinöz neoplazmı (IPMN)::Kistik tümör}} için patognomonik bir bulgudur.",
+  "spot": "IPMN duktal epitelden kaynaklanan, aşırı müsin salgılayarak ana veya yan pankreatik kanallarda kistik genişlemeye yol açan premalign/malign bir tümördür.",
+  "ayirici": [
+   {
+    "terim": "Müsinöz kistadenom",
+    "aciklama": "Pankreatik kanal sistemiyle doğrudan bağlantı göstermez."
+   },
+   {
+    "terim": "Seröz kistadenom",
+    "aciklama": "Benign karakterli olup santral skar görünümü içerir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::06_Karaciğer_Safra_Yolları_ve_Pankreas_Patolojisi::02_Safra_Kesesi_ve_Pankreas_Patolojisi",
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-F920ED89",
+  "anki_guid": "QR(Yzd%M_=",
+  "upstream_nid": 1794041041545,
+  "status": "raw",
+  "text": "Genç kadınlarda daha sık görülen, histolojisi nöroendokrin tümörlere benzeyen ancak {{c1::solid-psödopapiller tümör::Neoplazm}} belirteç olarak {{c2::kromogranin::İmmünohistokimyasal belirteç}} ile boyanmayan kistik pankreas neoplazmıdır.",
+  "spot": "Solid-psödopapiller neoplazm (Frantz tümörü) düşük malignite potansiyelli olup beta-katenin ve vimentin pozitifliği gösterirken kromogranin negatiftir.",
+  "ayirici": [
+   {
+    "terim": "Nöroendokrin tümör",
+    "aciklama": "Kromogranin ve sinaptofizin ile kuvvetli pozitif boyanır."
+   },
+   {
+    "terim": "Seröz kistadenom",
+    "aciklama": "PAS (+) glikojenden zengin benign epitelle döşelidir."
+   }
+  ],
+  "kodlama": "Genç kadın + kistik kitle + kromogranin negatifliği = Frantz tümörü.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-1E1AC639",
+  "anki_guid": "y@MG%V{&Bx",
+  "upstream_nid": 1794041041594,
+  "status": "raw",
+  "text": "Pankreastaki PP (F) hücrelerinden salgılanan {{c1::pankreatik polipeptid::Cerrahi patoloji / Yaklaşım}}, ekzokrin pankreas enzim sekresyonunu {{c2::inhibe eder::Biyolojik etki}} ve safra kesesi kontraksiyonunu gevşetir.",
+  "spot": "Pankreatik polipeptid vagal uyarı ve gıda alımı sonrasında salınarak aşırı sindirim salgısını düzenleyici negatif geri bildirim sağlar.",
+  "ayirici": [
+   {
+    "terim": "Ghrelin",
+    "aciklama": "Mide fundusu ve adacık epsilon hücrelerinden salınır; insülin sekresyonunu azaltır."
+   },
+   {
+    "terim": "Peptid YY",
+    "aciklama": "İleum ve kolondan salınarak ileal fren mekanizmasında rol alır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::03_Karaciğer_Safra_Yolları_Pankreas_Dalak_ve_Periton",
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-73C7D9B5",
+  "anki_guid": "x$uhkz%sOQ",
+  "upstream_nid": 1794041285500,
+  "status": "raw",
+  "text": "Triadında {{c1::diyabet::Cerrahi patoloji / Yaklaşım}}, {{c2::kolelitiazis::Cerrahi patoloji / Yaklaşım}} ve steatore bulunan pankreas nöroendokrin tümörü {{c3::somatostatinoma::Tümör}} tanısını koydurur.",
+  "spot": "Somatostatin hormonunun aşırı salınımı insülin, kolesistokinin ve ekzokrin pankreas salgılarını inhibe ederek diyabet, safra kesesi stazı/taşı ve malabsorbsiyona yol açar.",
+  "ayirici": [
+   {
+    "terim": "Somatostatinoma",
+    "aciklama": "Diyabet + Safra Taşı + Steatore"
+   },
+   {
+    "terim": "VIPoma",
+    "aciklama": "Sulu İshal + Hipokalemi + Aklorhidri"
+   },
+   {
+    "terim": "Glukagonoma",
+    "aciklama": "Nekrolitik Migratuar Eritem + Diyabet"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN",
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-8CA46E15",
+  "anki_guid": "O2f|g~JmwA",
+  "upstream_nid": 1794041474144,
+  "status": "raw",
+  "text": "Dünya genelinde en sık görülen dalak kisti nedeni {{c1::parazitik kistler (Ekinokok)::Cerrahi patoloji / Yaklaşım}} iken, parazitik olmayan dalak kistlerinin %70-80'ini {{c2::psödokistler (yalancı kistler)::Cerrahi patoloji / Yaklaşım}} oluşturur.",
+  "spot": "Parazitik olmayan kistler travma sonrası oluşan hematomların organize olmasıyla epitelisiz yalancı kistlere (psödokist) dönüşür.",
+  "ayirici": [
+   {
+    "terim": "Gerçek kistler",
+    "aciklama": "Parazitik olmayan grubun %10-20'sini oluşturan epitel kaplı kistlerdir."
+   },
+   {
+    "terim": "Bilgisayarlı Tomografi (BT)",
+    "aciklama": "Dalak kistlerinin tanı ve karakterizasyonunda en güvenilir yöntemdir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-17C8B4F4",
+  "anki_guid": "ugB7yP2a9A",
+  "upstream_nid": 1794041831770,
+  "status": "raw",
+  "text": "Kolesistektomi ameliyatı sonrasında sağ hipokondrium ağrısı ve sağ diyafram yüksekliği ile başvuran hastada gelişen sıvı koleksiyonu en olası {{c1::Sağ subhepatik apse::Klinik tablo}} tanısını düşündürür.",
+  "spot": "Cerrahi lojda biriken safra ve hematom sekonder enfekte olarak Morison poşunda (sağ subhepatik alan) apse formasyonuna dönüşebilir.",
+  "ayirici": [
+   {
+    "terim": "Sağ subhepatik apse nedeni",
+    "aciklama": "En sık gastrik ülser ameliyatları ve safra yolu cerrahileri"
+   },
+   {
+    "terim": "Pelvik apse nedeni",
+    "aciklama": "En sık kolon divertikülit perforasyonları"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-5578BC71",
+  "anki_guid": "j6{B,4.y<(",
+  "upstream_nid": 1794042118757,
+  "status": "raw",
+  "text": "Fıtık kesesi içerisinde izole bir konjenital anomali olan Meckel divertikülünün yer alması {{c1::Littre fıtığı::Cerrahi patoloji / Yaklaşım}} olarak bilinirken, kese içerisinde apendiks vermiformisin bulunması {{c2::Amyand fıtığı::Cerrahi patoloji / Yaklaşım}} olarak tanımlanır.",
+  "spot": "Persistan omfalomezenterik kanal kalıntısı Meckel keseye girdiğinde Littre adını alır; normal anatomik seyrinden sapan veya mobilize apendiksin fıtıklaşması ise Amyand'dır.",
+  "ayirici": [
+   {
+    "terim": "Richter",
+    "aciklama": "Antimezenterik bağırsak duvarı fıtığı."
+   },
+   {
+    "terim": "Maydl",
+    "aciklama": "'W' biçimli çift ans hernisi."
+   },
+   {
+    "terim": "Spiegel",
+    "aciklama": "Linea semilunaris defekti."
+   }
+  ],
+  "kodlama": "Meckel = Littre, Apendiks = Amyand.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-DE797EE6",
+  "anki_guid": "L6VEN>yS#J",
+  "upstream_nid": 1794042634495,
+  "status": "raw",
+  "text": "Safra kesesi ameliyatları sırasında oluşan safra yolu yaralanmaları en sık {{c1::sistik kanal düğülmesi::Etiyoloji}} veya yanlış koterizasyon nedeniyle meydana gelir.",
+  "spot": "Anatomik varyasyonlar ve inflamasyon varlığında ana safra kanalının sistik kanal sanılarak bağlanması majör yaralanmalara yol açar.",
+  "ayirici": [
+   {
+    "terim": "Hepatik arter yaralanması",
+    "aciklama": "Genellikle kanama ile karakterizedir"
+   },
+   {
+    "terim": "Koledok darlığı",
+    "aciklama": "Geç dönem komplikasyonudur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-EABA50BA",
+  "anki_guid": "F``}O{)vmj",
+  "upstream_nid": 1794042634527,
+  "status": "raw",
+  "text": "Safra kesesi operasyonu sonrasında gelişen biloma veya peritonda safra varlığı durumunda en uygun tanı yöntemi {{c1::abdominal ultrasonografi::Tanı Yöntemi}} ile başlanmasıdır.",
+  "spot": "Ultrasonografi, intraperitoneal sıvı koleksiyonlarını ve safra kaçağını non-invaziv olarak hızla gösterir.",
+  "ayirici": [
+   {
+    "terim": "Kolonoskopi",
+    "aciklama": "Alt GİS içindir"
+   },
+   {
+    "terim": "Endoskopi",
+    "aciklama": "Mukoza içindir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-42D161DD",
+  "anki_guid": "HQ+J]6AJpc",
+  "upstream_nid": 1794060328813,
+  "status": "raw",
+  "text": "Sarılık ve peritoneal irritasyon bulguları olan hastada laparoskopik kolesistektomi sonrası öncelikle {{c1::safra yolu yaralanması::Komplikasyon}} düşünülmelidir; tanı ve ilk tetkik olarak {{c2::abdominal ultrasonografi::Görüntüleme}} tercih edilir.",
+  "spot": "Cerrahi sonrası gelişen akut biliyer semptomlar ve peritoneal bulgular iatrojenik duktal yaralanmayı akla getirir.",
+  "ayirici": [
+   {
+    "terim": "Endoskopik Retrograd Kolanjiyopankreatografi",
+    "aciklama": "Distal lezyonlarda etkilidir"
+   },
+   {
+    "terim": "Biliyer Sintigrafi",
+    "aciklama": "Akut kolesistit tanısında yararlıdır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::03_Karaciğer_Safra_Yolları_Pankreas_Dalak_ve_Periton",
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-3499CB7E",
+  "anki_guid": "h1ycCuZA4B",
+  "upstream_nid": 1794060328818,
+  "status": "raw",
+  "text": "Perkütan transhepatik kolanjiyografi, ciltten girilerek safra yollarını gösteren bir yöntemdir ve {{c1::kanama diyatezi::Kontrendikasyon}} varlığında kesinlikle kontrendikedir.",
+  "spot": "İnvaziv perkütan girişimlerde koagülopati varlığı hemorajik komplikasyon riskini katlanarak artırır.",
+  "ayirici": [
+   {
+    "terim": "Kolanjit",
+    "aciklama": "PTK komplikasyonudur"
+   },
+   {
+    "terim": "Safra Kaçağı",
+    "aciklama": "PTK sonrası görülebilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-3F5620A9",
+  "anki_guid": "vA0k;l&)nf",
+  "upstream_nid": 1794060328832,
+  "status": "raw",
+  "text": "Serum bilirubin düzeyi yüksek olan hastalarda safra yollarına anatomik görüntü sağlanamayacağı için {{c1::intravenöz kolanjiyografi::Görüntüleme}} yapılmaz; bu durumda {{c2::perkütan transhepatik kolanjiyografi::Görüntüleme}} tercih edilir.",
+  "spot": "Yüksek bilirubin düzeyleri kontrastın safra yollarına yeterli atılımını engeller.",
+  "ayirici": [
+   {
+    "terim": "Ultrasonografi",
+    "aciklama": "Bilirubin yüksekliğinden bağımsız ilk basamaktır"
+   },
+   {
+    "terim": "ERCP",
+    "aciklama": "İnvaziv alternatif yöntemdir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-D3E40874",
+  "anki_guid": "5gb&}aG%f",
+  "upstream_nid": 1794060328838,
+  "status": "raw",
+  "text": "Akut kolesistitte safra kesesinin fizyolojik sekresyonunu değerlendirmek ve tanıda güvenilirliği en yüksek olan yöntem {{c1::biliyer sintigrafi::Görüntüleme}} iken primer görüntüleme {{c2::abdominal ultrasonografi::Görüntüleme}}dir.",
+  "spot": "HIDA sintigrafisi kistik kanal açıklığını ve safra kesesi doluşunu fonksiyonel olarak gösterir.",
+  "ayirici": [
+   {
+    "terim": "Bilgisayarlı Tomografi",
+    "aciklama": "Kolesistit tanısında ilk seçenek değildir"
+   },
+   {
+    "terim": "Operatif Kolanjiyografi",
+    "aciklama": "Cerrahi sırasında uygulanır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::03_Karaciğer_Safra_Yolları_Pankreas_Dalak_ve_Periton",
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-C4C5E9C3",
+  "anki_guid": "doN=FQo}g#",
+  "upstream_nid": 1794060328843,
+  "status": "raw",
+  "text": "Batı toplumlarında safra taşlarının büyük çoğunluğunu {{c1::kolesterol taşı::Taş Tipi}} oluştururken, bu taşlar genellikle {{c2::sert, düz yüzeyli ve fasetli::Fiziksel Özellik}} özellik gösterir.",
+  "spot": "Kolesterol kristalleri safra stazı ve aşırı doymuş kolesterol varlığında birleşerek bu yapıları oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Siyah Pigment Taşlar",
+    "aciklama": "Hemolitik hastalıklarda oluşur"
+   },
+   {
+    "terim": "Kahverengi Pigment Taşlar",
+    "aciklama": "Biliyer staza bağlı enfeksiyonla oluşur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-8B244B4B",
+  "anki_guid": "xK*z?bc@,K",
+  "upstream_nid": 1794060328850,
+  "status": "raw",
+  "text": "Pankreatit yarattığı inflamasyon ile koledoğa bası yaparak ekstrahepatik sarılık nedeni olarak karşımıza çıkabilir; ancak {{c1::pankreatit::Cerrahi patoloji / Yaklaşım}}, {{c2::intrahepatik sarılık::Cerrahi patoloji / Yaklaşım}} nedeni değildir.",
+  "spot": "Pankreatit ekstrinsik bası ile ekstrahepatik biliyer obstrüksiyona yol açar.",
+  "ayirici": [
+   {
+    "terim": "Toksik İlaçlar",
+    "aciklama": "İntrahepatik sarılık yapar"
+   },
+   {
+    "terim": "Primer Biliyer Siroz",
+    "aciklama": "İntrahepatik sarılık yapar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-7E59EF7E",
+  "anki_guid": "gwk|q`zW<}",
+  "upstream_nid": 1794060328857,
+  "status": "raw",
+  "text": "Biliyer obstrüksiyonların erken dönemlerinde karaciğer fonksiyonları bozulmadığı sürece {{c1::transaminazlar::Cerrahi patoloji / Yaklaşım}} çok belirgin yükselmez; ilerleyen dönemde ise {{c2::hepatosit fonksiyonları::Hücresel Durum}} bozulursa artış görülebilir.",
+  "spot": "Akut tıkanıklıkta ilk laboratuvar bulgusu genellikle kolestaz enzimleridir, parankimal hasar sonradan eklenir.",
+  "ayirici": [
+   {
+    "terim": "Ağrı",
+    "aciklama": "Erken dönemde görülür"
+   },
+   {
+    "terim": "Kaşıntı",
+    "aciklama": "Kolestaza bağlı ortaya çıkar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-FE1336E0",
+  "anki_guid": "Q9@.t%$s9_",
+  "upstream_nid": 1794060328870,
+  "status": "raw",
+  "text": "Safra taşı gelişim için predispozan faktörler arasında obezite, gebelik, terminal ileum rezeksiyonu ve {{c1::kadın cinsiyet::Risk Faktörü}} yer alırken, safra taşları kadınlarda {{c2::üç kat daha sık::Epidemiyoloji}} görülür.",
+  "spot": "Östrojen kolesterol sekresyonunu artırırken progesteron safra kesesi motilitesini azaltır.",
+  "ayirici": [
+   {
+    "terim": "Erkek Cinsiyet",
+    "aciklama": "Koruyucu veya daha düşük risklidir"
+   },
+   {
+    "terim": "Gastrik Cerrahi",
+    "aciklama": "Motilite bozukluğu ile taş riskini artırır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-65FD2F45",
+  "anki_guid": "Cu*11kAqYb",
+  "upstream_nid": 1794060328876,
+  "status": "raw",
+  "text": "Asemptomatik kolelitiazisi olan hastalarda {{c1::porselen safra kesesi::Endikasyon}} veya {{c2::büyük taş (>2.5 cm)::Endikasyon}} varlığında profilaktik kolesistektomi yapılmalıdır.",
+  "spot": "Malignite riskini artıran anatomik ve patolojik durumlarda asemptomatik taşlara da cerrahi uygulanır.",
+  "ayirici": [
+   {
+    "terim": "20 Yaşında Hasta",
+    "aciklama": "Tek başına cerrahi endikasyonu değildir"
+   },
+   {
+    "terim": "Diyabetus Mellitus",
+    "aciklama": "Sadece semptomatik veya riskli durumlarda önceliklidir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::06_Karaciğer_Safra_Yolları_ve_Pankreas_Patolojisi::02_Safra_Kesesi_ve_Pankreas_Patolojisi",
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-113DB533",
+  "anki_guid": "P]d_n^/@HH",
+  "upstream_nid": 1794060328881,
+  "status": "raw",
+  "text": "Endoskopik retrograd kolanjiyopankreatografi hem tanı hem tedavi edici bir yöntemdir ve işleme bağlı en sık komplikasyon %3-5 oranında görülen {{c1::pankreatit::Komplikasyon}} iken biliyer yollardan taşlar {{c2::sfinkterotomi::Girişim}} ile çıkartılabilir.",
+  "spot": "Papilla vaterinin kesilmesi ve kanülasyon papiller ödeme ve akut pankreatite yol açabilir.",
+  "ayirici": [
+   {
+    "terim": "Perforasyon",
+    "aciklama": "ERCP'nin nadir ama ciddi komplikasyonudur"
+   },
+   {
+    "terim": "Kolanjit",
+    "aciklama": "Girişim sonrası gelişebilen sepsis tablosudur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-0848A6CB",
+  "anki_guid": "Qg+}WwA}|h",
+  "upstream_nid": 1794060328887,
+  "status": "raw",
+  "text": "Dimetil imino diasidik asit (HIDA/PIPIDA) teknesyum 99M ile işaretlenerek kullanılan sintigrafik görüntülemedir; karaciğerdeki {{c1::Kupffer hücreleri::Cerrahi patoloji / Yaklaşım}} tarafından temizlenir ve {{c2::safra yolları::Anatomik Yol}} ile atılır.",
+  "spot": "Radyofarmasötik ajan hepatositler tarafından alınarak safra yollarına fizyolojik yoldan elimine edilir.",
+  "ayirici": [
+   {
+    "terim": "Akut Kolesistit",
+    "aciklama": "Primer kullanım endikasyonudur"
+   },
+   {
+    "terim": "Safra Kesesi Yokluğu",
+    "aciklama": "Görüntülenememe ile tanınır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-D54078FB",
+  "anki_guid": "u;AQ$57yv5",
+  "upstream_nid": 1794060364943,
+  "status": "raw",
+  "text": "Kronik karaciğer hastalarının değerlendirilmesinde kullanılan Child-Pugh skorlama sisteminde {{c1::serum albümin düzeyi::Klinik Skorlama}} ve {{c2::ensefalopati::Klinik Skorlama}} derecesi kullanılmaktadır.",
+  "spot": "Child-Pugh sınıflaması bilirubin, albümin, protrombin zamanı, asit ve ensefalopati parametreleri ile siroz prognozunu belirler.",
+  "ayirici": [
+   {
+    "terim": "Kan Amonyak Düzeyi",
+    "aciklama": "Child-Pugh kriterleri arasında doğrudan yer almaz."
+   },
+   {
+    "terim": "Asit Varlığı",
+    "aciklama": "Skorlamada yer alan klinik parametrelerden biridir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-7D9307F4",
+  "anki_guid": "KFV}bIoKV~",
+  "upstream_nid": 1794060410544,
+  "status": "raw",
+  "text": "Toraks travması geçiren bir hastada {{c1::pnömotoraks::Travma Bulgusu}} durumunda solunum seslerinin azalması beklenirken, {{c2::aşırı narkotik kullanımı::Solunum Depresyonu}} durumunda solunum frekansı belirgin şekilde azalır.",
+  "spot": "Travma hastalarında solunum sayısındaki artış pnömotoraks, hipovolemi veya kosta kırığına bağlı ağrı nedeniyle görülürken narkotikler solunum merkezini baskılar.",
+  "ayirici": [
+   {
+    "terim": "Pnömotoraks",
+    "aciklama": "Solunum sayısını artırır"
+   },
+   {
+    "terim": "İnhalasyon hasarı",
+    "aciklama": "Solunum sayısını artırır"
+   },
+   {
+    "terim": "Kosta kırığı",
+    "aciklama": "Ağrı nedeniyle taşipne yapar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::02_Safra_Kesesi_ve_Safra_Yolları_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-D6D4DD45",
+  "anki_guid": "bL{Ym*kkEY",
+  "upstream_nid": 1794673425075,
+  "status": "raw",
+  "text": "Sağ üst kadran ağrısı, bulantı ve kusma ile gelen akut kolesistit şüpheli hastada ilk yapılması gereken ve en yüksek tanı değerine sahip görüntüleme yöntemi {{c1::ultrasonografi::Görüntüleme Yöntemi}} tetkikidir.",
+  "spot": "Ultrasonografi safra kesesi duvar kalınlaşması, taş ve Murphy bulgusunu non-invaziv olarak yüksek doğrulukla gösterir.",
+  "ayirici": [
+   {
+    "terim": "Kontrastsız BT",
+    "aciklama": "Safra taşlarının bir kısmını radyoopak olmadıkları için kaçırabilir."
+   },
+   {
+    "terim": "MRCP",
+    "aciklama": "Öncelikli ilk tetkik değildir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-6A3A5436",
+  "anki_guid": "dF-Z5r>.aB",
+  "upstream_nid": 1794673425106,
+  "status": "raw",
+  "text": "Koledok kistleri sınıflamasında en sık karşılaşılan form {{c1::Tip 1 fuziform dilatasyon::Koledok kist tipi}} iken, intrahepatik kanalların kistik dilatasyonu ile giden form {{c2::Tip 5 (Caroli hastalığı)::Koledok kist tipi}} olarak bilinir.",
+  "spot": "Koledok kistleri, safra yollarının konjenital dilatasyonları olup tip 1 en sık görülen formdur.",
+  "ayirici": [
+   {
+    "terim": "Tip 4",
+    "aciklama": "Hem ekstrahepatik hem intrahepatik dilatasyonlardır."
+   },
+   {
+    "terim": "Tip 2",
+    "aciklama": "Koledok divertikülüdür."
+   }
+  ],
+  "kodlama": "Tip 1 = Fuziform, Tip 5 = Caroli.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C1D89853",
+  "anki_guid": "j83PXX^|}i",
+  "upstream_nid": 1794673425635,
+  "status": "raw",
+  "text": "Sekonder biliyer sirozun en sık nedeni {{c1::koledokolitiazis::Etiyoloji}} ve {{c2::postoperatif safra yolu darlıkları::Etiyoloji}} gibi kronik tıkanıklıklardır.",
+  "spot": "Uzun süreli safra stazı karaciğerde fibrozis ve siroza yol açar.",
+  "ayirici": [
+   {
+    "terim": "Primer biliyer kolanjit",
+    "aciklama": "Otoimmün kökenlidir."
+   },
+   {
+    "terim": "Viral hepatit",
+    "aciklama": "Parenkimal hasar yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-004FEBB4",
+  "anki_guid": "Hc{|.St0-S",
+  "upstream_nid": 1794673425638,
+  "status": "raw",
+  "text": "Charcot triadı olarak bilinen {{c1::sarılık::Klinik Bulgular}}, {{c2::ateş::Klinik Bulgular}} ve {{c3::sağ üst kadran ağrısı::Klinik Bulgular}} üçlüsü akut kolanjit tanısını düşündürür.",
+  "spot": "Safra yollarındaki tıkanıklık ve enfeksiyonun sistemik yansımasıdır.",
+  "ayirici": [
+   {
+    "terim": "Reynolds pentadı",
+    "aciklama": "Charcot triadına ek olarak hipotansiyon ve konfüzyon eklenmesidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-2107B5F3",
+  "anki_guid": "ef,JPPq`bJ",
+  "upstream_nid": 1794673425643,
+  "status": "raw",
+  "text": "Safra kesesi taşının sistik kanala oturarak ortak hepatik kanala dıştan bası yapması sonucu oluşan tıkanma sarılığına {{c1::Mirizzi sendromu::Hepatobiliyer Patoloji}} denir.",
+  "spot": "Mirizzi sendromu, sistik kanaldaki taşın ana hepatik kanala bası yapmasıdır.",
+  "ayirici": [
+   {
+    "terim": "Koledokolitiyazis",
+    "aciklama": "Safra kanalında taş olması, bası yoktur."
+   },
+   {
+    "terim": "Safra Yolu Tümörü",
+    "aciklama": "Kanal içinde yer kaplayan lezyondur."
+   }
+  ],
+  "kodlama": "Mirizzi = Dıştan bası (Sistik kanal taşı).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-92F13608",
+  "anki_guid": "HgD7EV?n;A",
+  "upstream_nid": 1794673425696,
+  "status": "raw",
+  "text": "Laparoskopik kolesistektomi sonrası gelişen sarılık ve peritoneal irritasyon bulgularında ilk yapılması gereken görüntüleme {{c1::transabdominal ultrasonografi::Görüntüleme yöntemi}} olmalıdır.",
+  "spot": "Safra yolu yaralanması veya kaçak şüphesi.",
+  "ayirici": [
+   {
+    "terim": "MRCP",
+    "aciklama": "Daha ileri tanısal aşama"
+   },
+   {
+    "terim": "ERCP",
+    "aciklama": "Hem tanı hem tedavi edici"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-81BE7A53",
+  "anki_guid": "m}$%cW363y",
+  "upstream_nid": 1794673425736,
+  "status": "raw",
+  "text": "Akut kolanjit yönetiminde en temel ve hayat kurtarıcı uygulama {{c1::endoskopik biliyer dekompresyon::Tedavi Yöntemi}} işlemidir.",
+  "spot": "Biliyer obstrüksiyonun yarattığı yüksek basınç ve enfeksiyonun drenaj ile giderilmesi esastır.",
+  "ayirici": [
+   {
+    "terim": "Malign obstrüksiyon",
+    "aciklama": "Kolanjit için bir risk faktörüdür"
+   },
+   {
+    "terim": "Biliyoenterik anastomoz",
+    "aciklama": "Kolanjit riskini artırır"
+   }
+  ],
+  "kodlama": "Charcot triadı (ateş, sarılık, sağ üst kadran ağrısı) ile karakterizedir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-0A80234B",
+  "anki_guid": "nz9uIszwq{",
+  "upstream_nid": 1794673444525,
+  "status": "raw",
+  "text": "Kolanjiit tablosunun gelişiminde safra yollarında darlık tek başına yeterli olmayıp, tablonun ortaya çıkması için mutlaka safra yollarında {{c1::bakteri üremesi::Etiyoloji}} eşlik etmelidir.",
+  "spot": "Biliyer obstrüksiyon zemininde safra kolonizasyonu artarak akut kolanjit tablosunu tetikler.",
+  "ayirici": [
+   {
+    "terim": "Sadece darlık",
+    "aciklama": "Tek başına obstrüksiyon yapar ancak enfeksiyonu tetiklemesi için bakteri gerekir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-EFCBED86",
+  "anki_guid": "ymQWV&1f6I",
+  "upstream_nid": 1794673444538,
+  "status": "raw",
+  "text": "Safra kesesi duvarında karakteristik mikrokistlerle birlikte genellikle fundusta sesil kitle olarak görülen benign lezyon {{c1::adenomiyomatozis::Fizyolojik mekanizma / Yapı}} olarak adlandırılır.",
+  "spot": "Rokitansky-Aschoff sinüslerinin hiperplazisi ve epitel proliferasyonu ile karakterizedir.",
+  "ayirici": [
+   {
+    "terim": "Porselen safra kesesi",
+    "aciklama": "Kanser riski taşır."
+   },
+   {
+    "terim": "Kolanjiyokarsinom",
+    "aciklama": "Malign bir tümördür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-6A11EC41",
+  "anki_guid": "w&DkXp|-y?",
+  "upstream_nid": 1794673444546,
+  "status": "raw",
+  "text": "Koledok kistleri içerisinde malignite riski en düşük olan ve koledokosel olarak da bilinen tip, {{c1::Tip III::Kist tipi}} koledok kistidir.",
+  "spot": "İntraduodenal kısmı da içeren bu kist tipinde kanser gelişme potansiyeli diğer tiplere göre daha azdır.",
+  "ayirici": [
+   {
+    "terim": "Tip I",
+    "aciklama": "En sık görülen fuziform dilatasyondur."
+   },
+   {
+    "terim": "Tip V",
+    "aciklama": "Caroli hastalığı olarak bilinir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-1DA16D1C",
+  "anki_guid": "ru7JgJHm_Q",
+  "upstream_nid": 1794673444550,
+  "status": "raw",
+  "text": "Primer sklerozan kolanjit diğer safra yolu darlıklarından farklı olarak {{c1::otoimmünite::Patogenez}} mekanizmasıyla gelişen inflamatuar bir hastalıktır.",
+  "spot": "İntrahepatik ve ekstrahepatik biliyer ağacın sklerozan darlıklarıyla karakterize kronik bir tablodur.",
+  "ayirici": [
+   {
+    "terim": "Laparoskopik kolesistektomi",
+    "aciklama": "İyatrojenik yaralanma nedenidir."
+   },
+   {
+    "terim": "Hepatikojejunostomi",
+    "aciklama": "Cerrahi rekonstrüksiyon yöntemidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-9B5E7EC4",
+  "anki_guid": "Pe{Ww!~j<6",
+  "upstream_nid": 1794673444830,
+  "status": "raw",
+  "text": "Benign safra yolu darlıklarının çok büyük bir kısmı cerrahi yaralanmaya, özellikle de {{c1::laparoskopik kolesistektomi::Cerrahi işlem}} ameliyatına bağlı olarak gelişir.",
+  "spot": "Anatomik varyasyonlar ve optik görüş kısıtlılığı bu tip komplikasyonlara zemin hazırlayabilir.",
+  "ayirici": [
+   {
+    "terim": "Sklerozan kolanjit",
+    "aciklama": "Otoimmün kökenlidir."
+   },
+   {
+    "terim": "Kronik pankreatit",
+    "aciklama": "Farklı bir etiyolojidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-74508447",
+  "anki_guid": "EBqjPaFon9",
+  "upstream_nid": 1794673444833,
+  "status": "raw",
+  "text": "Semptomatik kolelitiazis olgularında altın standart ve ilk tercihlenen cerrahi yöntem {{c1::laparoskopik kolesistektomi::Cerrahi işlem}} yaklaşımıdır.",
+  "spot": "İş gücü kaybının az olması, hastanın erken ayağa kalkması ve ileus riskinin düşük olması en önemli avantajlarıdır.",
+  "ayirici": [
+   {
+    "terim": "Açık kolesistektomi",
+    "aciklama": "Komplikasyon veya kontrendikasyon varlığında tercih edilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-912A1107",
+  "anki_guid": "mB;K}b4u)U",
+  "upstream_nid": 1794673444845,
+  "status": "raw",
+  "text": "Akut kolesistit zemininde gelişen {{c1::safra kesesi perforasyonu::Komplikasyon}}, {{c2::amfizematöz kolesistit::Komplikasyon}} ve gangrenöz kolesistit durumlarında acil cerrahi uygulanmalıdır.",
+  "spot": "Bu komplikasyonlar yüksek mortalite ve morbidite taşıdığından acil müdahale gerektirir.",
+  "ayirici": [
+   {
+    "terim": "Semptomatik kolelitiazis",
+    "aciklama": "Elektif şartlarda ameliyat edilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-67DE6A54",
+  "anki_guid": "g7}yT0z,c&",
+  "upstream_nid": 1794673444849,
+  "status": "raw",
+  "text": "Akut kolesistit tablosunda en güncel ve kabul gören yaklaşım, hastaya semptomların başlamasından itibaren en geç {{c1::48-72 saat::Süre}} içinde {{c2::kolesistektomi::Cerrahi işlem}} uygulanmasıdır.",
+  "spot": "Zamanında yapılan erken cerrahi, komplikasyon riskini azaltır ve hastanede kalış süresini kısaltır.",
+  "ayirici": [
+   {
+    "terim": "Semptomatik kolelitiazis",
+    "aciklama": "Elektif kolesistektomi endikasyonu vardır, acil değildir."
+   },
+   {
+    "terim": "Safra kesesi perforasyonu",
+    "aciklama": "Acil kolesistektomi gerektiren durumdur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::07. Karaciğer, Safra Yolları, Pankreas ve Dalak Cerrahisi::02. Safra Kesesi ve Safra Yolları Cerrahisi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

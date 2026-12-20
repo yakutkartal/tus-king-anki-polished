@@ -1,0 +1,1103 @@
+[
+ {
+  "id": "TK-DAH-C6918A68",
+  "anki_guid": "gwi.(#Y-cL",
+  "upstream_nid": 1793891566927,
+  "status": "raw",
+  "text": "Gebeliğin ilk trimesterinde saptanan izole düşük TSH ve normal sT4 düzeyi, genellikle {{c1::gestasyonel geçici hipertiroidizm::Klinik Durum}} ile ilişkilidir ve tedavi gerektirmez.",
+  "spot": "hCG'nin TSH reseptörlerini stimüle etmesi sonucu gelişen fizyolojik bir durumdur.",
+  "ayirici": [
+   {
+    "terim": "İlgili Ayırıcı Kavram 1",
+    "aciklama": "Graves hastalığı (Yüksek sT4)"
+   },
+   {
+    "terim": "İlgili Ayırıcı Kavram 2",
+    "aciklama": "TRH uyarı testi (Gereksiz)"
+   }
+  ],
+  "kodlama": "Gebede düşük TSH + normal sT4 = İzlem.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::10_Kadin_Dogum::02. Ürojinekoloji ve Pelvik Taban Bozuklukları::01. Üriner İnkontinans Tipleri (Stres, Urge, Mikst, Taşma) ve Tedavisi",
+  "upstream_tags": [
+   "tus_king::10_Kadin_Dogum::02_Ürojinekoloji_ve_Pelvik_Taban_Bozuklukları::01_Üriner_İnkontinans_Tipleri_Stres_Urge_Mikst_Taşma_ve_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-BE9F5279",
+  "anki_guid": "F<w]B`&w_r",
+  "upstream_nid": 1793897491004,
+  "status": "raw",
+  "text": "Geçirilmiş miyokart enfarktüsü gibi ciddi kardiyovasküler olay öyküsü olan postmenopozal hastalarda {{c1::östrojen::Klinik tanı / Belirteç / Tedavi}} tedavisi kontrendikedir.",
+  "spot": "Östrojenin trombojenik ve vasküler etkileri, mevcut kalp hastalığını kötüleştirebilir.",
+  "ayirici": [
+   {
+    "terim": "Hipertrigliseridemi",
+    "aciklama": "Dikkatli kullanım gerektirir"
+   },
+   {
+    "terim": "Kolestatik sarılık",
+    "aciklama": "Geçmiş öyküde dikkat edilmelidir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::10_Kadin_Dogum::02. Ürojinekoloji ve Pelvik Taban Bozuklukları::01. Üriner İnkontinans Tipleri (Stres, Urge, Mikst, Taşma) ve Tedavisi",
+  "upstream_tags": [
+   "tus_king::10_Kadin_Dogum::02_Ürojinekoloji_ve_Pelvik_Taban_Bozuklukları::01_Üriner_İnkontinans_Tipleri_Stres_Urge_Mikst_Taşma_ve_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-09DECCE2",
+  "anki_guid": "oRE#XN.SL9",
+  "upstream_nid": 1793897896182,
+  "status": "raw",
+  "text": "Postmenopozal osteoporoz tedavisinde kullanılan bifosfonatlar, osteoklastik aktiviteyi baskılayarak {{c1::kemik rezorpsiyonu::Etki Mekanizması}} sürecini inhibe ederler.",
+  "spot": "Bifosfonatlar, osteoklastların kemiğe tutunmasını engelleyerek rezorpsiyonu durduran ajanlardır.",
+  "ayirici": [
+   {
+    "terim": "Denosumab",
+    "aciklama": "RANKL inhibitörü, osteoklast oluşumunu doğrudan engeller."
+   },
+   {
+    "terim": "Teriparatid",
+    "aciklama": "Anabolik etkili, kemik yapımını uyaran PTH analoğu."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::10_Kadin_Dogum::02. Ürojinekoloji ve Pelvik Taban Bozuklukları::01. Üriner İnkontinans Tipleri (Stres, Urge, Mikst, Taşma) ve Tedavisi",
+  "upstream_tags": [
+   "tus_king::10_Kadin_Dogum::02_Ürojinekoloji_ve_Pelvik_Taban_Bozuklukları::01_Üriner_İnkontinans_Tipleri_Stres_Urge_Mikst_Taşma_ve_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-1F3742A2",
+  "anki_guid": "D%o[;Y+R&G",
+  "upstream_nid": 1793898011119,
+  "status": "raw",
+  "text": "Gebeliğin 20. haftasından önce saptanan hipertansiyon ve proteinüri yokluğunda en olası tanı {{c1::Kronik hipertansiyon::Klinik tanı / Belirteç / Tedavi}} olup, tedavide ilk tercih edilen ilaç α-metildopa'dır.",
+  "spot": "Gebeliğin ilk yarısında saptanan hipertansiyon, genellikle gebelik öncesi var olan kronik hipertansiyondur.",
+  "ayirici": [
+   {
+    "terim": "Preeklampsi",
+    "aciklama": "20. haftadan sonra proteinüri ile ortaya çıkar."
+   },
+   {
+    "terim": "Gestasyonel Hipertansiyon",
+    "aciklama": "20. haftadan sonra proteinürisiz gelişir."
+   }
+  ],
+  "kodlama": "20. hafta öncesi = Kronik hipertansiyon, alfa-metildopa kullan.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::10_Kadin_Dogum::02. Ürojinekoloji ve Pelvik Taban Bozuklukları::01. Üriner İnkontinans Tipleri (Stres, Urge, Mikst, Taşma) ve Tedavisi",
+  "upstream_tags": [
+   "tus_king::10_Kadin_Dogum::02_Ürojinekoloji_ve_Pelvik_Taban_Bozuklukları::01_Üriner_İnkontinans_Tipleri_Stres_Urge_Mikst_Taşma_ve_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-69BA5AD4",
+  "anki_guid": "d1$plpQYF~",
+  "upstream_nid": 1793898115293,
+  "status": "raw",
+  "text": "Ani idrar yapma isteği, sık idrara çıkma ve noktüri şikâyetleri olan, pelvik patolojisi olmayan hastada en olası tanı {{c1::Aşırı aktif mesane::Klinik tanı / Belirteç / Tedavi}} sendromudur.",
+  "spot": "Detrusor kasının istemsiz kontraksiyonları sonucu oluşan acil işeme ihtiyacıdır.",
+  "ayirici": [
+   {
+    "terim": "Stres İnkontinans",
+    "aciklama": "Eforla idrar kaçırma"
+   },
+   {
+    "terim": "Mikst İnkontinans",
+    "aciklama": "Her iki tipin birlikteliği"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::10_Kadin_Dogum::02. Ürojinekoloji ve Pelvik Taban Bozuklukları::01. Üriner İnkontinans Tipleri (Stres, Urge, Mikst, Taşma) ve Tedavisi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::07_Ürogenital_Sistem_ve_Pelvis_Tabanı_Anatomisi::01_Böbrekler_Üreter_Mesane_ve_Üretra",
+   "tus_king::10_Kadin_Dogum::02_Ürojinekoloji_ve_Pelvik_Taban_Bozuklukları::01_Üriner_İnkontinans_Tipleri_Stres_Urge_Mikst_Taşma_ve_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-ECD6339C",
+  "anki_guid": "e!yN~euhj9",
+  "upstream_nid": 1793898215294,
+  "status": "raw",
+  "text": "Stres tipi idrar kaçırması olan bir hastada {{c1::antikolinerjik::Klinik tanı / Belirteç / Tedavi}} ilaçların tedavi edici bir yeri yoktur.",
+  "spot": "Antikolinerjikler detrusor aşırı aktivitesini (urge inkontinans) baskılamak için kullanılır.",
+  "ayirici": [
+   {
+    "terim": "Pelvik taban egzersizi",
+    "aciklama": "Stres inkontinans ilk basamak"
+   },
+   {
+    "terim": "Lokal östrojen",
+    "aciklama": "Üretra desteğini artırır"
+   }
+  ],
+  "kodlama": "Stres = Mekanik, Urge = Nörojenik/Kas.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::10_Kadin_Dogum::02. Ürojinekoloji ve Pelvik Taban Bozuklukları::01. Üriner İnkontinans Tipleri (Stres, Urge, Mikst, Taşma) ve Tedavisi",
+  "upstream_tags": [
+   "tus_king::10_Kadin_Dogum::02_Ürojinekoloji_ve_Pelvik_Taban_Bozuklukları::01_Üriner_İnkontinans_Tipleri_Stres_Urge_Mikst_Taşma_ve_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-077F21F7",
+  "anki_guid": "FbLhi.;xrV",
+  "upstream_nid": 1794042791829,
+  "status": "raw",
+  "text": "Stres üriner inkontinans tedavisinde paraüretral dokuları mesane boynu seviyesinden asmak için kullanılan ligament {{c1::Cooper ligament::Bağ}} olarak adlandırılır.",
+  "spot": "Bu cerrahi yöntem Burch kolposüspansiyon olarak bilinir ve linea pektinea boyunca uzanan fibröz bir dokudur.",
+  "ayirici": [
+   {
+    "terim": "Sakrospinöz ligament",
+    "aciklama": "Vajinal süspansiyon için kullanılır."
+   },
+   {
+    "terim": "Inguinal ligament",
+    "aciklama": "Kasık bağını oluşturur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::10_Kadin_Dogum::02. Ürojinekoloji ve Pelvik Taban Bozuklukları::01. Üriner İnkontinans Tipleri (Stres, Urge, Mikst, Taşma) ve Tedavisi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::07_Ürogenital_Sistem_ve_Pelvis_Tabanı_Anatomisi::01_Böbrekler_Üreter_Mesane_ve_Üretra",
+   "tus_king::10_Kadin_Dogum::02_Ürojinekoloji_ve_Pelvik_Taban_Bozuklukları::01_Üriner_İnkontinans_Tipleri_Stres_Urge_Mikst_Taşma_ve_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-FD94E52C",
+  "anki_guid": "i|m-ps5+0*",
+  "upstream_nid": 1794044107515,
+  "status": "raw",
+  "text": "Anoreksiya nervozada tiroid fonksiyon testlerinde {{c1::T3 düşüklüğü ve revers T3 yüksekliği::Laboratuvar Bulgusu}} paterni görülürken, A vitamini metabolizma bozukluğuna bağlı ciltte {{c2::hiperkarotenemiye bağlı sararma::Fizik Muayene Bulgusu}} saptanır.",
+  "spot": "Şiddetli kalori kısıtlaması periferik 5'-deiyodinaz enzimini inhibe ederek T4'ün aktif T3 yerine inaktif revers T3'e dönüşmesine yol açar (hasta ötiroid tablosu).",
+  "ayirici": [
+   {
+    "terim": "Sarılık",
+    "aciklama": "İkterde skleralar sararırken hiperkarotenomide sklera beyaz kalır"
+   },
+   {
+    "terim": "Hipotermi ve Lanugo",
+    "aciklama": "Anoreksiyanın diğer klasik enerji koruma bulgularıdır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::10_Kadin_Dogum::02. Ürojinekoloji ve Pelvik Taban Bozuklukları::01. Üriner İnkontinans Tipleri (Stres, Urge, Mikst, Taşma) ve Tedavisi",
+  "upstream_tags": [
+   "tus_king::10_Kadin_Dogum::02_Ürojinekoloji_ve_Pelvik_Taban_Bozuklukları::01_Üriner_İnkontinans_Tipleri_Stres_Urge_Mikst_Taşma_ve_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-69D791DB",
+  "anki_guid": "KNEeLASb-7",
+  "upstream_nid": 1794044222162,
+  "status": "raw",
+  "text": "Aşırı egzersiz, stres ve kilo kaybına bağlı gelişen hipotalamik amenore olgularında {{c1::GnRH::Obstetrik / Jinekolojik spot}} pulsasyonunun bozulması neticesinde kanda {{c2::düşük gonadotropin (FSH/LH)::Laboratuvar Bulgusu}} saptanır.",
+  "spot": "Enerji kısıtlaması ve stres hipotalamik GnRH salınım sıklık ve genliğini baskılayarak hipogonadotropik hipogonadizme yol açar.",
+  "ayirici": [
+   {
+    "terim": "Polikistik Over Sendromu",
+    "aciklama": "Normogonadotropik tablodur."
+   },
+   {
+    "terim": "Prematür Ovaryan Yetmezlik",
+    "aciklama": "Hipergonadotropik tablodur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::10_Kadin_Dogum::02. Ürojinekoloji ve Pelvik Taban Bozuklukları::01. Üriner İnkontinans Tipleri (Stres, Urge, Mikst, Taşma) ve Tedavisi",
+  "upstream_tags": [
+   "tus_king::10_Kadin_Dogum::02_Ürojinekoloji_ve_Pelvik_Taban_Bozuklukları::01_Üriner_İnkontinans_Tipleri_Stres_Urge_Mikst_Taşma_ve_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-8E7A783B",
+  "anki_guid": "N^&i5naV[{",
+  "upstream_nid": 1794044332735,
+  "status": "raw",
+  "text": "Konjenital lipoid adrenal hiperplazide kolesterolün pregnenolona dönüşümü bozulmuş olup patolojiden sorumlu defekt {{c1::StAR proteini::Obstetrik / Jinekolojik spot}} eksikliğidir; sitokrom {{c2::P450scc::Obstetrik / Jinekolojik spot}} enzimi intakttır.",
+  "spot": "Mitokondri iç zarına kolesterol transferini sağlayan StAR taşınmasında defekt vardır ancak steroid sentez enzimi yapısal olarak korunmuştur.",
+  "ayirici": [
+   {
+    "terim": "StAR defekti",
+    "aciklama": "Lipoid konjenital adrenal hiperplazinin asıl nedenidir"
+   },
+   {
+    "terim": "P450scc",
+    "aciklama": "Enzimde defekt yoktur, substrat taşınamaz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::10_Kadin_Dogum::02. Ürojinekoloji ve Pelvik Taban Bozuklukları::01. Üriner İnkontinans Tipleri (Stres, Urge, Mikst, Taşma) ve Tedavisi",
+  "upstream_tags": [
+   "tus_king::10_Kadin_Dogum::02_Ürojinekoloji_ve_Pelvik_Taban_Bozuklukları::01_Üriner_İnkontinans_Tipleri_Stres_Urge_Mikst_Taşma_ve_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-B989C192",
+  "anki_guid": "f)sf}t84.I",
+  "upstream_nid": 1794047365587,
+  "status": "raw",
+  "text": "Histerektomi ve bilateral salfingoooferektomi geçiren hastalarda, {{c1::endometrium::Obstetrik / Jinekolojik spot}} dokusu kalmadığı için {{c2::östrojen::Obstetrik / Jinekolojik spot}} tedavisi tek başına verilebilir.",
+  "spot": "Endometrium yokluğunda progesteron eklenmesine gerek yoktur çünkü hiperplazi riski oluşmaz.",
+  "ayirici": [
+   {
+    "terim": "Endometriozis öyküsü",
+    "aciklama": "Progesteron eklenmesi gereken bir durumdur."
+   },
+   {
+    "terim": "Endometrial adenokanser öyküsü",
+    "aciklama": "Progesteron eklenmesi gereken bir durumdur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::10_Kadin_Dogum::02. Ürojinekoloji ve Pelvik Taban Bozuklukları::01. Üriner İnkontinans Tipleri (Stres, Urge, Mikst, Taşma) ve Tedavisi",
+  "upstream_tags": [
+   "tus_king::10_Kadin_Dogum::02_Ürojinekoloji_ve_Pelvik_Taban_Bozuklukları::01_Üriner_İnkontinans_Tipleri_Stres_Urge_Mikst_Taşma_ve_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-A01B26C7",
+  "anki_guid": "llSb<Jw}Qt",
+  "upstream_nid": 1794047365594,
+  "status": "raw",
+  "text": "{{c1::Transdermal::Uygulama Yolu}} östrojen uygulaması, karaciğerden ilk geçiş etkisine uğramadığı için {{c2::hiperlipidemi::Klinik Durum}} hastalarında oral yola tercih edilir.",
+  "spot": "Oral östrojenler karaciğerde pıhtılaşma faktörlerini ve lipid metabolizmasını etkilerken, transdermal formlar bu etkileri minimize eder.",
+  "ayirici": [
+   {
+    "terim": "Oral östrojen",
+    "aciklama": "Karaciğerde ilk geçiş etkisine uğrar."
+   },
+   {
+    "terim": "Transdermal östrojen",
+    "aciklama": "Venöz tromboemboli riskini oral yola göre daha az artırır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::10_Kadin_Dogum::02. Ürojinekoloji ve Pelvik Taban Bozuklukları::01. Üriner İnkontinans Tipleri (Stres, Urge, Mikst, Taşma) ve Tedavisi",
+  "upstream_tags": [
+   "tus_king::10_Kadin_Dogum::02_Ürojinekoloji_ve_Pelvik_Taban_Bozuklukları::01_Üriner_İnkontinans_Tipleri_Stres_Urge_Mikst_Taşma_ve_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-81CF122F",
+  "anki_guid": "nhP[Vs.fc-",
+  "upstream_nid": 1794047378307,
+  "status": "raw",
+  "text": "Primer dismenore tedavisinde ilk basamak {{c1::NSAİ::Obstetrik / Jinekolojik spot}} veya {{c2::prostaglandin sentetaz inhibitörleri::Enzim}} kullanımıdır.",
+  "spot": "Prostaglandin sentezini baskılayarak miyometrial hiperaktiviteyi azaltır.",
+  "ayirici": [
+   {
+    "terim": "Kombine oral kontraseptif",
+    "aciklama": "İkinci basamak tedavi"
+   },
+   {
+    "terim": "Östrojen",
+    "aciklama": "Tedavide yeri yoktur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::10_Kadin_Dogum::02. Ürojinekoloji ve Pelvik Taban Bozuklukları::01. Üriner İnkontinans Tipleri (Stres, Urge, Mikst, Taşma) ve Tedavisi",
+  "upstream_tags": [
+   "tus_king::10_Kadin_Dogum::02_Ürojinekoloji_ve_Pelvik_Taban_Bozuklukları::01_Üriner_İnkontinans_Tipleri_Stres_Urge_Mikst_Taşma_ve_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-595C97E9",
+  "anki_guid": "xA.+hSk9<L",
+  "upstream_nid": 1794047528172,
+  "status": "raw",
+  "text": "Pelvik inflamatuar hastalık tanısı alan bir hastada {{c1::gebelik::Yatış Endikasyonu}}, {{c2::yüksek ateş::Yatış Endikasyonu}} ve oral alımı engelleyen bulantı-kusma varlığı hastaneye yatış gerektirir.",
+  "spot": "PIH tedavisinde ayaktan tedavi başarısızlığı, genel peritonit bulguları, abse şüphesi veya tanı belirsizliği hastaneye yatış endikasyonları arasındadır.",
+  "ayirici": [
+   {
+    "terim": "Ayaktan tedavi",
+    "aciklama": "Seftriakson (IM) + Doksisiklin (oral) ± Metronidazol (oral)."
+   },
+   {
+    "terim": "Yatarak tedavi",
+    "aciklama": "Sefoksitin/Sefotetan + Doksisiklin veya Klindamisin + Gentamisin."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::10_Kadin_Dogum::02. Ürojinekoloji ve Pelvik Taban Bozuklukları::01. Üriner İnkontinans Tipleri (Stres, Urge, Mikst, Taşma) ve Tedavisi",
+  "upstream_tags": [
+   "tus_king::10_Kadin_Dogum::02_Ürojinekoloji_ve_Pelvik_Taban_Bozuklukları::01_Üriner_İnkontinans_Tipleri_Stres_Urge_Mikst_Taşma_ve_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-065775D6",
+  "anki_guid": "P}zEQo&4U>",
+  "upstream_nid": 1794047737501,
+  "status": "raw",
+  "text": "Kondiloma akuminata tedavisinde en yüksek etkinlik {{c1::elektrokoter::Tedavi Yöntemi}} ile sağlanırken, nüks oranını en fazla azaltan topikal ajan ise {{c2::imiquimod::Tedavi Yöntemi}} olmaktadır.",
+  "spot": "Ablatif yöntemler fiziksel olarak lezyonu uzaklaştırırken immünomodülatörler rekürrensi engeller.",
+  "ayirici": [
+   {
+    "terim": "5-Florourasil",
+    "aciklama": "Antimetabolit topikal tedavi ajanı"
+   },
+   {
+    "terim": "Krioterapi",
+    "aciklama": "Sıvı azot ile dondurarak tedavi yöntemi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::10_Kadin_Dogum::02. Ürojinekoloji ve Pelvik Taban Bozuklukları::01. Üriner İnkontinans Tipleri (Stres, Urge, Mikst, Taşma) ve Tedavisi",
+  "upstream_tags": [
+   "tus_king::10_Kadin_Dogum::02_Ürojinekoloji_ve_Pelvik_Taban_Bozuklukları::01_Üriner_İnkontinans_Tipleri_Stres_Urge_Mikst_Taşma_ve_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-EE732101",
+  "anki_guid": "HxgX}.{s<(",
+  "upstream_nid": 1794047737685,
+  "status": "raw",
+  "text": "Üriner inkontinans etiyolojisinde risk faktörleri değerlendirildiğinde genç yaşta doğum yapmak risk artırırken, asemptomatik bakterüri ise stres üriner inkontinans için {{c1::tipik bir risk faktörü değildir::Etiyoloji}}.",
+  "spot": "Asemptomatik bakterüri idrar kültürü pozitif olmasına rağmen klinik semptom vermediği için inkontinansı tetiklemez.",
+  "ayirici": [
+   {
+    "terim": "İleri yaş",
+    "aciklama": "Pelvik taban kas zayıflığı ile riski artırır"
+   },
+   {
+    "terim": "Obezite",
+    "aciklama": "İntraabdominal basıncı artırarak inkontinansa yol açar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::10_Kadin_Dogum::02. Ürojinekoloji ve Pelvik Taban Bozuklukları::01. Üriner İnkontinans Tipleri (Stres, Urge, Mikst, Taşma) ve Tedavisi",
+  "upstream_tags": [
+   "tus_king::10_Kadin_Dogum::02_Ürojinekoloji_ve_Pelvik_Taban_Bozuklukları::01_Üriner_İnkontinans_Tipleri_Stres_Urge_Mikst_Taşma_ve_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-66A87394",
+  "anki_guid": "F&uaIhI~8#",
+  "upstream_nid": 1794047737721,
+  "status": "raw",
+  "text": "Stres üriner inkontinans cerrahisinde paraüretral dokuları asmak için kullanılan ligamentlerden inguinal ligament {{c1::eksternal oblik kas aponevrozunun::Kas}} katlanmasıyla oluşurken, {{c2::Cooper ligamenti::Ligament / Bağ / Fasya}} ise linea pektinea boyunca uzanır.",
+  "spot": "Cooper ligamentine yapılan aşılar (Burch ameliyatı) mesane boynunu destekleyerek idrar kaçışını engeller.",
+  "ayirici": [
+   {
+    "terim": "Sakrospinöz ligament",
+    "aciklama": "Spina iskiadikadan sakruma uzanan bağ"
+   },
+   {
+    "terim": "Kardinal ligament",
+    "aciklama": "Uterusu lateral duvara sabitleyen güçlü bağ"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::10_Kadin_Dogum::02. Ürojinekoloji ve Pelvik Taban Bozuklukları::01. Üriner İnkontinans Tipleri (Stres, Urge, Mikst, Taşma) ve Tedavisi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::03_Kas_Sistemi_Fasyalar_ve_Üçgenler_Miyoloji::02_Sırt_Toraks_Diyafragma_Karın_Duvarı_ve_İnguinal_Kanal",
+   "tus_king::10_Kadin_Dogum::02_Ürojinekoloji_ve_Pelvik_Taban_Bozuklukları::01_Üriner_İnkontinans_Tipleri_Stres_Urge_Mikst_Taşma_ve_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-502E81B9",
+  "anki_guid": "C88ha0[Rz9",
+  "upstream_nid": 1794047737795,
+  "status": "raw",
+  "text": "Gerçek stres üriner inkontinans tedavisinde kullanılan {{c1::antikolinerjik ajanlar::İlaç Grubu}}, stres tipi idrar kaçırmada değil, {{c2::urge inkontinans::Obstetrik / Jinekolojik spot}} tedavisinde tercih edilir.",
+  "spot": "Antikolinerjikler detrüsor kasılmalarını baskıladığı için aşırı aktif mesane ve urge inkontinans tedavisinde etkindir.",
+  "ayirici": [
+   {
+    "terim": "Alfa agonistler",
+    "aciklama": "Üretral tonusu artırarak stres inkontinasta kullanılır"
+   },
+   {
+    "terim": "Lokal östrojen",
+    "aciklama": "Postmenopozal atrofik üretral dokuyu destekler"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::10_Kadin_Dogum::02. Ürojinekoloji ve Pelvik Taban Bozuklukları::01. Üriner İnkontinans Tipleri (Stres, Urge, Mikst, Taşma) ve Tedavisi",
+  "upstream_tags": [
+   "tus_king::10_Kadin_Dogum::02_Ürojinekoloji_ve_Pelvik_Taban_Bozuklukları::01_Üriner_İnkontinans_Tipleri_Stres_Urge_Mikst_Taşma_ve_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-1A62E3B1",
+  "anki_guid": "fu.tmioFE$",
+  "upstream_nid": 1794047737831,
+  "status": "raw",
+  "text": "Gerçek stres üriner inkontinans cerrahi tedavileri arasında yer alan {{c1::Midüretral askı işlemleri::Cerrahi Yöntem}}, günümüzde cerrahide altın standart kabul edilir.",
+  "spot": "TOT (Trans-obturator tape) ve TVT (Tension-free vaginal tape) minimal invaziv ve yüksek başarı oranına sahiptir.",
+  "ayirici": [
+   {
+    "terim": "Kolposüpspansiyon",
+    "aciklama": "Burch ameliyatı ile retropubik ürtöpeksi"
+   },
+   {
+    "terim": "Pubovajinal sling",
+    "aciklama": "Periüretral dokunun rektus fasiasına asılması"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::10_Kadin_Dogum::02. Ürojinekoloji ve Pelvik Taban Bozuklukları::01. Üriner İnkontinans Tipleri (Stres, Urge, Mikst, Taşma) ve Tedavisi",
+  "upstream_tags": [
+   "tus_king::10_Kadin_Dogum::02_Ürojinekoloji_ve_Pelvik_Taban_Bozuklukları::01_Üriner_İnkontinans_Tipleri_Stres_Urge_Mikst_Taşma_ve_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-6F97F45D",
+  "anki_guid": "Bh)~b{EvQU",
+  "upstream_nid": 1794047737904,
+  "status": "raw",
+  "text": "Vajinal doğumu takiben stres üriner inkontinansa yol açan etkenlerden biri {{c1::m. levator ani::Pelvik Kas}} kasındaki güç kaybı ve pubokoksigeus kısmının denervasyonu nedeniyledir.",
+  "spot": "Pelvik taban destek dokularının travmatik hasarı mesane boynunun aşağı sarkmasına ve idrar kaçışına zemin hazırlar.",
+  "ayirici": [
+   {
+    "terim": "Pudendal nöropati",
+    "aciklama": "Sakrospinöz ligament yakınındaki sinir hasarı"
+   },
+   {
+    "terim": "Mesane boynu sarkması",
+    "aciklama": "Üretral kapanma basıncının azalması"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::10_Kadin_Dogum::02. Ürojinekoloji ve Pelvik Taban Bozuklukları::01. Üriner İnkontinans Tipleri (Stres, Urge, Mikst, Taşma) ve Tedavisi",
+  "upstream_tags": [
+   "tus_king::10_Kadin_Dogum::02_Ürojinekoloji_ve_Pelvik_Taban_Bozuklukları::01_Üriner_İnkontinans_Tipleri_Stres_Urge_Mikst_Taşma_ve_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-589753B5",
+  "anki_guid": "C0*$lY9dI_",
+  "upstream_nid": 1794047752643,
+  "status": "raw",
+  "text": "Yaşlı kadınlarda en sık karşılaşılan idrar inkontinansı tipi {{c1::urge inkontinans::Obstetrik / Jinekolojik spot}} iken, genel kadın popülasyonunda en sık görülen tip {{c2::stres inkontinans::Obstetrik / Jinekolojik spot}} olarak bilinmektedir.",
+  "spot": "Urge inkontinans istemez detrusor kasılmasına bağlı gelişirken, stres inkontinans intravezikal basıncın üretral kapanma basıncını aşmasıyla ortaya çıkar.",
+  "ayirici": [
+   {
+    "terim": "Mikst tip",
+    "aciklama": "Her iki inkontinans tipinin bir arada görülmesidir."
+   },
+   {
+    "terim": "İntrensek sfinkter yetmezliği",
+    "aciklama": "Ciddi stres tipine yol açar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::10_Kadin_Dogum::02. Ürojinekoloji ve Pelvik Taban Bozuklukları::01. Üriner İnkontinans Tipleri (Stres, Urge, Mikst, Taşma) ve Tedavisi",
+  "upstream_tags": [
+   "tus_king::10_Kadin_Dogum::02_Ürojinekoloji_ve_Pelvik_Taban_Bozuklukları::01_Üriner_İnkontinans_Tipleri_Stres_Urge_Mikst_Taşma_ve_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-DACBDDC0",
+  "anki_guid": "Q6@aEe~4Al",
+  "upstream_nid": 1794047752680,
+  "status": "raw",
+  "text": "Urge inkontinans tedavisinde temel medikal yaklaşımda detrusor kasılmasını bloke etmek amacıyla {{c1::antikolinerjikler::İlaç Grubu}} veya {{c2::beta-3 adrenerjik reseptör agonistleri::İlaç Grubu}} tercih edilir.",
+  "spot": "Detrusor aşırı aktivitesini azaltmak için antikolinerjikler veya beta-3 agonistleri kullanılır.",
+  "ayirici": [
+   {
+    "terim": "Stres İnkontinans",
+    "aciklama": "Üretra desteği gerektirir, cerrahi tedavi ön plandadır."
+   },
+   {
+    "terim": "Taşma İnkontinansı",
+    "aciklama": "Mesane boşalamamasına bağlıdır, kateterizasyon gerekir."
+   }
+  ],
+  "kodlama": "Urge = Detrusor aşırı aktivitesi = Antikolinerjik.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::10_Kadin_Dogum::02. Ürojinekoloji ve Pelvik Taban Bozuklukları::01. Üriner İnkontinans Tipleri (Stres, Urge, Mikst, Taşma) ve Tedavisi",
+  "upstream_tags": [
+   "tus_king::10_Kadin_Dogum::02_Ürojinekoloji_ve_Pelvik_Taban_Bozuklukları::01_Üriner_İnkontinans_Tipleri_Stres_Urge_Mikst_Taşma_ve_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-80521E30",
+  "anki_guid": "h{7$dF|VN%",
+  "upstream_nid": 1794047752734,
+  "status": "raw",
+  "text": "Stres üriner inkontinans tedavisinde üretral direnci artırmak amacıyla alfa-1 adrenerjik blokörler yerine {{c1::alfa-1 adrenerjik agonistler::İlaç Grubu}} veya {{c2::östrojenler::İlaç Grubu}} kullanılabilir.",
+  "spot": "Alfa agonistler üretral kapanma basıncını artırırken, östrojenler postmenopozal dönemde genitoüriner atrofiyi düzeltir.",
+  "ayirici": [
+   {
+    "terim": "Doksazosin",
+    "aciklama": "Alfa-1 blokördür, inkontinansı kötüleştirir."
+   },
+   {
+    "terim": "Psödoefedrin",
+    "aciklama": "Alfa agonist etki gösterir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::10_Kadin_Dogum::02. Ürojinekoloji ve Pelvik Taban Bozuklukları::01. Üriner İnkontinans Tipleri (Stres, Urge, Mikst, Taşma) ve Tedavisi",
+  "upstream_tags": [
+   "tus_king::10_Kadin_Dogum::02_Ürojinekoloji_ve_Pelvik_Taban_Bozuklukları::01_Üriner_İnkontinans_Tipleri_Stres_Urge_Mikst_Taşma_ve_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-A71FFF83",
+  "anki_guid": "e`$}!]1S4j",
+  "upstream_nid": 1794047752911,
+  "status": "raw",
+  "text": "Vulvanın en sık görülen distrofik bozukluğu ve en sık beyaz lezyonu olan {{c1::liken sklerozis::Lezyon Adı}}, biyopsi ile tanınır ve tedavisinde ilk sırada {{c2::ultra potent topikal kortikosteroidler::İlaç Grubu}} kullanılır.",
+  "spot": "Histolojisinde orta şiddette hiperkeratoz ve epitel incelmesi görülür, simetrik olma eğilimindedir.",
+  "ayirici": [
+   {
+    "terim": "Hiperplastik lezyon",
+    "aciklama": "Kalınlaşmış keratin proliferatif epitel izlenir."
+   },
+   {
+    "terim": "Pimecrolimus",
+    "aciklama": "Alternatif kalsinörin inhibitörüdür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::10_Kadin_Dogum::02. Ürojinekoloji ve Pelvik Taban Bozuklukları::01. Üriner İnkontinans Tipleri (Stres, Urge, Mikst, Taşma) ve Tedavisi",
+  "upstream_tags": [
+   "tus_king::10_Kadin_Dogum::02_Ürojinekoloji_ve_Pelvik_Taban_Bozuklukları::01_Üriner_İnkontinans_Tipleri_Stres_Urge_Mikst_Taşma_ve_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-BE930B6C",
+  "anki_guid": "H@umr{^9T[",
+  "upstream_nid": 1794047752949,
+  "status": "raw",
+  "text": "Üriner sistemde alfa reseptörler uyarılıp aktive edildiğinde beklenen fizyolojik sonuç {{c1::üretral tonusun artması::Fizyolojik Yanıt}} iken, beta-3 reseptör uyarısı ise {{c2::mesane kapasitesinin artması::Fizyolojik Yanıt}} sağlar.",
+  "spot": "Alfa agonistler kapanma basıncını artırırken, beta-3 agonistler detrusor kasını gevşetir.",
+  "ayirici": [
+   {
+    "terim": "Mirabegron",
+    "aciklama": "Beta-3 agonistidir."
+   },
+   {
+    "terim": "Doksazosin",
+    "aciklama": "Alfa blokördür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::10_Kadin_Dogum::02. Ürojinekoloji ve Pelvik Taban Bozuklukları::01. Üriner İnkontinans Tipleri (Stres, Urge, Mikst, Taşma) ve Tedavisi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::07_Ürogenital_Sistem_ve_Pelvis_Tabanı_Anatomisi::01_Böbrekler_Üreter_Mesane_ve_Üretra",
+   "tus_king::10_Kadin_Dogum::02_Ürojinekoloji_ve_Pelvik_Taban_Bozuklukları::01_Üriner_İnkontinans_Tipleri_Stres_Urge_Mikst_Taşma_ve_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-DF8E1464",
+  "anki_guid": "N$CE!]0Qs.",
+  "upstream_nid": 1794047856867,
+  "status": "raw",
+  "text": "Uterusun {{c1::homolog mikst mezodermal tümörü::Obstetrik / Jinekolojik spot}}, hem {{c2::malign stroma::Patolojik Bulgular}} hem de malign glandüler yapıları içerir.",
+  "spot": "Homolog mikst mezodermal tümörler hem malign epitel hem de malign mesenchymal stromal elemanlar barındırır.",
+  "ayirici": [
+   {
+    "terim": "Heterolog tip",
+    "aciklama": "Sarkomatöz component yabancı dokular (kıkırdak, kemik) içerir."
+   },
+   {
+    "terim": "Saf adenokarsinom",
+    "aciklama": "Sadece malign glandüler yapılardan oluşur."
+   }
+  ],
+  "kodlama": "Homolog = Vücudun kendi dokusundan oluşan malign stroma.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::10_Kadin_Dogum::02. Ürojinekoloji ve Pelvik Taban Bozuklukları::01. Üriner İnkontinans Tipleri (Stres, Urge, Mikst, Taşma) ve Tedavisi",
+  "upstream_tags": [
+   "tus_king::10_Kadin_Dogum::02_Ürojinekoloji_ve_Pelvik_Taban_Bozuklukları::01_Üriner_İnkontinans_Tipleri_Stres_Urge_Mikst_Taşma_ve_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-72176CDE",
+  "anki_guid": "jt`c==0)Oq",
+  "upstream_nid": 1794048149480,
+  "status": "raw",
+  "text": "Metotreksat tedavisinin başarısını sınırlayan en önemli prognostik faktör başlangıç {{c1::beta-hCG::Obstetrik / Jinekolojik spot}} seviyesinin {{c2::5000 mIU/mL::Hormon Düzeyi}} üzerinde olmasıdır.",
+  "spot": "Yüksek hormon düzeyleri ve fetositik aktivite varlığında medikal tedavi başarısızlık oranı belirgin şekilde artar.",
+  "ayirici": [
+   {
+    "terim": "Kese boyutu",
+    "aciklama": "Küçük keseler başarıyı artırır"
+   },
+   {
+    "terim": "Kalp atımı",
+    "aciklama": "Fetal kardiyak aktivite varlığı riski artırır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::10_Kadin_Dogum::02. Ürojinekoloji ve Pelvik Taban Bozuklukları::01. Üriner İnkontinans Tipleri (Stres, Urge, Mikst, Taşma) ve Tedavisi",
+  "upstream_tags": [
+   "tus_king::10_Kadin_Dogum::02_Ürojinekoloji_ve_Pelvik_Taban_Bozuklukları::01_Üriner_İnkontinans_Tipleri_Stres_Urge_Mikst_Taşma_ve_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-A1A2A332",
+  "anki_guid": "wsz%4h8aUM",
+  "upstream_nid": 1794048198314,
+  "status": "raw",
+  "text": "Gebelik uterusunun basısı ve dextrorotasyonu nedeniyle üriner sistemde sıklıkla {{c1::sağ tarafta hidroüreter ve hidronefroz::Anatomik Komşuluk}} gelişimi gözlenir.",
+  "spot": "Gebelikte uterusun büyümesi ve sağa rotasyon yapması anatomik basılara neden olur.",
+  "ayirici": [
+   {
+    "terim": "Hidroüreter",
+    "aciklama": "Sıklıkla sağ tarafta görülür"
+   },
+   {
+    "terim": "Üreter",
+    "aciklama": "Dilate olur ve akım yavaşlar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::10_Kadin_Dogum::02. Ürojinekoloji ve Pelvik Taban Bozuklukları::01. Üriner İnkontinans Tipleri (Stres, Urge, Mikst, Taşma) ve Tedavisi",
+  "upstream_tags": [
+   "tus_king::10_Kadin_Dogum::02_Ürojinekoloji_ve_Pelvik_Taban_Bozuklukları::01_Üriner_İnkontinans_Tipleri_Stres_Urge_Mikst_Taşma_ve_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-8D1EC5C1",
+  "anki_guid": "mqnm`?Uq$Q",
+  "upstream_nid": 1794048213403,
+  "status": "raw",
+  "text": "Gebelikte kronik hipertansiyon tedavisinde kullanılan {{c1::ACE inhibitörleri::Obstetrik / Jinekolojik spot}} ve anjiyotensin reseptör blokerleri kontrendikedir.",
+  "spot": "Bu ajanlar fetal renin-anjiyotensin sistemini bloke ederek renal iskemi, oligohidramniyoz ve pulmoner hipoplaziye yol açar.",
+  "ayirici": [
+   {
+    "terim": "Metildopa",
+    "aciklama": "Güvenli ilk tercih"
+   },
+   {
+    "terim": "Labetalol",
+    "aciklama": "Güvenli beta bloker"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::10_Kadin_Dogum::02. Ürojinekoloji ve Pelvik Taban Bozuklukları::01. Üriner İnkontinans Tipleri (Stres, Urge, Mikst, Taşma) ve Tedavisi",
+  "upstream_tags": [
+   "tus_king::10_Kadin_Dogum::02_Ürojinekoloji_ve_Pelvik_Taban_Bozuklukları::01_Üriner_İnkontinans_Tipleri_Stres_Urge_Mikst_Taşma_ve_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-C2EBEBA5",
+  "anki_guid": "DEG`d_myXd",
+  "upstream_nid": 1794048438759,
+  "status": "raw",
+  "text": "Oligohidramnios tanısı konulan bir gebede, {{c1::renal agenezi::Anomali}} veya {{c2::posterior üretral valv::Anomali}} gibi üriner sistem patolojileri mutlaka dışlanmalıdır.",
+  "spot": "Üretim basamağındaki bozukluklar veya çıkış tıkanıklıkları amniyon sıvısı miktarını kritik düzeyde azaltır.",
+  "ayirici": [
+   {
+    "terim": "Potter Sendromu",
+    "aciklama": "Oligohidramnios sonucu oluşan pulmoner hipoplazi ve yüz anomalileridir."
+   },
+   {
+    "terim": "Prune Belly",
+    "aciklama": "Karın kası yokluğu ve üriner sistem dilatasyonuyla giden tablo."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::10_Kadin_Dogum::02. Ürojinekoloji ve Pelvik Taban Bozuklukları::01. Üriner İnkontinans Tipleri (Stres, Urge, Mikst, Taşma) ve Tedavisi",
+  "upstream_tags": [
+   "tus_king::10_Kadin_Dogum::02_Ürojinekoloji_ve_Pelvik_Taban_Bozuklukları::01_Üriner_İnkontinans_Tipleri_Stres_Urge_Mikst_Taşma_ve_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-D7C67BC3",
+  "anki_guid": "Bzdi-sN6rE",
+  "upstream_nid": 1794048562191,
+  "status": "raw",
+  "text": "Kronik hipertansiyonu olan gebe bir hastada antihipertansif tedavi olarak en güvenilir ajan {{c1::alfa-metildopa::Obstetrik / Jinekolojik spot}} olarak kabul edilmektedir.",
+  "spot": "Merkezi sinir sistemindeki alfa-2 reseptörlerini uyararak sempatik çıkışı azaltan güvenli bir antihipertansiftir.",
+  "ayirici": [
+   {
+    "terim": "Labetalol",
+    "aciklama": "Akut hipertansif krizde ilk tercih edilen beta-blokerdir."
+   },
+   {
+    "terim": "Nifedipin",
+    "aciklama": "Oral yolla hızlı etki gösteren kalsiyum kanal blokörüdür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::10_Kadin_Dogum::02. Ürojinekoloji ve Pelvik Taban Bozuklukları::01. Üriner İnkontinans Tipleri (Stres, Urge, Mikst, Taşma) ve Tedavisi",
+  "upstream_tags": [
+   "tus_king::10_Kadin_Dogum::02_Ürojinekoloji_ve_Pelvik_Taban_Bozuklukları::01_Üriner_İnkontinans_Tipleri_Stres_Urge_Mikst_Taşma_ve_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-F0181486",
+  "anki_guid": "ENgth&lb<^",
+  "upstream_nid": 1794048663796,
+  "status": "raw",
+  "text": "Sifiliz tedavisi sırasında görülen {{c1::Jarisch-Herxheimer::Reaksiyon}} reaksiyonu uterin kontraksiyonları tetikleyerek {{c2::fetal kalp atım bozukluklarına::Klinik Bulgular}} yol açabilir.",
+  "spot": "Tedavi sonrası ölen spiroketlerin saldığı toksinler akut inflamatuar yanıt oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Desensitizasyon",
+    "aciklama": "Penisilin alerjisi olanlarda uygulanır"
+   },
+   {
+    "terim": "Jarisch-Herxheimer",
+    "aciklama": "Tedavi sonrası reaksiyon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::10_Kadin_Dogum::02. Ürojinekoloji ve Pelvik Taban Bozuklukları::01. Üriner İnkontinans Tipleri (Stres, Urge, Mikst, Taşma) ve Tedavisi",
+  "upstream_tags": [
+   "tus_king::10_Kadin_Dogum::02_Ürojinekoloji_ve_Pelvik_Taban_Bozuklukları::01_Üriner_İnkontinans_Tipleri_Stres_Urge_Mikst_Taşma_ve_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-D455C938",
+  "anki_guid": "xn44&L?l/V",
+  "upstream_nid": 1794057677930,
+  "status": "raw",
+  "text": "Urge inkontinans tedavisinde {{c1::detrüsör hiperaktivitesini::Patofizyoloji}} baskılamak amacıyla ilk seçenek olarak {{c2::antikolinerjik (antimuskarinik)::Klinik tanı / Belirteç / Tedavi}} grubu ilaçlar tercih edilir.",
+  "spot": "Mesane düz kasındaki muskarinik reseptörlerin blokajı, istemsiz kasılmaları azaltarak idrar depolama kapasitesini artırır.",
+  "ayirici": [
+   {
+    "terim": "Stres inkontinans",
+    "aciklama": "Pelvik taban egzersizleri ve alfa-1 agonistler."
+   },
+   {
+    "terim": "Taşma inkontinansı",
+    "aciklama": "Obstrüksiyonun giderilmesi."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::10_Kadin_Dogum::02. Ürojinekoloji ve Pelvik Taban Bozuklukları::01. Üriner İnkontinans Tipleri (Stres, Urge, Mikst, Taşma) ve Tedavisi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::07_Ürogenital_Sistem_ve_Pelvis_Tabanı_Anatomisi::01_Böbrekler_Üreter_Mesane_ve_Üretra",
+   "tus_king::10_Kadin_Dogum::02_Ürojinekoloji_ve_Pelvik_Taban_Bozuklukları::01_Üriner_İnkontinans_Tipleri_Stres_Urge_Mikst_Taşma_ve_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-95D39EFE",
+  "anki_guid": "wK2}4N*Fp@",
+  "upstream_nid": 1794057677935,
+  "status": "raw",
+  "text": "Stres inkontinans tedavisinde sfinkter tonusunu artırmak için {{c1::imipramin::Klinik tanı / Belirteç / Tedavi}}, {{c2::efedrin::Klinik tanı / Belirteç / Tedavi}} veya {{c3::psödoefedrin::Klinik tanı / Belirteç / Tedavi}} gibi alfa-1 agonistler kullanılabilir.",
+  "spot": "Alfa-1 agonistler, üretral sfinkter tonusunu artırarak stres inkontinansını azaltır.",
+  "ayirici": [
+   {
+    "terim": "Urge İnkontinans",
+    "aciklama": "Tedavide mesane kasılmasını önlemek için antikolinerjikler kullanılır."
+   },
+   {
+    "terim": "Taşma İnkontinansı",
+    "aciklama": "Mesane boşalamadığı için gelişen, kateterizasyon gerektiren durumdur."
+   }
+  ],
+  "kodlama": "Stres = Sfinkter zayıf (Alfa-1 agonist ile sık).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::10_Kadin_Dogum::02. Ürojinekoloji ve Pelvik Taban Bozuklukları::01. Üriner İnkontinans Tipleri (Stres, Urge, Mikst, Taşma) ve Tedavisi",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::02_Otonom_Sinir_Sistemi_Farmakolojisi::02_Adrenerjik_Agonistler_Sempatomimetikler_ve_Adrenerjik_Blokerler",
+   "tus_king::10_Kadin_Dogum::02_Ürojinekoloji_ve_Pelvik_Taban_Bozuklukları::01_Üriner_İnkontinans_Tipleri_Stres_Urge_Mikst_Taşma_ve_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-B8A772F0",
+  "anki_guid": "o9f.u]I$g7",
+  "upstream_nid": 1794060533386,
+  "status": "raw",
+  "text": "Sık kullanıldığında üriner sistem enfeksiyonu (sistit) riskini artıran barrier kontraseptif araçlar arasında {{c1::diyafram::Kontraseptif Yöntem}} ve {{c2::servikal başlık::Kontraseptif Yöntem}} yer alır.",
+  "spot": "Bu araçların vajinal florayı etkilemesi ve mekanik baskı yapması üriner sistem enfeksiyonlarına yatkınlık oluşturabilir.",
+  "ayirici": [
+   {
+    "terim": "Erkek kondomu",
+    "aciklama": "Sistit riskini artırmaz"
+   },
+   {
+    "terim": "Oral kontraseptifler",
+    "aciklama": "Vajinal flora üzerine farklı etki gösterir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::10_Kadin_Dogum::02. Ürojinekoloji ve Pelvik Taban Bozuklukları::01. Üriner İnkontinans Tipleri (Stres, Urge, Mikst, Taşma) ve Tedavisi",
+  "upstream_tags": [
+   "tus_king::10_Kadin_Dogum::02_Ürojinekoloji_ve_Pelvik_Taban_Bozuklukları::01_Üriner_İnkontinans_Tipleri_Stres_Urge_Mikst_Taşma_ve_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-B6029AC5",
+  "anki_guid": "xGsFz,w+cB",
+  "upstream_nid": 1794060553367,
+  "status": "raw",
+  "text": "Pelvik inflamatuar hastalıkta {{c1::gebelik::Yatış Endikasyonu}} varlığı, {{c2::oral alımı engelleyen bulantı-kusma::Yatış Endikasyonu}} ve yüksek ateş, hastaneye yatış gerektiren klinik durumlardır.",
+  "spot": "PIH tedavisinde ayaktan tedavi başarısızlığı, genel peritonit bulguları veya kesin olmayan tanı durumlarında hospitalizasyon zorunludur.",
+  "ayirici": [
+   {
+    "terim": "Tubo-ovaryan apse",
+    "aciklama": "Yatış endikasyonu"
+   },
+   {
+    "terim": "Penisin alerjisi",
+    "aciklama": "Tedavi değişikliği gerektirir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::10_Kadin_Dogum::02. Ürojinekoloji ve Pelvik Taban Bozuklukları::01. Üriner İnkontinans Tipleri (Stres, Urge, Mikst, Taşma) ve Tedavisi",
+  "upstream_tags": [
+   "tus_king::10_Kadin_Dogum::02_Ürojinekoloji_ve_Pelvik_Taban_Bozuklukları::01_Üriner_İnkontinans_Tipleri_Stres_Urge_Mikst_Taşma_ve_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-D975216D",
+  "anki_guid": "vH;mKSMC=R",
+  "upstream_nid": 1794658805984,
+  "status": "raw",
+  "text": "Üriner sistemde detrüsör kasını {{c1::M3::Reseptör tipi}} reseptörleri üzerinden kasan, {{c2::beta-3::Reseptör tipi}} reseptörleri üzerinden ise gevşeten mekanizma mevcuttur.",
+  "spot": "Detrüsör kası, M3 reseptörleri ile kasılırken, beta-3 reseptörleri ile gevşeyerek mesane dolumuna izin verir.",
+  "ayirici": [
+   {
+    "terim": "M3 Reseptörü",
+    "aciklama": "Detrüsör kasını kasar, mesane boşalmasını sağlar."
+   },
+   {
+    "terim": "Beta-3 Reseptörü",
+    "aciklama": "Detrüsör kasını gevşetir, mesane dolumunu kolaylaştırır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::10_Kadin_Dogum::02. Ürojinekoloji ve Pelvik Taban Bozuklukları::01. Üriner İnkontinans Tipleri (Stres, Urge, Mikst, Taşma) ve Tedavisi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::07_Ürogenital_Sistem_ve_Pelvis_Tabanı_Anatomisi::01_Böbrekler_Üreter_Mesane_ve_Üretra",
+   "tus_king::10_Kadin_Dogum::02_Ürojinekoloji_ve_Pelvik_Taban_Bozuklukları::01_Üriner_İnkontinans_Tipleri_Stres_Urge_Mikst_Taşma_ve_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-162A41D8",
+  "anki_guid": "E8`R?-t=Y;",
+  "upstream_nid": 1794658821634,
+  "status": "raw",
+  "text": "Gebeliğin erken döneminde uterus düz kaslarında {{c1::Beta2::İlaç / Reseptör / Etki}} baskınken, son trimesterde {{c2::Alfa1::İlaç / Reseptör / Etki}} hakimiyeti geliştiği için stres durumlarında kasılma riski artar.",
+  "spot": "Gebelik ilerledikçe reseptör dağılımındaki değişim, uterusun sempatik uyarıya verdiği yanıtı değiştirir.",
+  "ayirici": [
+   {
+    "terim": "Tokolitik İlaçlar",
+    "aciklama": "Ritodrin, Terbutalin (Beta2 agonist)"
+   },
+   {
+    "terim": "Uterus Kasılmasını Artıranlar",
+    "aciklama": "Alfa1 agonistler"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::10_Kadin_Dogum::02. Ürojinekoloji ve Pelvik Taban Bozuklukları::01. Üriner İnkontinans Tipleri (Stres, Urge, Mikst, Taşma) ve Tedavisi",
+  "upstream_tags": [
+   "tus_king::10_Kadin_Dogum::02_Ürojinekoloji_ve_Pelvik_Taban_Bozuklukları::01_Üriner_İnkontinans_Tipleri_Stres_Urge_Mikst_Taşma_ve_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-5C94D26E",
+  "anki_guid": "KCkv5rGr7x",
+  "upstream_nid": 1794673444508,
+  "status": "raw",
+  "text": "{{c1::17 alfa-hidroksilaz::Enzim}} enzim eksikliğinde steroid sentez yolu blokajı nedeniyle {{c2::hipertansiyon ve hipokalemi::Klinik Bulgular}} tablosu eşlik eder.",
+  "spot": "Kortizol ve seks steroidleri sentezlenemezken, artan mineralokortikoid öncülleri sodyum tutulumuna ve potasyum kaybına yol açar.",
+  "ayirici": [
+   {
+    "terim": "21-Hidroksilaz Eksikliği",
+    "aciklama": "En sık görülen tip olup virilizasyon ve tuz kaybı ile karakterizedir."
+   },
+   {
+    "terim": "11-Beta-Hidroksilaz Eksikliği",
+    "aciklama": "11-deoksikortikosteron birikimi nedeniyle virilizasyonla birlikte hipertansiyonun görüldüğü tiptir."
+   },
+   {
+    "terim": "17-Alfa-Hidroksilaz Eksikliği",
+    "aciklama": "Hipertansiyon ve hipokalemi görülürken, seks steroidi eksikliği nedeniyle puberte gecikmesi izlenir."
+   }
+  ],
+  "kodlama": "17 = Hipertansiyon (+), Seks steroidleri (-).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::10_Kadin_Dogum::02. Ürojinekoloji ve Pelvik Taban Bozuklukları::01. Üriner İnkontinans Tipleri (Stres, Urge, Mikst, Taşma) ve Tedavisi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

@@ -1,0 +1,1946 @@
+[
+ {
+  "id": "TK-DAH-C80A1BF6",
+  "anki_guid": "M]VUFhcmqf",
+  "upstream_nid": 1793888434821,
+  "status": "raw",
+  "text": "Geçirilmiş miyokard enfarktüsü sonrası gelişen kronik kalp yetmezliğinde ekokardiyografik olarak sol ventrikül sistolik ve diyastolik çap artışı ile ejeksiyon fraksiyonunda düşüş beklenirken, {{c1::masif perikardiyal efüzyon::Kardiyak bulgu}} tipik bir bulgu değildir.",
+  "spot": "İskemik kardiyomiyopati, ventriküler dilatasyon ve kontraktilite kaybına yol açar; perikardiyal efüzyon ise primer bir iskemik komplikasyon değildir.",
+  "ayirici": [
+   {
+    "terim": "Düşük EF",
+    "aciklama": "Sistolik disfonksiyon göstergesi"
+   },
+   {
+    "terim": "Duvar hareket bozukluğu",
+    "aciklama": "İskemik hasarın ekokardiyografik kanıtı"
+   }
+  ],
+  "kodlama": "İskemi = Dilatasyon ve hipokinezi, efüzyon değil.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::05_Kardiyovasküler_Sistem_Fizyolojisi::02_Kardiyak_Siklus_Kalp_Debisi_ve_Frank_Starling_Yasası",
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-EB20217A",
+  "anki_guid": "wi5|Rwh`R|",
+  "upstream_nid": 1793892483584,
+  "status": "raw",
+  "text": "Semptomatik olan veya kapak alanı {{c1::1 cm²::Kapak alanı}} altına düşen ciddi aort stenozu vakalarında, mortaliteyi azaltan ve semptomları düzelten temel tedavi yaklaşımı {{c2::aort kapak replasmanı::Cerrahi işlem}} uygulamasıdır.",
+  "spot": "Ciddi aort stenozunda kapak alanı daraldığı için cerrahi müdahale şarttır.",
+  "ayirici": [
+   {
+    "terim": "Mitral stenoz",
+    "aciklama": "Balon valvüloplasti ilk seçenektir."
+   },
+   {
+    "terim": "Aort yetmezliği",
+    "aciklama": "Kapak replasmanı semptomlara göre yapılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-381AE26A",
+  "anki_guid": "NxLU799m:]",
+  "upstream_nid": 1793895215171,
+  "status": "raw",
+  "text": "Akut perikardit tablosunda {{c1::hipertansiyon::Pediatrik sendrom / Bulgular}} beklenmez; aksine ciddi vakalarda kardiyak tamponad gelişimi ile hipotansiyon görülebilir.",
+  "spot": "Perikardiyal sıvı artışı kalbin doluşunu engelleyerek kardiyak debiyi düşürür ve hipotansiyona yol açar.",
+  "ayirici": [
+   {
+    "terim": "Hipotansiyon",
+    "aciklama": "Kardiyak tamponadın ve perikardiyal efüzyonun klasik hemodinamik bulgusudur."
+   },
+   {
+    "terim": "Hipertansiyon",
+    "aciklama": "Akut perikardit kliniğinde veya tamponadda görülmesi beklenmeyen bir bulgudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-CAA2D29A",
+  "anki_guid": "w$T/Pp0_Fn",
+  "upstream_nid": 1793898215161,
+  "status": "raw",
+  "text": "Sağ üst sternal kenarda duyulan kreşendo-dekreşendo üfürüm ve senkop öyküsü, {{c1::aort darlığı::Kapak Hastalığı}} tanısını kuvvetle destekler.",
+  "spot": "Aort darlığı, sol ventrikül çıkış yolundaki obstrüksiyon nedeniyle sistolik üfürüm ve senkopa yol açar.",
+  "ayirici": [
+   {
+    "terim": "Mitral Yetmezlik",
+    "aciklama": "Apeksde duyulan pansistolik üfürüm."
+   },
+   {
+    "terim": "Aort Yetmezliği",
+    "aciklama": "Diyastolik erken üfürüm ve nabız basıncı artışı."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-961F74E4",
+  "anki_guid": "D^uHcpFm~6",
+  "upstream_nid": 1793898561741,
+  "status": "raw",
+  "text": "EKG'de I. derivasyonda pozitif elektrot {{c1::Sol kol::Anatomik Bölge}}a yerleştirilir.",
+  "spot": "Einthoven üçgenine göre I. derivasyon sağ kol (-) ve sol kol (+) arasındaki potansiyel farkı ölçer.",
+  "ayirici": [
+   {
+    "terim": "II. derivasyon",
+    "aciklama": "Sağ kol (-) ve sol bacak (+)."
+   },
+   {
+    "terim": "III. derivasyon",
+    "aciklama": "Sol kol (-) ve sol bacak (+)."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-026DCDE5",
+  "anki_guid": "P,AAWTBYK*",
+  "upstream_nid": 1794003721780,
+  "status": "raw",
+  "text": "Ortostatik hipotansiyon; ayağa kalktıktan sonra sistolik kan basıncında {{c1::en az 20 mmHg::Değer}} veya diyastolik kan basıncında {{c2::en az 10 mmHg::Değer}} düşüş olmasıdır.",
+  "spot": "Otonomik reflekslerin yetersizliği sonucu ayağa kalkınca kanın alt ekstremitelerde göllenmesi beyin perfüzyonunu azaltır.",
+  "ayirici": [
+   {
+    "terim": "Vazovagal Senkop",
+    "aciklama": "Genellikle tetikleyici faktör sonrası bradikardi ile seyreder."
+   },
+   {
+    "terim": "Karotid Sinüs Hipersensitivitesi",
+    "aciklama": "Boyun hareketleri ile tetiklenen senkoptur."
+   }
+  ],
+  "kodlama": "20/10 kuralı: Sistolik 20, diyastolik 10 mmHg düşüş.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-1DE7F858",
+  "anki_guid": "wD$i[UuHL.",
+  "upstream_nid": 1794003751598,
+  "status": "raw",
+  "text": "{{c1::Aort darlığı::Klinik tanı / Belirteç / Tedavi}} durumunda aort kapağı pulmoner kapaktan daha geç kapandığı için {{c2::paradoksik::Klinik tanı / Belirteç / Tedavi}} çiftleşme izlenir.",
+  "spot": "Aort kapağındaki darlık, sol ventrikülün boşalmasını geciktirerek aort kapağının pulmonerden sonra kapanmasına neden olur.",
+  "ayirici": [
+   {
+    "terim": "LBBB",
+    "aciklama": "Sol ventrikül aktivasyonu geciktiği için paradoksik çiftleşme yapar."
+   },
+   {
+    "terim": "ASD",
+    "aciklama": "Sağ ventrikül yükü nedeniyle sabit çiftleşme yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-641C568E",
+  "anki_guid": "w34%6wB9hZ",
+  "upstream_nid": 1794003751622,
+  "status": "raw",
+  "text": "{{c1::Austin-Flint::Klinik tanı / Belirteç / Tedavi}} üfürümü, aort yetmezliğinde geri kaçan kanın mitral ön yaprağı itmesiyle oluşan fonksiyonel {{c2::mitral darlık::Klinik tanı / Belirteç / Tedavi}} üfürümüdür.",
+  "spot": "Aort yetmezliğinde regürjitan kan akımı mitral kapağı erken kapatarak fonksiyonel darlık oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Carey-Coombs",
+    "aciklama": "Akut romatizmal ateşte görülen geçici mitral darlık üfürümü."
+   },
+   {
+    "terim": "Mitral Darlık",
+    "aciklama": "Diastolik rölanti ve açılma sesi ile karakterize organik darlık."
+   }
+  ],
+  "kodlama": "Austin-Flint = Aort yetmezliğinde mitral darlık taklidi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-9C752E11",
+  "anki_guid": "m!WTF07G[0",
+  "upstream_nid": 1794003751668,
+  "status": "raw",
+  "text": "{{c1::Triküspit yetmezliği::Klinik tanı / Belirteç / Tedavi}} üfürümünün inspirasyonla şiddetlenmesine {{c2::Carvallo::Klinik tanı / Belirteç / Tedavi}} belirtisi adı verilir.",
+  "spot": "İnspirasyonla artan venöz dönüş, sağ kalp üfürümlerinin şiddetini belirgin şekilde artırır.",
+  "ayirici": [
+   {
+    "terim": "Rivero-Carvallo",
+    "aciklama": "Triküspit yetmezliğinde inspirasyonla üfürümün artması."
+   },
+   {
+    "terim": "Valsalva",
+    "aciklama": "Çoğu üfürümü azaltır, ancak MVP'yi şiddetlendirir."
+   }
+  ],
+  "kodlama": "Sağ kalp = İnspirasyonla artar, sol kalp = Ekspirasyonla artar.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-1A348A20",
+  "anki_guid": "jn[o@S0HhB",
+  "upstream_nid": 1794003751673,
+  "status": "raw",
+  "text": "{{c1::Mitral valv prolapsusu::Klinik tanı / Belirteç / Tedavi}} tipik olarak mid-sistolik bir {{c2::klik::Klinik tanı / Belirteç / Tedavi}} sesi ve ardından gelen geç sistolik üfürüm ile karakterizedir.",
+  "spot": "Mitral kapağın sistolde sol atriyuma doğru sarkması klik ve üfürüme yol açar.",
+  "ayirici": [
+   {
+    "terim": "Hipertrofik Kardiyomiyopati",
+    "aciklama": "Valsalva ile üfürümü artan, sistolik ejeksiyon üfürümü."
+   },
+   {
+    "terim": "Mitral Yetmezlik",
+    "aciklama": "Holosistolik, tüm sistol boyunca süren üfürüm."
+   }
+  ],
+  "kodlama": "MVP = Klik + Geç sistolik üfürüm.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-3DEB7AF8",
+  "anki_guid": "kj&:y)+#e(",
+  "upstream_nid": 1794003811611,
+  "status": "raw",
+  "text": "{{c1::Mitral darlık::Klinik Durum}} hastalarında fizik muayenede {{c2::S1 şiddetinde artış ve midiyastolik rulman::Klinik Bulgular}} saptanması beklenir.",
+  "spot": "Daralmış mitral kapaktan kanın geçişi sırasında oluşan türbülans ve kapak kapanma mekanizması.",
+  "ayirici": [
+   {
+    "terim": "Triküspid yetmezliği",
+    "aciklama": "Boyun venlerinde dev V dalgaları görülür."
+   },
+   {
+    "terim": "Aort yetmezliği",
+    "aciklama": "Pulsus celer et altus görülür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-8960D7B1",
+  "anki_guid": "Ezxi02GmqQ",
+  "upstream_nid": 1794003811660,
+  "status": "raw",
+  "text": "{{c1::Perikardiyal efüzyon::Klinik Durum}} miktarı arttığında {{c2::kardiyak tamponad::Klinik Durum}} gelişebilir, ancak yavaş birikimlerde vücut kompanse edebilir.",
+  "spot": "Perikardiyal boşlukta sıvı birikimi, kalbin diyastolik dolumunu kısıtlayarak atım hacmini düşürür.",
+  "ayirici": [
+   {
+    "terim": "Akut tamponad",
+    "aciklama": "150 ml sıvı ile bile gelişebilir."
+   },
+   {
+    "terim": "Kronik tamponad",
+    "aciklama": "2-3 litre sıvı ile bile gelişmeyebilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::05_Kardiyovasküler_Sistem_Fizyolojisi::02_Kardiyak_Siklus_Kalp_Debisi_ve_Frank_Starling_Yasası",
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-505D0FC4",
+  "anki_guid": "M8A#_^/[.=",
+  "upstream_nid": 1794003811665,
+  "status": "raw",
+  "text": "{{c1::Konstriktif perikardit::Klinik Durum}} hastalarında {{c2::kardiyotorasik oran::Radyolojik Bulgular}} genellikle normaldir.",
+  "spot": "Perikardın sertleşmesi kalbin büyümesini engeller, bu nedenle kalp gölgesi genişlemez.",
+  "ayirici": [
+   {
+    "terim": "Konjestif kalp yetmezliği",
+    "aciklama": "Kardiyotorasik oran artmıştır."
+   },
+   {
+    "terim": "Kardiyak tamponad",
+    "aciklama": "Kardiyotorasik oran artmıştır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-D2D4EEBF",
+  "anki_guid": "M4=8HPpW:!",
+  "upstream_nid": 1794003841773,
+  "status": "raw",
+  "text": "EKG'de {{c1::aVF::Unipolar derivasyon}} pozitif elektrodu {{c2::sol bacak::Anatomik yerleşim}} bölgesine yerleştirilir.",
+  "spot": "Unipolar derivasyonlar (aVR, aVL, aVF) büyütülmüş voltajlı derivasyonlardır.",
+  "ayirici": [
+   {
+    "terim": "aVR",
+    "aciklama": "Sağ kol (+)"
+   },
+   {
+    "terim": "aVL",
+    "aciklama": "Sol kol (+)"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-CD4E0307",
+  "anki_guid": "lI9TfWVK?6",
+  "upstream_nid": 1794003841814,
+  "status": "raw",
+  "text": "EKG'de {{c1::ST segment elevasyonu::EKG bulgusu}} yapan durumlar arasında {{c2::akut perikardit::Klinik durum}} ve miyokard enfarktüsü yer alır.",
+  "spot": "Repolarizasyon bozuklukları veya transmural iskemi ST segmentinde yükselmeye neden olur.",
+  "ayirici": [
+   {
+    "terim": "Erken Repolarizasyon",
+    "aciklama": "Gençlerde görülen, konkav ST elevasyonu."
+   },
+   {
+    "terim": "Prinzmetal Anjina",
+    "aciklama": "Vazospazm kaynaklı geçici ST elevasyonu."
+   }
+  ],
+  "kodlama": "ST elevasyonu = İskemi veya perikardit.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-630F7947",
+  "anki_guid": "pDR]5TLerH",
+  "upstream_nid": 1794003879297,
+  "status": "raw",
+  "text": "Aort darlığı ciddiyetini ve kapak üzerindeki basınç gradyanını belirlemede en yararlı yöntem {{c1::ekokardiyografi::Tanı Yöntemi}}dir.",
+  "spot": "Ekokardiyografi, Doppler prensibi ile kapak darlığının hemodinamik etkilerini doğrudan ölçebilir.",
+  "ayirici": [
+   {
+    "terim": "Telekardiyografi",
+    "aciklama": "Sadece kalp boyutunu gösterir"
+   },
+   {
+    "terim": "Fizik muayene",
+    "aciklama": "Üfürüm şiddeti darlık derecesi ile korele olmayabilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-76AF59CD",
+  "anki_guid": "og@xemyP/o",
+  "upstream_nid": 1794003879302,
+  "status": "raw",
+  "text": "Mitral darlıkta telekardiyografide kalbin sağ konturunda {{c1::çift kontur::Radyolojik Bulgusu}} izlenmesi, {{c2::sol atriyum::Klinik tanı / Belirteç / Tedavi}} genişlemesinin bir göstergesidir.",
+  "spot": "Sol atriyumun aşırı büyümesi, kalbin sağ kenarında normalde olmayan ikinci bir gölge (çift kontur) oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Aort koarktasyonu",
+    "aciklama": "Ters 3 görünümü"
+   },
+   {
+    "terim": "Fallot tetrolojisi",
+    "aciklama": "Tahta pabuç görünümü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-E630B5D0",
+  "anki_guid": "c87=Fsp)vp",
+  "upstream_nid": 1794003879341,
+  "status": "raw",
+  "text": "Perikardiyal efüzyonun en pratik ve hızlı tanısı {{c1::ekokardiyografi::Tanı Yöntemi}} ile konulurken, kesin tedavi {{c2::perikardiyosentez::Tedavi Yöntemi}} ile sağlanır.",
+  "spot": "Eko, sıvı miktarını ve hemodinamik etkilerini (tamponad) değerlendirmede ilk basamaktır.",
+  "ayirici": [
+   {
+    "terim": "Akciğer grafisi",
+    "aciklama": "Kardiyotorasik oran artışı"
+   },
+   {
+    "terim": "Sintigrafi",
+    "aciklama": "Perikardiyal patolojilerde yeri yoktur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-B1C67D89",
+  "anki_guid": "jjrEX>ji<Q",
+  "upstream_nid": 1794004081825,
+  "status": "raw",
+  "text": "Akut perikardit ağrısı {{c1::pozisyon::Klinik Özellik}} ile değişir, öne eğilmekle azalır ve genellikle {{c2::saatler veya günler::Süre}} boyunca devam eder.",
+  "spot": "Perikard yapraklarının inflamasyonu sonucu oluşan ağrı, plevral irritasyon özellikler gösterir.",
+  "ayirici": [
+   {
+    "terim": "İskemik Ağrı",
+    "aciklama": "Lokalize edilemez, künt vasıflıdır, pozisyonla değişmez."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-3DDA76F7",
+  "anki_guid": "EvbK3Du}(@",
+  "upstream_nid": 1794004111593,
+  "status": "raw",
+  "text": "Akut perikarditte EKG'de {{c1::aVR::Derivasyon}} hariç tüm derivasyonlarda {{c2::ST segment elevasyonu::EKG bulgusu}} izlenir.",
+  "spot": "Perikardın inflamasyonu epikardiyal hasara yol açarak yaygın ST elevasyonuna neden olur, ancak aVR'de resiprokal ST çökmesi görülür.",
+  "ayirici": [
+   {
+    "terim": "Akut MI",
+    "aciklama": "Lokalize ST elevasyonu"
+   },
+   {
+    "terim": "Akut Perikardit",
+    "aciklama": "Yaygın ST elevasyonu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-85BB01C9",
+  "anki_guid": "bE[L6T;;8h",
+  "upstream_nid": 1794004201774,
+  "status": "raw",
+  "text": "Ciddi mitral darlığı olan semptomatik hastalarda kontrendikasyon yoksa ilk girişimsel tedavi seçeneği {{c1::mitral balon valvüloplasti::Klinik tanı / Belirteç / Tedavi}} işlemidir.",
+  "spot": "Kapak alanı 1.5 cm2 altı veya basınç gradiyenti 10 mmHg üzeri olan hastalarda mekanik genişletme uygulanır.",
+  "ayirici": [
+   {
+    "terim": "Sol atriyal trombüs",
+    "aciklama": "Balon valvüloplasti kontrendikasyonu"
+   },
+   {
+    "terim": "İleri kalsifik kapak",
+    "aciklama": "Balon valvüloplasti kontrendikasyonu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-166924C0",
+  "anki_guid": "w2eR8)+5;/",
+  "upstream_nid": 1794004201779,
+  "status": "raw",
+  "text": "Sol koltuk altına yayılan apikal pansistolik üfürüm ve S3 varlığı {{c1::mitral yetmezlik::Kapak hastalığı}} tanısını kuvvetle düşündürür.",
+  "spot": "Mitral kapak yetmezliğinde sistol sırasında kanın sol atriyuma geri kaçışı apeks odaklı pansistolik üfürüme yol açar.",
+  "ayirici": [
+   {
+    "terim": "VSD",
+    "aciklama": "Mezokardiyak odaklı pansistolik üfürüm"
+   },
+   {
+    "terim": "Triküspit yetmezlik",
+    "aciklama": "Ksifoid odaklı pansistolik üfürüm"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-5AD8068B",
+  "anki_guid": "P`!EU=d=#8",
+  "upstream_nid": 1794004201784,
+  "status": "raw",
+  "text": "Mitral yetmezlikte sol ventrikülde {{c1::ekzantrik hipertrofi::Klinik tanı / Belirteç / Tedavi}} gelişirken, aort darlığında {{c2::konsantrik hipertrofi::Klinik tanı / Belirteç / Tedavi}} izlenir.",
+  "spot": "Volüm yükü ekzantrik, basınç yükü ise konsantrik hipertrofiye neden olur.",
+  "ayirici": [
+   {
+    "terim": "Mitral darlık",
+    "aciklama": "Sol ventrikül hipertrofisi beklenmez"
+   },
+   {
+    "terim": "Aort yetmezliği",
+    "aciklama": "Volüm yükü nedeniyle ekzantrik hipertrofi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::01_Hücre_Hasarı_İnflamasyon_Onarım_ve_Hemodinamik_Bozukluklar::01_Hücresel_Adaptasyonlar_Hücre_Hasarı_Nekroz_Apoptoz_ve_Birikimler",
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-DF1B2862",
+  "anki_guid": "g/,P$:i/$V",
+  "upstream_nid": 1794004201798,
+  "status": "raw",
+  "text": "Göğüs ağrısı ve bayılma ile başvuran hastada EKG'de V5-V6 derivasyonlarında {{c1::yüksek R dalgası::EKG bulgusu}} ve {{c2::ST depresyonu::EKG bulgusu}} aort darlığını düşündürür.",
+  "spot": "Sol ventrikül hipertrofisi, aort darlığının tipik EKG yansımasıdır.",
+  "ayirici": [
+   {
+    "terim": "Brugada",
+    "aciklama": "V1-V3 ST yüksekliği"
+   },
+   {
+    "terim": "Aritmojenik sağ ventrikül displazisi",
+    "aciklama": "Epsilon dalgası"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları",
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-91787E67",
+  "anki_guid": "q|YwI73=z>",
+  "upstream_nid": 1794004201803,
+  "status": "raw",
+  "text": "Mitral darlıkta telekardiyografide sol atriyal dilatasyona bağlı {{c1::kalbin sağ sınırında çift kontur::Radyolojik bulgu}} izlenmesi beklenir.",
+  "spot": "Dilate sol atriyum, sağ atriyumun arkasında belirginleşerek çift kontur görüntüsü oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Kerley B çizgileri",
+    "aciklama": "İntertisiyel ödem bulgusu"
+   },
+   {
+    "terim": "Pulmoner konusta belirginleşme",
+    "aciklama": "Pulmoner hipertansiyon bulgusu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-4A605B58",
+  "anki_guid": "M%bd~/M^#H",
+  "upstream_nid": 1794004231619,
+  "status": "raw",
+  "text": "{{c1::Aort darlığı::Kapak Hastalığı}} hastalarında dispne gelişimi, kardiyak debinin normal şartlarda bile karşılanamadığını gösteren {{c2::kötü prognoz::Klinik Belirteç}} işaretidir.",
+  "spot": "Dispne, sol ventrikülün artan yüke karşı kompanse edemediğini gösteren kritik bir bulgudur.",
+  "ayirici": [
+   {
+    "terim": "Angina",
+    "aciklama": "Koroner perfüzyonun yetersizliğini gösterir."
+   },
+   {
+    "terim": "Senkop",
+    "aciklama": "Beyin perfüzyonunun geçici azalmasını gösterir."
+   }
+  ],
+  "kodlama": "Dispne = Kötü prognoz (SAD: Senkop, Angina, Dispne).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::05_Kardiyovasküler_Sistem_Fizyolojisi::02_Kardiyak_Siklus_Kalp_Debisi_ve_Frank_Starling_Yasası",
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-65B2722C",
+  "anki_guid": "jzd(__K&,(",
+  "upstream_nid": 1794004231633,
+  "status": "raw",
+  "text": "Ciddi aort darlığı olan bir hastada {{c1::TAVI (Transfemoral Aort Kapak Replasmanı)::Tedavi Yöntemi}} veya cerrahi {{c2::kapak replasmanı::Tedavi Yöntemi}} kesin endikasyondur.",
+  "spot": "Ciddi aort darlığında kapak değişimi, ventrikülün daha fazla hasar görmesini engeller.",
+  "ayirici": [
+   {
+    "terim": "Balon Valvüloplasti",
+    "aciklama": "Genellikle çocuklarda veya geçici köprü olarak kullanılır."
+   },
+   {
+    "terim": "Medikal Tedavi",
+    "aciklama": "Ciddi darlıkta yeri yoktur."
+   }
+  ],
+  "kodlama": "Ciddi darlık = Kapak replasmanı (TAVI veya cerrahi).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-6247AD76",
+  "anki_guid": "o,o@j_mJMa",
+  "upstream_nid": 1794004231638,
+  "status": "raw",
+  "text": "Aort yetmezliğinde periferik bulgulardan biri olan {{c1::Hill belirtisi::Fizyolojik mekanizma / Yapı}}, popliteal arter basıncının brakiyal arter basıncından {{c2::40 mmHg::Basınç Farkı}} daha yüksek olmasıdır.",
+  "spot": "Aort yetmezliğinde kanın diastolde geri kaçışı, periferik nabız basıncını artırır.",
+  "ayirici": [
+   {
+    "terim": "De Musset Belirtisi",
+    "aciklama": "Başın nabızla sallanması."
+   },
+   {
+    "terim": "Quincke Nabzı",
+    "aciklama": "Tırnak yatağında kapiller nabız."
+   }
+  ],
+  "kodlama": "Hill belirtisi = Popliteal - Brakiyal > 40 mmHg.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-83058F2F",
+  "anki_guid": "d,s)yT*?_Y",
+  "upstream_nid": 1794004231642,
+  "status": "raw",
+  "text": "Aort koarktasyonunda {{c1::üst ekstremite::Vücut Bölgesi}} kan basıncı yüksek iken, {{c2::alt ekstremite::Vücut Bölgesi}} kan basıncı düşüktür.",
+  "spot": "Koarktasyon genellikle arcus aortanın distalinde olduğu için alt ekstremitelere giden kan akımı azalır.",
+  "ayirici": [
+   {
+    "terim": "Takayasu arteriti",
+    "aciklama": "Üst ekstremite nabız farkı"
+   },
+   {
+    "terim": "Buerger hastalığı",
+    "aciklama": "Distal arter tutulumu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A9258145",
+  "anki_guid": "LQ2eP:|jJT",
+  "upstream_nid": 1794004231647,
+  "status": "raw",
+  "text": "Aort darlığı olan hastalarda {{c1::atrial fibrilasyon::Aritmi}} gelişimi, sol atriyumun aktif katkısının kaybolması nedeniyle {{c2::hemodinamik bozulmaya::Patofizyoloji}} ve ani dispneye yol açar.",
+  "spot": "Atriyal fibrilasyon, sol atriyumun ventriküle yaptığı aktif dolum katkısını ortadan kaldırır.",
+  "ayirici": [
+   {
+    "terim": "Mitral Darlık",
+    "aciklama": "AF gelişimi hemodinamiyi hızla bozar."
+   },
+   {
+    "terim": "Hipertrofik Kardiyomiyopati",
+    "aciklama": "AF gelişimi ani ölüm riskini artırır."
+   }
+  ],
+  "kodlama": "AF = Atriyal katkı kaybı = Ani dispne.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-3FABE4D4",
+  "anki_guid": "p%1qJp0oq@",
+  "upstream_nid": 1794004231652,
+  "status": "raw",
+  "text": "Pansistolik üfürüm yapan hastalıklar arasında {{c1::mitral yetmezlik::Kapak Hastalığı}}, {{c2::triküspit yetmezliği::Kapak Hastalığı}} ve ventriküler septal defekt yer alır.",
+  "spot": "Sistol boyunca ventrikülden atriyuma veya ventriküller arası yüksek basınçlı kaçak, pansistolik üfürüme neden olur.",
+  "ayirici": [
+   {
+    "terim": "Aort darlığı",
+    "aciklama": "Midsistolik üfürüm"
+   },
+   {
+    "terim": "Aort yetmezliği",
+    "aciklama": "Erken diyastolik üfürüm"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları",
+   "tus_king::08_Pediatri::05_Pediatrik_Kardiyoloji::01_Fetal_Dolaşım_ve_Asiyanotik_Doğumsal_Kalp_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-84B3C619",
+  "anki_guid": "w_e.YiUs8(",
+  "upstream_nid": 1794004271761,
+  "status": "raw",
+  "text": "{{c1::Aort darlığı::Kapak Hastalığı}} hastalarında üfürüm boyuna yayılırken, {{c2::mitral yetmezliği::Kapak Hastalığı}} hastalarında üfürüm sol aksillaya yayılır.",
+  "spot": "Üfürümün yayılımı, kan akımının yönü ve türbülansın oluştuğu anatomik bölge ile doğrudan ilişkilidir.",
+  "ayirici": [
+   {
+    "terim": "Aort yetmezliği",
+    "aciklama": "Erb odağına yayılım"
+   },
+   {
+    "terim": "Pulmoner yetmezlik",
+    "aciklama": "Erb odağına yayılım"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-AE399620",
+  "anki_guid": "LtS}FC+v&^",
+  "upstream_nid": 1794004271777,
+  "status": "raw",
+  "text": "Aort koarktasyonuna en sık eşlik eden konjenital kardiyak anomali {{c1::biküspid aorta::Konjenital Anomali}} iken, supravalvüler aort darlığı {{c2::Williams sendromu::Genetik Sendrom}} ile ilişkilidir.",
+  "spot": "Genetik yatkınlıklar ve embriyolojik gelişim bozuklukları spesifik kapak patolojileri ile birlikte görülür.",
+  "ayirici": [
+   {
+    "terim": "Noonan sendromu",
+    "aciklama": "Periferik pulmoner darlık"
+   },
+   {
+    "terim": "Rubella sendromu",
+    "aciklama": "Periferik pulmoner darlık"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları",
+   "tus_king::08_Pediatri::03_Genetik_ve_Kalıtsal_Metabolizma_Hastalıkları::01_Kromozom_Anomalileri_Dismorfoloji_ve_Genetik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-743C9D7E",
+  "anki_guid": "BE9p)~]v+L",
+  "upstream_nid": 1794004271788,
+  "status": "raw",
+  "text": "Aort yetmezliğinde nabız basıncı {{c1::genişlemiş (50 mmHg üzeri)::Nabız Basıncı}} olup, nabız tipi {{c2::pulsus celer et altus::Nabız Tipi}} olarak tanımlanır.",
+  "spot": "Diyastolde aorttan ventriküle geri kaçış, diyastolik basıncı düşürerek nabız basıncını artırır.",
+  "ayirici": [
+   {
+    "terim": "Aort darlığı",
+    "aciklama": "Pulsus parvus et tardus"
+   },
+   {
+    "terim": "Hipertrofik kardiyomiyopati",
+    "aciklama": "Pulsus bisferiens"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C962FF2C",
+  "anki_guid": "B%0XG~_cPb",
+  "upstream_nid": 1794004271794,
+  "status": "raw",
+  "text": "Mitral darlıkta fizik muayenede {{c1::açılma sesi::Oskültasyon}} duyulur ve kapak kalsifikasyonu arttıkça bu ses {{c2::kaybolur::Oskültasyon}}.",
+  "spot": "Açılma sesi, mitral kapağın esnek olduğu dönemde kapak açılırken duyulan sestir.",
+  "ayirici": [
+   {
+    "terim": "S3",
+    "aciklama": "Ventrikül dolum sesi, kalp yetmezliğinde duyulur."
+   },
+   {
+    "terim": "S4",
+    "aciklama": "Atriyal kontraksiyon sesi, ventrikül sertliğinde duyulur."
+   }
+  ],
+  "kodlama": "Kalsifikasyon artarsa = Açılma sesi kaybolur.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-23961064",
+  "anki_guid": "xlI>DN$Xn",
+  "upstream_nid": 1794004271805,
+  "status": "raw",
+  "text": "Mitral kapak prolapsusunda {{c1::midsistolik klik::Oskültasyon}} ve geç sistolik üfürüm duyulur; venöz dönüşün azalması ile üfürüm {{c2::şiddeti azalır::Oskültasyon}}.",
+  "spot": "Venöz dönüşün azalması ventrikül hacmini küçülterek kapağın prolapsusunu daha erken evreye çeker.",
+  "ayirici": [
+   {
+    "terim": "Aort darlığı",
+    "aciklama": "Venöz dönüş artarsa üfürüm artar"
+   },
+   {
+    "terim": "Hipertrofik kardiyomiyopati",
+    "aciklama": "Venöz dönüş azalırsa üfürüm artar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-EAC2B164",
+  "anki_guid": "N{%YzXs<Vg",
+  "upstream_nid": 1794004271816,
+  "status": "raw",
+  "text": "Aort darlığında hipertrofi {{c1::simetrik (konsantrik)::Hipertrofi Tipi}} iken, hipertrofik kardiyomiyopatide hipertrofi {{c2::asimetrik::Hipertrofi Tipi}} karakterdedir.",
+  "spot": "Basınç yüklenmesi tüm ventrikül duvarında kalınlaşmaya, genetik mutasyonlar ise lokalize kalınlaşmaya neden olur.",
+  "ayirici": [
+   {
+    "terim": "Aort darlığı",
+    "aciklama": "Aort kökü dilatasyonu var"
+   },
+   {
+    "terim": "Hipertrofik kardiyomiyopati",
+    "aciklama": "Aort kökü dilatasyonu yok"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::01_Hücre_Hasarı_İnflamasyon_Onarım_ve_Hemodinamik_Bozukluklar::01_Hücresel_Adaptasyonlar_Hücre_Hasarı_Nekroz_Apoptoz_ve_Birikimler",
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-9D39F5C4",
+  "anki_guid": "m{D`M2RsU|",
+  "upstream_nid": 1794004271843,
+  "status": "raw",
+  "text": "Semptomatik ciddi aort darlığı olan ve cerrahi riski yüksek hastalarda öncelikli tedavi yöntemi {{c1::TAVİ::Klinik tanı / Belirteç / Tedavi}} olarak belirlenmiştir, bu yöntem {{c2::transkateter::Uygulama}} yoluyla uygulanır.",
+  "spot": "Açık kalp cerrahisine uygun olmayan hastalarda kapak replasmanı için minimal invaziv bir alternatiftir.",
+  "ayirici": [
+   {
+    "terim": "Balon valvüloplasti",
+    "aciklama": "Genellikle geçici çözüm"
+   },
+   {
+    "terim": "Cerrahi kapak replasmanı",
+    "aciklama": "Standart tedavi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-0C7E7AF2",
+  "anki_guid": "H?Zti0|kXH",
+  "upstream_nid": 1794004296473,
+  "status": "raw",
+  "text": "Genitoüriner sistem girişimleri veya prostatit öyküsü olan hastalarda gelişen infektif endokarditin en sık etkeni {{c1::Enterokoklar::Mikroorganizma}} olarak kabul edilir.",
+  "spot": "Üriner sistemdeki bakterilerin kan dolaşımına geçmesiyle endokardit tablosu gelişmektedir.",
+  "ayirici": [
+   {
+    "terim": "S. aureus",
+    "aciklama": "İntravenöz ilaç bağımlılarında en sık etken."
+   },
+   {
+    "terim": "S. viridans",
+    "aciklama": "Diş çekimi sonrası en sık etken."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::03_Kardiyovasküler_Sistem_Patolojisi::02_Kalp_Patolojisi_MI_Romatizmal_Kalp_Endokardit_Kardiyomiyopati",
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-B0BCBD43",
+  "anki_guid": "b0dzR(!d<(",
+  "upstream_nid": 1794004296492,
+  "status": "raw",
+  "text": "İnfektif endokardit tanısında en sık görülen semptom ve fizik muayene bulgusu {{c1::ateş::Klinik Bulgular}} iken, ikinci en sık bulgu {{c2::üfürüm::Klinik Bulgular}}'dür.",
+  "spot": "Bakteriyemiye bağlı sistemik inflamasyon ateşi, kapak hasarı ise üfürümü oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Akut endokardit",
+    "aciklama": "Yüksek ateş ve hızlı klinik kötüleşme."
+   },
+   {
+    "terim": "Subakut endokardit",
+    "aciklama": "Düşük ateş ve sinsi klinik seyir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::03_Kardiyovasküler_Sistem_Patolojisi::02_Kalp_Patolojisi_MI_Romatizmal_Kalp_Endokardit_Kardiyomiyopati",
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-29B2771F",
+  "anki_guid": "bYBQNqIO!7",
+  "upstream_nid": 1794004296497,
+  "status": "raw",
+  "text": "El ve ayak parmak uçlarında görülen ağrılı, immünolojik kaynaklı lezyonlara {{c1::Osler nodülü::Klinik Bulgular}}, avuç içi ve ayak tabanında görülen ağrısız, septik emboli kaynaklı lezyonlara {{c2::Janeway lezyonu::Klinik Bulgular}} denir.",
+  "spot": "Osler nodülleri immün kompleks birikimi, Janeway lezyonları ise septik emboli kaynaklıdır.",
+  "ayirici": [
+   {
+    "terim": "Roth lekesi",
+    "aciklama": "Retinada görülen immünolojik kaynaklı kanamadır."
+   },
+   {
+    "terim": "Splinter hemoraji",
+    "aciklama": "Tırnak altında görülen çizgisel kanamalardır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-7C6D9D25",
+  "anki_guid": "GGZB*Gt!=7",
+  "upstream_nid": 1794004296502,
+  "status": "raw",
+  "text": "Duke kriterlerine göre, infektif endokardit tanısında {{c1::ekokardiyografide vejetasyon görülmesi::Majör Kriter}} majör bir kriter olarak kabul edilir.",
+  "spot": "Kapak üzerinde vejetasyon, apse veya yeni kapak yetmezliği majör görüntüleme kriterleridir.",
+  "ayirici": [
+   {
+    "terim": "Majör",
+    "aciklama": "Vejetasyon/Pozitif kan kültürü"
+   },
+   {
+    "terim": "Minör",
+    "aciklama": "Ateş/Vasküler fenomenler"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::03_Kardiyovasküler_Sistem_Patolojisi::02_Kalp_Patolojisi_MI_Romatizmal_Kalp_Endokardit_Kardiyomiyopati",
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-0796D679",
+  "anki_guid": "f/x1Rj;d.2",
+  "upstream_nid": 1794004296506,
+  "status": "raw",
+  "text": "Duke kriterlerinde yer alan vasküler fenomenler arasında {{c1::arteryel emboli::Vasküler Fenomen}}, {{c2::septik pulmoner infarkt::Vasküler Fenomen}} ve intrakraniyal kanama sayılabilir.",
+  "spot": "Vasküler fenomenler, vejetasyon parçalarının koparak uzak organlara embolize olmasıyla oluşur.",
+  "ayirici": [
+   {
+    "terim": "İmmünolojik fenomen",
+    "aciklama": "Osler nodülleri ve Roth lekeleridir."
+   },
+   {
+    "terim": "Majör kriter",
+    "aciklama": "Pozitif kan kültürü ve EKO bulgularıdır."
+   }
+  ],
+  "kodlama": "Vasküler = Emboli ve kanama, İmmün = Nodül ve leke.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-52FCF586",
+  "anki_guid": "hQcBp&3fK0",
+  "upstream_nid": 1794004296511,
+  "status": "raw",
+  "text": "Duke kriterlerinde immünolojik bulgular arasında {{c1::Osler nodülleri::İmmünolojik Bulgular}}, {{c2::Roth lekeleri::İmmünolojik Bulgular}} ve glomerulonefrit yer alır.",
+  "spot": "Dolaşımdaki antijen-antikor komplekslerinin dokularda birikmesiyle inflamatuar yanıt gelişir.",
+  "ayirici": [
+   {
+    "terim": "Vasküler fenomen",
+    "aciklama": "Arteriyel emboli ve septik infarktlar."
+   },
+   {
+    "terim": "Majör kriter",
+    "aciklama": "Pozitif kan kültürü ve EKO bulgularıdır."
+   }
+  ],
+  "kodlama": "İmmünolojik = Osler, Roth ve Glomerulonefrit üçlüsü.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-29AA85FD",
+  "anki_guid": "n&R;#kYvrH",
+  "upstream_nid": 1794004296516,
+  "status": "raw",
+  "text": "Duke kriterlerine göre, infektif endokardit tanısında {{c1::ateş >38°C::Minör Kriter}} minör bir kriter olarak değerlendirilir.",
+  "spot": "Ateş, sistemik enfeksiyonun bir göstergesidir ancak tek başına tanı koydurucu değildir.",
+  "ayirici": [
+   {
+    "terim": "Majör",
+    "aciklama": "Kan kültürü/EKO"
+   },
+   {
+    "terim": "Minör",
+    "aciklama": "Ateş/Predispozan faktörler"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::03_Kardiyovasküler_Sistem_Patolojisi::02_Kalp_Patolojisi_MI_Romatizmal_Kalp_Endokardit_Kardiyomiyopati",
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-92FD2E1E",
+  "anki_guid": "t99Y(2(29J",
+  "upstream_nid": 1794004296521,
+  "status": "raw",
+  "text": "Duke kriterlerine göre, {{c1::protez kapak::Predispozan Faktör}} varlığı veya geçirilmiş endokardit öyküsü, infektif endokardit için {{c2::minör kriter::Kriter Tipi}} olarak kabul edilir.",
+  "spot": "Bu durumlar endokardit riskini artırsa da tek başına tanı koydurucu değildir.",
+  "ayirici": [
+   {
+    "terim": "Majör kriter",
+    "aciklama": "Pozitif kan kültürü ve tipik EKO bulgusu."
+   },
+   {
+    "terim": "Minör kriter",
+    "aciklama": "Ateş, vasküler ve immünolojik fenomenlerdir."
+   }
+  ],
+  "kodlama": "Protez kapak = Minör risk faktörü.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::03_Kardiyovasküler_Sistem_Patolojisi::02_Kalp_Patolojisi_MI_Romatizmal_Kalp_Endokardit_Kardiyomiyopati",
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-BAC2BF0D",
+  "anki_guid": "bLQ@?LAQlr",
+  "upstream_nid": 1794004296526,
+  "status": "raw",
+  "text": "İnfektif endokardit tanısında kullanılan Duke kriterlerinde {{c1::splenomegali::Klinik Bulgular}} bir bulgu olmasına rağmen, majör veya minör kriterler arasında {{c2::yer almaz::Kriter Tipi}}.",
+  "spot": "Splenomegali kronik enfeksiyonlarda sık görülür ancak tanısal kriterler listesinde spesifik bir yer tutmaz.",
+  "ayirici": [
+   {
+    "terim": "Splenomegali",
+    "aciklama": "Tanısal kriter değil"
+   },
+   {
+    "terim": "Osler nodülü",
+    "aciklama": "Minör kriter"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::03_Kardiyovasküler_Sistem_Patolojisi::02_Kalp_Patolojisi_MI_Romatizmal_Kalp_Endokardit_Kardiyomiyopati",
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-FF023A48",
+  "anki_guid": "P-sJv7*-,=",
+  "upstream_nid": 1794004296536,
+  "status": "raw",
+  "text": "İnfektif endokardit tanısında {{c1::Bartonella türleri::Mikroorganizma}} için IFA testinde IgG titresi {{c2::≥1:800::Laboratuvar Değeri}} olması majör kriterdir.",
+  "spot": "Bartonella türleri standart kültürlerde üremediği için serolojik tanı majör kriterdir.",
+  "ayirici": [
+   {
+    "terim": "Coxiella burnetii",
+    "aciklama": "Faz 1 IgG titresi >1:800 majördür."
+   },
+   {
+    "terim": "Brucella",
+    "aciklama": "Serolojik testler tanısal majör kriterdir."
+   }
+  ],
+  "kodlama": "Bartonella = 800 ve üzeri IgG majör kriterdir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::03_Gram_Negatif_Bakteriler_Mikobakteriler_ve_Spiroketler::01_Neisseria_Haemophilus_Bordetella_Brucella_ve_Zoonozlar",
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-37C46198",
+  "anki_guid": "D=^CJ;D]+$",
+  "upstream_nid": 1794004296541,
+  "status": "raw",
+  "text": "İnfektif endokardit tanısında {{c1::FDG-PET::Görüntüleme}} yöntemi, protez kapak veya intrakardiyak cihaz implantasyonundan {{c2::3 ay::Zaman Dilimi}} sonra metabolik aktivite saptanması ile majör kriter sayılır.",
+  "spot": "Protez kapak çevresindeki inflamatuar aktiviteyi saptayarak enfeksiyonu lokalize eder.",
+  "ayirici": [
+   {
+    "terim": "Transtorasik EKO",
+    "aciklama": "İlk basamak görüntüleme yöntemidir."
+   },
+   {
+    "terim": "Transözofagial EKO",
+    "aciklama": "Daha yüksek duyarlılığa sahip görüntülemedir."
+   }
+  ],
+  "kodlama": "FDG-PET = Protez kapak için 3 ay kuralı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::03_Kardiyovasküler_Sistem_Patolojisi::02_Kalp_Patolojisi_MI_Romatizmal_Kalp_Endokardit_Kardiyomiyopati",
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-6F5AB0E1",
+  "anki_guid": "oi//C=qj:W",
+  "upstream_nid": 1794004296546,
+  "status": "raw",
+  "text": "İnfektif endokardit tanısında {{c1::yeni kapak yetmezliği::Klinik Bulgular}} üfürümü, ekokardiyografinin olmadığı durumlarda {{c2::fizik muayene bulgusu::Kriter Tipi}} olarak minör kriterdir.",
+  "spot": "Kapak yapısının bozulması sonucu kan akışında türbülans ve yeni üfürüm oluşur.",
+  "ayirici": [
+   {
+    "terim": "Majör kriter",
+    "aciklama": "EKO ile vejetasyon saptanmasıdır."
+   },
+   {
+    "terim": "Minör kriter",
+    "aciklama": "Ateş ve predispozan faktörlerdir."
+   }
+  ],
+  "kodlama": "Yeni üfürüm = Minör kriterdir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::03_Kardiyovasküler_Sistem_Patolojisi::02_Kalp_Patolojisi_MI_Romatizmal_Kalp_Endokardit_Kardiyomiyopati",
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A8A87149",
+  "anki_guid": "uH@K3MzBwp",
+  "upstream_nid": 1794004321777,
+  "status": "raw",
+  "text": "Enfektif endokardit cerrahi tedavi endikasyonları arasında, uygun antibiyotik tedavisine rağmen devam eden {{c1::persistan enfeksiyon::Klinik Durum}} veya {{c2::büyük ve hipermobil vejetasyon::Klinik Durum}} varlığı yer alır.",
+  "spot": "Kontrol edilemeyen enfeksiyon veya emboli riski cerrahi müdahaleyi zorunlu kılar.",
+  "ayirici": [
+   {
+    "terim": "Kalp yetmezliği",
+    "aciklama": "Cerrahi için en sık endikasyondur."
+   },
+   {
+    "terim": "İntrakardiyak apse",
+    "aciklama": "Cerrahi için mutlak endikasyondur."
+   }
+  ],
+  "kodlama": "Persistan enfeksiyon = Cerrahi endikasyon.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C55B852B",
+  "anki_guid": "HM|/zc/)Jy",
+  "upstream_nid": 1794004321791,
+  "status": "raw",
+  "text": "Hipertrofik obstrüktif kardiyomiyopati ile aort darlığı ayrımında, {{c1::venöz dönüşün azalması::Manevra}} durumunda HOKMP üfürümü şiddetlenirken, {{c2::aort darlığı::Klinik tanı / Belirteç / Tedavi}} üfürümü azalır.",
+  "spot": "Venöz dönüşün azalması ventrikül hacmini küçülterek obstrüksiyonu artırır.",
+  "ayirici": [
+   {
+    "terim": "Aort darlığı",
+    "aciklama": "Venöz dönüş azalınca üfürüm şiddeti azalır."
+   },
+   {
+    "terim": "Mitral yetmezlik",
+    "aciklama": "Venöz dönüş azalınca üfürüm şiddeti azalır."
+   }
+  ],
+  "kodlama": "HOKMP = Valsalva ile üfürüm artar.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-455F4BE1",
+  "anki_guid": "Lk2RT%Z;&-",
+  "upstream_nid": 1794004321800,
+  "status": "raw",
+  "text": "Doğal kapak endokarditlerinde en sık tutulan kapak {{c1::mitral kapak::Klinik tanı / Belirteç / Tedavi}} iken, protez kapak endokarditlerinde en sık tutulan kapak {{c2::aort kapağı::Klinik tanı / Belirteç / Tedavi}} olarak bildirilmiştir.",
+  "spot": "Doğal kapaklarda mitral kapak, protezlerde ise aort kapağı daha sık etkilenir.",
+  "ayirici": [
+   {
+    "terim": "İntravenöz ilaç bağımlılığı",
+    "aciklama": "Triküspit kapak tutulumu sıktır."
+   },
+   {
+    "terim": "Romatizmal kapak hastalığı",
+    "aciklama": "Mitral kapak tutulumu sıktır."
+   }
+  ],
+  "kodlama": "Doğal = Mitral, Protez = Aort.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-FC30773A",
+  "anki_guid": "Hw}c7aT_Q$",
+  "upstream_nid": 1794004321805,
+  "status": "raw",
+  "text": "Enfektif endokardit şüphesi olan hastalarda, düşük klinik risk varlığında ilk tercih edilen görüntüleme yöntemi {{c1::transtorasik EKO::Görüntüleme}}, yüksek riskli hastalarda ise {{c2::transözofagial EKO::Görüntüleme}} olmalıdır.",
+  "spot": "Transözofagial EKO, anatomik yakınlık sayesinde daha yüksek çözünürlük sağlar.",
+  "ayirici": [
+   {
+    "terim": "Transtorasik EKO",
+    "aciklama": "İlk basamak tarama yöntemidir."
+   },
+   {
+    "terim": "FDG-PET",
+    "aciklama": "Protez kapak endokarditinde yardımcıdır."
+   }
+  ],
+  "kodlama": "Düşük risk = TTE, Yüksek risk = TEE.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-14782F11",
+  "anki_guid": "h!-uPs7yv]",
+  "upstream_nid": 1794004351591,
+  "status": "raw",
+  "text": "{{c1::Akut perikardit::Klinik tanı / Belirteç / Tedavi}} tanısında EKG'de V1 ve aVR hariç tüm derivasyonlarda {{c2::konkav ST yükselmesi::EKG bulgusu}} ve PR segment depresyonu izlenir.",
+  "spot": "Yaygın epikardiyal inflamasyon, repolarizasyon anormalliklerine ve PR segmentinde elektriksel sapmalara yol açar.",
+  "ayirici": [
+   {
+    "terim": "STEMI",
+    "aciklama": "Konveks ST yükselmesi"
+   },
+   {
+    "terim": "Akut perikardit",
+    "aciklama": "Konkav ST yükselmesi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları",
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-13A413FD",
+  "anki_guid": "Bssti0bcS1",
+  "upstream_nid": 1794004351605,
+  "status": "raw",
+  "text": "{{c1::Konstriktif perikardit::Klinik tanı / Belirteç / Tedavi}} hastalarında fizik muayenede boyun venlerinde {{c2::Kusmaull belirtisi::Fizyolojik mekanizma / Yapı}} ve {{c3::karekök işareti::Boyun ven dalgası}} izlenir.",
+  "spot": "Perikardın rijitliği, venöz dönüşün ventriküllere girişini kısıtlayarak sağ atriyum basıncını artırır.",
+  "ayirici": [
+   {
+    "terim": "Kusmaull belirtisi",
+    "aciklama": "İnspiryumda JVD artışı"
+   },
+   {
+    "terim": "Karekök işareti",
+    "aciklama": "Hızlı ventrikül doluşu durması"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-38183017",
+  "anki_guid": "J4Q*%`KqVG",
+  "upstream_nid": 1794004351629,
+  "status": "raw",
+  "text": "{{c1::Akut perikardit::Klinik tanı / Belirteç / Tedavi}} tedavisinde ilk tercih {{c2::NSAİİ ve kolşisin::İlaç kombinasyonu}} iken, dirençli vakalarda {{c3::steroid::Klinik tanı / Belirteç / Tedavi}} tercih edilir.",
+  "spot": "Perikard yapraklarının inflamasyonu sonucu oluşan ağrı, NSAİİ ve kolşisin ile baskılanmaya çalışılır.",
+  "ayirici": [
+   {
+    "terim": "MI",
+    "aciklama": "Göğüs ağrısı daha baskıcı, EKG'de lokalize ST değişikliği ve enzim yüksekliği mevcuttur."
+   },
+   {
+    "terim": "Aort Diseksiyonu",
+    "aciklama": "Yırtılma tarzında ağrı, mediastinal genişleme ve nabız farkı ile karakterizedir."
+   }
+  ],
+  "kodlama": "NSAİİ + Kolşisin ikilisi perikardit tedavisinin altın standardıdır.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::01_Otakoidler_Histamin_Serotonin_Ergot_NSAİİ_DMARD_ve_Gut_İlaçları",
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-D7238215",
+  "anki_guid": "I_v%fGjQ3h",
+  "upstream_nid": 1794004471590,
+  "status": "raw",
+  "text": "Ani kardiyak ölüm riski taşıyan kapak hastalıkları arasında {{c1::Aort darlığı::Kapak Hastalığı}} ve {{c2::Mitral kapak prolapsusu::Klinik tanı / Belirteç / Tedavi}} yer almaktadır.",
+  "spot": "Kapak darlığı veya yetmezliği sonucu gelişen sol ventrikül hipertrofisi ve mekanik stres aritmik odakları tetikler.",
+  "ayirici": [
+   {
+    "terim": "Aort darlığı",
+    "aciklama": "Sistolik ejeksiyon üfürümü"
+   },
+   {
+    "terim": "Mitral prolapsus",
+    "aciklama": "Mid-sistolik klik"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C8A12A92",
+  "anki_guid": "PWxkG+i(3i",
+  "upstream_nid": 1794004501798,
+  "status": "raw",
+  "text": "{{c1::Williams sendromu::Genetik Hastalık}} hastalarında sıklıkla {{c2::supravalvüler aort darlığı::Kardiyak Patoloji}} ve buna bağlı olarak ekstremiteler arası tansiyon farkı izlenir.",
+  "spot": "Supravalvüler darlık, aort kökünde türbülans ve 'koanda etkisi' ile sağ ve sol kol arasında basınç farkı yaratır.",
+  "ayirici": [
+   {
+    "terim": "Mental retardasyon",
+    "aciklama": "Williams'ta görülür"
+   },
+   {
+    "terim": "Hiperkalsemi",
+    "aciklama": "Williams'ta görülür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları",
+   "tus_king::08_Pediatri::03_Genetik_ve_Kalıtsal_Metabolizma_Hastalıkları::01_Kromozom_Anomalileri_Dismorfoloji_ve_Genetik_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C55B210A",
+  "anki_guid": "J0?gb/{>D&",
+  "upstream_nid": 1794004561793,
+  "status": "raw",
+  "text": "Bronkoskopi endikasyonları arasında {{c1::hemoptizi::Klinik Belirti}} ve {{c2::lokalize wheezing::Klinik Belirti}} yer alırken, hematemez bronkoskopi endikasyonu değildir.",
+  "spot": "Alt solunum yollarındaki mukozal lezyonlar ve lokal darlıklar bronkoskopik inceleme endikasyonu oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Hematemez",
+    "aciklama": "Sindirim sistemi kaynaklı kanama olup üst gastrointestinal endoskopi gerektirir."
+   },
+   {
+    "terim": "Masif Hemoptizi",
+    "aciklama": "Hayatı tehdit eden solunum yolu kanaması acil müdahale ister."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-37663851",
+  "anki_guid": "O4~#q~!GCx",
+  "upstream_nid": 1794005641752,
+  "status": "raw",
+  "text": "{{c1::Takayasu arteriti::Vaskülit}}, özellikle {{c2::adolesan ve genç erişkin kadınlarda::Epidemiyoloji}} görülen, aort ve ana dallarında stenoz ile seyreden granülomatöz bir hastalıktır.",
+  "spot": "Subklavian arter tutulumu sonucu ekstremiteler arası nabız ve tansiyon farkı oluşur.",
+  "ayirici": [
+   {
+    "terim": "Dev hücreli arterit",
+    "aciklama": "50 yaş üstü"
+   },
+   {
+    "terim": "Takayasu",
+    "aciklama": "40 yaş altı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-69B8A760",
+  "anki_guid": "n$$E>R@LEL",
+  "upstream_nid": 1794012841793,
+  "status": "raw",
+  "text": "Penetran travma sonucu oluşan akut kalp tamponadında tanı ve acil tedaviyi aynı anda sağlamak amacıyla {{c1::perikardiyosentez::Girişim}} uygulanır ve klinik tanı genellikle {{c2::Beck triadı::Klinik Bulgular}} ile konulur.",
+  "spot": "Perikard boşluğundaki kan birikimi kalbin doluşunu kısıtlayarak sistolik basıncı düşürür.",
+  "ayirici": [
+   {
+    "terim": "Beck triadı",
+    "aciklama": "Hipotansiyon, dolgun boyun venleri ve derinden gelen kalp sesleri"
+   },
+   {
+    "terim": "Yatak başı USG",
+    "aciklama": "En hızlı tanı yöntemidir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::02_İskelet_Kası_Fizyolojisi_ve_Kasılma_Mekanizması",
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-2FD12BED",
+  "anki_guid": "N~_Up#_eM?",
+  "upstream_nid": 1794051476353,
+  "status": "raw",
+  "text": "Aort darlığı olan yaşlı hastalarda tipik fizik muayene bulgusu olarak sağ üst sternal kenarda yayılan {{c1::kreşendo-dekreşendo::Kardiyoloji}} karakterli sistolik üfürüm ile birlikte {{c2::zayıf ve geç::Kardiyoloji}} nabızlar saptanır.",
+  "spot": "Sol ventrikül çıkım darlığı nedeniyle aort kapaktan yavaş ve geç geçen kan akımı, pulsus tardus et parvus ile sistolik ejeksiyon üfürümüne neden olur.",
+  "ayirici": [
+   {
+    "terim": "Aort yetmezliği",
+    "aciklama": "Erken diyastolik üfürüm ve geniş nabız basıncı izlenir."
+   },
+   {
+    "terim": "Ekokardiyografi",
+    "aciklama": "Tanıyı kesinleştirmek için kullanılan temel yöntemdir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-0E77457B",
+  "anki_guid": "I|G0EL2vBv",
+  "upstream_nid": 1794051496349,
+  "status": "raw",
+  "text": "Aort darlığı fizik muayenesinde sağ ikinci interkostal aralıkta duyulan ve karotisler yayılan kreşendo-dekreşendo karaktere sahip {{c1::üfürüm::Klinik Bulgusu}} ve nabzın pulsus parvus et tardus olması beklenir.",
+  "spot": "Sistolik ejeksiyon üfürümü darlığın derecesiyle doğrudan ilişkilidir.",
+  "ayirici": [
+   {
+    "terim": "Pulsus bisferiens",
+    "aciklama": "Aort yetmezliği bulgusu"
+   },
+   {
+    "terim": "Holosistolik üfürüm",
+    "aciklama": "Mitral yetmezlik bulgusu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-E17F903C",
+  "anki_guid": "Bq?@tJx-]r",
+  "upstream_nid": 1794057067263,
+  "status": "raw",
+  "text": "Akut romatizmal ateş sonrası gelişen {{c1::mitral kapak prolapsusu::Klinik tanı / Belirteç / Tedavi}} toplumda en sık görülen kapak lezyonu olarak {{c2::mitral darlık::Kapak hastalığı}} ile karıştırılmamalıdır.",
+  "spot": "Mitral kapak prolapsusu valvüler miksomatöz dejenerasyonla ortaya çıkan yaygın bir anomalidir.",
+  "ayirici": [
+   {
+    "terim": "Romatizmal mitral darlık",
+    "aciklama": "Kalınlaşmış kapaklarla diastolik üfürüm yapar."
+   },
+   {
+    "terim": "Mitral yetmezliği",
+    "aciklama": "Kalp yetmezliği bulgularıyla ilerleyen hacim yüklenmesidir."
+   }
+  ],
+  "kodlama": "Mitral prolapsus = Klik + Sistolik üfürüm",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları",
+   "tus_king::08_Pediatri::05_Pediatrik_Kardiyoloji::03_Akut_Romatizmal_Ateş_ARA_Kawasaki_Miyokardit_ve_Pediatrik_Aritmiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-07966A61",
+  "anki_guid": "Oemsn(ImvR",
+  "upstream_nid": 1794060219645,
+  "status": "raw",
+  "text": "İnfektif endokardit immünolojik bulgularından olan {{c1::Osler nodülleri::İmünolojik Bulgudur}} ağrılı subkutan lezyonlar iken {{c2::Janeway lezyonları::Vasküler Bulgudur}} ağrısız eritamatöz palmar lezyonlardır.",
+  "spot": "Osler nodülleri immün kompleks birikimine bağlı gelişirken Janeway lezyonları septik embolilere bağlıdır.",
+  "ayirici": [
+   {
+    "terim": "Splinter hemoraji",
+    "aciklama": "Tırnak altı çizgisel kanamadır."
+   },
+   {
+    "terim": "Roth lekesi",
+    "aciklama": "Retinal eksüdatif lezyondur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::04_Kapak_Hastalıkları_İnfektif_Endokardit_Perikard_ve_Aort_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-94D9C582",
+  "anki_guid": "MwW17x2wwV",
+  "upstream_nid": 1794673427755,
+  "status": "raw",
+  "text": "Aort darlığı tanımı için kapak alanı {{c1::1 cm2::Alan Değeri}} altında olmalı ve aort ile sol ventrikül arasındaki basınç gradiyenti {{c2::40 mmHg::Basınç Değeri}} üzerinde olmalıdır.",
+  "spot": "Kapak alanındaki daralma, sol ventrikül çıkışında ciddi basınç farkı oluşturarak semptomlara yol açar.",
+  "ayirici": [
+   {
+    "terim": "Mitral darlık",
+    "aciklama": "1.5 cm2 altı"
+   },
+   {
+    "terim": "Ciddi mitral darlık",
+    "aciklama": "10 mmHg gradiyent"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-F07985BE",
+  "anki_guid": "soNqmudG1A",
+  "upstream_nid": 1794673443011,
+  "status": "raw",
+  "text": "Aort anevrizmalarının anatomik yerleşim açısından en sık görüldüğü bölge {{c1::infrarenal abdominal aorta::Anatomik bölge}} olarak tanımlanır.",
+  "spot": "Aort duvarındaki elastik liflerin dejenerasyonu ve zayıflaması.",
+  "ayirici": [
+   {
+    "terim": "Çıkan aorta",
+    "aciklama": "Diseksiyon riski yüksek"
+   },
+   {
+    "terim": "Arkus aorta",
+    "aciklama": "Anevrizma nadir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-62905BBE",
+  "anki_guid": "ASV$L}^L6m",
+  "upstream_nid": 1794673443812,
+  "status": "raw",
+  "text": "{{c1::Konstrüktif perikardit::Fizyolojik mekanizma / Yapı}}, EKG'de ST elevasyonu yapmayan bir patolojidir.",
+  "spot": "Perikardın sertleşmesi sonucu ventrikül doluşunun kısıtlanması.",
+  "ayirici": [
+   {
+    "terim": "Akut perikardit",
+    "aciklama": "Yaygın ST elevasyonu"
+   },
+   {
+    "terim": "Erken repolarizasyon",
+    "aciklama": "Benign ST elevasyonu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::04. Kapak Hastalıkları, İnfektif Endokardit, Perikard ve Aort Hastalıkları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

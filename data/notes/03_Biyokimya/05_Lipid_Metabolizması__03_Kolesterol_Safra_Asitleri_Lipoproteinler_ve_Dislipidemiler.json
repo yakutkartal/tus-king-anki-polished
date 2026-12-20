@@ -1,0 +1,3957 @@
+[
+ {
+  "id": "TK-BIY-BD952A0E",
+  "anki_guid": "m@=/$?Zxob",
+  "upstream_nid": 1793887954860,
+  "status": "raw",
+  "text": "Karaciğerde sentezlenen ve endojen trigliseridleri periferik dokulara taşıyan temel lipoprotein {{c1::VLDL::Lipoprotein}}'dir.",
+  "spot": "VLDL, apoB-100 içerir ve karaciğerden salgılandıktan sonra dolaşımda IDL ve LDL'ye dönüşür.",
+  "ayirici": [
+   {
+    "terim": "Şilomikron",
+    "aciklama": "Diyetle alınan eksojen trigliseridleri barsaktan periferik dokulara taşır."
+   },
+   {
+    "terim": "LDL",
+    "aciklama": "Kolesterolü periferik dokulara taşıyan ve ateroskleroz riski yüksek lipoproteindir."
+   }
+  ],
+  "kodlama": "VLDL = Endojen yağların karaciğerden çıkış biletidir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-A600BDD3",
+  "anki_guid": "mw!UrI;Org",
+  "upstream_nid": 1793887954895,
+  "status": "raw",
+  "text": "VLDL'nin periferik dokularda trigliserid içeriğini kaybetmesiyle oluşan ara ürün {{c1::IDL::Lipoprotein}}'dir.",
+  "spot": "IDL, lipoprotein lipaz etkisiyle VLDL'nin boşalması sonucu oluşur ve kısmen LDL'ye dönüşür.",
+  "ayirici": [
+   {
+    "terim": "VLDL",
+    "aciklama": "Karaciğerden salınan ve lipid taşıyan başlangıç lipoproteindir."
+   },
+   {
+    "terim": "LDL",
+    "aciklama": "IDL'nin hepatik lipaz ile kolesterolce zenginleştirilmesiyle oluşan lipoproteindir."
+   }
+  ],
+  "kodlama": "VLDL -> IDL -> LDL sırasıyla yoğunluk artar.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-B4BC4468",
+  "anki_guid": "JE<}qN[~Aa",
+  "upstream_nid": 1793889154908,
+  "status": "raw",
+  "text": "Biyolojik zarların yapısında serbest kolesterol, fosfogliseridler ve sfingomiyelin bulunurken, {{c1::ester kolesterol::Lipid türü}} yapısal bir bileşen değildir.",
+  "spot": "Ester kolesterol hücre içinde depo formudur, zarda serbest kolesterol bulunur.",
+  "ayirici": [
+   {
+    "terim": "Serbest kolesterol",
+    "aciklama": "Membran akışkanlığı"
+   },
+   {
+    "terim": "Ester kolesterol",
+    "aciklama": "Depo formu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-5BF0E6A0",
+  "anki_guid": "Kv^@V7q;>w",
+  "upstream_nid": 1793894461868,
+  "status": "raw",
+  "text": "Lipoproteinlerin fosfolipid içeriklerinin yoğunluklarına göre sıralamasında en yüksek orana sahip olan {{c1::HDL::Lipoprotein}} iken, en düşük orana sahip olan şilomikrondur.",
+  "spot": "HDL, protein ve fosfolipid açısından zengin, trigliserid açısından fakirdir.",
+  "ayirici": [
+   {
+    "terim": "Şilomikron",
+    "aciklama": "Trigliserid içeriği en yüksek olandır."
+   },
+   {
+    "terim": "LDL",
+    "aciklama": "Kolesterol esteri içeriği yüksektir."
+   }
+  ],
+  "kodlama": "HDL = Yüksek yoğunluk, yüksek fosfolipid.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-AE341A88",
+  "anki_guid": "dIvO(qJ*Zq",
+  "upstream_nid": 1793897575343,
+  "status": "raw",
+  "text": "Şilomikron kalıntılarının karaciğer tarafından tanınmasını ve endositoz ile alınmasını sağlayan temel apolipoprotein {{c1::Apo E::Apolipoprotein}}'dir.",
+  "spot": "Apo E, karaciğerdeki LDL reseptörleri ve LRP reseptörleri için ligand görevi görür.",
+  "ayirici": [
+   {
+    "terim": "Apo CII",
+    "aciklama": "Lipoprotein lipaz aktivatörü"
+   },
+   {
+    "terim": "Apo AI",
+    "aciklama": "HDL yapısında"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-08A77F82",
+  "anki_guid": "mS_.OA`^Mf",
+  "upstream_nid": 1793897715183,
+  "status": "raw",
+  "text": "Kolesterol sentezinin hız kısıtlayıcı basamağı olan HMG-KoA redüktaz enzimi, yüksek {{c1::AMP::Nükleotid}} düzeyi tarafından inhibe edilir.",
+  "spot": "Enerji azlığı (yüksek AMP), enerji tüketen sentez yollarını durdurur.",
+  "ayirici": [
+   {
+    "terim": "İnsülin",
+    "aciklama": "Enzimi aktive eder"
+   },
+   {
+    "terim": "Kolesterol",
+    "aciklama": "Negatif feedback yapar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-392010C8",
+  "anki_guid": "jHf7XsplR6",
+  "upstream_nid": 1793898025279,
+  "status": "raw",
+  "text": "Lesitin: kolesterol-açiltransferaz (LCAT) enziminin aktivasyonu için gerekli olan temel apolipoprotein {{c1::Apo A-I::Apolipoprotein}}'dir.",
+  "spot": "HDL üzerinde bulunan Apo A-I, LCAT'yi aktive ederek kolesterolün esterleşmesini sağlar.",
+  "ayirici": [
+   {
+    "terim": "Apo B-100",
+    "aciklama": "VLDL ve LDL yapısında"
+   },
+   {
+    "terim": "Apo C-II",
+    "aciklama": "Lipoprotein lipaz aktivatörü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-80B8B408",
+  "anki_guid": "nBd*_5ki+C",
+  "upstream_nid": 1793898233811,
+  "status": "raw",
+  "text": "Lipoprotein yapısında integral bir protein olarak bulunan ve diğer lipoprotein partikülleri arasında transfer edilemeyen apoprotein {{c1::Apo B-100::Protein Tipi}}'dür.",
+  "spot": "Apo B-100, LDL ve VLDL'nin yapısal iskeletini oluşturur ve partiküle sıkıca bağlıdır.",
+  "ayirici": [
+   {
+    "terim": "Apo CII",
+    "aciklama": "Lipoprotein lipazı aktive eder"
+   },
+   {
+    "terim": "Apo E",
+    "aciklama": "Reseptör tanınmasını sağlar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-42781BE0",
+  "anki_guid": "o)D.![sM=h",
+  "upstream_nid": 1793898233819,
+  "status": "raw",
+  "text": "PCSK9 enzimi, hücre yüzeyindeki {{c1::LDL reseptörleri::Reseptör Tipi}}'ni lizozomal yıkıma yönlendirerek kan kolesterol düzeyinin artmasına neden olur.",
+  "spot": "Reseptörlerin geri dönüşümünü engelleyerek hücre içine kolesterol alımını azaltır.",
+  "ayirici": [
+   {
+    "terim": "HMG-KoA Redüktaz",
+    "aciklama": "Kolesterol sentezinin hız kısıtlayıcı basamağıdır"
+   },
+   {
+    "terim": "Statinler",
+    "aciklama": "HMG-KoA redüktazı inhibe eder"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-BA5E7115",
+  "anki_guid": "Bia)~$.jtU",
+  "upstream_nid": 1793898522116,
+  "status": "raw",
+  "text": "Kolesterol sentezinde iki adet 15 karbonlu {{c1::Farnezil pirofosfat::İzoprenoid}} molekülünün birleşmesiyle 30 karbonlu skualen oluşur.",
+  "spot": "İki adet 15 karbonlu farnezil pirofosfatın baş-başa birleşmesiyle 30 karbonlu skualen sentezlenir.",
+  "ayirici": [
+   {
+    "terim": "Geranil pirofosfat",
+    "aciklama": "10 karbonlu, kolesterol sentezinin ara ürünüdür."
+   },
+   {
+    "terim": "İzopentenil pirofosfat",
+    "aciklama": "5 karbonlu, kolesterol sentezinin temel yapı taşıdır."
+   }
+  ],
+  "kodlama": "15+15 = 30 (Skualen).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-946BCFD9",
+  "anki_guid": "p,DcW.OPHo",
+  "upstream_nid": 1793898522124,
+  "status": "raw",
+  "text": "Primer safra asitleri arasında yer alan ve yapısında 3. ve 7. pozisyonlarda hidroksil grubu bulunduran molekül {{c1::Kenodeoksikolik asit::Safra Asidi}}'dir.",
+  "spot": "Kolik asit 3, 7 ve 12. pozisyonlarda hidroksil içerir.",
+  "ayirici": [
+   {
+    "terim": "Kolik asit",
+    "aciklama": "3, 7, 12-trihidroksi"
+   },
+   {
+    "terim": "Kenodeoksikolik asit",
+    "aciklama": "3, 7-dihidroksi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-CCE6B8FA",
+  "anki_guid": "gFv.cAY)&~",
+  "upstream_nid": 1793898621842,
+  "status": "raw",
+  "text": "Lipid raft yapıları; {{c1::Kolesterol::Lipid}}, sfingomiyelin ve glikosfingolipidlerden zengin olup sinyal iletiminde kritik rol oynar.",
+  "spot": "Membran mikrodomainleri proteinlerin kümelenmesini sağlar.",
+  "ayirici": [
+   {
+    "terim": "GPI-bağlı proteinler",
+    "aciklama": "Lipid raftlarda bulunmaz"
+   },
+   {
+    "terim": "Membran akışkanlığı",
+    "aciklama": "Kolesterol ile düzenlenir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-066E742D",
+  "anki_guid": "x~vMs:;6p;",
+  "upstream_nid": 1793898621859,
+  "status": "raw",
+  "text": "Karbon atom sayılarına göre steroid hormonlar sıralandığında {{c1::Progesteron::Enzim / Metabolit / Molekül}} (C21), testosteron (C19) ve östradiol (C18) şeklinde dizilir.",
+  "spot": "Steroid hormonlar, kolesterol iskeletinden türeyen ve karbon sayılarına göre sınıflandırılan lipofilik moleküllerdir.",
+  "ayirici": [
+   {
+    "terim": "Kortizol",
+    "aciklama": "21 karbonlu bir glukokortikoiddir."
+   },
+   {
+    "terim": "Androjenler",
+    "aciklama": "19 karbonlu steroid hormonlardır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-52C8AF33",
+  "anki_guid": "w4=2YH}?{)",
+  "upstream_nid": 1793898731986,
+  "status": "raw",
+  "text": "Hem kolesterol hem de keton cisimciklerinin biyosentezinde ortak ara ürün olarak {{c1::β-hidroksi-β-metilglutaril-KoA::Molekül}} yer alır.",
+  "spot": "Mitokondride keton cisimcikleri sentezlenirken sitozolde aynı ara üründen kolesterol sentezi gerçekleşir.",
+  "ayirici": [
+   {
+    "terim": "Sitozolik HMG-CoA",
+    "aciklama": "Mevalonat yoluna girerek kolesterol biyosentezinde başlangıç ara ürünü oluşturur."
+   },
+   {
+    "terim": "Mitokondriyal HMG-CoA",
+    "aciklama": "HMG-CoA liyaz ile yıkılarak asetoasetat ve keton cisimciklerini oluşturur."
+   },
+   {
+    "terim": "Asetoasetil-CoA",
+    "aciklama": "İki asetil-CoA'nın birleşmesiyle HMG-CoA sentezinin ilk basamağını sağlayan moleküldür."
+   }
+  ],
+  "kodlama": "HMG-CoA = Sitozolde Kolesterol, Mitokondride Keton",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-EBDE8DA4",
+  "anki_guid": "Q6C|)?4*G>",
+  "upstream_nid": 1793898732003,
+  "status": "raw",
+  "text": "Proteinlerin plazma membranına kovalent olarak bağlanmasını sağlayan lipid modifikasyonuna {{c1::prenilasyon::Modifikasyon}} denir.",
+  "spot": "Farnesil veya geranilgeranil gruplarının proteine eklenmesi membran ankrajı sağlar.",
+  "ayirici": [
+   {
+    "terim": "γ-karboksilasyon",
+    "aciklama": "K vitamini bağımlı"
+   },
+   {
+    "terim": "ADP-ribozilasyon",
+    "aciklama": "Toksin etkisi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-7B43C0A8",
+  "anki_guid": "Pw2la^f%G5",
+  "upstream_nid": 1793914967081,
+  "status": "raw",
+  "text": "Yağların sindirimi sonucunda oluşan serbest yağ asitleri ve monogliseritler, safra tuzları ile birleşerek {{c1::Miseller::Moleküler Yapı}} oluşturur.",
+  "spot": "Miseller, hidrofobik yağ ürünlerini sulu ortamda taşınabilir hale getirir.",
+  "ayirici": [
+   {
+    "terim": "Misel",
+    "aciklama": "Lümen içi taşıyıcı"
+   },
+   {
+    "terim": "Şilomikron",
+    "aciklama": "Hücre içi sentez ürünü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-4B81CC2F",
+  "anki_guid": "Jr)9Tn+4`4",
+  "upstream_nid": 1793914967095,
+  "status": "raw",
+  "text": "Enterosit içinde yeniden trigliserit haline getirilen yağlar, apoproteinlerle kaplanarak {{c1::Şilomikron::Lipoprotein}} yapısında lenfatik dolaşıma verilir.",
+  "spot": "Diyetle alınan yağların enterositlerde paketlenip lenf yoluyla dolaşıma katıldığı lipoprotein formudur.",
+  "ayirici": [
+   {
+    "terim": "VLDL",
+    "aciklama": "Karaciğerde sentezlenip kana salınan trigliserit zengin lipoproteindir."
+   },
+   {
+    "terim": "LDL",
+    "aciklama": "Kolesterolü periferik dokulara taşıyan temel lipoprotein formudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::09_Gastrointestinal_Sistem_Fizyolojisi::02_Tükrük_Mide_Pankreas_Safra_Salgıları_ve_Emilim",
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-9E601CE8",
+  "anki_guid": "D(AHp79:eG",
+  "upstream_nid": 1793915273153,
+  "status": "raw",
+  "text": "Adrenal steroid sentezinde hız kısıtlayıcı basamak, kolesterolün {{c1::pregnenolon::Molekül}} yapısına dönüşümünü sağlayan enzimdir.",
+  "spot": "Kolesterolün mitokondride pregnenolona dönüşümü, tüm steroid hormon sentezinin ilk basamağıdır.",
+  "ayirici": [
+   {
+    "terim": "21-Hidroksilaz",
+    "aciklama": "Mineralokortikoid sentezinde özgül enzimdir."
+   },
+   {
+    "terim": "11-Beta-Hidroksilaz",
+    "aciklama": "Kortizol sentezinin son basamağıdır."
+   }
+  ],
+  "kodlama": "Hız kısıtlayıcı = Kolesterol desmolaz (P450scc).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-7B94EC6C",
+  "anki_guid": "t80Cw+O#)>",
+  "upstream_nid": 1793915273162,
+  "status": "raw",
+  "text": "İnsülinin yağ dokusu üzerindeki etkilerinden biri, {{c1::lipoprotein lipaz::Enzim}} aktivitesini artırarak yağ asidi depolanmasını sağlamaktır.",
+  "spot": "İnsülin, lipoprotein lipazı aktive ederek trigliseritlerin yağ dokusuna girişini kolaylaştırır.",
+  "ayirici": [
+   {
+    "terim": "Hormona Duyarlı Lipaz",
+    "aciklama": "İnsülin tarafından inhibe edilen yıkıcı enzimdir."
+   },
+   {
+    "terim": "Glukagon",
+    "aciklama": "Lipolizi artırarak yağ asidi salınımını sağlar."
+   }
+  ],
+  "kodlama": "İnsülin = Depolayıcı (Lipogenez), Glukagon = Yıkıcı (Lipoliz).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas",
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-EF409D5A",
+  "anki_guid": "b8q7Jd{aQx",
+  "upstream_nid": 1793915306869,
+  "status": "raw",
+  "text": "Tiroid hormonları, LDL reseptörlerinin ekspresyonunu artırarak kanda {{c1::kolesterol::Lipid}} seviyesinin düşmesine yardımcı olur.",
+  "spot": "Tiroid hormon eksikliğinde kolesterol metabolizması yavaşladığı için hiperkolesterolemi gelişebilir.",
+  "ayirici": [
+   {
+    "terim": "Hipertiroidi",
+    "aciklama": "Düşük kolesterol"
+   },
+   {
+    "terim": "Hipotiroidi",
+    "aciklama": "Yüksek kolesterol"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-BE814A87",
+  "anki_guid": "kpioA6(/xZ",
+  "upstream_nid": 1793916290552,
+  "status": "raw",
+  "text": "Beyin, sinir sistemi ve eritrositler, enerji kaynağı olarak {{c1::yağ asitleri::Molekül}} moleküllerini kullanamazlar.",
+  "spot": "Beyin ve eritrositler, kan-beyin bariyeri veya mitokondri yokluğu nedeniyle yağ asitlerini enerji kaynağı olarak kullanamazlar.",
+  "ayirici": [
+   {
+    "terim": "Kalp kası",
+    "aciklama": "Enerji ihtiyacının büyük kısmını yağ asitlerinden karşılar."
+   },
+   {
+    "terim": "Karaciğer",
+    "aciklama": "Yağ asitlerini keton cisimlerine çevirerek enerji sağlar."
+   }
+  ],
+  "kodlama": "Beyin = Glukoz/Keton; Eritrosit = Sadece glukoz",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-A1FB09F6",
+  "anki_guid": "sFN^]^E*r<",
+  "upstream_nid": 1793916409550,
+  "status": "raw",
+  "text": "HMG-CoA redüktaz enzimi, {{c1::AMPK::Kinaz}} tarafından fosforillenerek inaktif hale getirilir.",
+  "spot": "Hücre içi enerji azaldığında AMPK enzimi kolesterol sentezini durdurarak enerji tasarrufu sağlar.",
+  "ayirici": [
+   {
+    "terim": "PKA",
+    "aciklama": "Glukagon aracılığıyla enzimi fosforiller ve inaktive eder."
+   },
+   {
+    "terim": "Fosfoprotein fosfataz",
+    "aciklama": "İnsülin aracılığıyla enzimi defosforiller ve aktive eder."
+   }
+  ],
+  "kodlama": "AMPK = Enerji yoksa kolesterol yapma, tasarruf et.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-9F4C196E",
+  "anki_guid": "LgUXi5M,7Q",
+  "upstream_nid": 1793916409564,
+  "status": "raw",
+  "text": "İnsan vücudunda kolesterol halkası {{c1::yıkılamaz::Metabolik Kader}}, bu nedenle enerji kaynağı olarak kullanılamaz.",
+  "spot": "Sterol çekirdeği, karbondioksit ve suya kadar okside edilemediği için enerji üretimi için bir substrat değildir.",
+  "ayirici": [
+   {
+    "terim": "Safra asitleri",
+    "aciklama": "Kolesterolün vücuttan atılan ana türevidir."
+   },
+   {
+    "terim": "Steroid hormonlar",
+    "aciklama": "Kolesterolün diğer önemli türevleridir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-1FBDF538",
+  "anki_guid": "JXDi)_k@bH",
+  "upstream_nid": 1793916409588,
+  "status": "raw",
+  "text": "HMG-CoA redüktaz enziminin degradasyonu, {{c1::ubikitin-proteozom::Yıkım Yolu}} sistemi tarafından kontrol edilir.",
+  "spot": "Yüksek kolesterol seviyeleri, enzimin proteozomal yıkımını tetikleyen sinyalleri artırır.",
+  "ayirici": [
+   {
+    "terim": "INSIG",
+    "aciklama": "Enzimin proteozoma yönlendirilmesinde rol oynar."
+   },
+   {
+    "terim": "Transkripsiyonel baskılama",
+    "aciklama": "SREBP üzerinden gerçekleşir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-0AE0EA90",
+  "anki_guid": "myB{<<wINx",
+  "upstream_nid": 1793916423173,
+  "status": "raw",
+  "text": "Karaciğerde kolesterol sentezini düzenleyen {{c1::SREBP::Protein}} transkripsiyon faktörü, düşük kolesterol seviyelerinde aktifleşerek gen ekspresyonunu artırır.",
+  "spot": "SREBP, ER membranından koparak çekirdeğe geçer ve HMG-KoA redüktaz geninin transkripsiyonunu başlatır.",
+  "ayirici": [
+   {
+    "terim": "AMP-kinaz",
+    "aciklama": "HMG-KoA redüktazı fosforile ederek inaktive eder."
+   },
+   {
+    "terim": "Glukagon",
+    "aciklama": "HMG-KoA redüktazı inaktive eder."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-35F7BC3E",
+  "anki_guid": "m]w&,gO3d$",
+  "upstream_nid": 1793916423191,
+  "status": "raw",
+  "text": "Kolesterol sentezinde 30 karbonlu {{c1::skualen::Molekül}} molekülü, halkalaşma reaksiyonu ile lanosterole dönüşür.",
+  "spot": "Skualen, kolesterolün steroid çekirdeğini oluşturan ilk halkalı ara üründür.",
+  "ayirici": [
+   {
+    "terim": "Lanosterol",
+    "aciklama": "İlk halkalı ara ürün."
+   },
+   {
+    "terim": "Mevalonat",
+    "aciklama": "HMG-KoA redüktaz ürünü."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-72E76932",
+  "anki_guid": "D&$`KPievz",
+  "upstream_nid": 1793916423205,
+  "status": "raw",
+  "text": "Safra asitlerinin sentezinde hız kısıtlayıcı basamak {{c1::7-alfa hidroksilaz::Enzim}} enzimi tarafından gerçekleştirilir.",
+  "spot": "7-alfa hidroksilaz enzimi kolesterolü safra asitlerine dönüştüren hız kısıtlayıcı basamaktır.",
+  "ayirici": [
+   {
+    "terim": "HMG-CoA redüktaz",
+    "aciklama": "Kolesterol sentezinin hız kısıtlayıcı basamağıdır."
+   },
+   {
+    "terim": "Asetil-CoA karboksilaz",
+    "aciklama": "Yağ asidi sentezinin hız kısıtlayıcı basamağıdır."
+   }
+  ],
+  "kodlama": "7-alfa hidroksilaz = Safra asidi sentezinin anahtarı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-5636CD07",
+  "anki_guid": "m@*%,d@mT+",
+  "upstream_nid": 1793916423212,
+  "status": "raw",
+  "text": "Sekonder safra asitleri, primer safra asitlerinin bağırsak bakterileri tarafından {{c1::dekonjugasyon::Süreç}} ve dehidroksilasyon işlemlerine uğramasıyla oluşur.",
+  "spot": "Bağırsak florası, primer safra asitlerini daha az hidroksilli sekonder formlara dönüştürür.",
+  "ayirici": [
+   {
+    "terim": "Deoksikolik asit",
+    "aciklama": "Kolik asitten türetilir."
+   },
+   {
+    "terim": "Litokolik asit",
+    "aciklama": "Kenodeoksikolik asitten türetilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-80C0F7D2",
+  "anki_guid": "jjiN@to`6^",
+  "upstream_nid": 1793916423220,
+  "status": "raw",
+  "text": "Kolesterol, {{c1::steroid hormonlar::Molekül}} ve {{c2::D vitamini::Enzim / Metabolit / Molekül}} sentezi için temel öncül moleküldür.",
+  "spot": "Kolesterol, steroid hormonlar ve D vitamini sentezi için temel yapı taşıdır.",
+  "ayirici": [
+   {
+    "terim": "Pregnenolon",
+    "aciklama": "Kolesterolden türeyen tüm steroid hormonların öncülüdür."
+   },
+   {
+    "terim": "7-dehidrokolesterol",
+    "aciklama": "Deride D vitamini sentezi için öncül moleküldür."
+   }
+  ],
+  "kodlama": "Kolesterol = Steroidlerin ana iskeleti.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-A6B13E0E",
+  "anki_guid": "e@)6B,yK6,",
+  "upstream_nid": 1793916423248,
+  "status": "raw",
+  "text": "Safra asidi sekestranları, bağırsak lümeninde safra asitlerini bağlayarak {{c1::enterohepatik dolaşım::Süreç}} döngüsünü kesintiye uğratır.",
+  "spot": "Safra asidi sekestranları safra asitlerini bağlayarak atılımı artırır ve kolesterolü tüketir.",
+  "ayirici": [
+   {
+    "terim": "Statinler",
+    "aciklama": "Kolesterol sentezini inhibe ederek LDL reseptörünü artırır."
+   },
+   {
+    "terim": "PCSK9 inhibitörleri",
+    "aciklama": "LDL reseptör yıkımını engelleyerek LDL'yi düşürür."
+   }
+  ],
+  "kodlama": "Sekestran = Safra asidini bağla, dışarı at.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::09_Gastrointestinal_Sistem_Fizyolojisi::02_Tükrük_Mide_Pankreas_Safra_Salgıları_ve_Emilim",
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-9E0F9543",
+  "anki_guid": "K^)r4mXQC2",
+  "upstream_nid": 1793916435859,
+  "status": "raw",
+  "text": "Şilomikronların yapısal bütünlüğünü sağlayan ve bağırsak epitel hücrelerinde sentezlenen temel apolipoprotein {{c1::Apo B-48::Apolipoprotein}}'dir.",
+  "spot": "Apo B-48, şilomikronların bağırsaktan lenf sistemine salınması için zorunlu yapısal proteindir.",
+  "ayirici": [
+   {
+    "terim": "Apo B-100",
+    "aciklama": "VLDL ve LDL'nin yapısal proteinidir."
+   },
+   {
+    "terim": "Apo A-I",
+    "aciklama": "HDL'nin yapısal proteinidir."
+   }
+  ],
+  "kodlama": "B-48 = Bağırsak (48/100 = %48 uzunluk).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-BFF55400",
+  "anki_guid": "u;!DDFW]H]",
+  "upstream_nid": 1793916435869,
+  "status": "raw",
+  "text": "Lipoprotein lipaz enzimini aktive ederek trigliseritlerin hidrolizini sağlayan temel kofaktör {{c1::Apo C-II::Apolipoprotein}}'dir.",
+  "spot": "Apo C-II, lipoprotein lipazı aktive ederek trigliseritlerin dokulara geçişini sağlar.",
+  "ayirici": [
+   {
+    "terim": "Apo C-III",
+    "aciklama": "Lipoprotein lipazı inhibe ederek yıkımı yavaşlatır."
+   },
+   {
+    "terim": "Apo E",
+    "aciklama": "Karaciğerin lipoproteinleri tanımasını sağlar."
+   }
+  ],
+  "kodlama": "C-II = 'C'lipoprotein 'I'n 'I'n (LPL aktivasyonu).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-AEA7327A",
+  "anki_guid": "foG+-K7&O^",
+  "upstream_nid": 1793916435877,
+  "status": "raw",
+  "text": "Karaciğerin şilomikron kalıntılarını (remnant) tanımasını ve endositoz yoluyla almasını sağlayan temel ligand {{c1::Apo E::Apolipoprotein}}'dir.",
+  "spot": "Apo E, şilomikron kalıntılarının karaciğer tarafından tanınmasını sağlayan temel liganddır.",
+  "ayirici": [
+   {
+    "terim": "Apo B-100",
+    "aciklama": "LDL reseptörü için temel liganddır."
+   },
+   {
+    "terim": "Apo A-I",
+    "aciklama": "HDL'nin yapısal ve fonksiyonel proteinidir."
+   }
+  ],
+  "kodlama": "Apo E = 'E'ndositoz (karaciğer alımı).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-630C4ED5",
+  "anki_guid": "pb>?2h52e)",
+  "upstream_nid": 1793916435884,
+  "status": "raw",
+  "text": "HDL yapısında en fazla bulunan ve LCAT enzimini aktive ederek ters kolesterol taşınmasını başlatan apolipoprotein {{c1::Apo A-I::Apolipoprotein}}'dir.",
+  "spot": "Apo A-I, HDL'nin yapısal proteinidir ve LCAT enzimini aktive ederek kolesterolü esterleştirir.",
+  "ayirici": [
+   {
+    "terim": "Apo C-II",
+    "aciklama": "LPL aktivasyonu için gereklidir."
+   },
+   {
+    "terim": "Apo B-100",
+    "aciklama": "LDL reseptörüne bağlanır."
+   }
+  ],
+  "kodlama": "Apo A-I = HDL'nin ana proteini ve LCAT aktivatörü.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-C1335752",
+  "anki_guid": "uJ)9+YDGff",
+  "upstream_nid": 1793916435900,
+  "status": "raw",
+  "text": "Safra asitlerinin enterohepatik dolaşımı sırasında, bağırsaklardan emilmeyen ve dışkı ile atılan en toksik safra asidi {{c1::litokolik asit::Safra Asidi}}'dir.",
+  "spot": "Litokolik asit, diğer safra asitlerine göre daha az çözünür ve reabsorbsiyonu düşüktür.",
+  "ayirici": [
+   {
+    "terim": "Primer safra asitleri",
+    "aciklama": "Kolik ve kenodeoksikolik asit."
+   },
+   {
+    "terim": "Sekonder safra asitleri",
+    "aciklama": "Deoksikolik ve litokolik asit."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-C923A136",
+  "anki_guid": "CItY[5Y_nL",
+  "upstream_nid": 1793916435914,
+  "status": "raw",
+  "text": "VLDL partiküllerinin karaciğerden salınması için gerekli olan ve LDL'nin öncülü olan yapısal apolipoprotein {{c1::Apo B-100::Apolipoprotein}}'dir.",
+  "spot": "Apo B-100, VLDL'nin karaciğerden salınması ve LDL'ye dönüşümü için gereklidir.",
+  "ayirici": [
+   {
+    "terim": "Apo B-48",
+    "aciklama": "Şilomikronların bağırsaktan salınımı için gereklidir."
+   },
+   {
+    "terim": "Apo E",
+    "aciklama": "Remnantların karaciğer tarafından alınması için gereklidir."
+   }
+  ],
+  "kodlama": "B-100 = Karaciğer (B-48'in iki katı uzunluk).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-14D72041",
+  "anki_guid": "wlpkW$qyk5",
+  "upstream_nid": 1793916435922,
+  "status": "raw",
+  "text": "Lipoprotein lipaz aktivitesini inhibe eden ve lipoprotein metabolizmasında düzenleyici rol oynayan apolipoprotein {{c1::Apo C-III::Apolipoprotein}}'dir.",
+  "spot": "Apo C-III, lipoprotein lipazı inhibe ederek trigliseritlerin yıkımını baskılar.",
+  "ayirici": [
+   {
+    "terim": "Apo C-II",
+    "aciklama": "Lipoprotein lipazı aktive eder."
+   },
+   {
+    "terim": "Apo E",
+    "aciklama": "Karaciğer alımını sağlar."
+   }
+  ],
+  "kodlama": "C-III = 'C'lipoprotein 'I'nhibitörü.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-4015B4B3",
+  "anki_guid": "FmPn+mY:9)",
+  "upstream_nid": 1793916448935,
+  "status": "raw",
+  "text": "Plazma lipoproteinleri elektroforezde göç hızlarına göre sıralandığında, anoda en hızlı hareket eden {{c1::HDL::Lipoprotein}} iken, uygulama noktasında kalan {{c2::Şilomikron::Lipoprotein}}'dur.",
+  "spot": "Elektroforetik mobilite, lipoproteinlerin protein içeriği ve yoğunluğu ile doğrudan ilişkilidir; protein oranı arttıkça negatif yük ve mobilite artar.",
+  "ayirici": [
+   {
+    "terim": "HDL",
+    "aciklama": "En yüksek protein/lipid oranı"
+   },
+   {
+    "terim": "Şilomikron",
+    "aciklama": "En düşük protein/lipid oranı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-F1521D89",
+  "anki_guid": "j<(|vXj=}d",
+  "upstream_nid": 1793916448943,
+  "status": "raw",
+  "text": "Periferik dokulardan karaciğere kolesterol taşınmasını sağlayan 'ters kolesterol taşınımı' sürecinde anahtar rol oynayan lipoprotein {{c1::HDL::Lipoprotein}}'dur.",
+  "spot": "HDL, dokulardaki serbest kolesterolü toplayarak esterleştirir ve karaciğere geri taşır, böylece aterosklerotik plak oluşumunu engeller.",
+  "ayirici": [
+   {
+    "terim": "LCAT",
+    "aciklama": "Kolesterol esterleşmesini sağlar"
+   },
+   {
+    "terim": "SR-B1",
+    "aciklama": "Karaciğerde HDL alım reseptörü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-C8F3D9F1",
+  "anki_guid": "tCzF#&_wmk",
+  "upstream_nid": 1793916448950,
+  "status": "raw",
+  "text": "Dolaşımdaki LDL partiküllerinin makrofajlar tarafından kontrolsüzce alınarak köpük hücrelerine dönüşmesine yol açan temel süreç {{c1::oksidasyon::Biyokimyasal süreç}}'dur.",
+  "spot": "LDL'nin oksidasyonu, makrofajlarca tanınmasını ve köpük hücresi oluşumunu tetikleyerek aterosklerozu başlatır.",
+  "ayirici": [
+   {
+    "terim": "Glikasyon",
+    "aciklama": "Diyabette LDL'nin yapısını bozarak aterosklerozu hızlandırır."
+   },
+   {
+    "terim": "Asetilasyon",
+    "aciklama": "Deneysel olarak makrofaj alımını artıran bir modifikasyondur."
+   }
+  ],
+  "kodlama": "Okside LDL = Aterosklerozun ana tetikleyicisi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::03_Epitel_Bağ_Dokusu_Kıkırdak_ve_Kemik_Doku_Histolojisi",
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-709A3A13",
+  "anki_guid": "FUw}2)wTME",
+  "upstream_nid": 1793916448957,
+  "status": "raw",
+  "text": "Ekstrahepatik dokularda serbest kolesterolün HDL'ye aktarılmasında görevli olan ve ATP bağımlı çalışan taşıyıcı protein {{c1::ABC A1::Taşıyıcı protein}}'dir.",
+  "spot": "ABC A1, hücre membranındaki serbest kolesterolü 'nascent' (diskoidal) HDL yapısına transfer ederek ters kolesterol taşınımını başlatır.",
+  "ayirici": [
+   {
+    "terim": "ABC G1",
+    "aciklama": "Olgun HDL'ye kolesterol aktarımı"
+   },
+   {
+    "terim": "Apo A1",
+    "aciklama": "HDL'nin temel yapısal proteini"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-5ABEF927",
+  "anki_guid": "iEogf61`h",
+  "upstream_nid": 1793916448971,
+  "status": "raw",
+  "text": "HDL yapısında bulunan ve LCAT enzimini aktive ederek kolesterol esterleşmesini sağlayan temel apolipoprotein {{c1::Apo A1::Apolipoprotein}}'dir.",
+  "spot": "LCAT, HDL üzerindeki serbest kolesterolü esterleştirerek HDL'nin merkezine gömülmesini sağlar ve olgun HDL oluşumunu destekler.",
+  "ayirici": [
+   {
+    "terim": "Apo C2",
+    "aciklama": "Lipoprotein lipaz aktivatörü"
+   },
+   {
+    "terim": "Apo E",
+    "aciklama": "Karaciğerde remnant alımı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-5A1A12D7",
+  "anki_guid": "g](.>B:a!#",
+  "upstream_nid": 1793916448979,
+  "status": "raw",
+  "text": "Lipoprotein lipaz (LPL) enziminin aktivasyonu için gerekli olan ve şilomikron ile VLDL üzerinde bulunan kofaktör {{c1::Apo C2::Apolipoprotein}}'dir.",
+  "spot": "Apo C2, şilomikron ve VLDL üzerindeki trigliseritlerin hidrolizi için LPL'yi aktive eder.",
+  "ayirici": [
+   {
+    "terim": "Apo C-III",
+    "aciklama": "LPL'yi inhibe eder."
+   },
+   {
+    "terim": "Apo E",
+    "aciklama": "Karaciğer alımını sağlar."
+   }
+  ],
+  "kodlama": "C2 = 'C'lipoprotein '2' (LPL aktivasyonu).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-4587DDCA",
+  "anki_guid": "AQbmmQD<OH",
+  "upstream_nid": 1793916449001,
+  "status": "raw",
+  "text": "Karaciğerde HDL'den kolesterol esterlerinin alımını sağlayan ve 'scavenger' reseptör ailesine ait olan protein {{c1::SR-B1::Enzim / Metabolit / Molekül}}'dir.",
+  "spot": "SR-B1, karaciğerin HDL'den kolesterol esterlerini seçici olarak almasını sağlayan reseptördür.",
+  "ayirici": [
+   {
+    "terim": "LDL reseptörü",
+    "aciklama": "LDL partikülünü endositoz ile içine alır."
+   },
+   {
+    "terim": "CD36",
+    "aciklama": "Makrofajlarda okside LDL alımını sağlayan scavenger reseptördür."
+   }
+  ],
+  "kodlama": "SR-B1 = HDL'den kolesterolü karaciğere çeker.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-C4A982F1",
+  "anki_guid": "c;f@KcXPZz",
+  "upstream_nid": 1793916449023,
+  "status": "raw",
+  "text": "Plazmada Lp(a) varlığı, LDL yapısı ve içerdiği {{c1::Apo(a)::Apolipoprotein}} nedeniyle ateroskleroz riskini artıran bir faktördür.",
+  "spot": "Apo(a) yapısı plazminojene benzerliğiyle pıhtılaşmayı engelleyip ateroskleroz riskini belirgin şekilde artırır.",
+  "ayirici": [
+   {
+    "terim": "LDL",
+    "aciklama": "Kolesterol taşır ancak Apo(a) içermez."
+   },
+   {
+    "terim": "VLDL",
+    "aciklama": "Trigliserit taşır, aterojenik potansiyeli daha düşüktür."
+   }
+  ],
+  "kodlama": "Apo(a) = Aterojenik + Antifibrinolitik (Plazminojen )",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-A8082667",
+  "anki_guid": "PGIw[s($JT",
+  "upstream_nid": 1793916449032,
+  "status": "raw",
+  "text": "Diyetle alınan yağların sindirimi sonrası bağırsak mukozasında şilomikronların yapısına katılan temel apolipoprotein {{c1::Apo B48::Apolipoprotein}}'dir.",
+  "spot": "Bağırsak epitelinde sentezlenen Apo B48, diyet yağlarının şilomikronlar ile taşınmasını sağlayan temel proteindir.",
+  "ayirici": [
+   {
+    "terim": "Apo B100",
+    "aciklama": "Karaciğerde sentezlenir, VLDL ve LDL yapısında bulunur."
+   },
+   {
+    "terim": "Apo A1",
+    "aciklama": "HDL yapısında bulunur, LCAT enzimini aktive eder."
+   }
+  ],
+  "kodlama": "B48 = Bağırsak (48/100 = 0.48, bağırsak başlangıcı)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-D991A541",
+  "anki_guid": "DeXOwZ5&S!",
+  "upstream_nid": 1793916461478,
+  "status": "raw",
+  "text": "Tip 1 hiperlipoproteinemide plazmada {{c1::şilomikron::Lipoprotein}} birikimi gözlenir ve bu durum genellikle Apo C-2 eksikliği veya lipoprotein lipaz defektinden kaynaklanır.",
+  "spot": "LPL veya Apo C-2 eksikliği, şilomikronların kandan temizlenememesine ve şiddetli hipertrigliseridemiye yol açar.",
+  "ayirici": [
+   {
+    "terim": "Tip 2a",
+    "aciklama": "LDL artışı ile karakterize hiperkolesterolemi."
+   },
+   {
+    "terim": "Tip 3",
+    "aciklama": "IDL ve şilomikron kalıntılarının birikimi."
+   }
+  ],
+  "kodlama": "Tip 1 = Şilomikron (Süt gibi plazma)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-F53F3A62",
+  "anki_guid": "D)k0$_=Svy",
+  "upstream_nid": 1793916461485,
+  "status": "raw",
+  "text": "Tip 2a hiperlipoproteinemi, kanda {{c1::LDL::Lipoprotein}} düzeylerinin artışı ile karakterize olup genellikle LDL reseptör defektine bağlı gelişir.",
+  "spot": "LDL reseptör eksikliği, kanda LDL kolesterolün birikmesine ve erken dönemde ciddi ateroskleroz gelişimine neden olur.",
+  "ayirici": [
+   {
+    "terim": "Tip 1",
+    "aciklama": "Şilomikron birikimi, hipertrigliseridemi."
+   },
+   {
+    "terim": "Tip 3",
+    "aciklama": "IDL birikimi, Apo E eksikliği."
+   }
+  ],
+  "kodlama": "Tip 2a = LDL (Ailesel hiperkolesterolemi)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-38438375",
+  "anki_guid": "EbKu?zJyl/",
+  "upstream_nid": 1793916461492,
+  "status": "raw",
+  "text": "Tip 3 hiperlipoproteinemi, {{c1::Apo E::Apoprotein}} genindeki mutasyonlar sonucu şilomikron kalıntıları ve IDL'nin temizlenememesi ile karakterizedir.",
+  "spot": "Apo E eksikliği, şilomikron kalıntıları ve IDL'nin karaciğer tarafından tanınarak temizlenmesini engeller.",
+  "ayirici": [
+   {
+    "terim": "Tip 1",
+    "aciklama": "LPL eksikliği, şilomikron birikimi."
+   },
+   {
+    "terim": "Tip 2a",
+    "aciklama": "LDL reseptör eksikliği, LDL birikimi."
+   }
+  ],
+  "kodlama": "Tip 3 = Broad Beta (IDL birikimi)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-649D7EF9",
+  "anki_guid": "yI{;o$7;{r",
+  "upstream_nid": 1793916461499,
+  "status": "raw",
+  "text": "Abetalipoproteinemi, bağırsak epitel hücrelerinde {{c1::Apo B-48::Apoprotein}} sentezinin veya şilomikron oluşumunun bozulması sonucu gelişen nadir bir hastalıktır.",
+  "spot": "Apo B48 sentez bozukluğu, bağırsaktan yağ emilimini durdurarak şilomikron oluşumunu ve yağda eriyen vitamin emilimini engeller.",
+  "ayirici": [
+   {
+    "terim": "Tangier",
+    "aciklama": "ABCA1 mutasyonu, HDL sentez bozukluğu."
+   },
+   {
+    "terim": "Tip 1",
+    "aciklama": "LPL eksikliği, şilomikron yıkım bozukluğu."
+   }
+  ],
+  "kodlama": "B48 yok = Şilomikron yok = Yağ emilimi yok",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-254C9A6A",
+  "anki_guid": "zGPDOpbXg<",
+  "upstream_nid": 1793916461513,
+  "status": "raw",
+  "text": "Lecithin-cholesterol acyltransferase (LCAT) eksikliği, HDL'nin olgunlaşmasını engeller ve {{c1::kornea opasitesi::Enzim / Metabolit / Molekül}} ile sonuçlanır.",
+  "spot": "LCAT eksikliği, HDL'nin olgunlaşmasını ve kolesterol esterleşmesini bozarak korneada lipid birikimine neden olur.",
+  "ayirici": [
+   {
+    "terim": "Tangier",
+    "aciklama": "ABCA1 mutasyonu, HDL sentezlenemez."
+   },
+   {
+    "terim": "Abetalipoproteinemi",
+    "aciklama": "Apo B48 eksikliği, şilomikron oluşamaz."
+   }
+  ],
+  "kodlama": "LCAT = L-C-A-T (Lipid-Cornea-ApoA1-Ters kolesterol taşınımı)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-FCDE9101",
+  "anki_guid": "wMp:tmMbl[",
+  "upstream_nid": 1793916461534,
+  "status": "raw",
+  "text": "Hepatik lipaz, HDL-2'yi {{c1::HDL-3::Lipoprotein}} formuna dönüştürerek kolesterol metabolizmasında görev alır.",
+  "spot": "Hepatik lipaz, HDL-2'yi HDL-3'e dönüştürerek kolesterolün karaciğere geri taşınma döngüsünü tamamlar.",
+  "ayirici": [
+   {
+    "terim": "LPL",
+    "aciklama": "Şilomikron ve VLDL'yi yıkar."
+   },
+   {
+    "terim": "LCAT",
+    "aciklama": "HDL'de kolesterolü esterleştirir."
+   }
+  ],
+  "kodlama": "Hepatik lipaz = HDL-2'den HDL-3'e dönüşüm",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-AC2E6A3D",
+  "anki_guid": "cxM-+]p|yn",
+  "upstream_nid": 1793916461542,
+  "status": "raw",
+  "text": "Ailesel hiperkolesterolemi vakalarında genellikle {{c1::LDL reseptörü::Enzim / Metabolit / Molekül}} fonksiyon bozukluğu mevcuttur.",
+  "spot": "LDL reseptör fonksiyon bozukluğu, LDL'nin kandan temizlenmesini engelleyerek plazma kolesterol düzeylerini aşırı yükseltir.",
+  "ayirici": [
+   {
+    "terim": "Tip 1",
+    "aciklama": "LPL eksikliği, şilomikron birikimi."
+   },
+   {
+    "terim": "Tip 3",
+    "aciklama": "Apo E eksikliği, IDL birikimi."
+   }
+  ],
+  "kodlama": "LDL reseptörü = Ailesel hiperkolesterolemi (Tip 2a)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-9D2FF07E",
+  "anki_guid": "JSQ5t;c1CU",
+  "upstream_nid": 1793916472761,
+  "status": "raw",
+  "text": "Plazma membranında {{c1::kolesterol::Lipid}} miktarının artması, membran akışkanlığını azaltarak geçiş sıcaklığını yükseltir.",
+  "spot": "Kolesterol, membran akışkanlığını dengeleyerek yüksek sıcaklıkta stabiliteyi, düşük sıcaklıkta ise akışkanlığı korur.",
+  "ayirici": [
+   {
+    "terim": "Doymuş yağ asidi",
+    "aciklama": "Membran akışkanlığını azaltır."
+   },
+   {
+    "terim": "Doymamış yağ asidi",
+    "aciklama": "Membran akışkanlığını artırır."
+   }
+  ],
+  "kodlama": "Kolesterol = Membran tamponu (Akışkanlık düzenleyici)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-E7E2F8C5",
+  "anki_guid": "ODmca#7x3f",
+  "upstream_nid": 1793916472832,
+  "status": "raw",
+  "text": "Lizozomal lipaz (asit lipaz) eksikliği sonucu kolesterol esterlerinin dokularda birikmesiyle karakterize hastalık {{c1::Wolman::Enzim / Metabolit / Molekül}} hastalığıdır.",
+  "spot": "Asit lipaz enziminin yokluğu, kolesterol esterlerinin lizozomlarda yıkılamamasına ve hücre içi birikime neden olur.",
+  "ayirici": [
+   {
+    "terim": "Tangier hastalığı",
+    "aciklama": "HDL yokluğu"
+   },
+   {
+    "terim": "Niemann-Pick",
+    "aciklama": "Sfingomiyelin birikimi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::02_Hücre_Organelleri_Hücre_İskeleti_ve_Hücre_Döngüsü",
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-9D375096",
+  "anki_guid": "uk!6Qbex?^",
+  "upstream_nid": 1793916472840,
+  "status": "raw",
+  "text": "HDL düzeyinin ileri derecede düşük olduğu, tonsillerde portakal rengi görünümle karakterize hastalık {{c1::Tangier::Enzim / Metabolit / Molekül}} hastalığıdır.",
+  "spot": "ABCA1 taşıyıcı proteinindeki mutasyonlar, kolesterolün hücreden HDL'ye aktarılmasını engeller.",
+  "ayirici": [
+   {
+    "terim": "Abetalipoproteinemi",
+    "aciklama": "Apo B eksikliği"
+   },
+   {
+    "terim": "Hiperkolesterolemi",
+    "aciklama": "LDL reseptör defekti"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-3AF8C7DE",
+  "anki_guid": "iqDqMXn5E)",
+  "upstream_nid": 1793916472854,
+  "status": "raw",
+  "text": "Tip 3 hiperlipoproteinemide (Broad beta hastalığı) kanda biriken temel yapı {{c1::IDL::Lipoprotein}} yapısıdır.",
+  "spot": "ApoE eksikliği nedeniyle şilomikron kalıntıları ve IDL partikülleri kanda temizlenemeden birikmektedir.",
+  "ayirici": [
+   {
+    "terim": "Tip 1 Hiperlipidemi",
+    "aciklama": "Lipoprotein lipaz eksikliği sonucu şilomikronların kanda aşırı birikmesidir."
+   },
+   {
+    "terim": "Tip 2a Hiperlipidemi",
+    "aciklama": "LDL reseptör eksikliği nedeniyle kanda LDL kolesterolün yükselmesi durumudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-7FE19528",
+  "anki_guid": "PpIbHCk6o|",
+  "upstream_nid": 1793917319626,
+  "status": "raw",
+  "text": "Niasin, yüksek dozlarda {{c1::adipoz doku lipolizi::Metabolik Süreç}} üzerine inhibitör etki göstererek hiperlipidemi tedavisinde kullanılır.",
+  "spot": "Dolaşımdaki serbest yağ asidi miktarını azaltarak karaciğerde VLDL ve LDL sentezini baskılar.",
+  "ayirici": [
+   {
+    "terim": "Niasin",
+    "aciklama": "Pellegra hastalığına yol açan vitamin eksikliğidir."
+   },
+   {
+    "terim": "Yan Etki",
+    "aciklama": "Deride vazodilatasyona bağlı kızarıklık (flushing) yapabilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-F9679ACF",
+  "anki_guid": "GVF!XaujZE",
+  "upstream_nid": 1793917482419,
+  "status": "raw",
+  "text": "Steroid hormonlar, {{c1::kolesterol::Molekül}} öncülünden sentezlendikleri için ribozomlarda protein sentezi gerektirmezler.",
+  "spot": "Bu hormonlar lipofilik yapıları sayesinde hücre zarından kolayca geçerler ve genellikle hücre içi reseptörlere bağlanarak etki gösterirler.",
+  "ayirici": [
+   {
+    "terim": "Örnekler",
+    "aciklama": "Kortizol, aldosteron, seks hormonları"
+   },
+   {
+    "terim": "Sentez Yeri",
+    "aciklama": "Mitokondri ve düz endoplazmik retikulum"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::02_Hücre_Organelleri_Hücre_İskeleti_ve_Hücre_Döngüsü",
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-7B18B844",
+  "anki_guid": "eSusF5&1/M",
+  "upstream_nid": 1793917502879,
+  "status": "raw",
+  "text": "Farnesilasyon, Ras gibi proteinlerin {{c1::plazma membranı::Hücre Yapısı}} ile etkileşime girmesini sağlayan bir lipid modifikasyonudur.",
+  "spot": "Farnesilasyon, Ras proteinine lipid ekleyerek onun hücre zarına tutunmasını ve aktifleşmesini sağlar.",
+  "ayirici": [
+   {
+    "terim": "Palmitoilasyon",
+    "aciklama": "Proteinlerin membrana bağlanmasını sağlayan bir diğer modifikasyon."
+   },
+   {
+    "terim": "Miristoilasyon",
+    "aciklama": "Proteinlerin N-terminaline bağlanan lipid modifikasyonu."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-575E52F4",
+  "anki_guid": "hNfK5Bq97D",
+  "upstream_nid": 1793917592396,
+  "status": "raw",
+  "text": "Tüm steroid hormonların sentezinde ilk ve hız kısıtlayıcı basamak, kolesterolün {{c1::sitokrom P-450 scc (yan zincir parçalayıcı)::Enzim / Metabolit / Molekül}} kompleksi ile {{c2::pregnenolon::Steroid}} yapısına dönüşmesidir.",
+  "spot": "Kolesterolün mitokondride pregnenolona dönüşümü steroid sentezinin ilk ve hız kısıtlayıcı basamağıdır.",
+  "ayirici": [
+   {
+    "terim": "HMG-CoA Redüktaz",
+    "aciklama": "Kolesterol sentezinin hız kısıtlayıcı enzimidir."
+   },
+   {
+    "terim": "7-alfa hidroksilaz",
+    "aciklama": "Safra asidi sentezinin hız kısıtlayıcı enzimidir."
+   }
+  ],
+  "kodlama": "SCC = Side Chain Cleavage (Yan zincir koparan).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-B8DBB3C0",
+  "anki_guid": "FsBaOyU7|<",
+  "upstream_nid": 1793917592471,
+  "status": "raw",
+  "text": "Kolesterolün steroid hormonlara dönüşümünde {{c1::3-beta hidroksisteroid dehidrojenaz::Enzim / Metabolit / Molekül}} enzimi, pregnenolonun progesterona dönüşümünü katalizler.",
+  "spot": "3-beta hidroksisteroid dehidrojenaz enzimi pregnenolonu progesterona dönüştürerek steroid yolaklarını ilerletir.",
+  "ayirici": [
+   {
+    "terim": "17-alfa hidroksilaz",
+    "aciklama": "Pregnenolonu 17-OH pregnenolona dönüştürür."
+   },
+   {
+    "terim": "21-hidroksilaz",
+    "aciklama": "Progesteronu 11-deoksikortikosterona dönüştürür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::04_Erkek_ve_Kadın_Üreme_Fizyolojisi",
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-C476111E",
+  "anki_guid": "D4IYmM4jtt",
+  "upstream_nid": 1793917631566,
+  "status": "raw",
+  "text": "Steroid hormon sentezinin hız kısıtlayıcı basamağı olan kolesterolün mitokondri içine taşınmasını {{c1::StAR::Protein}} proteini sağlar.",
+  "spot": "StAR proteini kolesterolü mitokondri içine taşıyarak steroid sentezini başlatır.",
+  "ayirici": [
+   {
+    "terim": "P450scc",
+    "aciklama": "Mitokondri içinde kolesterolü pregnenolona dönüştürür."
+   },
+   {
+    "terim": "LDL reseptörü",
+    "aciklama": "Hücre içine kolesterol alımını sağlar."
+   }
+  ],
+  "kodlama": "StAR = Steroid Acute Regulatory protein (Hızlandırıcı).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::02_Hücre_Organelleri_Hücre_İskeleti_ve_Hücre_Döngüsü",
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-2CFA2C1C",
+  "anki_guid": "wJFf;!DH$i",
+  "upstream_nid": 1793917631664,
+  "status": "raw",
+  "text": "Adrenal kortekste kolesterolü pregnenolona dönüştüren enzim {{c1::P450scc::Enzim / Metabolit / Molekül}} kompleksidir.",
+  "spot": "P450scc kompleksi kolesterolün yan zincirini kopararak pregnenolon sentezini sağlar.",
+  "ayirici": [
+   {
+    "terim": "3-beta HSD",
+    "aciklama": "Pregnenolonu progesterona çeviren enzimdir."
+   },
+   {
+    "terim": "21-hidroksilaz",
+    "aciklama": "Progesteronu 11-deoksikortikosterona çeviren enzimdir."
+   }
+  ],
+  "kodlama": "SCC = Side Chain Cleavage (Yan zincir koparan).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-433D3B11",
+  "anki_guid": "mNj`n{7{7^",
+  "upstream_nid": 1793959841899,
+  "status": "raw",
+  "text": "Niasin (nikotinik asit), yağ dokusundaki hormona duyarlı lipazı inhibe ederek {{c1::serbest yağ asidi::Metabolit}} salınımını ve VLDL sentezini azaltır.",
+  "spot": "En güçlü HDL artıran lipid düşürücü ajandır, yüzde yüzde kızarıklık (flush) yapabilir.",
+  "ayirici": [
+   {
+    "terim": "Etki Profili",
+    "aciklama": "Trigliserit ve LDL azaltır, HDL artırır"
+   },
+   {
+    "terim": "Yan Etki",
+    "aciklama": "Prostaglandin aracılı yüzde kızarıklık"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-1691116B",
+  "anki_guid": "rKdk]AXY:$",
+  "upstream_nid": 1793959863208,
+  "status": "raw",
+  "text": "Gastrointestinal kanalda safra asitlerine bağlanarak bunların enterohepatik dolaşımını kesen ve atılımını hızlandıran bileşiklere {{c1::safra asidi bağlayıcı reçineler::İlaç / Reseptör / Etki}} denir.",
+  "spot": "Safra asitlerinin geri emiliminin engellenmesi, karaciğerin safra asidi sentez etmek için kolesterolü tüketmesine ve plazma LDL düzeyinin düşmesine yol açar.",
+  "ayirici": [
+   {
+    "terim": "Kolestiramin",
+    "aciklama": "Safra asidi bağlayıcı reçine"
+   },
+   {
+    "terim": "Kolesevelam",
+    "aciklama": "Toleransı görece yüksek reçine"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::09_Gastrointestinal_Sistem_Fizyolojisi::02_Tükrük_Mide_Pankreas_Safra_Salgıları_ve_Emilim",
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-3609AB0D",
+  "anki_guid": "pKWq4`*3YG",
+  "upstream_nid": 1793959863309,
+  "status": "raw",
+  "text": "Niasin (nikotinik asit), lipit profilinde en belirgin olarak {{c1::HDL::Lipoprotein}} düzeyini artıran en güçlü ajanlar arasında yer alır.",
+  "spot": "Niasin aynı zamanda trigliserit ve VLDL sentezini baskılarken, deri üzerindeki prostaglandin E2 salınımına bağlı flushing (yüz kızarması) en sık görülen yan etkisidir.",
+  "ayirici": [
+   {
+    "terim": "Flushing",
+    "aciklama": "Prostaglandin ilişkili yan etki"
+   },
+   {
+    "terim": "Niasin",
+    "aciklama": "HDL artıran en etkili ajan"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-977D3A2C",
+  "anki_guid": "KHT^F!?z|.",
+  "upstream_nid": 1793959863349,
+  "status": "raw",
+  "text": "Proprotein konverتاز subtilisin / keksin tip 9 ({{c1::PCSK9::İlaç / Reseptör / Etki}}) enzimini monoklonal antikorlar aracılığıyla bloke eden modern ajanlar arasında {{c2::evolocumab::İlaç / Reseptör / Etki}} yer alır.",
+  "spot": "PCSK9 inhibisyonu, hepatosit yüzeyindeki LDL reseptörlerinin lizozomal yıkımını önleyerek plazma LDL kolesterol düzeyinde dramatik düşüşler sağlar.",
+  "ayirici": [
+   {
+    "terim": "Alirocumab",
+    "aciklama": "PCSK9 inhibitörü monoklonal antikor"
+   },
+   {
+    "terim": "Evolocumab",
+    "aciklama": "PCSK9 inhibitörü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-B4C93B3D",
+  "anki_guid": "dp%wf*y{d?",
+  "upstream_nid": 1793959863362,
+  "status": "raw",
+  "text": "Mikrozomal trigliserit transfer proteinini ({{c1::MTP::İlaç / Reseptör / Etki}}) inhibe ederek homozigot ailesel hiperkolesterolemi tedavisinde kullanılan ajan {{c2::lomitapid::İlaç / Reseptör / Etki}} bileşiğidir.",
+  "spot": "MTP enzimini inhibe ederek şilomikron ve VLDL sentezini karaciğerde durdurur.",
+  "ayirici": [
+   {
+    "terim": "Ezetimib",
+    "aciklama": "İnce bağırsakta kolesterol emilimini bloke eder."
+   },
+   {
+    "terim": "Statinler",
+    "aciklama": "HMG-CoA redüktazı inhibe ederek kolesterol sentezini azaltır."
+   }
+  ],
+  "kodlama": "Lomitapid = Lipit düşürücü, MTP inhibitörü.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-5072B0F1",
+  "anki_guid": "upW`),v{s?",
+  "upstream_nid": 1793961451788,
+  "status": "raw",
+  "text": "Safra taşı eritmek için kullanılan {{c1::Ursodeoksikolik asit::İlaç / Reseptör / Etki}}, kolesterol absorbsiyonunu azaltır.",
+  "spot": "Safra asidi havuzunu değiştirerek kolesterol safra taşlarının çözünmesini sağlar.",
+  "ayirici": [
+   {
+    "terim": "Kolestiramin",
+    "aciklama": "Safra asitlerini bağlayan reçine yapılı ajandır."
+   },
+   {
+    "terim": "Kenodeoksikolik asit",
+    "aciklama": "Benzer safra taşı eritici alternatif ajandır."
+   }
+  ],
+  "kodlama": "Ursodeoksikolik asit = Kolesterol taşı eritme",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-01DCDD8F",
+  "anki_guid": "fKnw![l`qb",
+  "upstream_nid": 1794004081766,
+  "status": "raw",
+  "text": "{{c1::HDL::Lipid Profili}} yüksekliği ateroskleroz için bir risk faktörü değil, aksine {{c2::ateroskleroz::Klinik tanı / Belirteç / Tedavi}} gelişimini engelleyen koruyucu bir faktördür.",
+  "spot": "HDL kolesterol, periferik dokulardan kolesterolü toplayıp karaciğere taşıyarak (ters kolesterol transportu) aterosklerotik plak oluşumunu baskılar.",
+  "ayirici": [
+   {
+    "terim": "Ateroskleroz Risk Faktörleri",
+    "aciklama": "Yaş, erkek cinsiyet, hipertansiyon, diyabet, sigara, obezite ve yüksek LDL düzeyi."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-AB56C18E",
+  "anki_guid": "p;cfIiZrD|",
+  "upstream_nid": 1794005581786,
+  "status": "raw",
+  "text": "Ailevi {{c1::hiperkolesterolemi::Lipid bozukluğu}} hastalarında {{c2::LDL reseptör::Protein}} genindeki defekt nedeniyle erken yaşta koroner arter hastalığı gelişir.",
+  "spot": "LDL reseptör eksikliği, kanda LDL kolesterolün temizlenememesine ve damar duvarında birikerek ksantomlara yol açmasına neden olur.",
+  "ayirici": [
+   {
+    "terim": "Ailesel hipertrigliseridemi",
+    "aciklama": "Pankreatit riski ile ilişkilidir."
+   },
+   {
+    "terim": "Ailesel kombine hiperlipidemi",
+    "aciklama": "Hem kolesterol hem trigliserid yüksekliği ile karakterizedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-CCCD198C",
+  "anki_guid": "Ek_{2q&R|o",
+  "upstream_nid": 1794005619370,
+  "status": "raw",
+  "text": "{{c1::Lipoprotein lipaz::Enzim}} eksikliğinde şilomikron ve VLDL düzeyleri artarak klinik tabloda {{c2::erüptif ksantomlar, hepatosplenomegali ve pankreatit::Klinik Bulgular}} ile kendini gösterir.",
+  "spot": "LPL eksikliği, trigliserid zengini lipoproteinlerin hidrolizini engelleyerek plazmada birikmelerine ve akut pankreatit riskinin artmasına yol açar.",
+  "ayirici": [
+   {
+    "terim": "ApoC-II eksikliği",
+    "aciklama": "LPL kofaktörü eksikliği ile benzer klinik tablo oluşturur."
+   },
+   {
+    "terim": "ApoA-V eksikliği",
+    "aciklama": "LPL aktivitesini modüle ederek benzer hipertrigliseridemi tablosuna neden olur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-EF16EAD7",
+  "anki_guid": "F!4)/6jT`4",
+  "upstream_nid": 1794005619375,
+  "status": "raw",
+  "text": "{{c1::Familyal hiperkolesterolemi::Genetik Hastalık}} vakalarında {{c2::LDL reseptör::Protein}} defekti sonucu kanda LDL düzeyi artar ve erken yaşta koroner kalp hastalığı gelişir.",
+  "spot": "LDL reseptör fonksiyon bozukluğu, LDL'nin hepatik klirensini azaltarak plazma kolesterol seviyelerinin dramatik yükselmesine neden olur.",
+  "ayirici": [
+   {
+    "terim": "Familyal ApoB-100 eksikliği",
+    "aciklama": "LDL reseptörüne bağlanan ligandın yokluğu ile benzer klinik tablo."
+   },
+   {
+    "terim": "PCSK9 mutasyonu",
+    "aciklama": "LDL reseptör yıkımını artırarak benzer hiperkolesterolemi yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-BCC18FE0",
+  "anki_guid": "oG7h=:+l<w",
+  "upstream_nid": 1794005619380,
+  "status": "raw",
+  "text": "{{c1::Abetalipoproteinemi::Genetik Hastalık}} durumunda kanda LDL bulunmazken, klinik olarak {{c2::spinoserebellar dejenerasyon ve retinal dejenerasyon::Klinik Bulgular}} izlenir.",
+  "spot": "Mikrozomal trigliserid transfer proteini (MTP) eksikliği, ApoB içeren lipoproteinlerin sentezini ve sekresyonunu tamamen engeller.",
+  "ayirici": [
+   {
+    "terim": "Ailesel hipobetalipoproteinemi",
+    "aciklama": "LDL düzeyi düşüktür ancak tamamen yok değildir."
+   },
+   {
+    "terim": "Tangier hastalığı",
+    "aciklama": "HDL yokluğu ile karakterize olup periferik nöropati ve hepatosplenomegali yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-8E3EEA68",
+  "anki_guid": "hq;Ujem](l",
+  "upstream_nid": 1794007471740,
+  "status": "raw",
+  "text": "Kolesterol biyosentezinde 7-dehidrokolesterolü kolesterole çeviren {{c1::7-dehidrokolesterol redüktaz::Enzim}} enziminin eksikliği ile seyreden genetik tablo {{c2::Smith-Lemli-Opitz sendromu::Genetik Sendrom}} olarak adlandırılır.",
+  "spot": "7-dehidrokolesterol redüktaz eksikliği, kolesterol sentezini durdurarak ağır dismorfik bulgulara neden olur.",
+  "ayirici": [
+   {
+    "terim": "Zellweger",
+    "aciklama": "Peroksizom eksikliği, hipotoni ve karaciğer yetmezliği."
+   },
+   {
+    "terim": "Mevalonat kinaz eksikliği",
+    "aciklama": "Tekrarlayan ateş ve lenfadenopati."
+   }
+  ],
+  "kodlama": "Smith-Lemli-Opitz = Sindaktili + Kolesterol düşüklüğü.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-B41FCFF2",
+  "anki_guid": "rNS4}qP%)>",
+  "upstream_nid": 1794008011611,
+  "status": "raw",
+  "text": "Abetalipoproteinemi hastalarında {{c1::B48 proteini::Pediatrik sendrom / Bulgular}} sentezlenemediği için {{c2::şilomikron::Lipoprotein}} oluşumu bozulur ve ciddi yağ malabsorpsiyonu gelişir.",
+  "spot": "B48 eksikliği şilomikron oluşumunu engelleyerek yağ emilimini bozar.",
+  "ayirici": [
+   {
+    "terim": "Kistik fibrozis",
+    "aciklama": "Pankreas enzimi eksikliği ile yağ emilimini bozar."
+   },
+   {
+    "terim": "Çölyak",
+    "aciklama": "Villus atrofisi ile tüm besinlerin emilimini bozar."
+   }
+  ],
+  "kodlama": "B48 = Şilomikron yokluğu",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::09_Gastrointestinal_Sistem_Fizyolojisi::02_Tükrük_Mide_Pankreas_Safra_Salgıları_ve_Emilim",
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-EBF1A8CF",
+  "anki_guid": "j4}V?l1LT`",
+  "upstream_nid": 1794008071598,
+  "status": "raw",
+  "text": "{{c1::Abetalipoproteinemi::Pediatrik sendrom / Bulgular}}, mikrozomal trigliserit transfer protein genindeki defekt sonucu {{c2::yağda eriyen vitaminlerin (A, D, E, K)::Pediatrik sendrom / Bulgular}} emilim bozukluğu ile seyreder.",
+  "spot": "Şilomikron oluşumunun bozulması, periferik yaymada akantositoz ve nörolojik dejenerasyona yol açar.",
+  "ayirici": [
+   {
+    "terim": "Klinik",
+    "aciklama": "Ataksi, retinitis pigmentosa, periferik nöropati."
+   },
+   {
+    "terim": "Laboratuvar",
+    "aciklama": "Düşük LDL ve trigliserit."
+   }
+  ],
+  "kodlama": "Akantositoz + yağ malabsorbsiyonu.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-039ED4AB",
+  "anki_guid": "h2GjR=Mu(0",
+  "upstream_nid": 1794010291589,
+  "status": "raw",
+  "text": "Tip I hiperlipoproteinemide {{c1::lipoprotein lipaz::Enzim}} eksikliği nedeniyle plazmada {{c2::şilomikron::Lipoprotein}} düzeyi artar.",
+  "spot": "Trigliseridlerin hidroliz edilememesi sonucu plazma açlıkta süt görünümü alır.",
+  "ayirici": [
+   {
+    "terim": "Eruptif ksantom",
+    "aciklama": "Tip I'de sık görülür."
+   },
+   {
+    "terim": "Lipemia retinalis",
+    "aciklama": "Tip I'in en önemli bulgusudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-EFB55A1C",
+  "anki_guid": "t?>b(fO,ty",
+  "upstream_nid": 1794010291593,
+  "status": "raw",
+  "text": "Tip III hiperlipoproteinemide {{c1::Apoprotein E::Pediatrik sendrom / Bulgular}} eksikliği nedeniyle şilomikron kalıntıları temizlenemez ve {{c2::ksantoma striata palmaris::Dermatolojik bulgu}} gelişir.",
+  "spot": "Apo E eksikliği şilomikron artıklarının karaciğer tarafından tutulmasını engelleyerek kolesterol ve trigliserit birikimine yol açar.",
+  "ayirici": [
+   {
+    "terim": "Tip I Hiperlipidemi",
+    "aciklama": "LPL eksikliği sonucu şiddetli hipertrigliseridemi ve pankreatit yapar."
+   },
+   {
+    "terim": "Tip II Hiperlipidemi",
+    "aciklama": "LDL reseptör eksikliği sonucu erken dönemde koroner arter hastalığı yapar."
+   }
+  ],
+  "kodlama": "Palmar çizgilerde sarı renk = Tip 3 (E eksikliği).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-D97263A3",
+  "anki_guid": "Lt*!]a,Gn$",
+  "upstream_nid": 1794010291633,
+  "status": "raw",
+  "text": "{{c1::Tangier hastalığı::Klinik tablo / Hastalık}}'nda {{c2::ABCA1::Pediatrik sendrom / Bulgular}} mutasyonu sonucu HDL düzeyi aşırı düşüktür ve tonsillerde kolesterol birikir.",
+  "spot": "Hücre içi kolesterolün dışarı atılamaması sonucu dokularda birikim ve düşük serum HDL düzeyi oluşur.",
+  "ayirici": [
+   {
+    "terim": "Büyük sarı tonsiller",
+    "aciklama": "Tangier hastalığı için karakteristiktir."
+   },
+   {
+    "terim": "Splenomegali",
+    "aciklama": "Tangier hastalığında görülür."
+   }
+  ],
+  "kodlama": "Sarı tonsiller + düşük HDL.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-85214F43",
+  "anki_guid": "HEYG6%)8+L",
+  "upstream_nid": 1794010621782,
+  "status": "raw",
+  "text": "Akantositoz, {{c1::abetalipoproteinemi::Pediatrik sendrom / Bulgular}} veya {{c2::E vitamini eksikliği::Beslenme}} gibi durumlarda eritrosit membranındaki kolesterol/fosfolipid oranının bozulmasıyla ortaya çıkar.",
+  "spot": "Membran lipid kompozisyonundaki değişim, eritrositlerin dikenli (akantosit) görünüm almasına neden olur.",
+  "ayirici": [
+   {
+    "terim": "Nöroakantositoz",
+    "aciklama": "McLeod sendromu ve Huntington hastalıklar"
+   },
+   {
+    "terim": "XK geni",
+    "aciklama": "Kell antijeni ile ilişkili"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-96BF4D76",
+  "anki_guid": "pDM=XhAZ)M",
+  "upstream_nid": 1794011281795,
+  "status": "raw",
+  "text": "Nefrotik sendromda {{c1::LCAT::Pediatrik sendrom / Bulgular}} kaybı, lipoprotein metabolizmasını bozarak hastalarda {{c2::hiperlipidemi::Metabolik Durum}} gelişmesine yol açar.",
+  "spot": "Plazma onkotik basıncının düşmesi, karaciğerde lipoprotein sentezini kompanzatuar olarak artırır.",
+  "ayirici": [
+   {
+    "terim": "Hipokalsemi",
+    "aciklama": "Vitamin D bağlayıcı protein kaybı ile ilişkilidir"
+   },
+   {
+    "terim": "Hipotiroidi",
+    "aciklama": "Tiroksin bağlayıcı globulin kaybı ile ilişkilidir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::03_Glomerülonefritler_Tübülointerstisyel_ve_Vasküler_Böbrek_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-50F29A7D",
+  "anki_guid": "dIThc{i^U",
+  "upstream_nid": 1794011612054,
+  "status": "raw",
+  "text": "Hiperimmunglobulin D sendromu, kolesterol biyosentez yolğunda görev alan {{c1::mevalonat kinaz::Enzim}} enzimini kodlayan genin mutasyonu sonucu otoinflamatuar bir tablo olarak ortaya çıkar.",
+  "spot": "Mevalonat kinaz eksikliği, izoprenoid sentezini bozarak monositlerin aşırı sitokin salgılamasına ve ateş ataklarına neden olur.",
+  "ayirici": [
+   {
+    "terim": "Mevalonat kinaz",
+    "aciklama": "MKD/HIDS patogenezi"
+   },
+   {
+    "terim": "IgD yüksekliği",
+    "aciklama": "Tanıda destekleyici laboratuvar bulgusu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-3C2F8B41",
+  "anki_guid": "o|;W>!<_(L",
+  "upstream_nid": 1794042731578,
+  "status": "raw",
+  "text": "Şilotoraks düşünülen bir pleural sıvı örneğinde öncelikle incelemesi gereken biyokimyasal parametreler {{c1::trigliserit::Cerrahi patoloji / Yaklaşım}} ve {{c2::kolesterol::Cerrahi patoloji / Yaklaşım}} düzeyidir.",
+  "spot": "Şilotoraks tanısında plevral sıvıda yüksek trigliserit ve şilomikron varlığı altın standarttır.",
+  "ayirici": [
+   {
+    "terim": "Plevral Ampiyem",
+    "aciklama": "Düşük glukoz ve yüksek laktat dehidrojenaz ile karakterizedir."
+   },
+   {
+    "terim": "Transuda",
+    "aciklama": "Protein oranı düşük, genellikle kalp yetmezliğine bağlı sıvıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-FB5DB7F8",
+  "anki_guid": "xk_5&WupN{",
+  "upstream_nid": 1794043086990,
+  "status": "raw",
+  "text": "Over granüloza-lütein hücrelerindeki steroidogenesis ve kolesterol transportu için temel kolesterol kaynağı plazmadaki {{c1::LDL::Lipoprotein}} molekülüdür.",
+  "spot": "Tüm steroid hormonlar kolesterolden sentezlenir ve dokular arası iletimi lipoproteinler (LDL) aracılığıyla gerçekleşir.",
+  "ayirici": [
+   {
+    "terim": "HDL",
+    "aciklama": "Alternatif lipoprotein taşıyıcısı"
+   },
+   {
+    "terim": "cAMP",
+    "aciklama": "Hücresel ikincil haberci"
+   },
+   {
+    "terim": "Östradiol",
+    "aciklama": "Sentezlenen nihai seks steroidi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-DBB47FAB",
+  "anki_guid": "u#ui-7YPy(",
+  "upstream_nid": 1794045027030,
+  "status": "raw",
+  "text": "Polikistik over sendromlu hastaların lipit profilinde aterojenik risk artıran {{c1::trigliserid ve LDL::Lipit Parametreleri}} seviyeleri yükselirken, kardiyoprotektif olan {{c2::HDL ve Apo A1::Lipit Parametreleri}} seviyeleri azalır.",
+  "spot": "Hiperinsülinemi ve visseral adipozite karaciğerde VLDL sekresyonunu artırır ve HDL katabolizmasını hızlandırır.",
+  "ayirici": [
+   {
+    "terim": "Artan parametreler",
+    "aciklama": "Total kolesterol, trigliserid, LDL, LH, DHEA-S, estrone."
+   },
+   {
+    "terim": "Azalan parametreler",
+    "aciklama": "HDL, SHBG, Apolipoprotein A1."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-2FB29A14",
+  "anki_guid": "l(@b@+jj(7",
+  "upstream_nid": 1794053148283,
+  "status": "raw",
+  "text": "Kolesterol biyosentezinin hız kısıtlayıcı aşamasını katalize eden ve statin grubu ilaçların hedefi olan enzim {{c1::HMG-KoA redüktaz::Enzim}}, keton cisimlerinin sentezinden sorumlu mitokondriyal enzim ise {{c2::HMG-KoA sintaz::Enzim / Metabolit / Molekül}} olarak bilinir.",
+  "spot": "HMG-KoA redüktaz kolesterol sentezini, HMG-KoA sintaz ise keton cismi sentezini yönetir.",
+  "ayirici": [
+   {
+    "terim": "HMG-KoA redüktaz",
+    "aciklama": "Statinler tarafından inhibe edilen hız kısıtlayıcı enzim."
+   },
+   {
+    "terim": "HMG-KoA liyaz",
+    "aciklama": "Keton cismi sentezinde HMG-KoA'yı parçalayan enzim."
+   }
+  ],
+  "kodlama": "Statinler = HMG-CoA redüktazı bloke ederek LDL'yi düşürür.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-B134ECF7",
+  "anki_guid": "ve1/k1%@90",
+  "upstream_nid": 1794053229266,
+  "status": "raw",
+  "text": "{{c1::HMG-CoA redüktaz::Enzim}} aktivitesi, {{c2::insülin::Enzim / Metabolit / Molekül}} tarafından defosforilasyon yoluyla aktive edilerek kolesterol sentezini hızlandırır.",
+  "spot": "İnsülin, fosfoprotein fosfatazı aktive ederek HMG-CoA redüktazı defosforile eder ve aktif hale getirir.",
+  "ayirici": [
+   {
+    "terim": "Glukagon",
+    "aciklama": "Enzimi fosforile ederek inaktive eder."
+   },
+   {
+    "terim": "AMP",
+    "aciklama": "AMPK üzerinden enzimi inaktive eder."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas",
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-BCE32876",
+  "anki_guid": "p^pFp]&?gT",
+  "upstream_nid": 1794053229273,
+  "status": "raw",
+  "text": "Hücre içi kolesterol düzeyi yükseldiğinde, {{c1::SREBP::Transkripsiyon Faktörü}} proteininin ER membranından çekirdeğe geçişi {{c2::inhibe::Enzim / Metabolit / Molekül}} edilir.",
+  "spot": "SREBP, kolesterol azaldığında aktifleşerek HMG-CoA redüktaz gen transkripsiyonunu başlatır.",
+  "ayirici": [
+   {
+    "terim": "INSIG",
+    "aciklama": "SREBP'yi ER membranında tutan protein."
+   },
+   {
+    "terim": "Proteolitik kesim",
+    "aciklama": "SREBP'nin aktifleşme basamağı."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-7B41EB1D",
+  "anki_guid": "d&g2QLY`G1",
+  "upstream_nid": 1794053229278,
+  "status": "raw",
+  "text": "HMG-CoA redüktaz enzimi, {{c1::ubikitin-proteozom::Degradasyon Sistemi}} yoluyla yıkılarak hücre içi kolesterol seviyesine göre {{c2::post-translasyonel::Kontrol Düzeyi}} olarak düzenlenir.",
+  "spot": "Yüksek kolesterol seviyeleri, enzimin yıkım hızını artırarak sentezi durdurur.",
+  "ayirici": [
+   {
+    "terim": "İndüksiyon",
+    "aciklama": "Gen transkripsiyonu ile enzim miktarının artması."
+   },
+   {
+    "terim": "Fosforilasyon",
+    "aciklama": "Enzimin aktivitesinin anlık değişimi."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-625ED8D1",
+  "anki_guid": "sW6{m<sm21",
+  "upstream_nid": 1794053229282,
+  "status": "raw",
+  "text": "Kolesterol sentezinin ilk basamağında {{c1::tiyolaz::Enzim / Metabolit / Molekül}} enzimi iki molekül {{c2::asetil-CoA::Substrat}} birleştirerek asetoasetil-CoA oluşturur.",
+  "spot": "Tiyolaz enzimi iki asetil-CoA molekülünü birleştirerek kolesterol sentezinin ilk basamağını başlatır.",
+  "ayirici": [
+   {
+    "terim": "HMG-CoA Sentaz",
+    "aciklama": "HMG-CoA oluşumunu sağlayan hız kısıtlayıcı basamaktır."
+   },
+   {
+    "terim": "HMG-CoA Redüktaz",
+    "aciklama": "Kolesterol sentezinin en önemli hız kısıtlayıcı enzimidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-481886A2",
+  "anki_guid": "y*|)i-4MQ+",
+  "upstream_nid": 1794053229287,
+  "status": "raw",
+  "text": "Karaciğerde {{c1::mitokondriyal::Lokalizasyon}} HMG-CoA sentaz enzimi {{c2::keton cismi::Metabolit}} sentezinden sorumludur.",
+  "spot": "Sitoplazmik HMG-CoA sentaz ise kolesterol sentezi yolunda görev alır.",
+  "ayirici": [
+   {
+    "terim": "Mitokondri",
+    "aciklama": "Keton sentezi yeri."
+   },
+   {
+    "terim": "Sitoplazma",
+    "aciklama": "Kolesterol sentezi yeri."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-5D136B0C",
+  "anki_guid": "wOJmjRqsrs",
+  "upstream_nid": 1794053229293,
+  "status": "raw",
+  "text": "Kolesterol sentezinde {{c1::NADPH::Kofaktör}} kullanımı, {{c2::HMG-CoA redüktaz::Enzim}} basamağında gerçekleşen temel indirgenme reaksiyonudur.",
+  "spot": "HMG-CoA'nın mevalonata dönüşümü sırasında iki NADPH harcanır.",
+  "ayirici": [
+   {
+    "terim": "NADH",
+    "aciklama": "Genellikle katabolik reaksiyonlarda kullanılır."
+   },
+   {
+    "terim": "NADPH",
+    "aciklama": "Biyosentetik reaksiyonlarda indirgeyici güçtür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-D73D7CAB",
+  "anki_guid": "Rifp@X<z{M",
+  "upstream_nid": 1794053229297,
+  "status": "raw",
+  "text": "Kolesterol sentezinde izopren birimlerinin oluşumu için {{c1::mevalonat::Ara Ürün}} üzerinden {{c2::ATP::Enerji}} harcanarak fosforilasyon gerçekleşir.",
+  "spot": "Mevalonat, kinaz enzimleri ile fosforillenerek izopentenil pirofosfata dönüşür.",
+  "ayirici": [
+   {
+    "terim": "İzopentenil pirofosfat",
+    "aciklama": "5 karbonlu izopren birimi."
+   },
+   {
+    "terim": "Farnezil pirofosfat",
+    "aciklama": "15 karbonlu ara ürün."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-475B4664",
+  "anki_guid": "IgG7~Rpgn:",
+  "upstream_nid": 1794053229304,
+  "status": "raw",
+  "text": "İnsan vücudunda {{c1::kolesterol::Steroid}} halkası metabolize edilemediği için {{c2::safra asitleri::Atılım Ürünü}} şeklinde vücuttan uzaklaştırılır.",
+  "spot": "Steroid halkası insanlar tarafından CO2 ve suya kadar parçalanamaz.",
+  "ayirici": [
+   {
+    "terim": "D vitamini",
+    "aciklama": "Kolesterolden sentezlenen bir türevdir."
+   },
+   {
+    "terim": "Steroid hormonlar",
+    "aciklama": "Kolesterolden sentezlenen diğer türevlerdir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-E7B476B3",
+  "anki_guid": "D4j|[`K[cw",
+  "upstream_nid": 1794053229310,
+  "status": "raw",
+  "text": "Kolesterol sentezinde {{c1::skualen::Ara Ürün}} molekülü, {{c2::lanosterol::Steroid}} yapısına dönüşerek halka kapanması tamamlanır.",
+  "spot": "Lanosterol, kolesterol sentezindeki ilk halkalı yapıdır.",
+  "ayirici": [
+   {
+    "terim": "Skualen",
+    "aciklama": "30 karbonlu lineer yapı."
+   },
+   {
+    "terim": "Lanosterol",
+    "aciklama": "30 karbonlu halkalı yapı."
+   }
+  ],
+  "kodlama": "Lanosterol = İlk halkalı (steroid) yapı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-ED9EF2E3",
+  "anki_guid": "q5xtszb*pr",
+  "upstream_nid": 1794053247629,
+  "status": "raw",
+  "text": "{{c1::Apo B48::Apolipoprotein}} yapısı sadece {{c2::şilomikron::Lipoprotein}} partiküllerinde bulunup, bağırsak kaynaklı lipitlerin taşınmasında görev almaktadır.",
+  "spot": "Apo B48, bağırsak epitel hücrelerinde sentezlenen şilomikronların yapısal proteinidir ve karaciğer dışı dokulara trigliserit taşınmasını sağlar.",
+  "ayirici": [
+   {
+    "terim": "Apo B100",
+    "aciklama": "VLDL, IDL ve LDL yapısında bulunur."
+   },
+   {
+    "terim": "Apo B48",
+    "aciklama": "Sadece şilomikron yapısında bulunur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-960393B1",
+  "anki_guid": "Agc*cq0Mus",
+  "upstream_nid": 1794053247698,
+  "status": "raw",
+  "text": "{{c1::Apo A1::Apolipoprotein}}, {{c2::LCAT::Enzim / Metabolit / Molekül}} enzimini aktive ederek kolesterol esterleşmesini ve ters kolesterol taşınmasını başlatır.",
+  "spot": "LCAT, HDL üzerinde serbest kolesterolü kolesterol esterine dönüştürerek HDL'nin olgunlaşmasını sağlar.",
+  "ayirici": [
+   {
+    "terim": "Apo A1",
+    "aciklama": "HDL'nin ana yapısal proteini."
+   },
+   {
+    "terim": "LCAT",
+    "aciklama": "Kolesterol esterleşmesi yapan enzim."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-3583A851",
+  "anki_guid": "yO+qS*eW<7",
+  "upstream_nid": 1794053247723,
+  "status": "raw",
+  "text": "{{c1::Apo E::Apolipoprotein}}, {{c2::karaciğer::Enzim / Metabolit / Molekül}} üzerindeki reseptörler aracılığıyla lipoprotein kalıntılarının dolaşımdan temizlenmesini sağlar.",
+  "spot": "Şilomikron kalıntıları ve IDL, Apo E sayesinde karaciğer tarafından endositoz yoluyla tanınır ve alınır.",
+  "ayirici": [
+   {
+    "terim": "Apo E",
+    "aciklama": "Remnant (kalıntı) temizlenmesi."
+   },
+   {
+    "terim": "Apo B100",
+    "aciklama": "LDL reseptörü ile tanınma."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-45438826",
+  "anki_guid": "Ck&%_@2Tvs",
+  "upstream_nid": 1794053247871,
+  "status": "raw",
+  "text": "{{c1::Şilomikron::Lipoprotein}}, bağırsaklardan emilen lipitleri {{c2::lenfatik sistem::Dolaşım}} yoluyla dolaşıma katarak portal sisteme uğramadan taşır.",
+  "spot": "Şilomikronlar, torasik kanal aracılığıyla sol subklavyan vene dökülerek doğrudan sistemik dolaşıma girer.",
+  "ayirici": [
+   {
+    "terim": "Portal sistem",
+    "aciklama": "Kısa ve orta zincirli yağ asitleri için kullanılır."
+   },
+   {
+    "terim": "Lenfatik sistem",
+    "aciklama": "Uzun zincirli yağ asitleri ve şilomikronlar için kullanılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::09_Gastrointestinal_Sistem_Fizyolojisi::02_Tükrük_Mide_Pankreas_Safra_Salgıları_ve_Emilim",
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-56E63C16",
+  "anki_guid": "c?M+u+i-e-",
+  "upstream_nid": 1794053247911,
+  "status": "raw",
+  "text": "{{c1::Apo B100::Apolipoprotein}}, {{c2::LDL::Lipoprotein}} reseptörü tarafından tanınan ve karaciğerden periferik dokulara kolesterol taşıyan temel proteindir.",
+  "spot": "Apo B100, LDL reseptörüne bağlanarak kolesterolün periferik dokulara taşınmasını sağlayan temel apolipoproteindir.",
+  "ayirici": [
+   {
+    "terim": "Apo B48",
+    "aciklama": "Şilomikronlarda bulunur ve reseptör tanımaz."
+   },
+   {
+    "terim": "Apo E",
+    "aciklama": "Remnant reseptörleri tarafından tanınan apolipoproteindir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-FF320F1C",
+  "anki_guid": "sN{Zsm#%dj",
+  "upstream_nid": 1794053248230,
+  "status": "raw",
+  "text": "{{c1::Apo C3::Apolipoprotein}}, {{c2::lipoprotein lipaz::Enzim}} enzimini inhibe ederek trigliserit yıkımını yavaşlatan bir düzenleyicidir.",
+  "spot": "Apo C3, lipoprotein lipaz enzimini inhibe ederek trigliseritlerin yıkımını ve temizlenmesini yavaşlatır.",
+  "ayirici": [
+   {
+    "terim": "Apo C2",
+    "aciklama": "Lipoprotein lipaz enzimini aktive eden temel kofaktördür."
+   },
+   {
+    "terim": "Apo A1",
+    "aciklama": "HDL yapısında bulunur ve LCAT enzimini aktive eder."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-25694ED6",
+  "anki_guid": "zhH|W^6$-6",
+  "upstream_nid": 1794053327739,
+  "status": "raw",
+  "text": "Deri ve epidermiste {{c1::7-dehidrokolesterol::Öncül Madde}}, {{c2::UV ışınları::Fiziksel Etken}} etkisiyle kolekalsiferole dönüşür.",
+  "spot": "D vitamini sentezi deride başlar, karaciğerde 25-hidroksilasyon ve böbrekte 1-alfa-hidroksilasyon ile tamamlanır.",
+  "ayirici": [
+   {
+    "terim": "25-hidroksikolekalsiferol",
+    "aciklama": "Karaciğerde sentezlenen ana dolaşım formudur."
+   },
+   {
+    "terim": "1,25-dihidroksikolekalsiferol",
+    "aciklama": "Böbrekte sentezlenen aktif formdur."
+   }
+  ],
+  "kodlama": "Deri = 7-dehidrokolesterol.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-3AF8A0CC",
+  "anki_guid": "F[SEmvtl@U",
+  "upstream_nid": 1794053386422,
+  "status": "raw",
+  "text": "{{c1::E vitamini::Enzim / Metabolit / Molekül}}, {{c2::LDL::Lipoprotein}} oksidasyonunu engelleyen en etkili yağda çözünen antioksidandır.",
+  "spot": "Membran lipidlerini peroksidasyona karşı koruyarak hücre bütünlüğünü muhafaza eder.",
+  "ayirici": [
+   {
+    "terim": "E vitamini",
+    "aciklama": "Lipid peroksidasyonunu engeller"
+   },
+   {
+    "terim": "C vitamini",
+    "aciklama": "Suda çözünen antioksidan"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-05A39E3D",
+  "anki_guid": "I&1w.n)_%%",
+  "upstream_nid": 1794055174459,
+  "status": "raw",
+  "text": "Deri ve tendonlarda {{c1::Ksantoma::Hücre içi birikim}} görülmesi, dokularda {{c2::kolesterol::Lipid}} birikimi ile karakterize bir durumdur.",
+  "spot": "Makrofajların kolesterolü fagosite etmesiyle oluşan köpüksü hücre birikimleridir.",
+  "ayirici": [
+   {
+    "terim": "Ksantelazma",
+    "aciklama": "Göz kapağında lokalize olan spesifik ksantoma türüdür."
+   },
+   {
+    "terim": "Niemann-Pick",
+    "aciklama": "Lizozomal sfingomiyelin birikimi ile karakterize depo hastalığıdır."
+   }
+  ],
+  "kodlama": "Ksantoma = Kolesterol dolu makrofajlar.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-BA3A1072",
+  "anki_guid": "ngr:U0s0+_",
+  "upstream_nid": 1794055407270,
+  "status": "raw",
+  "text": "{{c1::PCSK9 inhibitörleri::İlaç / Reseptör / Etki}}, {{c2::LDL reseptörü::İlaç / Reseptör / Etki}} yıkımını engelleyerek plazma LDL düzeylerini dramatik şekilde düşürür.",
+  "spot": "PCSK9 inhibitörleri LDL reseptörlerinin yıkımını engelleyerek kanda LDL temizlenmesini artırır.",
+  "ayirici": [
+   {
+    "terim": "Statinler",
+    "aciklama": "LDL reseptör sentezini artırarak etki gösterir."
+   },
+   {
+    "terim": "Ezetimib",
+    "aciklama": "Kolesterol emilimini azaltarak LDL reseptörlerini artırır."
+   }
+  ],
+  "kodlama": "PCSK9 = LDL reseptörlerini koruyucu kalkan.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-C271CC7C",
+  "anki_guid": "G8gi-VG2P9",
+  "upstream_nid": 1794055407279,
+  "status": "raw",
+  "text": "{{c1::Mipomersen::İlaç / Reseptör / Etki}}, {{c2::ApoB-100::Protein}} sentezini hedefleyen bir antisense oligonükleotiddir.",
+  "spot": "Mipomersen ApoB-100 mRNA'sına bağlanarak protein sentezini engelleyen bir antisense oligonükleotiddir.",
+  "ayirici": [
+   {
+    "terim": "Lomitapid",
+    "aciklama": "MTP enzimini inhibe ederek VLDL sentezini bozar."
+   },
+   {
+    "terim": "PCSK9 inhibitörleri",
+    "aciklama": "LDL reseptör yıkımını engelleyerek LDL'yi düşürür."
+   }
+  ],
+  "kodlama": "Mipomersen = ApoB-100 sentezini durdurur.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-F64E6D9C",
+  "anki_guid": "xldOHRTxu1",
+  "upstream_nid": 1794055407306,
+  "status": "raw",
+  "text": "{{c1::Torcetrapib::İlaç / Reseptör / Etki}}, {{c2::CETP::İlaç / Reseptör / Etki}} proteinini inhibe ederek HDL düzeylerini artırmayı hedefler.",
+  "spot": "CETP inhibisyonu HDL kolesterolü yükseltse de kardiyovasküler mortaliteyi azaltmada başarısız olmuştur.",
+  "ayirici": [
+   {
+    "terim": "Niasin",
+    "aciklama": "HDL'yi en çok artıran ancak yan etkileri kısıtlayıcı ajandır."
+   },
+   {
+    "terim": "Fibratlar",
+    "aciklama": "PPAR-alfa üzerinden trigliserid düzeylerini belirgin şekilde düşürür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-79F50B09",
+  "anki_guid": "Et7exCNwqZ",
+  "upstream_nid": 1794055407310,
+  "status": "raw",
+  "text": "{{c1::Omega-3 yağ asitleri::İlaç / Reseptör / Etki}}, karaciğerde {{c2::VLDL::Lipoprotein}} sentezini azaltarak trigliserid düzeylerini düşürür.",
+  "spot": "Karaciğerde VLDL sentezini baskılayarak trigliserid seviyelerini düşüren doğal bir yağ asididir.",
+  "ayirici": [
+   {
+    "terim": "Fibratlar",
+    "aciklama": "PPAR-alfa aktivasyonu ile VLDL sentezini ve trigliseridi azaltır."
+   },
+   {
+    "terim": "Niasin",
+    "aciklama": "Adipoz dokuda lipolizi inhibe ederek serbest yağ asidini azaltır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-6EE95C57",
+  "anki_guid": "BH&E%}&3HW",
+  "upstream_nid": 1794055868523,
+  "status": "raw",
+  "text": "{{c1::Mipomersen::İlaç / Reseptör / Etki}}, {{c2::Apo B100::Gen/Protein}} sentezini baskılayan antisense oligonükleotittir.",
+  "spot": "Apo B100 sentezini engelleyerek VLDL ve LDL üretimini karaciğer düzeyinde baskılar.",
+  "ayirici": [
+   {
+    "terim": "Ezetimib",
+    "aciklama": "İnce bağırsaktan kolesterol emilimini bloke eden ilaçtır."
+   },
+   {
+    "terim": "Statin",
+    "aciklama": "HMG-CoA redüktazı inhibe ederek kolesterol sentezini azaltır."
+   }
+  ],
+  "kodlama": "Mipomersen = Apo B'yi susturan antisense.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-8D6ED83F",
+  "anki_guid": "fY<M8kw&%F",
+  "upstream_nid": 1794056556227,
+  "status": "raw",
+  "text": "{{c1::Lipoprotein lipaz::Enzim}} veya {{c2::ApoC-II::Protein}} eksikliği, şilomikron ve VLDL artışına bağlı olarak erüptif ksantom ve pankreatit tablosuna yol açar.",
+  "spot": "LPL veya kofaktörü ApoC-II yokluğunda trigliserid zengini lipoproteinlerin klirensi bozulur ve şiddetli hipertrigliseridemi gelişir.",
+  "ayirici": [
+   {
+    "terim": "Erüptif ksantom",
+    "aciklama": "Hipertrigliseridemi göstergesi"
+   },
+   {
+    "terim": "Tendon ksantomu",
+    "aciklama": "Hiperkolesterolemi göstergesi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-44A7A9E5",
+  "anki_guid": "DHxT3+pk-C",
+  "upstream_nid": 1794056556233,
+  "status": "raw",
+  "text": "{{c1::Ailelsel hiperkolesterolemi::Genetik Hastalık}}, LDL reseptör mutasyonu sonucu oluşur ve erken yaşta koroner kalp hastalığı ile karakterizedir.",
+  "spot": "LDL reseptör fonksiyon bozukluğu, plazma LDL kolesterolünün temizlenmesini engelleyerek vasküler birikime neden olur.",
+  "ayirici": [
+   {
+    "terim": "Sitosterolemi",
+    "aciklama": "ABCG5/ABCG8 mutasyonu"
+   },
+   {
+    "terim": "ARH",
+    "aciklama": "Otozomal resesif hiperkolesterolemi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler",
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-470139C6",
+  "anki_guid": "go}V<Xs-2^",
+  "upstream_nid": 1794056617132,
+  "status": "raw",
+  "text": "Ailesel hiperkolesterolemi hastalarında {{c1::LDL reseptör::Gen/Protein}} genindeki defekt sonucu, kanda {{c2::LDL kolesterol::Lipid Profili}} düzeyleri belirgin şekilde yükselir.",
+  "spot": "Reseptör eksikliği nedeniyle LDL'nin karaciğer tarafından temizlenmesi azalır ve damar duvarında birikim artar.",
+  "ayirici": [
+   {
+    "terim": "Ailesel hipertrigliseridemi",
+    "aciklama": "VLDL artışı"
+   },
+   {
+    "terim": "Ailesel kombine hiperlipidemi",
+    "aciklama": "LDL ve VLDL artışı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-4B03F9D5",
+  "anki_guid": "zPb&wQp91[",
+  "upstream_nid": 1794058451754,
+  "status": "raw",
+  "text": "Nefrotik sendromlu hastalarda görülen hiperlipideminin temel nedeni {{c1::LCAT (Lesitin kolesterol açil transferaz)::Enzim}} eksikliği ve {{c2::lipoproteinler::Pediatrik sendrom / Bulgular}} metabolizmasındaki değişimlerdir.",
+  "spot": "Karaciğerin kompanse edici albümin sentezi sırasında artan lipid sentezi ve enzim kayıpları hiperlipidemiye neden olur.",
+  "ayirici": [
+   {
+    "terim": "Antitrombin III kaybı",
+    "aciklama": "Tromboza yatkınlık yapar"
+   },
+   {
+    "terim": "Transferrin kaybı",
+    "aciklama": "Dirençli hipokrom anemiyedir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-1FD09022",
+  "anki_guid": "GHGG&TG{Vk",
+  "upstream_nid": 1794059770695,
+  "status": "raw",
+  "text": "{{c1::Tip 1 hiperlipoproteinemi::Pediatrik sendrom / Bulgular}} hastalarında {{c2::lipoprotein lipaz::Enzim}} eksikliği nedeniyle plazma açlıkta süt görünümündedir.",
+  "spot": "Şilomikronların kandan temizlenememesi sonucu plazmada yoğun şilomikron birikimi.",
+  "ayirici": [
+   {
+    "terim": "Tip 2a",
+    "aciklama": "LDL yüksekliği ile karakterizedir."
+   },
+   {
+    "terim": "Tip 3",
+    "aciklama": "Apoprotein E eksikliği ile karakterizedir."
+   }
+  ],
+  "kodlama": "Süt görünümü = Şilomikron yüksekliği",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-3E0290EF",
+  "anki_guid": "pLV[f?Mj.U",
+  "upstream_nid": 1794059770710,
+  "status": "raw",
+  "text": "{{c1::Tangier hastalığı::Lipid metabolizması}} hastalarında {{c2::düşük HDL::Laboratuvar bulgusu}} ve karakteristik olarak büyük turuncu bademcikler izlenir.",
+  "spot": "ABCA1 mutasyonu sonucu kolesterolün hücre dışına atılamaması ve HDL sentezinin bozulması.",
+  "ayirici": [
+   {
+    "terim": "Splenomegali",
+    "aciklama": "Tangier hastalığında görülen klinik bulgudur."
+   },
+   {
+    "terim": "Diffüz korneal infiltrasyon",
+    "aciklama": "Tangier hastalığında görülen oküler bulgudur."
+   }
+  ],
+  "kodlama": "Turuncu tonsil = Tangier",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-9987E26F",
+  "anki_guid": "fugPTeT0Wr",
+  "upstream_nid": 1794059880809,
+  "status": "raw",
+  "text": "{{c1::Akantositoz::Pediatrik sendrom / Bulgular}} tablosu, eritrosit membranındaki {{c2::kolesterol/fosfolipid oranı::Membran bileşeni}} bozulması sonucu dikenli hücre oluşumuyla karakterizedir.",
+  "spot": "Abetalipoproteinemi veya karaciğer hastalıklarında membran lipid kompozisyonunun değişmesi hücre şeklini bozar.",
+  "ayirici": [
+   {
+    "terim": "Nöroakantositoz",
+    "aciklama": "McLeod sendromu ve Huntington hastalık-2"
+   },
+   {
+    "terim": "XK geni",
+    "aciklama": "Kell antijeni ile ilişkili genetik defekt"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-85869BCA",
+  "anki_guid": "Q$DMxBiUH.",
+  "upstream_nid": 1794658838458,
+  "status": "raw",
+  "text": "Kan lipit profilini düzenleyen (HDL artışı, LDL düşüşü) {{c1::Alfa-1 blokörler::İlaç / Reseptör / Etki}}, özellikle {{c2::lipit profili bozuk hipertansif yaşlı erkek::Hasta Grubu}} hastalarda tercih edilir.",
+  "spot": "Alfa-1 blokajı, metabolik parametreler üzerinde olumlu etkilere sahiptir.",
+  "ayirici": [
+   {
+    "terim": "Tiyazidler",
+    "aciklama": "Lipit profilini bozabilir"
+   },
+   {
+    "terim": "Beta-blokörler",
+    "aciklama": "Lipit profilini bozabilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-BD7ED313",
+  "anki_guid": "d[Ek~jD%ou",
+  "upstream_nid": 1794673433941,
+  "status": "raw",
+  "text": "{{c1::Tip 3 hiperlipoproteinemi::Pediatrik sendrom / Bulgular}} hastalarında {{c2::Apoprotein E::Pediatrik sendrom / Bulgular}} eksikliği sonucu şilomikron kalıntıları temizlenemez.",
+  "spot": "Apoprotein E'nin temizleme fonksiyonunun bozulması sonucu IDL ve şilomikron kalıntılarının birikimi.",
+  "ayirici": [
+   {
+    "terim": "Ksantoma striata palmaris",
+    "aciklama": "Tip 3 için tipik deri bulgusudur."
+   },
+   {
+    "terim": "Tip 1",
+    "aciklama": "Lipoprotein lipaz eksikliği ile karakterizedir."
+   }
+  ],
+  "kodlama": "Avuç içi çizgilerinde sarı renk = Tip 3",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-C32AF0F3",
+  "anki_guid": "KwSiQ<`bR",
+  "upstream_nid": 1794673433983,
+  "status": "raw",
+  "text": "{{c1::Lomitapid::İlaç / Reseptör / Etki}}, {{c2::MTP::İlaç / Reseptör / Etki}} proteinini inhibe ederek VLDL ve şilomikron sentezini engeller.",
+  "spot": "Lomitapid MTP enzimini inhibe ederek karaciğerde VLDL ve bağırsakta şilomikron oluşumunu engeller.",
+  "ayirici": [
+   {
+    "terim": "Mipomersen",
+    "aciklama": "ApoB-100 sentezini engelleyerek VLDL oluşumunu azaltır."
+   },
+   {
+    "terim": "Statinler",
+    "aciklama": "HMG-CoA redüktazı inhibe ederek sentezi azaltır."
+   }
+  ],
+  "kodlama": "Lomitapid = MTP (Mikrozomal Trigliserid Transfer Proteini) inhibitörü.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-C39A64E1",
+  "anki_guid": "pso^waTyka",
+  "upstream_nid": 1794673433987,
+  "status": "raw",
+  "text": "{{c1::Fibratlar::İlaç / Reseptör / Etki}}, {{c2::PPAR-alfa::İlaç / Reseptör / Etki}} nükleer reseptörlerini aktive ederek lipoprotein lipaz aktivitesini artırır.",
+  "spot": "PPAR-alfa aktivasyonu, hepatik yağ asidi oksidasyonunu artırır ve VLDL sentezini baskılar.",
+  "ayirici": [
+   {
+    "terim": "Fenofibrat",
+    "aciklama": "PPAR-alfa agonisti"
+   },
+   {
+    "terim": "Gemfibrozil",
+    "aciklama": "PPAR-alfa agonisti"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-FC48561B",
+  "anki_guid": ",U!l2t`}9",
+  "upstream_nid": 1794673434120,
+  "status": "raw",
+  "text": "Friedewald formülüne göre {{c1::LDL-kolesterol::Lipid}} düzeyi, {{c2::trigliserit::Lipid}} değeri 400 mg/dL'nin altında olduğu durumlarda hesaplanabilir.",
+  "spot": "LDL = Total Kolesterol - (HDL + Trigliserit/5) formülü, yüksek trigliserit düzeylerinde hatalı sonuç verir.",
+  "ayirici": [
+   {
+    "terim": "Total Kolesterol",
+    "aciklama": "HDL + LDL + VLDL toplamı."
+   },
+   {
+    "terim": "VLDL",
+    "aciklama": "Trigliserit/5 ile tahmin edilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-AB1C585A",
+  "anki_guid": "c7]F8Bn&GF",
+  "upstream_nid": 1794673434260,
+  "status": "raw",
+  "text": "C vitamini eksikliğinde kolesterolün {{c1::7 alfa-hidroksikolesterole::Metabolit}} dönüşümü kısıtlandığı için karaciğerde kolesterol birikimi izlenir.",
+  "spot": "Askorbik asit safir asitlerinin sentez basamağında düzenleyici rol oynayarak lipid metabolizmasına katkı sağlar.",
+  "ayirici": [
+   {
+    "terim": "Vitamin B6",
+    "aciklama": "Lipid sentezinde farklı enzimleri etkiler"
+   },
+   {
+    "terim": "Biotin",
+    "aciklama": "Karboksilaz enzimlerinin kofaktörüdür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-383A1F7F",
+  "anki_guid": "Dvd{^vC;l&",
+  "upstream_nid": 1794673435145,
+  "status": "raw",
+  "text": "Tangier hastalığı, {{c1::ABCA1::Enzim / Metabolit / Molekül}} mutasyonu sonucu HDL sentezinin bozulması ve dokularda kolesterol esteri birikimi ile karakterize bir tablodur.",
+  "spot": "ABCA1 mutasyonu, kolesterolün HDL'ye yüklenmesini engelleyerek dokularda kolesterol esteri birikimine ve HDL düşüklüğüne yol açar.",
+  "ayirici": [
+   {
+    "terim": "LCAT eksikliği",
+    "aciklama": "HDL olgunlaşamaz, kornea opasitesi gelişir."
+   },
+   {
+    "terim": "Abetalipoproteinemi",
+    "aciklama": "Apo B48 eksikliği, şilomikron oluşamaz."
+   }
+  ],
+  "kodlama": "Tangier = Turuncu bademcikler + Düşük HDL",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-BFDC22C7",
+  "anki_guid": "i7?^tBVTB)",
+  "upstream_nid": 1794673435150,
+  "status": "raw",
+  "text": "Lipoproteinlerin boyutları karşılaştırıldığında, en büyük partikül {{c1::Şilomikron::Lipoprotein}} iken, en küçük partikül {{c2::HDL::Lipoprotein}}'dur.",
+  "spot": "Şilomikronlar en büyük ve en az yoğun, HDL ise en küçük ve en yoğun partiküldür.",
+  "ayirici": [
+   {
+    "terim": "VLDL",
+    "aciklama": "Şilomikronlardan daha küçük ve yoğundur."
+   },
+   {
+    "terim": "LDL",
+    "aciklama": "VLDL'den daha küçük ve yoğundur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-BF8DDB82",
+  "anki_guid": "Ff[q8eQAy!",
+  "upstream_nid": 1794673435171,
+  "status": "raw",
+  "text": "Kolesterol sentezinde {{c1::NADPH::Kofaktör}} molekülü, redüktif biyosentez basamaklarında elektron vericisi olarak görev yapar.",
+  "spot": "NADPH, kolesterol sentezindeki redüktif basamaklarda elektron vererek sentezi destekler.",
+  "ayirici": [
+   {
+    "terim": "NADH",
+    "aciklama": "Katabolik reaksiyonlarda enerji üretimi için kullanılır."
+   },
+   {
+    "terim": "NADPH",
+    "aciklama": "Anabolik reaksiyonlarda biyosentez için kullanılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-EF1367C2",
+  "anki_guid": "c/)1>$qPb]",
+  "upstream_nid": 1794673435175,
+  "status": "raw",
+  "text": "Kolesterol sentezinin ilk ara ürünü olan {{c1::mevalonat::Metabolit}}, HMG-CoA redüktaz aktivitesi sonucu oluşur.",
+  "spot": "HMG-CoA redüktaz enzimi HMG-CoA'yı mevalonata dönüştürerek kolesterol sentezini başlatır.",
+  "ayirici": [
+   {
+    "terim": "HMG-CoA sentaz (sitozolik)",
+    "aciklama": "Kolesterol sentezi için HMG-CoA üretir."
+   },
+   {
+    "terim": "HMG-CoA sentaz (mitokondriyal)",
+    "aciklama": "Keton cismi sentezi için HMG-CoA üretir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-665D74CF",
+  "anki_guid": "qGc88]=_L-",
+  "upstream_nid": 1794673435215,
+  "status": "raw",
+  "text": "Lipoprotein lipaz, {{c1::şilomikron ve VLDL::Molekül}} yapısındaki trigliseridleri hidrolize eder.",
+  "spot": "Damar endoteli üzerinde bulunan bu enzim, dolaşımdaki yağların dokulara geçişini sağlar.",
+  "ayirici": [
+   {
+    "terim": "Apo C-II",
+    "aciklama": "Lipoprotein lipazın aktivatörüdür."
+   },
+   {
+    "terim": "İnsülin",
+    "aciklama": "Lipoprotein lipaz aktivitesini artırır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-F22E7915",
+  "anki_guid": "Pjw>O1aj{r",
+  "upstream_nid": 1794673435644,
+  "status": "raw",
+  "text": "Elektroforezde pre-beta bandında göç eden lipoprotein türü {{c1::VLDL::Lipoprotein}} olarak adlandırılır.",
+  "spot": "VLDL, trigliserit taşıyıcıdır ve elektroforetik mobilitesi düşüktür.",
+  "ayirici": [
+   {
+    "terim": "Şilomikron",
+    "aciklama": "Origin noktasında kalır"
+   },
+   {
+    "terim": "LDL",
+    "aciklama": "Beta bandında göç eder"
+   }
+  ],
+  "kodlama": "Pre-beta = VLDL.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-F6D28AD0",
+  "anki_guid": "PL~!k#.9?h",
+  "upstream_nid": 1794673435729,
+  "status": "raw",
+  "text": "HMG-KoA redüktaz enziminin aktivitesi, {{c1::fosforilasyon::Modifikasyon}} ile inhibe edilirken, defosforilasyon ile aktive edilir.",
+  "spot": "İnsülin hormonu fosfatazları aktive ederek HMG-KoA redüktazı defosforile eder ve kolesterol sentezini uyarır.",
+  "ayirici": [
+   {
+    "terim": "Glikojen sentaz",
+    "aciklama": "Tıpkı HMG-KoA redüktaz gibi defosforile haldeyken aktif olan enzimdir."
+   },
+   {
+    "terim": "Glikojen fosforilaz",
+    "aciklama": "Glukagon etkisiyle fosforilasyon ile aktive olan katabolik enzimdir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-A529C23F",
+  "anki_guid": "CM!xG:hK>S",
+  "upstream_nid": 1794673444168,
+  "status": "raw",
+  "text": "Friedewald formülüne göre LDL kolesterol düzeyi; total kolesterol - (HDL + {{c1::trigliserid / 5::Formül}}) formülü ile hesaplanır.",
+  "spot": "VLDL kolesterolü, trigliserid değerinin beşte biri olarak tahmin edilir.",
+  "ayirici": [
+   {
+    "terim": "",
+    "aciklama": "Trigliserid > 400 mg/dL ise formül geçersizdir"
+   },
+   {
+    "terim": "LDL",
+    "aciklama": "Düşük yoğunluklu lipoprotein"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-688B83ED",
+  "anki_guid": "Chffs)~Rr3",
+  "upstream_nid": 1794673448702,
+  "status": "raw",
+  "text": "Lipoprotein lipaz enzimi, {{c1::şilomikron::Lipoprotein}} yapısındaki triaçilgliserollerin hidrolizinden sorumludur.",
+  "spot": "İnsülin, kapiller endotel yüzeyindeki bu enzimi aktive ederek yağ dokusuna yağ asidi geçişini sağlar.",
+  "ayirici": [
+   {
+    "terim": "VLDL",
+    "aciklama": "Triaçilgliserol taşıyan diğer bir lipoprotein."
+   },
+   {
+    "terim": "İnsülin",
+    "aciklama": "Lipoprotein lipazı stimüle eder."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-C41D8703",
+  "anki_guid": "m99T!I]H?R",
+  "upstream_nid": 1794673449753,
+  "status": "raw",
+  "text": "Ribonükleotit redüktaz enzimi, {{c1::NDP::Nükleotit}} formundaki ribonükleotitleri dNDP formuna indirger.",
+  "spot": "Ribonükleotit redüktaz RNA yapıtaşları olan di-fosfat nükleotitleri DNA sentezi için deoksiribonükleotitlere çevirir.",
+  "ayirici": [
+   {
+    "terim": "Ribonükleotit Redüktaz (RNR)",
+    "aciklama": "Substratı NDP'lerdir (ADP, GDP, CDP, UDP); Hidroksiüre ile inhibe edilir."
+   },
+   {
+    "terim": "Kimoterapötik Etki",
+    "aciklama": "Hidroksiüre RNR'nin serbest radikal tirozin kalıntısını bozarak S evresini durdurur."
+   },
+   {
+    "terim": "Deoksiriboz Oluşumu",
+    "aciklama": "C2 pozisyonundaki -OH grubunu -H'ye indirgeyerek deoksiribonükleosit difosfat (dNDP) üretir."
+   }
+  ],
+  "kodlama": "Ribonükleotit Redüktaz substratı = NDP (Di-fosfatlar).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-1E14FD1C",
+  "anki_guid": "d]YaJ={kQq",
+  "upstream_nid": 1794673450327,
+  "status": "raw",
+  "text": "Tip 1 hiperlipoproteinemide kanda biriken temel lipoprotein yapısı {{c1::Şilomikron::Lipoprotein}} yapısıdır.",
+  "spot": "Tip 1 hiperlipoproteinemide lipoprotein lipaz veya apoC-II eksikliğine bağlı şilomikronlar birikir.",
+  "ayirici": [
+   {
+    "terim": "Tip 1 (Buerger-Grütz)",
+    "aciklama": "Lipoprotein lipaz eksikliği nedeniyle plazmada şilomikronlar birikir."
+   },
+   {
+    "terim": "Tip 2a (Fesih)",
+    "aciklama": "LDL reseptör defektine bağlı saf LDL yüksekliği ve hiperkolesterolemi görülür."
+   },
+   {
+    "terim": "Tip 4",
+    "aciklama": "Endojen trigliserit artışına bağlı plazmada VLDL birikimi ile karakterizedir."
+   }
+  ],
+  "kodlama": "Tip 1 = Tek büyük molekül (Şilomikron).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-7031E4A7",
+  "anki_guid": "CtfdNR`qP)",
+  "upstream_nid": 1794673450332,
+  "status": "raw",
+  "text": "Dolaşımdaki şilomikron ve VLDL yapısında bulunan triaçilgliserollerin hidrolizini sağlayan enzim {{c1::lipoprotein lipaz::Enzim}}dir.",
+  "spot": "Enzim, kapiller endotel yüzeyine bağlıdır ve aktivasyonu için kofaktör olarak Apo C-2 gerektirir.",
+  "ayirici": [
+   {
+    "terim": "Apo C-2",
+    "aciklama": "Lipoprotein lipazın zorunlu aktivatörüdür."
+   },
+   {
+    "terim": "Heparin",
+    "aciklama": "Enzimi endotel yüzeyinden plazmaya salıverir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-02399A2F",
+  "anki_guid": "Mx1B;x$yp.",
+  "upstream_nid": 1794673450344,
+  "status": "raw",
+  "text": "Plazma elektroforezinde 'pre-beta' bandında gözlenen ve aterojenik potansiyeli yüksek olan lipoprotein {{c1::VLDL::Lipoprotein}}'dur.",
+  "spot": "VLDL, elektroforezde pre-beta bölgesinde göç ederek endojen trigliseritleri periferik dokulara taşır.",
+  "ayirici": [
+   {
+    "terim": "Şilomikron",
+    "aciklama": "Elektroforezde start noktasında (uygulama yerinde) kalan en büyük lipoproteindir."
+   },
+   {
+    "terim": "VLDL",
+    "aciklama": "Pre-beta bandında yer alan ve endojen trigliserit taşıyan aterojenik lipoproteindir."
+   },
+   {
+    "terim": "LDL",
+    "aciklama": "Beta bandında göç eden ve kolesterolü dokulara taşıyan ana aterojenik partiküldür."
+   },
+   {
+    "terim": "HDL",
+    "aciklama": "Alfa bandında göç eden ve ters kolesterol taşınımını sağlayan koruyucu lipoproteindir."
+   }
+  ],
+  "kodlama": "Pre-beta = VLDL, Beta = LDL.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-0308B031",
+  "anki_guid": "Kxmk{Oy/7H",
+  "upstream_nid": 1794673450355,
+  "status": "raw",
+  "text": "HMG-KoA redüktaz enzimi, {{c1::AMP-kinaz::Enzim}} tarafından fosforillenerek inaktif hale getirilir.",
+  "spot": "Hücre içi enerji düzeyi düşük olduğunda (yüksek AMP), bu enzim inhibe edilerek enerji tüketen kolesterol sentezi durdurulur.",
+  "ayirici": [
+   {
+    "terim": "İnsülin",
+    "aciklama": "HMG-KoA redüktazı defosforile ederek aktive eder."
+   },
+   {
+    "terim": "Glukagon",
+    "aciklama": "HMG-KoA redüktazı fosforile ederek inaktive eder."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-543309D6",
+  "anki_guid": "t5uZ?kx9#v",
+  "upstream_nid": 1794673450366,
+  "status": "raw",
+  "text": "Kolesterol sentezinin ilk izoprenoid birimi olan {{c1::izopentenil pirofosfat::Molekül}}, beş karbonlu bir yapıdır.",
+  "spot": "Mevalonat yolunu takiben oluşan izopentenil pirofosfat, daha uzun izoprenoid zincirlerin temel yapı taşıdır.",
+  "ayirici": [
+   {
+    "terim": "Farnezil pirofosfat",
+    "aciklama": "15 karbonlu ara ürün."
+   },
+   {
+    "terim": "Skualen",
+    "aciklama": "30 karbonlu ara ürün."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-BE315C12",
+  "anki_guid": "uJ3lx,q!/v",
+  "upstream_nid": 1794673450378,
+  "status": "raw",
+  "text": "Kolesterol sentezinde {{c1::izopentenil pirofosfat::İzoprenoid}} birimi, üç adet mevalonat türevi molekülün kondensasyonu ile oluşur.",
+  "spot": "İzoprenoid birimler, kolesterolün yanı sıra ubikinon ve dolikol sentezinde de kullanılır.",
+  "ayirici": [
+   {
+    "terim": "Farnesil pirofosfat",
+    "aciklama": "15 karbonlu ara ürün."
+   },
+   {
+    "terim": "Skualen",
+    "aciklama": "30 karbonlu ara ürün."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::05. Lipid Metabolizması::03. Kolesterol, Safra Asitleri, Lipoproteinler ve Dislipidemiler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::03_Kolesterol_Safra_Asitleri_Lipoproteinler_ve_Dislipidemiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

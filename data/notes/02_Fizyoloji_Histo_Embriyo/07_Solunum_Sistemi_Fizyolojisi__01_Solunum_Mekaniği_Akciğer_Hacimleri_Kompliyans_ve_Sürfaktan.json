@@ -1,0 +1,1456 @@
+[
+ {
+  "id": "TK-FIZ-0DF0538A",
+  "anki_guid": "I*~wSoAO^1",
+  "upstream_nid": 1793893165145,
+  "status": "raw",
+  "text": "Normal bir solunum siklusunda, ekspirasyon sonu (istirahat) intraplevral basınç değeri yaklaşık {{c1::-5 cmH2O::Basınç değeri}} civarındadır.",
+  "spot": "Akciğerlerin kollaps eğilimi ile göğüs kafesinin genişleme eğiliminin dengelendiği nokta.",
+  "ayirici": [
+   {
+    "terim": "İnspirasyon sonu",
+    "aciklama": "-7.5 cmH2O'ya kadar düşer."
+   },
+   {
+    "terim": "Pnömotoraks",
+    "aciklama": "Basınç atmosferik düzeye çıkar."
+   }
+  ],
+  "kodlama": "İstirahat = -5.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum",
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::01_Solunum_Mekaniği_Akciğer_Hacimleri_Kompliyans_ve_Sürfaktan"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-EC72A01C",
+  "anki_guid": "Jc&$zItN51",
+  "upstream_nid": 1793894461803,
+  "status": "raw",
+  "text": "Alveoler Tip II hücrelerinden salgılanan sürfaktan, suyun yüzey gerilimini düşürerek akciğerlerin {{c1::kompliyansını artırır::Fizyolojik etki}}.",
+  "spot": "Sürfaktan, alveol içindeki suyun yüzey gerilimini düşürerek akciğer kompliyansını artırır.",
+  "ayirici": [
+   {
+    "terim": "Elastin",
+    "aciklama": "Akciğerin geri çekilme kuvvetini sağlayan proteindir."
+   },
+   {
+    "terim": "Kollajen",
+    "aciklama": "Akciğer dokusuna yapısal destek sağlayan proteindir."
+   }
+  ],
+  "kodlama": "Sürfaktan = Yüzey gerilimi düşer, kompliyans artar.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::01_Solunum_Mekaniği_Akciğer_Hacimleri_Kompliyans_ve_Sürfaktan"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-6248433D",
+  "anki_guid": "5jB>:`/Bn",
+  "upstream_nid": 1793897491060,
+  "status": "raw",
+  "text": "Kuvvetli bir inspirasyondan sonra çıkarılabilen maksimum hava miktarı {{c1::vital kapasite::Akciğer hacmi}} olarak tanımlanır.",
+  "spot": "Vital kapasite; inspirasyon yedek hacmi, tidal hacim ve ekspirasyon yedek hacminin toplamıdır.",
+  "ayirici": [
+   {
+    "terim": "Toplam akciğer kapasitesi",
+    "aciklama": "Vital kapasite + Rezidüel hacim"
+   },
+   {
+    "terim": "İnspirasyon kapasitesi",
+    "aciklama": "Tidal hacim + İnspirasyon yedek hacmi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::01_Solunum_Mekaniği_Akciğer_Hacimleri_Kompliyans_ve_Sürfaktan"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-F277CB26",
+  "anki_guid": "w8_(O81=b5",
+  "upstream_nid": 1793897530976,
+  "status": "raw",
+  "text": "Basit spirometri ile ölçülebilen değerler arasında {{c1::inspirasyon kapasitesi::Akciğer hacmi}} yer alırken, rezidüel hacim ölçülemez.",
+  "spot": "Spirometri, akciğerden dışarı atılabilen hava hacimlerini ölçer; rezidüel hacim içeride kaldığı için ölçülemez.",
+  "ayirici": [
+   {
+    "terim": "Ölçülebilir",
+    "aciklama": "TV, IRV, ERV."
+   },
+   {
+    "terim": "Ölçülemez",
+    "aciklama": "RV, FRC, TLC."
+   }
+  ],
+  "kodlama": "RV = Ölçülemez",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::01_Solunum_Mekaniği_Akciğer_Hacimleri_Kompliyans_ve_Sürfaktan"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-38F1AB2A",
+  "anki_guid": "g}uV55&s$V",
+  "upstream_nid": 1793897919216,
+  "status": "raw",
+  "text": "Alveollerin yüzey gerilimini düşürerek kollapsı engelleyen surfaktan, {{c1::Tip II alveoler hücre::Fizyolojik mekanizma / Yapı}} tarafından sentezlenir.",
+  "spot": "Alveoler yüzey gerilimini azaltan surfaktan tip II pnimositler tarafından üretilir.",
+  "ayirici": [
+   {
+    "terim": "Tip I pnimosit",
+    "aciklama": "Gaz değişimini sağlayan yassı hücredir."
+   },
+   {
+    "terim": "Alveoler makrofaj",
+    "aciklama": "Toz hücreleri olarak fagositoz yapar."
+   }
+  ],
+  "kodlama": "Tip İki = Sentez yapar, surfactan üretir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::01_Solunum_Mekaniği_Akciğer_Hacimleri_Kompliyans_ve_Sürfaktan"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-EC68A32C",
+  "anki_guid": "NKGT3wkei@",
+  "upstream_nid": 1793898135177,
+  "status": "raw",
+  "text": "Transpulmoner basınç, alveol basıncı ile intraplevral basınç arasındaki farktır ve solunum döngüsü boyunca {{c1::pozitif::Basınç değeri}} değerini koruyarak akciğerlerin kollapsını engeller.",
+  "spot": "Transpulmoner basınç her zaman pozitif kalarak akciğerlerin göğüs duvarına doğru açık ve gergin kalmasını sağlar.",
+  "ayirici": [
+   {
+    "terim": "İntraplevral basınç",
+    "aciklama": "Solunum boyu hep negatif olan, akciğeri açık tutan basınçtır."
+   },
+   {
+    "terim": "Alveolar basınç",
+    "aciklama": "İnspirasyonda negatif, ekspirasyonda pozitif olan dinamik basınçtır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum",
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::01_Solunum_Mekaniği_Akciğer_Hacimleri_Kompliyans_ve_Sürfaktan"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-6DEAB675",
+  "anki_guid": "QaKK$0}HJP",
+  "upstream_nid": 1793898233653,
+  "status": "raw",
+  "text": "Sürfaktan eksikliğinde alveol yüzey gerilimi artar, akciğer kompliyansı azalır ve alveol stabilizasyonu {{c1::bozulur::Fizyolojik Etki}}.",
+  "spot": "Sürfaktan, alveol içi sıvı-hava yüzey gerilimini azaltarak küçük alveollerin sönmesini engeller.",
+  "ayirici": [
+   {
+    "terim": "Tip II Pnömosit",
+    "aciklama": "Sürfaktan sentezleyen ve alveol onarımını sağlayan hücredir."
+   },
+   {
+    "terim": "Tip I Pnömosit",
+    "aciklama": "Gaz değişimini sağlayan ince bariyer epitel hücresidir."
+   }
+  ],
+  "kodlama": "Sürfaktan = Yüzey gerilimini azaltıp kompliyansı artıran dipalmitoilfosfatidilkolin.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::01_Solunum_Mekaniği_Akciğer_Hacimleri_Kompliyans_ve_Sürfaktan"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-05F94AAE",
+  "anki_guid": "h]53=GSOp<",
+  "upstream_nid": 1793898731834,
+  "status": "raw",
+  "text": "Yaşlanma ile birlikte kardiyovasküler sistemde sinüs düğümü hücre sayısı, arteriyel kompliyans ve {{c1::erken diyastolik doluş hacmi::Fizyolojik Parametre}} azalma eğilimindedir.",
+  "spot": "Kalp dokusundaki fibrozis ve vasküler sertleşme bu azalmalara neden olur.",
+  "ayirici": [
+   {
+    "terim": "Nabız basıncı",
+    "aciklama": "Yaşla genellikle artar"
+   },
+   {
+    "terim": "Arteriyel kompliyans",
+    "aciklama": "Yaşla azalır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::01_Solunum_Mekaniği_Akciğer_Hacimleri_Kompliyans_ve_Sürfaktan"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-6739C524",
+  "anki_guid": "AG3Nus}:{l",
+  "upstream_nid": 1793915105528,
+  "status": "raw",
+  "text": "Negatif basınçlı solunum, toraks içi basıncı düşürerek venöz dönüşü artırır ve {{c1::santral venöz basıncı::Hemodinamik değer}} üzerinde değişimlere neden olur.",
+  "spot": "Toraks içi basıncın azalması, kalbe dönen kan miktarını (venöz dönüş) artırarak kalbin doluşunu etkiler.",
+  "ayirici": [
+   {
+    "terim": "Valsalva manevrası",
+    "aciklama": "Pozitif intratorasik basınç ile venöz dönüşü azaltır."
+   },
+   {
+    "terim": "CVP",
+    "aciklama": "Sağ atriyum basıncı."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::01_Solunum_Mekaniği_Akciğer_Hacimleri_Kompliyans_ve_Sürfaktan"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-A47D3E02",
+  "anki_guid": "b%1J+:Eqr5",
+  "upstream_nid": 1793915148659,
+  "status": "raw",
+  "text": "Ateroskleroz gibi damar duvarı sertleşmesi durumlarında, damarın {{c1::kompliyans::Fiziksel Özellik}} değerinin azalması sistolik kan basıncında artışa yol açar.",
+  "spot": "Büyük arterlerin esnekliğini kaybetmesi, sistol esnasında yüksek basınca ve nabız dalgası artışına yol açar.",
+  "ayirici": [
+   {
+    "terim": "Kompliyans",
+    "aciklama": "Basınç değişikliğine karşı hacim esneyebilme yeteneğidir."
+   },
+   {
+    "terim": "Elastans",
+    "aciklama": "Gerilen damarın eski orijinal haline geri dönebilme gücüdür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::01_Solunum_Mekaniği_Akciğer_Hacimleri_Kompliyans_ve_Sürfaktan"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-713BA6D1",
+  "anki_guid": "MK7rPMIh1O",
+  "upstream_nid": 1793915345363,
+  "status": "raw",
+  "text": "İntrauterin akciğer gelişiminde {{c1::psödoglandüler::Evre}} evresini takiben, terminal bronşiyollerin oluştuğu {{c2::kanaliküler::Evre}} evresi gerçekleşir.",
+  "spot": "Akciğer gelişimi embriyolojik olarak psödoglandüler, kanaliküler, terminal kese ve alveolar evreler şeklinde sıralanır.",
+  "ayirici": [
+   {
+    "terim": "Terminal kese evresi",
+    "aciklama": "Sürfaktan sentezi başlar"
+   },
+   {
+    "terim": "Alveolar evre",
+    "aciklama": "Gaz değişim yüzeyi artar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::01_Solunum_Mekaniği_Akciğer_Hacimleri_Kompliyans_ve_Sürfaktan"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-EEEC130B",
+  "anki_guid": "D46umPZ/gi",
+  "upstream_nid": 1793915345449,
+  "status": "raw",
+  "text": "Solunum epitelinde bulunan {{c1::küçük granüllü::Hücre Tipi}} hücreler, APUD sistemi içerisinde yer alarak nöroendokrin fonksiyon gösterir.",
+  "spot": "Küçük granüllü hücreler, APUD sistemi parçası olarak nöroendokrin hormonlar salgılayan epitel hücreleridir.",
+  "ayirici": [
+   {
+    "terim": "Tip 1 pnömosit",
+    "aciklama": "Gaz değişimini sağlayan yassı hücrelerdir."
+   },
+   {
+    "terim": "Tip 2 pnömosit",
+    "aciklama": "Sürfaktan üreten kübik hücrelerdir."
+   }
+  ],
+  "kodlama": "APUD = Nöroendokrin fonksiyonlu granüllü hücreler.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::01_Solunum_Mekaniği_Akciğer_Hacimleri_Kompliyans_ve_Sürfaktan"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-99C14759",
+  "anki_guid": "PVS;4?Ss&>",
+  "upstream_nid": 1793915345477,
+  "status": "raw",
+  "text": "Akciğerlerin terminal kese evresinde, {{c1::tip II pnömosit::Hücre Tipi}} hücrelerinden salgılanan sürfaktan, alveollerin kollapsını önler.",
+  "spot": "Tip 2 pnömositler, sürfaktan salgılayarak alveol yüzey gerilimini düşürür ve kollapsı önler.",
+  "ayirici": [
+   {
+    "terim": "Tip 1 pnömosit",
+    "aciklama": "Gaz değişim yüzeyini oluşturan hücrelerdir."
+   },
+   {
+    "terim": "Makrofajlar",
+    "aciklama": "Alveol içi temizliği sağlayan savunma hücreleridir."
+   }
+  ],
+  "kodlama": "Sürfaktan = Yüzey gerilimini azaltan koruyucu madde.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::01_Solunum_Mekaniği_Akciğer_Hacimleri_Kompliyans_ve_Sürfaktan"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-E47DB5C9",
+  "anki_guid": "m5;epi:sab",
+  "upstream_nid": 1793915361595,
+  "status": "raw",
+  "text": "Akciğer kompliyansı, akciğerin {{c1::genişleyebilme::Fizyolojik özellik}} yeteneğini ifade eden bir parametredir.",
+  "spot": "Akciğer kompliyansı, basınç değişikliğine karşı akciğerin hacimsel genişleme kapasitesini gösteren bir ölçüttür.",
+  "ayirici": [
+   {
+    "terim": "Elastisite",
+    "aciklama": "Akciğerin sönme eğilimini gösteren ters parametredir."
+   },
+   {
+    "terim": "Rezistans",
+    "aciklama": "Hava yollarındaki akıma karşı direnci ifade eder."
+   }
+  ],
+  "kodlama": "Kompliyans = Genişleyebilme yeteneği (Fibroziste azalır).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum",
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::01_Solunum_Mekaniği_Akciğer_Hacimleri_Kompliyans_ve_Sürfaktan"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-69BECAF6",
+  "anki_guid": "e!e&m.)*UL",
+  "upstream_nid": 1793915361624,
+  "status": "raw",
+  "text": "Solunum membranında gaz difüzyonunu engelleyen en kalın tabaka {{c1::interstisyel aralık::Fizyolojik mekanizma / Yapı}} olarak kabul edilir.",
+  "spot": "Hava-kan bariyeri; sürfaktan, epitel, bazal membran, interstisyel aralık ve kapiller endotelden oluşur.",
+  "ayirici": [
+   {
+    "terim": "Tip I Pnömosit",
+    "aciklama": "Bariyerin epitel kısmını oluşturur"
+   },
+   {
+    "terim": "Kapiller Endotel",
+    "aciklama": "Bariyerin vasküler kısmını oluşturur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::01_Solunum_Mekaniği_Akciğer_Hacimleri_Kompliyans_ve_Sürfaktan"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-2FAA9E09",
+  "anki_guid": "lc_@Gkr(CW",
+  "upstream_nid": 1793915361633,
+  "status": "raw",
+  "text": "Sürfaktan eksikliğinde alveollerin kollapsa uğraması sonucu gelişen ve kompliyansı düşüren tablo {{c1::yenidoğan solunum sıkıntısı sendromu::Klinik tablo / Hastalık}} olarak adlandırılır.",
+  "spot": "Yüzey geriliminin artması, alveollerin açılmasını zorlaştırarak solunum işini artırır.",
+  "ayirici": [
+   {
+    "terim": "Atelektazi",
+    "aciklama": "Alveollerin sönmesi"
+   },
+   {
+    "terim": "Ödem",
+    "aciklama": "İnterstisyel sıvı artışı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::01_Solunum_Mekaniği_Akciğer_Hacimleri_Kompliyans_ve_Sürfaktan"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-EDBF369C",
+  "anki_guid": "o&!i;.[D4q",
+  "upstream_nid": 1793915361652,
+  "status": "raw",
+  "text": "İntraplevral basıncın normal solunum döngüsü boyunca daima {{c1::negatif::Basınç değeri}} değerde kalması akciğerin kollapsını önler.",
+  "spot": "Göğüs kafesinin dışa doğru elastik geri çekilme kuvveti ile akciğerin içe doğru kuvveti arasındaki denge negatif basıncı oluşturur.",
+  "ayirici": [
+   {
+    "terim": "İnspirasyon",
+    "aciklama": "Basınç daha da negatifleşir"
+   },
+   {
+    "terim": "Ekspirasyon",
+    "aciklama": "Basınç normale yaklaşır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum",
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::01_Solunum_Mekaniği_Akciğer_Hacimleri_Kompliyans_ve_Sürfaktan"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-E201A394",
+  "anki_guid": "yXf|Coz/7&",
+  "upstream_nid": 1793915361672,
+  "status": "raw",
+  "text": "Akciğer dokusunda hasar sonrası epitelin onarımında görev alan ve kök hücre potansiyeli olan hücre {{c1::Tip II pnömosit::Hücre tipi}}dir.",
+  "spot": "Tip II pnömositler sürfaktan üretir ve hasar sonrası Tip I hücrelere dönüşebilir.",
+  "ayirici": [
+   {
+    "terim": "Tip I Pnömosit",
+    "aciklama": "Gaz değişimini sağlayan ince yassı epitel hücresidir."
+   },
+   {
+    "terim": "Makrofaj",
+    "aciklama": "Alveol boşluğunda fagositoz yapan temizleyici savunma hücresidir."
+   }
+  ],
+  "kodlama": "Tip II = Sürfaktan üretir, Tip I = Gaz değişimi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::01_Solunum_Mekaniği_Akciğer_Hacimleri_Kompliyans_ve_Sürfaktan"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-5D1A7CF3",
+  "anki_guid": "fF$4|4L.Mk",
+  "upstream_nid": 1793915361681,
+  "status": "raw",
+  "text": "Solunum yollarında detoksifikasyon ve klor transportunda görevli olan hücre {{c1::Clara hücresi::Fizyolojik mekanizma / Yapı}}dir.",
+  "spot": "Clara hücreleri bronşiyollerde toksinleri nötralize eder ve sürfaktan madde salgılar.",
+  "ayirici": [
+   {
+    "terim": "Goblet Hücresi",
+    "aciklama": "Büyük hava yollarında mukus üreten salgı hücresidir."
+   },
+   {
+    "terim": "Siliyer Hücre",
+    "aciklama": "Mukusu yukarı taşıyan hareketli epitel hücresidir."
+   }
+  ],
+  "kodlama": "Clara = Detoksifikasyon ve sürfaktan salgı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::01_Solunum_Mekaniği_Akciğer_Hacimleri_Kompliyans_ve_Sürfaktan"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-79EDF021",
+  "anki_guid": "Ba_D^G6Ez|",
+  "upstream_nid": 1793915361690,
+  "status": "raw",
+  "text": "Akciğerlerde elastik liflerin kaybı ile karakterize olan {{c1::amfizem::Fizyolojik mekanizma / Yapı}} durumunda kompliyans artar.",
+  "spot": "Elastik lif kaybı akciğerin geri çekilme kuvvetini azaltarak kompliyansı belirgin artırır.",
+  "ayirici": [
+   {
+    "terim": "Fibrozis",
+    "aciklama": "Akciğer sertleşir, kompliyans azalır ve restriktif tablo oluşur."
+   },
+   {
+    "terim": "Astım",
+    "aciklama": "Hava yolu direnci artar, kompliyans genellikle normal kalır."
+   }
+  ],
+  "kodlama": "Amfizem = Elastikiyet kaybı = Artmış kompliyans.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum",
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::01_Solunum_Mekaniği_Akciğer_Hacimleri_Kompliyans_ve_Sürfaktan"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-8B0523C7",
+  "anki_guid": "ytrvNCm[1`",
+  "upstream_nid": 1793915361710,
+  "status": "raw",
+  "text": "Normal bir erişkinde istirahat halinde tidal hacim solunumu sırasında intraplevral basınç yaklaşık {{c1::-5 cm H2O::Basınç değeri}} civarındadır.",
+  "spot": "İnspirasyonun başlamasıyla bu değer daha negatif değerlere doğru kayar.",
+  "ayirici": [
+   {
+    "terim": "İnspirasyon sonu",
+    "aciklama": "Basınç daha negatiftir"
+   },
+   {
+    "terim": "Ekspirasyon sonu",
+    "aciklama": "Basınç daha az negatiftir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::01_Solunum_Mekaniği_Akciğer_Hacimleri_Kompliyans_ve_Sürfaktan"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-815976C4",
+  "anki_guid": "l:N7)G&wZa",
+  "upstream_nid": 1793915379763,
+  "status": "raw",
+  "text": "İstirahat solunumunda {{c1::intraplevral::Basınç}} basınç her zaman atmosfer basıncına göre negatif değerdedir, bu durum akciğerlerin göğüs duvarına yapışık kalmasını sağlar.",
+  "spot": "Akciğerlerin elastik geri yayılma kuvveti ile göğüs duvarının dışa doğru genişleme eğilimi arasındaki denge negatif basıncı oluşturur.",
+  "ayirici": [
+   {
+    "terim": "İnspirasyon",
+    "aciklama": "Negatif basınç artar"
+   },
+   {
+    "terim": "Ekspirasyon",
+    "aciklama": "Negatif basınç azalır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum",
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::01_Solunum_Mekaniği_Akciğer_Hacimleri_Kompliyans_ve_Sürfaktan"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-B36C1630",
+  "anki_guid": "rhlO|eP1<Q",
+  "upstream_nid": 1793915379779,
+  "status": "raw",
+  "text": "Transpulmoner basınç, {{c1::alveoler::Basınç}} basınç ile intraplevral basınç arasındaki fark olarak tanımlanır ve akciğerin genişlemesini sağlayan kuvvettir.",
+  "spot": "Bu fark ne kadar büyükse akciğer o kadar fazla genişler.",
+  "ayirici": [
+   {
+    "terim": "",
+    "aciklama": "Transpulmoner basınç = Palv - Ppl"
+   },
+   {
+    "terim": "Pozitif değer",
+    "aciklama": "Akciğerin açık kalmasını sağlar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum",
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::01_Solunum_Mekaniği_Akciğer_Hacimleri_Kompliyans_ve_Sürfaktan"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-0DAB08AD",
+  "anki_guid": "J}%3JQI(/L",
+  "upstream_nid": 1793915379825,
+  "status": "raw",
+  "text": "Akciğerlerin 'elastik recoil' özelliği, alveol yüzeyindeki {{c1::sürfaktan::Madde}} eksikliği veya yokluğunda artarak akciğerin sönmesine (atelektazi) neden olur.",
+  "spot": "Sürfaktan, alveol iç yüzey gerilimini düşürerek akciğerin kompliyansını artırır.",
+  "ayirici": [
+   {
+    "terim": "Sürfaktan",
+    "aciklama": "Yüzey gerilimini azaltır"
+   },
+   {
+    "terim": "Elastik recoil",
+    "aciklama": "Akciğeri söndürmeye çalışır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::01_Solunum_Mekaniği_Akciğer_Hacimleri_Kompliyans_ve_Sürfaktan"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-27C4ED34",
+  "anki_guid": "o$(Pci2!%+",
+  "upstream_nid": 1793915395321,
+  "status": "raw",
+  "text": "Alveoler ventilasyon, tidal hacimden {{c1::anatomik ölü boşluk::Fizyolojik mekanizma / Yapı}} hacminin çıkarılıp solunum frekansı ile çarpılmasıyla elde edilir.",
+  "spot": "Alveoler ventilasyon, toplam tidal hacimden ölü boşluğun çıkarılmasıyla hesaplanan gerçek havalanmadır.",
+  "ayirici": [
+   {
+    "terim": "Anatomik Ölü Boşluk",
+    "aciklama": "Gaz değişimi olmayan iletici hava yollarıdır."
+   },
+   {
+    "terim": "Fizyolojik Ölü Boşluk",
+    "aciklama": "Anatomik artı perfüze olmayan alveol hacmidir."
+   }
+  ],
+  "kodlama": "VA = (VT - VD) x f.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::01_Kemikler_Osteoloji::01_Üst_Ekstremite_Kemikleri",
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::01_Solunum_Mekaniği_Akciğer_Hacimleri_Kompliyans_ve_Sürfaktan"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-245330A7",
+  "anki_guid": "D&%Q^G{[I]",
+  "upstream_nid": 1793915395377,
+  "status": "raw",
+  "text": "İnterstisyel akciğer hastalıklarında gazların difüzyon kapasitesinin azalmasının temel nedeni {{c1::membran kalınlaşması::Patolojik Süreç}} sonucu difüzyon mesafesinin uzamasıdır.",
+  "spot": "İnterstisyel hastalıkta alveol-kapiller membran kalınlaşması difüzyon hızını yavaşlatır.",
+  "ayirici": [
+   {
+    "terim": "Amfizem",
+    "aciklama": "Yüzey alanı azaldığı için difüzyon kapasitesi düşer."
+   },
+   {
+    "terim": "Anemi",
+    "aciklama": "Hemoglobin azlığı nedeniyle toplam O2 taşıma kapasitesi düşer."
+   }
+  ],
+  "kodlama": "Kalınlaşma = Difüzyon mesafesi artışı = Hipoksemi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::01_Solunum_Mekaniği_Akciğer_Hacimleri_Kompliyans_ve_Sürfaktan"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-061476D5",
+  "anki_guid": "o{(Sbl:pc(",
+  "upstream_nid": 1793915421624,
+  "status": "raw",
+  "text": "Maksimum bir inspirasyonun ardından, kişinin zorlayarak dışarı çıkarabileceği ek hava miktarına {{c1::ekspirasyon yedek hacmi::Fizyolojik mekanizma / Yapı}} adı verilir.",
+  "spot": "Tidal hacmin üzerindeki aktif ekspirasyon kapasitesini temsil eder.",
+  "ayirici": [
+   {
+    "terim": "Ekspirasyon Yedek Hacmi",
+    "aciklama": "Yaklaşık 1100 ml."
+   },
+   {
+    "terim": "İnspirasyon Yedek Hacmi",
+    "aciklama": "Yaklaşık 3000 ml."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::01_Solunum_Mekaniği_Akciğer_Hacimleri_Kompliyans_ve_Sürfaktan"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-0B16A352",
+  "anki_guid": "yj@r,D#o1.",
+  "upstream_nid": 1793915421656,
+  "status": "raw",
+  "text": "Normal bir ekspirasyonun sonunda akciğerlerde kalan hava miktarı, yani ekspirasyon yedek hacmi ile rezidüel hacmin toplamına {{c1::fonksiyonel rezidüel kapasite::Fizyolojik mekanizma / Yapı}} denir.",
+  "spot": "Göğüs duvarının dışa doğru elastik geri çekilme kuvveti ile akciğerlerin içe doğru kollaps eğiliminin dengelendiği hacimdir.",
+  "ayirici": [
+   {
+    "terim": "Fonksiyonel Rezidüel Kapasite",
+    "aciklama": "Spirometre ile doğrudan ölçülemez."
+   },
+   {
+    "terim": "Rezidüel Hacim",
+    "aciklama": "Bu kapasitenin bir bileşenidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum",
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::01_Solunum_Mekaniği_Akciğer_Hacimleri_Kompliyans_ve_Sürfaktan"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-0227C22F",
+  "anki_guid": "NMbTrs6TH<",
+  "upstream_nid": 1793915528033,
+  "status": "raw",
+  "text": "Anatomik ölü boşluk, gaz değişimi gerçekleşmeyen iletici hava yollarını ifade ederken; {{c1::fizyolojik::Fizyolojik mekanizma / Yapı}} ölü boşluk, anatomik ölü boşluğa ek olarak alveoler ölü boşluğu da kapsayan toplam hacimdir.",
+  "spot": "Alveoler ölü boşluk, perfüzyonu olmayan veya yetersiz olan alveollerin oluşturduğu gaz değişimine katılmayan hacimdir.",
+  "ayirici": [
+   {
+    "terim": "Anatomik ölü boşluk",
+    "aciklama": "İletici yollar"
+   },
+   {
+    "terim": "Alveoler ölü boşluk",
+    "aciklama": "Fonksiyonel olmayan alveoller"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::01_Solunum_Mekaniği_Akciğer_Hacimleri_Kompliyans_ve_Sürfaktan"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-FB297FAC",
+  "anki_guid": "P=5n1-:kD=",
+  "upstream_nid": 1793915528042,
+  "status": "raw",
+  "text": "Normal bir erişkinde yaklaşık 150 ml olan {{c1::anatomik::Fizyolojik Kavram}} ölü boşluk, solunan havanın gaz değişimine katılmadan iletici yollarda kalan kısmını temsil eder.",
+  "spot": "İletici hava yolları (trakea, bronşlar) gaz değişimine katılmaz, bu yüzden bu bölgedeki hava ölü boşluk olarak tanımlanır.",
+  "ayirici": [
+   {
+    "terim": "Ölü boşluk",
+    "aciklama": "Gaz değişimine katılmayan hava"
+   },
+   {
+    "terim": "Normal değer",
+    "aciklama": "150 ml"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::01_Solunum_Mekaniği_Akciğer_Hacimleri_Kompliyans_ve_Sürfaktan"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-51CE75BF",
+  "anki_guid": "i1E#<GGJEN",
+  "upstream_nid": 1793915909641,
+  "status": "raw",
+  "text": "Kompansasyon mekanizması olarak, metabolik asidozda solunum sistemi {{c1::hiperventilasyon::Solunum mekanizması}} yaparak pCO2'yi düşürmeye çalışır.",
+  "spot": "Vücut biriken asidi uzaklaştırmak için solunumu hızlandırarak karbondioksiti akciğerler yoluyla dışarı atar.",
+  "ayirici": [
+   {
+    "terim": "Metabolik Alkoloz",
+    "aciklama": "Solunum hızı yavaşlar ve CO2 biriktirilerek kompense edilir."
+   },
+   {
+    "terim": "Respiratuar Asidoz",
+    "aciklama": "Böbrekler bikarbonat emilimini artırarak kompansasyon sağlar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::01_Solunum_Mekaniği_Akciğer_Hacimleri_Kompliyans_ve_Sürfaktan"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-A1D6C2E3",
+  "anki_guid": "FTb*#m=k)u",
+  "upstream_nid": 1793916351316,
+  "status": "raw",
+  "text": "Sürfaktan yapısında en yüksek oranda bulunan ve akciğer alveollerinin kollapsını engelleyen bileşik {{c1::Dipalmitoil fosfatidilkolin::Enzim / Metabolit / Molekül}} yapısıdır.",
+  "spot": "Dipalmitoil fosfatidilkolin yüzey gerilimini düşürerek alveollerin sönmesini engeller.",
+  "ayirici": [
+   {
+    "terim": "Sfingomiyelin",
+    "aciklama": "Membran yapısında bulunur, sürfaktan değildir."
+   },
+   {
+    "terim": "Fosfatidilserin",
+    "aciklama": "Hücre içi sinyal iletiminde rol oynar."
+   }
+  ],
+  "kodlama": "DPPC = Akciğerin açık kalmasını sağlar.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::01_Solunum_Mekaniği_Akciğer_Hacimleri_Kompliyans_ve_Sürfaktan",
+   "tus_king::03_Biyokimya::05_Lipid_Metabolizması::02_Fosfolipidler_Sfingolipidler_Sfingolipidozlar_ve_Eikozanoidler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-01170278",
+  "anki_guid": "t0ZARA^NWK",
+  "upstream_nid": 1793954388269,
+  "status": "raw",
+  "text": "Tip II pnömositlerden salgılanan ve alveollerin kollabe olmasını engelleyen fosfolipid-protein kompleksi {{c1::sürfaktan::Molekül}}tir.",
+  "spot": "Alveol yüzey gerilimini düşürerek solunum sırasında akciğerlerin sönmesini ve enfeksiyonu engeller.",
+  "ayirici": [
+   {
+    "terim": "SP-A ve SP-D",
+    "aciklama": "Opsonin görevi görerek akciğerdeki patojenlerin temizlenmesine yardımcı olur."
+   },
+   {
+    "terim": "Lesitin",
+    "aciklama": "Sürfaktan yapısındaki ana fosfolipid olup matürasyon göstergesidir."
+   }
+  ],
+  "kodlama": "Sürfaktan = \"Surface Active Agent\", yüzey gerilimini azaltan koruyucu.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::01_Solunum_Mekaniği_Akciğer_Hacimleri_Kompliyans_ve_Sürfaktan"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-AA3ED39C",
+  "anki_guid": "Ml7NJ~lR3r",
+  "upstream_nid": 1793955362424,
+  "status": "raw",
+  "text": "Pulmoner alveoler proteinoziste alveol boşluklarında {{c1::PAS::Boyama}} pozitif, sürfaktan kaynaklı lipoprotein materyali birikir.",
+  "spot": "Alveolar makrofajların sürfaktanı temizleyememesi sonucu hava boşluklarının protein ve lipid zengini materyalle dolmasıdır.",
+  "ayirici": [
+   {
+    "terim": "Pnömosistis Jirovecii",
+    "aciklama": "Alveollerde köpüksü materyal oluşturan ancak gümüş boyasıyla tanı konan fırsatçı enfeksiyondur."
+   },
+   {
+    "terim": "Akciğer Ödemi",
+    "aciklama": "Alveollerde pembe, homojen ve hücresiz transuda birikimi ile karakterize tablodur."
+   }
+  ],
+  "kodlama": "PAP = PAS (+) Alveolar Protein birikimi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::01_Solunum_Mekaniği_Akciğer_Hacimleri_Kompliyans_ve_Sürfaktan"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-2F0FAAB4",
+  "anki_guid": "gfS&euRp}J",
+  "upstream_nid": 1794003691619,
+  "status": "raw",
+  "text": "Yaşlanma ile akciğerlerde {{c1::rezidüel hacim::Akciğer hacmi}} artarken, {{c2::vital kapasite::Akciğer hacmi}} azalır.",
+  "spot": "Akciğer elastikiyetinin azalması ve göğüs duvarı kompliyansının düşmesi yaşlılarda solunum fonksiyonlarını kısıtlar.",
+  "ayirici": [
+   {
+    "terim": "FEV1/FVC oranı",
+    "aciklama": "Yaşla birlikte azalır"
+   },
+   {
+    "terim": "Total akciğer kapasitesi",
+    "aciklama": "Genellikle değişmez"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum",
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::01_Solunum_Mekaniği_Akciğer_Hacimleri_Kompliyans_ve_Sürfaktan"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-DC19B391",
+  "anki_guid": "pUi(8;A*O?",
+  "upstream_nid": 1794003901772,
+  "status": "raw",
+  "text": "S2'nin inspiryumda çift, ekspiryumda tek duyulması {{c1::Fizyolojik çiftleşme::Kalp Sesleri}} iken, ekspiryumda çift inspiryumda tek duyulması {{c2::Paradoksik çiftleşme::Kalp Sesleri}} olarak tanımlanır.",
+  "spot": "Fizyolojik çiftleşmede pulmoner kapak aorttan sonra kapanır; paradoksik çiftleşmede ise aort kapağı pulmonerden sonra kapanır.",
+  "ayirici": [
+   {
+    "terim": "Fizyolojik",
+    "aciklama": "Normal durum"
+   },
+   {
+    "terim": "Paradoksik",
+    "aciklama": "Ciddi aort darlığı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::01_Solunum_Mekaniği_Akciğer_Hacimleri_Kompliyans_ve_Sürfaktan"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-58192EDA",
+  "anki_guid": "n:!F~?b9ze",
+  "upstream_nid": 1794004561775,
+  "status": "raw",
+  "text": "Spirometrik ölçümlerde {{c1::obstrüktif::Akciğer Hastalığı Tipi}} hastalıklarda ön planda ekspiryum engellenirken, {{c2::restriktif::Akciğer Hastalığı Tipi}} hastalıklarda inspiryum kısıtlılığı ön plandadır.",
+  "spot": "Hava akımı direnci artışı havayı dışarı atmayı zorlaştırırken, parankim esnekliğinin azalması içeri hava almayı kısıtlar.",
+  "ayirici": [
+   {
+    "terim": "Obstrüktif Hastalık",
+    "aciklama": "FEV1/FVC oranının yüzde yetmişin altında olmasıyla tanınır."
+   },
+   {
+    "terim": "Restriktif Hastalık",
+    "aciklama": "Total akciğer kapasitesinin yüzde seksenin altında kalmasıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::01_Solunum_Mekaniği_Akciğer_Hacimleri_Kompliyans_ve_Sürfaktan"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-9BBBDFE5",
+  "anki_guid": "hqs/k=RTbO",
+  "upstream_nid": 1794004561784,
+  "status": "raw",
+  "text": "Büyük hava yollarındaki darlıkların değerlendirilmesinde en yararlı spirometrik inceleme {{c1::akım-hacim eğrisi::Tanı Yöntemi}} olup, {{c2::FEV1/FVC::Spirometri Parametresi}} oranı tek başına yeterli olmayabilir.",
+  "spot": "Akım-hacim eğrisi, obstrüksiyonun tipini (sabit, değişken) görsel olarak ayırt etmeye olanak sağlar.",
+  "ayirici": [
+   {
+    "terim": "Akım-hacim eğrisi",
+    "aciklama": "Üst hava yolu darlığı"
+   },
+   {
+    "terim": "FEV1/FVC",
+    "aciklama": "Genel obstrüksiyon taraması"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::01_Solunum_Mekaniği_Akciğer_Hacimleri_Kompliyans_ve_Sürfaktan"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-B32A5996",
+  "anki_guid": "Fq8FfSj1IG",
+  "upstream_nid": 1794004561788,
+  "status": "raw",
+  "text": "Değişken {{c1::intratorasik::Anatomik Bölge}} hava yolu obstrüksiyonunda ekspiryum eğrisi basıklaşırken, değişken {{c2::ekstratorasik::Anatomik Bölge}} obstrüksiyonda inspiryum eğrisi basıklaşır.",
+  "spot": "İntratorasik obstrüksiyonlarda ekspiryum sırasında hava yolu kollapsı olurken, ekstratorasiklerde inspiryumda darlık belirginleşir.",
+  "ayirici": [
+   {
+    "terim": "Sabit Üst Solunum Yolu Obstrüksiyonu",
+    "aciklama": "Hem inspiratuar hem ekspiratuar akım halkası düzleşir."
+   },
+   {
+    "terim": "Astım Atak",
+    "aciklama": "Sadece ekspiratuar akım hızında yaygın azalma görülür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::01_Solunum_Mekaniği_Akciğer_Hacimleri_Kompliyans_ve_Sürfaktan"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-45E1A5C0",
+  "anki_guid": "x)[d2yAr1X",
+  "upstream_nid": 1794004711629,
+  "status": "raw",
+  "text": "Pulmoner alveoler proteinozis, {{c1::alveoler makrofajların::Hücre}} surfaktanı temizleyememesi sonucu alveol içinde {{c2::jelatinöz surfaktan::Patolojik materyal}} birikimi ile karakterizedir.",
+  "spot": "GM-CSF'ye karşı gelişen antikorlar makrofaj fonksiyonunu bozarak surfaktan metabolizmasını durdurur.",
+  "ayirici": [
+   {
+    "terim": "ARDS",
+    "aciklama": "Alveol duvarı hasarı"
+   },
+   {
+    "terim": "Proteinozis",
+    "aciklama": "Alveol içi birikim"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::01_Solunum_Mekaniği_Akciğer_Hacimleri_Kompliyans_ve_Sürfaktan"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-8EB748AC",
+  "anki_guid": "mCS[_}(K>s",
+  "upstream_nid": 1794004741880,
+  "status": "raw",
+  "text": "ARDS yönetiminde mekanik ventilasyon stratejisi olarak {{c1::düşük tidal volüm::Ventilasyon Stratejisi}} ve {{c2::yüksek PEEP::Ventilasyon Stratejisi}} tercih edilmelidir.",
+  "spot": "ARDS tedavisinde volüm travmasını önlemek için düşük tidal volüm, atelektaziyi önlemek için yüksek PEEP uygulanır.",
+  "ayirici": [
+   {
+    "terim": "Yüksek tidal volüm",
+    "aciklama": "Volütravma ve barotravmaya neden olarak mortaliteyi artırır."
+   },
+   {
+    "terim": "Düşük PEEP",
+    "aciklama": "Alveollerin erken kapanmasına ve şantın derinleşmesine yol açar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::01_Solunum_Mekaniği_Akciğer_Hacimleri_Kompliyans_ve_Sürfaktan",
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::02_Pulmoner_Emboli_ARDS_İnterstisyel_Akciğer_Plevra_ve_Akciğer_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-F6B149D3",
+  "anki_guid": "A&>rLV},q9",
+  "upstream_nid": 1794048180685,
+  "status": "raw",
+  "text": "Gebelik sürecinde solunum fonksiyon testleri incelendiğinde, tidal volüm ve inspiratuar kapasite artarken, {{c1::fonksiyonel rezidüel kapasite::Solunum Parametresi}} ve rezidüel volüm değerleri belirgin şekilde azalır.",
+  "spot": "Büyüyen uterusun diafragmayı yukarı itmesi akciğerlerin alt rezidüel kapasitesini daraltır.",
+  "ayirici": [
+   {
+    "terim": "Vital kapasite",
+    "aciklama": "Gebelikte değişmeyen parametrelerdendir"
+   },
+   {
+    "terim": "Solunum hızı",
+    "aciklama": "Değişmeden kalır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::01_Solunum_Mekaniği_Akciğer_Hacimleri_Kompliyans_ve_Sürfaktan"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-C1709AEF",
+  "anki_guid": "br^T`1FLJB",
+  "upstream_nid": 1794051658874,
+  "status": "raw",
+  "text": "Normal bir ekspirasyon sonrasında akciğerlerde kalan hava miktarını ifade eden {{c1::fonksiyonel rezidüel kapasite (FRC)::Solunum Volümü}}, {{c2::rezidüel volüm + ekspiratuvar rezidüel volüm::Solunum Bileşeni}} toplamından oluşur.",
+  "spot": "FRC, solunum sisteminin istirahat dengesini gösteren kritik bir akciğer volüm parametresidir.",
+  "ayirici": [
+   {
+    "terim": "Vital kapasite",
+    "aciklama": "Maksimum inspirasyon sonrası ekspirasyon hacmidir."
+   },
+   {
+    "terim": "Total akciğer kapasitesi",
+    "aciklama": "Akciğerin alabileceği maksimum hava miktarıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::01_Solunum_Mekaniği_Akciğer_Hacimleri_Kompliyans_ve_Sürfaktan"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-27AF7E82",
+  "anki_guid": "QDKyeCubeA",
+  "upstream_nid": 1794057131755,
+  "status": "raw",
+  "text": "Obstrüktif akciğer hastalıklarında {{c1::FEV1/FVC::Spirometrik Oran}} değeri %70'in altına düşerken, {{c2::rezidüel hacim::Akciğer Volümü}} artış gösterir.",
+  "spot": "Hava yolu obstrüksiyonu, ekspiryum sonu hava hapsine ve hiperinflasyona neden olur.",
+  "ayirici": [
+   {
+    "terim": "Restriktif hastalık",
+    "aciklama": "FEV1/FVC oranı artar veya normaldir"
+   },
+   {
+    "terim": "Obstrüktif hastalık",
+    "aciklama": "Akım-volüm halkası sola kayar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::01_Solunum_Mekaniği_Akciğer_Hacimleri_Kompliyans_ve_Sürfaktan"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-D2A3B190",
+  "anki_guid": "E;3u:HEai(",
+  "upstream_nid": 1794057657543,
+  "status": "raw",
+  "text": "Yaşlanma ile akciğerlerde {{c1::rezidüel volüm::Akciğer kapasitesi}} artarken, {{c2::vital kapasite::Klinik tanı / Belirteç / Tedavi}} azalma gösterir.",
+  "spot": "Yaşlanma ile akciğer elastikiyetinin azalması, rezidüel volümü artırırken vital kapasiteyi düşürür.",
+  "ayirici": [
+   {
+    "terim": "KOAH",
+    "aciklama": "Hava yolu obstrüksiyonu nedeniyle rezidüel volümün aşırı arttığı hastalıktır."
+   },
+   {
+    "terim": "İnterstisyel Akciğer Hastalığı",
+    "aciklama": "Akciğer kompliyansının azalmasıyla vital kapasitenin düştüğü kısıtlayıcı hastalıktır."
+   }
+  ],
+  "kodlama": "Yaşlı = Akciğer esnekliği az, RV artar, VC azalır.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::01_Solunum_Mekaniği_Akciğer_Hacimleri_Kompliyans_ve_Sürfaktan"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-87DC793A",
+  "anki_guid": "k?V`*|~G_&",
+  "upstream_nid": 1794673436631,
+  "status": "raw",
+  "text": "ARDS'nin iyileşme fazında, hasar gören tip 1 pnömositlerin yerini alan ve sürfaktan sentezinden sorumlu olan hücreler {{c1::tip 2 pnömosit::Hücre tipi}} hücreleridir.",
+  "spot": "Epitel rejenerasyonu ve alveoler yüzey geriliminin düzenlenmesi.",
+  "ayirici": [
+   {
+    "terim": "Tip 1 pnömosit",
+    "aciklama": "Gaz değişiminden sorumlu yassı epitel"
+   },
+   {
+    "terim": "Hyalen membran",
+    "aciklama": "Tip 1 ve 2 hasarı sonrası oluşan fibrinöz eksüda"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-EFFA9C4B",
+  "anki_guid": "uroAy#LEsD",
+  "upstream_nid": 1794673436899,
+  "status": "raw",
+  "text": "Yaşlanma ile birlikte akciğer elastik dokusunun kaybı ve göğüs duvarı kompliyansındaki değişimler sonucu {{c1::rezidüel hacim::Akciğer Hacmi}} artarken, vital kapasite azalma eğilimi gösterir.",
+  "spot": "Yaşlanma ile elastik doku kaybı akciğerin sönmesini zorlaştırır ve rezidüel hacmi artırır.",
+  "ayirici": [
+   {
+    "terim": "Vital Kapasite",
+    "aciklama": "Maksimum inspirasyon sonrası verilen maksimum hava hacmidir."
+   },
+   {
+    "terim": "Total Akciğer Kapasitesi",
+    "aciklama": "Rezidüel hacim ve vital kapasite toplamıdır."
+   }
+  ],
+  "kodlama": "Yaşlı = Elastikiyet az = Rezidüel hacim artış.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-F0CFBD7C",
+  "anki_guid": "q/$pV[:`7P",
+  "upstream_nid": 1794673436903,
+  "status": "raw",
+  "text": "Spirometre cihazı ile doğrudan ölçülemeyen akciğer hacimleri arasında yer alan {{c1::rezidüel hacim::Akciğer hacmi}} nedeniyle, total akciğer kapasitesi de spirometri ile belirlenemez.",
+  "spot": "Spirometre sadece akciğerlerden dışarı atılabilen havayı ölçebilir.",
+  "ayirici": [
+   {
+    "terim": "Ölçülebilenler",
+    "aciklama": "Tidal hacim, inspirasyon yedek hacmi, ekspirasyon yedek hacmi."
+   },
+   {
+    "terim": "Ölçülemeyenler",
+    "aciklama": "Rezidüel hacim, fonksiyonel rezidüel kapasite, total akciğer kapasitesi."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-920B42ED",
+  "anki_guid": "In~Yc1gfW4",
+  "upstream_nid": 1794673436907,
+  "status": "raw",
+  "text": "Maksimum bir ekspirasyonun ardından, akciğerlerde her zaman varlığını koruyan ve hiçbir şekilde dışarı atılamayan hava miktarına {{c1::rezidüel hacim::Akciğer hacmi}} denir.",
+  "spot": "Akciğerlerin kollaps olmasını engelleyen ve gaz değişiminin devamlılığını sağlayan hava rezervidir.",
+  "ayirici": [
+   {
+    "terim": "Rezidüel Hacim",
+    "aciklama": "Spirometre ile doğrudan ölçülemez."
+   },
+   {
+    "terim": "Fonksiyonel Rezidüel Kapasite",
+    "aciklama": "Rezidüel hacim + Ekspirasyon yedek hacmi."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-4D4394DB",
+  "anki_guid": "t?zr+1Qq/{",
+  "upstream_nid": 1794673437305,
+  "status": "raw",
+  "text": "İnspirasyonun gerçekleşebilmesi için intraplevral basıncın istirahat değerine kıyasla daha {{c1::negatif::Basınç değeri}} hale gelmesi ve akciğerlerin genişlemesi gerekir.",
+  "spot": "Negatif basınç artışı, transpulmoner basıncı artırarak alveollerin genişlemesini sağlar.",
+  "ayirici": [
+   {
+    "terim": "Alveoler basınç",
+    "aciklama": "İnspirasyonda atmosferik basıncın altına düşer"
+   },
+   {
+    "terim": "Ekspirasyon",
+    "aciklama": "Pasif bir süreçtir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-4891CE07",
+  "anki_guid": "q_m-Pm2Pa?",
+  "upstream_nid": 1794673437387,
+  "status": "raw",
+  "text": "Akciğer gelişimi sırasıyla psödoglandüler, kanaliküler, terminal kese ve {{c1::alveolar::Gelişim Evresi}} evrelerinden oluşur.",
+  "spot": "Akciğer maturasyonu, alveollerin oluşumu ve yüzey aktif madde sentezi ile tamamlanır.",
+  "ayirici": [
+   {
+    "terim": "Psödoglandüler",
+    "aciklama": "İlk evre, bez yapı"
+   },
+   {
+    "terim": "Kanaliküler",
+    "aciklama": "Vaskülarizasyon artışı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-19059D92",
+  "anki_guid": "dy|`:C=(K[",
+  "upstream_nid": 1794673442904,
+  "status": "raw",
+  "text": "Fonksiyonel rezidüel kapasite, ekspiratuvar rezerv volüm ile {{c1::rezidüel volüm::Akciğer Hacmi}} toplamından oluşur.",
+  "spot": "Normal bir ekspirasyon sonundaki akciğer hacmidir.",
+  "ayirici": [
+   {
+    "terim": "Vital kapasite",
+    "aciklama": "İnspiratuvar rezerv + Tidal + Ekspiratuvar rezerv"
+   },
+   {
+    "terim": "Total akciğer kapasitesi",
+    "aciklama": "Vital kapasite + Rezidüel volüm"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::02_Fizyoloji_Histo_Embriyo::07. Solunum Sistemi Fizyolojisi::01. Solunum Mekaniği, Akciğer Hacimleri, Kompliyans ve Sürfaktan",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

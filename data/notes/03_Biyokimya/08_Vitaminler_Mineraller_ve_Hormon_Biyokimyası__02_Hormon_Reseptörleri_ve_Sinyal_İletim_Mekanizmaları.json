@@ -1,0 +1,2754 @@
+[
+ {
+  "id": "TK-BIY-3FD004DD",
+  "anki_guid": "QZdb01AjOm",
+  "upstream_nid": 1793887954915,
+  "status": "raw",
+  "text": "Gq aracılı sinyal iletiminde sitozolik kalsiyum artışını takiben aktive olan ve hedef proteinleri fosforilleyen enzim {{c1::protein kinaz C::Moleküler yapı / Protein}}'dir.",
+  "spot": "IP3 aracılı Ca2+ artışı ve membran yerleşimli DAG, birlikte PKC'yi aktive ederek hücresel yanıtı oluşturur.",
+  "ayirici": [
+   {
+    "terim": "IP3",
+    "aciklama": "Kalsiyum kanalını açar"
+   },
+   {
+    "terim": "DAG",
+    "aciklama": "PKC aktivasyonu için kofaktördür"
+   },
+   {
+    "terim": "PKC",
+    "aciklama": "Serin/Treonin kinazdır"
+   }
+  ],
+  "kodlama": "Gq -> PLC -> Ca/DAG -> PKC (Alfabetik sıra: P-L-C'den P-K-C'ye).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-063DDAC4",
+  "anki_guid": "ewl|;9gRPa",
+  "upstream_nid": 1793889154843,
+  "status": "raw",
+  "text": "İnsülin reseptörlerinin duyarlılığını artırarak glukoz metabolizmasını destekleyen eser element {{c1::krom::Element}}tur.",
+  "spot": "Krom, kromodulin proteininin yapısına katılarak insülin sinyal iletimini ve glukoz alımını güçlendirir.",
+  "ayirici": [
+   {
+    "terim": "Çinko",
+    "aciklama": "İnsülinin pankreasta depolanması ve salınımı için gerekli olan metaldir."
+   },
+   {
+    "terim": "Bakır",
+    "aciklama": "Sitokrom c oksidaz ve lizil oksidaz gibi enzimlerin yapısında yer alır."
+   }
+  ],
+  "kodlama": "Krom = İnsülin reseptörünü 'parlatır' ve duyarlılaştırır.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas",
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-C6233DA0",
+  "anki_guid": "C?@)MS&KfK",
+  "upstream_nid": 1793897575330,
+  "status": "raw",
+  "text": "Protein kinaz A, cAMP tarafından aktive edilen bir serin/treonin kinaz olup, {{c1::inhibe edilmez::Düzenlenme}} aksine cAMP bağlanmasıyla aktif hale geçer.",
+  "spot": "Protein kinaz A, cAMP bağlanmasıyla aktif hale gelen bir serin/treonin kinazdır.",
+  "ayirici": [
+   {
+    "terim": "Protein kinaz C",
+    "aciklama": "Kalsiyum ve DAG ile aktive olur."
+   },
+   {
+    "terim": "Tirozin kinaz",
+    "aciklama": "Reseptör düzeyinde fosforilasyon yapar."
+   }
+  ],
+  "kodlama": "cAMP = PKA aktivasyonu.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-A3212DB9",
+  "anki_guid": "PVl.}}1/pf",
+  "upstream_nid": 1793897575355,
+  "status": "raw",
+  "text": "Tiroid hormonları, hücre içine girerek doğrudan {{c1::nükleer reseptör::Reseptör Tipi}} üzerinden gen transkripsiyonunu düzenleyen hormonlardır.",
+  "spot": "Steroid ve tiroid hormonları lipofilik oldukları için nükleer reseptörlere bağlanırlar.",
+  "ayirici": [
+   {
+    "terim": "İnsülin",
+    "aciklama": "Reseptör tirozin kinaz"
+   },
+   {
+    "terim": "ACTH",
+    "aciklama": "G-protein kenetli reseptör"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-388CF188",
+  "anki_guid": "t~6^v!UEJO",
+  "upstream_nid": 1793897591123,
+  "status": "raw",
+  "text": "Pankreas duktal adenokarsinomlarında en sık mutasyona uğrayan onkogen {{c1::K-ras::Patolojik bulgu / Gen / Tümör}}tir.",
+  "spot": "Sinyal iletim yolunda sürekli aktifleşme sağlayan mutasyon.",
+  "ayirici": [
+   {
+    "terim": "EGFR",
+    "aciklama": "Akciğer kanseri"
+   },
+   {
+    "terim": "BRCA-1",
+    "aciklama": "Meme/Over kanseri"
+   }
+  ],
+  "kodlama": "Pankreas = K-ras.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-4280754A",
+  "anki_guid": "O4ufFpz3Y:",
+  "upstream_nid": 1793897919418,
+  "status": "raw",
+  "text": "Steroid hormon sentezinde 21-hidroksilaz eksikliği, kortizol ve aldosteron sentezini azaltırken {{c1::17-hidroksiprogesteron::Ara Ürün}} birikimine neden olur.",
+  "spot": "Blokaj nedeniyle substratlar androjen yoluna kayar.",
+  "ayirici": [
+   {
+    "terim": "21-hidroksilaz eksikliği",
+    "aciklama": "Konjenital adrenal hiperplazi"
+   },
+   {
+    "terim": "Tuz kaybı",
+    "aciklama": "Aldosteron eksikliği"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-94650B53",
+  "anki_guid": "c?pD`m.oXk",
+  "upstream_nid": 1793898025338,
+  "status": "raw",
+  "text": "Aktif D vitamini olan kalsitriol, bağırsaklardan {{c1::Kalsiyum::Mineral}} emilimini artırarak serum seviyesini yükseltir.",
+  "spot": "Kalsitriol, nükleer reseptörüne bağlanarak kalsiyum bağlayıcı protein (kalbindin) sentezini indükler.",
+  "ayirici": [
+   {
+    "terim": "PTH",
+    "aciklama": "Böbrekte kalsiyum geri emilimini artırır"
+   },
+   {
+    "terim": "FGF-23",
+    "aciklama": "Fosfat atılımını artırır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-4BE4E7DA",
+  "anki_guid": "r/kH3r.Znk",
+  "upstream_nid": 1793898135303,
+  "status": "raw",
+  "text": "Tiroid hormonları, karaciğerde sentezlenen {{c1::seks hormon bağlayıcı globulin (SHBG)::Taşıyıcı Protein}} üretimini stimüle ederek dolaşımdaki serbest steroid hormon düzeylerini etkiler.",
+  "spot": "Tiroid hormonları hepatik gen ekspresyonunu modüle eder.",
+  "ayirici": [
+   {
+    "terim": "SHBG",
+    "aciklama": "Seks steroidlerini bağlar"
+   },
+   {
+    "terim": "İnsülin",
+    "aciklama": "SHBG'yi azaltır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-78E4C869",
+  "anki_guid": "O]JJ).X/Ql",
+  "upstream_nid": 1793898135339,
+  "status": "raw",
+  "text": "Granüloza hücrelerinde adenilil siklaz aktivitesini artırarak cAMP düzeyini yükselten hormon {{c1::FSH::Enzim / Metabolit / Molekül}}'dur.",
+  "spot": "FSH, granüloza hücrelerindeki Gs kenetli reseptörleri aracılığıyla cAMP artışı sağlayarak aromataz enzimini uyarır.",
+  "ayirici": [
+   {
+    "terim": "FSH",
+    "aciklama": "Granüloza hücresinde cAMP üzerinden aromatazı ve östrojen sentezini uyarır."
+   },
+   {
+    "terim": "LH",
+    "aciklama": "Teka hücresinde cAMP üzerinden kolesterolün androjene dönüşümünü uyarır."
+   }
+  ],
+  "kodlama": "FSH = Granüloza / Aromataz / Östrojen",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::04_Erkek_ve_Kadın_Üreme_Fizyolojisi",
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-97F3AB94",
+  "anki_guid": "c3oJm9~C`g",
+  "upstream_nid": 1793898233853,
+  "status": "raw",
+  "text": "Leptin sinyal iletimi, hücre içi sinyal yolunda {{c1::Janus kinaz (JAK)::Enzim Tipi}} ailesi üyelerini aktive ederek gerçekleşir.",
+  "spot": "JAK-STAT yolu üzerinden gen ekspresyonunu düzenler.",
+  "ayirici": [
+   {
+    "terim": "STAT",
+    "aciklama": "Sinyal dönüştürücü ve transkripsiyon aktivatörüdür"
+   },
+   {
+    "terim": "Leptin",
+    "aciklama": "Tokluk sinyali verir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::03_Merkezi_Sinir_Sistemi_ve_Otonom_Fizyoloji::03_Hipotalamus_Limbik_Sistem_Uyku_EEG_ve_Otonom_Sinir_Sistemi",
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-33FA9BEB",
+  "anki_guid": "x:y:NDMHp+",
+  "upstream_nid": 1793898522142,
+  "status": "raw",
+  "text": "Somatostatin; hipofizden büyüme hormonu salınımını baskılarken, pankreastan {{c1::İnsülin::Enzim / Metabolit / Molekül}} ve glukagon salınımını inhibe eder.",
+  "spot": "Somatostatin, geniş spektrumlu bir inhibitör hormon olarak birçok endokrin salgıyı baskılayıcı etki gösterir.",
+  "ayirici": [
+   {
+    "terim": "GHRH",
+    "aciklama": "Büyüme hormonu salınımını uyaran hipotalamik hormondur."
+   },
+   {
+    "terim": "İnsülin",
+    "aciklama": "Pankreastan salınan, kan şekerini düşüren temel hormondur."
+   }
+  ],
+  "kodlama": "Somatostatin = Her şeyi durduran fren.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-548D5714",
+  "anki_guid": "EW<UhZgn*k",
+  "upstream_nid": 1793898641990,
+  "status": "raw",
+  "text": "Sildenafil, düz kas hücrelerinde cGMP yıkımını engelleyerek {{c1::cGMP::İkinci Haberci}} düzeyini artırır ve vazodilatasyon sağlar.",
+  "spot": "cGMP artışı protein kinaz G aktivasyonu ile düz kas gevşemesine yol açar.",
+  "ayirici": [
+   {
+    "terim": "cAMP",
+    "aciklama": "Beta agonistlerle artar"
+   },
+   {
+    "terim": "Adenozin",
+    "aciklama": "Vazodilatatör bir nükleozid"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::03_Düz_Kas_ve_Kalp_Kası_Fizyolojisi",
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-60E7F42F",
+  "anki_guid": "iK88QA>(V0",
+  "upstream_nid": 1793900052160,
+  "status": "raw",
+  "text": "Somatostatin, adenilat siklazı inhibe eden {{c1::Gi::G proteini}} proteini üzerinden etki ederek hücre içi cAMP seviyesini düşürür.",
+  "spot": "Gi proteini adenilat siklazı inhibe ederek hücre içi cAMP düzeyini ve buna bağlı kinaz aktivitelerini azaltır.",
+  "ayirici": [
+   {
+    "terim": "Gs proteini",
+    "aciklama": "Adenilat siklazı aktive ederek cAMP seviyesini artırır."
+   },
+   {
+    "terim": "Gq proteini",
+    "aciklama": "Fosfolipaz C yolunu uyararak kalsiyum salınımını tetikler."
+   }
+  ],
+  "kodlama": "Gi = İnhibe eder (cAMP azalır)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::09_Gastrointestinal_Sistem_Fizyolojisi::01_GİS_Motilitesi_Enterik_Sinir_Sistemi_ve_GİS_Hormonları",
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-8EB843D7",
+  "anki_guid": "z#<FACe;9T",
+  "upstream_nid": 1793915064875,
+  "status": "raw",
+  "text": "Beta-1 adrenerjik reseptörlerin uyarılması, hücre içi {{c1::cAMP::Molekül}} düzeyini artırarak kalsiyum bağımlı kasılma gücünü yükseltir.",
+  "spot": "cAMP artışı, protein kinaz A üzerinden kalsiyum kanallarını fosforile ederek sarkoplazmik retikulumdan kalsiyum salınımını artırır.",
+  "ayirici": [
+   {
+    "terim": "Pozitif inotropi",
+    "aciklama": "Kasılma gücü artışı"
+   },
+   {
+    "terim": "Pozitif lusitropi",
+    "aciklama": "Gevşeme hızı artışı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::02_Hücre_Organelleri_Hücre_İskeleti_ve_Hücre_Döngüsü",
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-8A3851DD",
+  "anki_guid": "LwW(=Y[Fft",
+  "upstream_nid": 1793915148502,
+  "status": "raw",
+  "text": "Atrial natriüretik peptid (ANP), hedef dokularda {{c1::cGMP::İkinci Haberci}} üzerinden etki göstererek kan basıncını düşürücü ve natriüretik etkiler sergiler.",
+  "spot": "Atriyum gerilmesiyle salınan ANP, membranöz guanilat siklazı uyararak cGMP düzeyini artırır.",
+  "ayirici": [
+   {
+    "terim": "ADH",
+    "aciklama": "V2 reseptörü aracılığıyla cAMP üzerinden su geri emilimini artırır."
+   },
+   {
+    "terim": "Aldosteron",
+    "aciklama": "Hücre içi reseptörlerle genomik düzeyde sodyum emilimini artırır."
+   }
+  ],
+  "kodlama": "ANP ve NO -> İkisi de cGMP kullanır",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-59375BD0",
+  "anki_guid": "N!gr[Kv`.>",
+  "upstream_nid": 1793916371452,
+  "status": "raw",
+  "text": "Membranlarda bulunan {{c1::fosfatidilinositol-4,5-bifosfat::Enzim / Metabolit / Molekül}}, {{c2::fosfolipaz C::Enzim / Metabolit / Molekül}} tarafından hidrolize edilerek ikinci haberci olan {{c3::inozitol-1,4,5-trifosfat::İkinci haberci}} ve {{c4::diaçilgliserol::İkinci haberci}} moleküllerini üretir.",
+  "spot": "IP3 endoplazmik retikulumdan kalsiyum salınımını tetiklerken, DAG protein kinaz C'yi aktive eder.",
+  "ayirici": [
+   {
+    "terim": "Gq proteini",
+    "aciklama": "Fosfolipaz C'yi aktive eden sinyal iletim proteinidir."
+   },
+   {
+    "terim": "Kalsiyum-Kalmodulin",
+    "aciklama": "Hücresel sinyal iletiminde kompleks oluşturan yapıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-1EFDB3CA",
+  "anki_guid": "CT=C.WhTL#",
+  "upstream_nid": 1793916371524,
+  "status": "raw",
+  "text": "Protein kinaz C aktivasyonu için {{c1::kalsiyum::İyon}} ve {{c2::diaçilgliserol::İkinci haberci}} gereklidir.",
+  "spot": "Bu iki molekül, kinazın membranla etkileşimini ve katalitik aktivitesini artırarak hücre içi sinyal iletimini sağlar.",
+  "ayirici": [
+   {
+    "terim": "Kalmodulin",
+    "aciklama": "Kalsiyum bağlayıcı bir protein olup enzim aktivitelerini düzenler."
+   },
+   {
+    "terim": "Gq proteini",
+    "aciklama": "Fosfolipaz C'yi aktive eden G proteinidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-A1BD4C2A",
+  "anki_guid": "L;P?k{9g:E",
+  "upstream_nid": 1793916461470,
+  "status": "raw",
+  "text": "Hormona duyarlı lipaz, depolanmış triaçilgliserollerin mobilizasyonunu başlatır ve bu süreç {{c1::cAMP bağımlı protein kinaz::Moleküler yapı / Protein}} tarafından aktive edilir.",
+  "spot": "Hormona duyarlı lipaz, cAMP sinyaliyle aktive olarak depolanmış yağ asitlerinin enerji için salınımını sağlar.",
+  "ayirici": [
+   {
+    "terim": "Lipoprotein Lipaz",
+    "aciklama": "Damar endotelinde şilomikron ve VLDL'yi yıkar."
+   },
+   {
+    "terim": "Pankreatik Lipaz",
+    "aciklama": "İnce bağırsakta diyet yağlarını sindirir."
+   }
+  ],
+  "kodlama": "cAMP artışı = Lipoliz (Açlık durumu)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-C026B651",
+  "anki_guid": "Lh@X>D>m):",
+  "upstream_nid": 1793916516294,
+  "status": "raw",
+  "text": "Hücre içi sıvıda en düşük konsantrasyona sahip olan element {{c1::kalsiyum::Element}}tur.",
+  "spot": "Kalsiyum, hücre içi sinyal iletiminde kritik rol oynadığı için sitozolde çok düşük tutulur.",
+  "ayirici": [
+   {
+    "terim": "Potasyum",
+    "aciklama": "Hücre içinde en yüksek konsantrasyona sahip olan temel katyondur."
+   },
+   {
+    "terim": "Sodyum",
+    "aciklama": "Hücre dışı sıvıda en yüksek konsantrasyona sahip olan temel katyondur."
+   }
+  ],
+  "kodlama": "Kalsiyum = Hücre içi sinyal, dışarıda yüksek.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-D4084C8A",
+  "anki_guid": "p~/*Pse2rL",
+  "upstream_nid": 1793917046882,
+  "status": "raw",
+  "text": "Adenomatöz polipozis koli geninin kodladığı {{c1::APC::Enzim / Metabolit / Molekül}} proteini, WNT sinyal yolağını antagonize ederek hücre büyümesini baskılar.",
+  "spot": "APC proteini, beta-katenini yıkan kompleksi aktive ederek hücre bölünmesini uyaran WNT yolağını durdurur.",
+  "ayirici": [
+   {
+    "terim": "TP53",
+    "aciklama": "DNA hasarında hücre döngüsünü G1 evresinde durduran ana tümör baskılayıcı gen."
+   },
+   {
+    "terim": "RB",
+    "aciklama": "E2F transkripsiyon faktörünü bağlayarak hücrenin S fazına geçişini engelleyen gen."
+   }
+  ],
+  "kodlama": "APC mutasyonu = Kolon kanseri ve polipozis.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-51D65EA6",
+  "anki_guid": "oOZE&mdy[=",
+  "upstream_nid": 1793917502784,
+  "status": "raw",
+  "text": "Adenilat siklaz enzimi, ATP'yi {{c1::cAMP::İkincil Haberci}} molekülüne dönüştürerek hücre içi sinyal iletimini başlatır.",
+  "spot": "cAMP, protein kinaz A'yı (PKA) aktive ederek hedef proteinlerin fosforilasyonunu sağlar.",
+  "ayirici": [
+   {
+    "terim": "cAMP",
+    "aciklama": "Adenilat siklaz ürünü"
+   },
+   {
+    "terim": "cGMP",
+    "aciklama": "Guanilat siklaz ürünü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-2159B0B8",
+  "anki_guid": "hoeSWY&sqP",
+  "upstream_nid": 1793917502805,
+  "status": "raw",
+  "text": "Ras proteini, GTP bağlı formunda aktif olan ve {{c1::MAP kinaz::Enzim}} yolağını tetikleyen küçük bir G-proteinidir.",
+  "spot": "Ras proteini GTP bağlandığında aktifleşerek hücre içi sinyal yollarını tetikleyen bir onkogendir.",
+  "ayirici": [
+   {
+    "terim": "Rho",
+    "aciklama": "Hücre iskeleti ve migrasyonu düzenleyen G-proteini."
+   },
+   {
+    "terim": "Rab",
+    "aciklama": "Veziküler taşıma ve hücre içi trafiği düzenler."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-D8A5DE91",
+  "anki_guid": "K@yGqUhTtP",
+  "upstream_nid": 1793917502826,
+  "status": "raw",
+  "text": "Somatostatin, adenilat siklazı {{c1::inhibe ederek::Etki Mekanizması}} cAMP düzeylerini düşüren bir inhibitör hormondur.",
+  "spot": "Somatostatin, adenilat siklazı inhibe ederek cAMP düzeyini düşüren evrensel bir inhibitör hormondur.",
+  "ayirici": [
+   {
+    "terim": "GHRH",
+    "aciklama": "Adenilat siklazı aktive ederek cAMP artırır."
+   },
+   {
+    "terim": "Dopamin",
+    "aciklama": "Prolaktin salgısını inhibe eden temel faktördür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::09_Gastrointestinal_Sistem_Fizyolojisi::01_GİS_Motilitesi_Enterik_Sinir_Sistemi_ve_GİS_Hormonları",
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-E86F9B60",
+  "anki_guid": "gF=9e>;Sb5",
+  "upstream_nid": 1793917502836,
+  "status": "raw",
+  "text": "İnositol trifosfat (IP3) ve {{c1::diasilgliserol (DAG)::İkincil Haberci}} molekülleri, fosfolipaz C aktivasyonu sonucu oluşur.",
+  "spot": "IP3 endoplazmik retikulumdan kalsiyum salınımını tetiklerken, DAG protein kinaz C'yi aktive eder.",
+  "ayirici": [
+   {
+    "terim": "IP3",
+    "aciklama": "Kalsiyum mobilizasyonu"
+   },
+   {
+    "terim": "DAG",
+    "aciklama": "Protein kinaz C aktivasyonu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-8A473294",
+  "anki_guid": "Pp+<G6{A@b",
+  "upstream_nid": 1793917502868,
+  "status": "raw",
+  "text": "Guanilat siklaz enzimi, GTP'yi {{c1::cGMP::İkincil Haberci}} molekülüne dönüştürerek sinyal iletimini sağlar.",
+  "spot": "cGMP, özellikle düz kas gevşemesi ve görme sinyallerinde kritik rol oynayan bir ikincil habercidir.",
+  "ayirici": [
+   {
+    "terim": "cGMP",
+    "aciklama": "Guanilat siklaz ürünü"
+   },
+   {
+    "terim": "cAMP",
+    "aciklama": "Adenilat siklaz ürünü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-CB28DB72",
+  "anki_guid": "oNx)QTNBfE",
+  "upstream_nid": 1793917502890,
+  "status": "raw",
+  "text": "İnsülin reseptör substratı (IRS) proteinleri, insülin sinyal yolağında {{c1::fosforilasyon::Biyokimyasal İşlem}} sonrası sinyali ileten adaptör moleküllerdir.",
+  "spot": "IRS proteinleri, insülin reseptörünün tirozin kinaz aktivitesi ile aktive edilir.",
+  "ayirici": [
+   {
+    "terim": "IRS",
+    "aciklama": "İnsülin sinyal iletimi"
+   },
+   {
+    "terim": "JAK",
+    "aciklama": "Sitokin sinyal iletimi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas",
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-DC65949F",
+  "anki_guid": "dvUBz-tmS",
+  "upstream_nid": 1793917523034,
+  "status": "raw",
+  "text": "Retinoik asit reseptörleri, steroid hormon reseptörlerine benzer şekilde doğrudan {{c1::Çekirdek::Hücre organeli}} içine yerleşerek gen transkripsiyonunu düzenler.",
+  "spot": "Ligand bağlandığında reseptör-DNA kompleksi oluşarak spesifik genlerin ekspresyonunu etkiler.",
+  "ayirici": [
+   {
+    "terim": "Retinoik Asit",
+    "aciklama": "Epitel doku üzerinde farklılaşma etkisi gösterir."
+   },
+   {
+    "terim": "Reseptör Tipi",
+    "aciklama": "Nükleer reseptör ailesi."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-80728A55",
+  "anki_guid": "L0ChK-pGv1",
+  "upstream_nid": 1793917552298,
+  "status": "raw",
+  "text": "Sinyal iletimi sırasında tek bir hormon molekülünün çok sayıda enzim basamağını aktive ederek etkiyi katlamasına {{c1::amplifikasyon::Biyokimyasal süreç}} denir.",
+  "spot": "Amplifikasyon, tek bir sinyalin enzim kaskadları ile binlerce kat güçlendirilerek yanıt oluşturulmasıdır.",
+  "ayirici": [
+   {
+    "terim": "Reseptör desensitizasyonu",
+    "aciklama": "Sinyal şiddetinin zamanla azalması."
+   },
+   {
+    "terim": "Fosforilasyon",
+    "aciklama": "Sinyal iletiminde protein aktivitesini değiştiren temel süreç."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-A47F6681",
+  "anki_guid": "NCaIW@0GcX",
+  "upstream_nid": 1793917552373,
+  "status": "raw",
+  "text": "Atrial natriüretik faktör (ANF), reseptör olarak {{c1::membran bağlı guanilil siklaz::Enzim / Metabolit / Molekül}} kullanır.",
+  "spot": "Bu reseptör aktivasyonu ile hücre içi cGMP artar ve düz kas gevşemesi ile natriürez sağlanır.",
+  "ayirici": [
+   {
+    "terim": "NO",
+    "aciklama": "Sitozolik guanilil siklaz."
+   },
+   {
+    "terim": "ANF",
+    "aciklama": "Membran bağlı guanilil siklaz."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-6A1420B4",
+  "anki_guid": "igd(?C/K/x",
+  "upstream_nid": 1793917552396,
+  "status": "raw",
+  "text": "Reseptörün uzun süreli uyarılması sonucu hücrenin hormona verdiği yanıtın azalmasına {{c1::desensitizasyon::Biyokimyasal süreç}} denir.",
+  "spot": "Bu durum genellikle reseptörün fosforillenmesi veya internalizasyonu ile gerçekleşir.",
+  "ayirici": [
+   {
+    "terim": "Amplifikasyon",
+    "aciklama": "Sinyalin güçlenmesi."
+   },
+   {
+    "terim": "Kooperativite",
+    "aciklama": "Bağlanma afinitesinin artışı."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-C3F55B76",
+  "anki_guid": "H<Wa]{[oO3",
+  "upstream_nid": 1793917571801,
+  "status": "raw",
+  "text": "Seks hormon bağlayıcı globulin (SHBG) düzeyleri {{c1::hipertiroidizm::Endokrin hastalık}} ve östrojen kullanımı ile artarken, {{c2::obezite::Metabolik durum}} ve androjen fazlalığında azalır.",
+  "spot": "SHBG, dolaşımdaki testosteron ve östradiolün biyoyararlanımını düzenleyen ana taşıyıcı proteindir.",
+  "ayirici": [
+   {
+    "terim": "Kortikosteroidler",
+    "aciklama": "SHBG düzeyini düşürebilir"
+   },
+   {
+    "terim": "İnsülin",
+    "aciklama": "SHBG sentezini baskılayabilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-076B1DE5",
+  "anki_guid": "l=4#?oeI0W",
+  "upstream_nid": 1793917571812,
+  "status": "raw",
+  "text": "Nükleer reseptörler üzerinden etki eden hormonlar, DNA üzerindeki {{c1::hormon response element (HRE)::Genetik bölge}} dizilerine bağlanarak transkripsiyonu düzenler.",
+  "spot": "Bu reseptörler genellikle ligand bağlandığında dimerleşerek (homo veya hetero) gen ekspresyonunu modüle eder.",
+  "ayirici": [
+   {
+    "terim": "Retinoik asit reseptörü",
+    "aciklama": "Retinoit X reseptörü ile heterodimer oluşturur"
+   },
+   {
+    "terim": "Vitamin D reseptörü",
+    "aciklama": "VDR-RXR heterodimeri ile çalışır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-EFF7AA2A",
+  "anki_guid": "EeV)^djwiC",
+  "upstream_nid": 1793917612616,
+  "status": "raw",
+  "text": "Steroid hormon reseptörleri, ligand bağlandıktan sonra {{c1::dimerizasyon::Moleküler olay}} geçirerek aktif hale gelir.",
+  "spot": "Steroid reseptörleri ligand bağlandıktan sonra dimerleşerek DNA'ya bağlanır.",
+  "ayirici": [
+   {
+    "terim": "G-protein reseptörleri",
+    "aciklama": "İkinci haberci sistemleri (cAMP/IP3) kullanır."
+   },
+   {
+    "terim": "Tirozin kinaz reseptörleri",
+    "aciklama": "Fosforilasyon ile sinyal iletir."
+   }
+  ],
+  "kodlama": "Dimer = İki parça birleşir, genetik şifreyi okur.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-06A6636A",
+  "anki_guid": "Q(b$r#-8Oc",
+  "upstream_nid": 1793917631879,
+  "status": "raw",
+  "text": "Steroid hormonların hedef hücredeki reseptörleri genellikle {{c1::nükleus::Hücre Yapısı}} içinde yer alır.",
+  "spot": "Steroidler lipofilik oldukları için hücre membranını doğrudan geçer ve transkripsiyonu düzenler.",
+  "ayirici": [
+   {
+    "terim": "Reseptör-ligand kompleksi",
+    "aciklama": "DNA'ya bağlanarak gen ekspresyonunu değiştirir."
+   },
+   {
+    "terim": "Etki süresi",
+    "aciklama": "Protein sentezi gerektirdiği için uzundur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-5A1984FE",
+  "anki_guid": "BH&)L5`F%a",
+  "upstream_nid": 1793917646899,
+  "status": "raw",
+  "text": "İnsülin reseptörünün aktivasyonu sonucu hücre içinde fosforile edilen ve sinyal iletiminde rol oynayan temel protein {{c1::IRS::Protein}} olarak adlandırılır.",
+  "spot": "İnsülin reseptörünün beta alt birimindeki tirozin kinaz aktivitesi, IRS proteinlerini fosforile ederek downstream sinyal yolaklarını tetikler.",
+  "ayirici": [
+   {
+    "terim": "IRS",
+    "aciklama": "İnsülin reseptör substratı."
+   },
+   {
+    "terim": "MAPK",
+    "aciklama": "İnsülinin büyüme ve proliferasyon etkilerinden sorumludur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas",
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-092B7337",
+  "anki_guid": "t480S-.}?k",
+  "upstream_nid": 1793917646921,
+  "status": "raw",
+  "text": "İnsülin, hücre içi {{c1::fosfodiesteraz::Enzim / Metabolit / Molekül}} enzimini aktive ederek cAMP düzeylerini düşürür.",
+  "spot": "cAMP'nin yıkılması, protein kinaz A (PKA) aktivitesini azaltarak insülinin anabolik etkilerini destekler.",
+  "ayirici": [
+   {
+    "terim": "Fosfodiesteraz",
+    "aciklama": "cAMP'yi 5'-AMP'ye çevirir."
+   },
+   {
+    "terim": "Adenilat Siklaz",
+    "aciklama": "cAMP sentezinden sorumludur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::04_Özel_Duyu_Organları_Fizyolojisi::01_Görme_Fizyolojisi_Retina_Fototransdüksiyon_ve_Görme_Yolları",
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-8E924B26",
+  "anki_guid": "b&CK+c*Otu",
+  "upstream_nid": 1793917647022,
+  "status": "raw",
+  "text": "İnsülin reseptörünün down-regülasyonu, yüksek insülin düzeylerinde reseptörlerin {{c1::lizozom::Organel}} içinde yıkılması ile gerçekleşir.",
+  "spot": "Bu mekanizma, hücrenin aşırı hormonal uyarıya karşı duyarlılığını azaltan bir geri bildirim sistemidir.",
+  "ayirici": [
+   {
+    "terim": "Down-regülasyon",
+    "aciklama": "Reseptör sayısının azalması."
+   },
+   {
+    "terim": "Up-regülasyon",
+    "aciklama": "Reseptör sayısının artması."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::02_Hücre_Organelleri_Hücre_İskeleti_ve_Hücre_Döngüsü",
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-36DBDF6A",
+  "anki_guid": "v77QHP,?A/",
+  "upstream_nid": 1793917686171,
+  "status": "raw",
+  "text": "İnsülin sinyal yolunda, reseptörün otofosforilasyonunu takiben aktive olan {{c1::IRS-1::Protein}}, hücre içi glukoz alımını düzenleyen anahtar moleküldür.",
+  "spot": "İnsülin reseptörü aktive olduğunda IRS-1 fosforillenerek hücre içi sinyal kaskadını başlatır.",
+  "ayirici": [
+   {
+    "terim": "GLUT4",
+    "aciklama": "İnsülin sinyaliyle hücre yüzeyine taşınan glukoz taşıyıcısı."
+   },
+   {
+    "terim": "PI3K",
+    "aciklama": "IRS-1 tarafından aktive edilen ve glukoz alımını düzenleyen yolak."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas",
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-2807C564",
+  "anki_guid": "o3m;(%D0>T",
+  "upstream_nid": 1793918411861,
+  "status": "raw",
+  "text": "Enterotoksijenik E. coli (ETEC) suşlarının ürettiği ısıya duyarlı (LT) toksin, intrasellüler {{c1::cAMP::İkincil haberci}} düzeyini artırarak sulu ishale yol açar.",
+  "spot": "LT toksini adenilat siklazı aktive eder; ST toksini ise cGMP düzeyini artırır.",
+  "ayirici": [
+   {
+    "terim": "ETEC",
+    "aciklama": "Turist ishali (Traveler's diarrhea)"
+   },
+   {
+    "terim": "Mekanizma",
+    "aciklama": "Kolera toksinine benzer etki"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-35A691E7",
+  "anki_guid": "fOU,EMt&!M",
+  "upstream_nid": 1793959244433,
+  "status": "raw",
+  "text": "Alfa-2 adrenerjik reseptörler {{c1::Gi::G Proteini}} tipi protein ile kenetli olup, adenilat siklaz aktivitesini baskılayarak cAMP düzeyini düşürür.",
+  "spot": "Alfa-2 reseptörleri Gi üzerinden adenilat siklazı inhibe ederek cAMP düzeyini düşürür.",
+  "ayirici": [
+   {
+    "terim": "Alfa-1",
+    "aciklama": "Gq üzerinden fosfolipaz C'yi aktive ederek kalsiyum artırır."
+   },
+   {
+    "terim": "Beta-1",
+    "aciklama": "Gs üzerinden adenilat siklazı aktive ederek cAMP artırır."
+   }
+  ],
+  "kodlama": "Alfa-2 = Gi (İnhibitör), cAMP'yi azaltır.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-DA739CF7",
+  "anki_guid": "e|$u<o.8bx",
+  "upstream_nid": 1793959244507,
+  "status": "raw",
+  "text": "Muskarinik M2 reseptörleri, kalp dokusunda {{c1::Gi::G Proteini}} proteini üzerinden adenilat siklazı inhibe ederek negatif kronotropik etki gösterir.",
+  "spot": "M2 reseptörleri Gi üzerinden adenilat siklazı inhibe ederek kalp hızını yavaşlatır.",
+  "ayirici": [
+   {
+    "terim": "M1",
+    "aciklama": "Gq üzerinden fosfolipaz C'yi aktive eder."
+   },
+   {
+    "terim": "M3",
+    "aciklama": "Gq üzerinden düz kas kasılması ve salgı artışı yapar."
+   }
+  ],
+  "kodlama": "M2 = Gi, kalpte negatif kronotropik etki.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::05_Kardiyovasküler_Sistem_Fizyolojisi::01_Kalp_Aksiyon_Potansiyeli_İleti_Sistemi_ve_EKG",
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-3F4D3A52",
+  "anki_guid": "fl@qx)T<[n",
+  "upstream_nid": 1793959244581,
+  "status": "raw",
+  "text": "P2Y12 reseptörleri, {{c1::Gi::G Proteini}} proteini ile kenetli olup trombosit agregasyonunda kritik bir rol oynar.",
+  "spot": "P2Y12 reseptörleri Gi üzerinden cAMP'yi düşürerek trombosit agregasyonunu kolaylaştırır.",
+  "ayirici": [
+   {
+    "terim": "GP IIb/IIIa",
+    "aciklama": "Fibrinojen bağlanmasını sağlayan son ortak yoldur."
+   },
+   {
+    "terim": "COX-1",
+    "aciklama": "Tromboksan A2 sentezini sağlayan enzimdir."
+   }
+  ],
+  "kodlama": "P2Y12 = ADP reseptörü, Gi ile agregasyonu artırır.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-6BF16B87",
+  "anki_guid": "PITDVQ}B;>",
+  "upstream_nid": 1793959244617,
+  "status": "raw",
+  "text": "Dopamin D1 reseptörleri, {{c1::Gs::G Proteini}} proteini ile kenetli olup adenilat siklaz aktivasyonu üzerinden vasküler düz kaslarda gevşeme yapar.",
+  "spot": "D1 reseptörleri Gs üzerinden adenilat siklazı aktive ederek cAMP artışı ile vazodilatasyon yapar.",
+  "ayirici": [
+   {
+    "terim": "D2",
+    "aciklama": "Gi üzerinden adenilat siklazı inhibe eder."
+   },
+   {
+    "terim": "Alfa-1",
+    "aciklama": "Gq üzerinden vazokonstriksiyon yapar."
+   }
+  ],
+  "kodlama": "D1 = Gs, cAMP artışı, düz kas gevşemesi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::03_Düz_Kas_ve_Kalp_Kası_Fizyolojisi",
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-82A9B9FF",
+  "anki_guid": "NP*_(QSXGQ",
+  "upstream_nid": 1793959257929,
+  "status": "raw",
+  "text": "Gq proteinine kenetli reseptörlerin aktivasyonu, fosfolipaz C üzerinden {{c1::IP3 ve DAG::İkinci haberci}} oluşumunu tetikler.",
+  "spot": "Gq proteinleri fosfolipaz C'yi aktive ederek IP3 ve DAG üzerinden kalsiyum salınımını tetikler.",
+  "ayirici": [
+   {
+    "terim": "Gs",
+    "aciklama": "Adenilat siklazı aktive ederek cAMP düzeyini artırır."
+   },
+   {
+    "terim": "Gi",
+    "aciklama": "Adenilat siklazı inhibe ederek cAMP düzeyini düşürür."
+   }
+  ],
+  "kodlama": "Gq = PLC = IP3/DAG = Kalsiyum artışı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-64BE2D61",
+  "anki_guid": "e*SXr<ao]H",
+  "upstream_nid": 1793959258181,
+  "status": "raw",
+  "text": "Eritropoetin ve sitokin reseptörleri, kendi bünyelerinde kinaz aktivitesi taşımazlar ancak {{c1::JAK-STAT::Sinyal yolu}} yolağını aktive ederler.",
+  "spot": "Bu reseptörler, ligand bağlandığında sitoplazmik tirozin kinazları (JAK) aktive ederek sinyal iletimini sağlar.",
+  "ayirici": [
+   {
+    "terim": "İnsülin reseptörü",
+    "aciklama": "İntrinsik tirozin kinaz aktivitesi var"
+   },
+   {
+    "terim": "G proteinli reseptörler",
+    "aciklama": "İkinci haberci üzerinden"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-9522308B",
+  "anki_guid": "F/6qnbZEuj",
+  "upstream_nid": 1793959472298,
+  "status": "raw",
+  "text": "Bronş düz kaslarında gevşemeye neden olan {{c1::beta-2::İlaç / Reseptör / Etki}} reseptörleri, {{c2::Gs::Protein}} proteini üzerinden cAMP artışı ile etki eder.",
+  "spot": "Gs proteini üzerinden adenilat siklazı aktive ederek cAMP seviyesini artırır ve gevşeme sağlar.",
+  "ayirici": [
+   {
+    "terim": "Gi proteini",
+    "aciklama": "Adenilat siklazı inhibe ederek hücre içi cAMP'yi düşürür."
+   },
+   {
+    "terim": "Gq proteini",
+    "aciklama": "Fosfolipaz C'yi aktive ederek IP3/DAG yolunu çalıştırır."
+   }
+  ],
+  "kodlama": "Beta-2 = Gs = Bronşlarda gevşeme.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-3EC7B459",
+  "anki_guid": "k#Io1b+xOE",
+  "upstream_nid": 1793959613194,
+  "status": "raw",
+  "text": "Anjiyotensin II'nin {{c1::AT1::İlaç / Reseptör / Etki}} reseptörü üzerinden gösterdiği etkiler arasında vazokonstrüksiyon ve aldosteron salınımı yer alırken, {{c2::AT2::İlaç / Reseptör / Etki}} reseptörü vazodilatasyon ve anti-proliferatif etki gösterir.",
+  "spot": "AT1 reseptörü Gq proteini üzerinden IP3/DAG yolağını aktive ederek vazokonstrüksiyon yapar.",
+  "ayirici": [
+   {
+    "terim": "AT2 reseptörü",
+    "aciklama": "Vazodilatasyon ve anti-proliferatif etki gösteren karşıt reseptördür."
+   },
+   {
+    "terim": "Mas reseptörü",
+    "aciklama": "Anjiyotensin 1-7 üzerinden vazodilatasyon yapan reseptördür."
+   }
+  ],
+  "kodlama": "AT1 = '1' numara (vazokonstrüksiyon), AT2 = '2'nci planda (vazodilatasyon).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::08_Böbrek_ve_Sıvı_Elektrolit_Fizyolojisi::02_Tübüler_Reabsorpsiyon_Sekresyon_ve_İdrarın_Konsantrasyonu",
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-B478F2F0",
+  "anki_guid": "CkXPX}nYJW",
+  "upstream_nid": 1793959613259,
+  "status": "raw",
+  "text": "Anjiyotensin II'nin hücre içi sinyal iletiminde {{c1::fosfolipaz C::İlaç / Reseptör / Etki}} aktivasyonu sonucu {{c2::IP3 ve DAG::Molekül}} oluşumu gerçekleşir.",
+  "spot": "Fosfolipaz C aktivasyonu ile IP3 ve DAG oluşarak hücre içi kalsiyum artar.",
+  "ayirici": [
+   {
+    "terim": "cAMP",
+    "aciklama": "Beta reseptör uyarımı ile oluşan ikincil habercidir."
+   },
+   {
+    "terim": "cGMP",
+    "aciklama": "Nitrik oksit ile oluşan vazodilatör habercidir."
+   }
+  ],
+  "kodlama": "Gq = 'G'idip 'Q' (IP3/DAG) üretir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-29A78A83",
+  "anki_guid": "d+c&[vI(4s",
+  "upstream_nid": 1793959841860,
+  "status": "raw",
+  "text": "Endotel hücrelerinden salgılanan {{c1::nitrik oksit (NO)::Molekül}}, damar düz kasında guanilat siklazı aktive ederek vazodilatasyon sağlar.",
+  "spot": "Guanilat siklazı aktive edip cGMP düzeyini artırarak düz kas gevşemesi sağlar.",
+  "ayirici": [
+   {
+    "terim": "Asetilkolin",
+    "aciklama": "Endotelden NO salınımını tetikleyerek dolaylı vazodilatasyon yapar."
+   },
+   {
+    "terim": "Nitrogliserin",
+    "aciklama": "Dışarıdan NO vererek doğrudan vazodilatasyon sağlar."
+   }
+  ],
+  "kodlama": "NO = Nitrik Oksit = cGMP = Gevşeme.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::03_Düz_Kas_ve_Kalp_Kası_Fizyolojisi",
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-29DACC50",
+  "anki_guid": "M8#h1dg/or",
+  "upstream_nid": 1793960223126,
+  "status": "raw",
+  "text": "Santral sinir sisteminde yer alan {{c1::kannabinoid-1::İlaç / Reseptör / Etki}} reseptörleri, adenilat siklaz aktivitesini inhibe eden G protein kenetlenmesine sahiptir.",
+  "spot": "CB1 reseptör aktivasyonu Gi proteini aracılığıyla adenilat siklaz enzimini inhibe eder ve hücre içi siklik AMP seviyesini düşürür.",
+  "ayirici": [
+   {
+    "terim": "CB1",
+    "aciklama": "SSS ve periferde yaygın"
+   },
+   {
+    "terim": "CB2",
+    "aciklama": "Esas olarak immün sistem hücrelerinde bulunur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-3426B3F5",
+  "anki_guid": "vhp3i{*zV/",
+  "upstream_nid": 1794052299547,
+  "status": "raw",
+  "text": "Gs proteini kenetli reseptörlerin aktivasyonu sonucunda sitoplazmada ikincil haberci olarak {{c1::cAMP::İkincil Haberci}} sentezi artar.",
+  "spot": "Gs proteinleri adenilat siklazı aktive ederek hücre içi cAMP düzeyini artırır.",
+  "ayirici": [
+   {
+    "terim": "Gs",
+    "aciklama": "Adenilat siklaz artışı"
+   },
+   {
+    "terim": "Gi",
+    "aciklama": "Adenilat siklaz azalışı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-B1292A8E",
+  "anki_guid": "lH8_tfQYdb",
+  "upstream_nid": 1794052328798,
+  "status": "raw",
+  "text": "{{c1::Gs::Reseptör Sinyal Mekanizması}} proteinine kenetli reseptörler sitoplazmik {{c2::adenilat siklaz::Fizyolojik mekanizma / Yapı}} enzimini aktive ederek hücre içi ikincil haberci seviyesini artırır.",
+  "spot": "Gs proteinleri adenilat siklazı uyararak ATP'yi cAMP'ye dönüştürür ve PKA aktivasyonunu sağlar.",
+  "ayirici": [
+   {
+    "terim": "",
+    "aciklama": "Gi proteini adenilat siklazı inhibe eder."
+   },
+   {
+    "terim": "",
+    "aciklama": "Gq proteini fosfolipaz C'yi aktive eder."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-99286C62",
+  "anki_guid": "p_#W/75$cm",
+  "upstream_nid": 1794052328819,
+  "status": "raw",
+  "text": "{{c1::Atriyal natriüretik peptid (ANP)::Moleküler dizi / Yapı}} ve BNP, hücre içi etkilerini {{c2::guanilat siklaz::Fizyolojik mekanizma / Yapı}} enzimini aktive ederek siklik GMP üzerinden gösterir.",
+  "spot": "Partiküler guanilat siklaz aktivasyonu ile oluşan sGMP, düz kas gevşemesine ve vazodilatasyona yol açar.",
+  "ayirici": [
+   {
+    "terim": "ANP/BNP",
+    "aciklama": "Membranöz guanilat siklaz"
+   },
+   {
+    "terim": "NO",
+    "aciklama": "Sitozolik guanilat siklaz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-F7E2666E",
+  "anki_guid": "Bsn^-D_6d/",
+  "upstream_nid": 1794052328836,
+  "status": "raw",
+  "text": "Gq proteinine bağlı {{c1::alfa-1 adrenergic::Fizyolojik mekanizma / Yapı}} reseptörü uyarısı, fosfolipaz C'yi aktive ederek {{c2::IP3 ve DAG::İkincil Haberci}} oluşumunu tetikler.",
+  "spot": "Alfa-1 reseptör uyarısı Gq üzerinden hücre içi kalsiyum artışına neden olur.",
+  "ayirici": [
+   {
+    "terim": "Alfa-2",
+    "aciklama": "Gi üzerinden cAMP düzeyini azaltan reseptör."
+   },
+   {
+    "terim": "Beta-1",
+    "aciklama": "Gs üzerinden cAMP düzeyini artıran reseptör."
+   }
+  ],
+  "kodlama": "Alfa-1 = Gq = Kasılma.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-C20FD089",
+  "anki_guid": "P-:ovk<(}I",
+  "upstream_nid": 1794052328845,
+  "status": "raw",
+  "text": "Endotel kaynaklı relaksasyon faktörü olan {{c1::nitrik oksit (NO)::Mediyatör}} hücre içine girerek {{c2::sitozolik guanilat siklaz::Fizyolojik mekanizma / Yapı}} enzimini aktive eder.",
+  "spot": "NO, guanilat siklazı aktive ederek cGMP üzerinden düz kas gevşemesini sağlar.",
+  "ayirici": [
+   {
+    "terim": "Adenilat siklaz",
+    "aciklama": "cAMP üzerinden çalışan Gs yolağı."
+   },
+   {
+    "terim": "Fosfodiesteraz",
+    "aciklama": "cGMP'yi yıkarak etkisini sonlandıran enzim."
+   }
+  ],
+  "kodlama": "NO = cGMP = Vazodilatasyon.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-08D7932A",
+  "anki_guid": "t0x/&0*z{a",
+  "upstream_nid": 1794052328863,
+  "status": "raw",
+  "text": "{{c1::Glukagon::Fizyolojik mekanizma / Yapı}} ve epinefrin hormonları beta reseptörleri aracılığıyla {{c2::Gs protein::Reseptör Kenetlenmesi}} ile kenetlenerek adenilat siklazı uyarır.",
+  "spot": "Gs proteinleri adenilat siklazı aktive ederek hücre içi cAMP düzeyini artırır.",
+  "ayirici": [
+   {
+    "terim": "Gi",
+    "aciklama": "Adenilat siklazı inhibe ederek cAMP'yi azaltır."
+   },
+   {
+    "terim": "Gq",
+    "aciklama": "Fosfolipaz C'yi aktive ederek IP3/DAG üretir."
+   }
+  ],
+  "kodlama": "Gs = Stimülatör = cAMP artışı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas",
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-26C4744D",
+  "anki_guid": "w,OYxAs3c.",
+  "upstream_nid": 1794052328870,
+  "status": "raw",
+  "text": "Somatostatin ve vazopressin (V2 hariç) gibi bazı hormonlar {{c1::Gi::Reseptör Sinyal Mekanizması}} proteinine kenetlenerek hücre içi cAMP düzeyini {{c2::azaltır::Mekanizma Etkisi}}.",
+  "spot": "Gi proteinleri adenilat siklazı baskılayarak hücre içi cAMP düzeyini düşürür.",
+  "ayirici": [
+   {
+    "terim": "Gs",
+    "aciklama": "Adenilat siklazı aktive ederek cAMP'yi artırır."
+   },
+   {
+    "terim": "Gq",
+    "aciklama": "Fosfolipaz C'yi aktive ederek kalsiyumu artırır."
+   }
+  ],
+  "kodlama": "Gi = İnhibitör = cAMP azalışı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::08_Böbrek_ve_Sıvı_Elektrolit_Fizyolojisi::02_Tübüler_Reabsorpsiyon_Sekresyon_ve_İdrarın_Konsantrasyonu",
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-8DF957EA",
+  "anki_guid": "K1B}%pU7_{",
+  "upstream_nid": 1794052889542,
+  "status": "raw",
+  "text": "Gastrik asit salgılanmasında histamin etkisini {{c1::H2 reseptörü::Fizyolojik mekanizma / Yapı}} üzerinden gösterirken, ranitidin gibi ajanlar bu reseptörü bloke ederek {{c2::asit sekresyonunu::Fizyolojik Yanıt}} azaltır.",
+  "spot": "Histamin, parietal hücrelerdeki H2 reseptörlerine bağlanarak adenilat siklazı aktive eder ve cAMP artışıyla asit salgısını tetikler.",
+  "ayirici": [
+   {
+    "terim": "H1 reseptörleri",
+    "aciklama": "Alerji ve düz kas kasılmasında etkilidir"
+   },
+   {
+    "terim": "M3 reseptörleri",
+    "aciklama": "Asetilkolin yanıtını aracılık eder"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-D4F13F5E",
+  "anki_guid": "weXK:jeP-q",
+  "upstream_nid": 1794053017328,
+  "status": "raw",
+  "text": "Temel olarak atriyal kardiyak kas hücrelerinde bulunan {{c1::Atriyal Natriüretik Peptid (ANP)::Moleküler dizi / Yapı}} salgı granülleri eşliğinde atriyum {{c2::duvarında::Anatomik Bölge}} sentezlenir.",
+  "spot": "ANP, atriyumların gerilmesiyle salgılanan ve böbreklerden sodyum atılımını artırarak kan basıncını düşüren bir hormon peptididir.",
+  "ayirici": [
+   {
+    "terim": "ANP Granülleri",
+    "aciklama": "Atriyum kas hücrelerinde bol bulunur."
+   },
+   {
+    "terim": "Ventrikül Kası",
+    "aciklama": "Az miktarda salgı granülü içerir."
+   }
+  ],
+  "kodlama": "ANP = Atriyumu geren fazla sodyumu idrarla atar",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-4240EFD7",
+  "anki_guid": "egvN8p!@)K",
+  "upstream_nid": 1794053127818,
+  "status": "raw",
+  "text": "Protein kinaz A yapısında bulunan {{c1::serin / treonin kinaz::Enzim Sınıfı}} aktivitesiyle hedef proteinlerin fosforilasyonunu catalizleyen önemli bir {{c2::ikincil haberci::Sinyal Molekülü}} efektörüdür.",
+  "spot": "Protein kinaz A, cAMP artışı ile aktive olur ve hücre içi metabolik yolları düzenler.",
+  "ayirici": [
+   {
+    "terim": "Tirozin kinaz",
+    "aciklama": "Reseptör yapılıdır"
+   },
+   {
+    "terim": "Guanilat siklaz",
+    "aciklama": "cGMP üretir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-28466F22",
+  "anki_guid": "AFg(8lDo)Q",
+  "upstream_nid": 1794053127842,
+  "status": "raw",
+  "text": "İnsülin reseptör sinyal yolağında rol alan ve fosforillenen IRS molekülü, {{c1::tirozin kinaz::Enzim Ailesi}} aktivitesi gösteren reseptör tarafından doğrudan {{c2::fosforilasyon::Posttranslokasyonel Modifikasyon}} ile aktive edilir.",
+  "spot": "İnsülin reseptörü, aktive olduğunda kendi tirozin kalıntılarını fosforilleyerek sinyal iletimini başlatır.",
+  "ayirici": [
+   {
+    "terim": "G-protein kenetli reseptör",
+    "aciklama": "İkinci haberci olarak cAMP veya IP3 kullanır."
+   },
+   {
+    "terim": "JAK-STAT reseptörü",
+    "aciklama": "Tirozin kinaz aktivitesini sitoplazmik proteinler üzerinden gösterir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-71A78C15",
+  "anki_guid": "gl{!Qt_ZO?",
+  "upstream_nid": 1794053127854,
+  "status": "raw",
+  "text": "Kalsiyum-kalmodulin kompleksi, {{c1::protein kinaz C::Moleküler yapı / Protein}} aktivasyonunu maksimum düzeye ulaştırmak için {{c2::kalsiyum iyonu::İyon}} varlığına ihtiyaç duyar.",
+  "spot": "Hücre içi kalsiyum artışı DAG ile sinerjistik etki göstererek protein kinaz C'yi uyarır.",
+  "ayirici": [
+   {
+    "terim": "Kalmodulin",
+    "aciklama": "Kalsiyum bağlayıcı proteindir"
+   },
+   {
+    "terim": "Aktin",
+    "aciklama": "Sitoskeletal proteindir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::03_Düz_Kas_ve_Kalp_Kası_Fizyolojisi",
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-C66B2772",
+  "anki_guid": "QX]/4~Byy}",
+  "upstream_nid": 1794053127901,
+  "status": "raw",
+  "text": "Böğürme (pertussis) toksini, Gi proteininin alfa alt birimine etki ederek {{c1::GTPaz aktivitesi::Enzim Özelliği}} engellenmesiyle adenilat siklazın inhibisyonunu {{c2::engelleyerek::Sinyal Yolağı}} cAMP artışına yol açar.",
+  "spot": "Gi proteinini kilitlediği için adenilat siklaz üzerindeki baskı kalkar ve cAMP düzeyleri yükselir.",
+  "ayirici": [
+   {
+    "terim": "Kolera toksini",
+    "aciklama": "Gs proteinini etkiler"
+   },
+   {
+    "terim": "Shiga toksini",
+    "aciklama": "Ribozom inhibe eder"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-6981FF10",
+  "anki_guid": "IQ[!:y(k>~",
+  "upstream_nid": 1794053209172,
+  "status": "raw",
+  "text": "Gq proteinine bağlı reseptörler {{c1::fosfolipaz C::Enzim / Metabolit / Molekül}} aktivasyonu ile {{c2::inositol-1,4,5-trifosfat (IP3)::İkinci haberci}} ve diaçilgliserol üretir.",
+  "spot": "IP3, endoplazmik retikulumdan kalsiyum salınımını tetiklerken, DAG protein kinaz C'yi aktive eder.",
+  "ayirici": [
+   {
+    "terim": "Protein kinaz C",
+    "aciklama": "Kalsiyum ve DAG ile aktive olur."
+   },
+   {
+    "terim": "Adenilat siklaz",
+    "aciklama": "Gs/Gi proteinleri ile çalışır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-0332EA56",
+  "anki_guid": "sgj:dvwMnF",
+  "upstream_nid": 1794053327730,
+  "status": "raw",
+  "text": "D vitamini reseptörü (VDR) ile birleşen {{c1::1,25-dihidroksikolekalsiferol::D Vitamini Metaboliti}}, hedef hücre çekirdeğinde {{c2::transkripsiyon::Genetik Süreç}} düzeyinde etki gösterir.",
+  "spot": "D vitamini, steroid hormon etki mekanizmasıyla spesifik genlerin ekspresyonunu modüle eder.",
+  "ayirici": [
+   {
+    "terim": "Lipofilik",
+    "aciklama": "D vitamini steroid yapıda olduğu için hücre içine kolayca geçer."
+   },
+   {
+    "terim": "Yarı ömrü",
+    "aciklama": "D vitamini metabolitleri dolaşımda uzun süre kalabilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-4568822B",
+  "anki_guid": "pp;7<qSRpB",
+  "upstream_nid": 1794053327745,
+  "status": "raw",
+  "text": "Böbrekte {{c1::24-hidroksilaz::Enzim}} aktivitesi, 1,25-dihidroksikolekalsiferolün {{c2::24,25-dihidroksikolekalsiferol::İnaktif Metabolit}} formuna dönüşmesini sağlar.",
+  "spot": "Bu mekanizma, D vitamini düzeyinin aşırı yükselmesini engelleyen bir inaktivasyon yoludur.",
+  "ayirici": [
+   {
+    "terim": "1-alfa-hidroksilaz",
+    "aciklama": "D vitaminini aktif hale getiren enzimdir."
+   },
+   {
+    "terim": "Parathormon",
+    "aciklama": "1-alfa-hidroksilazı stimüle eder."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-756FD5CB",
+  "anki_guid": "P_eV5emTpK",
+  "upstream_nid": 1794055651775,
+  "status": "raw",
+  "text": "{{c1::Muskarinik M2::İlaç / Reseptör / Etki}} reseptörü {{c2::Gi::G-Protein}} kenetli olup adenilat siklazı inhibe ederek cAMP düzeyini düşürür.",
+  "spot": "Kalpte sinoatriyal düğümü baskılayarak kalp hızının ve kasılma gücünün azalmasını sağlar.",
+  "ayirici": [
+   {
+    "terim": "M1 Reseptörü",
+    "aciklama": "Gq kenetli olup mide asit salgısını ve SSS'yi uyarır."
+   },
+   {
+    "terim": "M3 Reseptörü",
+    "aciklama": "Gq kenetli olup düz kas kasılması ve ekzokrin salgı artışı yapar."
+   }
+  ],
+  "kodlama": "M2 = Kalpte (Heart) 2 kulakçık ve baskılayıcı etki",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::01_İstirahat_Zar_Potansiyeli_Aksiyon_Potansiyeli_ve_Sinaptik_İleti",
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-D911D8B4",
+  "anki_guid": "llB}8_Xru>",
+  "upstream_nid": 1794056016101,
+  "status": "raw",
+  "text": "{{c1::Glukagon::Antidot}} beta blokör zehirlenmesinde {{c2::cAMP::İkinci Haberci}} düzeyini artırarak inotropik etki gösterir.",
+  "spot": "Beta reseptörlerinden bağımsız olarak adenilat siklazı aktive eder.",
+  "ayirici": [
+   {
+    "terim": "Glukagon",
+    "aciklama": "Beta blokör zehirlenmesinde ilk tercih"
+   },
+   {
+    "terim": "İnsülin",
+    "aciklama": "Yüksek dozda inotropik destek için kullanılır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas",
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-77B0E763",
+  "anki_guid": "kPgA)YNL;.",
+  "upstream_nid": 1794058375264,
+  "status": "raw",
+  "text": "Albright herediter osteodistrofisi hastalarında görülen metabolik bozuklukta parathormon adenilat siklazı aktive edemediği için dokularda {{c1::cAMP düzeyi::Biyokimyasal Belirteç}} düşük kalır ve hastaların el bulgularında tipik olarak {{c2::falankslarda kısalma::Anatomik BulgU}} saptanır.",
+  "spot": "Gs protein defektine (pseudohipoparatiroidizm) bağlı olarak PTH direnci gelişir ve hipokalsemi ortaya çıkar.",
+  "ayirici": [
+   {
+    "terim": "PTH düzeyi",
+    "aciklama": "Reseptör düzeyindeki yanıtsızlık nedeniyle kanda oldukça yüksektir"
+   },
+   {
+    "terim": "Erken bulgu",
+    "aciklama": "En erken dönemde laboratuvar olarak hipokalsemi saptanır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-5AD69DB6",
+  "anki_guid": "Ghf,A$h+]6",
+  "upstream_nid": 1794658511063,
+  "status": "raw",
+  "text": "Hücre membranını yedi kez kateden ve inaktif durumdayken yapısındaki alfa alt birimine GDP bağlı olan reseptör ailesi {{c1::G proteini ile kenetli reseptörler::Reseptör ailesi}} olarak bilinir ve bu reseptör yolağını inhibe eden düzenleyici protein {{c2::Arrestin::Düzenleyici protein}} adını alır.",
+  "spot": "Reseptör uyarılmasıyla GDP, GTP'ye dönüşür ve alfa alt birimi kompleksten ayrılarak adenilil siklaz veya fosfolipaz C gibi effektör enzimleri aktive eder.",
+  "ayirici": [
+   {
+    "terim": "G Proteinli Reseptörler",
+    "aciklama": "7 kez membran geçişi, alfa-beta-gama subunitleri"
+   },
+   {
+    "terim": "Arrestin",
+    "aciklama": "Kenetli yolağı inhibe eden özel düzenleyici molekül"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-49746E4F",
+  "anki_guid": "Lg_7Ds=29F",
+  "upstream_nid": 1794658511068,
+  "status": "raw",
+  "text": "Vasküler yatakta ve düz kas dokusunda Gq proteini ile kenetli reseptörlerin uyarılması efektör enzim olarak {{c1::Fosfolipaz C::Effektör enzim}} aktivasyonuna yol açarak hücre içi {{c2::İnozitol trifosfat (IP3) ve Diaçilgliserol (DAG)::İkinci haberci}} miktarını artırır.",
+  "spot": "Gq kenetlenmesi sonrasında artan IP3 hücre içi kalsiyum salınımını tetiklerken, DAG ise protein kinaz C enzimini aktive ederek hücresel yanıtı oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Gq Yolağı",
+    "aciklama": "Fosfolipaz C aktivasyonu, IP3 ve DAG artışı, PKC aktivasyonu"
+   },
+   {
+    "terim": "Guanilat Siklaz",
+    "aciklama": "G proteinleri ile doğrudan kenetli olmayan farklı bir reseptör grubu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-4575274A",
+  "anki_guid": "FnjmdJAHS-",
+  "upstream_nid": 1794658511073,
+  "status": "raw",
+  "text": "Renal, mezenterik ve koroner vasküler yatakta gevşemeye neden olan, uyarılmasıyla adenilat siklazı aktive ederek cAMP düzeyini artıran reseptör {{c1::Dopamin D1::G proteinli reseptör}} iken, cAMP'yi azaltarak inhibisyon yapan reseptör {{c2::Alfa2 adrenerjik::G proteinli reseptör}} türüdür.",
+  "spot": "Gs kenetli reseptörler adenilat siklazı uyararak PKA'yı aktive ederken, Gi kenetli reseptörler adenilat siklazı inhibe ederek cAMP seviyesini düşürür.",
+  "ayirici": [
+   {
+    "terim": "Dopamin D1",
+    "aciklama": "Gs kenetli, adenilat siklaz artışı, vazodilatasyon"
+   },
+   {
+    "terim": "Alfa2 Adrenerjik",
+    "aciklama": "Gi kenetli, adenilat siklaz inhibisyonu, cAMP azalışı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-9F18F220",
+  "anki_guid": "w%;<Q>zz{C",
+  "upstream_nid": 1794658511093,
+  "status": "raw",
+  "text": "İnsülin ve büyüme faktörlerinin bağlandığı reseptör grubu doğrudan {{c1::Tirozin kinaz::Reseptör aktivitesi}} aktivitesine sahipken, büyüme hormonu (GH) ve sitokinlerin sinyal iletimi için kullandığı sistem {{c2::JAK-STAT::Sinyal yolağı}} yolağıdır.",
+  "spot": "Tirozin kinaz aktiviteli reseptörler fosforilasyon kaskadlarını doğrudan başlatırken, sitokin reseptörleri hücre içi Janus kinaz (JAK) moleküllerini aktive ederek transkripsiyon faktörlerini uyarır.",
+  "ayirici": [
+   {
+    "terim": "Tirozin Kinaz",
+    "aciklama": "İnsülin, PDGF, VEGF, FGF, NGF reseptörleri"
+   },
+   {
+    "terim": "JAK-STAT",
+    "aciklama": "Büyüme hormonu ve sitokinlerin sinyal iletim mekanizması"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::01_Hipotalamus_Hipofiz_Aksı_Büyüme_Hormonu_ve_Prolaktin",
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-D36F22F5",
+  "anki_guid": "M#oSGX1PuS",
+  "upstream_nid": 1794658511103,
+  "status": "raw",
+  "text": "Bronşiyal düz kaslarda gevşemeye ve adenilat siklaz stimülasyonuna neden olan adrenerjik reseptör {{c1::Beta2::Adrenerjik reseptör}} iken, kalp hızını ve kontraktilitesini artırarak Gs ile kenetlenen reseptör {{c2::Beta1::Adrenerjik reseptör}} türüdür.",
+  "spot": "Beta adrenerjik reseptörlerin tümü Gs proteini ile kenetlenir ve hücre içi cAMP seviyesini artırarak dokuya özgü fizyolojik yanıtları tetikler.",
+  "ayirici": [
+   {
+    "terim": "Beta1",
+    "aciklama": "Kalpte yer alan, Gs ile uyarılan inotrop ve kronotrop reseptör"
+   },
+   {
+    "terim": "Beta2 ve Beta3",
+    "aciklama": "Gs ile kenetli, düz kas gevşetici ve lipoliz uyarıcı reseptörler"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::03_Düz_Kas_ve_Kalp_Kası_Fizyolojisi",
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-8E5AAA46",
+  "anki_guid": "j&_+;M[RIv",
+  "upstream_nid": 1794658511108,
+  "status": "raw",
+  "text": "Serotonin reseptör ailesinden sadece {{c1::5-HT3::Serotonin reseptörü}} iyon kanalı ile kenetlenmiş bir yapı sergilerken, diğer serotonin reseptör alt tipleri olan 5-HT1, 5-HT2 ve 5-HT4-7 tipleri {{c2::G proteini kenetli::Reseptör sinyal tipi}} reseptörler grubunda yer alır.",
+  "spot": "5-HT3 reseptörü katyon geçişine izin veren iyonotropik bir reseptör olup bulantı ve kusma reflekslerinde kritik rol oynamaktadır.",
+  "ayirici": [
+   {
+    "terim": "5-HT3",
+    "aciklama": "İyon kanalı yapısında tek serotonin reseptörü"
+   },
+   {
+    "terim": "Diğer 5-HT Reseptörleri",
+    "aciklama": "Gi, Gq veya Gs ile kenetlenen metabotropik yapılar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-DC0FE9D6",
+  "anki_guid": "xLUTOnScSO",
+  "upstream_nid": 1794658511113,
+  "status": "raw",
+  "text": "Histamin H1 reseptörleri {{c1::Gq::G proteini tipi}} proteini ile kenetlenerek alerjik yanıtta fosfolipaz C'yi uyarırken, mide asit salgısından sorumlu histamin H2 reseptörleri {{c2::Gs::G proteini tipi}} proteini ile kenetlenerek adenilat siklazı aktive eder.",
+  "spot": "Histamin reseptörleri doku dağılımlarına göre farklı G proteinleri kullanarak düz kas kasılması, vazodilatasyon veya gastrik asit salgılanması gibi farklı yanıtlar oluşturur.",
+  "ayirici": [
+   {
+    "terim": "H1 Reseptörü",
+    "aciklama": "Gq kenetli, düz kas ve endotel yanıtları"
+   },
+   {
+    "terim": "H2 Reseptörü",
+    "aciklama": "Gs kenetli, gastrik paryetal hücrelerde cAMP artışı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-E5BC7520",
+  "anki_guid": "KsWxRL|#xE",
+  "upstream_nid": 1794658511117,
+  "status": "raw",
+  "text": "Hücre içinde cAMP düzeyinin artması doğrudan {{c1::Protein kinaz A (PKA)::Moleküler yapı / Protein}} enziminin aktivasyonunu sağlarken, DAG artışı hücre içinde {{c2::Protein kinaz C (PKC)::Moleküler yapı / Protein}} enziminin uyarılmasına neden olur.",
+  "spot": "İkinci haberciler özgül protein kinazları aktive ederek hedef hücre proteinlerinin serin ve treonin rezidülerinin fosforilasyonunu düzenler.",
+  "ayirici": [
+   {
+    "terim": "cAMP artışı",
+    "aciklama": "Protein kinaz A (PKA) aktivasyonu"
+   },
+   {
+    "terim": "cGMP artışı",
+    "aciklama": "Protein kinaz G (PKG) aktivasyonu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-798743FF",
+  "anki_guid": "kPAE,pp7,_",
+  "upstream_nid": 1794658530734,
+  "status": "raw",
+  "text": "Hücre içi sinyal iletiminde {{c1::insülin reseptörü::Enzim/Reseptör}} intrinsik tirozin kinaz aktivitesine sahipken, {{c2::sitokin reseptörü::Enzim/Reseptör}} doğrudan bu aktiviteyi taşımayıp janus kinaz ile çalışır.",
+  "spot": "İnsülin reseptörü otofosforilasyonu kendi tirozin kinaz alanı ile gerçekleştirirken, sitokin reseptörleri sinyal için sitoplazmik janus kinaz (JAK) moleküllerine bağımlıdır.",
+  "ayirici": [
+   {
+    "terim": "İnsülin Reseptörü",
+    "aciklama": "İntrinsik tirozin kinaz aktivitesi vardır."
+   },
+   {
+    "terim": "Sitokin Reseptörü",
+    "aciklama": "İntrinsik aktivitesi yok, JAK/STAT yolağını kullanır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas",
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-1A8CDE2B",
+  "anki_guid": "P}:IM&!wqc",
+  "upstream_nid": 1794658530740,
+  "status": "raw",
+  "text": "Muskarinik sistemde {{c1::M2 ve M4::Muskarinik Reseptör Alt Tipi}} inhibitör G proteini (Gi) ile kenetlenerek adenilil siklazı baskılarken, {{c2::M1, M3 ve M5::Muskarinik Reseptör Alt Tipi}} Gq proteini aracılığıyla kalsiyum artışına neden olur.",
+  "spot": "Gi kenetli reseptörler cAMP düzeyini azaltırken, Gq kenetli reseptörler fosfolipaz C'yi aktive ederek IP3 ve DAG artışına yol açar.",
+  "ayirici": [
+   {
+    "terim": "M2/M4",
+    "aciklama": "Gi kenetli, adenilil siklaz inhibitörü."
+   },
+   {
+    "terim": "M1/M3/M5",
+    "aciklama": "Gq kenetli, IP3 ve kalsiyum artırıcı."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::01_İstirahat_Zar_Potansiyeli_Aksiyon_Potansiyeli_ve_Sinaptik_İleti",
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-B17675A0",
+  "anki_guid": "P%{:r}Oy4X",
+  "upstream_nid": 1794658530745,
+  "status": "raw",
+  "text": "Sempatik sistemde {{c1::alfa-1 adrenerjik::İlaç / Reseptör / Etki}} Gq proteini üzerinden inositol trifosfat artışına yol açarken, {{c2::alfa-2 adrenerjik::İlaç / Reseptör / Etki}} Gi proteini aracılığıyla adenilil siklaz aktivitesini inhibe eder.",
+  "spot": "Alfa-1 reseptörleri düz kas kasılmasına ve IP3/DAG artışına neden olurken, alfa-2 reseptörleri presinaptik inhibisyondan sorumludur.",
+  "ayirici": [
+   {
+    "terim": "Alfa-1",
+    "aciklama": "Gq kenetli, IP3 ve DAG artışı."
+   },
+   {
+    "terim": "Alfa-2",
+    "aciklama": "Gi kenetli, adenilil siklaz inhibisyonu."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-420E53A9",
+  "anki_guid": "vWY|c3Sl#o",
+  "upstream_nid": 1794658530774,
+  "status": "raw",
+  "text": "Membrana bağımlı guanilat siklazı uyararak hücre içi cGMP artışı sağlayan doğal peptitler arasında {{c1::atriyal natriüretik peptid (ANP)::Guanilat Siklaz Aktivatörü}} bulunurken, sitoplazmik çözünür guanilat siklazı uyaran gaz molekülü {{c2::nitrik oksit (NO)::Guanilat Siklaz Aktivatörü}} dür.",
+  "spot": "cGMP artışı düz kaslarda miyozin hafif zincir fosfataz aktivasyonu yoluyla vazodilatasyon ve gevşeme oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Membran Bound (Reseptör) Guanilat Siklaz",
+    "aciklama": "ANP, BNP, CNP, Guanilin"
+   },
+   {
+    "terim": "Solubl (Sitoplazmik) Guanilat Siklaz",
+    "aciklama": "Nitrik oksit (NO)"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::03_Düz_Kas_ve_Kalp_Kası_Fizyolojisi",
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-1AC6808D",
+  "anki_guid": "llZN)JT;=$",
+  "upstream_nid": 1794673434168,
+  "status": "raw",
+  "text": "Fosfolipaz C enzimi membran bağımlı substratı olan {{c1::fosfatidilinositol-4,5-bifosfat::Enzim / Metabolit / Molekül}} molekülünü hidrolize ederek {{c2::diasilgliserol (DAG)::İkincil Haberci}} ve IP3 oluşturur.",
+  "spot": "Gq proteinleri tarafından aktive edilen bu yolak hücre içi kalsiyum salınımını tetikler.",
+  "ayirici": [
+   {
+    "terim": "Fosfatidilkolin",
+    "aciklama": "Hücre zarı yapısındadır"
+   },
+   {
+    "terim": "Fosfatidiletanolamin",
+    "aciklama": "Fosfolipid havuzudur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-0B1F8398",
+  "anki_guid": "k@j1SQKYDu",
+  "upstream_nid": 1794673434355,
+  "status": "raw",
+  "text": "Gs proteini ile kenetli reseptörler, {{c1::adenilat siklaz::İlaç / Reseptör / Etki}} enzimini aktive ederek hücre içi cAMP düzeylerini yükseltir.",
+  "spot": "cAMP artışı, protein kinaz A üzerinden hücresel yanıtları düzenler.",
+  "ayirici": [
+   {
+    "terim": "Gi proteini",
+    "aciklama": "Adenilat siklazı inhibe eder"
+   },
+   {
+    "terim": "Gs proteini",
+    "aciklama": "Adenilat siklazı stimüle eder"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-DAB899FD",
+  "anki_guid": "xoXG{[|lcG",
+  "upstream_nid": 1794673434474,
+  "status": "raw",
+  "text": "PTH, hücre içi {{c1::cAMP::İkinci haberci}} seviyesini artırarak etkilerini gösterir.",
+  "spot": "G-protein kenetli reseptörler üzerinden adenilat siklazı aktive eder.",
+  "ayirici": [
+   {
+    "terim": "Gs proteini",
+    "aciklama": "Adenilat siklazı uyarır"
+   },
+   {
+    "terim": "Gq proteini",
+    "aciklama": "Fosfolipaz C'yi uyarır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-707B023A",
+  "anki_guid": "i2I)oxdcU",
+  "upstream_nid": 1794673434517,
+  "status": "raw",
+  "text": "Janus kinaz (JAK) sinyal yolu, {{c1::STAT::Protein}} proteinlerinin fosforilasyonu ile çekirdeğe giderek transkripsiyonu aktive eder.",
+  "spot": "Reseptör tirozin kinazlardan farklı olarak, JAK-STAT yolu sitoplazmik kinazların reseptöre bağlanmasıyla çalışır.",
+  "ayirici": [
+   {
+    "terim": "JAK",
+    "aciklama": "Sitoplazmik tirozin kinaz."
+   },
+   {
+    "terim": "STAT",
+    "aciklama": "Sinyal transduseri ve transkripsiyon aktivatörü."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-F788367B",
+  "anki_guid": "NX,2N0J78m",
+  "upstream_nid": 1794673435453,
+  "status": "raw",
+  "text": "Glukagon, karaciğer hücrelerinde {{c1::adenil siklaz::Fizyolojik mekanizma / Yapı}} aktivasyonunu tetikleyerek hücre içi cAMP düzeylerini yükseltir.",
+  "spot": "cAMP artışı, protein kinaz A üzerinden glikojen fosforilazı aktive ederken glikojen sentazı inaktive eder.",
+  "ayirici": [
+   {
+    "terim": "Gs proteini",
+    "aciklama": "Adenil siklazı aktive eder"
+   },
+   {
+    "terim": "Gq proteini",
+    "aciklama": "Fosfolipaz C üzerinden kalsiyumu artırır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-4302B260",
+  "anki_guid": "QTH8{!~4N?",
+  "upstream_nid": 1794673435458,
+  "status": "raw",
+  "text": "Büyüme hormonu reseptörleri, sinyal iletimi için hücre içi {{c1::JAK-STAT::Sinyal Yolu}} yolağını aktive ederek transkripsiyonu başlatır.",
+  "spot": "Reseptör dimerizasyonu sonrası JAK kinazlar STAT proteinlerini fosforile eder.",
+  "ayirici": [
+   {
+    "terim": "JAK",
+    "aciklama": "Janus Kinaz"
+   },
+   {
+    "terim": "STAT",
+    "aciklama": "Signal Transducers and Activators of Transcription"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-44ABCE1D",
+  "anki_guid": "Qr%VHees.B",
+  "upstream_nid": 1794673435478,
+  "status": "raw",
+  "text": "Hücre içi {{c1::protein kinaz A::Moleküler yapı / Protein}} enzimi, cAMP tarafından aktive edilen ve hedef proteinleri fosforile ederek hücresel yanıtı oluşturan bir kinazdır.",
+  "spot": "Protein Kinaz A (PKA) cAMP artışıyla aktive olarak hedef hücresel proteinleri fosforile eder ve yanıt oluşturur.",
+  "ayirici": [
+   {
+    "terim": "PKC",
+    "aciklama": "DAG ve kalsiyum tarafından aktive edilen kinazdır."
+   },
+   {
+    "terim": "PKG",
+    "aciklama": "cGMP artışı ile aktive olan protein kinazdır."
+   }
+  ],
+  "kodlama": "PKA = cAMP bağımlı protein kinaz",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-76561739",
+  "anki_guid": "mr-*MTsw-",
+  "upstream_nid": 1794673435482,
+  "status": "raw",
+  "text": "Hücre içi {{c1::protein kinaz G::Moleküler yapı / Protein}} enzimi, cGMP yolağı üzerinden aktive olan ve düz kas gevşemesi gibi süreçleri düzenleyen bir kinazdır.",
+  "spot": "cGMP, protein kinaz G'yi aktive ederek hücre içi kalsiyumu düşürür.",
+  "ayirici": [
+   {
+    "terim": "PKA",
+    "aciklama": "cAMP ile aktive olur"
+   },
+   {
+    "terim": "PKG",
+    "aciklama": "cGMP ile aktive olur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-49B98BD3",
+  "anki_guid": "zN!]+B,In:",
+  "upstream_nid": 1794673435532,
+  "status": "raw",
+  "text": "Nitrik oksit, hücre içine difüze olarak {{c1::sitozolik guanilat siklaz::Enzim / Metabolit / Molekül}} enzimini aktive eder ve cGMP düzeyini artırarak etkisini gösterir.",
+  "spot": "cGMP, protein kinaz G'yi aktive ederek düz kas gevşemesine yol açar.",
+  "ayirici": [
+   {
+    "terim": "Membran guanilat siklaz",
+    "aciklama": "Atriyal natriüretik peptit ile çalışır."
+   },
+   {
+    "terim": "Serpentin reseptör",
+    "aciklama": "G-protein kenetlidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-40FA50F2",
+  "anki_guid": "e&mE%7pAWZ",
+  "upstream_nid": 1794673437297,
+  "status": "raw",
+  "text": "Gq proteinleri aracılığıyla aktive olan fosfolipaz C, PIP2'yi parçalayarak IP3 ve DAG oluşturur; IP3 ise endoplazmik retikulumdan {{c1::kalsiyum::İyon}} salınımını tetikler.",
+  "spot": "Gi proteinleri ise adenilil siklazı inhibe ederek cAMP düzeyini düşürür.",
+  "ayirici": [
+   {
+    "terim": "Gs",
+    "aciklama": "Adenilil siklazı aktive eder"
+   },
+   {
+    "terim": "cAMP",
+    "aciklama": "PKA'yı aktive eder"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-11B60DC5",
+  "anki_guid": "EXid3y{;6l",
+  "upstream_nid": 1794673445226,
+  "status": "raw",
+  "text": "Nitrik oksit, hedef hücrede {{c1::guanilat siklaz::Fizyolojik mekanizma / Yapı}} enzimini aktive ederek hücre içi {{c2::cGMP::İkinci haberci}} düzeylerini artırır.",
+  "spot": "NO, sitoplazmik guanilat siklazı aktive eder, bu da GTP'nin cGMP'ye dönüşümünü sağlar; cGMP ise protein kinaz G'yi aktive ederek düz kas gevşemesine yol açar.",
+  "ayirici": [
+   {
+    "terim": "nNOS",
+    "aciklama": "Nöronal doku, Ca2+ bağımlı"
+   },
+   {
+    "terim": "iNOS",
+    "aciklama": "İndüklenebilir, Ca2+ bağımsız"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-57D39527",
+  "anki_guid": "p&$YaM$O0E",
+  "upstream_nid": 1794673448686,
+  "status": "raw",
+  "text": "Glukagon, hepatositlerde {{c1::adenilat siklaz::Fizyolojik mekanizma / Yapı}} aktivasyonunu artırarak hücre içi cAMP düzeylerini yükseltir.",
+  "spot": "Glukagon Gs proteini aracılığıyla adenilat siklazı uyarır ve cAMP üzerinden Protein Kinaz A'yı aktifleştirir.",
+  "ayirici": [
+   {
+    "terim": "Gs Kenetli Reseptör (Glukagon/Epinefrin)",
+    "aciklama": "Adenilat siklazı uyarır, cAMP ve PKA düzeyini artırır."
+   },
+   {
+    "terim": "Gi Kenetli Reseptör (Alfa-2/M2)",
+    "aciklama": "Adenilat siklazı inhibe eder, cAMP ve PKA düzeyini düşürür."
+   },
+   {
+    "terim": "Gq Kenetli Reseptör (Alfa-1/M1/M3)",
+    "aciklama": "Fosfolipaz C'yi uyarır, IP3/DAG ve PKC yolunu aktifleştirir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-27C88A3D",
+  "anki_guid": "cCL2u:>`Hk",
+  "upstream_nid": 1794673448825,
+  "status": "raw",
+  "text": "İnsülin reseptörü, aktivasyon sonrası kendi beta alt birimlerini fosforilleyerek {{c1::insülin reseptör substratları (IRS)::Sinyal proteini}} proteinlerini aktive eden bir {{c2::tirozin kinaz::Enzim}} yapısındadır.",
+  "spot": "Bu sinyal iletim yolu, hücre içine glukoz taşıyıcılarının (GLUT4) translokasyonunu tetikler.",
+  "ayirici": [
+   {
+    "terim": "Gs proteini",
+    "aciklama": "TSH ve glukagon reseptörleri tarafından kullanılır"
+   },
+   {
+    "terim": "Otofosforilasyon",
+    "aciklama": "Reseptör aktivasyonunun ilk adımıdır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-71A5C651",
+  "anki_guid": "GaI+uPKDt;",
+  "upstream_nid": 1794673449017,
+  "status": "raw",
+  "text": "Glukagon ve adrenalin gibi hormonlar, {{c1::adenilat siklaz::Fizyolojik mekanizma / Yapı}} enzimini aktive ederek hücre içi {{c2::cAMP::İkinci haberci}} miktarını artırır.",
+  "spot": "Bu sistemde Gs proteini aracılığıyla adenilat siklaz aktive edilir, oluşan cAMP ise Protein Kinaz A'yı aktive eder.",
+  "ayirici": [
+   {
+    "terim": "cAMP",
+    "aciklama": "Protein kinaz A'yı aktive eder."
+   },
+   {
+    "terim": "cGMP",
+    "aciklama": "Protein kinaz G'yi aktive eder."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-8E80F45B",
+  "anki_guid": "s!@yB0-VC+",
+  "upstream_nid": 1794673450399,
+  "status": "raw",
+  "text": "Fosfatidilinositol, hücre içi sinyal iletiminde {{c1::ikincil haberci::Sinyal Molekülü}} olarak görev yapan fosfolipid türevidir.",
+  "spot": "Fosfolipaz C tarafından parçalanarak IP3 ve DAG oluşumunu tetikler.",
+  "ayirici": [
+   {
+    "terim": "IP3",
+    "aciklama": "Kalsiyum salınımını artırır."
+   },
+   {
+    "terim": "DAG",
+    "aciklama": "Protein Kinaz C'yi aktive eder."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-F95553D0",
+  "anki_guid": "G>-Q{MzTqH",
+  "upstream_nid": 1794673451004,
+  "status": "raw",
+  "text": "Sempatik sistemde lipolizi uyaran reseptör {{c1::beta-1::Fizyolojik mekanizma / Yapı}} iken, lipolizi inhibe eden reseptör {{c2::alfa-2::Fizyolojik mekanizma / Yapı}} alt tipidir.",
+  "spot": "Adrenerjik reseptör alt tipleri lipoliz mekanizmasını Gs ve Gi proteinleri aracılığıyla zıt yönde yönetir.",
+  "ayirici": [
+   {
+    "terim": "Beta-1 Reseptör",
+    "aciklama": "Gs proteini üzerinden adenilat siklazı aktive ederek lipolizi uyarır."
+   },
+   {
+    "terim": "Alfa-2 Reseptör",
+    "aciklama": "Gi proteini üzerinden adenilat siklazı inhibe ederek lipolizi baskılar."
+   },
+   {
+    "terim": "Beta-3 Reseptör",
+    "aciklama": "Adipositlerde lipoliz ve termojenezi uyaran bir diğer sempatik reseptördür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-4F5172AD",
+  "anki_guid": "b/3Fy<B4C`",
+  "upstream_nid": 1794673465182,
+  "status": "raw",
+  "text": "Fosfoinositol yolağını (IP3/DAG) kullanarak etki gösteren ve cAMP kullanmayan G protein kenetli hormonlar arasında {{c1::anjiyotensin II::Fizyolojik mekanizma / Yapı}}, {{c2::oksitosin::Fizyolojik mekanizma / Yapı}} ve {{c3::vasopressin (V1)::Fizyolojik mekanizma / Yapı}} yer alır.",
+  "spot": "Gq kenetli hormonlar adenilat siklaz yerine fosfolipaz C'yi aktive ederek IP3 ve DAG üretir.",
+  "ayirici": [
+   {
+    "terim": "Anjiyotensin II",
+    "aciklama": "Gq proteini kenetli olup IP3/DAG yolağıyla vazokonstriksiyon yapar."
+   },
+   {
+    "terim": "Vasopressin (V1)",
+    "aciklama": "Vasküler düz kaslarda Gq üzerinden etki gösteren antidiüretik hormondur."
+   },
+   {
+    "terim": "Paratroid Hormon",
+    "aciklama": "Gs ve Gq yolaklarını birlikte kullanarak kalsiyum homeostazını sağlar."
+   }
+  ],
+  "kodlama": "Gq hormonları = HAVAH (Histamin, Angiotensin II, Vasopressin V1, Asetilkolin M1/M3, GnRH).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::08. Vitaminler, Mineraller ve Hormon Biyokimyası::02. Hormon Reseptörleri ve Sinyal İletim Mekanizmaları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

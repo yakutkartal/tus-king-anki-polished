@@ -1,0 +1,4190 @@
+[
+ {
+  "id": "TK-PAT-C8BA191E",
+  "anki_guid": "fOwt,#]GID",
+  "upstream_nid": 1793889401716,
+  "status": "raw",
+  "text": "Benzodiazepinler arasında {{c1::Midazolam::Patolojik bulgu / Gen / Tümör}}, çok kısa etki süresi nedeniyle cerrahi öncesi sedasyon için tercih edilir.",
+  "spot": "Lipofilik özellik ve hızlı metabolizma etki süresini belirler.",
+  "ayirici": [
+   {
+    "terim": "Diazepam",
+    "aciklama": "Uzun etkili"
+   },
+   {
+    "terim": "Alprazolam",
+    "aciklama": "Orta etkili"
+   }
+  ],
+  "kodlama": "Midazolam = Hızlı giriş, kısa etki.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-0B35A50F",
+  "anki_guid": "z[/8|]ED<k",
+  "upstream_nid": 1793889401721,
+  "status": "raw",
+  "text": "Zolpidem ve zaleplon, GABA-A reseptörünün {{c1::α1::Reseptör alt birimi}} alt birimine bağlanarak sedatif etki gösterir.",
+  "spot": "Benzodiazepinler α1, α2, α3 ve α5 alt birimlerine bağlanırken, z-ilaçları daha selektiftir.",
+  "ayirici": [
+   {
+    "terim": "Flumazenil",
+    "aciklama": "Benzodiazepin antagonisti"
+   },
+   {
+    "terim": "GABA-A",
+    "aciklama": "Klor kanalı"
+   }
+  ],
+  "kodlama": "Z-ilaçları = α1 selektif.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-87A3F341",
+  "anki_guid": "N3j7MO~<~T",
+  "upstream_nid": 1793894195092,
+  "status": "raw",
+  "text": "İntravenöz anestezik ajanlar arasında sempatomimetik etkileri nedeniyle hem kalp hızını hem de ortalama arter basıncını artıran ajan {{c1::ketamin::Anestezik ajan}}'dir.",
+  "spot": "Ketamin, santral sempatik sinir sistemi aktivasyonu ile katekolamin salınımını artırır.",
+  "ayirici": [
+   {
+    "terim": "Diğer ajanlar (Tiopental, Etomidat)",
+    "aciklama": "Genellikle hipotansiyon yapabilir"
+   }
+  ],
+  "kodlama": "Ketamin = Sempatik stimülasyon",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-EB9489F3",
+  "anki_guid": "hm~|RBOG9m",
+  "upstream_nid": 1793895455170,
+  "status": "raw",
+  "text": "Malign hipertermi krizinde kas hücrelerindeki kalsiyum kanallarını bloke ederek tedavi edici etkisi olan {{c1::kalsiyum kanal blokörü::İlaç grubu}} kullanımı kontrendikedir çünkü dantrolen ile sinerjik etki göstererek ciddi kardiyovasküler kollapsa yol açabilir.",
+  "spot": "Dantrolen, ryanodin reseptörlerini bloke ederek kas içi kalsiyum salınımını doğrudan durdurur.",
+  "ayirici": [
+   {
+    "terim": "Kalsiyum Kanal Blokörü",
+    "aciklama": "Kardiyak iletiyi yavaşlatır, dantrolenle sinerjiktir."
+   },
+   {
+    "terim": "Nöroleptik Malign Sendrom",
+    "aciklama": "Dantrolen burada da tedavi edici seçenektir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-0B7DECA5",
+  "anki_guid": "Pm@l3-Y]^a",
+  "upstream_nid": 1793897735537,
+  "status": "raw",
+  "text": "Lorazepam, metabolizmasında oksidatif süreçler yerine doğrudan {{c1::glukuronidasyon::Metabolizma Yolu}} yolunu kullandığı için aktif metaboliti bulunmayan bir benzodiazepin türevidir.",
+  "spot": "Karaciğerde doğrudan konjugasyon ile inaktif hale gelir.",
+  "ayirici": [
+   {
+    "terim": "Diazepam",
+    "aciklama": "Aktif metabolitleri (nordazepam) uzun etki süresine sahiptir."
+   },
+   {
+    "terim": "Klordiazepoksid",
+    "aciklama": "Uzun etkili, aktif metabolitli."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-80204D62",
+  "anki_guid": "A=zh~d{baj",
+  "upstream_nid": 1793897868840,
+  "status": "raw",
+  "text": "Kardiyotoksisite riski nedeniyle obstetrik anestezide kullanılması önerilmeyen lokal anestezik {{c1::Bupivakain::İlaç / Reseptör / Etki}}'dir.",
+  "spot": "Bupivakain, miyokard sodyum kanallarını güçlü bloke ederek ciddi kardiyotoksisiteye yol açan bir anesteziktir.",
+  "ayirici": [
+   {
+    "terim": "Lidokain",
+    "aciklama": "Kardiyotoksisitesi düşüktür, antiaritmik olarak kullanılır."
+   },
+   {
+    "terim": "Ropivakain",
+    "aciklama": "Bupivakaine benzer ancak kardiyotoksisitesi daha azdır."
+   }
+  ],
+  "kodlama": "Bupivakain = Kalbi durduran, obstetrikte kaçınılan anestezik.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-84805FA2",
+  "anki_guid": "B%6Qedt0s[",
+  "upstream_nid": 1793897868850,
+  "status": "raw",
+  "text": "Buspiron, anksiyolitik etkisini {{c1::5-HT1A::İlaç / Reseptör / Etki}} reseptörleri üzerinden gösteren, GABAerjik sistemle doğrudan etkileşimi olmayan bir ajandır.",
+  "spot": "Parsiyel serotonin agonisti olarak anksiyolitik etki sağlar.",
+  "ayirici": [
+   {
+    "terim": "Benzodiyazepinler",
+    "aciklama": "GABA-A reseptör modülatörü"
+   },
+   {
+    "terim": "Zolpidem",
+    "aciklama": "GABA-A reseptör alt birim seçici agonist"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-EA43A909",
+  "anki_guid": "xO[Ox_j4X~",
+  "upstream_nid": 1793897939087,
+  "status": "raw",
+  "text": "Benzodiazepinlerin aksine, {{c1::çizgili kas rijiditesi::Yan Etki}} bu grup ilaçların beklenen bir etkisi değildir.",
+  "spot": "GABA-A reseptörlerini modüle ederek anksiyolitik etki gösteren ancak kas gevşetici etkisi sınırlı olan ilaçlardır.",
+  "ayirici": [
+   {
+    "terim": "Nöroleptikler",
+    "aciklama": "Ekstrapiramidal yan etki ve kas rijiditesi yapan ilaçlardır."
+   },
+   {
+    "terim": "Süksinilkolin",
+    "aciklama": "Depolarizan blok yaparak kas paralizisi yapan ilaçtır."
+   }
+  ],
+  "kodlama": "Benzodiazepin = Kas rijiditesi yapmaz, aksine gevşetir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları",
+   "tus_king::11_Kucuk_Stajlar::01_Nöroloji::02_Demanslar_Alzheimer_ve_Hareket_Bozuklukları_Parkinson"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-0AEC2DEF",
+  "anki_guid": "cAVRZ7VnG>",
+  "upstream_nid": 1793898070982,
+  "status": "raw",
+  "text": "{{c1::Ketamin::İlaç / Reseptör / Etki}}, talamokortikal ve limbik sistemleri ayırarak disosiyatif anestezi oluşturan bir ajandır.",
+  "spot": "Ketamin, talamokortikal yolları bloke ederek ağrı duyusunu ve bilinci ayırır.",
+  "ayirici": [
+   {
+    "terim": "Propofol",
+    "aciklama": "GABA reseptörlerini aktive ederek sedasyon yapar."
+   },
+   {
+    "terim": "Etomidat",
+    "aciklama": "Adrenal baskılama riski olan anestezi ajanıdır."
+   }
+  ],
+  "kodlama": "Ketamin = 'Keta-min' (disosiyatif anestezi).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-3975C90C",
+  "anki_guid": "PMLP$A$>?$",
+  "upstream_nid": 1793898155777,
+  "status": "raw",
+  "text": "Dronabinol, kannabinoid {{c1::CB1::İlaç / Reseptör / Etki}} reseptörlerini aktive ederek antiemetik etki gösteren bir ajandır.",
+  "spot": "Kemoterapiye bağlı bulantı ve kusmanın tedavisinde kullanılır.",
+  "ayirici": [
+   {
+    "terim": "Granisetron",
+    "aciklama": "5-HT3 antagonistidir."
+   },
+   {
+    "terim": "Metoklopramid",
+    "aciklama": "D2 antagonistidir."
+   }
+  ],
+  "kodlama": "CB1 agonisti = Dronabinol",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-47D7F2BE",
+  "anki_guid": "A~ieyjuz(h",
+  "upstream_nid": 1793898175093,
+  "status": "raw",
+  "text": "İdrarın alkalileştirilmesi, {{c1::zayıf asit::Kimyasal özellik}} yapısındaki ilaçların (salisilatlar, fenobarbital gibi) tübüler geri emilimini azaltarak atılımını hızlandırır.",
+  "spot": "İyon tuzağı mekanizması ile ilacın iyonize formunun artması ve geri emilememesi sağlanır.",
+  "ayirici": [
+   {
+    "terim": "Asetazolamid",
+    "aciklama": "İdrarı alkalileştirir."
+   },
+   {
+    "terim": "Furosemid",
+    "aciklama": "İdrar hacmini artırır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-B9C684BD",
+  "anki_guid": "wh*W+@;z(J",
+  "upstream_nid": 1793898265212,
+  "status": "raw",
+  "text": "Parkinson hastalarında levodopaya bağlı diskinezilerin tedavisinde kullanılan NMDA reseptör antagonisti {{c1::Amantadin::İlaç / Reseptör / Etki}}'dır.",
+  "spot": "Amantadin NMDA reseptörlerini bloke ederek levodopanın neden olduğu diskinezileri azaltır.",
+  "ayirici": [
+   {
+    "terim": "Levodopa",
+    "aciklama": "Dopamin öncülü olup diskineziye en sık yol açan ilaçtır."
+   },
+   {
+    "terim": "Bromokriptin",
+    "aciklama": "Dopamin agonisti olup diskinezi riski daha düşüktür."
+   }
+  ],
+  "kodlama": "Amantadin = Antiviral + Anti-Parkinson.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-499AC60B",
+  "anki_guid": "O3-7]]kv6u",
+  "upstream_nid": 1793898441926,
+  "status": "raw",
+  "text": "NMDA reseptör antagonisti olan {{c1::memantin::İlaç / Reseptör / Etki}}, Alzheimer demansında eksitotoksisiteyi azaltmak için kullanılır.",
+  "spot": "Memantin NMDA reseptörlerini bloke ederek glutamatın eksitotoksik etkisini önler.",
+  "ayirici": [
+   {
+    "terim": "Donepezil",
+    "aciklama": "Asetilkolinesteraz inhibitörü olup bilişsel fonksiyonu artırır."
+   },
+   {
+    "terim": "Rivastigmin",
+    "aciklama": "Alzheimer tedavisinde kullanılan diğer kolinesteraz inhibitörüdür."
+   }
+  ],
+  "kodlama": "Memantin = NMDA antagonisti.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-54338E97",
+  "anki_guid": "JS)4S/{`eL",
+  "upstream_nid": 1793898539174,
+  "status": "raw",
+  "text": "Benzodiazepinler, GABA-A reseptör kompleksinde GABA'dan farklı bir alana bağlanarak klor kanallarının açılma sıklığını artırır ve {{c1::hiperpolarizasyon::Elektrofizyolojik Etki}} oluşturur.",
+  "spot": "Hücre içine klor iyonu girişi ile membran potansiyelinin eşik değerden uzaklaşması.",
+  "ayirici": [
+   {
+    "terim": "Barbitüratlar",
+    "aciklama": "GABA-A reseptöründe farklı bağlanma bölgesi"
+   },
+   {
+    "terim": "Flumazenil",
+    "aciklama": "Benzodiazepin antagonisti"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::01_İstirahat_Zar_Potansiyeli_Aksiyon_Potansiyeli_ve_Sinaptik_İleti",
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-AD995769",
+  "anki_guid": "Mq<wNpV);t",
+  "upstream_nid": 1793898642032,
+  "status": "raw",
+  "text": "Geri dönüşümsüz görme alanı kaybı yan etkisi nedeniyle kullanımı kısıtlı olan antiepileptik ilaç {{c1::vigabatrin::İlaç / Reseptör / Etki}}'dır.",
+  "spot": "GABA transaminaz enzimini inhibe ederek GABA düzeyini artırır.",
+  "ayirici": [
+   {
+    "terim": "Gabapentin",
+    "aciklama": "Kalsiyum kanal modülatörü"
+   },
+   {
+    "terim": "Topiramat",
+    "aciklama": "Glokom riski yapabilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-7A26904B",
+  "anki_guid": "k]RSJiTx/~",
+  "upstream_nid": 1793898709165,
+  "status": "raw",
+  "text": "Ketamin, anestezik etkisini merkezi sinir sistemindeki {{c1::NMDA::Klinik tanı / Belirteç / Tedavi}} reseptörlerini bloke ederek gösterir.",
+  "spot": "Ketamin, santral sinir sistemindeki NMDA (N-metil-D-aspartat) glutamat reseptör kompleksini non-kompetitif olarak bloke eden disosiyatif bir anesteziktir. Analjezi ve amnezi sağlarken kardiyovasküler sistemi stimüle eder ve solunumu belirgin şekilde baskılamaz.",
+  "ayirici": [
+   {
+    "terim": "Ketamin",
+    "aciklama": "NMDA reseptör antagonistidir; disosiyatif anestezi, sempatik aktivasyon ve bronkodilatasyon sağlar."
+   },
+   {
+    "terim": "Propofol",
+    "aciklama": "GABA-A reseptör agonistidir; hızlı indüksiyon sağlayan fakat hipotansiyon ve solunum depresyonu yapan IV anesteziktir."
+   },
+   {
+    "terim": "Etomidat",
+    "aciklama": "GABA-A reseptör pozitif allosterik modülatörüdür; hemodinamik olarak en stabil fakat adrenokortikal baskılanma yapan IV anesteziktir."
+   }
+  ],
+  "kodlama": "Ketamin = NMDA Blokajı (Disosiyatif anestezi + Tansiyonu/Nabzı ARTIRIR).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::01_İstirahat_Zar_Potansiyeli_Aksiyon_Potansiyeli_ve_Sinaptik_İleti",
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-60D7E764",
+  "anki_guid": "g8LPaKi0_8",
+  "upstream_nid": 1793900051892,
+  "status": "raw",
+  "text": "İki farklı maddenin aynı yönde taşındığı taşıma sistemlerine {{c1::simport::Taşıma tipi}}, zıt yönde taşındığı sistemlere ise {{c2::antiport::Taşıma tipi}} denir.",
+  "spot": "Simport aynı yöne, antiport ise zıt yöne madde taşıyan ikincil aktif taşıma sistemleridir.",
+  "ayirici": [
+   {
+    "terim": "Uniport",
+    "aciklama": "Tek bir maddenin gradyan yönünde taşındığı pasif sistemdir."
+   },
+   {
+    "terim": "Primer Aktif Taşıma",
+    "aciklama": "ATP'nin doğrudan kullanıldığı pompa sistemleridir."
+   }
+  ],
+  "kodlama": "Simport = Aynı yön, Antiport = Zıt yön.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-AE712510",
+  "anki_guid": "Lu763ncg}t",
+  "upstream_nid": 1793959283607,
+  "status": "raw",
+  "text": "İlacın geniş hasta popülasyonlarında plasebo veya standart tedavilerle karşılaştırmalı olarak etkinliğinin kanıtlandığı aşama {{c1::Faz 3::İlaç Geliştirme Aşaması}} çalışmalarıdır.",
+  "spot": "Ruhsatlandırma öncesi en kapsamlı ve çok merkezli klinik araştırmadır.",
+  "ayirici": [
+   {
+    "terim": "Katılımcı",
+    "aciklama": "Geniş hasta grubu"
+   },
+   {
+    "terim": "Amaç",
+    "aciklama": "Karşılaştırmalı etkinlik"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-94A9A0A0",
+  "anki_guid": "BS<[+UEEpZ",
+  "upstream_nid": 1793960191703,
+  "status": "raw",
+  "text": "Melatonin reseptör agonisti olan {{c1::Ramelteon::İlaç / Reseptör / Etki}}, uyku başlangıcını düzenlemede kullanılır ve minimum bağımlılık potansiyeline sahiptir.",
+  "spot": "Melatonin reseptörlerini aktive ederek uyku başlangıcını hızlandıran non-benzodiazepin ajandır.",
+  "ayirici": [
+   {
+    "terim": "Zolpidem",
+    "aciklama": "GABA-A reseptörüne bağlanarak sedasyon yapar."
+   },
+   {
+    "terim": "Suvoreksant",
+    "aciklama": "Ooreksin reseptörlerini bloke ederek uykuyu başlatır."
+   }
+  ],
+  "kodlama": "Ramelteon = Melatonin , bağımlılık yapmaz, uykuya daldırır.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-ACD39DBD",
+  "anki_guid": "xoW6Qoo?tu",
+  "upstream_nid": 1793960223152,
+  "status": "raw",
+  "text": "Kanser ve AIDS hastalarında iştah artırıcı ve antiemetik amaçla kullanılan {{c1::dronabinol::İlaç / Reseptör / Etki}}, delta-9-tetrahidrokannabinol bileşiğidir.",
+  "spot": "Kannabinoid reseptörleri üzerinden etki göstererek bulantıyı azaltır ve iştahı uyarır.",
+  "ayirici": [
+   {
+    "terim": "Nabilon",
+    "aciklama": "Sentetik kannabinoid"
+   },
+   {
+    "terim": "Dronabinol",
+    "aciklama": "Doğal kannabinoid türevi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-4BD3E623",
+  "anki_guid": "e.NU:evwa(",
+  "upstream_nid": 1793960223232,
+  "status": "raw",
+  "text": "Klinik kullanımda etki süresi en kısa olan benzodiazepin türevlerinden biri {{c1::triazolam::İlaç / Reseptör / Etki}}'tır.",
+  "spot": "Kısa yarı ömrü sayesinde uykuya dalma güçlüğünde tercih edilen benzodiazepin türevidir.",
+  "ayirici": [
+   {
+    "terim": "Diazepam",
+    "aciklama": "Uzun etkili, anksiyete ve kas spazmında kullanılır."
+   },
+   {
+    "terim": "Midazolam",
+    "aciklama": "Çok kısa etkili, sedasyon ve endoskopide kullanılır."
+   }
+  ],
+  "kodlama": "Triazolam = Çok kısa, uykuya dalış için ideal.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-0BE786D3",
+  "anki_guid": "B}]_37?5UC",
+  "upstream_nid": 1793960223245,
+  "status": "raw",
+  "text": "Flurazepam ve diazepam gibi benzodiazepin türevleri {{c1::uzun etki süresi::Sınıflandırma}} grubunda yer alır.",
+  "spot": "Aktif metabolitleri sayesinde vücutta uzun süre kalarak sedatif etki gösterirler.",
+  "ayirici": [
+   {
+    "terim": "Alprazolam",
+    "aciklama": "Orta etkili, panik bozukluk tedavisinde kullanılır."
+   },
+   {
+    "terim": "Lorazepam",
+    "aciklama": "Kısa-orta etkili, karaciğer yetmezliğinde güvenlidir."
+   }
+  ],
+  "kodlama": "Flurazepam/Diazepam = Uzun etkili, birikim riski yüksek.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-F670DB69",
+  "anki_guid": "MA@.9Y2_9p",
+  "upstream_nid": 1793960223259,
+  "status": "raw",
+  "text": "Benzodiazepinlerin temel farmakolojik etkileri arasında sedasyon, hipnoz, anksiyoliz, antikonvülsan ve {{c1::iskelet kası gevşemesi::Kas}} yer alır.",
+  "spot": "GABA-A reseptörlerine bağlanıp klorür kanalını açarak nöronal inhibisyonu artırırlar.",
+  "ayirici": [
+   {
+    "terim": "Barbitüratlar",
+    "aciklama": "Klorür kanalını daha uzun süre açık tutar."
+   },
+   {
+    "terim": "Buspiron",
+    "aciklama": "5-HT1A agonisti, sedasyon yapmayan anksiyolitik."
+   }
+  ],
+  "kodlama": "Benzodiazepin = Sedasyon, hipnoz, kas gevşemesi, antikonvülsan.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-02131CEF",
+  "anki_guid": "p$Y%P1L.>y",
+  "upstream_nid": 1793960223312,
+  "status": "raw",
+  "text": "Ooreksin nöropeptitlerinin reseptörlerini bloke ederek uykuyu başlatan antagonist yapılı yeni nesil uyku ilacı {{c1::suvoreksant::İlaç / Reseptör / Etki}}'tır.",
+  "spot": "Ooreksin reseptörlerini bloke ederek uyanıklık sinyalini kesen yeni nesil hipnotiktir.",
+  "ayirici": [
+   {
+    "terim": "Ramelteon",
+    "aciklama": "Melatonin agonisti, uyku başlangıcını düzenler."
+   },
+   {
+    "terim": "Zolpidem",
+    "aciklama": "GABA-A agonisti, hızlı sedasyon sağlar."
+   }
+  ],
+  "kodlama": "Suvoreksant = Ooreksin yok, uyanıklık bitti, uyku geldi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-7E450DF5",
+  "anki_guid": "A%rN8=7bN3",
+  "upstream_nid": 1793960251596,
+  "status": "raw",
+  "text": "{{c1::Flurazepam::İlaç / Reseptör / Etki}}, uzun yarı ömrüne sahip olan ve aktif metabolitleri üzerinden etkisini uzun süre sürdüren bir benzodiazepin türevidir.",
+  "spot": "Flurazepam ve klordiazepoksit gibi uzun etki süreli ajanlar, karaciğerde ardışık faz metabolizmasıyla aktif türevlere dönüşerek etki sürelerini uzatırlar.",
+  "ayirici": [
+   {
+    "terim": "Kısa etkili ajanlar",
+    "aciklama": "Midazolam ve triazolam"
+   },
+   {
+    "terim": "Uzun etkili ajanlar",
+    "aciklama": "Diazepam ve flurazepam"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-20A0F551",
+  "anki_guid": "C4s&!iiA:i",
+  "upstream_nid": 1793960251719,
+  "status": "raw",
+  "text": "Ramelteon, uyku siklusunu düzenlemek amacıyla {{c1::Melatonin::İlaç / Reseptör / Etki}} reseptörleri üzerinden agonist etki gösteren bir ajandır.",
+  "spot": "Suprachiasmatic nukleustaki MT1 ve MT2 reseptörlerini uyararak sirkadiyen ritmi düzenler.",
+  "ayirici": [
+   {
+    "terim": "",
+    "aciklama": "Sedatif etkili barbitüratlar veya benzodiazepinlerle yapısal bağı yoktur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::03_Merkezi_Sinir_Sistemi_ve_Otonom_Fizyoloji::03_Hipotalamus_Limbik_Sistem_Uyku_EEG_ve_Otonom_Sinir_Sistemi",
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-504825EC",
+  "anki_guid": "yX:f|!-,K}",
+  "upstream_nid": 1793960251736,
+  "status": "raw",
+  "text": "Kronik alkol yoksunluk sendromunun tedavisinde uzun etkili bir benzodiazepin olan {{c1::Klordiazepoksit::İlaç / Reseptör / Etki}} veya diazepam tercih edilir.",
+  "spot": "Uzun etkili olması sayesinde yoksunluk semptomlarını yavaşça baskılayan benzodiazepin türevidir.",
+  "ayirici": [
+   {
+    "terim": "Oksazepam",
+    "aciklama": "Kısa etkili, karaciğer hastalarında tercih edilir."
+   },
+   {
+    "terim": "Lorazepam",
+    "aciklama": "Orta etkili, alkol yoksunluğunda güvenli seçenek."
+   }
+  ],
+  "kodlama": "Klordiazepoksit = Alkol yoksunluğunda uzun etkili koruma.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-165B91B8",
+  "anki_guid": "JBh@LQ}-my",
+  "upstream_nid": 1793960251749,
+  "status": "raw",
+  "text": "Barbitürat grubunda yer alan {{c1::Fenobarbital::İlaç / Reseptör / Etki}}, aynı zamanda güçlü bir {{c1::mikrozomal enzim indükleyicisi::Enzim}} olması nedeniyle ilaç etkileşimlerine sıklıkla neden olur.",
+  "spot": "GABA reseptörlerini etkilerken sitokrom P450 enzimlerini indükleyerek ilaç etkileşimlerine yol açar.",
+  "ayirici": [
+   {
+    "terim": "Benzodiazepinler",
+    "aciklama": "Enzim indüksiyonu yapmazlar, daha güvenlidirler."
+   },
+   {
+    "terim": "Valproik asit",
+    "aciklama": "Enzim inhibitörüdür, ilaç düzeyini artırır."
+   }
+  ],
+  "kodlama": "Fenobarbital = Enzimleri hızlandır, diğer ilaçları vücuttan at.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-8BACE3B3",
+  "anki_guid": "uv.:3Xic=`",
+  "upstream_nid": 1793960251763,
+  "status": "raw",
+  "text": "Benzodiazepinler terapotik dozlarda solunum sistemini minimal düzeyde etkilerken, {{c1::barbitüratlar::İlaç / Reseptör / Etki}} yüksek dozlarda belirgin medulla oblonkata depresyonu yapar.",
+  "spot": "Barbitürat zehirlenmesinde ölümün temel sebebi ilerleyici solunum yetmezliğidir.",
+  "ayirici": [
+   {
+    "terim": "",
+    "aciklama": "Benzodiazepin toksisitesinde ölüm oranı çok daha düşüktür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları",
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-15BA84DC",
+  "anki_guid": "A}%K)3>PAL",
+  "upstream_nid": 1793960251776,
+  "status": "raw",
+  "text": "Anksiyete bozukluklarının yanı sıra kas spazmlarını çözmek amacıyla santral etkili bir kas gevşetici olarak {{c1::Diazepam::İlaç / Reseptör / Etki}} reçete edilebilir.",
+  "spot": "GABAerjik iletimi artırarak hem anksiyeteyi hem de kas spazmını çözer.",
+  "ayirici": [
+   {
+    "terim": "Baklofen",
+    "aciklama": "GABA-B agonisti, spastisite tedavisinde kullanılır."
+   },
+   {
+    "terim": "Dantrolen",
+    "aciklama": "Ryanodin reseptör blokörü, doğrudan kas gevşetici."
+   }
+  ],
+  "kodlama": "Diazepam = Hem beyinde hem kaslarda gevşeme sağlar.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-96C46A52",
+  "anki_guid": "dh+>a&`-WF",
+  "upstream_nid": 1793960283267,
+  "status": "raw",
+  "text": "Non-benzodiazepin yapıda olup uyku tedavisinde tercih edilen {{c1::zolpidem::İlaç / Reseptör / Etki}}, GABA-A reseptörünün {{c2::omega-1::Reseptor}} alt tipine spesifik bağlanır.",
+  "spot": "Hızlı etki başlama süresine sahip olup residual (ertesi gün) sedatif etki potansiyeli düşüktür.",
+  "ayirici": [
+   {
+    "terim": "Zaleplon",
+    "aciklama": "Çok kısa yarı ömürlü hipnotik"
+   },
+   {
+    "terim": "Eszopiklon",
+    "aciklama": "Uzun süreli kullanım için approved hipnotik"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-CA8081C6",
+  "anki_guid": "z8SVA{>:NE",
+  "upstream_nid": 1793960311622,
+  "status": "raw",
+  "text": "İskelet kası sarkoplazmik retikulumunda bulunan {{c1::ryanodin::İlaç / Reseptör / Etki}} reseptörlerine bağlanarak kalsiyum salınımını engelleyen periferik etkili kas gevşetici {{c2::dantrolen::İlaç / Reseptör / Etki}}'dir.",
+  "spot": "Dantrolen, hücre içi kalsiyum iyonunun sitoplazmaya geçişini bloke ederek kas kasılmasını engeller.",
+  "ayirici": [
+   {
+    "terim": "Botulinum toksini",
+    "aciklama": "Asetilkolin salınımını engeller"
+   },
+   {
+    "terim": "İdrosilamid",
+    "aciklama": "Periferik etkili diğer bir ajan"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::02_Hücre_Organelleri_Hücre_İskeleti_ve_Hücre_Döngüsü",
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-788604D7",
+  "anki_guid": "jH~.e.x]l-",
+  "upstream_nid": 1793960379764,
+  "status": "raw",
+  "text": "Nöroleptik malign sendromun tedavisinde, kas rijiditesini çözmek için doğrudan etkili bir kas gevşetici olan {{c1::dantrolen::İlaç / Reseptör / Etki}} kullanılır.",
+  "spot": "Sarkoplazmik retikulumdan kalsiyum salınımını engelleyerek kas rijiditesini doğrudan çözer.",
+  "ayirici": [
+   {
+    "terim": "Bromokriptin",
+    "aciklama": "Dopamin agonisti, NMS'de dopamin eksikliğini giderir."
+   },
+   {
+    "terim": "Benzodiazepinler",
+    "aciklama": "GABAerjik etkiyle kas gevşemesi sağlar."
+   }
+  ],
+  "kodlama": "Dantrolen = Kasın kalsiyumunu tut, rijiditeyi çöz.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları",
+   "tus_king::11_Kucuk_Stajlar::01_Nöroloji::02_Demanslar_Alzheimer_ve_Hareket_Bozuklukları_Parkinson"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-2B369CDD",
+  "anki_guid": "N83-4W`bUJ",
+  "upstream_nid": 1793960379844,
+  "status": "raw",
+  "text": "Antipsikotiklerin sedatif etkileri, büyük oranda {{c1::H1 histamin::İlaç / Reseptör / Etki}} reseptörlerinin blokajı ile ilişkilidir.",
+  "spot": "Antipsikotiklerin H1 reseptörlerini bloke etmesi, santral sinir sisteminde histaminerjik iletimi azaltarak sedasyona neden olur.",
+  "ayirici": [
+   {
+    "terim": "Ketiapin",
+    "aciklama": "H1 blokajı ile güçlü sedasyon yapan atipiktir."
+   },
+   {
+    "terim": "Haloperidol",
+    "aciklama": "H1 blokajı zayıftır, sedatif etkisi düşüktür."
+   }
+  ],
+  "kodlama": "H1 blokajı = Sedasyon ve kilo alımı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-BC2D6960",
+  "anki_guid": "KH|K#yReI;",
+  "upstream_nid": 1793960431823,
+  "status": "raw",
+  "text": "Bipolar bozukluk profilaksisinde lityumun yanı sıra {{c1::lamotrijin::İlaç / Reseptör / Etki}} ve {{c2::karbamazepin::İlaç / Reseptör / Etki}} gibi antiepileptikler de kullanılabilir.",
+  "spot": "Duygudurum stabilizasyonu için nöronal eksitabiliteyi azaltırlar.",
+  "ayirici": [
+   {
+    "terim": "Lamotrijin",
+    "aciklama": "Bipolar depresyon profilaksisinde etkilidir."
+   },
+   {
+    "terim": "Karbamazepin",
+    "aciklama": "Manik ataklarda tercih edilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları",
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-9975E906",
+  "anki_guid": "A],5eh&U}/",
+  "upstream_nid": 1793960463316,
+  "status": "raw",
+  "text": "Gingival hiperplaziye en sık neden olan antiepileptik ilaç {{c1::fenitoin::İlaç / Reseptör / Etki}}'dir.",
+  "spot": "Fenitoin, diş eti fibroblastlarının proliferasyonunu uyararak hiperplaziye yol açar.",
+  "ayirici": [
+   {
+    "terim": "Siklosporin",
+    "aciklama": "Gingival hiperplazi yapan diğer ilaç"
+   },
+   {
+    "terim": "Kalsiyum kanal blokerleri",
+    "aciklama": "Gingival hiperplazi yapabilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-531264E9",
+  "anki_guid": "u/iBe#/!d<",
+  "upstream_nid": 1793960491608,
+  "status": "raw",
+  "text": "{{c1::Lakosamid::İlaç / Reseptör / Etki}}, voltaj kapılı sodyum kanallarının yavaş inaktivasyonunu artırarak etki gösterir.",
+  "spot": "Lakosamid, sodyum kanallarının yavaş inaktivasyonunu artırarak nöronal hipereksitabiliteyi azaltan bir antiepileptiktir.",
+  "ayirici": [
+   {
+    "terim": "Fenitoin",
+    "aciklama": "Sodyum kanallarını hızlı inaktivasyonla bloke eder."
+   },
+   {
+    "terim": "Karbamazepin",
+    "aciklama": "Sodyum kanallarını inaktif durumda stabilize eder."
+   }
+  ],
+  "kodlama": "Lakosamid = 'L'akosamid 'L'avaş inaktivasyon.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-A68DDF63",
+  "anki_guid": "L+2u#1u4Yp",
+  "upstream_nid": 1793960491675,
+  "status": "raw",
+  "text": "{{c1::Status epileptikus::Klinik durum}} tedavisinde ilk basamakta genellikle {{c2::Benzodiazepin::İlaç grubu}} türevleri tercih edilir.",
+  "spot": "Benzodiazepinler, GABA-A reseptörlerini aktive ederek nöronal inhibisyonu hızla artırıp nöbeti durdurur.",
+  "ayirici": [
+   {
+    "terim": "Fenitoin",
+    "aciklama": "Status epileptikusun idame tedavisinde kullanılır."
+   },
+   {
+    "terim": "Fenobarbital",
+    "aciklama": "Benzodiazepin dirençli vakalarda ikinci basamaktır."
+   }
+  ],
+  "kodlama": "Status = 'B'enzodiazepin 'B'aşlangıç tedavisi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları",
+   "tus_king::11_Kucuk_Stajlar::01_Nöroloji::01_Serebrovasküler_Hastalıklar_İnme_Baş_Ağrıları_ve_Epilepsi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-E151601C",
+  "anki_guid": "IfczNG1;e~",
+  "upstream_nid": 1793960491702,
+  "status": "raw",
+  "text": "{{c1::Karbidopa::İlaç / Reseptör / Etki}}, periferik {{c2::Dopa dekarboksilaz::İlaç / Reseptör / Etki}} enzimini inhibe ederek Levodopa'nın periferde dopamine dönüşümünü engeller.",
+  "spot": "Karbidopa, periferik dopa dekarboksilazı inhibe ederek Levodopa'nın beyne geçişini artırır ve periferik yan etkileri azaltır.",
+  "ayirici": [
+   {
+    "terim": "Benserazid",
+    "aciklama": "Karbidopa ile benzer periferik inhibitördür."
+   },
+   {
+    "terim": "Entakapon",
+    "aciklama": "COMT enzimini inhibe ederek Levodopa etkinliğini uzatır."
+   }
+  ],
+  "kodlama": "Karbidopa = 'K'arşıya (beyne) daha çok Levodopa.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-9741A328",
+  "anki_guid": "oUbi54gg2X",
+  "upstream_nid": 1793960491749,
+  "status": "raw",
+  "text": "{{c1::Gabapentin::İlaç / Reseptör / Etki}}, GABA reseptörlerine bağlanmaz ancak voltaj kapılı kalsiyum kanallarının {{c2::alfa-2-delta::Alt birim}} alt birimine bağlanarak nörotransmitter salınımını azaltır.",
+  "spot": "Gabapentin, voltaj kapılı kalsiyum kanallarının alfa-2-delta alt birimine bağlanarak glutamat salınımını inhibe eder.",
+  "ayirici": [
+   {
+    "terim": "Pregabalin",
+    "aciklama": "Gabapentin ile aynı mekanizmaya sahiptir."
+   },
+   {
+    "terim": "Valproat",
+    "aciklama": "GABA transaminazı inhibe ederek GABA'yı artırır."
+   }
+  ],
+  "kodlama": "Gabapentin = 'G'abapentin 'G'lutamat salınımını azaltır.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::01_İstirahat_Zar_Potansiyeli_Aksiyon_Potansiyeli_ve_Sinaptik_İleti",
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-20EFD0F7",
+  "anki_guid": "sQ4XN3s>O)",
+  "upstream_nid": 1793960491761,
+  "status": "raw",
+  "text": "{{c1::Topiramat::İlaç / Reseptör / Etki}}, hem {{c2::AMPA::İlaç / Reseptör / Etki}} reseptörlerini bloke eder hem de GABA-A reseptörleri üzerinden inhibitör etkiyi güçlendirir.",
+  "spot": "Topiramat, glutamatın eksitatör etkisini bloke ederken GABA'nın inhibitör etkisini güçlendiren geniş spektrumlu bir ilaçtır.",
+  "ayirici": [
+   {
+    "terim": "Valproat",
+    "aciklama": "GABA artışı ve sodyum kanal blokajı yapar."
+   },
+   {
+    "terim": "Levetirasetam",
+    "aciklama": "SV2A proteinine bağlanarak nörotransmitter salınımını azaltır."
+   }
+  ],
+  "kodlama": "Topiramat = 'T'oplam (hem eksitatör blok hem inhibitör artış).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::01_İstirahat_Zar_Potansiyeli_Aksiyon_Potansiyeli_ve_Sinaptik_İleti",
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-644C7578",
+  "anki_guid": "GH-K+USfVY",
+  "upstream_nid": 1793960551860,
+  "status": "raw",
+  "text": "Ketamin, NMDA reseptörlerini {{c1::bloke ederek::İlaç / Reseptör / Etki}} dissosiyatif anestezi tablosu oluşturan bir ajandır.",
+  "spot": "NMDA reseptörlerini bloke ederek talamokortikal yolları inhibe edip dissosiyatif anestezi oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Fensiklidin",
+    "aciklama": "Ketamin , kötüye kullanım potansiyeli yüksek halüsinojenik ajandır."
+   },
+   {
+    "terim": "Memantin",
+    "aciklama": "NMDA reseptör antagonisti, Alzheimer tedavisinde kullanılır."
+   }
+  ],
+  "kodlama": "Ketamin = Dissosiyatif anestezi, analjezi, sempatik aktivasyon.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::01_İstirahat_Zar_Potansiyeli_Aksiyon_Potansiyeli_ve_Sinaptik_İleti",
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-6AC39192",
+  "anki_guid": "IL6n_&1:`k",
+  "upstream_nid": 1793960551915,
+  "status": "raw",
+  "text": "Halotan kullanımı sonrası görülebilen en ciddi yan etki {{c1::hepatotoksisite::Yan Etki}} tablosudur.",
+  "spot": "İmmünolojik mekanizmalarla gelişen fulminan hepatit riski taşır.",
+  "ayirici": [
+   {
+    "terim": "Halotan",
+    "aciklama": "Malign hipertermi tetikleyebilir."
+   },
+   {
+    "terim": "Enfluran",
+    "aciklama": "Epileptojenik potansiyeli vardır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-372E4F98",
+  "anki_guid": "rEXCl&vi$F",
+  "upstream_nid": 1793960551929,
+  "status": "raw",
+  "text": "İntravenöz anestezikler arasında {{c1::tiopental::İlaç / Reseptör / Etki}}, uzun süreli uygulamalarda dokularda birikerek yarı ömrü uzayan bir barbitürattır.",
+  "spot": "Yağ dokusunda birikerek uzun süreli uygulamalarda eliminasyon yarı ömrünün uzamasına neden olur.",
+  "ayirici": [
+   {
+    "terim": "Propofol",
+    "aciklama": "Hızlı metabolize olan, doku birikimi yapmayan intravenöz anesteziktir."
+   },
+   {
+    "terim": "Ketamin",
+    "aciklama": "Dokularda birikmeyen, sempatik uyarıcı anesteziktir."
+   }
+  ],
+  "kodlama": "Tiopental = Yağda birikir, etkisi uzar.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-A32F201B",
+  "anki_guid": "x{t|(Je}fQ",
+  "upstream_nid": 1793960551943,
+  "status": "raw",
+  "text": "Ketaminin aksine, {{c1::propofol::İlaç / Reseptör / Etki}} sempatik aktiviteyi baskılayarak kan basıncında düşüşe neden olur.",
+  "spot": "Sempatik tonusu baskılayarak vazodilatasyon ve miyokard depresyonu ile hipotansiyon yapar.",
+  "ayirici": [
+   {
+    "terim": "Ketamin",
+    "aciklama": "Sempatik aktiviteyi artıran, kan basıncını yükselten anesteziktir."
+   },
+   {
+    "terim": "Etomidat",
+    "aciklama": "Kardiyovasküler sistemi en az etkileyen intravenöz anesteziktir."
+   }
+  ],
+  "kodlama": "Propofol = Hipotansiyon, Ketamin = Hipertansiyon.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-2D0BAE14",
+  "anki_guid": "rf$#n`q/C_",
+  "upstream_nid": 1793960551983,
+  "status": "raw",
+  "text": "Ketaminin indüklediği nistagmus ve halüsinasyon gibi yan etkileri azaltmak için genellikle {{c1::benzodiazepinler::İlaç / Reseptör / Etki}} ile kombine edilir.",
+  "spot": "Ketaminin neden olduğu psikomimetik etkileri ve nistagmusu baskılamak için benzodiazepinler kullanılır.",
+  "ayirici": [
+   {
+    "terim": "Midazolam",
+    "aciklama": "Ketamin ile kombine edilen, kısa etkili benzodiazepin."
+   },
+   {
+    "terim": "Diazepam",
+    "aciklama": "Ketaminin psikomimetik etkilerini azaltan uzun etkili benzodiazepin."
+   }
+  ],
+  "kodlama": "Ketamin + Benzodiazepin = Halüsinasyonları önle.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-66566A4D",
+  "anki_guid": "sTuLA/Sd$>",
+  "upstream_nid": 1793960551997,
+  "status": "raw",
+  "text": "İzofluran, koroner arterlerde {{c1::vazodilatasyon::İlaç / Reseptör / Etki}} yaparak koroner çalma fenomenine yol açabilir.",
+  "spot": "Koroner arterlerde vazodilatasyon yaparak kanın sağlıklı damarlardan iskemik bölgelere kaymasına neden olur.",
+  "ayirici": [
+   {
+    "terim": "Sevofluran",
+    "aciklama": "Koroner çalma yapmayan, güvenli inhalasyon anesteziğidir."
+   },
+   {
+    "terim": "Halotan",
+    "aciklama": "Koroner çalma yapmayan ancak hepatotoksik olan ajandır."
+   }
+  ],
+  "kodlama": "İzofluran = Koroner çalma fenomeni.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-FC6FE05B",
+  "anki_guid": "G3LLx&Hx;i",
+  "upstream_nid": 1793960552038,
+  "status": "raw",
+  "text": "Desfluran, çok düşük kan/gaz çözünürlüğü sayesinde {{c1::hızlı derlenme::Klinik}} sağlayan bir inhalasyon anesteziğidir.",
+  "spot": "Çok düşük kan/gaz çözünürlüğü sayesinde kanda birikmeden hızla atılır ve hızlı derlenme sağlar.",
+  "ayirici": [
+   {
+    "terim": "İzofluran",
+    "aciklama": "Çözünürlüğü daha yüksek, derlenmesi daha yavaş ajandır."
+   },
+   {
+    "terim": "Halotan",
+    "aciklama": "Çözünürlüğü en yüksek, derlenmesi en yavaş ajandır."
+   }
+  ],
+  "kodlama": "Desfluran = Hızlı derlenme, düşük çözünürlük.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-D547C48E",
+  "anki_guid": "nKh[B@):[I",
+  "upstream_nid": 1793960651825,
+  "status": "raw",
+  "text": "Yüzeyel (topikal) anestezide kornea ve mukoza uygulamaları için sıklıkla tercih edilen ve güçlü yüzey anestezisi sağlayan ester yapılı ajan {{c1::tetrakain::Lokal anestezik}} tir.",
+  "spot": "Lipid çözünürlüğünün yüksek olması, mukoza ve kornea yüzeyinden hızla emilerek derin dokulara ulaşmasını sağlar.",
+  "ayirici": [
+   {
+    "terim": "Diğer Yüzeyel Ajanlar",
+    "aciklama": "Benzokain, lidokain"
+   },
+   {
+    "terim": "Kullanım Yeri",
+    "aciklama": "Oftalmoloji ve kulak-burun-boğaz işlemleri"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-4F616509",
+  "anki_guid": "yA[|Y18VLT",
+  "upstream_nid": 1793960651852,
+  "status": "raw",
+  "text": "İnhalasyon anesteziklerinin potansiyelini belirlemede kullanılan ve %50 hastada cerrahi stimülasyona yanıtı önleyen minimal alveolar konsantrasyon parametresi kısaca {{c1::MAK::Kısaltma}} olarak adlandırılır.",
+  "spot": "MAK değeri düşük olan inhalasyon anesteziklerinin anestezik gücü ve lipid çözünürlüğü oldukça yüksektir.",
+  "ayirici": [
+   {
+    "terim": "Yüksek MAK",
+    "aciklama": "Nitröz oksit (zayıf ajan)"
+   },
+   {
+    "terim": "Düşük MAK",
+    "aciklama": "Halotan, metoksifluran (güçlü ajan)"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-748A9C95",
+  "anki_guid": "i:=ob!AV<`",
+  "upstream_nid": 1793960651893,
+  "status": "raw",
+  "text": "Kısa etkili bir intravenöz anestezi ve sedatif olan {{c1::propofol::İlaç / Reseptör / Etki}}, GABA-A reseptör aktivasyonunu artırarak etki gösterir ve güçlü solunum depresyonuna yol açar.",
+  "spot": "Uygulama sonrasında hızlı derlenme sağlaması ve bulantı-kusma insidansını azaltması nedeniyle günübirlik cerrahilerde sıklıkla tercih edilir.",
+  "ayirici": [
+   {
+    "terim": "Yan Etki",
+    "aciklama": "Doza bağlı belirgin hipotansiyon ve enjeksiyon yerinde ağrı"
+   },
+   {
+    "terim": "Kardiyovasküler Etki",
+    "aciklama": "Miyokard kontraktilitesini ve sempatik tonusu baskılar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları",
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-954318A2",
+  "anki_guid": "yEIjxj24F`",
+  "upstream_nid": 1793960651934,
+  "status": "raw",
+  "text": "Metabolizması sonucunda trifloroasetik asit ve bromid açığa çıkararak immünolojik hepatotoksisite (fulminan hepatit) riski taşıyan halojenli inhalasyon anestezikleri arasında {{c1::halotan::İlaç / Reseptör / Etki}} yer alır.",
+  "spot": "Tekrarlayan anesteziler sonrasında karaciğer nekrozuna ilerleyebilen ciddi immün aracılı karayolu hasarı oluşturabilir.",
+  "ayirici": [
+   {
+    "terim": "Çocuklarda",
+    "aciklama": "Hepatotoksisite riski erişkinlere göre daha düşüktür"
+   },
+   {
+    "terim": "Uterus",
+    "aciklama": "Miyokardiyal duyarlılığı artırarak katekolaminlere yanıtı yükseltir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-E4A2E4DD",
+  "anki_guid": "k-~*Z^r/0W",
+  "upstream_nid": 1793960651948,
+  "status": "raw",
+  "text": "İntravenöz bir sedatif olan {{c1::etomidat::İlaç / Reseptör / Etki}}, adrenal kortekste 11-beta hidroksilaz enzimini inhibe ederek geçici kortizol süpresyonuna neden olur.",
+  "spot": "Kardiyovasküler sistem üzerinde minimal depresyon yaratması nedeniyle hemodinamik olarak unstabil hastalarda indüksiyon amacıyla tercih edilir.",
+  "ayirici": [
+   {
+    "terim": "Yan Etki",
+    "aciklama": "Miyoklonus ve adrenokortikal yetmezlik"
+   },
+   {
+    "terim": "Avantaj",
+    "aciklama": "Serebral kan akımını ve içi basıncını düşürür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas",
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-07E8BF2A",
+  "anki_guid": "n`ux]Dd_Z(",
+  "upstream_nid": 1793960671629,
+  "status": "raw",
+  "text": "Methemoglobinemi tablosuna en sık yol açan lokal anestezik türevi {{c1::prilokain::İlaç / Reseptör / Etki}} maddesidir.",
+  "spot": "Prilokain metabolitleri demir oksidasyonunu artırarak methemoglobin oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Benzokain",
+    "aciklama": "Topikal yüzdeye en sık kullanılan ajandır"
+   },
+   {
+    "terim": "Bupivakain",
+    "aciklama": "Kardiyotoksisite riski en yüksek ajandır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-E0E0AD79",
+  "anki_guid": "gP~1ehD4M{",
+  "upstream_nid": 1793960671790,
+  "status": "raw",
+  "text": "Ester yapılı lokal anestezikler plazmada {{c1::psödokolinesteraz::İlaç / Reseptör / Etki}} enzimi tarafından hidroliz edilerek yıkıma uğrarlar.",
+  "spot": "Bu enzim eksikliğinde ester yapılı ajanların toksisite riski belirgin şekilde artar.",
+  "ayirici": [
+   {
+    "terim": "Amid yapılılar",
+    "aciklama": "Karaciğer mikrozomal enzimleri ile metabolize edilir"
+   },
+   {
+    "terim": "Alerji",
+    "aciklama": "Esterler PABA oluşturdukları için daha çok alerji yapar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-933F2192",
+  "anki_guid": "K*g109%`.s",
+  "upstream_nid": 1793960731799,
+  "status": "raw",
+  "text": "Hareket hastalığı (kinetoz) tedavisinde kullanılan antihistaminiklerin temel etki mekanizması, {{c1::vestibüler::Anatomik Bölge}} sistemdeki H1 reseptörlerinin blokajıdır.",
+  "spot": "Vestibüler sistemden gelen uyarıların kusma merkezine iletimini baskılayarak antiemetik etki gösterirler.",
+  "ayirici": [
+   {
+    "terim": "Dimenhidrinat",
+    "aciklama": "Hareket hastalığı için klasik ajan"
+   },
+   {
+    "terim": "Skopolamin",
+    "aciklama": "Antimuskarinik etkili alternatif"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-5C706DB3",
+  "anki_guid": "n9Qmj@Lue;",
+  "upstream_nid": 1793960732358,
+  "status": "raw",
+  "text": "İkinci nesil antihistaminiklerin sedatif etkilerinin düşük olmasının nedeni, moleküllerin {{c1::P-glikoprotein::İlaç / Reseptör / Etki}} tarafından kan-beyin bariyerinden dışarı pompalanmasıdır.",
+  "spot": "Bu ilaçlar beyne geçiş yapamadıkları için santral yan etkileri minimaldir.",
+  "ayirici": [
+   {
+    "terim": "Feksofenadin",
+    "aciklama": "Sedasyon yapmayan tipik ajan"
+   },
+   {
+    "terim": "Loratadin",
+    "aciklama": "Karaciğerde aktif metabolitine dönüşür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-F6824A8A",
+  "anki_guid": "m&}Pr;wspM",
+  "upstream_nid": 1793961391650,
+  "status": "raw",
+  "text": "Pnömokok veya diğer solunumsal antitüssif ajanlar arasında yer alan {{c1::Folkodin::İlaç / Reseptör / Etki}}, {{c2::opiyat::İlaç sınıfı}} türevi bir merkezî öksürük baskılayıcıdır.",
+  "spot": "Medüller öksürük merkezini baskılayarak antitüssif etkinlik gösterir.",
+  "ayirici": [
+   {
+    "terim": "Diğer Opiyat Antitüssif",
+    "aciklama": "Kodein ve dekstrometorfan"
+   },
+   {
+    "terim": "Yan Etki",
+    "aciklama": "Sedasyon ve solunum depresyonu potansiyeli taşır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-623AA881",
+  "anki_guid": "pFuS25_(D5",
+  "upstream_nid": 1793961511696,
+  "status": "raw",
+  "text": "Gebelik döneminde {{c1::fenitoin::İlaç / Reseptör / Etki}} kullanımı, fetal hidantoin sendromu ve çeşitli konjenital anomaliler ile ilişkilidir.",
+  "spot": "Fenitoin folat metabolizmasını bozarak kraniofasiyal defektler ve büyüme geriliği gibi anomalilere yol açar.",
+  "ayirici": [
+   {
+    "terim": "Valproik asit",
+    "aciklama": "Nöral tüp defekti riski ile karakterize antiepileptiktir."
+   },
+   {
+    "terim": "Karbamazepin",
+    "aciklama": "Yarık damak ve nöral tüp defekti riski taşır."
+   }
+  ],
+  "kodlama": "Fenitoin = Fetal Hidantoin Sendromu (tırnak hipoplazisi).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-85D6F9ED",
+  "anki_guid": "BW}RI:VBr",
+  "upstream_nid": 1794004173637,
+  "status": "raw",
+  "text": "Sydenham koresi tedavisinde ilk tercih edilen ilaç {{c1::fenobarbital::Klinik tanı / Belirteç / Tedavi}} olup, dirençli vakalarda {{c2::steroid veya IVIG::Klinik tanı / Belirteç / Tedavi}} kullanılabilir.",
+  "spot": "Kore, bazal ganglionların inflamatuvar tutulumuna bağlı gelişen nörolojik bir tablodur.",
+  "ayirici": [
+   {
+    "terim": "Fenobarbital",
+    "aciklama": "Birinci basamak"
+   },
+   {
+    "terim": "Steroid/IVIG",
+    "aciklama": "İkinci basamak"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-1AF3AFE2",
+  "anki_guid": "PxT}Q}GZ=o",
+  "upstream_nid": 1794005521789,
+  "status": "raw",
+  "text": "Yoğun bakımda yatan kritik hastalarda stres yanıtı olarak {{c1::toplam kortizol::Laboratuvar}} düzeyi artarken, anestezi ajanı olan {{c2::etomidat::Klinik tanı / Belirteç / Tedavi}} kortizol sentezini baskılayabilir.",
+  "spot": "Etomidat, 11-beta hidroksilaz enzimini inhibe ederek adrenal yetmezliğe yol açabilir.",
+  "ayirici": [
+   {
+    "terim": "Albümin",
+    "aciklama": "Akut faz yanıtı olarak azalır."
+   },
+   {
+    "terim": "Kortizol bağlayıcı globulin",
+    "aciklama": "Akut faz yanıtı olarak azalır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas",
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-B2E4A853",
+  "anki_guid": "QVm<ZFxi@R",
+  "upstream_nid": 1794006001961,
+  "status": "raw",
+  "text": "Karaciğerde {{c1::mikroveziküler::Histopatoloji}} yağlanma yapan ilaçlar arasında {{c2::valproik asit::Klinik tanı / Belirteç / Tedavi}} ve tetrasiklinler bulunur.",
+  "spot": "Mikroveziküler yağlanma, mitokondriyal beta-oksidasyon bozukluğu ile karakterizedir.",
+  "ayirici": [
+   {
+    "terim": "Makroveziküler yağlanma",
+    "aciklama": "Alkol, obezite, metotreksat, kortikosteroidler."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-765CDAE1",
+  "anki_guid": "o}07sJhee&",
+  "upstream_nid": 1794007235700,
+  "status": "raw",
+  "text": "Erken doğan veya term bebeklerde K vitamini eksikliğine bağlı olarak hayatın ilk 24 saatinde ortaya çıkan kanamalarda en sık etkilenen risk faktörü {{c1::fenitoin veya fenobarbital::İlaç Etkeni}} gibi maternal antikonvülzan kullanımıdır.",
+  "spot": "Bu ilaçlar maternal ve fetal K vitamini metabolizmasını etkileyerek hızlı başlangıçlı ciddi kanamalara neden olur.",
+  "ayirici": [
+   {
+    "terim": "Erken Başlangıç",
+    "aciklama": "0-24 saat, maternal ilaçlar"
+   },
+   {
+    "terim": "Klasik Tip",
+    "aciklama": "2-7 gün, K vitamini eksikliği"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-B530F04B",
+  "anki_guid": "jp}[GTS-YY",
+  "upstream_nid": 1794007801762,
+  "status": "raw",
+  "text": "Gebelikte uzun süreli {{c1::fenobarbital::Antikonvülsan ilaç}} veya fenitoin kullanımı, yenidoğanda {{c2::K vitamini::Pediatrik sendrom / Bulgular}} eksikliğine bağlı erken dönem hemorajik hastalığa neden olabilir.",
+  "spot": "Antikonvülsanlar maternal ve fetal K vitamini depolarını tüketerek pıhtılaşma faktörlerinin sentezini bozar.",
+  "ayirici": [
+   {
+    "terim": "Eritromisin",
+    "aciklama": "Makrolid grubu bir antibiyotiktir."
+   },
+   {
+    "terim": "Pentoksifilin",
+    "aciklama": "Kan viskozitesini azaltan bir ajandır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-C41956F7",
+  "anki_guid": "csa8+thv/",
+  "upstream_nid": 1794008371761,
+  "status": "raw",
+  "text": "Status epileptikus tedavisinde intravenöz yolun sağlanamadığı durumlarda {{c1::midazolam::Pediatrik sendrom / Bulgular}} intranazal veya bukkal yolla, {{c2::diazepam::Pediatrik sendrom / Bulgular}} ise rektal yolla uygulanabilir.",
+  "spot": "Status epileptikusda damar yolu yoksa, hızlı emilim için alternatif yollar tercih edilir.",
+  "ayirici": [
+   {
+    "terim": "Diazepam",
+    "aciklama": "Rektal yolla hızlı emilen antikonvülzan."
+   },
+   {
+    "terim": "Midazolam",
+    "aciklama": "İntranazal veya bukkal yolla etkili antikonvülzan."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları",
+   "tus_king::11_Kucuk_Stajlar::01_Nöroloji::01_Serebrovasküler_Hastalıklar_İnme_Baş_Ağrıları_ve_Epilepsi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-D1BFD433",
+  "anki_guid": "Pu/3|#OvKy",
+  "upstream_nid": 1794008431614,
+  "status": "raw",
+  "text": "Segawa hastalığı {{c1::Guanosin trifosfat siklohidrolaz 1::Pediatrik sendrom / Bulgular}} eksikliği sonucu oluşur ve {{c2::levodopa::Pediatrik sendrom / Bulgular}} tedavisine dramatik yanıt verir.",
+  "spot": "Hastalıkta gün içinde artan progresif diürnal flüktüasyon gösteren distoni mevcuttur.",
+  "ayirici": [
+   {
+    "terim": "Pantotenat kinaz ilişkili nörodejenerasyon",
+    "aciklama": "MRI'da kaplan gözü manzarası görülür."
+   },
+   {
+    "terim": "Nöroakantositoz",
+    "aciklama": "Levodopa yanıtı belirgin değildir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-CCA356DA",
+  "anki_guid": "i]k6s%rOv%",
+  "upstream_nid": 1794012035942,
+  "status": "raw",
+  "text": "Hızlı ardışık entübasyonda sedatif olarak kullanılan {{c1::ketamin::Pediatrik sendrom / Bulgular}}, katekolamin artışına bağlı olarak {{c2::kan basıncında yükselme ve taşikardi::Kardiyovasküler Etki}} yapabilir.",
+  "spot": "Ketamin bronkodilatasyona neden olur, ancak doğrudan bradikardi yapması beklenmeyen bir bulgudur.",
+  "ayirici": [
+   {
+    "terim": "Halüsinasyon",
+    "aciklama": "Ketamin kullanımının olası yan etkisidir"
+   },
+   {
+    "terim": "Muköz sekresyon artışı",
+    "aciklama": "Solunum yollarında görülebilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-2ED48DB5",
+  "anki_guid": "m5p_p_N|Y?",
+  "upstream_nid": 1794041831818,
+  "status": "raw",
+  "text": "Retroperitoneal fibrozis gelişimiyle ilişkili olan ve antiparkinson tedavide kullanılan ilaçlar {{c1::Levodopa::Cerrahi patoloji / Yaklaşım}} ve {{c2::Entakapon::Cerrahi patoloji / Yaklaşım}}'dur.",
+  "spot": "Ergot türevi ve katekol-O-metiltransferaz (KOMT) inhibitörü olan bazı ajanlar retroperitoneal dokuda fibroblastik proliferasyonu tetikleyebilir.",
+  "ayirici": [
+   {
+    "terim": "Retroperitoneal fibrozise yol açabilen ilaçlar",
+    "aciklama": "Beta blokörler, Levodopa, Entakapon, Methysergide"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-FC21CAAF",
+  "anki_guid": "L#Ve?(3D,1",
+  "upstream_nid": 1794042715923,
+  "status": "raw",
+  "text": "Malign hipertermi tablosunda spesifik ve hayat kurtarıcı olarak kullanılan antidot ilaç {{c1::dantrolen::Antidot İlaç}} molekülüdür.",
+  "spot": "İskelet kaslarında sarkoplazmik retikulumdan kalsiyum salınımını inhibe ederek kas gevşemesini sağlar.",
+  "ayirici": [
+   {
+    "terim": "Uygulama Dozu",
+    "aciklama": "Kilogram başına belirli mg"
+   },
+   {
+    "terim": "Tetikleyiciler",
+    "aciklama": "Volatil anestezikler ve süksinilkolin"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-5802903C",
+  "anki_guid": "xM4P>OEF!^",
+  "upstream_nid": 1794048213396,
+  "status": "raw",
+  "text": "Tüm antiepileptikler arasında majör malformasyon riskini ve nöral tüp defektini en fazla artıran ajan {{c1::Valproik asit::Obstetrik / Jinekolojik spot}} olmaktadır.",
+  "spot": "Valproik asit folat antagonist etkisi ve oksidatif stres mekanizmalarıyla nöral tüp kapanmasını engeller ve spina bifida riski doğurur.",
+  "ayirici": [
+   {
+    "terim": "Gabapentin",
+    "aciklama": "Teratojenite riski en az olan"
+   },
+   {
+    "terim": "Levetiracetam",
+    "aciklama": "Düşük teratojenik oran"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::11_Genel_ve_Özel_Embriyoloji::01_Gametogenez_Fertilizasyon_İmplantasyon_ve_Trilaminar_Disk",
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-1F299430",
+  "anki_guid": "i$PNa[dfZU",
+  "upstream_nid": 1794048213399,
+  "status": "raw",
+  "text": "Antiepileptik ilaçlar içinde teratojenite riski en az olan molekül olarak bilinen ajan {{c1::Gabapentin::Obstetrik / Jinekolojik spot}} seçeneğidir.",
+  "spot": "Klinik çalışmalar ve hayvan deneyleri gabapentinin majör konjenital malformasyon oranlarının temel antiepileptiklerden düşük olduğunu gösterir.",
+  "ayirici": [
+   {
+    "terim": "Valproik asit",
+    "aciklama": "En yüksek NTD riski"
+   },
+   {
+    "terim": "Fenobarbital",
+    "aciklama": "Yüksek majör malformasyon yüzdesi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-81CAFE99",
+  "anki_guid": "j7N{lq)FKn",
+  "upstream_nid": 1794048921664,
+  "status": "raw",
+  "text": "Parkinson tedavisinde kullanılan temel ajanlar arasında dopamin öncülü olan {{c1::levodopa::Klinik spot kavram}} ve dopamin reseptörlerini uyaran {{c2::pramipeksol::Klinik spot kavram}} yer alır.",
+  "spot": "Nigrostriatal yoldaki dopaminerjik yetersizliğin farmakolojik olarak kompanse edilmesi sağlanır.",
+  "ayirici": [
+   {
+    "terim": "Entakapon",
+    "aciklama": "COMT inhibitörüdür"
+   },
+   {
+    "terim": "Selegilin",
+    "aciklama": "MAO-B inhibitörüdür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları",
+   "tus_king::11_Kucuk_Stajlar::01_Nöroloji::02_Demanslar_Alzheimer_ve_Hareket_Bozuklukları_Parkinson"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-AE134DF0",
+  "anki_guid": "j2+O/OWEj*",
+  "upstream_nid": 1794051850464,
+  "status": "raw",
+  "text": "Propofol, GABA reseptörlerine bağlanarak etki eden {{c1::kardiyovasküler sistemi deprese eden::Klinik spot kavram}} bir intravenöz ajan olup, {{c2::postoperatif bulantı kusma yapmama::Avantaj}} özelliği ile ayaktan cerrahilerde sıklıkla tercih edilir.",
+  "spot": "Propofol doz bağımlı hipotansiyon yapabilir ancak antiemetik etkisi ve hızlı mental berraklık sağlaması avantajıdır.",
+  "ayirici": [
+   {
+    "terim": "Propofol",
+    "aciklama": "Enjeksiyon ağrısı yapabilir"
+   },
+   {
+    "terim": "Emülsiyon",
+    "aciklama": "Bakteri gelişimine elverişlidir, sterilizasyona dikkat edilmelidir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-CEADE92A",
+  "anki_guid": "giJVHMRp&#",
+  "upstream_nid": 1794051850491,
+  "status": "raw",
+  "text": "Midazolam, kısa etkili bir {{c1::benzodiazepin::Farmakolojik Sınıf}} olup, aşırı doz veya etkisinin sonlandırılması için spesifik kompetitif antagonisti olan {{c2::Flumazenil::Antidot}} kullanılmalıdır.",
+  "spot": "Premedikasyonda sıkça tercih edilen benzodiazepin türevi sedatif ajandır.",
+  "ayirici": [
+   {
+    "terim": "Flumazenil",
+    "aciklama": "Benzodiazepin reseptörlerine yüksek afiniteye sahiptir"
+   },
+   {
+    "terim": "Midazolam",
+    "aciklama": "Premedikasyon ve sedasyonda kullanılır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-7DBCA91B",
+  "anki_guid": "Gao#nH4pKg",
+  "upstream_nid": 1794051850523,
+  "status": "raw",
+  "text": "Sevofluran ve izofluran indüksiyon amacıyla kullanılabilen inhalasyon ajanları iken, {{c1::Midazolam, Ketamin ve Etomidat::İntravenöz Ajanlar}} ise anestezi indüksiyonunda tercih edilen {{c2::intravenöz ajanlar::Uygulama Yolu}} grubundadır.",
+  "spot": "İnhalasyon ajanlarından desfluran keskin kokusu nedeniyle indüksiyonda kullanılmazken, intravenöz ajanlar hızlı bilinç kaybı sağlar.",
+  "ayirici": [
+   {
+    "terim": "Midazolam",
+    "aciklama": "Benzodiazepin grubu IV ajandır"
+   },
+   {
+    "terim": "Ketamin",
+    "aciklama": "Dissosiyatif anestezi yapar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-4080D455",
+  "anki_guid": "B{AE+$`s-^",
+  "upstream_nid": 1794051873025,
+  "status": "raw",
+  "text": "{{c1::Etomidat::Klinik spot kavram}}, adrenal kortekste {{c2::11-beta hidroksilaz::Enzim}} enzimini inhibe ederek steroid sentezini azaltır ve uzun süreli infüzyonda adrenal yetmezliğe yol açabilir.",
+  "spot": "Subkortikal disinhibisyona neden olarak miyoklonik hareketlere sıkça sebep olur; koroner hemodinamiyi ise iyi korur.",
+  "ayirici": [
+   {
+    "terim": "Tiyopental",
+    "aciklama": "Barbitürat türevidir"
+   },
+   {
+    "terim": "Ketamin",
+    "aciklama": "NMDA antagonisti ve disosiyatif ajandır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları",
+   "tus_king::08_Pediatri::08_Pediatrik_Endokrinoloji::02_Konjenital_Adrenal_Hiperplazi_KAH_Puberte_Bozuklukları_ve_Pediatrik_Diyabet"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-A677A56D",
+  "anki_guid": "ocJDcWNq]z",
+  "upstream_nid": 1794051873049,
+  "status": "raw",
+  "text": "GABA-A reseptörlerine bağlanarak klor kanallarını aktive eden ve lipit emülsiyonu içinde hazırlandığı için {{c1::bakteri üremesi::Komplikasyon}} riski taşıyan intravenöz ajan {{c2::propofol::Klinik spot kavram}} olarak adlandırılır.",
+  "spot": "Ampul açıldıktan sonra kısa süre içinde tüketilmeli, yumurta veya soya alerjisi olanlarda dikkatli olunmalıdır.",
+  "ayirici": [
+   {
+    "terim": "Tiyopental",
+    "aciklama": "Güçlü lokal doku nekrozu yapabilir"
+   },
+   {
+    "terim": "Etomidat",
+    "aciklama": "Ağrı ve miyokloni yapabilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-A1441188",
+  "anki_guid": "vH6@@Klk]G",
+  "upstream_nid": 1794051873054,
+  "status": "raw",
+  "text": "Girişimsel işlemler sırasında anterograd amnezi oluşturmak ve sedasyon sağlamak amacıyla kullanılan kısa etkili {{c1::benzodiazepin::İlaç sınıfı}} türevi ajan {{c2::midazolam::Klinik spot kavram}} bileşiğidir.",
+  "spot": "Paradoksal reaksiyonlara neden olabilen bu ilacın etkisini sonlandırmak için flumazenil kullanılabilir.",
+  "ayirici": [
+   {
+    "terim": "Propofol",
+    "aciklama": "Fenol türevi sedatif ajandır"
+   },
+   {
+    "terim": "Ketamin",
+    "aciklama": "Disosiyatif anestezi sağlar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-60823F90",
+  "anki_guid": "hZ78&kxHe$",
+  "upstream_nid": 1794051873060,
+  "status": "raw",
+  "text": "İnhalasyon anestezikleri arasında yer alan {{c1::halotan::Klinik spot kavram}}, hepatotoksisite riski ve solunum yollarında yaptığı {{c2::laringospazm::Komplikasyon}} nedeniyle günümüzde daha az tercih edilmektedir.",
+  "spot": "Hava yollarında irritasyona sebep olduğu için maske indüksiyonunda dikkatli olunması gerekir.",
+  "ayirici": [
+   {
+    "terim": "Sevofluran",
+    "aciklama": "Hızlı indüksiyon sağlar"
+   },
+   {
+    "terim": "İzofluran",
+    "aciklama": "Koroner çalma sendromu yapabilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-92C5E444",
+  "anki_guid": "i%OZ2k]Hg(",
+  "upstream_nid": 1794051873071,
+  "status": "raw",
+  "text": "Glutamat reseptör alt tipi olan {{c1::NMDA reseptörleri::Klinik spot kavram}}, azot protoksit ve {{c2::ketamin::Klinik spot kavram}} tarafından inhibe edilerek analjezik etki oluşturur.",
+  "spot": "Bu reseptör blokajı ağrı sinyallerinin üst merkezlere iletilmesini engeller.",
+  "ayirici": [
+   {
+    "terim": "Propofol",
+    "aciklama": "GABA-A üzerinden etki gösterir"
+   },
+   {
+    "terim": "Midazolam",
+    "aciklama": "Benzodiazepin reseptörüne bağlanır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::01_İstirahat_Zar_Potansiyeli_Aksiyon_Potansiyeli_ve_Sinaptik_İleti",
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-289A2409",
+  "anki_guid": "d>S{E}d+Z_",
+  "upstream_nid": 1794051892622,
+  "status": "raw",
+  "text": "Yüksek dozlarda kardiyovasküler sistemi deprese ederek doz bağımlı hipotansiyon yapabilen ve laringeal refleksleri baskılayan güçlü ajan {{c1::Propofol::Klinik spot kavram}} olarak adlandırılır.",
+  "spot": "Propofol GABA-A reseptörlerine bağlanır ancak etkileri flumazenil ile tam olarak geri döndürülemez.",
+  "ayirici": [
+   {
+    "terim": "Fentanil",
+    "aciklama": "Kardiyovasküler depresyonu en az olan opioidlerden biridir."
+   },
+   {
+    "terim": "Morfin",
+    "aciklama": "Histamin salınımı ile vazodilatasyon yapabilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-0AB7D77D",
+  "anki_guid": "nZ^.VMhUbm",
+  "upstream_nid": 1794051910964,
+  "status": "raw",
+  "text": "Vücutta oluşan toluidin metaboliti nedeniyle {{c1::methemoglobinemi::Klinik Tablo}} tablosuna yol açan amid yapılı lokal anestezik {{c2::prilokain::Klinik spot kavram}} olarak bilinir.",
+  "spot": "Prilokainin metaboliti olan o-toluidin, hemoglobinin demirini oksitleyerek methemoglobin oluşumuna neden olur.",
+  "ayirici": [
+   {
+    "terim": "Lidokain",
+    "aciklama": "Methemoglobinemi yapmaz, daha kısa etkili ve güvenlidir."
+   },
+   {
+    "terim": "Benzokain",
+    "aciklama": "Topikal kullanımda methemoglobinemiye yol açan diğer ajandır."
+   }
+  ],
+  "kodlama": "Prilokain = P-Methemoglobin (P harfleri eşleşir).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::02_Gaz_Difüzyonu_V_Q_Oranı_O2_CO2_Taşınması_ve_Regülasyon",
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-E748450B",
+  "anki_guid": "r&R.]Bid4?",
+  "upstream_nid": 1794051931063,
+  "status": "raw",
+  "text": "Malign hipertermi tedavisinde kullanılan dantrolen, etki mekanizması olarak santral etkili ajanlardan ayrılır ve doğrudan {{c1::sarkoplazmik retikulumdan kalsiyum salınımını::Hücresel Mekanizma}} inhibe ederek {{c2::iskelet kasında gevşeme::Klinik Etki}} sağlar.",
+  "spot": "Dantrolen ryanodin reseptörlerine bağlanarak hücre içi kalsiyum salınımını engeller ve kas kasılmasını durdurur.",
+  "ayirici": [
+   {
+    "terim": "Süksinilkolin",
+    "aciklama": "Depolarizan blok yapan nöromüsküler blokerdir."
+   },
+   {
+    "terim": "Pankuronyum",
+    "aciklama": "Non-depolarizan uzun etkili kas gevşeticidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::02_Hücre_Organelleri_Hücre_İskeleti_ve_Hücre_Döngüsü",
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-FA26B96F",
+  "anki_guid": "Q:qgeG96?[",
+  "upstream_nid": 1794055468551,
+  "status": "raw",
+  "text": "{{c1::Amantadin::İlaç / Reseptör / Etki}}, influenza A virüsünün {{c2::M2 proteini::Viral yapı}} üzerinden viral soyunmayı engelleyerek etki gösterir.",
+  "spot": "M2 iyon kanallarını bloke ederek virüsün konak hücre içine girmesini ve nükleokapsid salınımını durdurur.",
+  "ayirici": [
+   {
+    "terim": "Rimantadin",
+    "aciklama": "Benzer mekanizmalı türev"
+   },
+   {
+    "terim": "Oseltamivir",
+    "aciklama": "Nöraminidaz inhibitörü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::02_Solunum_Döküntü_GİS_ve_Zoonotik_RNA_Virüsleri",
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-B0049D1C",
+  "anki_guid": "of~v<;%EdC",
+  "upstream_nid": 1794055611257,
+  "status": "raw",
+  "text": "{{c1::Tiyopental::İlaç / Reseptör / Etki}}, yüksek lipofilitesi nedeniyle {{c2::santral sinir sistemi::Hedef doku}} dokusuna hızla geçer ve kısa süreli anestezi sağlar.",
+  "spot": "Etkisi reseptörden ayrılma ile değil, beyinden yağ dokusuna yeniden dağılım ile sonlanır.",
+  "ayirici": [
+   {
+    "terim": "Propofol",
+    "aciklama": "Hızlı indüksiyon sağlayan ve bulantı yapmayan intravenöz anestezik."
+   },
+   {
+    "terim": "Ketamin",
+    "aciklama": "Disosiyatif anestezi yapan ve sempatik sistemi uyaran ajan."
+   }
+  ],
+  "kodlama": "Tiyopental = Yeniden dağılım (redistribüsyon) ile etkisi hızla biter",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-5336F737",
+  "anki_guid": "l#%6e?/lys",
+  "upstream_nid": 1794055631277,
+  "status": "raw",
+  "text": "{{c1::Rifampin::İlaç / Reseptör / Etki}} ve {{c2::Karbamazepin::İlaç / Reseptör / Etki}}, karaciğer mikrozomal enzimlerini indükleyerek birçok ilacın metabolizmasını hızlandırır ve plazma seviyelerini düşürür.",
+  "spot": "Bu ilaçlar sitokrom P450 enzim sistemini indükleyerek birlikte kullanılan ilaçların eliminasyonunu artırır.",
+  "ayirici": [
+   {
+    "terim": "Rifampin",
+    "aciklama": "Güçlü enzim indükleyicidir."
+   },
+   {
+    "terim": "Karbamazepin",
+    "aciklama": "Güçlü enzim indükleyicidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-B075E1D8",
+  "anki_guid": "w9x3Lz{zGe",
+  "upstream_nid": 1794055836300,
+  "status": "raw",
+  "text": "{{c1::Katekolaminler::İlaç grubu}}, {{c2::hidrofilik::Fizikokimyasal Özellik}} yapıları nedeniyle kan-beyin bariyerini geçemezler.",
+  "spot": "Polar yapıları merkezi sinir sistemine geçişlerini engeller, bu nedenle santral etkileri sınırlıdır.",
+  "ayirici": [
+   {
+    "terim": "Adrenalin",
+    "aciklama": "İntravenöz veya intramüsküler uygulanır."
+   },
+   {
+    "terim": "Noradrenalin",
+    "aciklama": "Ekstravazasyon nekrozuna neden olabilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-B6A40C89",
+  "anki_guid": "P1x:%-y<8!",
+  "upstream_nid": 1794055836313,
+  "status": "raw",
+  "text": "{{c1::Entakapon::İlaç / Reseptör / Etki}}, {{c2::COMT::İlaç / Reseptör / Etki}} enzimini inhibe ederek katekolaminlerin yıkımını yavaşlatır.",
+  "spot": "Katekol-O-metil transferaz enzimini bloke ederek periferik dopamin seviyelerini korur.",
+  "ayirici": [
+   {
+    "terim": "Selejilin",
+    "aciklama": "MAO-B inhibitörüdür."
+   },
+   {
+    "terim": "Kokain",
+    "aciklama": "Geri alım inhibitörüdür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-95234A6C",
+  "anki_guid": "qA1PUrHT<m",
+  "upstream_nid": 1794056262224,
+  "status": "raw",
+  "text": "{{c1::Oksazepam::İlaç / Reseptör / Etki}} ve {{c2::Lorazepam::İlaç / Reseptör / Etki}}, karaciğerde faz-1 reaksiyonlarına girmeden doğrudan konjugasyon ile metabolize edildikleri için yaşlılarda ve karaciğer yetmezliğinde güvenle tercih edilirler.",
+  "spot": "Faz-1 (oksidasyon) basamağını atlayarak doğrudan glukuronidasyon ile atılırlar.",
+  "ayirici": [
+   {
+    "terim": "Oksazepam",
+    "aciklama": "Aktif metaboliti yok"
+   },
+   {
+    "terim": "Lorazepam",
+    "aciklama": "Aktif metaboliti yok"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-FC4FBED9",
+  "anki_guid": "x3?._D5lzv",
+  "upstream_nid": 1794056262230,
+  "status": "raw",
+  "text": "{{c1::Midazolam::İlaç / Reseptör / Etki}}, çok kısa etkili olması ve hızlı metabolize edilmesi nedeniyle {{c2::genel anestezi indüksiyonu::Klinik Durum}} veya premedikasyonda tercih edilen bir benzodiazepin türevidir.",
+  "spot": "Hızlı metabolize edilen kısa etkili benzodiazepin olup anestezi indüksiyonunda güvenle kullanılır.",
+  "ayirici": [
+   {
+    "terim": "Diazepam",
+    "aciklama": "Uzun etkilidir, aktif metabolitleri birikir."
+   },
+   {
+    "terim": "Lorazepam",
+    "aciklama": "Karaciğerde glukuronidasyonla atılır, yaşlıda güvenlidir."
+   }
+  ],
+  "kodlama": "Midazolam = Amnezi yapar, cerrahi öncesi çok popülerdir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-5022EE59",
+  "anki_guid": "Lxi^N#SP#C",
+  "upstream_nid": 1794056262236,
+  "status": "raw",
+  "text": "{{c1::Buspiron::İlaç / Reseptör / Etki}}, anksiyolitik etki gösteren ancak sedasyon veya antikonvülzan etkisi olmayan, {{c2::5-HT1A::İlaç / Reseptör / Etki}} parsiyel agonisti bir ajandır.",
+  "spot": "Sedasyon yapmadan 5-HT1A reseptörlerini uyararak anksiyolitik etki gösteren atipik bir ajandır.",
+  "ayirici": [
+   {
+    "terim": "Benzodiazepinler",
+    "aciklama": "Sedasyon ve bağımlılık yaparlar."
+   },
+   {
+    "terim": "SSRI",
+    "aciklama": "Anksiyete tedavisinde ilk seçenek, etkisi geç başlar."
+   }
+  ],
+  "kodlama": "Buspiron = Bağımlılık yapmaz, sedasyon yok, etkisi geçtir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-B3FF64ED",
+  "anki_guid": "COv<2tl}je",
+  "upstream_nid": 1794056262248,
+  "status": "raw",
+  "text": "{{c1::Zolpidem::İlaç / Reseptör / Etki}}, {{c2::Zaleplon::İlaç / Reseptör / Etki}} ve {{c3::Eszopiklon::İlaç / Reseptör / Etki}}, benzodiazepin yapısında olmayan ancak GABA-A reseptörünün omega-1 alt birimine seçici bağlanan atipik hipnotiklerdir.",
+  "spot": "GABA-A reseptörünün omega-1 alt birimine seçici bağlanarak sedasyon ve uyku sağlar.",
+  "ayirici": [
+   {
+    "terim": "Benzodiazepinler",
+    "aciklama": "Tüm GABA alt birimlerine bağlanırlar."
+   },
+   {
+    "terim": "Ramelteon",
+    "aciklama": "Melatonin reseptör agonisti, GABA ile ilgisizdir."
+   }
+  ],
+  "kodlama": "Z-ilaçları = Bağımlılık az, kas gevşetici etkisi düşüktür.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-183D258F",
+  "anki_guid": "r,~DyW:6D}",
+  "upstream_nid": 1794056262259,
+  "status": "raw",
+  "text": "{{c1::Ramelteon::İlaç / Reseptör / Etki}}, melatonin reseptörlerini uyararak uykuya dalmayı kolaylaştıran, benzodiazepin yapısında olmayan {{c2::hipnotik::Farmakolojik Etki}} bir ajandır.",
+  "spot": "Melatonin reseptörlerini uyararak sirkadiyen ritmi düzenleyen ve uykuya dalmayı kolaylaştıran ajandır.",
+  "ayirici": [
+   {
+    "terim": "Zolpidem",
+    "aciklama": "GABA reseptörleri üzerinden etki eder."
+   },
+   {
+    "terim": "Suvoreksant",
+    "aciklama": "Oreksin reseptörlerini bloke eder."
+   }
+  ],
+  "kodlama": "Ramelteon = Melatonin , bağımlılık yapmaz, güvenlidir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-4119C06D",
+  "anki_guid": "htY1)XH2Kf",
+  "upstream_nid": 1794056262264,
+  "status": "raw",
+  "text": "{{c1::Suvoreksant::İlaç / Reseptör / Etki}}, beyindeki uyanıklık merkezlerini baskılayan {{c2::oreksin::Nöropeptid}} reseptör antagonisti bir hipnotiktir.",
+  "spot": "Oreksin reseptörlerini bloke ederek uyanıklık sinyallerini baskılayan ve uykuya geçişi sağlayan ajandır.",
+  "ayirici": [
+   {
+    "terim": "Benzodiazepinler",
+    "aciklama": "GABA üzerinden sedasyon yaparlar."
+   },
+   {
+    "terim": "Ramelteon",
+    "aciklama": "Melatonin üzerinden etki eder."
+   }
+  ],
+  "kodlama": "Suvoreksant = Uyanıklığı kapatır, narkolepsi hastalarında kontrendikedir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::03_Merkezi_Sinir_Sistemi_ve_Otonom_Fizyoloji::03_Hipotalamus_Limbik_Sistem_Uyku_EEG_ve_Otonom_Sinir_Sistemi",
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-9DF6AA25",
+  "anki_guid": "CZHch6.K6&",
+  "upstream_nid": 1794056262270,
+  "status": "raw",
+  "text": "{{c1::Kloralhidrat::İlaç / Reseptör / Etki}}, vücutta aktif metaboliti olan {{c2::trikloroetanol::Metabolit}} bileşiğine dönüşerek sedatif etki gösteren eski bir hipnotiktir.",
+  "spot": "Aktif metaboliti trikloroetanol üzerinden GABA reseptörlerini etkileyerek sedasyon oluşturan eski bir ajandır.",
+  "ayirici": [
+   {
+    "terim": "Barbitüratlar",
+    "aciklama": "Daha güçlü sedasyon ve enzim indüksiyonu yaparlar."
+   },
+   {
+    "terim": "Benzodiazepinler",
+    "aciklama": "Daha güvenli ve geniş terapötik aralıklıdır."
+   }
+  ],
+  "kodlama": "Kloralhidrat = Gastrik irritasyon yapar, artık pek kullanılmaz.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-D21653DA",
+  "anki_guid": "l+xpE7Sz4H",
+  "upstream_nid": 1794056262297,
+  "status": "raw",
+  "text": "{{c1::Fenobarbital::İlaç / Reseptör / Etki}}, uzun etkili bir barbitürat olup özellikle {{c2::epilepsi::İlaç / Reseptör / Etki}} tedavisinde antikonvülzan olarak kullanılır.",
+  "spot": "GABA reseptörlerini modüle ederek nöronal eksitabiliteyi azaltan uzun etkili bir antikonvülzandır.",
+  "ayirici": [
+   {
+    "terim": "Valproat",
+    "aciklama": "Geniş spektrumlu, enzim inhibe eden antiepileptik."
+   },
+   {
+    "terim": "Karbamazepin",
+    "aciklama": "Sodyum kanallarını bloke eden antiepileptik."
+   }
+  ],
+  "kodlama": "Fenobarbital = Enzim indükler, bebeklerde ilk tercihtir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları",
+   "tus_king::11_Kucuk_Stajlar::01_Nöroloji::01_Serebrovasküler_Hastalıklar_İnme_Baş_Ağrıları_ve_Epilepsi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-06B9D109",
+  "anki_guid": "vH<lY5jZZo",
+  "upstream_nid": 1794056262301,
+  "status": "raw",
+  "text": "{{c1::Diazepam::İlaç / Reseptör / Etki}}, status epileptikus tedavisinde {{c2::intravenöz veya rektal::Uygulama Yolu}} yoldan ilk tercih edilen benzodiazepin türevidir.",
+  "spot": "GABA-A reseptörlerini hızla aktive ederek nöronal hiperpolarizasyon ile status epileptikusu durdurur.",
+  "ayirici": [
+   {
+    "terim": "Lorazepam",
+    "aciklama": "Status epileptikusta ilk tercih edilen benzodiazepin."
+   },
+   {
+    "terim": "Fenitoin",
+    "aciklama": "Status epileptikusta idame tedavisinde kullanılır."
+   }
+  ],
+  "kodlama": "Diazepam = Lipofilik, hızlı etki, rektal yolla verilebilir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları",
+   "tus_king::11_Kucuk_Stajlar::01_Nöroloji::01_Serebrovasküler_Hastalıklar_İnme_Baş_Ağrıları_ve_Epilepsi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-7AEB22DC",
+  "anki_guid": "P_|v:<E`O7",
+  "upstream_nid": 1794056262305,
+  "status": "raw",
+  "text": "{{c1::Alprazolam::İlaç / Reseptör / Etki}}, diğer benzodiazepinlerden farklı olarak {{c2::panik bozukluk::İlaç / Reseptör / Etki}} tedavisinde antidepresan etkinlik gösterir.",
+  "spot": "GABA reseptörlerini etkilemesinin yanı sıra antidepresan etkinlik gösteren bir benzodiazepin türevidir.",
+  "ayirici": [
+   {
+    "terim": "Diazepam",
+    "aciklama": "Anksiyolitik ve kas gevşetici etkisi baskındır."
+   },
+   {
+    "terim": "Buspiron",
+    "aciklama": "Sadece anksiyolitik, antidepresan etkisi yoktur."
+   }
+  ],
+  "kodlama": "Alprazolam = Panik bozuklukta etkili, bağımlılık riski yüksektir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları",
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::02_Anksiyete_OKB_Travma_TSSB_Somatoform_Yeme_Uyku_ve_Çocuk_Psikiyatrisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-88DAC71D",
+  "anki_guid": "I<P,^!&W2-",
+  "upstream_nid": 1794056262310,
+  "status": "raw",
+  "text": "{{c1::Benzodiazepinler::İlaç Grubu}}, {{c2::GABA-A::İlaç / Reseptör / Etki}} reseptör kompleksine bağlanarak klor kanallarının açılma sıklığını artırır.",
+  "spot": "GABA-A reseptör kompleksine bağlanarak klor kanallarının açılma sıklığını artırıp inhibisyonu güçlendirir.",
+  "ayirici": [
+   {
+    "terim": "Barbitüratlar",
+    "aciklama": "Klor kanallarının açık kalma süresini uzatırlar."
+   },
+   {
+    "terim": "Flumazenil",
+    "aciklama": "Benzodiazepinlerin etkisini bloke eden antagonisttir."
+   }
+  ],
+  "kodlama": "Benzodiazepinler = Klor kanalı sıklığı artar, sedasyon oluşur.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::01_İstirahat_Zar_Potansiyeli_Aksiyon_Potansiyeli_ve_Sinaptik_İleti",
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-A7D42D12",
+  "anki_guid": "t.srwU(Wj`",
+  "upstream_nid": 1794056306167,
+  "status": "raw",
+  "text": "{{c1::Zolpidem::İlaç / Reseptör / Etki}}, {{c2::zaleplon::İlaç / Reseptör / Etki}} ve {{c3::zopiklon::İlaç / Reseptör / Etki}}, GABA-A reseptörlerinin omega-1 alt birimine bağlanarak sedatif-hipnotik etki gösteren atipik ajanlardır.",
+  "spot": "GABA-A reseptörünün omega-1 alt birimine seçici bağlanarak hipnotik etki gösterirken kas gevşetmez.",
+  "ayirici": [
+   {
+    "terim": "Diazepam",
+    "aciklama": "GABA-A reseptörlerinin tüm alt tiplerine bağlanarak kas gevşetici etki de gösterir."
+   },
+   {
+    "terim": "Flumazenil",
+    "aciklama": "Benzodiazepin reseptörlerinde kompetitif antagonist olarak antidot görevi görür."
+   }
+  ],
+  "kodlama": "Z-ilaçları = Zzz çektirir ama omega-1 bağımlılığı azdır",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-B6B1A6C5",
+  "anki_guid": "yaMj8?%{!k",
+  "upstream_nid": 1794056306176,
+  "status": "raw",
+  "text": "{{c1::Diazepam::İlaç / Reseptör / Etki}}, karaciğerde faz-1 metabolizması ile aktif metabolitlere dönüştüğü için {{c2::uzun etkili::Fizyolojik mekanizma / Yapı}} bir benzodiazepin olarak kabul edilir.",
+  "spot": "Karaciğerde sitokrom P450 sistemiyle aktif metabolitlere dönüşerek uzun süreli klinik etki profili sunar.",
+  "ayirici": [
+   {
+    "terim": "Lorazepam",
+    "aciklama": "Faz-2 glukuronidasyonla metabolize olan kısa-orta etkili ajandır."
+   },
+   {
+    "terim": "Midazolam",
+    "aciklama": "Karaciğerde hızla yıkılan çok kısa etkili bir benzodiazepin türevidir."
+   }
+  ],
+  "kodlama": "Diazepam = Daimi (Uzun) etkili aktif metabolitler",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-7691B178",
+  "anki_guid": "u/4)xf`Xd%",
+  "upstream_nid": 1794056306183,
+  "status": "raw",
+  "text": "{{c1::Barbitüratlar::İlaç / Reseptör / Etki}}, GABA-A reseptörlerinin {{c2::omega-1::İlaç / Reseptör / Etki}} dışındaki bölgelerine bağlanarak klor kanallarının açık kalma süresini uzatırlar.",
+  "spot": "Benzodiazepinlerden farklı olarak yüksek dozlarda doğrudan klor kanallarını açabilirler, bu da daha yüksek toksisite riskine neden olur.",
+  "ayirici": [
+   {
+    "terim": "Barbitüratlar",
+    "aciklama": "Klor kanalı süresini uzatır"
+   },
+   {
+    "terim": "Benzodiazepinler",
+    "aciklama": "Klor kanalı frekansını artırır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-87F52238",
+  "anki_guid": "gzQ+UT1@n,",
+  "upstream_nid": 1794056388084,
+  "status": "raw",
+  "text": "{{c1::Fenitoin::İlaç / Reseptör / Etki}} kullanımı uzun dönemde {{c2::D vitamini::İlaç / Reseptör / Etki}} ve folik asit eksikliğine yol açabilir.",
+  "spot": "Fenitoin, sitokrom P450 enzimlerini indükleyerek bu vitaminlerin metabolizmasını hızlandırır.",
+  "ayirici": [
+   {
+    "terim": "Valproik asit",
+    "aciklama": "Folat eksikliği yapabilir."
+   },
+   {
+    "terim": "Karbamazepin",
+    "aciklama": "Enzim indükleyici diğer bir antiepileptiktir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-2C6129BB",
+  "anki_guid": "t(`Bw^|/PW",
+  "upstream_nid": 1794056388094,
+  "status": "raw",
+  "text": "{{c1::Levetirasetam::İlaç / Reseptör / Etki}}, {{c2::SV2A::Protein}} proteinine bağlanarak nörotransmitter salınımını modüle eder.",
+  "spot": "Sitokrom P450 sistemi ile etkileşime girmez, bu nedenle ilaç etkileşimi riski düşüktür.",
+  "ayirici": [
+   {
+    "terim": "Fenitoin",
+    "aciklama": "Güçlü enzim indükleyicidir."
+   },
+   {
+    "terim": "Valproik asit",
+    "aciklama": "Enzim inhibitörüdür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-BF3930FD",
+  "anki_guid": "h#XaivJ~aJ",
+  "upstream_nid": 1794056388098,
+  "status": "raw",
+  "text": "{{c1::Etosüksimid::İlaç / Reseptör / Etki}}, {{c2::absans (petit-mal)::Epilepsi Tipi}} nöbetlerinin tedavisinde ilk seçenektir.",
+  "spot": "Talamik T-tipi kalsiyum kanallarını bloke ederek etki gösterir.",
+  "ayirici": [
+   {
+    "terim": "Valproik asit",
+    "aciklama": "Absans nöbetlerinde ikinci seçenektir."
+   },
+   {
+    "terim": "Fenitoin",
+    "aciklama": "Absans nöbetlerinde kontrendikedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-A4CFC127",
+  "anki_guid": "gTO*cwV-XE",
+  "upstream_nid": 1794056403159,
+  "status": "raw",
+  "text": "{{c1::Vigabatrin::İlaç / Reseptör / Etki}}, {{c2::GABA transaminaz::İlaç / Reseptör / Etki}} enzimini irreversibl inhibe ederek GABA yıkımını durdurur.",
+  "spot": "GABA transaminaz enzimini geri dönüşümsüz bloke ederek beyindeki GABA düzeyini kalıcı olarak artırır.",
+  "ayirici": [
+   {
+    "terim": "Tiagabin",
+    "aciklama": "GABA gerialımını (GAT-1) inhibe ederek sinaptik GABA düzeyini artırır."
+   },
+   {
+    "terim": "Vigabatrin",
+    "aciklama": "Kalıcı görme alanı kaybı yan etkisiyle bilinir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::01_İstirahat_Zar_Potansiyeli_Aksiyon_Potansiyeli_ve_Sinaptik_İleti",
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-51A8E880",
+  "anki_guid": "l3L>7Zu1yj",
+  "upstream_nid": 1794056403164,
+  "status": "raw",
+  "text": "{{c1::Gabapentin::İlaç / Reseptör / Etki}} ve {{c2::Pregabalin::İlaç / Reseptör / Etki}}, GABA reseptörlerine bağlanmadan voltaj bağımlı kalsiyum kanallarının alfa-2-delta alt birimine bağlanarak etki eder.",
+  "spot": "Kalsiyum kanal alt birimine bağlanarak presinaptik alandan uyarıcı nörotransmitter salınımını azaltır.",
+  "ayirici": [
+   {
+    "terim": "Karbamazepin",
+    "aciklama": "Voltaj bağımlı sodyum kanallarını bloke ederek nöbetleri önler."
+   },
+   {
+    "terim": "Valproik asit",
+    "aciklama": "Hem sodyum kanal blokajı hem de GABA artışı yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-1C9D2F18",
+  "anki_guid": "xTqzJl.ULu",
+  "upstream_nid": 1794056403169,
+  "status": "raw",
+  "text": "{{c1::Etosüksimid::İlaç / Reseptör / Etki}}, {{c2::T-tipi kalsiyum kanalları::Kanal}} üzerinde yaptığı blokaj ile absans nöbet tedavisinde ilk tercihtir.",
+  "spot": "Talamustaki T-tipi kalsiyum kanallarını bloke ederek 3 Hz'lik absans nöbet deşarjlarını durdurur.",
+  "ayirici": [
+   {
+    "terim": "Valproik asit",
+    "aciklama": "Absansta alternatiftir, hepatotoksisite riski taşır."
+   },
+   {
+    "terim": "Klonazepam",
+    "aciklama": "Benzodiazepin türevidir, absans nöbetlerde sedasyon yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-764FA45A",
+  "anki_guid": "QARSop]wQ%",
+  "upstream_nid": 1794056403173,
+  "status": "raw",
+  "text": "{{c1::Karbamazepin::İlaç / Reseptör / Etki}}, {{c2::Aplastik anemi::Yan Etki}} ve agranülositoz gibi ciddi hematolojik yan etkilere yol açabilir.",
+  "spot": "Kemik iliği baskılanması ile ilişkili idiosenkratik reaksiyonlar gelişebilir.",
+  "ayirici": [
+   {
+    "terim": "Valproik asit",
+    "aciklama": "Hepatotoksisite ve pankreatit yapar."
+   },
+   {
+    "terim": "Lityum",
+    "aciklama": "Diabetes insipidus yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları",
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-FFE8986F",
+  "anki_guid": "MGd7Bfiw)w",
+  "upstream_nid": 1794056403178,
+  "status": "raw",
+  "text": "{{c1::Valproik asit::İlaç / Reseptör / Etki}}, {{c2::Hepatotoksisite::Yan Etki}} ve pankreatit riski nedeniyle karaciğer fonksiyonları takip edilerek kullanılmalıdır.",
+  "spot": "Mikrozomal enzim inhibisyonu ve metabolit birikimi ile hepatik hasar oluşturabilir.",
+  "ayirici": [
+   {
+    "terim": "Lamotrijin",
+    "aciklama": "Stevens-Johnson sendromu riski taşır."
+   },
+   {
+    "terim": "Fenitoin",
+    "aciklama": "Gingiva hipertrofisi yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-CC2AF9BC",
+  "anki_guid": "L5N0F.Zp1H",
+  "upstream_nid": 1794056403217,
+  "status": "raw",
+  "text": "{{c1::Entakapon::İlaç / Reseptör / Etki}}, {{c2::COMT::İlaç / Reseptör / Etki}} inhibitörü olarak levodopanın periferik yıkımını azaltır.",
+  "spot": "Periferik COMT enzimini inhibe ederek levodopanın O-metilasyonunu engeller ve biyoyararlanımını artırır.",
+  "ayirici": [
+   {
+    "terim": "Selegilin",
+    "aciklama": "MAO-B enzimini inhibe ederek dopamin yıkımını önler."
+   },
+   {
+    "terim": "Tolkapon",
+    "aciklama": "Hem periferik hem merkezi COMT'yi inhibe eder ancak hepatotoksiktir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-432E1928",
+  "anki_guid": "Nc_Tqjz^kf",
+  "upstream_nid": 1794056403226,
+  "status": "raw",
+  "text": "{{c1::Topiramat::İlaç / Reseptör / Etki}}, {{c2::Karbonik anhidraz::İlaç / Reseptör / Etki}} inhibitörü etkisiyle böbrek taşı oluşumuna neden olabilir.",
+  "spot": "Karbonik anhidraz enzimini inhibe ederek bikarbonat atılımını artırır ve idrarı alkali yaparak taş oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Asetazolamid",
+    "aciklama": "Diüretik amaçlı kullanılan karbonik anhidraz inhibitörüdür."
+   },
+   {
+    "terim": "Zonisamid",
+    "aciklama": "Benzer sülfonamid yapılıdır, böbrek taşı yapabilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları",
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::01_Ürolitiazis_BPH_Ürolojik_Kanserler_ve_Skrotal_Aciller"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-689DC778",
+  "anki_guid": "h^!|X;4=$V",
+  "upstream_nid": 1794056428861,
+  "status": "raw",
+  "text": "{{c1::Amantadin::İlaç / Reseptör / Etki}}, Parkinson tedavisinde hem {{c2::antikolinerjik::Farmakolojik etki}} hem de dopaminerjik etki gösteren antiviral bir ajandır.",
+  "spot": "Amantadin, dopamin salınımını artırarak ve NMDA reseptörlerini antagonize ederek Parkinson semptomlarını hafifletir.",
+  "ayirici": [
+   {
+    "terim": "Pramipeksol",
+    "aciklama": "Dopamin D2 reseptör agonisti"
+   },
+   {
+    "terim": "Entakapon",
+    "aciklama": "Periferik COMT inhibitörü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları",
+   "tus_king::11_Kucuk_Stajlar::01_Nöroloji::02_Demanslar_Alzheimer_ve_Hareket_Bozuklukları_Parkinson"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-4C730948",
+  "anki_guid": "kOu}6A58]9",
+  "upstream_nid": 1794056428870,
+  "status": "raw",
+  "text": "{{c1::Pramipeksol::İlaç / Reseptör / Etki}}, ergot türevi olmayan, {{c2::D2::İlaç / Reseptör / Etki}} reseptörlerine seçici afinite gösteren bir dopamin agonistidir.",
+  "spot": "Ergot türevi olmadığı için vazospazm gibi yan etkileri daha az görülür.",
+  "ayirici": [
+   {
+    "terim": "Bromokriptin",
+    "aciklama": "Ergot türevi dopamin agonisti"
+   },
+   {
+    "terim": "Ropirinol",
+    "aciklama": "Ergot türevi olmayan dopamin agonisti"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-85E95489",
+  "anki_guid": "7E{U|U2~{",
+  "upstream_nid": 1794056428917,
+  "status": "raw",
+  "text": "{{c1::Fensiklidin::İlaç / Reseptör / Etki}}, {{c2::NMDA::İlaç / Reseptör / Etki}} reseptörlerini bloke ederek halüsinojenik etki gösterir.",
+  "spot": "Ketamin ile benzer mekanizmaya sahip, psikomimetik bir ajandır.",
+  "ayirici": [
+   {
+    "terim": "LSD",
+    "aciklama": "Serotonin reseptör agonisti"
+   },
+   {
+    "terim": "Amfetamin",
+    "aciklama": "Katekolamin salınım artırıcı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-7356FD83",
+  "anki_guid": "f,l0}4wB!F",
+  "upstream_nid": 1794056453573,
+  "status": "raw",
+  "text": "{{c1::Ketamin::İlaç / Reseptör / Etki}}, NMDA reseptör blokajı yaparak {{c2::disosiyatif anestezi::Klinik Durum}} oluşturan, güçlü analjezik etkili bir ajandır.",
+  "spot": "Sempatik aktiviteyi artırarak kan basıncını ve kafa içi basıncı yükseltir.",
+  "ayirici": [
+   {
+    "terim": "Tiyopental",
+    "aciklama": "Kafa içi basıncı düşürür."
+   },
+   {
+    "terim": "Propofol",
+    "aciklama": "Kafa içi basıncı düşürür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-603E7A87",
+  "anki_guid": "Cfh2%~Q!&s",
+  "upstream_nid": 1794056453576,
+  "status": "raw",
+  "text": "{{c1::Etomidat::İlaç / Reseptör / Etki}}, 11-beta hidroksilaz enzimini inhibe ederek {{c2::adrenokortikal fonksiyon::Endokrin Sistem}} baskılanmasına neden olur.",
+  "spot": "Kardiyovasküler sistem üzerine minimal etkisi olduğu için şoktaki hastalarda tercih edilir.",
+  "ayirici": [
+   {
+    "terim": "Propofol",
+    "aciklama": "Bulantı ve kusmayı azaltan, ayaktan cerrahide sık kullanılan ajandır."
+   },
+   {
+    "terim": "Midazolam",
+    "aciklama": "Anterograd amnezi yapan bir benzodiazepin türevidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-F6C210FA",
+  "anki_guid": "w?([}UmrMf",
+  "upstream_nid": 1794056453585,
+  "status": "raw",
+  "text": "{{c1::Sevofluran::İlaç / Reseptör / Etki}}, hızlı indüksiyon sağlayan ve {{c2::bronkodilatasyon::İlaç / Reseptör / Etki}} özelliği olan bir inhalasyon anesteziğidir.",
+  "spot": "Kalp ritmi üzerine aritmik etkisi düşüktür.",
+  "ayirici": [
+   {
+    "terim": "Halotan",
+    "aciklama": "Malign hipertermi riski en yüksek olan ajandır."
+   },
+   {
+    "terim": "Enfluran",
+    "aciklama": "Epileptojenik potansiyeli olan bir ajandır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-CEBF1C80",
+  "anki_guid": "BF,L$#X@dl",
+  "upstream_nid": 1794658331155,
+  "status": "raw",
+  "text": "Safra salgısının artması {{c1::lipofilik::İlaç özelliği}} ilaçların absorbsiyonunu arttırır; bu duruma örnek olarak {{c2::Diazepam::İlaç örneği}} verilebilir.",
+  "spot": "Safra, lipofilik ilaçların çözünürlüğünü ve emilimini kolaylaştırır.",
+  "ayirici": [
+   {
+    "terim": "Safra ile absorbsiyonu artanlar",
+    "aciklama": "Diazepam, Griseofulvin, Spironolakton"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-8E17B60A",
+  "anki_guid": "m,+]eMTJ1R",
+  "upstream_nid": 1794658331162,
+  "status": "raw",
+  "text": "Taşıyıcı proteinlerin sınırlı olması nedeniyle besinler ile yarışmaya girerek absorbsiyonu azalan ilaçlara {{c1::Levodopa::İlaç örneği}} ve {{c2::Tetrasiklin::İlaç örneği}} örnek verilebilir.",
+  "spot": "Taşıyıcı kapasitesi doygunluğa ulaştığında ilaç emilimi azalır.",
+  "ayirici": [
+   {
+    "terim": "Tok karna emilimi azalanlar",
+    "aciklama": "Ampisilin, Levodopa, Tetrasiklin, İzoniazid, Metotreksat"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-7E0FBE1D",
+  "anki_guid": "oxisW119]-",
+  "upstream_nid": 1794658350929,
+  "status": "raw",
+  "text": "{{c1::Fenitoin::İlaç / Reseptör / Etki}} ve {{c2::folik asit::Vitamin}}, aynı taşıyıcı moleküle bağlanmak için yarışarak birbirlerinin absorbsiyonunu azaltırlar.",
+  "spot": "Taşıyıcı proteinlerin doygunluğu, benzer yapıdaki moleküllerin emiliminde kompetitif inhibisyona yol açar.",
+  "ayirici": [
+   {
+    "terim": "Kompetitif inhibisyon",
+    "aciklama": "Taşıyıcı kapasitesinin sınırlı olması"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-7A97CD63",
+  "anki_guid": "piteDI^o%k",
+  "upstream_nid": 1794658361693,
+  "status": "raw",
+  "text": "Genel anesteziklerin santral sinir sistemindeki etkisinin hızlıca sonlanması, ilacın {{c1::redistribüsyon::İlaç / Reseptör / Etki}} ile {{c2::yağ dokusu::Rezervuar}} gibi periferik dokulara geçişiyle açıklanır.",
+  "spot": "Redistribüsyon bir eliminasyon değil, etki sonlandırma şeklidir.",
+  "ayirici": [
+   {
+    "terim": "Tiyopental",
+    "aciklama": "Yağ dokusunda sekestre olur."
+   },
+   {
+    "terim": "Redistribüsyon",
+    "aciklama": "İlacın SSS'den kas ve yağ dokusuna geçişidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-E981086D",
+  "anki_guid": "uqeH~Dqmo|",
+  "upstream_nid": 1794658411612,
+  "status": "raw",
+  "text": "{{c1::Barbitüratlar::İlaç / Reseptör / Etki}} (sekobarbital hariç), mikrozomal enzim indüksiyonu yaparak {{c2::Valproik asit::İlaç / Reseptör / Etki}} gibi antiepileptiklerin plazma düzeyini düşürür.",
+  "spot": "Enzim indüksiyonu, antiepileptiklerin metabolizmasını hızlandırarak nöbet kontrolünü zorlaştırır.",
+  "ayirici": [
+   {
+    "terim": "İndükleyiciler",
+    "aciklama": "Fenobarbital, Fenitoin, Karbamazepin."
+   },
+   {
+    "terim": "İnhibitörler",
+    "aciklama": "Valproik asit (kendisi inhibisyon yapar)."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-7A6069AF",
+  "anki_guid": "rxc_L.LWMy",
+  "upstream_nid": 1794658411676,
+  "status": "raw",
+  "text": "Antikonvülzan {{c1::Fenitoin::İlaç / Reseptör / Etki}}, mikrozomal enzimleri {{c2::indükleyerek::İlaç / Reseptör / Etki}} kendi metabolizmasını ve diğer ilaçların metabolizmasını hızlandırır.",
+  "spot": "Fenitoin, CYP enzimlerini indükleyerek oto-indüksiyon yapabilir.",
+  "ayirici": [
+   {
+    "terim": "İndükleyiciler",
+    "aciklama": "Fenitoin, Karbamazepin, Fenobarbital."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-26AB8EFD",
+  "anki_guid": "K!!EcJmk=B",
+  "upstream_nid": 1794658452320,
+  "status": "raw",
+  "text": "Sıfırıncı derece kinetik ile elimine edilen {{c1::fenitoin::İlaç / Reseptör / Etki}}, terapötik aralıkta doz artışına karşı {{c2::toksik::Klinik durum}} seviyelere hızla çıkabilir.",
+  "spot": "Enzim doygunluğu nedeniyle eliminasyon hızı sabit kalır, doz artışı plazma düzeyinde lineer olmayan artışa yol açar.",
+  "ayirici": [
+   {
+    "terim": "Bulgular",
+    "aciklama": "Ataksi, nistagmus, letarji"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-70CC124D",
+  "anki_guid": "xhW)#mqB6N",
+  "upstream_nid": 1794658588133,
+  "status": "raw",
+  "text": "Piyasaya sürülen ilaçların uzun vadeli yan etkilerinin, kompliyansının ve ilaç etkileşimlerinin takibini ve taramasını yapan pazarlama sonrası döneme {{c1::Faz IV::Klinik araştırma evresi}} adı verilir.",
+  "spot": "Faz IV (post-marketing), geniş popülasyonda nadir görülen advers reaksiyonların saptanması için süre sınırı olmaksızın izleme yapar.",
+  "ayirici": [
+   {
+    "terim": "Farmakovijilans",
+    "aciklama": "Faz IV çalışmalarını yürüten bilim dalı veya sistemdir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::04_Merkezi_Sinir_Sistemi_Farmakolojisi::01_Sedatif_Hipnotikler_Anestezikler_Antiepileptikler_ve_Parkinson_İlaçları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-45B5B9BC",
+  "anki_guid": "o]Dfnl2?^X",
+  "upstream_nid": 1794673428617,
+  "status": "raw",
+  "text": "{{c1::Apomorfin::İlaç / Reseptör / Etki}}, Parkinson tedavisinde 'on-off' fenomenini yönetmek için kullanılan bir {{c2::dopamin agonisti::Farmakolojik etki}} ajandır.",
+  "spot": "Güçlü bir dopamin agonisti olarak dopaminerjik stimülasyon sağlayarak akinezi ataklarını hızla sonlandırır.",
+  "ayirici": [
+   {
+    "terim": "Levodopa",
+    "aciklama": "Oral yolla kullanılan temel Parkinson ajanıdır."
+   },
+   {
+    "terim": "Apomorfin",
+    "aciklama": "Güçlü emetik etki gösterir, alt alta kullanımda antiemetik premedikasyon gerekir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-6298D678",
+  "anki_guid": "hvyt`||1W2",
+  "upstream_nid": 1794673428665,
+  "status": "raw",
+  "text": "{{c1::Alprazolam::İlaç / Reseptör / Etki}}, {{c2::anksiyete::İlaç / Reseptör / Etki}} ve {{c3::panik bozukluk::İlaç / Reseptör / Etki}} tedavisinde kullanılan, orta etkili bir benzodiazepin türevidir.",
+  "spot": "GABA-A reseptör kompleksine bağlanarak klor iyon geçişini artırır ve anksiyeteyi baskılar.",
+  "ayirici": [
+   {
+    "terim": "Buspiron",
+    "aciklama": "5-HT1A agonisti olup sedasyon ve bağımlılık yapmayan anksiyolitiktir."
+   },
+   {
+    "terim": "Diazepam",
+    "aciklama": "Uzun etkili aktif metabolitleri olan klasik bir benzodiazepindir."
+   }
+  ],
+  "kodlama": "Alprazolam = Ataklara (Panik bozukluk) karşı birebir",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-D5439D90",
+  "anki_guid": "m{{][j`R]q",
+  "upstream_nid": 1794673428670,
+  "status": "raw",
+  "text": "{{c1::Lorazepam::İlaç / Reseptör / Etki}}, {{c2::oksazepam::İlaç / Reseptör / Etki}} ve {{c3::temazepam::İlaç / Reseptör / Etki}}, karaciğerde faz-2 metabolizması ile konjuge edildikleri için yaşlılarda ve karaciğer yetmezliğinde tercih edilirler.",
+  "spot": "Faz-1 sitokrom P450 basamağına girmeden doğrudan glukuronidasyonla atıldığı için yaşlılarda güvenlidir.",
+  "ayirici": [
+   {
+    "terim": "Diazepam",
+    "aciklama": "Faz-1 aktif metabolitleri nedeniyle yaşlılarda birikim ve toksisite yapar."
+   },
+   {
+    "terim": "Midazolam",
+    "aciklama": "Karaciğerde hızlı ilk geçiş metabolizmasına uğrayan kısa etkili bir ajandır."
+   }
+  ],
+  "kodlama": "LOT (Lorazepam, Oksazepam, Temazepam) = Liver (Karaciğer) yormayanlar",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-74502D64",
+  "anki_guid": "nq>kUHB0=2",
+  "upstream_nid": 1794673428973,
+  "status": "raw",
+  "text": "{{c1::Dantrolen::İlaç / Reseptör / Etki}}, riyanodin reseptörlerini bloke ederek {{c2::malign hipertermi::İlaç / Reseptör / Etki}} tedavisinde kullanılır.",
+  "spot": "İskelet kasında kalsiyum salınımını engelleyerek kas gevşemesi sağlar.",
+  "ayirici": [
+   {
+    "terim": "Trientin",
+    "aciklama": "Bakır şelatörüdür."
+   },
+   {
+    "terim": "Valbenazin",
+    "aciklama": "VMAT-2 inhibitörüdür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-90C3D756",
+  "anki_guid": "JsWn3A#@y;",
+  "upstream_nid": 1794673428977,
+  "status": "raw",
+  "text": "{{c1::Pramipeksol::İlaç / Reseptör / Etki}}, dopamin reseptörleri üzerinde {{c2::agonist::Farmakolojik Etki}} etki göstererek parkinsonizm tedavisinde kullanılır.",
+  "spot": "Pramipeksol, dopamin reseptörlerini doğrudan uyararak dopaminerjik iletimi artırır.",
+  "ayirici": [
+   {
+    "terim": "Amantadin",
+    "aciklama": "Antiviral etkili antiparkinson ilaçtır."
+   },
+   {
+    "terim": "Levodopa",
+    "aciklama": "Dopamin öncülüdür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-9853D1B4",
+  "anki_guid": "l#i~Gx$*&P",
+  "upstream_nid": 1794673429050,
+  "status": "raw",
+  "text": "Sistemik kullanılan lokal anestezikler içinde en güçlü ve en uzun etkili olan, aynı zamanda en yüksek kardiyotoksisite riskine sahip amid yapılı ajan {{c1::bupivakain::Klinik spot kavram}} tir.",
+  "spot": "Bupivakain sodyum kanallarını yavaş bloke ederek miyokard üzerinde ciddi aritmilere ve toksisiteye yol açar.",
+  "ayirici": [
+   {
+    "terim": "Lidokain",
+    "aciklama": "Kardiyotoksisitesi düşüktür, daha çok MSS yan etkileri görülür."
+   },
+   {
+    "terim": "Ropivakain",
+    "aciklama": "Bupivakainin yapısal benzeridir ancak kardiyotoksisitesi belirgin şekilde daha azdır."
+   }
+  ],
+  "kodlama": "Bupivakain = B-Blokaj (Kardiyak kanalları bloke eder).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-B3E6E3CE",
+  "anki_guid": "OLDk}6-):<",
+  "upstream_nid": 1794673429406,
+  "status": "raw",
+  "text": "İntravenöz bölgesel anestezi (Bier bloğu) amacıyla kullanılmayan, yüksek toksisitesi nedeniyle bu yoldan uygulandığında fatal aritmilere yol açabilen ajan {{c1::bupivakain::Lokal anestezik}} tir.",
+  "spot": "Kardiyak sodyum kanallarını güçlü bloke ederek fatal aritmilere ve kardiyak toksisiteye yol açar.",
+  "ayirici": [
+   {
+    "terim": "Lidokain",
+    "aciklama": "Toksisitesi düşük, bölgesel anestezide güvenle kullanılan ajandır."
+   },
+   {
+    "terim": "Prokain",
+    "aciklama": "Ester yapılı, kısa etkili lokal anesteziktir."
+   }
+  ],
+  "kodlama": "Bupivakain = Kardiyotoksik, Bier bloğunda yasak.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-F7F348C6",
+  "anki_guid": "ws(..:zjy)",
+  "upstream_nid": 1794673429652,
+  "status": "raw",
+  "text": "Propofol, postoperatif dönemde {{c1::bulantı ve kusmayı::Yan Etki}} en az düzeyde tetikleyen, ayaktan cerrahi için ideal bir ajandır.",
+  "spot": "Hızlı metabolize olması ve antiemetik etkisi sayesinde ayaktan cerrahi için idealdir.",
+  "ayirici": [
+   {
+    "terim": "Etomidat",
+    "aciklama": "Kardiyovasküler stabilite sağlayan ancak adrenal baskılama yapan ajandır."
+   },
+   {
+    "terim": "Tiopental",
+    "aciklama": "Uzun süreli kullanımda dokularda biriken barbitürattır."
+   }
+  ],
+  "kodlama": "Propofol = Antiemetik, hızlı derlenme, ayaktan cerrahi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-8CF2A939",
+  "anki_guid": "e<wd:AE`KU",
+  "upstream_nid": 1794673429656,
+  "status": "raw",
+  "text": "Huzursuz bacak sendromu tedavisinde ilk tercih olarak {{c1::pramipeksol::İlaç / Reseptör / Etki}} veya ropinirol gibi dopamin agonistleri kullanılır.",
+  "spot": "Dopamin reseptörlerini doğrudan uyararak dopaminerjik iletimi artırıp semptomları baskılar.",
+  "ayirici": [
+   {
+    "terim": "Bromokriptin",
+    "aciklama": "Ergot türevi dopamin agonisti, yan etki profili daha geniştir."
+   },
+   {
+    "terim": "Ropinirol",
+    "aciklama": "Pramipeksol gibi non-ergot dopamin agonisti, ilk tercihtir."
+   }
+  ],
+  "kodlama": "Pramipeksol = Huzursuz bacakta ilk tercih, dopamin agonisti.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-016D89CA",
+  "anki_guid": "i+K[Xj?trR",
+  "upstream_nid": 1794673429675,
+  "status": "raw",
+  "text": "Levodopanın periferde 3-O-metildopaya dönüşümünü engelleyerek biyoyararlanımını artıran COMT inhibitörü {{c1::entakapon::İlaç / Reseptör / Etki}}tır.",
+  "spot": "Periferik dopamin yıkımını azaltarak levodopanın beyne geçiş miktarını ve etkinliğini belirgin şekilde artırır.",
+  "ayirici": [
+   {
+    "terim": "Tolkapon",
+    "aciklama": "Hem periferik hem santral etkili, hepatotoksik COMT inhibitörüdür."
+   },
+   {
+    "terim": "Karbidopa",
+    "aciklama": "DOPA dekarboksilaz enzimini inhibe ederek periferik yan etkileri azaltır."
+   }
+  ],
+  "kodlama": "Entakapon = Periferik, Tolkapon = Periferik + Santral (Toksik).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-D690AA18",
+  "anki_guid": "zo4tv1VzAQ",
+  "upstream_nid": 1794673429683,
+  "status": "raw",
+  "text": "{{c1::Valproik asit::İlaç / Reseptör / Etki}}, geniş spektrumlu bir antiepileptik olup hem sodyum kanallarını bloke eder hem de GABAerjik iletimi artırır.",
+  "spot": "Çoklu etki mekanizması sayesinde parsiyel ve jeneralize nöbetlerde etkilidir.",
+  "ayirici": [
+   {
+    "terim": "Teratojenite",
+    "aciklama": "Spina bifida riski"
+   },
+   {
+    "terim": "Hepatotoksisite",
+    "aciklama": "Valproik asit yan etkisi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-7CB47CD1",
+  "anki_guid": "CLZE[<it$o",
+  "upstream_nid": 1794673429745,
+  "status": "raw",
+  "text": "Malign hipertermi krizinin tedavisinde ve profilaksisinde ilk tercih olarak kullanılan spesifik ajan {{c1::dantrolen::İlaç / Reseptör / Etki}}'dir.",
+  "spot": "Sarkoplazmik retikulumdaki ryanodin reseptörlerini bloke ederek aşırı kalsiyum salınımını ve buna bağlı ısı artışını durdurur.",
+  "ayirici": [
+   {
+    "terim": "Baklofen",
+    "aciklama": "Spastisite için kullanılır"
+   },
+   {
+    "terim": "Süksinilkolin",
+    "aciklama": "Malign hipertermiyi tetikler"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-1426FBDA",
+  "anki_guid": "wA7?)<=@=K",
+  "upstream_nid": 1794673429753,
+  "status": "raw",
+  "text": "Akut alkol yoksunluğu tedavisinde en uzun etkiye sahip ve en sık tercih edilen benzodiazepin ajanı {{c1::diazepam::İlaç / Reseptör / Etki}} bileşiğidir.",
+  "spot": "Uzun yarı ömrü ve aktif metabolitleri ile yoksunluk krizlerini en iyi yöneten ajandır.",
+  "ayirici": [
+   {
+    "terim": "Lorazepam",
+    "aciklama": "Karaciğer yetmezliğinde tercih edilen kısa etkili ajan."
+   },
+   {
+    "terim": "Klordiazepoksit",
+    "aciklama": "Uzun etkili, oral yolla yoksunlukta kullanılır."
+   }
+  ],
+  "kodlama": "Diazepam = Alkol yoksunluğunda altın standart, uzun etkili.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-EA4043E2",
+  "anki_guid": "BHmrJeu>%>",
+  "upstream_nid": 1794673429757,
+  "status": "raw",
+  "text": "Yaşlı hastalarda veya karaciğer yetmezliğinde, faz 2 konjugasyon reaksiyonlarıyla metabolize olduğu için farmakokinetiği değişmeyen benzodiazepinler {{c1::lorazepam, oksazepam ve temazepam::İlaç / Reseptör / Etki}} grubudur.",
+  "spot": "Sitokrom P450 enzim sistemine (faz 1) ihtiyaç duymadan doğrudan glucuronidation ile vücuttan atılırlar.",
+  "ayirici": [
+   {
+    "terim": "Diazepam",
+    "aciklama": "Faz 1 oksidasyon ile metabolize olur"
+   },
+   {
+    "terim": "Midazolam",
+    "aciklama": "Karaciğer enzimlerine bağımlı metabolizma"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-B6468F5F",
+  "anki_guid": "Ctwb({+1ix",
+  "upstream_nid": 1794673429789,
+  "status": "raw",
+  "text": "Benzodiazepinler içinde en kısa etki süresine ve hızlı eliminasyon yarı ömrüne sahip olan türev {{c1::Midazolam::İlaç / Reseptör / Etki}} bileşiğidir.",
+  "spot": "Kısa yarı ömürlü ajanlar genellikle cerrahi işlemlerde premedikasyon ve kısa süreli sedasyon amacıyla intravenöz yolla uygulanır.",
+  "ayirici": [
+   {
+    "terim": "Remimazolam",
+    "aciklama": "En kısa etkili benzodiazepin türevlerinden biridir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-80EA4304",
+  "anki_guid": "HegYcj/rB>",
+  "upstream_nid": 1794673429793,
+  "status": "raw",
+  "text": "Benzodiazepinler, GABA-A reseptör kompleksi üzerinde {{c1::alfa ve gama::Alt Birim}} alt birimleri arasındaki bağlanma bölgesine etki eder.",
+  "spot": "Reseptörün klor kanalını doğrudan açma yeteneği yoktur; ortamda GABA varlığında klor kanalının açılma frekansını artırır.",
+  "ayirici": [
+   {
+    "terim": "Barbitüratlar",
+    "aciklama": "Beta alt birimi veya doğrudan kanal"
+   },
+   {
+    "terim": "Benzodiazepinler",
+    "aciklama": "Alfa-gama arayüzü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-F5D2877B",
+  "anki_guid": "HB<Yh:YHI<",
+  "upstream_nid": 1794673430294,
+  "status": "raw",
+  "text": "Kendi metabolizmasını indükleyerek zamanla plazma düzeyinin düşmesine neden olan antiepileptik {{c1::Karbamazepin::İlaç / Reseptör / Etki}}'dir.",
+  "spot": "Sitokrom P450 enzim sisteminin oto-indüksiyonu.",
+  "ayirici": [
+   {
+    "terim": "Fenitoin",
+    "aciklama": "Non-lineer kinetik, enzim indükleyici"
+   },
+   {
+    "terim": "Gabapentin",
+    "aciklama": "Renal atılım, indüksiyon yapmaz"
+   }
+  ],
+  "kodlama": "Oto-indüksiyon = Karbamazepin",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-1EC31502",
+  "anki_guid": "y3d7D271<P",
+  "upstream_nid": 1794673430374,
+  "status": "raw",
+  "text": "Prosedürel sedasyon sırasında analjezik etki de isteniyorsa, NMDA reseptör antagonisti olan {{c1::Ketamin::İlaç / Reseptör / Etki}} kullanımı en uygun seçenektir.",
+  "spot": "Dissosiyatif anestezi oluşturur, solunum depresyonu yapmaz.",
+  "ayirici": [
+   {
+    "terim": "Midazolam",
+    "aciklama": "Analjezik etkisi yoktur."
+   },
+   {
+    "terim": "Propofol",
+    "aciklama": "Hipnotik etkilidir, analjezik değildir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-6C0B9973",
+  "anki_guid": "CVA35&S/5]",
+  "upstream_nid": 1794673443961,
+  "status": "raw",
+  "text": "Ergot türevi olmayan, D2 ve D3 reseptörleri üzerinde agonist etki gösteren Parkinson ilacı {{c1::pramipeksol::Fizyolojik mekanizma / Yapı}}tür.",
+  "spot": "Doğrudan dopamin reseptörlerini uyararak dopaminerjik iletimi taklit eder.",
+  "ayirici": [
+   {
+    "terim": "Bromokriptin",
+    "aciklama": "Ergot türevi dopamin agonisti"
+   },
+   {
+    "terim": "Ropinirol",
+    "aciklama": "Ergot türevi olmayan agonist"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-9EFD0EFB",
+  "anki_guid": "CV#FuJ7/<d",
+  "upstream_nid": 1794673445268,
+  "status": "raw",
+  "text": "Malign hipertermi tablosunda ilk tercih edilen spesifik tedavi ajanı {{c1::dantrolen::Fizyolojik mekanizma / Yapı}}'dir.",
+  "spot": "Sarkoplazmik retikulumdan kalsiyum salınımını engelleyerek kas gevşemesini sağlar.",
+  "ayirici": [
+   {
+    "terim": "Halotan",
+    "aciklama": "Malign hipertermi tetikleyicidir."
+   },
+   {
+    "terim": "Süksinilkolin",
+    "aciklama": "Malign hipertermi tetikleyicidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-0309470B",
+  "anki_guid": "Ioj:c,ZO<L",
+  "upstream_nid": 1794673445271,
+  "status": "raw",
+  "text": "Etomidat, adrenal kortekste {{c1::11-beta hidroksilaz::Enzim}} enzimini inhibe ederek steroid sentezini baskılayabilir.",
+  "spot": "Bu etki nedeniyle uzun süreli infüzyonlarda adrenal yetmezlik riski oluşturabilir.",
+  "ayirici": [
+   {
+    "terim": "Etomidat",
+    "aciklama": "Kardiyovasküler sistem üzerine minimal etkilidir."
+   },
+   {
+    "terim": "Propofol",
+    "aciklama": "Hipotansiyon yapabilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-07267A6D",
+  "anki_guid": "hqwKcZ2pKS",
+  "upstream_nid": 1794673445280,
+  "status": "raw",
+  "text": "Parkinson hastalarında levodopa tedavisi sırasında gelişen istemsiz hareket bozukluklarını baskılamak amacıyla {{c1::amantadin::Fizyolojik mekanizma / Yapı}} tercih edilir.",
+  "spot": "Amantadin, NMDA reseptör antagonisti etkisiyle levodopaya bağlı diskinezileri azaltır.",
+  "ayirici": [
+   {
+    "terim": "Levodopa",
+    "aciklama": "Dopamin öncülü"
+   },
+   {
+    "terim": "Diskinezi",
+    "aciklama": "Uzun süreli levodopa kullanımı sonucu gelişen yan etki"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-0D19A2BE",
+  "anki_guid": "wrSkzoj$60",
+  "upstream_nid": 1794673445389,
+  "status": "raw",
+  "text": "Zolpidem, zaleplon ve eszopiklon molekülleri, kimyasal olarak benzodiazepin yapısında olmasalar da {{c1::GABA-A reseptör kompleksinin alfa-1 alt birimine::Fizyolojik mekanizma / Yapı}} seçici olarak bağlanarak etki gösterirler.",
+  "spot": "Atipik hipnotikler olarak adlandırılan bu ajanlar, uyku mimarisini minimal düzeyde bozarak uykuya dalış süresini kısaltır.",
+  "ayirici": [
+   {
+    "terim": "Zaleplon",
+    "aciklama": "Çok kısa yarı ömre sahiptir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-137FF150",
+  "anki_guid": "BO#vM6k,VL",
+  "upstream_nid": 1794673445393,
+  "status": "raw",
+  "text": "{{c1::Buspiron::Fizyolojik mekanizma / Yapı}}, anksiyolitik etkisini esas olarak {{c1::5-HT1A parsiyel agonisti::Fizyolojik mekanizma / Yapı}} mekanizması üzerinden gösterir.",
+  "spot": "Benzodiazepin reseptörlerine bağlanmaz, sedasyon yapmaz ve tolerans ya da bağımlılık riski oluşturmaz.",
+  "ayirici": [
+   {
+    "terim": "Etki süresi",
+    "aciklama": "1-2 hafta içinde klinik yanıt ortaya çıkar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-904C9B9D",
+  "anki_guid": "bfm?J9OdHv",
+  "upstream_nid": 1794673445401,
+  "status": "raw",
+  "text": "Melatonin reseptör agonisti olarak insomnia tedavisinde kullanılan ve sirkadiyen ritmi düzenleyen ajan {{c1::ramelteon::İlaç / Reseptör / Etki}}'dır.",
+  "spot": "Ramelteon, melatonin reseptörlerini uyararak uykuya dalmayı kolaylaştıran, bağımlılık yapmayan bir hipnotiktir.",
+  "ayirici": [
+   {
+    "terim": "Ramelteon",
+    "aciklama": "Melatonin reseptör agonisti olan, bağımlılık yapmayan hipnotik."
+   },
+   {
+    "terim": "Tasimelteon",
+    "aciklama": "Sirkadiyen ritim bozukluklarında kullanılan melatonin reseptör agonisti."
+   }
+  ],
+  "kodlama": "Ramelteon = Melatonin (Ramelteon-melatonin).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-1E82AB8B",
+  "anki_guid": "f-nE6S#CqZ",
+  "upstream_nid": 1794673445405,
+  "status": "raw",
+  "text": "Zolpidem ve zaleplon gibi hipnotik ajanlar, GABA-A reseptörünün {{c1::alfa-1::Alt Birim}} alt birimine selektif bağlanarak etki gösterir.",
+  "spot": "Z-ilaçları, benzodiazepinlerden farklı olarak sadece sedatif etki gösteren, anksiyolitik etkisi olmayan ajanlardır.",
+  "ayirici": [
+   {
+    "terim": "Zolpidem",
+    "aciklama": "Alfa-1 selektif, hızlı etkili, uykuya dalmayı kolaylaştıran Z-ilacı."
+   },
+   {
+    "terim": "Zaleplon",
+    "aciklama": "Çok kısa etkili, gece uyanmalarında kullanılan Z-ilacı."
+   },
+   {
+    "terim": "Eszopiklon",
+    "aciklama": "Alfa-1, 2, 3 ve 5 alt birimlerine bağlanan, uzun etkili Z-ilacı."
+   }
+  ],
+  "kodlama": "Zolpidem = Z-uyku (Zolpidem-uyku).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::04. Merkezi Sinir Sistemi Farmakolojisi::01. Sedatif-Hipnotikler, Anestezikler, Antiepileptikler ve Parkinson İlaçları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

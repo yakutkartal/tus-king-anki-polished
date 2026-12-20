@@ -1,0 +1,30 @@
+.card {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 19px; line-height: 1.55; text-align: center;
+  color: #1e293b; background: #ffffff;
+  max-width: 720px; margin: 0 auto; padding: 18px 16px;
+}
+.cloze { font-weight: 700; color: #1e5bb0; }
+hr#answer { border: 0; border-top: 1px solid #cbd5e1; margin: 16px 0; }
+.tk-back { text-align: left; font-size: 15.5px; }
+.tk-back > div { padding: 10px 12px; border-radius: 8px; margin-bottom: 8px; }
+.tk-h { display: block; font-weight: 700; font-size: 13px; letter-spacing: .3px; margin-bottom: 4px; opacity: .85; }
+.tk-spot { background: #f1f5f9; border-left: 4px solid #059669; }
+.tk-ddx { background: #ecfdf5; }
+.tk-ddx ul { margin: 4px 0 0 0; padding-left: 20px; }
+.tk-ddx li { margin-bottom: 3px; }
+.tk-mnem { background: #eff6ff; border-left: 4px solid #3b82f6; }
+.tk-img { text-align: center; }
+.tk-img img { max-width: 100%; height: auto; border-radius: 6px; }
+.tk-personal { background: #fef9c3; color: #713f12; border-left: 3px solid #eab308; }
+.tk-footer { margin-top: 14px; padding-top: 6px; border-top: 1px solid #e2e8f0; font-size: 11px; color: #64748b; }
+.tk-footer a { color: #059669; text-decoration: none; }
+
+.nightMode .card, .night_mode .card { color: #e2e8f0; background: #1e1e1e; }
+.nightMode .cloze, .night_mode .cloze { color: #60a5fa; }
+.nightMode hr#answer { border-top-color: #334155; }
+.nightMode .tk-spot { background: #1f2a37; }
+.nightMode .tk-ddx { background: #13291f; }
+.nightMode .tk-mnem { background: #172238; }
+.nightMode .tk-personal { background: #2d2a18; color: #fef08a; }
+.nightMode .tk-footer { border-top-color: #334155; color: #94a3b8; }

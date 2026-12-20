@@ -1,0 +1,3811 @@
+[
+ {
+  "id": "TK-DAH-09DCE201",
+  "anki_guid": "uCDsdT%6fe",
+  "upstream_nid": 1793886787275,
+  "status": "raw",
+  "text": "Bilirübin konjugasyon bozuklukları arasında en ağır seyreden ve erken bebeklik döneminde kernikterus riski taşıyan {{c1::Crigler-Najjar sendromu tip I::Genetik hastalık}}'dır.",
+  "spot": "UDP-glukuronoziltransferaz enzim aktivitesinin tamamen yokluğu ile karakterizedir.",
+  "ayirici": [
+   {
+    "terim": "Gilbert",
+    "aciklama": "Hafif hiperbilirubinemi"
+   },
+   {
+    "terim": "Dubin-Johnson",
+    "aciklama": "Konjuge hiperbilirubinemi"
+   }
+  ],
+  "kodlama": "Tip I = En ağır, enzim yok.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-6303623F",
+  "anki_guid": "tN%QPKIbCb",
+  "upstream_nid": 1793889629740,
+  "status": "raw",
+  "text": "Meme kanseri öyküsü olan bir hastada gelişen bulantı, kusma, kabızlık ve bilinç değişikliği tablosunda ilk düşünülmesi gereken metabolik acil {{c1::Hiperkalsemi::Metabolik Bozukluk}} durumudur.",
+  "spot": "Maligniteye bağlı kemik yıkımı veya PTHrP salınımı ile serum kalsiyum düzeyinin yükselmesi.",
+  "ayirici": [
+   {
+    "terim": "Hiperfosfatemi",
+    "aciklama": "Genellikle böbrek yetmezliği veya tümör lizis ile ilişkili"
+   },
+   {
+    "terim": "Hipomagnezemi",
+    "aciklama": "Refrakter hipokalemi ile sık birliktelik gösterir."
+   }
+  ],
+  "kodlama": "Malignite + Kalsiyum yüksekliği = Kemik metastazı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları",
+   "tus_king::09_Genel_Cerrahi::03_Meme_Hastalıkları_ve_Meme_Cerrahisi::02_Meme_Kanseri_Evreleme_ve_Cerrahi_Tedavisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-95917714",
+  "anki_guid": "P4opI7uI]+",
+  "upstream_nid": 1793894975212,
+  "status": "raw",
+  "text": "Kısa bağırsak sendromu olan hastalarda gelişen metabolik asidoz ve nörolojik semptomların ayırıcı tanısında, standart laktat ölçümünde saptanmayan {{c1::D-laktat::Metabolit}} seviyesinin bakılması kritiktir.",
+  "spot": "Kolon bakterilerinin karbonhidratları fermente etmesi sonucu oluşan D-laktat, nörotoksik etki gösterir.",
+  "ayirici": [
+   {
+    "terim": "Konfüzyon/Ataksi",
+    "aciklama": "D-laktat ensefalopatisinin tipik bulguları"
+   },
+   {
+    "terim": "Metabolik asidoz",
+    "aciklama": "Anyon açığı artışı ile seyreder"
+   }
+  ],
+  "kodlama": "Kısa bağırsak + Asidoz + Nörolojik bulgu = D-laktat",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları",
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-7706CADF",
+  "anki_guid": "p9dc|j@Q{S",
+  "upstream_nid": 1793896175269,
+  "status": "raw",
+  "text": "Santral yerleşimli akciğer kitlesi, paraneoplastik sendrom olarak uygunsuz ADH salınımı (SIADH) ve hiponatremi ile seyreden akciğer kanseri alt tipi {{c1::küçük hücreli karsinom::Akciğer kanseri tipi}}'dur.",
+  "spot": "Küçük hücreli karsinom nöroendokrin kökenlidir ve ektopik hormon üretimi ile karakterizedir.",
+  "ayirici": [
+   {
+    "terim": "Adenokarsinom",
+    "aciklama": "Genellikle periferik yerleşimlidir."
+   },
+   {
+    "terim": "Yassı Hücreli",
+    "aciklama": "Genellikle santraldir ancak SIADH nadirdir."
+   }
+  ],
+  "kodlama": "Küçük hücreli = Santral + SIADH.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::02_İmmünopatoloji_ve_Neoplazi::02_Neoplazi_Karsinogenez_Onkojenler_ve_Tümör_Süpresör_Genler",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-7A9FFC7A",
+  "anki_guid": "dwvi.E8]9u",
+  "upstream_nid": 1793896430651,
+  "status": "raw",
+  "text": "Çocuklarda akut pankreatit nedenleri arasında {{c1::hiperkalsemi::Metabolik neden}} paratiroid bez patolojileri veya D vitamini intoksikasyonu ile ilişkili olabilir.",
+  "spot": "Yüksek kalsiyum seviyeleri pankreasta tripsinojenin erken aktivasyonuna yol açarak otosindirimi tetikler.",
+  "ayirici": [
+   {
+    "terim": "Hiperkalsemi",
+    "aciklama": "Pankreatik enzimlerin pankreas içinde erken aktivasyonuna yol açan metabolik nedendir."
+   },
+   {
+    "terim": "Hipertrigliseridemi",
+    "aciklama": "Trigliserid düzeyinin 1000 mg/dl'yi aşmasıyla pankreatit yapan diğer metabolik nedendir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-2485EB0B",
+  "anki_guid": "g1*9E}Ly^9",
+  "upstream_nid": 1793897735663,
+  "status": "raw",
+  "text": "Bakteriyel DNA yapısını bozarak nükleik asit sentezini inhibe eden ajan {{c1::Metronidazol::Klinik tanı / Belirteç / Tedavi}}'dir.",
+  "spot": "Anaerobik ortamda aktif metabolitlerine indirgenerek DNA sarmalında kırılmalara yol açar.",
+  "ayirici": [
+   {
+    "terim": "Fosfomisin",
+    "aciklama": "Hücre duvarı sentez inhibitörü"
+   },
+   {
+    "terim": "Daptomisin",
+    "aciklama": "Membran depolarizasyonu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-187D9814",
+  "anki_guid": "bB`F_{5:KN",
+  "upstream_nid": 1793897759944,
+  "status": "raw",
+  "text": "Ekstraselüler sıvı hacminin korunduğu ancak hiponatremi tablosunun izlendiği klinik durumlarda en olası tanı {{c1::uygunsuz ADH sendromu::Endokrin Patoloji}} olarak düşünülmelidir.",
+  "spot": "ADH'nin uygunsuz salınımı, serbest suyun böbreklerden geri emilimini artırarak dilüsyonel hiponatremiye yol açar ancak volüm durumu genellikle övolemik kalır.",
+  "ayirici": [
+   {
+    "terim": "Hipovolemik Hiponatremi",
+    "aciklama": "Kayıp sıvı izotoniktir"
+   },
+   {
+    "terim": "Hipervolemik Hiponatremi",
+    "aciklama": "Kalp yetmezliği veya siroz gibi ödemli durumlar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-4FFC0277",
+  "anki_guid": "q<Rq}?ZFl|",
+  "upstream_nid": 1793897880958,
+  "status": "raw",
+  "text": "Mineralokortikoid yetmezliği, sodyum kaybı ve volüm azalmasına bağlı {{c1::hipotonik hipovolemik::Sıvı-elektrolit durumu}} hiponatremiye yol açar.",
+  "spot": "Aldosteron eksikliği renal sodyum atılımını artırır.",
+  "ayirici": [
+   {
+    "terim": "SIADH",
+    "aciklama": "Övolemik hiponatremi"
+   },
+   {
+    "terim": "KKY/Nefrotik Sendrom",
+    "aciklama": "Hipervolemik hiponatremi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-E0BE8C97",
+  "anki_guid": "Jq}kqoAiwV",
+  "upstream_nid": 1793897939108,
+  "status": "raw",
+  "text": "Gebelik planlayan hipertansif hastalarda ACE inhibitörleri yerine {{c1::alfa-metildopa::İlaç / Reseptör / Etki}} tercih edilmelidir.",
+  "spot": "Alfa-metildopa santral etkili sempatolitik olarak gebelikte güvenle kullanılan antihipertansiftir.",
+  "ayirici": [
+   {
+    "terim": "ACE İnhibitörleri",
+    "aciklama": "Fetal böbrek yetmezliği ve oligohidramniyos nedeniyle kontrendikedir."
+   },
+   {
+    "terim": "Labetalol",
+    "aciklama": "Gebelikte hipertansif krizlerde kullanılan güvenli bir seçenektir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-D01E2FB0",
+  "anki_guid": "tfOh>EiS!K",
+  "upstream_nid": 1793897965521,
+  "status": "raw",
+  "text": "İpucu ile hatırlamanın korunduğu, psikomotor yavaşlama ve motivasyon kaybı ile seyreden bilişsel bozuklukta en olası tanı {{c1::geriatrik depresyon::Psikiyatrik Tanı}} tablosudur.",
+  "spot": "Psödodemens olarak da bilinen bu tabloda bilişsel testlerdeki performans motivasyon eksikliğine bağlıdır.",
+  "ayirici": [
+   {
+    "terim": "Vasküler demans",
+    "aciklama": "Fokal nörolojik bulgular"
+   },
+   {
+    "terim": "Alzheimer",
+    "aciklama": "İpucu ile hatırlama bozuktur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-07064913",
+  "anki_guid": "bOxS[zy}c&",
+  "upstream_nid": 1793898097205,
+  "status": "raw",
+  "text": "Anoreksiya nervoza veya ciddi malnütrisyon sonrası hızlı kalori artışıyla tetiklenen, kardiyak aritmi ve kas güçsüzlüğüne yol açan en kritik elektrolit bozukluğu {{c1::Hipomagnezemi::Elektrolit bozukluğu}}'dir.",
+  "spot": "Hücre içine ani glukoz girişi ile birlikte fosfor, potasyum ve magnezyumun hücre içine kayması sonucu gelişir.",
+  "ayirici": [
+   {
+    "terim": "Hipofosfatemi",
+    "aciklama": "Refeeding sendromunun en karakteristik bulgusudur."
+   },
+   {
+    "terim": "Hipokalemi",
+    "aciklama": "Kardiyak aritmilerin ana nedenidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları",
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::02_Anksiyete_OKB_Travma_TSSB_Somatoform_Yeme_Uyku_ve_Çocuk_Psikiyatrisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-DD2E4C08",
+  "anki_guid": "wC+1PISs!]",
+  "upstream_nid": 1793898175231,
+  "status": "raw",
+  "text": "Adrenal yetmezlikte genellikle hiperkalemi ve hiponatremi izlenirken, {{c1::hipomagnezemi::Elektrolit Bozukluğu}} bu tablonun tipik bir bulgusu değildir.",
+  "spot": "Aldosteron eksikliği sodyum kaybı ve potasyum tutulumuna yol açar.",
+  "ayirici": [
+   {
+    "terim": "Bartter",
+    "aciklama": "Hipokalemik metabolik alkaloz ve hipomagnezemi"
+   },
+   {
+    "terim": "Alkolizm",
+    "aciklama": "Renal magnezyum kaybı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C012711F",
+  "anki_guid": "kK}^2+ltN[",
+  "upstream_nid": 1793898292031,
+  "status": "raw",
+  "text": "Malignite ilişkili hiperkalsemi tablosunda dehidratasyon, renal yetmezlik ve bilinç değişikliği sık görülürken, {{c1::şiddetli diyare::Klinik tanı / Belirteç / Tedavi}} beklenen bir semptom değildir.",
+  "spot": "Hiperkalsemi genellikle poliüri ve konstipasyona yol açar.",
+  "ayirici": [
+   {
+    "terim": "PTHrP",
+    "aciklama": "Malignitelerde en sık hiperkalsemi nedeni"
+   },
+   {
+    "terim": "Tedavi",
+    "aciklama": "Hidrasyon ve bifosfonatlar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-D2CBE465",
+  "anki_guid": "I;x55WeC)p",
+  "upstream_nid": 1793898461921,
+  "status": "raw",
+  "text": "Albright herediter osteodistrofi sendromunda paratiroid hormon direnci nedeniyle {{c1::hipokalsemi::Metabolik Durum}} görülmesi beklenir.",
+  "spot": "G protein sinyal yolundaki defektler sonucu PTH'ya karşı doku direnci gelişir.",
+  "ayirici": [
+   {
+    "terim": "Tirotoksikoz",
+    "aciklama": "Kemik rezorpsiyonu artışı ile hiperkalsemi yapabilir."
+   },
+   {
+    "terim": "Süt-alkali sendromu",
+    "aciklama": "Kalsiyum ve alkali alımı ile hiperkalsemiye yol açar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::02_Tiroid_Paratiroid_Kalsitonin_ve_D_Vitamini_Fizyolojisi",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-E31380A5",
+  "anki_guid": "s.0#ODN+-u",
+  "upstream_nid": 1793898561887,
+  "status": "raw",
+  "text": "İnsülin, hiperkalemi tedavisinde potasyumun hücre dışı ortamdan {{c1::hücre içine girişini::Hücre tipi}} stimüle ederek serum potasyum düzeyini düşürür.",
+  "spot": "İnsülin, Na-K ATPaz pompasını aktive ederek potasyumun hücre içine geçişini sağlar.",
+  "ayirici": [
+   {
+    "terim": "Kalsiyum glukonat",
+    "aciklama": "Kardiyak membran stabilizasyonu sağlar."
+   },
+   {
+    "terim": "Furosemid",
+    "aciklama": "Potasyum atılımını artırır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-5F5C7B38",
+  "anki_guid": "O<10(OWRXN",
+  "upstream_nid": 1793898581989,
+  "status": "raw",
+  "text": "Hipokalemide EKG'de T dalgası düzleşir ve U dalgası belirginleşir; ancak T dalgasının {{c1::sivrileşmesi::EKG Bulgusu}} hiperkalemiye özgüdür.",
+  "spot": "Hiperkalemi hücre dışı potasyum artışıyla repolarizasyonu hızlandırarak sivri T dalgalarına neden olur.",
+  "ayirici": [
+   {
+    "terim": "Hipokalemi",
+    "aciklama": "T dalgası düzleşmesi ve U dalgası oluşumu görülür."
+   },
+   {
+    "terim": "Dijital toksisitesi",
+    "aciklama": "T dalgası ters dönmesi ve ST çökmesi yapar."
+   }
+  ],
+  "kodlama": "Hiperkalemi = Sivri T, Hipokalemi = U dalgası.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-81D19407",
+  "anki_guid": "hfe5~ybDk=",
+  "upstream_nid": 1793915909580,
+  "status": "raw",
+  "text": "Metabolik asidoz tablosunda, plazma {{c1::bikarbonat::İyon}} konsantrasyonundaki düşüşe bağlı olarak pH değeri 7,35'in altına iner.",
+  "spot": "Bikarbonat kaybı veya asit yükü artışı, kanın tamponlama kapasitesini aşarak asidemiye yol açar.",
+  "ayirici": [
+   {
+    "terim": "Diyabetik Ketoasidoz",
+    "aciklama": "Keton cisimlerinin birikimi."
+   },
+   {
+    "terim": "Renal Tübüler Asidoz",
+    "aciklama": "Bikarbonatın idrarla kaybı."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-C62A21A7",
+  "anki_guid": "m?Tl6%2i:N",
+  "upstream_nid": 1793915909600,
+  "status": "raw",
+  "text": "Metabolik alkalozda, plazma {{c1::bikarbonat::İyon}} seviyesindeki artışa sekonder olarak pH 7,45'in üzerine çıkar.",
+  "spot": "Hidrojen iyonu kaybı veya bikarbonat alımındaki artış, bazik ortamın baskın hale gelmesine neden olur.",
+  "ayirici": [
+   {
+    "terim": "Nazogastrik aspirasyon",
+    "aciklama": "Mide asidi kaybı."
+   },
+   {
+    "terim": "Diüretik kullanımı",
+    "aciklama": "H+ atılımının artması."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-17821BB1",
+  "anki_guid": "yv5c0ljF}>",
+  "upstream_nid": 1793915909650,
+  "status": "raw",
+  "text": "Asit-baz analizinde pH 7,40'ın altında ve HCO3 değeri düşükse, primer patoloji {{c1::metabolik asidoz::Klinik tablo}} olarak tanımlanır.",
+  "spot": "Bikarbonatın azalması, vücudun asit yükünü tamponlayamadığını gösterir.",
+  "ayirici": [
+   {
+    "terim": "Diyare",
+    "aciklama": "Bikarbonat kaybı."
+   },
+   {
+    "terim": "Laktik asidoz",
+    "aciklama": "Asit üretimi artışı."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-986E4C68",
+  "anki_guid": "l|wgUdW~x",
+  "upstream_nid": 1793917706267,
+  "status": "raw",
+  "text": "Hipomagnezemi, paratiroid bezinden {{c1::PTH::Enzim / Metabolit / Molekül}} salınımını inhibe ederek hipokalsemiye yol açabilir.",
+  "spot": "Magnezyum eksikliği, PTH salınımını ve etkisini bozarak hipokalsemiye neden olur.",
+  "ayirici": [
+   {
+    "terim": "D vitamini eksikliği",
+    "aciklama": "PTH artar ancak kalsiyum düşer."
+   },
+   {
+    "terim": "Psödohipoparatiroidizm",
+    "aciklama": "PTH direnci vardır, kalsiyum düşüktür."
+   }
+  ],
+  "kodlama": "Mg düşük = PTH çalışmaz.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::02_Tiroid_Paratiroid_Kalsitonin_ve_D_Vitamini_Fizyolojisi",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-7C502805",
+  "anki_guid": "cQ=0}#+Ne8",
+  "upstream_nid": 1793956651700,
+  "status": "raw",
+  "text": "Santral pontin miyelinolizis, genellikle {{c1::hiponatremi::Elektrolit bozukluğu}} tablosunun çok hızlı düzeltilmesi sonucu gelişir.",
+  "spot": "Osmotik stres, pons bölgesindeki oligodendrositlerin miyelin kılıflarının akut yıkımına neden olur.",
+  "ayirici": [
+   {
+    "terim": "Pons",
+    "aciklama": "Etkilenen anatomik bölge"
+   },
+   {
+    "terim": "Osmotik Demiyelinizasyon",
+    "aciklama": "Patofizyolojik mekanizma"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-E39B6187",
+  "anki_guid": "iGsz6^DDir",
+  "upstream_nid": 1793959512210,
+  "status": "raw",
+  "text": "Dijital toksisitesine duyarlılığı artıran en önemli elektrolit bozukluğu {{c1::hipokalemi::Elektrolit}} durumudur.",
+  "spot": "Hipokalemi, dijitalin reseptörüne bağlanmasını kolaylaştırarak toksisite riskini ve aritmi potansiyelini belirgin şekilde artırır.",
+  "ayirici": [
+   {
+    "terim": "Hiperkalsemi",
+    "aciklama": "Dijital toksisitesini şiddetlendirir."
+   },
+   {
+    "terim": "Hipermagnezemi",
+    "aciklama": "Dijitalin etkisini azaltabilir."
+   }
+  ],
+  "kodlama": "Hipokalemi = Dijitalin en yakın arkadaşı (toksisiteyi artırır).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-8BC855F8",
+  "anki_guid": "B-:#o62v}=",
+  "upstream_nid": 1793960830770,
+  "status": "raw",
+  "text": "Aspirin intoksikasyonunda, {{c1::metabolik asidoz::Asit-Baz Bozukluğu}} tablosu, hücresel solunumun inhibisyonu ve laktik asit birikimi sonucu gelişir.",
+  "spot": "Aspirin oksidatif fosforilasyonu ayırarak hücre içi laktik asit birikimine ve metabolik asidoza neden olur.",
+  "ayirici": [
+   {
+    "terim": "Diyabetik ketoasidoz",
+    "aciklama": "Keton cisimlerinin artışına bağlı metabolik asidoz gelişir."
+   },
+   {
+    "terim": "Metanol zehirlenmesi",
+    "aciklama": "Formik asit birikimi ile ağır metabolik asidoz yapar."
+   }
+  ],
+  "kodlama": "Aspirin = Asidoz + Hiperventilasyon + Tinnitus.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::01_Otakoidler_Histamin_Serotonin_Ergot_NSAİİ_DMARD_ve_Gut_İlaçları",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-CD94647E",
+  "anki_guid": "t<d@#Kt]0b",
+  "upstream_nid": 1793961363322,
+  "status": "raw",
+  "text": "Uzun süreli yüksek doz proton pompası inhibitörü kullanımına bağlı olarak gelişebilen elektrolit bozuklukları arasında {{c1::hipomagnezemi::Yan Etki}} ve buna ikincil olarak tetiklenebilen hipokalsemi riski mevcuttur.",
+  "spot": "İntestinal magnezyum emilim mekanizmalarının uzun vadede bozulmasıyla tablo ortaya çıkar.",
+  "ayirici": [
+   {
+    "terim": "Akut interstisyel nefrit",
+    "aciklama": "Böbrek yan etkisi"
+   },
+   {
+    "terim": "Kalça kırığı",
+    "aciklama": "Kemik mineralizasyon bozukluğu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-535D545B",
+  "anki_guid": "v:Qw?ULGUS",
+  "upstream_nid": 1794002971772,
+  "status": "raw",
+  "text": "Multiple miyelom hastalarında görülen {{c1::hiperkalsemi::Klinik tanı / Belirteç / Tedavi}}, EKG'de {{c2::QT mesafesinde kısalma::EKG bulgusu}} ve konstipasyona yol açabilir.",
+  "spot": "Kalsiyum yüksekliği miyositlerin repolarizasyon süresini kısaltarak QT aralığını daraltır.",
+  "ayirici": [
+   {
+    "terim": "Dijital intoksikasyonu",
+    "aciklama": "QT kısalmasına ve aritmilere yol açabilir."
+   },
+   {
+    "terim": "Asidoz",
+    "aciklama": "Kardiyak iletimi etkiler."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-858023AB",
+  "anki_guid": "RhM`|OtOEV",
+  "upstream_nid": 1794002971777,
+  "status": "raw",
+  "text": "Multiple miyelomda böbrek yetmezliğinin en sık nedeni olan {{c1::cast nefropatisi (miyelom böbreği)::Klinik tanı / Belirteç / Tedavi}} ile sık görülen {{c2::hiperkalsemi::Metabolik bozukluk}} birbirinin sonucu değil yoldaş bulgulardır.",
+  "spot": "Hafif zincirlerin tübüllerde çökelmesi ve kalsiyum yüksekliği böbrek fonksiyonlarını bozar.",
+  "ayirici": [
+   {
+    "terim": "Serum kreatinin düzeyi",
+    "aciklama": "Böbrek tutulumunu gösterir."
+   },
+   {
+    "terim": "Ürik asit",
+    "aciklama": "Tümör lizis sendromunda yükselir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-46DDE24B",
+  "anki_guid": "j6{2YU@S/Q",
+  "upstream_nid": 1794002971801,
+  "status": "raw",
+  "text": "Waldenström makroglobülinemisinde miyelomdan farklı olarak {{c1::lito-destrüktif kemik lezyonları::Radyolojik bulgu}} ve {{c2::hiperkalsemi::Metabolik bulgu}} görülmez.",
+  "spot": "Plazma hücreli miyelom osteoklast aktivasyonu ile kemik yıkımı yaparken WM yapmaz.",
+  "ayirici": [
+   {
+    "terim": "Hiperviskozite",
+    "aciklama": "Her iki hastatlıkta da görülebilir."
+   },
+   {
+    "terim": "Rulo formasyonu",
+    "aciklama": "Yaymada izlenebilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::03_Epitel_Bağ_Dokusu_Kıkırdak_ve_Kemik_Doku_Histolojisi",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-80F8226F",
+  "anki_guid": "dU/3lB+]M{",
+  "upstream_nid": 1794003091649,
+  "status": "raw",
+  "text": "Masif veya hemolizli kan transfüzyonları sonrasında hücre içi potasyumun dışarı çıkmasına bağlı olarak en sık görülen elektrolit bozukluğu {{c1::hiperpotasemi::Elektrolit Bozukluğu}}, kalsiyumun düşmesine bağlı ise {{c2::hipokalsemi::Elektrolit Bozukluğu}} tablosudur.",
+  "spot": "Saklanan kan ürünlerindeki hücre yıkımı plazma potasyumunu artırırken, koruyucu maddedeki sitrat kalsiyumu şelatlar.",
+  "ayirici": [
+   {
+    "terim": "Sodyum",
+    "aciklama": "Hemolizle belirgin akut değişiklik göstermez."
+   },
+   {
+    "terim": "Klor",
+    "aciklama": "Transfüzyon asidozunda rol oynayabilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları",
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-6E8C8F79",
+  "anki_guid": "n:+czXxMDY",
+  "upstream_nid": 1794003190233,
+  "status": "raw",
+  "text": "Kemoterapi protokolleri sonrasında bulantı yapma riski en düşük olan ajan grubu {{c1::Vinka alkaloidleri::İlaç sınıfı}} ve monoklonal antikorlar olarak kabul edilir.",
+  "spot": "Ematojenik potansiyel ilaç gruplarının santral ve periferik reseptörleri tetikleme kapasitesine göre değişiklik gösterir.",
+  "ayirici": [
+   {
+    "terim": "Sisplatin",
+    "aciklama": "Yüksek ematojenik risk taşır"
+   },
+   {
+    "terim": "Siklofosfamid",
+    "aciklama": "Orta-yüksek bulantı yapar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-3077A743",
+  "anki_guid": "j#_]n7>Giu",
+  "upstream_nid": 1794003251655,
+  "status": "raw",
+  "text": "Uygunsuz antidiüretik hormon (ADH) salınım sendromuna en sık sebep olan kanser türü {{c1::küçük hücreli akciğer kanseri::Malignite}} iken, bu duruma eşlik eden en sık lab bulgusu {{c2::hiponatremi::Elektrolit}} bozukluğudur.",
+  "spot": "Tümör hücrelerinin ektopik ADH sentezlemesi sonucunda serbest su tutulumu ve dilüsyonel hiponatremi gelişir.",
+  "ayirici": [
+   {
+    "terim": "Hipernefroma",
+    "aciklama": "Ektopik EPO ve PTH salabilir"
+   },
+   {
+    "terim": "Hepatoma",
+    "aciklama": "Ektopik EPO üretebilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::04_Solunum_Sistemi_ve_Hematopatoloji::01_Obstrüktif_Restriktif_Akciğer_Hastalıkları_ve_Akciğer_Tümörleri",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-4C385DC9",
+  "anki_guid": "GHXAVOjMgM",
+  "upstream_nid": 1794003251751,
+  "status": "raw",
+  "text": "Uygunsuz ADH sendromu tanısında plazma ozmolaritesi {{c1::düşük::Ozmolarite}} saptanırken, idrar ozmolaritesi uygunsuz şekilde {{c2::yüksek::Ozmolarite}} kalmaya devam eder.",
+  "spot": "Böbrekler ADH etkisiyle suyu tutmaya devam ettiği için idrar konsantre, plazma ise dilüe olur.",
+  "ayirici": [
+   {
+    "terim": "Natriürez",
+    "aciklama": "ANP artışına bağlı görülür"
+   },
+   {
+    "terim": "Ödem",
+    "aciklama": "SIADH hastalarında beklenmez"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-6A1125CE",
+  "anki_guid": "E@l~*^c/Y~",
+  "upstream_nid": 1794003251792,
+  "status": "raw",
+  "text": "Tümör lizis sendromu sırasında ortaya çıkan hücre içi metabolit salınımı ile hiperfosfatemi, hiperkalemi ve {{c1::hiperürisemi::Metabolit}} üçlüsü ile birlikte {{c2::metabolik asidoz::Asit-Baz}} tablosu gelişir.",
+  "spot": "Hücrelerin hızla parçalanması potasyum, fosfat ve nükleik asitlerin kana karışmasına yol açar.",
+  "ayirici": [
+   {
+    "terim": "Hipofosfatemi",
+    "aciklama": "TLS tablosunda görülmez"
+   },
+   {
+    "terim": "Hiperkalsemi",
+    "aciklama": "TLS ile değil malignite osteolizi ile görülür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-86597B3F",
+  "anki_guid": "Pdnk%@7CPr",
+  "upstream_nid": 1794003251808,
+  "status": "raw",
+  "text": "Adenokarsinomlarda sıklığı artan paraneoplastik trombotik olaylardan biri olan non-bakteriyel trombotik endokardit tablosuna {{c1::Trousseau fenomeni::Klinik tanı / Belirteç / Tedavi}} adı verilir.",
+  "spot": "Tümör kaynaklı prokoagülan maddeler ve doku faktörü salınımı migratuvar tromboembolilere zemin hazırlar.",
+  "ayirici": [
+   {
+    "terim": "Leser-Trèlat",
+    "aciklama": "Akut başlayan yaygın sebase siğillerdir"
+   },
+   {
+    "terim": "Akantozis nigrikans",
+    "aciklama": "Mide adenokarsinomu ile sık görülür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::06_Karaciğer_Safra_Yolları_ve_Pankreas_Patolojisi::02_Safra_Kesesi_ve_Pankreas_Patolojisi",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-596ADFC9",
+  "anki_guid": "cw59Zn9JLq",
+  "upstream_nid": 1794003301782,
+  "status": "raw",
+  "text": "{{c1::Hiperozmolar hiponatremi::Klinik Durum}}, serumda {{c2::glukoz veya mannitol::Madde}} gibi ozmotik aktif maddelerin artışı sonucu gelişir.",
+  "spot": "Ozmotik maddeler hücre içinden dışarı su çekerek serum sodyumunu dilüe eder.",
+  "ayirici": [
+   {
+    "terim": "İzoozmolar",
+    "aciklama": "Hiperlipidemi veya paraproteinemi"
+   },
+   {
+    "terim": "Hipoozmolar",
+    "aciklama": "Volüm durumuna göre sınıflandırılır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::03_Kardiyovasküler_ve_Renal_Sistem_Farmakolojisi::01_Diüretikler_ve_Antihipertansif_İlaçlar",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-3D80BED7",
+  "anki_guid": "N}X20afWhS",
+  "upstream_nid": 1794003301801,
+  "status": "raw",
+  "text": "{{c1::Hipovolemik hiponatremi::Klinik Durum}}, {{c2::ekstra-renal veya renal::Kaynak}} sodyum kaybı sonucu gelişen sıvı dengesizliğidir.",
+  "spot": "Sodyum kaybı su kaybından fazla olduğunda serum sodyumu düşer.",
+  "ayirici": [
+   {
+    "terim": "Hipervolemik",
+    "aciklama": "Kalp yetmezliği, siroz, nefrotik sendrom"
+   },
+   {
+    "terim": "Övolemik",
+    "aciklama": "Uygunsuz ADH sendromu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-7F1E0A2C",
+  "anki_guid": "x]..3}sP%}",
+  "upstream_nid": 1794003331584,
+  "status": "raw",
+  "text": "{{c1::Övolemik hiponatremi::Klinik Tablo}} tablosunda idrar sodyumu 20 mEq/L üzerinde ise akla {{c2::glukokortikoid eksikliği::Endokrin Patoloji}} gelmelidir.",
+  "spot": "Glukokortikoid eksikliği, ADH üzerindeki inhibitör etkisini kaybederek övolemik hiponatremiye yol açar.",
+  "ayirici": [
+   {
+    "terim": "Uygunsuz ADH",
+    "aciklama": "İdrar osm > 100 mOsm/kg"
+   },
+   {
+    "terim": "Glukokortikoid eksikliği",
+    "aciklama": "İdrar sodyumu > 20 mEq/L"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-EED9D608",
+  "anki_guid": "h371tp~Us1",
+  "upstream_nid": 1794003331589,
+  "status": "raw",
+  "text": "{{c1::Serebral tuz kaybı sendromu::Klinik Tablo}} hastalarında {{c2::hipovolemik hiponatremi::Klinik Tablo}} tablosu izlenir.",
+  "spot": "Beyin hasarı sonrası ADH salınımı ile sodyum ve su kaybı gelişir.",
+  "ayirici": [
+   {
+    "terim": "UADHS",
+    "aciklama": "Övolemik hiponatremi ile seyreder, volüm artışı yoktur."
+   },
+   {
+    "terim": "Diabetes İnsipidus",
+    "aciklama": "Hipernatremik ve poliürik bir tablodur."
+   }
+  ],
+  "kodlama": "CSW = Cerebral Salt Wasting (Hipovolemik hiponatremi).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-07988391",
+  "anki_guid": "MiQ$&@hP+n",
+  "upstream_nid": 1794003331593,
+  "status": "raw",
+  "text": "Hiperglisemi durumunda {{c1::hiperozmolar hiponatremi::Klinik Tablo}} gelişir ve her 100 mg/dL glukoz artışı için sodyum değeri {{c2::1.6 mEq/L::Elektrolit Düzeltme}} düşer.",
+  "spot": "Hiperglisemi hücre içindeki suyu damar dışına çekerek sodyumu dilüe eder.",
+  "ayirici": [
+   {
+    "terim": "Psödohiponatremi",
+    "aciklama": "Hiperlipidemi veya hiperproteinemi sonucu ölçülen sodyumun düşük çıkmasıdır."
+   },
+   {
+    "terim": "Gerçek hiponatremi",
+    "aciklama": "Serum ozmolalitesinin düşük olduğu tablodur."
+   }
+  ],
+  "kodlama": "100 mg/dL glukoz artışı = 1.6 mEq/L sodyum düşüşü.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-0F3D4BDA",
+  "anki_guid": "zN.h.5X;XC",
+  "upstream_nid": 1794003331598,
+  "status": "raw",
+  "text": "Uygunsuz ADH sendromunda (UADHS) {{c1::hiponatremi::Elektrolit}} ile birlikte {{c2::övolemi::Volüm Durumu}} izlenmesi tanısal kriterdir.",
+  "spot": "Uygunsuz ADH salınımı sonucu su tutulumu ile övolemik hiponatremi gelişir.",
+  "ayirici": [
+   {
+    "terim": "Hipovolemik hiponatremi",
+    "aciklama": "Dehidratasyon bulguları ile birlikte sodyum düşüklüğüdür."
+   },
+   {
+    "terim": "Hipervolemik hiponatremi",
+    "aciklama": "Kalp yetmezliği veya siroz gibi ödemli tablolardır."
+   }
+  ],
+  "kodlama": "UADHS = Övolemi + Hiponatremi + İdrar ozmolalitesi yüksek.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-35390BF7",
+  "anki_guid": "JAHziUSqd>",
+  "upstream_nid": 1794003331608,
+  "status": "raw",
+  "text": "Kronik hiponatremi tedavisinde {{c1::sodyum düzeltme hızı::Klinik tanı / Belirteç / Tedavi}} günde {{c2::8-10 mEq/L::Elektrolit Düzeltme}} değerini aşmamalıdır.",
+  "spot": "Hızlı sodyum düzeltmesi beyin sapında ozmotik demiyelinizasyona yol açar.",
+  "ayirici": [
+   {
+    "terim": "Santral Pontin Miyelinoliz",
+    "aciklama": "Hızlı düzeltme sonucu oluşan nörolojik hasardır."
+   },
+   {
+    "terim": "Wernicke Ensefalopatisi",
+    "aciklama": "Tiamin eksikliği ile seyreden nörolojik tablodur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-184BC626",
+  "anki_guid": "v4[zpiQ@>R",
+  "upstream_nid": 1794003331617,
+  "status": "raw",
+  "text": "Bartter sendromunda {{c1::henle çıkan kol::Klinik tanı / Belirteç / Tedavi}} disfonksiyonu nedeniyle {{c2::hipokalemi::Elektrolit}} ve sodyum kaybı izlenir.",
+  "spot": "Henle çıkan kolundaki sodyum-potasyum-klor taşıyıcısı çalışmaz.",
+  "ayirici": [
+   {
+    "terim": "Gitelman",
+    "aciklama": "Distal tübülde sodyum-klor taşıyıcı defekti vardır."
+   },
+   {
+    "terim": "Liddle",
+    "aciklama": "Toplayıcı kanalda sodyum kanal aktivasyonu vardır."
+   }
+  ],
+  "kodlama": "Bartter = Furosemid etkisi (Henle bloğu).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları",
+   "tus_king::08_Pediatri::07_Pediatrik_Nefroloji_ve_Romatoloji::01_İYE_Vezikoüreteral_Reflü_VUR_Tübülopatiler_ve_Pediatrik_GN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-F60D20B9",
+  "anki_guid": "gpp?4jx`_-",
+  "upstream_nid": 1794003331622,
+  "status": "raw",
+  "text": "Metabolik alkaloz durumunda {{c1::idrar potasyum atılımı::Böbrek Fonksiyonu}} genellikle {{c2::azalır::Klinik tanı / Belirteç / Tedavi}}.",
+  "spot": "Alkaloz, hücre içi potasyum geçişini artırarak hipokalemiye neden olur, ancak renal kayıp baskılanır.",
+  "ayirici": [
+   {
+    "terim": "Hiperaldosteronizm",
+    "aciklama": "İdrar potasyum artar"
+   },
+   {
+    "terim": "Metabolik alkaloz",
+    "aciklama": "İdrar potasyum azalır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A93FF5E1",
+  "anki_guid": "snIJ!KZe{",
+  "upstream_nid": 1794003361770,
+  "status": "raw",
+  "text": "Hipokaleminin kardiyovasküler sistem üzerindeki ilk EKG bulgusu {{c1::T dalgası düzleşmesi::EKG Bulgusu}} iken, ilerleyen dönemde {{c2::ST segment çökmesi::EKG Bulgusu}} izlenir.",
+  "spot": "Potasyum eksikliği repolarizasyonu geciktirerek EKG değişikliklerine neden olur.",
+  "ayirici": [
+   {
+    "terim": "Hiperkalemi",
+    "aciklama": "T dalgası sivrileşmesi ile karakterizedir."
+   },
+   {
+    "terim": "Hipomagnezemi",
+    "aciklama": "Hipokalemiye dirençli vakalarda mutlaka düşünülmelidir."
+   }
+  ],
+  "kodlama": "T düzleşmesi -> ST çökmesi -> U dalgası.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::05_Kardiyovasküler_Sistem_Fizyolojisi::01_Kalp_Aksiyon_Potansiyeli_İleti_Sistemi_ve_EKG",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-8F77C554",
+  "anki_guid": "wKhC}x*MVl",
+  "upstream_nid": 1794003361780,
+  "status": "raw",
+  "text": "Ciddi hiperkalemi ve EKG değişikliği olan hastada kardiyak arresti önlemek için ilk uygulanması gereken ilaç {{c1::intravenöz kalsiyum glukonat::Klinik tanı / Belirteç / Tedavi}} tedavisidir.",
+  "spot": "Kalsiyum, potasyumun miyokard membran potansiyeli üzerindeki etkisini antagonize ederek membran stabilizasyonu sağlar.",
+  "ayirici": [
+   {
+    "terim": "İnsülin-Dekstroz",
+    "aciklama": "Potasyumu hücre içine sokar"
+   },
+   {
+    "terim": "Hemodiyaliz",
+    "aciklama": "Potasyumu vücuttan uzaklaştırır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-D931A8B0",
+  "anki_guid": "NVl$X<>jE>",
+  "upstream_nid": 1794003361791,
+  "status": "raw",
+  "text": "Parenteral beslenme sonrası gelişen {{c1::hipofosfatemi::Elektrolit Bozukluğu}}, özellikle {{c2::solunum yetmezliği::Klinik Tablo}} ve kas güçsüzlüğü ile kendini gösterir.",
+  "spot": "Fosfat, ATP üretimi ve kas kasılması için kritik bir elementtir; eksikliğinde hücresel enerji krizi oluşur.",
+  "ayirici": [
+   {
+    "terim": "Rabdomiyoliz",
+    "aciklama": "Hipofosfatemide görülür"
+   },
+   {
+    "terim": "Hemoliz",
+    "aciklama": "Hipofosfatemide görülür"
+   }
+  ],
+  "kodlama": "Refeeding = Hücre içine ani kayış = Fosfat düşüklüğü.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A8B244DD",
+  "anki_guid": "zl,<AN{/nh",
+  "upstream_nid": 1794003361800,
+  "status": "raw",
+  "text": "Hipomagnezemi hastasında serumda {{c1::hipokalemi::Elektrolit Bozukluğu}} ve {{c2::hiperfosfatemi::Elektrolit Bozukluğu}} eş zamanlı olarak gözlenebilir.",
+  "spot": "Magnezyum eksikliği potasyumun renal atılımını artırır ve hücre içi metabolizmayı bozar.",
+  "ayirici": [
+   {
+    "terim": "Nistagmus",
+    "aciklama": "Hipomagnezemide görülür"
+   },
+   {
+    "terim": "Atetoid hareketler",
+    "aciklama": "Hipomagnezemide görülür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-CA7D0366",
+  "anki_guid": "Ip#ftC9lsN",
+  "upstream_nid": 1794003361810,
+  "status": "raw",
+  "text": "Yaşlılarda en sık görülen elektrolit bozukluğu {{c1::hiponatremi::Elektrolit Bozukluğu}} iken, kusma ile gelişen potasyum kaybı {{c2::renal dışı::Klinik tanı / Belirteç / Tedavi}} yolla gerçekleşir.",
+  "spot": "Kusma mide asidi kaybı ile metabolik alkaloz ve potasyum kaybına yol açar.",
+  "ayirici": [
+   {
+    "terim": "Osmotik demiyelinizasyon",
+    "aciklama": "Hızlı sodyum düzeltmesi sonucu oluşur"
+   },
+   {
+    "terim": "Hipertonik NaCl",
+    "aciklama": "Semptomatik hiponatremide ilk tercih"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-69E617AE",
+  "anki_guid": "ncdzP<gPz0",
+  "upstream_nid": 1794003391847,
+  "status": "raw",
+  "text": "Anyon açığı hesaplanırken kullanılan formül {{c1::Na - (HCO3 + Cl)::Anyon açığı formülü}} şeklindedir ve normal değeri {{c2::6-12 mEq/L::Normal değer}} aralığındadır.",
+  "spot": "Anyon açığı, serumdaki ölçülemeyen anyonlar ile katyonlar arasındaki farkı temsil eder.",
+  "ayirici": [
+   {
+    "terim": "Anyon açığı artışı",
+    "aciklama": "Metabolik asidoz ayırıcı tanısında kullanılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-3C2804A5",
+  "anki_guid": "o:~!]:&E?C",
+  "upstream_nid": 1794003391851,
+  "status": "raw",
+  "text": "Metabolik asidozda beklenen pCO2 değerini hesaplamak için {{c1::Winter formülü::Hesaplama yöntemi}} kullanılır ve bu formül {{c2::(HCO3 x 1.5) + 8 ± 2::Formül}} şeklindedir.",
+  "spot": "Solunumsal kompanzasyonun yeterli olup olmadığını belirlemek için kullanılır.",
+  "ayirici": [
+   {
+    "terim": "pCO2 formülün üzerindeyse",
+    "aciklama": "Eşlik eden respiratuar asidoz vardır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-E8230BD4",
+  "anki_guid": ",<4{)-ok!",
+  "upstream_nid": 1794003391875,
+  "status": "raw",
+  "text": "Tiyazid grubu diüretikler {{c1::toplayıcı kanallarda::Etki bölgesi}} sodyum-su atılımını artırarak {{c2::hipokalemik metabolik alkaloz::Elektrolit bozukluğu}} tablosuna yol açar.",
+  "spot": "Distal tübülde hidrojen ve potasyum sekresyonunun artmasıyla gelişir.",
+  "ayirici": [
+   {
+    "terim": "Potasyum tutucu diüretikler",
+    "aciklama": "Hiperkalemi ve metabolik asidoz yapabilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::08_Böbrek_ve_Sıvı_Elektrolit_Fizyolojisi::02_Tübüler_Reabsorpsiyon_Sekresyon_ve_İdrarın_Konsantrasyonu",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-7073C38B",
+  "anki_guid": "x)/N8W{zP8",
+  "upstream_nid": 1794003391899,
+  "status": "raw",
+  "text": "Respiratuar alkalozun en sık nedeni {{c1::anksiyete::Psikojenik neden}} olup, pCO2 düşüklüğü ile karakterize {{c2::pH artışı::Kan gazı bulgusu}} ile seyreder.",
+  "spot": "Hiperventilasyon sonucu alveoler pCO2 hızla düşer.",
+  "ayirici": [
+   {
+    "terim": "Salisilat zehirlenmesi",
+    "aciklama": "Erken dönemde respiratuar alkaloz yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-3F26C030",
+  "anki_guid": "y$8}GIcvJ%",
+  "upstream_nid": 1794003391904,
+  "status": "raw",
+  "text": "Sodyumun yanlışlıkla çok hızlı yükseltildiği durumlarda gelişen {{c1::osmotik demiyelinizasyon::Nörolojik komplikasyon}} riskini önlemek için {{c2::hipotonik sıvılar::Tedavi yaklaşımı}} ile sodyum düşürülmelidir.",
+  "spot": "Beyin hücrelerinin ani ozmolarite değişimine uyum sağlayamaması sonucu oluşur.",
+  "ayirici": [
+   {
+    "terim": "Tolvaptan",
+    "aciklama": "SIADH tedavisinde kullanılan vaptan grubu ilaçtır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-39C2A41A",
+  "anki_guid": "s(qgb{uD}c",
+  "upstream_nid": 1794003421764,
+  "status": "raw",
+  "text": "Respiratuvar alkalozda gelişen persistan hipokapniye karşı böbrek yanıtı olarak {{c1::klor::Elektrolit}} emilimi artarken, {{c2::potasyum::Elektrolit}} atılımı artış gösterir.",
+  "spot": "Böbrek, respiratuvar alkalozda elektronötraliteyi korumak amacıyla bikarbonat atılımını artırır ve buna eşlik eden klor tutulumu ile potasyum kaybı gelişir.",
+  "ayirici": [
+   {
+    "terim": "Potasyum",
+    "aciklama": "Respiratuvar alkalozda idrarla atılımı artar."
+   },
+   {
+    "terim": "Klor",
+    "aciklama": "Respiratuvar alkalozda böbrek tarafından geri emilimi artar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-66793FB1",
+  "anki_guid": "I]hXU=Zsw4",
+  "upstream_nid": 1794003661269,
+  "status": "raw",
+  "text": "Alkali idrarda {{c1::magnezyum amonyum fosfat::Taş tipi}} taşları kolayca oluşurken, asidik idrarda {{c2::ürik asit::Taş tipi}} taşlarının çökelmesi daha kolaydır.",
+  "spot": "İdrar pH'ı, kristalizasyonun kimyasal dengesini doğrudan etkileyen en önemli faktördür.",
+  "ayirici": [
+   {
+    "terim": "Asidik taşlar",
+    "aciklama": "Ürik asit, sistin, kalsiyum oksalat."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-51FD8851",
+  "anki_guid": "bmHbS+CZ}>",
+  "upstream_nid": 1794003721785,
+  "status": "raw",
+  "text": "Enteral beslenmenin en ölümcül komplikasyonu {{c1::aspirasyon::Komplikasyon}} iken, total parenteral beslenmede en sık görülen metabolik sorun {{c2::metabolik asidoz::Komplikasyon}} olabilir.",
+  "spot": "Beslenme yollarındaki teknik hatalar veya metabolik ihtiyaçların yanlış hesaplanması ciddi komplikasyonlara zemin hazırlar.",
+  "ayirici": [
+   {
+    "terim": "Enteral Beslenme",
+    "aciklama": "En sık görülen komplikasyon diyaredir."
+   },
+   {
+    "terim": "Parenteral Beslenme",
+    "aciklama": "En sık görülen komplikasyon kateter enfeksiyonudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları",
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::01_Cerrahi_Sıvı_Elektrolit_Metabolik_Yanıt_ve_Cerrahi_Beslenme"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-F598D150",
+  "anki_guid": "F,~_<CW{(n",
+  "upstream_nid": 1794003841819,
+  "status": "raw",
+  "text": "EKG'de {{c1::hiperkalemi::Elektrolit bozukluğu}} varlığında ST segment elevasyonu görülebilir ancak {{c2::hipokalemi::Elektrolit bozukluğu}} bu bulguyu yapmaz.",
+  "spot": "Hiperkalemi EKG'de sivri T dalgaları ve ST değişikliklerine yol açabilir.",
+  "ayirici": [
+   {
+    "terim": "Hiperkalemi",
+    "aciklama": "ST elevasyonu yapabilir"
+   },
+   {
+    "terim": "Hipokalemi",
+    "aciklama": "ST elevasyonu yapmaz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A420D050",
+  "anki_guid": "z[6E-1J]*P",
+  "upstream_nid": 1794003879268,
+  "status": "raw",
+  "text": "Elektrokardiyografide {{c1::hiperkalemi::Elektrolit Bozukluğu}} varlığında en erken izlenen bulgu {{c2::T dalgası sivrileşmesi::EKG Bulgusu}} olarak karşımıza çıkar.",
+  "spot": "Hiperkalemi, miyokard hücre membran potansiyelini değiştirerek repolarizasyon fazını hızlandırır ve T dalgasının sivrileşmesine yol açar.",
+  "ayirici": [
+   {
+    "terim": "Hipokalemi",
+    "aciklama": "T dalgası düzleşmesi ve U dalgası belirginleşmesi"
+   },
+   {
+    "terim": "Hiperkalemi",
+    "aciklama": "PR uzaması ve QRS genişlemesi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::05_Kardiyovasküler_Sistem_Fizyolojisi::01_Kalp_Aksiyon_Potansiyeli_İleti_Sistemi_ve_EKG",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-EC892A5F",
+  "anki_guid": "hx}*<xeq?g",
+  "upstream_nid": 1794003879273,
+  "status": "raw",
+  "text": "Elektrokardiyografide {{c1::hipokalemi::Elektrolit Bozukluğu}} varlığında en tipik bulgu {{c2::U dalgası belirginleşmesi::EKG Bulgusu}} olarak izlenir.",
+  "spot": "Potasyum eksikliği repolarizasyonu uzatarak U dalgasının belirginleşmesine neden olur.",
+  "ayirici": [
+   {
+    "terim": "Hiperkalemi",
+    "aciklama": "T dalgası sivrileşmesi ve QRS genişlemesi."
+   },
+   {
+    "terim": "Hipomagnezemi",
+    "aciklama": "Hipokalemiye eşlik eden, dirençli ritim bozukluğu."
+   }
+  ],
+  "kodlama": "Hipokalemi = U dalgası, T düzleşmesi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-EA5A7CE8",
+  "anki_guid": "d%[9aYT8qc",
+  "upstream_nid": 1794003879277,
+  "status": "raw",
+  "text": "QT aralığını {{c1::kısaltan::Elektrolit Bozukluğu}} temel durum {{c2::hiperkalemi::Elektrolit Bozukluğu}} iken, QT aralığını {{c3::uzatan::Elektrolit Bozukluğu}} temel durum {{c4::hipokalemi::Elektrolit Bozukluğu}}dur.",
+  "spot": "Potasyum seviyeleri repolarizasyon süresini doğrudan etkileyerek QT aralığını değiştirir.",
+  "ayirici": [
+   {
+    "terim": "Hipokalsemi",
+    "aciklama": "QT aralığını uzatan temel elektrolit bozukluğu."
+   },
+   {
+    "terim": "Hiperkalsemi",
+    "aciklama": "QT aralığını kısaltan temel elektrolit bozukluğu."
+   }
+  ],
+  "kodlama": "Hiperkalemi = QT kısalır, Hipokalemi = QT uzar.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::05_Kardiyovasküler_Sistem_Fizyolojisi::01_Kalp_Aksiyon_Potansiyeli_İleti_Sistemi_ve_EKG",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-49CA82EE",
+  "anki_guid": "hP7rFS+u@i",
+  "upstream_nid": 1794003992152,
+  "status": "raw",
+  "text": "Hipertansiyon ve hipokalemi birlikteliğinde, {{c1::renin::Klinik tanı / Belirteç / Tedavi}} düzeyi düşük ve {{c2::aldosteron::Klinik tanı / Belirteç / Tedavi}} düzeyi yüksekse primer hiperaldosteronizm düşünülmelidir.",
+  "spot": "Aldosteron fazlalığı sodyum tutulumu ve renin baskılanması ile hipertansiyona neden olur.",
+  "ayirici": [
+   {
+    "terim": "Renal Arter Stenozu",
+    "aciklama": "Renin düzeyi yüksektir."
+   },
+   {
+    "terim": "Cushing Sendromu",
+    "aciklama": "Kortizol yüksekliği ile hipertansiyon yapar."
+   }
+  ],
+  "kodlama": "Düşük renin + Yüksek aldosteron = Primer hiperaldosteronizm.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::08_Böbrek_ve_Sıvı_Elektrolit_Fizyolojisi::01_Glomerüler_Filtrasyon_GFH_Renal_Kan_Akımı_ve_Klirens",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-CC9695D8",
+  "anki_guid": "m4ox@v)zyb",
+  "upstream_nid": 1794004021773,
+  "status": "raw",
+  "text": "{{c1::Liddle sendromu::Klinik tablo / Hastalık}} patofizyolojisinde toplayıcı kanaldaki {{c2::ENaC::Kanal}} aktivitesinin artması sonucu hipertansiyon, hipokalemi ve metabolik alkaloz gelişir.",
+  "spot": "Aldosterondan bağımsız sodyum geri emilimi artar.",
+  "ayirici": [
+   {
+    "terim": "Gitelman sendromu",
+    "aciklama": "Hipokalemi ve hipomagnezemi"
+   },
+   {
+    "terim": "Bartter sendromu",
+    "aciklama": "Henle kulpu defekti"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::08_Böbrek_ve_Sıvı_Elektrolit_Fizyolojisi::02_Tübüler_Reabsorpsiyon_Sekresyon_ve_İdrarın_Konsantrasyonu",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-3E195547",
+  "anki_guid": "mQt)^~=5|E",
+  "upstream_nid": 1794004051609,
+  "status": "raw",
+  "text": "ACE inhibitörlerinin en sık görülen yan etkileri arasında {{c1::öksürük::Yan etki}} ve {{c2::hiperkalemi::Yan etki}} yer alırken, bilateral renal arter stenozunda akut böbrek yetmezliği gelişimi tipiktir.",
+  "spot": "ACE inhibitörleri bradikinin yıkımını azaltarak öksürüğe, aldosteronu baskılayarak hiperkalemiye neden olur.",
+  "ayirici": [
+   {
+    "terim": "Anjiyoödem",
+    "aciklama": "ACE inhibitörlerinin nadir fakat ciddi yan etkisidir."
+   },
+   {
+    "terim": "Teratojenite",
+    "aciklama": "Gebelikte ACE inhibitörleri kontrendikedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::08_Böbrek_ve_Sıvı_Elektrolit_Fizyolojisi::02_Tübüler_Reabsorpsiyon_Sekresyon_ve_İdrarın_Konsantrasyonu",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-CE14EDA3",
+  "anki_guid": "sRUV!:WPC|",
+  "upstream_nid": 1794004471622,
+  "status": "raw",
+  "text": "EKG'de 'sine dalgası' görünümü {{c1::Hiperkalemi::Metabolik Bozukluk}} ile ilişkili olup acil tedavi gerektiren bir tablodur.",
+  "spot": "Ağır hiperkalemi miyokardiyal repolarizasyonu bozarak EKG'de tipik sine dalgası görünümüne yol açar.",
+  "ayirici": [
+   {
+    "terim": "Hipokalemi",
+    "aciklama": "EKG'de U dalgası ve ST çökmesi ile kendini gösterir."
+   },
+   {
+    "terim": "Hiperkalsemi",
+    "aciklama": "EKG'de kısa QT aralığı oluşturarak karakterize olur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-D23FDF95",
+  "anki_guid": "ul(N*wD#bt",
+  "upstream_nid": 1794005071586,
+  "status": "raw",
+  "text": "Parapnömonik efüzyonda plevral sıvı kalınlığı {{c1::10 mm::Ölçü}} değerini aştığında veya {{c2::pH < 7.20::Laboratuvar}} olduğunda terapötik torasentez endikedir.",
+  "spot": "Parapnömonik efüzyonda pH düşüklüğü ve sıvı miktarı enfeksiyonun komplike olduğunu gösterir.",
+  "ayirici": [
+   {
+    "terim": "Ampiyem",
+    "aciklama": "Plevral sıvıda püy varlığıdır, acil drenaj gerektirir."
+   },
+   {
+    "terim": "Basit efüzyon",
+    "aciklama": "pH > 7.20, antibiyotik ile düzelir."
+   }
+  ],
+  "kodlama": "pH < 7.20 = Drenaj şart.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-CAF3ACFD",
+  "anki_guid": "N{H<4Div!;",
+  "upstream_nid": 1794005131592,
+  "status": "raw",
+  "text": "Küçük hücreli akciğer kanserinde paraneoplastik sendrom olarak {{c1::Eaton-Lambert sendromu::Paraneoplastik Sendrom}} görülmesi beklenirken, {{c2::hiperkalsemi::Paraneoplastik Sendrom}} görülmesi beklenmez.",
+  "spot": "Küçük hücreli kanser presinaptik kalsiyum kanallarına karşı antikor üreterek Eaton-Lambert'e yol açar.",
+  "ayirici": [
+   {
+    "terim": "Hiperkalsemi",
+    "aciklama": "Genellikle skuamöz hücreli kanserle ilişkilidir"
+   },
+   {
+    "terim": "Eaton-Lambert",
+    "aciklama": "Presinaptik kalsiyum kanalı blokajı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::04_Solunum_Sistemi_ve_Hematopatoloji::01_Obstrüktif_Restriktif_Akciğer_Hastalıkları_ve_Akciğer_Tümörleri",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-4B56D288",
+  "anki_guid": "Bx(CB)NcX?",
+  "upstream_nid": 1794005341887,
+  "status": "raw",
+  "text": "{{c1::Addison hastalığı::Klinik tablo / Hastalık}} seyrinde görülen hiperkalsemi, {{c2::hipokalsemi::Elektrolit Bozukluğu}} ile karışmamalıdır; bu tabloda genellikle hiperkalsemi beklenir.",
+  "spot": "Sürrenal yetmezlikte volüm kaybı ve kalsiyum atılımının azalması hiperkalsemiye yol açabilir.",
+  "ayirici": [
+   {
+    "terim": "Hipoparatiroidizm",
+    "aciklama": "Hipokalsemi yapar."
+   },
+   {
+    "terim": "Raşitizm",
+    "aciklama": "Hipokalsemi yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A74077EF",
+  "anki_guid": "lMsOH%-Z6E",
+  "upstream_nid": 1794005341915,
+  "status": "raw",
+  "text": "Primer hiperparatiroidizmde {{c1::hiperkalsemi::Elektrolit Bozukluğu}} ve {{c2::hipofosfatemi::Elektrolit Bozukluğu}} eş zamanlı görülür.",
+  "spot": "PTH'nın böbreklerden fosfat atılımını artırması ve kemikten kalsiyum mobilizasyonu ile oluşur.",
+  "ayirici": [
+   {
+    "terim": "Hipoparatiroidizm",
+    "aciklama": "Hipokalsemi ve hiperfosfatemi."
+   },
+   {
+    "terim": "Psödohipoparatiroidizm",
+    "aciklama": "Hipokalsemi ve hiperfosfatemi."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-14334703",
+  "anki_guid": "b11KRFd%<M",
+  "upstream_nid": 1794005341921,
+  "status": "raw",
+  "text": "Tersiyer hiperparatiroidizmde {{c1::PTH::Klinik tanı / Belirteç / Tedavi}} düzeyi otonomi kazandığı için çok yüksek seyretmekte olup, {{c2::hiperkalsemi::Elektrolit Bozukluğu}} ile karakterizedir.",
+  "spot": "Kronik böbrek yetmezliğinde uzun süren sekonder uyarılma sonucu paratiroid bezinin otonomik aşırı çalışmasıdır.",
+  "ayirici": [
+   {
+    "terim": "Sekonder hiperparatiroidi",
+    "aciklama": "Hipokalsemiye yanıt olarak PTH'nın kompanzatuar artış göstermesi."
+   },
+   {
+    "terim": "Primer hiperparatiroidi",
+    "aciklama": "Bezdeki adenom nedeniyle kalsiyum ve PTH'nın birlikte yükselmesi."
+   }
+  ],
+  "kodlama": "Tersiyer = Otonom PTH + Hiperkalsemi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::02_Tiroid_Paratiroid_Kalsitonin_ve_D_Vitamini_Fizyolojisi",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-6CD53F15",
+  "anki_guid": "t~:uW`NiR5",
+  "upstream_nid": 1794005371757,
+  "status": "raw",
+  "text": "Primer {{c1::hiperparatiroidizm::Klinik tanı / Belirteç / Tedavi}} tablosunda gelişen metabolik bozukluk, {{c2::hiperkloremik metabolik asidoz::Klinik tanı / Belirteç / Tedavi}} şeklindedir.",
+  "spot": "Paratiroid hormonun proksimal tübülde bikarbonat geri emilimini azaltması sonucu gelişir.",
+  "ayirici": [
+   {
+    "terim": "Hipokloremi",
+    "aciklama": "Primer hiperparatiroidizmde beklenmez."
+   },
+   {
+    "terim": "Anemi",
+    "aciklama": "Uzamış vakalarda miyelofitizis sonucu görülebilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::02_Paratiroid_ve_Adrenal_Bez_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-14F28380",
+  "anki_guid": "HS2Vt+,&gG",
+  "upstream_nid": 1794005420145,
+  "status": "raw",
+  "text": "Diyabetik ketoasidozda {{c1::Kussmaul solunumu::Klinik tanı / Belirteç / Tedavi}}, vücudun {{c2::metabolik asidozu::Klinik tanı / Belirteç / Tedavi}} kompanse etmeye çalışan respiratuvar yanıtıdır.",
+  "spot": "Derin ve hızlı solunum, kan pH'ını yükseltmek için CO2 atılımını artırmaya yöneliktir.",
+  "ayirici": [
+   {
+    "terim": "DKA",
+    "aciklama": "Metabolik asidoz ve ketozis"
+   },
+   {
+    "terim": "Hiperozmolar koma",
+    "aciklama": "Şiddetli hiperglisemi ve dehidratasyon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C4E01028",
+  "anki_guid": "w2Blqf&d[H",
+  "upstream_nid": 1794005496558,
+  "status": "raw",
+  "text": "Ektopik ACTH sendromunda {{c1::hiperpigmentasyon::Klinik Bulgular}} ve {{c2::hipokalemik metabolik alkaloz::Elektrolit}} görülmesi, yüksek mineralokortikoid aktivitesine bağlıdır.",
+  "spot": "Ektopik ACTH, adrenal bezleri aşırı uyararak hem kortizol hem de mineralokortikoid (aldosteron) artışına neden olur.",
+  "ayirici": [
+   {
+    "terim": "Conn sendromu",
+    "aciklama": "Hipertansiyon ve alkaloz görülür ancak hiperpigmentasyon olmaz"
+   },
+   {
+    "terim": "Bartter sendromu",
+    "aciklama": "Hipokalemik alkaloz ile seyreder ancak hipertansiyon yoktur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-EDC0329C",
+  "anki_guid": "HM!NY&qEM;",
+  "upstream_nid": 1794005521794,
+  "status": "raw",
+  "text": "Aldosteron eksikliği olan bir hastada sodyum kaybına bağlı {{c1::hipotansiyon::Klinik}} ve potasyum tutulumuna bağlı {{c2::hiperkalemi::Laboratuvar}} gelişmesi beklenir.",
+  "spot": "Aldosteron, distal tübülde sodyum geri emilimini ve potasyum atılımını düzenleyen temel mineralokortikoiddir.",
+  "ayirici": [
+   {
+    "terim": "Metabolik asidoz",
+    "aciklama": "Mineralokortikoid eksikliğinde görülür."
+   },
+   {
+    "terim": "Ekstrasellüler sıvı hacmi",
+    "aciklama": "Eksiklikte azalır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::08_Böbrek_ve_Sıvı_Elektrolit_Fizyolojisi::02_Tübüler_Reabsorpsiyon_Sekresyon_ve_İdrarın_Konsantrasyonu",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-B0B835C8",
+  "anki_guid": "P<49zHkAeR",
+  "upstream_nid": 1794005551584,
+  "status": "raw",
+  "text": "Dirençli hipertansiyon ve hipokalemi saptanan bir hastada {{c1::aldosteron/renin oranı::Laboratuvar Testi}} yüksek ise, tanıyı doğrulamak için {{c2::tuz yükleme testi::Klinik tanı / Belirteç / Tedavi}} uygulanmalıdır.",
+  "spot": "Primer hiperaldosteronizmde aldosteron otonom salgılandığı için renin baskılanır ve tuz yüklemesiyle aldosteron baskılanamaz.",
+  "ayirici": [
+   {
+    "terim": "Plazma aldosteron/renin oranı",
+    "aciklama": "Primer hiperaldosteronizm taraması"
+   },
+   {
+    "terim": "Tuz yükleme testi",
+    "aciklama": "Primer hiperaldosteronizm doğrulama testi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::08_Böbrek_ve_Sıvı_Elektrolit_Fizyolojisi::01_Glomerüler_Filtrasyon_GFH_Renal_Kan_Akımı_ve_Klirens",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-9D21697D",
+  "anki_guid": "FxYKx_qMc)",
+  "upstream_nid": 1794006183383,
+  "status": "raw",
+  "text": "İshalde fekal ozmotik gap 50'nin altına düşerse {{c1::sekretuvar diyare::Klinik tanı / Belirteç / Tedavi}}, 100'ün üzerinde ise {{c2::ozmotik diyare::Klinik tanı / Belirteç / Tedavi}} düşünülmelidir.",
+  "spot": "Ozmotik diyarede lümendeki ozmotik yük artışı su çekerken, sekretuvar diyarede aktif sıvı ve elektrolit sekresyonu artmıştır.",
+  "ayirici": [
+   {
+    "terim": "Sekretuvar diyare",
+    "aciklama": "Açlıkla düzelmez."
+   },
+   {
+    "terim": "Ozmotik diyare",
+    "aciklama": "Açlıkla düzelir."
+   }
+  ],
+  "kodlama": "Fekal ozmotik gap formülü: 290 - 2x(Na + K).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-8EE7EA98",
+  "anki_guid": "o,tQ);:+Gs",
+  "upstream_nid": 1794006211613,
+  "status": "raw",
+  "text": "Ozmotik diyarede {{c1::fecal ozmotik gap::Tanısal Test}} değeri {{c2::100 mOsm/kg::Eşik Değer}} üzerinde saptanır.",
+  "spot": "Lümendeki ozmotik yük artışı su ve elektrolitlerin lümene geçişine neden olur.",
+  "ayirici": [
+   {
+    "terim": "Sekretuar diyare",
+    "aciklama": "Ozmotik gap 50 mOsm/kg altındadır."
+   },
+   {
+    "terim": "Ozmotik diyare",
+    "aciklama": "Açlıkla düzelir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-908C191D",
+  "anki_guid": "zEA>}B.+>Q",
+  "upstream_nid": 1794006361791,
+  "status": "raw",
+  "text": "VIPoma hastalarında görülen 'WDHA' sendromu; {{c1::sulu diyare::Klinik Belirti}}, {{c2::hipokalemi::Metabolik Bulgular}} ve aklorhidriyi kapsar.",
+  "spot": "Vazoaktif intestinal peptid (VIP), bağırsaklardan su ve elektrolit sekresyonunu aşırı artırarak şiddetli diyareye yol açar.",
+  "ayirici": [
+   {
+    "terim": "İnsülinoma",
+    "aciklama": "Hipoglisemi atakları"
+   },
+   {
+    "terim": "Gastrinoma",
+    "aciklama": "Şiddetli peptik ülser"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları",
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::03_Pankreas_ve_Dalak_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-2AB43C92",
+  "anki_guid": "mn/D8v671y",
+  "upstream_nid": 1794006481841,
+  "status": "raw",
+  "text": "Legionella pnömonisinde tanı için en güvenilir yöntem {{c1::idrar antijen testi::Tanı yöntemi}} iken, klinik tabloda {{c2::hiponatremi::Laboratuvar bulgusu}} ve ishal gibi ekstrapulmoner bulgular eşlik edebilir.",
+  "spot": "Legionella, idrar antijen testi ile hızlıca tespit edilebilen, hiponatremi ile seyreden bir etkendir.",
+  "ayirici": [
+   {
+    "terim": "S. pneumoniae",
+    "aciklama": "İdrar antijen testi ile tanınabilir ancak hiponatremi yapmaz."
+   },
+   {
+    "terim": "Mycoplasma",
+    "aciklama": "İdrar antijen testi ile tanı konulamaz, soğuk aglütinin ile seyreder."
+   }
+  ],
+  "kodlama": "Legionella = İshal + Hiponatremi + İdrar antijeni.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::03_Gram_Negatif_Bakteriler_Mikobakteriler_ve_Spiroketler::02_Enterobacterales_Vibrio_Campylobacter_Helicobacter_ve_Pseudomonas",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-7575D873",
+  "anki_guid": "GAF_)?ng`%",
+  "upstream_nid": 1794006901774,
+  "status": "raw",
+  "text": "Diyabetik anne bebeklerinde görülen {{c1::hipomagnezemi::Metabolik Bozukluk}}, annedeki renal magnezyum kaybına sekonder olarak gelişir ve sıklıkla {{c2::hipokalsemi::Metabolik Bozukluk}} ile birliktelik gösterir.",
+  "spot": "Diyabetik annelerde artan idrar çıkışı ve magnezyum atılımı, fetüste de benzer elektrolit dengesizliklerine yol açar.",
+  "ayirici": [
+   {
+    "terim": "Hiperkalsemi",
+    "aciklama": "Diyabetik anne bebeklerinde beklenmez"
+   },
+   {
+    "terim": "Hipermagnezemi",
+    "aciklama": "Diyabetik anne bebeklerinde beklenmez"
+   }
+  ],
+  "kodlama": "Diyabetik anne bebeklerinde hipoglisemi, hipokalsemi ve hipomagnezemi üçlüsü tipiktir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-A24D95FC",
+  "anki_guid": "p[82TkF#9k",
+  "upstream_nid": 1794007621767,
+  "status": "raw",
+  "text": "Refeeding sendromunun en belirgin ve erken laboratuvar bulgusu hücre içi geçişe bağlı gelişen şiddetli {{c1::hipofosfatemi::Elektrolit Bozukluğu}} ve eşlik eden {{c2::hipomagnezemi::Elektrolit Bozukluğu}} durumudur.",
+  "spot": "Hücre içi fosfat, potasyum ve magnezyum depoları açlık nedeniyle tükenmiştir; anabolizma ile ani hücre içine giriş olur.",
+  "ayirici": [
+   {
+    "terim": "Rabdomiyoliz",
+    "aciklama": "Şiddetli hipofosfatemi sonucu gelişebilir."
+   },
+   {
+    "terim": "Kardiyorespiratuvar yetmezlik",
+    "aciklama": "Ölümcül refeeding bulgusudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-E55E01B6",
+  "anki_guid": "r4Mt#<:~V?",
+  "upstream_nid": 1794007741962,
+  "status": "raw",
+  "text": "D vitamini eksikliğine bağlı gelişen erken dönem hipokalsemi tablolarında {{c1::fasiyal paralizi::Pediatrik sendrom / Bulgular}} bulgusunun görülmesi beklenmez; buna karşın tetani, chvostek ve trousseau bulguları tipiktir.",
+  "spot": "D vitamini eksikliğinde görülen hipokalsemi nöromüsküler irritabiliteyi artırarak tetani ve gizli tetani bulgularına yol açar.",
+  "ayirici": [
+   {
+    "terim": "Hipomagnezemi",
+    "aciklama": "PTH direncine yol açarak hipokalsemiyi düzeltmeye dirençlidir."
+   },
+   {
+    "terim": "DiGeorge sendromu",
+    "aciklama": "Paratiroid hipoplazisine bağlı konjenital hipokalsemidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::02_İskelet_Kası_Fizyolojisi_ve_Kasılma_Mekanizması",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-B9BDDAB1",
+  "anki_guid": "gTB8i{.(x*",
+  "upstream_nid": 1794007741986,
+  "status": "raw",
+  "text": "Böbrekte D vitamini yapımını en güçlü şekilde aktive eden metabolik faktörler sırasıyla {{c1::hipofosfatemi::Pediatrik sendrom / Bulgular}} ve {{c2::hipokalsemi::Pediatrik sendrom / Bulgular}} durumlandır.",
+  "spot": "Kan elektrolit dengesizlikleri böbrek tübüllerindeki 1-alfa-hidroksilaz enzim aktivitesini tetikler.",
+  "ayirici": [
+   {
+    "terim": "Hipofosfatemi",
+    "aciklama": "En güçlü uyarıcı"
+   },
+   {
+    "terim": "Hiperkalsemi",
+    "aciklama": "Süpresyon yapıcı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-8E369C5B",
+  "anki_guid": "WgU:/8UKu",
+  "upstream_nid": 1794009811586,
+  "status": "raw",
+  "text": "{{c1::Uygunsuz ADH sendromu::Klinik tablo / Hastalık}} tablosunda, {{c2::atrial natriüretik peptit::Pediatrik sendrom / Bulgular}} salınımı artarak idrar sodyum atılımını yükseltir.",
+  "spot": "ANP'nin natriüretik etkisi, vücuttaki su tutulumuna rağmen idrarla sodyum kaybına ve hiponatremiye yol açar.",
+  "ayirici": [
+   {
+    "terim": "Uygunsuz ADH",
+    "aciklama": "Övolemik hiponatremi"
+   },
+   {
+    "terim": "Serebral tuz kaybı",
+    "aciklama": "Hipovolemik hiponatremi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::02_Hormon_Reseptörleri_ve_Sinyal_İletim_Mekanizmaları",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-FE89090A",
+  "anki_guid": "d4B?p!V~,e",
+  "upstream_nid": 1794009811618,
+  "status": "raw",
+  "text": "{{c1::Uygunsuz ADH sendromu::Klinik tablo / Hastalık}} tedavisinde, {{c2::demoklosiklin::Pediatrik sendrom / Bulgular}} renal tubulusların ADH'ya yanıtını azaltarak etki gösterir.",
+  "spot": "V2 reseptör antagonisti olan konivaptan ise toplayıcı kanallarda su geri emilimini doğrudan engeller.",
+  "ayirici": [
+   {
+    "terim": "Demoklosiklin",
+    "aciklama": "ADH yanıtını azaltır"
+   },
+   {
+    "terim": "Konivaptan",
+    "aciklama": "V2 reseptör antagonisti"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-570E9A48",
+  "anki_guid": "ng}qkCyJ5U",
+  "upstream_nid": 1794009811623,
+  "status": "raw",
+  "text": "{{c1::Serebral tuz kaybı::Pediatrik sendrom / Bulgular}} hastalarında, {{c2::serum ürik asit::Laboratuvar}} düzeyi genellikle normal veya yüksek saptanır.",
+  "spot": "Uygunsuz ADH sendromunda ise volüm genişlemesi nedeniyle ürik asit düzeyi düşük bulunur.",
+  "ayirici": [
+   {
+    "terim": "Uygunsuz ADH",
+    "aciklama": "Düşük ürik asit"
+   },
+   {
+    "terim": "Serebral tuz kaybı",
+    "aciklama": "Normal/Yüksek ürik asit"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::09_Nükleik_Asitler_ve_Moleküler_Biyoloji::01_Pürin_ve_Pirimidin_Nükleotid_Metabolizması",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-E3ABEBD4",
+  "anki_guid": "EOP01/LfaG",
+  "upstream_nid": 1794011351801,
+  "status": "raw",
+  "text": "Henle kulpunun kalın çıkan kolundaki kanalların bozulmasıyla seyreden {{c1::Bartter sendromu::Tübüler hastalık}} ve aldosteron fazlalığı ile seyreden {{c2::Conn sendromu::Endokrin hastalık}} tablolarının her ikisinde de hipokalemik metabolik alkaloz görülür.",
+  "spot": "Bartter sendromunda kıvrım diüretiği etki oluşurken Conn sendromunda primer aldosteron artışı H ve K atılımını uyarır.",
+  "ayirici": [
+   {
+    "terim": "Renal Tübüler Asidoz",
+    "aciklama": "Metabolik asidoz yapması ile bu iki durumdan ayrılır."
+   },
+   {
+    "terim": "Akut Glomerülonefrit",
+    "aciklama": "Ödem ve hematüri ile karakterizedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::08_Böbrek_ve_Sıvı_Elektrolit_Fizyolojisi::02_Tübüler_Reabsorpsiyon_Sekresyon_ve_İdrarın_Konsantrasyonu",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-0615EC98",
+  "anki_guid": "oc*l&G4qPD",
+  "upstream_nid": 1794011371801,
+  "status": "raw",
+  "text": "Anyon açığı normal metabolik asidoz yapan hastalıklar arasında {{c1::renal tübüler asidoz::Pediatrik sendrom / Bulgular}} ve {{c2::kronik ishal::Pediatrik sendrom / Bulgular}} en sık karşılaşılan nedenlerdir.",
+  "spot": "Bikarbonat kaybı veya hidrojen iyon atılım bozukluğu anyon açığını artırmadan asidoza neden olur.",
+  "ayirici": [
+   {
+    "terim": "KUSSMAL",
+    "aciklama": "Ketoasidoz, üremi, salisilat, metil alkol, laktik asidoz (yüksek anyon açığı)."
+   },
+   {
+    "terim": "RTA",
+    "aciklama": "Normal anyon açığı."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-C6535EEC",
+  "anki_guid": "n/<kSVOD6[",
+  "upstream_nid": 1794011523937,
+  "status": "raw",
+  "text": "Sarkoidoz hastalarında aktive makrofajlar tarafından D vitamini sentezinin artması sonucunda {{c1::hiperkalsemi::Metabolik bozukluk}} ve {{c2::hiperkalsiüri::Metabolik bozukluk}} tablosu gelişebilir.",
+  "spot": "Granülom dokusundaki makrofajlar 1,25-dihidroksivitamin D üretimini artırarak kalsiyum emilimini yükseltir.",
+  "ayirici": [
+   {
+    "terim": "Sarkoidoz",
+    "aciklama": "Kalsiyum yüksekliği görülebilir."
+   },
+   {
+    "terim": "Hipokaltsiyürik hiperkalsemi",
+    "aciklama": "FHH tablosudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-A18ACA91",
+  "anki_guid": "u=$dC#H5EW",
+  "upstream_nid": 1794012091636,
+  "status": "raw",
+  "text": "Uygunsuz ADH salınımı sendromunda (SIADH) artmış su tutulumuna bağlı olarak hiponatremi, hipokloremi ve serumda {{c1::hipoosmolarite::Laboratuvar bulgusu}} ile idrarda {{c2::hiperosmolarite::Laboratuvar bulgusu}} gelişir.",
+  "spot": "Uygunsuz ADH salınımı, böbreklerden aşırı su geri emilimiyle dilüsyonel hiponatremiye yol açar.",
+  "ayirici": [
+   {
+    "terim": "Diabetes İnsipidus",
+    "aciklama": "ADH eksikliği veya direnci ile poliüri ve hipernatremi yapar."
+   },
+   {
+    "terim": "Psödohiponatremi",
+    "aciklama": "Hiperlipidemi veya hiperproteinemiye bağlı ölçüm hatasıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-8CD853B1",
+  "anki_guid": "eheI=:}rh>",
+  "upstream_nid": 1794012091641,
+  "status": "raw",
+  "text": "Cerrahi ve yoğun bakım hastalarında görülen uygunsuz ADH salınımı sendromu (SIADH) tedavisinde hastada hipertansiyon, hipervolemi ve {{c1::ödem::Pediatrik sendrom / Bulgular}} varsa bu durum tanıdan {{c2::uzaklaştırır::Klinik yaklaşım}}.",
+  "spot": "SIADH tablosu övolemik hiponatremi ile karakterizedir; belirgin ödem ve hipertansiyon başka patolojileri düşündürür.",
+  "ayirici": [
+   {
+    "terim": "SIADH",
+    "aciklama": "Övolemik seyir"
+   },
+   {
+    "terim": "Ödem varlığı",
+    "aciklama": "SIADH tanısından uzaklaştırır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-3E937721",
+  "anki_guid": "bGin{7/`Cz",
+  "upstream_nid": 1794012091652,
+  "status": "raw",
+  "text": "Hiponatremi ayırıcı tanısında övolemik hiponatreminin en sık görülen nedeni {{c1::uygunsuz ADH salınımı sendromu::Klinik tablo / Hastalık}}, renal tuz kaybının en sık nedeni ise {{c2::serebral tuz kaybı sendromu::Klinik tablo / Hastalık}} olarak bilinir.",
+  "spot": "Övolemik hiponatremi ADH fazlalığına, serebral tuz kaybı ise renal sodyum atılımına bağlıdır.",
+  "ayirici": [
+   {
+    "terim": "Hipovolemik hiponatremi",
+    "aciklama": "Dehidratasyon veya kusma gibi sıvı kaybı ile gelişir."
+   },
+   {
+    "terim": "Hipervolemik hiponatremi",
+    "aciklama": "Kalp yetmezliği veya siroz gibi ödemli durumlarda görülür."
+   }
+  ],
+  "kodlama": "Serebral tuz kaybı = Sodyum kaybı + Hipovolemi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-AC7678A9",
+  "anki_guid": "p=Pk)OSl@^",
+  "upstream_nid": 1794012211641,
+  "status": "raw",
+  "text": "Kronik normovolemik hiponatreminin en sık nedeni olan {{c1::uygunsuz ADH salınım sendromu::Klinik tablo / Hastalık}} hastada {{c2::övolemi::Volüm Durumu}} ile karakterizedir.",
+  "spot": "Dehidratasyon bulgusu olmayan ve böbrek fonksiyonları normal olan hastalarda bu sendrom öncelikle akla gelmelidir.",
+  "ayirici": [
+   {
+    "terim": "Diabetes insipidus",
+    "aciklama": "Hipernatremi yapar"
+   },
+   {
+    "terim": "Cushing sendromu",
+    "aciklama": "Hipervolemi yapar"
+   },
+   {
+    "terim": "Primer adrenal yetmezlik",
+    "aciklama": "Hipovolemi yapar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-269BB75C",
+  "anki_guid": "u%c{d;~d5^",
+  "upstream_nid": 1794012241888,
+  "status": "raw",
+  "text": "Hipokalsemide fizik muayenede saptanan {{c1::Chvostek bulgusu::Cerrahi patoloji / Yaklaşım}}, fasiyal sinir üzerine vurulmasıyla oluşan {{c2::yüz kası spazmını::Kas}} ifade eder.",
+  "spot": "Nöromüsküler irritabilitenin artması motor sinirlerin mekanik uyarıya aşırı yanıt vermesine neden olur.",
+  "ayirici": [
+   {
+    "terim": "Chvostek",
+    "aciklama": "Fasiyal sinir uyarısı"
+   },
+   {
+    "terim": "Trousseau",
+    "aciklama": "Tansiyon manşeti ile spazm"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-880E0448",
+  "anki_guid": "jR7Z6ryIxx",
+  "upstream_nid": 1794012241893,
+  "status": "raw",
+  "text": "Postoperatif dönemde uygunsuz ADH salınımı sendromu, cerrahi hastalarında görülen {{c1::hiponatreminin::Elektrolit Bozukluğu}} en sık nedeni olup, tedavisinde ilk yaklaşım {{c2::su alımının kısıtlanmasıdır::Cerrahi patoloji / Yaklaşım}}.",
+  "spot": "Cerrahi stres ve ağrı gibi faktörler non-fizyolojik ADZ salınımını tetikleyerek serbest su tutulumuna yol açar.",
+  "ayirici": [
+   {
+    "terim": "İlk tedavi",
+    "aciklama": "Sıvı kısıtlaması"
+   },
+   {
+    "terim": "En sık neden",
+    "aciklama": "Postoperatif ADH artışı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-96C32E3E",
+  "anki_guid": "l&1&A%Zpo$",
+  "upstream_nid": 1794012301759,
+  "status": "raw",
+  "text": "Aşırı kusma veya nazogastrik drenaj sonrasında gelişen sıvı kaybı tablosunda sıklıkla {{c1::hipokloremik hipokalemik metabolik alkaloz::Elektrolit Bozukluğu}} tablosu gözlenir.",
+  "spot": "Üst gastrointestinal sistem kayıpları hidroklorik asit ve sıvı içeriği nedeniyle vücutta asit azalmasına ve renal kompanzasyon mekanizmalarının devreye girmesine yol açar.",
+  "ayirici": [
+   {
+    "terim": "Asidoz",
+    "aciklama": "Hücre dışı potasyum artışına neden olur."
+   },
+   {
+    "terim": "Alkaloz",
+    "aciklama": "Böbreklerden potasyum atılımını hızlandırır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-FD1A1D74",
+  "anki_guid": "r9>;d#`QDs",
+  "upstream_nid": 1794012301769,
+  "status": "raw",
+  "text": "Tedaviye dirençli inatçı hipokalemi vakalarında eşlik etme olasılığı en yüksek olan gizli elektrolit bozukluğu {{c1::hipomagnezemi::Elektrolit Bozukluğu}} olarak bilinmelidir.",
+  "spot": "Magnezyum eksikliği Na-K ATPaz aktivitesini düşürerek hücrelerin potasyum tutma kapasitesini engeller ve idrarla kayba yol açar.",
+  "ayirici": [
+   {
+    "terim": "Hiperglisemi",
+    "aciklama": "Farklı metabolik dengesizliklere yol açar."
+   },
+   {
+    "terim": "Asidoz",
+    "aciklama": "Hücre içi potasyum dinamiklerini değiştirir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-234A75AE",
+  "anki_guid": "n[g)7bcI#R",
+  "upstream_nid": 1794012361798,
+  "status": "raw",
+  "text": "{{c1::Açlık::Klinik Durum}} ve {{c2::Ketoasidoz::Klinik Durum}}, plazmada ölçülemeyen anyonların artışına bağlı {{c3::anyon açığı artmış metabolik asidoz::Patofizyoloji}} tablosuna neden olur.",
+  "spot": "Ölçülemeyen anyonların (organik asitler vb.) artması anyon açığını yükseltir.",
+  "ayirici": [
+   {
+    "terim": "Hiperkloremik Asidoz",
+    "aciklama": "Normal anyon açılı asidoz"
+   },
+   {
+    "terim": "Laktik Asidoz",
+    "aciklama": "Artmış anyon açılı asidoz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-90F5F663",
+  "anki_guid": "ls$2+fe-^W",
+  "upstream_nid": 1794012392213,
+  "status": "raw",
+  "text": "Kronik böbrek yetmezliği zemininde gelişen metabolik asidoz tablosunda {{c1::anyon açığı::Laboratuvar}} değerinin artmış olması ve {{c2::bikarbonat::Laboratuvar}} seviyesinin düşük seyretmesi beklenir.",
+  "spot": "Sabit asitlerin böbrek tarafından atılamaması plazmada tampon havuzunu tüketerek yüksek anyon açıklı metabolik asidoza yol açar.",
+  "ayirici": [
+   {
+    "terim": "Normal Anyon Açığı",
+    "aciklama": "Hiperkloremik metabolik asidozda görülür."
+   },
+   {
+    "terim": "Artmış Anyon Açığı",
+    "aciklama": "Renal yetmezlik ve ketoasidozda izlenir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-549A62E3",
+  "anki_guid": "gArb9i8M<S",
+  "upstream_nid": 1794012392233,
+  "status": "raw",
+  "text": "Kronik hiponatremi hastalarının tedavisinde sodyum seviyesinin çok hızlı düzeltilmesi sonucunda beyin dokusunda {{c1::santral pontin miyelinozis::Komplikasyon}} tablosu ve {{c2::paretik hareketler::Klinik Belirti}} ortaya çıkabilir.",
+  "spot": "Ozmolar basıncın hızla değişmesi oligodendrositlerin hasarına ve miyelin yıkımına neden olur.",
+  "ayirici": [
+   {
+    "terim": "Yavaş Düzeltme",
+    "aciklama": "Nörolojik hasarı önler."
+   },
+   {
+    "terim": "Hızlı Replasman",
+    "aciklama": "Kalıcı nörolojik defisit yaratır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-6D423639",
+  "anki_guid": "v}CjRh#Tj&",
+  "upstream_nid": 1794012392327,
+  "status": "raw",
+  "text": "Küçük hücreli akciğer kanseri gibi malignitelerde en sık görülen sıvı-elektrolit bozukluğu olan {{c1::uygunsuz ADH sendromu::Klinik Durum}}, böbreklerden aşırı su emilimi ile {{c2::hiponatremi::Elektrolit}} tablosuna yol açar.",
+  "spot": "Tümör dokusunun ekzojen hormon salgılaması serbest su klirensini engeller.",
+  "ayirici": [
+   {
+    "terim": "Hipernatremi",
+    "aciklama": "Su kaybında görülür."
+   },
+   {
+    "terim": "Hiperkalemi",
+    "aciklama": "Hücre yıkımında izlenir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-6BA5AED6",
+  "anki_guid": "HCx?l:Zm0|",
+  "upstream_nid": 1794012421810,
+  "status": "raw",
+  "text": "Şiddetli metabolik alkalozda karbonik anhidraz inhibitörü kullanımı, renal tübül hücrelerinin proton üretim kapasitesini düşürerek {{c1::paradoksal asidüri::Cerrahi patoloji / Yaklaşım}} tablosuna ve idrar atılımında {{c2::hipokalemi::Cerrahi patoloji / Yaklaşım}} tablosuna neden olabilir.",
+  "spot": "Hücre içi hidrojen iyonu azlığı distalde potasyum ve hidrojen sekresyonunu bozar.",
+  "ayirici": [
+   {
+    "terim": "Hiperkalemi",
+    "aciklama": "Asidoz durumlarında görülür"
+   },
+   {
+    "terim": "Hiponatremi",
+    "aciklama": "Genellikle dilüsyoneldir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-699735AD",
+  "anki_guid": "MML@cK1LtP",
+  "upstream_nid": 1794014021402,
+  "status": "raw",
+  "text": "Hiponatremi, hiperkalemi ve metabolik asidoz ile karakterize akut adrenal yetmezlik tablosuna {{c1::Waterhouse-Friderichsen sendromu::Klinik tablo / Hastalık}} adı verilir.",
+  "spot": "Meningokoksemiye bağlı adrenal hemoraji, akut kortikal yetmezliğe yol açar.",
+  "ayirici": [
+   {
+    "terim": "Addison Hastalığı",
+    "aciklama": "Kronik otoimmün adrenal yetmezlik tablosudur."
+   },
+   {
+    "terim": "Sekonder Yetmezlik",
+    "aciklama": "ACTH eksikliğine bağlı gelişen yavaş tablodur."
+   }
+  ],
+  "kodlama": "Waterhouse = Adrenal kanama + Şok.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::09_Endokrin_Sistem_Patolojisi::02_Adrenal_Korteks_Feokromositoma_Nöroblastom_Endokrin_Pankreas_ve_MEN",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-B9F0DD7D",
+  "anki_guid": "m5c=88:t~_",
+  "upstream_nid": 1794040556413,
+  "status": "raw",
+  "text": "Metabolik etiyolojide yer alan kalsiyum bozukluklarında {{c1::Hiperkalsemi::Metabolik durum}} akut pankreatite neden olurken, {{c2::Hipokalsemi::Metabolik durum}} pankreatitin bir nedeni değil, gelişen klinik tablonun sonucudur.",
+  "spot": "Hiperkalsemi pankreatik kanallarda kalsiyum birikimine ve tripsinojenin tripsine erken aktivasyonuna neden olur. Hipokalsemi ise yağ nekrozu sonucu kalsiyum sabunlaşması (saponifikasyon) ile oluşur.",
+  "ayirici": [
+   {
+    "terim": "Hiperkalsemi",
+    "aciklama": "Etiyolojik etken (Neden)."
+   },
+   {
+    "terim": "Hipokalsemi",
+    "aciklama": "Kötü prognostik laboratuvar bulgusu (Sonuç)."
+   }
+  ],
+  "kodlama": "Kalsiyum kuralı: Yüksekliği başlatır, düşüklüğü prognozu bozar!",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::01_Hücre_Hasarı_İnflamasyon_Onarım_ve_Hemodinamik_Bozukluklar::01_Hücresel_Adaptasyonlar_Hücre_Hasarı_Nekroz_Apoptoz_ve_Birikimler",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-E57D5303",
+  "anki_guid": "f^v|k>a&Z.",
+  "upstream_nid": 1794042832100,
+  "status": "raw",
+  "text": "Monopolar elektrocerrahi eşliğinde yapılan histeroskopi operasyonlarında distansiyon medyanı olarak {{c1::%1,5 glisin::Distansiyon sıvısı}} kullanıldığında, sıvı açığına bağlı olarak en sık {{c2::hiponatremi ve hipoosmolarite::Klinik komplikasyon}} tablosu gelişebilir.",
+  "spot": "Elektrolitsiz solüsyonların intravasküler absorpsiyonu dilüsyonel hiponatremi ve beyin ödemine yol açar.",
+  "ayirici": [
+   {
+    "terim": "Glisin",
+    "aciklama": "Hipoosmolarite ve hiperamonyemi yapabilir."
+   },
+   {
+    "terim": "Serum fizyolojik",
+    "aciklama": "İzotoniktir, bipoarda kullanılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::01_İstirahat_Zar_Potansiyeli_Aksiyon_Potansiyeli_ve_Sinaptik_İleti",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-A3420871",
+  "anki_guid": "bt@&y.@EPY",
+  "upstream_nid": 1794044107520,
+  "status": "raw",
+  "text": "Sık kusma ataklarıyla karakterize olan Bulimia nervoza olgularında elektrolit ve asit-baz profili {{c1::hipokalemi::Elektrolit Dengesizliği}} ve {{c2::metabolik alkaloz::Asit-Baz Bozukluğu}} yönünde bozulur.",
+  "spot": "Mide asidinin (HCl) kaybı hidrojen ve klor kaybına yol açarken böbrekten potasyum atılımını hızlandırarak alkalozu derinleştirir.",
+  "ayirici": [
+   {
+    "terim": "Parotis Hipertrofisi",
+    "aciklama": "Kusma epizotlarına sekonder gelişen bilateral tükürük bezi büyümesidir"
+   },
+   {
+    "terim": "Diş Minesi Erozyonu (Perimolizis)",
+    "aciklama": "Gastrik asit maruziyetine bağlı gelişir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-77D6FF30",
+  "anki_guid": "O4yuRH{A>8",
+  "upstream_nid": 1794051992797,
+  "status": "raw",
+  "text": "Ezilme sendromu (crush sendromu) vakalarında doku yıkımına bağlı olarak {{c1::hiperkalemi::Laboratuvar Bulgusu}} gelişirken {{c2::hipokalemi::Laboratuvar Bulgusu}} beklenmeyen bir bulgudur.",
+  "spot": "Hücre içi potasyumun ve miyoglobinin dolaşıma salınması akut böbrek yetmezliği ve elektrolit bozukluklarına yol açar.",
+  "ayirici": [
+   {
+    "terim": "CK Artışı",
+    "aciklama": "Kas yıkımının göstergesidir."
+   },
+   {
+    "terim": "AST Artışı",
+    "aciklama": "Karaciğer ve kas hasarında görülür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-A11491EE",
+  "anki_guid": "p,tbvl!0?Z",
+  "upstream_nid": 1794052022117,
+  "status": "raw",
+  "text": "Hipokaleminin EKG bulguları arasında T dalgasında yassılaşma ve silinme ile birlikte {{c1::U dalgası::EKG Bulgusu}} varlığı tipiktir.",
+  "spot": "Potasyum eksikliği repolarizasyonu geciktirerek Purkinje liflerinde geç aktivasyona ve U dalgasına yol açar.",
+  "ayirici": [
+   {
+    "terim": "Hiperkalemi",
+    "aciklama": "T dalgası sivrileşir, P dalgası kaybolur."
+   },
+   {
+    "terim": "Dijital toksisitesi",
+    "aciklama": "ST çökmesi ve U dalgası görülebilir."
+   }
+  ],
+  "kodlama": "U dalgası = Hipokaleminin imzasıdır.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::05_Kardiyovasküler_Sistem_Fizyolojisi::01_Kalp_Aksiyon_Potansiyeli_İleti_Sistemi_ve_EKG",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-91F4C7CA",
+  "anki_guid": "FhILSqp=vi",
+  "upstream_nid": 1794053327750,
+  "status": "raw",
+  "text": "Aşırı dozda {{c1::Vitamin D::Enzim / Metabolit / Molekül}} alımı, kalsiyum emilimini artırarak {{c2::Hiperkalsemi::Klinik Tablo}} ve buna bağlı metastatik kalsifikasyonlara yol açar.",
+  "spot": "Toksik dozlarda D vitamini, yumuşak dokularda kalsiyum birikimine ve böbrek hasarına neden olur.",
+  "ayirici": [
+   {
+    "terim": "Vitamin A",
+    "aciklama": "Yüksek dozda kafa içi basınç artışı yapar."
+   },
+   {
+    "terim": "Vitamin E",
+    "aciklama": "Yüksek dozda kanama riskini artırabilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::01_Hücre_Hasarı_İnflamasyon_Onarım_ve_Hemodinamik_Bozukluklar::01_Hücresel_Adaptasyonlar_Hücre_Hasarı_Nekroz_Apoptoz_ve_Birikimler",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-B2BF5F38",
+  "anki_guid": "HbS_n0;V<v",
+  "upstream_nid": 1794056556247,
+  "status": "raw",
+  "text": "Metabolik sendrom tanısında {{c1::santral obezite::Tanı Kriteri}} için eşik değer erkeklerde {{c2::94 cm::Ölçüm}} olarak kabul edilir.",
+  "spot": "İnsülin direnci zemininde gelişen abdominal obezite, hipertansiyon ve dislipidemi kümesi kardiyovasküler riski artırır.",
+  "ayirici": [
+   {
+    "terim": "Hipertansiyon",
+    "aciklama": "130/85 mmHg üzeri"
+   },
+   {
+    "terim": "HDL",
+    "aciklama": "Kadında <50, erkekte <40 mg/dL"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-42573905",
+  "anki_guid": "C#@(xuqtSM",
+  "upstream_nid": 1794056617140,
+  "status": "raw",
+  "text": "Primer adrenal yetmezlikte {{c1::hiponatremi::Elektrolit}} ve hiperkalemi görülürken, sekonder adrenal yetmezlikte {{c2::övolemik hiponatremi::Elektrolit}} izlenir.",
+  "spot": "Primer yetmezlikte mineralokortikoid eksikliği sodyum kaybına ve potasyum tutulumuna yol açar.",
+  "ayirici": [
+   {
+    "terim": "ACTH uyarı testi",
+    "aciklama": "Primer adrenal yetmezlik tanısı"
+   },
+   {
+    "terim": "Metirapon testi",
+    "aciklama": "Sekonder adrenal yetmezlik tanısı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-483355E1",
+  "anki_guid": "t(0;Gw7PRA",
+  "upstream_nid": 1794056939805,
+  "status": "raw",
+  "text": "Renin salınımını {{c1::azaltan::Klinik tanı / Belirteç / Tedavi}} faktörler arasında hiperkalsemi ve {{c2::yatar pozisyon::Klinik tanı / Belirteç / Tedavi}} yer alırken, salınımı arttıranlar arasında hipokalemi ve renal arter darlığı bulunur.",
+  "spot": "Renin, jukstaglomerüler aparattan salgılanarak sistemik kan basıncını ve aldosteron sentezini düzenler.",
+  "ayirici": [
+   {
+    "terim": "Alfa agonistler",
+    "aciklama": "Renin sekresyonunu azaltır."
+   },
+   {
+    "terim": "Prostaglandinler",
+    "aciklama": "Renin sekresyonunu arttırır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::08_Böbrek_ve_Sıvı_Elektrolit_Fizyolojisi::01_Glomerüler_Filtrasyon_GFH_Renal_Kan_Akımı_ve_Klirens",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-423727B0",
+  "anki_guid": "g6?zV(6mZ$",
+  "upstream_nid": 1794057038112,
+  "status": "raw",
+  "text": "{{c1::Hiponatremi::Elektrolit bozukluğu}} ile seyreden hastalarda {{c2::sıvı kısıtlaması::Tedavi yaklaşımı}} temel yaşam tarzı değişikliği olarak önerilmelidir.",
+  "spot": "Hiponatremi durumunda vücut su yükünü azaltmak için sıvı kısıtlaması esastır.",
+  "ayirici": [
+   {
+    "terim": "Tuz kısıtlaması",
+    "aciklama": "Hipertansiyon hastalarında sodyum yükünü azaltmak için önerilir."
+   },
+   {
+    "terim": "Lifli gıda",
+    "aciklama": "Hipertansif hastada diyet düzenlemesidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C09C6E65",
+  "anki_guid": "wB_h2Z/d[5",
+  "upstream_nid": 1794057038118,
+  "status": "raw",
+  "text": "{{c1::ACE inhibitörleri::İlaç grubu}} kullanımı sonrası gelişebilecek en önemli elektrolit bozukluğu {{c2::hiperkalemi::Elektrolit bozukluğu}} tablosudur.",
+  "spot": "Aldosteron salınımını baskıladıkları için potasyum atılımı azalır ve serum potasyum düzeyi yükselir.",
+  "ayirici": [
+   {
+    "terim": "Öksürük",
+    "aciklama": "ACE inhibitörlerinin bradikinin birikimine bağlı yan etkisidir."
+   },
+   {
+    "terim": "Anjiyoödem",
+    "aciklama": "ACE inhibitörlerinin nadir fakat ciddi yan etkisidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::08_Böbrek_ve_Sıvı_Elektrolit_Fizyolojisi::02_Tübüler_Reabsorpsiyon_Sekresyon_ve_İdrarın_Konsantrasyonu",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-B387B45A",
+  "anki_guid": "vlG0C1QS~2",
+  "upstream_nid": 1794057219497,
+  "status": "raw",
+  "text": "Cushing sendromunda görülen {{c1::hiperkalsiüri::Metabolik}} ve {{c2::hipokalsemi::Metabolik}}, kortizolün kemik üzerindeki osteoporotik etkisine bağlıdır.",
+  "spot": "Kortizol kemik yapımını baskılayıp rezorpsiyonu artırarak kalsiyum dengesini bozar.",
+  "ayirici": [
+   {
+    "terim": "Hiperkalsiüri",
+    "aciklama": "İdrarla kalsiyum atılımı artışı"
+   },
+   {
+    "terim": "Hipokalsemi",
+    "aciklama": "Serum kalsiyum düşüklüğü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-1893C85B",
+  "anki_guid": "NX]!yU}%g3",
+  "upstream_nid": 1794057250805,
+  "status": "raw",
+  "text": "Süt-alkali sendromu {{c1::hiperkalsemi::Metabolik bozukluk}} yaparken, {{c2::aç kemik sendromu::Kemik yapı / Oluşum}} ise hipokalsemiye yol açan bir durumdur.",
+  "spot": "Aç kemik sendromu, paratiroidektomi sonrası kemiklerin kalsiyumu hızla çekmesiyle oluşur.",
+  "ayirici": [
+   {
+    "terim": "Hipokalsemi nedenleri",
+    "aciklama": "Hipomagnezemi, akut pankreatit, vitamin D eksikliği."
+   },
+   {
+    "terim": "Hiperkalsemi nedenleri",
+    "aciklama": "Süt-alkali sendromu, lityum kullanımı."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::02_Paratiroid_ve_Adrenal_Bez_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-76B57D42",
+  "anki_guid": "iUDts17i#D",
+  "upstream_nid": 1794057416360,
+  "status": "raw",
+  "text": "Ozmotik diyarede fekal ozmotik gap {{c1::100 mosm/kg::Değer}} üzerinde iken, sekretuvar diyarede bu değer {{c2::50 mosm/kg::Değer}} altına düşer.",
+  "spot": "Ozmotik diyarede dışkıdaki ozmotik yük fazlayken, sekretuvar diyarede aktif elektrolit salınımı ön plandadır.",
+  "ayirici": [
+   {
+    "terim": "Laktaz Eksikliği",
+    "aciklama": "Ozmotik diyareye neden olan en klasik emilim bozukluğudur."
+   },
+   {
+    "terim": "Kolera",
+    "aciklama": "Aktif klorür salınımı ile sekretuvar diyare yapan tipik etkendir."
+   }
+  ],
+  "kodlama": "Ozmotik Gap > 100 = Ozmotik; < 50 = Sekretuvar.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-93E0A96C",
+  "anki_guid": "y.(|:eL/)c",
+  "upstream_nid": 1794057677953,
+  "status": "raw",
+  "text": "Santral siyanozda {{c1::arteriyel O2 satürasyonu::Klinik tanı / Belirteç / Tedavi}} düşüktür, periferik siyanozda ise arteriyel O2 satürasyonu {{c2::normal::Klinik tanı / Belirteç / Tedavi}} sınırlardadır.",
+  "spot": "Santral siyanoz sistemik hipoksemiyi yansıtırken, periferik siyanoz lokal doku perfüzyonunun azalmasına bağlı artmış oksijen ekstraksiyonunu yansıtır.",
+  "ayirici": [
+   {
+    "terim": "Santral siyanoz nedenleri",
+    "aciklama": "Şantlı kalp hastalıkları, akciğer hastalıkları, methemoglobinemi."
+   },
+   {
+    "terim": "Periferik siyanoz nedenleri",
+    "aciklama": "Raynaud, soğuk hava, kalp yetmezliği."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-58F1D041",
+  "anki_guid": "Nn6^s`pZA}",
+  "upstream_nid": 1794057819511,
+  "status": "raw",
+  "text": "Bilateral adrenalektomi sonrası gelişen, yüksek ACTH düzeyi ve hiperpigmentasyon ile seyreden klinik tabloya {{c1::Nelson sendromu::Klinik tablo / Hastalık}} adı verilir.",
+  "spot": "Adrenal baskılayıcı mekanizmanın ortadan kalkmasıyla hipofizdeki mikroadenomun hızla büyümesi ve ACTH salgılaması sonucu oluşur.",
+  "ayirici": [
+   {
+    "terim": "Conn sendromu",
+    "aciklama": "Primer aldosteronizm ile karakterize hipertansif tablodur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-76FAA3CC",
+  "anki_guid": "An<JA^zmSL",
+  "upstream_nid": 1794058046172,
+  "status": "raw",
+  "text": "Övolemik hiponatremi tablosunda idrar osmolaritesinin {{c1::yüksek (>100 mOsm/kg)::Osmolarite Durumu}} saptanması, su atılım bozukluğunu ve {{c2::uygunsuz ADH sendromunu::Endokrin Bozukluk}} düşündürür.",
+  "spot": "Övolemik durumdaki hiponatremi vakalarında idrar dilüsyon yeteneğinin bozulması, ADH'nın uygunsuz yüksekliğine işaret eder.",
+  "ayirici": [
+   {
+    "terim": "Psikojenik polidipsi",
+    "aciklama": "İdrar osmolaritesi <100 mOsm/kg olur."
+   },
+   {
+    "terim": "İdrar sodyumu",
+    "aciklama": "Genellikle >40 mmol/L saptanır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-98EA8A8F",
+  "anki_guid": "Hsh*$8keqn",
+  "upstream_nid": 1794058046184,
+  "status": "raw",
+  "text": "Bakteriyel menenjit geçirmekte olan bir hastada gelişen övolemik hiponatremi tablosunun arkasındaki en sık mekanizma {{c1::uygunsuz ADH salınımı::Endokrin Sendrom}} olup, tanı için idrar dansitesinin yüksek olması ve {{c2::ödem ile boyun venöz dolgunluğunun olmaması::Fizik Muayene}} beklenir.",
+  "spot": "Merkezi sinir sistemi enfeksiyonları posterior hipofizden veya ektopik odaklardan uygunsuz su tutulmasına neden olan hormon salınımını tetikler.",
+  "ayirici": [
+   {
+    "terim": "Akut sürrenal yetmezlik",
+    "aciklama": "Hipovolemi ve hipoglisemi yapar."
+   },
+   {
+    "terim": "Cushing sendromu",
+    "aciklama": "Kortizol yüksekliği ile karakterizedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A7434783",
+  "anki_guid": "deGq>J-<+V",
+  "upstream_nid": 1794058046189,
+  "status": "raw",
+  "text": "Uygunsuz ADH sendromunun destekleyici laboratuvar bulguları arasında serum ürik asit düzeyinin düşük olması ve {{c1::serum ürik asit < 4 mg/dL::Laboratuvar Kriteri}} ile birlikte {{c2::BUN < 10 mg/dL::Laboratuvar Kriteri}} görülmesi yer alır.",
+  "spot": "Volüm ekspansiyonu ve artmış ürik asit klirensi, bu sendromda hipoürisemi ve düşük BUN değerlerinin ortaya çıkmasına neden olur.",
+  "ayirici": [
+   {
+    "terim": "FE_Na",
+    "aciklama": ">%1 olması beklenir."
+   },
+   {
+    "terim": "İdrar osmolaritesi",
+    "aciklama": ">100 mOsm/kg olur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::09_Nükleik_Asitler_ve_Moleküler_Biyoloji::01_Pürin_ve_Pirimidin_Nükleotid_Metabolizması",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-FE3311E2",
+  "anki_guid": "xpKt3y8)=-",
+  "upstream_nid": 1794058046196,
+  "status": "raw",
+  "text": "Tiyazid grubu diüretik kullanımına bağlı gelişen hiponatremi vakalarında, öncelikli yaklaşım olarak {{c1::diüretik tedavisinin kesilmesi::Fizyolojik mekanizma / Yapı}} uygulanmalı ve nörolojik bulgu yoksa {{c2::sodyum replasmanı yapılmasından::Tedavi Kısıtlaması}} kaçınılmalıdır.",
+  "spot": "Diüretik kesilmesi ve sıvı dengesinin sağlanması, ek bir hipertonik sodyum yüklemesine gerek kalmaksızın hiponatreminin düzelmesini sağlar.",
+  "ayirici": [
+   {
+    "terim": "Hipertonik NaCl",
+    "aciklama": "Sadece semptomatik ve acil durumlarda tercih edilir."
+   },
+   {
+    "terim": "Tolvaptan",
+    "aciklama": "İleri evre su kısıtlanamayan olgularda seçilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-497DB4B3",
+  "anki_guid": "Qp3Yr]34tg",
+  "upstream_nid": 1794058046201,
+  "status": "raw",
+  "text": "Kronik hiponatremi tedavisinde serum sodyum düzeyinin çok hızlı düzeltilmesi, beyinde osmotik stres yaratarak ölümcül olabilen {{c1::santral pontin miyelinolizis::Nörolojik Komplikasyon}} tablosuna ve {{c2::demiyelinizan lezyonlara::Nöropatoloji}} yol açabilir.",
+  "spot": "Hızlı sodyum artışı, oligodendrositlerin hasar görmesine ve bazal ganglionlar ile pons bölgesinde miyelin kaybına neden olur.",
+  "ayirici": [
+   {
+    "terim": "İlk 24 saat",
+    "aciklama": "8-10 mM sınırını aşmamalıdır."
+   },
+   {
+    "terim": "48 saat",
+    "aciklama": "18 mM artış sınırı aşılmamalıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-F70AA4C1",
+  "anki_guid": "zY,;#/U,Q,",
+  "upstream_nid": 1794058046216,
+  "status": "raw",
+  "text": "Metabolik alkaloz tablosunda böbreklerden idrar potasyum atılımı dolaylı olarak azalırken, idrar potasyum atılımını artıran ilaç grupları arasında {{c1::tiyazid diüretikler::İlaç Grubu}} ve {{c2::loop diüretikler::İlaç Grubu}} yer alır.",
+  "spot": "Distal nefrona ulaşan sodyum miktarının ve akım hızının artması, ana hücrelerde potasyum salgılanmasını tetikler.",
+  "ayirici": [
+   {
+    "terim": "Spironolakton",
+    "aciklama": "Potasyum tutucu etki gösterir."
+   },
+   {
+    "terim": "ACE inhibitörleri",
+    "aciklama": "Aldosteron antagonizması ile potasyum tutar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-9B1B95DE",
+  "anki_guid": "gSA]bLfC+x",
+  "upstream_nid": 1794058046227,
+  "status": "raw",
+  "text": "Hücre içine potasyum kaçışına bağlı hipokalemi gelişiminde etkili olan faktörler arasında akut alkaloz ve beta-2 agonist kullanımı yer alırken, aynı zamanda {{c1::insülin tedavisi::Fizyolojik mekanizma / Yapı}} ve {{c2::G-CSF tedavisi::Büyüme Faktörü}} de bu tabloya neden olabilir.",
+  "spot": "İnsülin ve beta-2 adrenerjik uyarı, Na-K ATPaz pompasını aktive ederek potasyumun hücre içine girmesini hızlandırır.",
+  "ayirici": [
+   {
+    "terim": "Teofilin",
+    "aciklama": "Hücre içine potasyum kaydıran uyarıcılardandır."
+   },
+   {
+    "terim": "Anabolizma artışı",
+    "aciklama": "B12 ve folik asit tedavisi ile görülür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas",
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-FB5306CD",
+  "anki_guid": "A|`<^6Cx8&",
+  "upstream_nid": 1794058354348,
+  "status": "raw",
+  "text": "Uygunsuz ADH sendromunda (SIADH) aşırı vazopressin salınımı sonucunda {{c1::övolemik hiponatremi::Laboratuvar bulgusu}} ve {{c2::düşük kan osmolalitesi::Laboratuvar bulgusu}} tablosu oluşur.",
+  "spot": "Serbest su retansiyonu nedeniyle plazma serele, idrar ise uygunsuz şekilde konzentre kalır.",
+  "ayirici": [
+   {
+    "terim": "Diabetes insipidus",
+    "aciklama": "Hipernatremik dehidratasyon"
+   },
+   {
+    "terim": "Serebral tuz kaybı",
+    "aciklama": "Hiponatremik dehidratasyon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-B3E95F3A",
+  "anki_guid": "mwwlu-D}o?",
+  "upstream_nid": 1794059197184,
+  "status": "raw",
+  "text": "Normal anyon açıklı metabolik asidozun en sık görülen iki nedeni {{c1::diyare::gastrointestinal kayıp}} ve {{c2::renal tübüler asidoz::Pediatrik sendrom / Bulgular}}tur.",
+  "spot": "Bikarbonat kaybı veya asit atılım bozukluğu, anyon açığı artmadan metabolik asidoza yol açar.",
+  "ayirici": [
+   {
+    "terim": "Tip 1 RTA",
+    "aciklama": "Distal tübülde hidrojen iyonu atılım bozukluğu ile seyreder."
+   },
+   {
+    "terim": "Tip 2 RTA",
+    "aciklama": "Proksimal tübülde bikarbonat geri emilim bozukluğu ile seyreder."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-43F8D965",
+  "anki_guid": "lV+6C0WNCm",
+  "upstream_nid": 1794673427243,
+  "status": "raw",
+  "text": "Yüksek anyon açıklı metabolik asidoz yapan {{c1::diyabetik ketoasidoz::metabolik bozukluk}} ve {{c2::laktik asidoz::metabolik bozukluk}} durumlarında vücutta organik asit birikimi mevcuttur.",
+  "spot": "Metabolik süreçlerde oluşan keton cisimleri veya laktat, anyon açığını artıran ölçülemeyen anyonlardır.",
+  "ayirici": [
+   {
+    "terim": "Salisilat zehirlenmesi",
+    "aciklama": "Yüksek anyon gap"
+   },
+   {
+    "terim": "Renal tübüler asidoz",
+    "aciklama": "Normal anyon gap"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-324FA227",
+  "anki_guid": "wf,3Rd|Rq[",
+  "upstream_nid": 1794673427647,
+  "status": "raw",
+  "text": "Lityum kullanımı hipokalsemiye değil, aksine {{c1::hiperkalsemi::Metabolik Bozukluk}} ve {{c2::hipotiroidi::Endokrin Bozukluk}} gelişimine neden olabilir.",
+  "spot": "Lityum paratiroid bezinin kalsiyum duyarlılığını değiştirerek PTH salınımını artırır.",
+  "ayirici": [
+   {
+    "terim": "Hipomagnezemi",
+    "aciklama": "PTH salınımını bozarak hipokalsemiye yol açar."
+   },
+   {
+    "terim": "Akut pankreatit",
+    "aciklama": "Kalsiyum sabunlaşması nedeniyle hipokalsemi yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-4CCCF8D8",
+  "anki_guid": "l[x*U&`oQu",
+  "upstream_nid": 1794673427841,
+  "status": "raw",
+  "text": "Artmış anyon açıklı metabolik asidoz nedenleri arasında {{c1::diyabetik ketoasidoz::Metabolik neden}} ve {{c2::laktik asidoz::Doku perfüzyon bozukluğu}} klinik olarak en önemlileridir.",
+  "spot": "Organik asitlerin birikimi veya atılamaması sonucu anyon açığı artar.",
+  "ayirici": [
+   {
+    "terim": "Salisilat intoksikasyonu",
+    "aciklama": "Hem metabolik asidoz hem respiratuar alkaloz yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C5456BE0",
+  "anki_guid": "HJ*^g>MuK5",
+  "upstream_nid": 1794673428005,
+  "status": "raw",
+  "text": "Malignite öyküsü olan bir hastada gelişen halsizlik, kabızlık, poliüri ve kas güçsüzlüğü tablosu, kemik metastazlarına sekonder gelişen {{c1::hiperkalsemi::Metabolik Bozukluk}} ile uyumludur.",
+  "spot": "Maligniteye bağlı kemik yıkımı, serum kalsiyum düzeyini yükselterek nöromüsküler ve renal semptomlara yol açar.",
+  "ayirici": [
+   {
+    "terim": "Hiponatremi",
+    "aciklama": "Bilinç değişikliği yapabilir"
+   },
+   {
+    "terim": "Laktik asidoz",
+    "aciklama": "Şok tablosunda görülür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-209C4814",
+  "anki_guid": "ck{dgm%9Q0",
+  "upstream_nid": 1794673437384,
+  "status": "raw",
+  "text": "Metabolik alkaloz, hidrojen iyonlarının hücre dışına çıkışına karşılık {{c1::potasyum::İyon}} iyonlarının hücre içine girmesine neden olarak hipokalemiye yol açar.",
+  "spot": "Hücre içi-dışı iyon değişimi (H+/K+ pompası) pH dengesini korumaya çalışır.",
+  "ayirici": [
+   {
+    "terim": "Metabolik asidoz",
+    "aciklama": "Hiperkalemi eğilimi"
+   },
+   {
+    "terim": "İnsülin",
+    "aciklama": "Potasyumu hücre içine sokar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-44156810",
+  "anki_guid": "D(qo/KBe{z",
+  "upstream_nid": 1794673442926,
+  "status": "raw",
+  "text": "Transüretral prostat rezeksiyonu sonrası gelişen hiponatremi ve düşük serum ozmolalitesi {{c1::akut su intoksikasyonu::Patofizyolojik Durum}} ile ilişkilidir.",
+  "spot": "İrrigasyon sıvısının sistemik dolaşıma geçmesi dilüsyonel hiponatremiye neden olur.",
+  "ayirici": [
+   {
+    "terim": "İlgili Ayırıcı Kavram 1",
+    "aciklama": "ADH sekresyonu (İdrar ozmolalitesi yüksek olur)"
+   },
+   {
+    "terim": "İlgili Ayırıcı Kavram 2",
+    "aciklama": "Primer renal hastalık (İdrar sodyumu yüksek olur)"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-7534C3DD",
+  "anki_guid": "L#&]DpJUKu",
+  "upstream_nid": 1794673443767,
+  "status": "raw",
+  "text": "Serebral tuz kaybı sendromu, hipovolemik hiponatremiye yol açarken; {{c1::Uygunsuz ADH sendromu::Klinik tablo / Hastalık}} normovolemik hiponatremiye neden olur.",
+  "spot": "Serebral tuz kaybı renal sodyum atılımını artırarak hipovolemiye, SIADH ise su tutulumu ile normovolemiye yol açar.",
+  "ayirici": [
+   {
+    "terim": "Serebral Tuz Kaybı",
+    "aciklama": "BNP artışı ile renal sodyum atılımı sonucu gelişen hipovolemik hiponatremi tablosudur."
+   },
+   {
+    "terim": "SIADH",
+    "aciklama": "ADH fazlalığına bağlı su retansiyonu ile gelişen, ödemin eşlik etmediği normovolemik hiponatremi tablosudur."
+   },
+   {
+    "terim": "Psikojenik Polidipsi",
+    "aciklama": "Aşırı su alımına bağlı gelişen, idrar osmolalitesinin çok düşük olduğu normovolemik hiponatremi tablosudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-9C022239",
+  "anki_guid": "Gi41Q{AS8N",
+  "upstream_nid": 1794673443905,
+  "status": "raw",
+  "text": "Tiyazid grubu diüretiklerin uzun süreli kullanımına bağlı gelişen hiponatremi tablosunda, ilk basamak tedavi yaklaşımı {{c1::ilacın kesilmesi::Tedavi yaklaşımı}} şeklindedir.",
+  "spot": "Tiyazidler, distal tübülde sodyum-klorür kotransportunu inhibe ederek idrarla sodyum atılımını artırır ve ADH salınımını tetikleyerek su tutulumuna yol açar.",
+  "ayirici": [
+   {
+    "terim": "Hidroklorotiazid",
+    "aciklama": "Hiponatremiye yol açan en sık diüretiklerden biridir."
+   },
+   {
+    "terim": "Hipertonik NaCl",
+    "aciklama": "Sadece ağır semptomatik hiponatremi durumlarında endikedir."
+   }
+  ],
+  "kodlama": "Tiyazid = Hiponatremi, Loop = Hipokalemi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-AE9321E2",
+  "anki_guid": "E<Oth{Pm;e",
+  "upstream_nid": 1794673444291,
+  "status": "raw",
+  "text": "Kafa travması sonrası BT'nin normal olduğu, geçici bilinç kaybı ve amnezi ile seyreden tablo {{c1::serebral konküzyon::Fizyolojik mekanizma / Yapı}} olarak adlandırılır.",
+  "spot": "Fonksiyonel bir bozukluktur, yapısal bir lezyon (kanama/kontüzyon) saptanmaz.",
+  "ayirici": [
+   {
+    "terim": "Subdural kanama",
+    "aciklama": "BT'de hilal şeklinde kanama"
+   },
+   {
+    "terim": "Kontüzyon",
+    "aciklama": "BT'de parankimal lezyon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-08593893",
+  "anki_guid": "b)^$-AJ7xM",
+  "upstream_nid": 1794673450867,
+  "status": "raw",
+  "text": "Metabolik alkaloz durumunda, hücre dışı hidrojen iyonu azaldığı için hücre içi {{c1::potasyum::İyon}} iyonu hücre dışına çıkarak hipokalemiye yol açar.",
+  "spot": "Metabolik alkalozda hücre dışı hidrojen iyonu azaldığı için, hücre içi potasyum iyonu denge için dışarı çıkar.",
+  "ayirici": [
+   {
+    "terim": "Metabolik Alkaloz",
+    "aciklama": "Hücre dışı H+ azlığı nedeniyle K+ hücre dışına çıkarak hipokalemiye neden olur."
+   },
+   {
+    "terim": "Metabolik Asidoz",
+    "aciklama": "Hücre dışı H+ fazlalığı nedeniyle H+ hücre içine girerken K+ hücre dışına çıkarak hiperkalemiye neden olur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::04. Nefroloji ve Sıvı-Elektrolit / Asit-Baz::01. Sıvı-Elektrolit ve Asit-Baz Bozuklukları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

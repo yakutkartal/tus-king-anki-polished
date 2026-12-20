@@ -1,0 +1,1080 @@
+[
+ {
+  "id": "TK-PAT-2469A8E6",
+  "anki_guid": "yrLQtfofbF",
+  "upstream_nid": 1793889401732,
+  "status": "raw",
+  "text": "Testis tümörleri sınıflandırmasında {{c1::Leydig hücreli tümör::Hücre tipi}} germ hücreli değil, seks kordu-stromal kaynaklı bir neoplazidir.",
+  "spot": "Seks kordu-stromal tümörler, germ hücreli tümörlerden farklı olarak hormonal aktivite (östrojen/androjen) gösterebilirler.",
+  "ayirici": [
+   {
+    "terim": "Spermatositik seminom",
+    "aciklama": "Germ hücreli"
+   },
+   {
+    "terim": "Koryokarsinom",
+    "aciklama": "Germ hücreli"
+   },
+   {
+    "terim": "Embriyonal karsinom",
+    "aciklama": "Germ hücreli"
+   },
+   {
+    "terim": "İmmatür teratom",
+    "aciklama": "Germ hücreli"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::01. Erkek Genital Sistem Patolojisi (Testis ve Prostat)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::01_Erkek_Genital_Sistem_Patolojisi_Testis_ve_Prostat",
+   "tus_king::10_Kadin_Dogum::04_Jinekolojik_Onkoloji::03_Epitelyal_Germ_Hücreli_Seks_Kord_Over_Tümörleri_Vulva_ve_Trofoblastik_Hastalıklar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-4D568241",
+  "anki_guid": "G%7iqGR0d&",
+  "upstream_nid": 1793889401743,
+  "status": "raw",
+  "text": "Meme karsinomlarında en iyi prognoz, {{c1::ER ve PR pozitifliği::Reseptör durumu}} ile ilişkili olan ve düşük proliferasyon gösteren luminal alt tiplerde izlenir.",
+  "spot": "Hormon reseptör pozitifliği, tümörün daha diferansiye olduğunu ve endokrin tedaviye yanıt verebileceğini gösterir.",
+  "ayirici": [
+   {
+    "terim": "HER2 pozitifliği",
+    "aciklama": "Agresif seyir"
+   },
+   {
+    "terim": "Triple negatif",
+    "aciklama": "En kötü prognoz"
+   }
+  ],
+  "kodlama": "ER/PR (+) ve HER2 (-) en iyi prognoza işaret eder.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::01. Erkek Genital Sistem Patolojisi (Testis ve Prostat)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::01_Erkek_Genital_Sistem_Patolojisi_Testis_ve_Prostat"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-BE09FA7C",
+  "anki_guid": "JuaS}T,}(.",
+  "upstream_nid": 1793889401776,
+  "status": "raw",
+  "text": "Testis tümörlerinde {{c1::Seminom::Tümör tipi}} en sık görülen germ hücreli neoplazidir ve histolojik olarak lenfositik infiltrasyon içeren geniş sitoplazmalı hücrelerden oluşur.",
+  "spot": "Germ hücreli tümörler arasında en sık görülen, lenfositik infiltrasyonla karakterize malign neoplazidir.",
+  "ayirici": [
+   {
+    "terim": "Embriyonel Karsinom",
+    "aciklama": "Daha agresif, pleomorfik hücreli ve nekroz içeren tümördür."
+   },
+   {
+    "terim": "Yolk Sac Tümörü",
+    "aciklama": "Schiller-Duval cisimcikleri ve yüksek AFP ile karakterizedir."
+   }
+  ],
+  "kodlama": "Seminom = Lenfositik infiltrasyonlu, geniş sitoplazmalı, iyi prognozlu.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::01. Erkek Genital Sistem Patolojisi (Testis ve Prostat)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::01_Erkek_Genital_Sistem_Patolojisi_Testis_ve_Prostat"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-578FC1B5",
+  "anki_guid": "nwa5&r|f,P",
+  "upstream_nid": 1793895935284,
+  "status": "raw",
+  "text": "Testis seminomlarında histopatolojik olarak tümör hücreleri arasında {{c1::lenfosit::İnflamatuvar hücre}} infiltrasyonu izlenmesi beklenen bir bulgudur.",
+  "spot": "Seminomda tümör hücreleri arasında görülen lenfositler, immün sistemin tümöre karşı verdiği yanıtı gösterir.",
+  "ayirici": [
+   {
+    "terim": "Embriyonel Karsinom",
+    "aciklama": "Lenfositik infiltrasyon beklenmez, daha düzensiz hücre yapısı vardır."
+   },
+   {
+    "terim": "Koryokarsinom",
+    "aciklama": "Sinsityotrofoblast ve sitotrofoblastik hücrelerden oluşur."
+   }
+  ],
+  "kodlama": "Seminom = Lenfositik infiltrasyonlu, 'tuz-biber' görünümü.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::01. Erkek Genital Sistem Patolojisi (Testis ve Prostat)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::01_Erkek_Genital_Sistem_Patolojisi_Testis_ve_Prostat"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-CB413B17",
+  "anki_guid": "GvjfF,,#Bb",
+  "upstream_nid": 1793897591136,
+  "status": "raw",
+  "text": "İleri yaş grubunda görülen ve seminomun bir alt tipi olan tümör {{c1::spermatositik seminom::Tümör}}dur.",
+  "spot": "Spermatositik seminom, klasik seminomdan farklı olarak yaşlı erkeklerde görülen ve metastaz yapmayan tümördür.",
+  "ayirici": [
+   {
+    "terim": "Klasik Seminom",
+    "aciklama": "Genç erkeklerde görülen ve radyoterapiye çok duyarlı tümördür."
+   },
+   {
+    "terim": "Embriyonel Karsinom",
+    "aciklama": "Daha agresif seyirli ve erken metastaz yapan germ hücreli tümördür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::01. Erkek Genital Sistem Patolojisi (Testis ve Prostat)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::01_Erkek_Genital_Sistem_Patolojisi_Testis_ve_Prostat"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-90065635",
+  "anki_guid": "E{td:t3JMQ",
+  "upstream_nid": 1793897735676,
+  "status": "raw",
+  "text": "Beta-hCG salgılayarak jinekomastiye en sık neden olan malignite {{c1::Germ hücreli tümörler::Klinik tanı / Belirteç / Tedavi}}'dür.",
+  "spot": "Tümörün ürettiği hCG, testislerdeki Leydig hücrelerini uyararak östrojen sentezini artırır.",
+  "ayirici": [
+   {
+    "terim": "Testiküler tümörler",
+    "aciklama": "Jinekomasti ile prezente olabilir"
+   },
+   {
+    "terim": "Siroz",
+    "aciklama": "Östrojen metabolizması bozulur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::01. Erkek Genital Sistem Patolojisi (Testis ve Prostat)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::01_Erkek_Genital_Sistem_Patolojisi_Testis_ve_Prostat"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-42501D67",
+  "anki_guid": "e6Fhiiu)sZ",
+  "upstream_nid": 1793898155623,
+  "status": "raw",
+  "text": "Kemiğin dev hücreli tümöründe, neoplastik stromal hücreler yüksek düzeyde {{c1::RANK ligand::Molekül}} eksprese ederek osteoklastik aktivasyonu tetikler.",
+  "spot": "RANKL, osteoklast prekürsörlerini aktive ederek kemik yıkımına neden olan dev hücrelerin oluşumunu sağlar.",
+  "ayirici": [
+   {
+    "terim": "Fibröz Displazi",
+    "aciklama": "Çin alfabesi trabeküller izlenir."
+   },
+   {
+    "terim": "Osteosarkom",
+    "aciklama": "Osteoid formasyonu ile karakterizedir."
+   }
+  ],
+  "kodlama": "RANKL = Dev hücreli tümör",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::01. Erkek Genital Sistem Patolojisi (Testis ve Prostat)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::01_Erkek_Genital_Sistem_Patolojisi_Testis_ve_Prostat"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-F695E44B",
+  "anki_guid": "l:I>MVS=du",
+  "upstream_nid": 1793898265152,
+  "status": "raw",
+  "text": "Prostat parankimini infiltre eden atipik asiner yapılar {{c1::Prostat adenokarsinomu::Patolojik bulgu / Gen / Tümör}} ile ilişkilidir ve sigara içiciliği ile doğrudan bir etiyolojik bağ kurulmaz.",
+  "spot": "Sigara; mesane, akciğer ve vokal kord karsinomları için majör risk faktörüdür.",
+  "ayirici": [
+   {
+    "terim": "Mesane",
+    "aciklama": "Sigara ile ilişkili karsinom"
+   },
+   {
+    "terim": "Aort",
+    "aciklama": "Ateroskleroz (sigara ilişkili)"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::01. Erkek Genital Sistem Patolojisi (Testis ve Prostat)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::01_Erkek_Genital_Sistem_Patolojisi_Testis_ve_Prostat"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C083F1C9",
+  "anki_guid": "e5eBH+.Vv!",
+  "upstream_nid": 1793898561839,
+  "status": "raw",
+  "text": "Non-seminomatöz germ hücreli testis tümörlerinde serumda yüksek düzeyde saptanması beklenen tümör belirteci {{c1::AFP::Tümör Belirteci}}'dir.",
+  "spot": "Yolk sac tümörü komponenti içeren germ hücreli tümörler AFP üretir.",
+  "ayirici": [
+   {
+    "terim": "PSA",
+    "aciklama": "Prostat kanseri belirtecidir."
+   },
+   {
+    "terim": "CA 19-9",
+    "aciklama": "Pankreas kanseri belirtecidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::01. Erkek Genital Sistem Patolojisi (Testis ve Prostat)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::01_Erkek_Genital_Sistem_Patolojisi_Testis_ve_Prostat",
+   "tus_king::10_Kadin_Dogum::04_Jinekolojik_Onkoloji::03_Epitelyal_Germ_Hücreli_Seks_Kord_Over_Tümörleri_Vulva_ve_Trofoblastik_Hastalıklar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-23931C59",
+  "anki_guid": "DVe<EsQU]G",
+  "upstream_nid": 1793898641858,
+  "status": "raw",
+  "text": "Prostat adenokarsinomu, venöz drenaj yoluyla en sık {{c1::vertebra::Anatomik bölge}}'ye metastaz yapar.",
+  "spot": "Batson venöz pleksusu aracılığıyla prostatik venöz drenaj doğrudan vertebralara ulaşır.",
+  "ayirici": [
+   {
+    "terim": "Akciğer",
+    "aciklama": "Daha az sıklıkta metastaz alanı."
+   }
+  ],
+  "kodlama": "Prostat = Vertebra metastazı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::01. Erkek Genital Sistem Patolojisi (Testis ve Prostat)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::01_Erkek_Genital_Sistem_Patolojisi_Testis_ve_Prostat"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-8EE750E6",
+  "anki_guid": "v_`tHfU,Rh",
+  "upstream_nid": 1793955727137,
+  "status": "raw",
+  "text": "Miyelofibrozis evresinde periferik kanda görülen, eritrositlerin şekil bozukluğuna uğramış damla formuna {{c1::dakriyosit::Hücre tipi}} denir.",
+  "spot": "Kemik iliğindeki fibrozis nedeniyle eritrositlerin damar dışına çıkarken deforme olması.",
+  "ayirici": [
+   {
+    "terim": "Ekstramedüller hematopoez",
+    "aciklama": "Dalak ve karaciğerde kan yapımı"
+   },
+   {
+    "terim": "Dry tap",
+    "aciklama": "Kemik iliği aspirasyonunun başarısız olması"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::01. Erkek Genital Sistem Patolojisi (Testis ve Prostat)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::01_Erkek_Genital_Sistem_Patolojisi_Testis_ve_Prostat"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-F65478A9",
+  "anki_guid": "L-:U{L]~,V",
+  "upstream_nid": 1793956711715,
+  "status": "raw",
+  "text": "Tiroid nodüllerinde malignite riski, {{c1::erkek::Cinsiyet}} cinsiyetinde ve genç yaş grubunda daha yüksektir.",
+  "spot": "Tiroid nodüllerinde erkek cinsiyet, malignite olasılığının kadınlara göre daha yüksek olduğunu gösterir.",
+  "ayirici": [
+   {
+    "terim": "Kadın cinsiyet",
+    "aciklama": "Tiroid nodüllerinin genel görülme sıklığının daha yüksek olduğu gruptur."
+   },
+   {
+    "terim": "İleri yaş",
+    "aciklama": "Malignite riskinin arttığı diğer önemli demografik faktördür."
+   }
+  ],
+  "kodlama": "Erkek + Nodül = Yüksek malignite riski.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::01. Erkek Genital Sistem Patolojisi (Testis ve Prostat)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::01_Erkek_Genital_Sistem_Patolojisi_Testis_ve_Prostat"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-1BC736BB",
+  "anki_guid": "JFtFC,]fA]",
+  "upstream_nid": 1793956831651,
+  "status": "raw",
+  "text": "Yolk sac tümörlerinde (endodermal sinüs tümörü) histopatolojik incelemede patognomonik olarak {{c1::Schiller-Duval::Histolojik Yapı}} cisimcikleri izlenir.",
+  "spot": "Tümör hücrelerinin damar çevresinde oluşturduğu glomerül yapılar tanısal öneme sahiptir.",
+  "ayirici": [
+   {
+    "terim": "Serum belirteci",
+    "aciklama": "Alfa-fetoprotein (AFP) yüksekliği"
+   },
+   {
+    "terim": "Agresiflik",
+    "aciklama": "Hızlı büyüme ve kötü prognoz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::01. Erkek Genital Sistem Patolojisi (Testis ve Prostat)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::01_Erkek_Genital_Sistem_Patolojisi_Testis_ve_Prostat"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-1803CA7F",
+  "anki_guid": "ep,M]S?p+L",
+  "upstream_nid": 1793956867289,
+  "status": "raw",
+  "text": "Yolk sac (endodermal sinüs) tümörlerinde histopatolojik olarak izlenen, sitoplazmik damlacıklar şeklindeki yapılar {{c1::PAS pozitif hyalin globüller::Histopatolojik bulgu}} olarak tanımlanır.",
+  "spot": "Alfa-fetoprotein (AFP) ve diğer proteinlerin hücre içi birikimi sonucu oluşurlar.",
+  "ayirici": [
+   {
+    "terim": "Schiller-Duval",
+    "aciklama": "Glomerül yapılar"
+   },
+   {
+    "terim": "Hyalin globüller",
+    "aciklama": "PAS (+) boyanan protein birikimleri"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::01. Erkek Genital Sistem Patolojisi (Testis ve Prostat)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::01_Erkek_Genital_Sistem_Patolojisi_Testis_ve_Prostat",
+   "tus_king::10_Kadin_Dogum::04_Jinekolojik_Onkoloji::03_Epitelyal_Germ_Hücreli_Seks_Kord_Over_Tümörleri_Vulva_ve_Trofoblastik_Hastalıklar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-EBECDDC2",
+  "anki_guid": "B6Hso//g=k",
+  "upstream_nid": 1793956921815,
+  "status": "raw",
+  "text": "Kriptorşidizm, testislerin skrotuma inememesi durumu olup, uzun süreli inmemiş testis varlığında {{c1::germ hücreli neoplazi::Tümör Tipi}} gelişme riski belirgin şekilde artar.",
+  "spot": "Testisin normal vücut ısısından daha yüksek bir ortamda kalması, germ hücrelerinde atrofi ve malign transformasyona yol açar.",
+  "ayirici": [
+   {
+    "terim": "Testis Atrofisi",
+    "aciklama": "Hyalinizasyon, bazal membran kalınlaşması, Leydig hücre hiperplazisi"
+   },
+   {
+    "terim": "İntratübüler Germ Hücreli Neoplazi",
+    "aciklama": "Karsinoma in situ öncülü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::01. Erkek Genital Sistem Patolojisi (Testis ve Prostat)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::01_Erkek_Genital_Sistem_Patolojisi_Testis_ve_Prostat",
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::02_Çocuk_Cerrahisi_ve_Konjenital_Ürogenital_Anomaliler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-E03362AF",
+  "anki_guid": "lHtAm[#xlK",
+  "upstream_nid": 1793956921828,
+  "status": "raw",
+  "text": "Klasik seminom histolojisinde, hücreleri birbirinden ayıran {{c1::fibroz septalar::Histolojik Yapı}} ve bu septalar içinde yerleşmiş {{c2::lenfositler::İnflamatuar Hücre}} oldukça tipiktir.",
+  "spot": "Tümör hücrelerinin glikojenden zengin berrak sitoplazması ve lenfositik infiltrasyon, seminomun karakteristik mikroskobik görünümüdür.",
+  "ayirici": [
+   {
+    "terim": "Seminom",
+    "aciklama": "CD117 (+), PLAP (+), OCT3/4 (+)"
+   },
+   {
+    "terim": "Embriyonal Karsinom",
+    "aciklama": "Daha agresif, düzensiz yapılar, nekroz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::01. Erkek Genital Sistem Patolojisi (Testis ve Prostat)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::01_Erkek_Genital_Sistem_Patolojisi_Testis_ve_Prostat"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-89E1D3AE",
+  "anki_guid": "c8r!ynW_TC",
+  "upstream_nid": 1793956921842,
+  "status": "raw",
+  "text": "Spermatositik tümör, yaşlı erkeklerde görülen ve diğer germ hücreli tümörlere kıyasla {{c1::daha iyi prognoz::Patolojik bulgu / Gen / Tümör}} sergileyen, genellikle metastaz yapmayan bir testis neoplazisidir.",
+  "spot": "Klasik seminomdan farklı olarak, sinsityotrofoblast içermez ve HCG yüksekliği beklenmez.",
+  "ayirici": [
+   {
+    "terim": "Klasik Seminom",
+    "aciklama": "4. dekad, radyosensitif"
+   },
+   {
+    "terim": "Spermatositik Tümör",
+    "aciklama": "İleri yaş, yavaş büyüme"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::01. Erkek Genital Sistem Patolojisi (Testis ve Prostat)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::01_Erkek_Genital_Sistem_Patolojisi_Testis_ve_Prostat"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-CDEB1020",
+  "anki_guid": "QyC&@6P3.o",
+  "upstream_nid": 1793956951610,
+  "status": "raw",
+  "text": "Genç erişkinlerde en sık karşılaşılan testis tümörü {{c1::seminom::Testis tümörü}} olup, immünohistokimyasal olarak {{c2::PLAP::İmmün belirteç}} ve {{c3::OCT 3/4::İmmün belirteç}} pozitifliği gösterir.",
+  "spot": "Seminom, germ hücrelerinin ilkel karakterini koruyan ve PLAP/OCT3/4 eksprese eden tümördür.",
+  "ayirici": [
+   {
+    "terim": "Embriyonel karsinom",
+    "aciklama": "CD30 pozitif, daha agresif ve pleomorfiktir."
+   },
+   {
+    "terim": "Yolk sac tümörü",
+    "aciklama": "AFP pozitif, Schiller-Duval cisimcikleri içerir."
+   }
+  ],
+  "kodlama": "Seminom = PLAP + OCT 3/4.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::01. Erkek Genital Sistem Patolojisi (Testis ve Prostat)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::01_Erkek_Genital_Sistem_Patolojisi_Testis_ve_Prostat"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-4DA6ED68",
+  "anki_guid": "meO31~A<5D",
+  "upstream_nid": 1793956951636,
+  "status": "raw",
+  "text": "Embriyonel karsinomda immünohistokimyasal olarak {{c1::CD30::İmmün belirteç}} pozitifliği izlenirken, seminomda bu belirteç negatiftir.",
+  "spot": "CD30, embriyonel karsinomun karakteristik immünohistokimyasal belirteci olup seminomda izlenmez.",
+  "ayirici": [
+   {
+    "terim": "Seminom",
+    "aciklama": "CD117 (c-kit) ve PLAP pozitifliği ile tanınır."
+   },
+   {
+    "terim": "Yolk sac tümörü",
+    "aciklama": "SALL4 ve AFP pozitifliği ile tanınır."
+   }
+  ],
+  "kodlama": "Embriyonel = CD30 (30 yaşında embriyo).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::01. Erkek Genital Sistem Patolojisi (Testis ve Prostat)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::01_Erkek_Genital_Sistem_Patolojisi_Testis_ve_Prostat"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-FE1AAC55",
+  "anki_guid": "t2pXmp*!Y3",
+  "upstream_nid": 1793956951649,
+  "status": "raw",
+  "text": "Seks kord stromal tümörler arasında yer alan {{c1::Leydig hücreli tümör::Hücre tipi}}, mikroskobik olarak {{c2::Reinke kristalleri::Patolojik yapı}} içermesiyle tanınır.",
+  "spot": "Leydig hücreli tümörler, androjen salgılayan ve Reinke kristalleri içeren stromal tümörlerdir.",
+  "ayirici": [
+   {
+    "terim": "Sertoli hücreli tümör",
+    "aciklama": "Reinke kristali içermez, genellikle hormon üretmez."
+   },
+   {
+    "terim": "Granüloza hücreli tümör",
+    "aciklama": "Call-Exner cisimcikleri ile karakterizedir."
+   }
+  ],
+  "kodlama": "Leydig = Reinke kristalleri = Androjen.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::01. Erkek Genital Sistem Patolojisi (Testis ve Prostat)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::01_Erkek_Genital_Sistem_Patolojisi_Testis_ve_Prostat"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-EB26449A",
+  "anki_guid": "g^ku&i*IwT",
+  "upstream_nid": 1793956951690,
+  "status": "raw",
+  "text": "Testis tümörlerinde {{c1::alfa-fetoprotein (AFP)::Tümör belirteci}} yüksekliği, koryokarsinom dışındaki non-seminomatöz germ hücreli tümörlerde, özellikle {{c2::yolk sac::Tümör tipi}} komponentinde izlenir.",
+  "spot": "AFP, yolk sac tümörlerinin karakteristik belirteci olup koryokarsinomda yükselmez.",
+  "ayirici": [
+   {
+    "terim": "Koryokarsinom",
+    "aciklama": "Sadece beta-HCG yüksekliği ile karakterizedir."
+   },
+   {
+    "terim": "Seminom",
+    "aciklama": "AFP her zaman negatiftir, beta-HCG nadiren artar."
+   }
+  ],
+  "kodlama": "AFP = Yolk sac = Endodermal sinüs.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::01. Erkek Genital Sistem Patolojisi (Testis ve Prostat)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::01_Erkek_Genital_Sistem_Patolojisi_Testis_ve_Prostat",
+   "tus_king::10_Kadin_Dogum::04_Jinekolojik_Onkoloji::03_Epitelyal_Germ_Hücreli_Seks_Kord_Over_Tümörleri_Vulva_ve_Trofoblastik_Hastalıklar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-66C4DC68",
+  "anki_guid": "NqF/=OZ%(%",
+  "upstream_nid": 1793956951778,
+  "status": "raw",
+  "text": "Embriyonel karsinomun histopatolojik incelemesinde {{c1::anaplastik::Hücre özelliği}} epiteliyal hücrelerin oluşturduğu glandüler ve papiller yapılar izlenir.",
+  "spot": "Embriyonel karsinom, anaplastik hücrelerin glandüler ve papiller yapılar oluşturduğu agresif bir tümördür.",
+  "ayirici": [
+   {
+    "terim": "Seminom",
+    "aciklama": "Düzenli, uniform hücrelerden oluşan solid yapılar içerir."
+   },
+   {
+    "terim": "Yolk sac tümörü",
+    "aciklama": "Schiller-Duval cisimcikleri ve retiküler yapı izlenir."
+   }
+  ],
+  "kodlama": "Embriyonel = Anaplastik = Agresif.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::01. Erkek Genital Sistem Patolojisi (Testis ve Prostat)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::01_Erkek_Genital_Sistem_Patolojisi_Testis_ve_Prostat"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-9174AB04",
+  "anki_guid": "puXh?_Sq1%",
+  "upstream_nid": 1793956981851,
+  "status": "raw",
+  "text": "Prostat adenokarsinomu, anatomik olarak en sık {{c1::periferik zon::Anatomik bölge}} bölgesinden köken alır.",
+  "spot": "Prostatın periferik zonu, glandüler dokunun en yoğun olduğu ve karsinomun en sık geliştiği bölgedir.",
+  "ayirici": [
+   {
+    "terim": "BPH",
+    "aciklama": "Genellikle prostatın transizyonel zonundan köken alan benign hiperplazidir."
+   },
+   {
+    "terim": "Prostatit",
+    "aciklama": "Genellikle santral zonu tutan inflamatuar bir süreçtir."
+   }
+  ],
+  "kodlama": "Periferik = Prostatın en dışı, kanserin en çok olduğu yer.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::01. Erkek Genital Sistem Patolojisi (Testis ve Prostat)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::01_Erkek_Genital_Sistem_Patolojisi_Testis_ve_Prostat"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-0DC179ED",
+  "anki_guid": "MGK$W%<a|T",
+  "upstream_nid": 1793956981879,
+  "status": "raw",
+  "text": "Prostat adenokarsinomunun derecelendirilmesinde kullanılan {{c1::Gleason::Skorlama sistemi}} sistemi, glandüler diferansiyasyon paternine dayanır.",
+  "spot": "Sistem, tümörün glandüler yapısını ve mimari bozulma derecesini 2-10 arası bir skorla ifade eder.",
+  "ayirici": [
+   {
+    "terim": "Düşük skor",
+    "aciklama": "İyi diferansiye"
+   },
+   {
+    "terim": "Yüksek skor",
+    "aciklama": "Kötü diferansiye"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::01. Erkek Genital Sistem Patolojisi (Testis ve Prostat)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::01_Erkek_Genital_Sistem_Patolojisi_Testis_ve_Prostat"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-EF9699C4",
+  "anki_guid": "M[(SzIS&v}",
+  "upstream_nid": 1793956981893,
+  "status": "raw",
+  "text": "Prostat adenokarsinomu tanısında kullanılan {{c1::AMACR::İmmünohistokimyasal belirteç}} enzimi, malign hücrelerde pozitif boyanma gösterir.",
+  "spot": "Alfa-metilasil-CoA rasemaz, prostat kanseri hücrelerinde aşırı eksprese edilen bir enzimdir.",
+  "ayirici": [
+   {
+    "terim": "p63",
+    "aciklama": "Bazal hücre belirteci (negatif)"
+   },
+   {
+    "terim": "AMACR",
+    "aciklama": "Malignite belirteci (pozitif)"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::01. Erkek Genital Sistem Patolojisi (Testis ve Prostat)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::01_Erkek_Genital_Sistem_Patolojisi_Testis_ve_Prostat"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-516B5C74",
+  "anki_guid": "yPEB:uZ%@Q",
+  "upstream_nid": 1793956981932,
+  "status": "raw",
+  "text": "Prostat adenokarsinomu, uzak organlara en sık {{c1::hematojen::Yayılım yolu}} yoluyla metastaz yapar.",
+  "spot": "Prostatik venöz pleksus aracılığıyla tümör hücreleri sistemik dolaşıma ve özellikle aksiyel iskelete ulaşır.",
+  "ayirici": [
+   {
+    "terim": "Lenfatik yayılım",
+    "aciklama": "Pelvik lenf nodları"
+   },
+   {
+    "terim": "Hematojen yayılım",
+    "aciklama": "Vertebra ve kemikler"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::01. Erkek Genital Sistem Patolojisi (Testis ve Prostat)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::01_Erkek_Genital_Sistem_Patolojisi_Testis_ve_Prostat"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-6097EB47",
+  "anki_guid": "uH9i+J0%57",
+  "upstream_nid": 1793956981986,
+  "status": "raw",
+  "text": "Prostat adenokarsinomu gelişimi için {{c1::androjen::Hormonal faktör}} sinyalleri temel itici güçtür.",
+  "spot": "Androjen reseptör aktivasyonu, prostat epitel hücrelerinin proliferasyonunu ve sağkalımını destekler.",
+  "ayirici": [
+   {
+    "terim": "Kastrasyon",
+    "aciklama": "Androjen baskılanması"
+   },
+   {
+    "terim": "Agresif tümör",
+    "aciklama": "Androjen bağımsızlığı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::01. Erkek Genital Sistem Patolojisi (Testis ve Prostat)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::01_Erkek_Genital_Sistem_Patolojisi_Testis_ve_Prostat"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-7BA31B59",
+  "anki_guid": "o[,t3a=!}a",
+  "upstream_nid": 1794047945027,
+  "status": "raw",
+  "text": "Primitif vitellin kesesinden köken alan ve {{c1::Schiller-Duval cisimcikleri::Mikroskobik Yapı}} ile karakterize olan over tümörü {{c2::Endodermal sinüs tümörü::Obstetrik / Jinekolojik spot}}dür.",
+  "spot": "Yolk sac tümörü olarak da bilinir ve AFP yüksekliği ile seyreder.",
+  "ayirici": [
+   {
+    "terim": "Disgerminom",
+    "aciklama": "AFP ve hCG negatiftir."
+   },
+   {
+    "terim": "Koriokarsinom",
+    "aciklama": "hCG pozitifliği ile karakterizedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::01. Erkek Genital Sistem Patolojisi (Testis ve Prostat)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::01_Erkek_Genital_Sistem_Patolojisi_Testis_ve_Prostat",
+   "tus_king::10_Kadin_Dogum::04_Jinekolojik_Onkoloji::03_Epitelyal_Germ_Hücreli_Seks_Kord_Over_Tümörleri_Vulva_ve_Trofoblastik_Hastalıklar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-A3C6EEAF",
+  "anki_guid": "fu%Co`ip&1",
+  "upstream_nid": 1794047957626,
+  "status": "raw",
+  "text": "Overde {{c1::Reinke kristalleri::İnklüzyon}} görülmesi {{c2::Leydig hücreli tümör::Obstetrik / Jinekolojik spot}} tanısı için oldukça spesifiktir.",
+  "spot": "Leydig hücreli tümörler genellikle postmenopozal dönemde görülür ve testosteron salgılayarak androjenik etki gösterir.",
+  "ayirici": [
+   {
+    "terim": "Call-Exner cisimciği",
+    "aciklama": "Granüloza hücreli tümör"
+   },
+   {
+    "terim": "Psammom cisimciği",
+    "aciklama": "Seröz karsinom"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::01. Erkek Genital Sistem Patolojisi (Testis ve Prostat)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::01_Erkek_Genital_Sistem_Patolojisi_Testis_ve_Prostat"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-66A6DFF8",
+  "anki_guid": "K_l#gso|z$",
+  "upstream_nid": 1794054882717,
+  "status": "raw",
+  "text": "{{c1::Bowen hastalığı::Deri Lezyonu}} penis derisinde görülen {{c2::skuamöz hücreli karsinoma in situ::Patolojik bulgu / Gen / Tümör}} formudur.",
+  "spot": "HPV 16 ile güçlü ilişkisi vardır, oral kaviteye yayılım göstermez, sadece penis derisine özgüdür.",
+  "ayirici": [
+   {
+    "terim": "Bowenoid papülozis",
+    "aciklama": "Genç erişkinlerde görülür, multipl kahverengi lezyonlar ile karakterizedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::01. Erkek Genital Sistem Patolojisi (Testis ve Prostat)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::01_Erkek_Genital_Sistem_Patolojisi_Testis_ve_Prostat"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-2CA1212E",
+  "anki_guid": "b.3Iq|y%=1",
+  "upstream_nid": 1794054882722,
+  "status": "raw",
+  "text": "{{c1::Kriptorşidizm::Anomali}} testis tümörleri için en önemli risk faktörüdür ve {{c2::intratübüler germ hücreli neoplazi::Prekürsör}} gelişimine yol açar.",
+  "spot": "Testisin skrotuma inmemesi, termal hasar ve atrofiye neden olarak malignite riskini artırır.",
+  "ayirici": [
+   {
+    "terim": "Peyronie hastalığı",
+    "aciklama": "Penis fibrozisi ile karakterize, ereksiyon ağrısı yapan bir durumdur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::01. Erkek Genital Sistem Patolojisi (Testis ve Prostat)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::01_Erkek_Genital_Sistem_Patolojisi_Testis_ve_Prostat"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-5E8E6707",
+  "anki_guid": "OiWAlAeM&R",
+  "upstream_nid": 1794054882726,
+  "status": "raw",
+  "text": "{{c1::Klasik seminom::Testis Tümörü}} histolojik olarak {{c2::lenfositik infiltrasyon::Mikroskobik Bulgular}} ve fibröz septalar içeren solid yapılarla karakterizedir.",
+  "spot": "Seminomlar genellikle radyosensitif olup, iyi prognozlu germ hücreli tümörlerdir.",
+  "ayirici": [
+   {
+    "terim": "Spermatositik tümör",
+    "aciklama": "İleri yaşta görülür, prognozu çok iyidir ve lenfosit içermez."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::01. Erkek Genital Sistem Patolojisi (Testis ve Prostat)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::01_Erkek_Genital_Sistem_Patolojisi_Testis_ve_Prostat"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-66F40A54",
+  "anki_guid": "i$Q]bi_;6>",
+  "upstream_nid": 1794054882736,
+  "status": "raw",
+  "text": "{{c1::Seminom::Testis Tümörü}} immünohistokimyasal olarak {{c2::OCT 3/4::Belirteç}} ve {{c3::CD117 (c-kit)::Belirteç}} pozitifliği ile tanınır.",
+  "spot": "Bu belirteçler seminomun germ hücreli kökenini ve tanısal özgüllüğünü doğrular.",
+  "ayirici": [
+   {
+    "terim": "AFP",
+    "aciklama": "Seminomda negatiftir, pozitifliği non-seminomatöz tümörü düşündürür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::01. Erkek Genital Sistem Patolojisi (Testis ve Prostat)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::01_Erkek_Genital_Sistem_Patolojisi_Testis_ve_Prostat"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-052F3C82",
+  "anki_guid": "C-%U4$bla$",
+  "upstream_nid": 1794054910177,
+  "status": "raw",
+  "text": "İnvaziv meme karsinomlarında {{c1::miyoePiteliyal hücre::Patolojik bulgu / Gen / Tümör}} tabakasının yokluğu, tanıda {{c2::invaziv::Patolojik durum}} olduğunu gösteren en önemli kriterdir.",
+  "spot": "İnvaziv karsinomlarda bazal miyoepiteliyal hücre tabakası kaybolmuştur, bu durum tümörün stromaya invazyonunu kanıtlar.",
+  "ayirici": [
+   {
+    "terim": "Miyoepiteliyal hücre belirteçleri",
+    "aciklama": "p63, calponin, düz kas miyozin ağır zinciri"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::01. Erkek Genital Sistem Patolojisi (Testis ve Prostat)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::01_Erkek_Genital_Sistem_Patolojisi_Testis_ve_Prostat"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-A0F108E6",
+  "anki_guid": "zFAP@#BTNG",
+  "upstream_nid": 1794055071894,
+  "status": "raw",
+  "text": "Meme kanserinde {{c1::sekretuar karsinom::Klinik tablo / Hastalık}}, hücre içi ve dışı {{c2::eozinofilik materyal::Histopatoloji}} birikimi ile karakterize, genellikle genç yaşlarda görülen bir tiptir.",
+  "spot": "Hücre içi ve dışı eozinofilik salgı birikimi, genç kadınlarda görülen düşük dereceli tümördür.",
+  "ayirici": [
+   {
+    "terim": "Müsinöz karsinom",
+    "aciklama": "Hücre dışı müsin gölleri ile karakterizedir."
+   },
+   {
+    "terim": "Apokrin karsinom",
+    "aciklama": "Eozinofilik sitoplazmalı hücrelerden oluşur."
+   }
+  ],
+  "kodlama": "Sekretuar = Genç yaş + Eozinofilik salgı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::01. Erkek Genital Sistem Patolojisi (Testis ve Prostat)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::01_Erkek_Genital_Sistem_Patolojisi_Testis_ve_Prostat"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-14D08358",
+  "anki_guid": "Bb6JxB&UJk",
+  "upstream_nid": 1794673430544,
+  "status": "raw",
+  "text": "{{c1::Spermatositik tümör::Klinik tablo / Hastalık}} eski adıyla {{c2::spermatositik seminom::Eski İsim}} olarak bilinir ve genellikle yaşlı erkeklerde görülür.",
+  "spot": "Klasik seminomdan farklı olarak lenfositik infiltrasyon içermez ve metastaz yapma potansiyeli düşüktür.",
+  "ayirici": [
+   {
+    "terim": "Klasik seminom",
+    "aciklama": "4. dekatta pik yapar, radyosensitiftir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::01. Erkek Genital Sistem Patolojisi (Testis ve Prostat)",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-628D11F2",
+  "anki_guid": "DjvSr+UdJj",
+  "upstream_nid": 1794673431076,
+  "status": "raw",
+  "text": "Testiste sarı renkli, kristaloid yapıların (Reinke kristalleri) izlendiği ve jinekomastiye yol açabilen tümör {{c1::Leydig hücreli tümör::Hücre tipi}}'dür.",
+  "spot": "Androjen sentezleyen hücrelerden köken alır, hormonal bulgularla prezente olur.",
+  "ayirici": [
+   {
+    "terim": "Reinke kristalleri",
+    "aciklama": "Leydig hücreli tümör"
+   },
+   {
+    "terim": "Schiller-Duval cisimciği",
+    "aciklama": "Yolk sac tümörü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::01. Erkek Genital Sistem Patolojisi (Testis ve Prostat)",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-36FA8C06",
+  "anki_guid": "k/u*##?#Dk",
+  "upstream_nid": 1794673445889,
+  "status": "raw",
+  "text": "Çocukluk çağında en sık görülen testis tümörü olan {{c1::yolk sac tümörü::Klinik tablo / Hastalık}}, histopatolojik olarak {{c2::Schiller-Duval::Mikroskobik yapı}} cisimcikleri ile karakterizedir.",
+  "spot": "Yolk sac tümörleri, endodermal sinüs farklılaşması gösteren germ hücreli neoplazilerdir ve alfa-fetoprotein (AFP) salgılarlar.",
+  "ayirici": [
+   {
+    "terim": "AFP",
+    "aciklama": "Yüksekliği tanısal"
+   },
+   {
+    "terim": "Schiller-Duval",
+    "aciklama": "Patognomonik mikroskobik yapı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::01. Erkek Genital Sistem Patolojisi (Testis ve Prostat)",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-EA6A61FB",
+  "anki_guid": "vrI[1MQ`gF",
+  "upstream_nid": 1794673464818,
+  "status": "raw",
+  "text": "Meme karsinomlarında prognozu en iyi olan alt grup {{c1::ER pozitif, düşük proliferasyon, HER-2 negatif::Moleküler Profil}} özelliklerini taşıyanlardır.",
+  "spot": "Luminal A tipi meme karsinomları, hormon reseptörü pozitif ve düşük proliferasyonlu oldukları için en iyi prognoza sahiptir.",
+  "ayirici": [
+   {
+    "terim": "Luminal A",
+    "aciklama": "ER/PR pozitif, HER-2 negatif, düşük Ki-67 (en iyi prognoz)."
+   },
+   {
+    "terim": "Luminal B",
+    "aciklama": "ER pozitif, HER-2 pozitif veya yüksek Ki-67 (orta prognoz)."
+   },
+   {
+    "terim": "HER-2 Zengin",
+    "aciklama": "HER-2 aşırı ekspresyonu, ER/PR negatif (agresif)."
+   },
+   {
+    "terim": "Bazal Tip (Triple Negatif)",
+    "aciklama": "ER/PR/HER-2 negatif (en kötü prognoz)."
+   }
+  ],
+  "kodlama": "Luminal A = 'A' sınıfı (en iyi) prognoz.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::01. Erkek Genital Sistem Patolojisi (Testis ve Prostat)",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

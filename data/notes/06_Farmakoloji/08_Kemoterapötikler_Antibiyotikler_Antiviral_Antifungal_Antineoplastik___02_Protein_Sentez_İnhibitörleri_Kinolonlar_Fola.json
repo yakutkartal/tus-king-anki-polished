@@ -1,0 +1,4529 @@
+[
+ {
+  "id": "TK-DAH-D9F917EA",
+  "anki_guid": "nKJUVawVgG",
+  "upstream_nid": 1793894975169,
+  "status": "raw",
+  "text": "Aminoglikozid grubu bir antibiyotik olan {{c1::streptomisin::Klinik tanı / Belirteç / Tedavi}} kullanımı, iç kulak vestibüler ve koklear fonksiyonlarını bozarak kalıcı {{c2::sağırlık::Yan Etki}} tablosuna yol açabilir.",
+  "spot": "Aminoglikozidler 30S ribozomal alt birimine bağlanarak protein sentezini bozan bakterisidal antibiyotiklerdir.",
+  "ayirici": [
+   {
+    "terim": "Streptomisin",
+    "aciklama": "Tüberküloz ve veba tedavisinde kullanılan ilk aminoglikozid."
+   },
+   {
+    "terim": "Gentamisin",
+    "aciklama": "Gram negatif enfeksiyonlarda en sık tercih edilen aminoglikozid."
+   },
+   {
+    "terim": "Amikasin",
+    "aciklama": "Dirençli suşlarda kullanılan, en geniş spektrumlu aminoglikozid."
+   },
+   {
+    "terim": "Tobramisin",
+    "aciklama": "Özellikle Pseudomonas enfeksiyonlarında etkili aminoglikozid."
+   }
+  ],
+  "kodlama": "Aminoglikozid = Ototoksisite ve Nefrotoksisite.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-1A4601E7",
+  "anki_guid": "H[x.K+Q[Dl",
+  "upstream_nid": 1793897531216,
+  "status": "raw",
+  "text": "Aminoglikozid grubu antibiyotikler bakterisidal etki gösterirler ve {{c1::bakteriyostatik::Etki Tipi}} değildirler.",
+  "spot": "30S ribozoma geri dönüşsüz bağlanarak protein sentezini bozan ve hücreyi öldüren antibiyotiktir.",
+  "ayirici": [
+   {
+    "terim": "Tetrasiklinler",
+    "aciklama": "30S'e bağlanarak tRNA girişini engelleyen bakteriyostatik etkili ilaçlardır."
+   },
+   {
+    "terim": "Makrolidler",
+    "aciklama": "50S alt birimine bağlanarak translokasyonu önleyen bakteriyostatik antibiyotiklerdir."
+   }
+  ],
+  "kodlama": "Aminoglikozidler = Sidal etki için 30S'e sıkıca yapışır.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-6655F3E0",
+  "anki_guid": "K?#6Ny5a1H",
+  "upstream_nid": 1793897670424,
+  "status": "raw",
+  "text": "Kanabinoid CB1 reseptör aktivasyonu, presinaptik bölgede {{c1::glutamat::Nörotransmitter}} salınımını inhibe ederek etki gösterir.",
+  "spot": "Gi proteinleri üzerinden adenilat siklazı inhibe ederler.",
+  "ayirici": [
+   {
+    "terim": "CB1",
+    "aciklama": "Santral sinir sistemi ağırlıklı"
+   },
+   {
+    "terim": "CB2",
+    "aciklama": "Periferik immün sistem ağırlıklı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-A14FC334",
+  "anki_guid": "g:O8Sk/U{A",
+  "upstream_nid": 1793897695145,
+  "status": "raw",
+  "text": "Kistik fibroziste CFTR proteininin kanal aktivitesini artıran ve mutasyonun fonksiyonel düzeltilmesini sağlayan ilaç {{c1::İvakaftor::Pediatrik sendrom / Bulgular}} molekülüdür.",
+  "spot": "CFTR kanalının açık kalma süresini uzatarak klorür transportunu iyileştirir.",
+  "ayirici": [
+   {
+    "terim": "Gaucher",
+    "aciklama": "Enzim replasman tedavisi"
+   },
+   {
+    "terim": "Hemofili A",
+    "aciklama": "Faktör replasmanı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-A051DF5D",
+  "anki_guid": "sT.olBm|}O",
+  "upstream_nid": 1793897735584,
+  "status": "raw",
+  "text": "Sulfonamidler, folat sentezini inhibe ederek birçok bakteriye etki etse de {{c1::Rickettsia::Mikroorganizma}} türlerine karşı etkisizdir.",
+  "spot": "Sulfonamidler bu bakterilerin üremesini hızlandırabilir, bu yüzden tedavide kesinlikle kontrendike kabul edilirler.",
+  "ayirici": [
+   {
+    "terim": "Doksisiklin",
+    "aciklama": "Rickettsia enfeksiyonlarında (Riketsiyoz) ilk tercih edilen, protein sentez inhibitörü antibiyotiktir."
+   },
+   {
+    "terim": "Kloramfenikol",
+    "aciklama": "Gebelerde veya doksisiklin kontrendike olduğunda Rickettsia tedavisinde kullanılan alternatif ajandır."
+   }
+  ],
+  "kodlama": "Sulfonamid + Rickettsia = Bakteriyi besler, tabloyu ağırlaştırır.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-03B56818",
+  "anki_guid": "irH^M<J/dC",
+  "upstream_nid": 1793897735597,
+  "status": "raw",
+  "text": "Tigesiklin, metisiline dirençli Staphylococcus aureus (MRSA) enfeksiyonlarında protein sentezini inhibe ederek kullanılan bir {{c1::glisilsiklin::İlaç Sınıfı}} antibiyotiktir.",
+  "spot": "30S ribozomal alt birime bağlanarak protein sentezini durdurur.",
+  "ayirici": [
+   {
+    "terim": "Dalbavansin",
+    "aciklama": "Glikopeptid türevi."
+   },
+   {
+    "terim": "Seftriakson",
+    "aciklama": "MRSA'ya etkisizdir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::02_Gram_Pozitif_Bakteriler::01_Staphylococcus_ve_Streptococcus_Türleri",
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-8736C07E",
+  "anki_guid": "s-##F4Pw5/",
+  "upstream_nid": 1793897868885,
+  "status": "raw",
+  "text": "Aminoglikozidler, bakteriyel ribozomun {{c1::30S::Ribozom alt birimi}} alt birimine irreversibl bağlanarak protein sentezini durdurur.",
+  "spot": "Bakterisidal etki, protein sentezi inhibisyonu.",
+  "ayirici": [
+   {
+    "terim": "Nefrotoksisite",
+    "aciklama": "En önemli doz bağımlı yan etki"
+   },
+   {
+    "terim": "Ototoksisite",
+    "aciklama": "Geri dönüşümsüz işitme kaybı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::06_Kan_ve_İmmün_Sistem_Fizyolojisi::02_Trombositler_Hemostaz_Koagülasyon_ve_Fibrinoliz",
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-03C24771",
+  "anki_guid": "sPg+VX~GcQ",
+  "upstream_nid": 1793897880925,
+  "status": "raw",
+  "text": "Tüberküloz tedavisi alan bir hastada gelişen artralji ve eklem ağrılarının en olası nedeni {{c1::pirazinamid::Pediatrik sendrom / Bulgular}} kullanımıdır.",
+  "spot": "Ürik asit atılımını inhibe ederek hiperürisemiye ve buna bağlı artraljiye yol açar.",
+  "ayirici": [
+   {
+    "terim": "İzoniazid",
+    "aciklama": "Periferik nöropati."
+   },
+   {
+    "terim": "Etambutol",
+    "aciklama": "Optik nörit."
+   }
+  ],
+  "kodlama": "Pirazinamid = Hiperürisemi = Artralji.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-E4B2B11F",
+  "anki_guid": "lzUJm&Pr0L",
+  "upstream_nid": 1793897939115,
+  "status": "raw",
+  "text": "PDE-5 inhibitörleri, {{c1::nitrovazodilatörler::İlaç Grubu}} ile birlikte kullanıldığında şiddetli hipotansiyona yol açabilir.",
+  "spot": "PDE-5 inhibitörleri cGMP yıkımını engelleyerek nitratların hipotansif etkisini şiddetlendirir.",
+  "ayirici": [
+   {
+    "terim": "Nitratlar",
+    "aciklama": "Nitrik oksit artışıyla vazodilatasyon yapar."
+   },
+   {
+    "terim": "Alfa-blokerler",
+    "aciklama": "Postural hipotansiyon riskini artıran diğer ilaç grubudur."
+   }
+  ],
+  "kodlama": "Nitrat + PDE5i = Ölümcül hipotansiyon riski.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-20B4AC26",
+  "anki_guid": "uQ^.e~VtV-",
+  "upstream_nid": 1793897939128,
+  "status": "raw",
+  "text": "Makrolid grubu antibiyotikler arasında motilin reseptörlerini aktive ederek gastrointestinal motiliteyi artıran ajan {{c1::Eritromisin::İlaç / Reseptör / Etki}} iken, daha az gastrointestinal yan etkiye sahip olan ve daha uzun yarı ömürlü türev {{c2::Azitromisin::İlaç / Reseptör / Etki}}tir.",
+  "spot": "Eritromisin, motilin reseptörlerini uyararak mide boşalmasını hızlandıran prokinetik etkili bir makrolid antibiyotiktir.",
+  "ayirici": [
+   {
+    "terim": "Eritromisin",
+    "aciklama": "En güçlü motilin agonisti, kısa yarı ömürlü, çok yan etkili."
+   },
+   {
+    "terim": "Azitromisin",
+    "aciklama": "Uzun yarı ömürlü, doku penetrasyonu yüksek, daha az gastrointestinal yan etki."
+   },
+   {
+    "terim": "Klaritromisin",
+    "aciklama": "H. pylori eradikasyonunda tercih edilen, sitokrom P450 enzimlerini en çok inhibe eden."
+   }
+  ],
+  "kodlama": "Eritromisin = 'Eri' (Eriyen/Hareket eden) mide.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-475B5378",
+  "anki_guid": "Q+^9)RawO?",
+  "upstream_nid": 1793897939142,
+  "status": "raw",
+  "text": "Aminoglikozid grubu antibiyotikler arasında nefrotoksisite riski en düşük olan ve böbrek yetmezliğinde doz ayarlaması daha esnek olan ajan {{c1::Netilmisin::İlaç / Reseptör / Etki}} iken, en ototoksik olan ajan {{c2::Streptomisin::İlaç / Reseptör / Etki}}tir.",
+  "spot": "Aminoglikozidler, protein sentezini inhibe eden ancak nefrotoksisite ve ototoksisite riski taşıyan bakterisidal antibiyotiklerdir.",
+  "ayirici": [
+   {
+    "terim": "Streptomisin",
+    "aciklama": "En ototoksik, tüberküloz ve tularemi tedavisinde kullanılır."
+   },
+   {
+    "terim": "Gentamisin",
+    "aciklama": "En nefrotoksik, gram negatif sepsiste ilk seçenek."
+   },
+   {
+    "terim": "Amikasin",
+    "aciklama": "En geniş spektrumlu, dirençli suşlarda tercih edilir."
+   },
+   {
+    "terim": "Netilmisin",
+    "aciklama": "Nefrotoksisitesi en düşük aminoglikozid."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-6BAF13CA",
+  "anki_guid": "PX9N+s=s,u",
+  "upstream_nid": 1793897965382,
+  "status": "raw",
+  "text": "Kompleman sisteminin terminal aşamasını (C5) inhibe ederek intravasküler hemolizi durduran {{c1::Ekulizumab::Monoklonal Antikor}}, paroksismal nokturnal hemoglobinüri tedavisinde kullanılır.",
+  "spot": "Ekulizumab, kompleman aktivasyonunu durdurarak eritrosit yıkımını engeller.",
+  "ayirici": [
+   {
+    "terim": "Herediter Sferositoz",
+    "aciklama": "Membran defekti vardır, splenektomi yapılır."
+   },
+   {
+    "terim": "G6PD Eksikliği",
+    "aciklama": "Oksidatif stresle hemoliz gelişir."
+   }
+  ],
+  "kodlama": "Ekulizumab = C5'i 'Eku' (etkisiz) hale getirir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-22BF3B08",
+  "anki_guid": "F86qCI=3V$",
+  "upstream_nid": 1793898045767,
+  "status": "raw",
+  "text": "Folik asit sentezini inhibe eden ancak PABA analoğu olmayan antibiyotik {{c1::trimetoprim::İlaç grubu}}dir.",
+  "spot": "Trimetoprim dihidrofolat redüktaz enzimini inhibe ederek folik asit sentezini durdurur.",
+  "ayirici": [
+   {
+    "terim": "Sülfonamidler",
+    "aciklama": "PABA analoğu olup dihidropteroat sentetazı inhibe eder."
+   },
+   {
+    "terim": "Metotreksat",
+    "aciklama": "İnsan dihidrofolat redüktazını inhibe eden antimetabolittir."
+   }
+  ],
+  "kodlama": "Trimetoprim = DHF redüktaz inhibitörü.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-337B18E7",
+  "anki_guid": "KXv7%x&z3h",
+  "upstream_nid": 1793898265272,
+  "status": "raw",
+  "text": "Penisilin alerjisi olan Listeria menenjitli hastalarda alternatif olarak kullanılan antibiyotik {{c1::Trimetoprim-sulfametoksazol::İlaç / Reseptör / Etki}}'dır.",
+  "spot": "Listeria monocytogenes, sefalosporinlere doğal dirençlidir.",
+  "ayirici": [
+   {
+    "terim": "Ampisilin",
+    "aciklama": "İlk tercih (alerji yoksa)"
+   },
+   {
+    "terim": "Vankomisin",
+    "aciklama": "Listeria için etkisizdir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::02_Gram_Pozitif_Bakteriler::02_Enterococcus_Bacillus_Clostridium_Corynebacterium_ve_Listeria",
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-C19577D5",
+  "anki_guid": "P|&)&HYB2h",
+  "upstream_nid": 1793898539230,
+  "status": "raw",
+  "text": "Tigesiklin, geniş spektrumlu bir glisilsiklin antibiyotik olmasına rağmen {{c1::Pseudomonas aeruginosa::İlaç / Reseptör / Etki}} türlerine karşı doğal direnç nedeniyle etkisizdir.",
+  "spot": "Ribozomal 30S alt birimine bağlanarak protein sentezini inhibe eder.",
+  "ayirici": [
+   {
+    "terim": "S. aureus",
+    "aciklama": "Tigesiklin ile tedavi edilebilir"
+   },
+   {
+    "terim": "Acinetobacter",
+    "aciklama": "Tigesiklin spektrumunda yer alır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::03_Gram_Negatif_Bakteriler_Mikobakteriler_ve_Spiroketler::02_Enterobacterales_Vibrio_Campylobacter_Helicobacter_ve_Pseudomonas",
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-78F2D046",
+  "anki_guid": "BM|m>G2#v<",
+  "upstream_nid": 1793898599295,
+  "status": "raw",
+  "text": "Puerperal endometrit tedavisinde emziren annelerde ilk tercih edilen parenteral antibiyotik kombinasyonu {{c1::klindamisin ve gentamisin::Fizyolojik mekanizma / Yapı}} ikilisidir.",
+  "spot": "Klindamisin anaerobik bakterilere, gentamisin ise gram negatiflere etkili olup kombine edildiğinde geniş spektrumlu tedavi sağlar.",
+  "ayirici": [
+   {
+    "terim": "Gentamisin",
+    "aciklama": "Gram negatif etkili aminoglikozid."
+   },
+   {
+    "terim": "Amikasin",
+    "aciklama": "Dirençli gram negatiflerde kullanılan aminoglikozid."
+   },
+   {
+    "terim": "Streptomisin",
+    "aciklama": "Tüberküloz tedavisinde kullanılan aminoglikozid."
+   }
+  ],
+  "kodlama": "Klindamisin (Anaerob) + Gentamisin (Gram negatif) = Sinerji.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-76BD4470",
+  "anki_guid": "I)u$4PqX5&",
+  "upstream_nid": 1793898752384,
+  "status": "raw",
+  "text": "QT uzaması ve Torsades de pointes riski taşıyan, 50S ribozom alt birimine bağlanan makrolid {{c1::azitromisin::İlaç / Reseptör / Etki}} iken, benzer yan etki profiline sahip ketolid grubu ajan {{c2::telitromisin::İlaç / Reseptör / Etki}}'dir.",
+  "spot": "Makrolidler, bakteriyel protein sentezini 50S ribozomal alt birimine bağlanarak translokasyonu engelleyip durdurur.",
+  "ayirici": [
+   {
+    "terim": "Azitromisin",
+    "aciklama": "Uzun yarı ömürlü, doku penetrasyonu yüksek, QT uzaması riski taşıyan makroliddir."
+   },
+   {
+    "terim": "Klaritromisin",
+    "aciklama": "CYP3A4 enzimini güçlü inhibe eden, gastrointestinal yan etkileri belirgin makroliddir."
+   },
+   {
+    "terim": "Eritromisin",
+    "aciklama": "En eski makrolid, motilin reseptörlerini aktive ederek ciddi mide kramplarına yol açar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-0F1DBA9B",
+  "anki_guid": "JYqHx:+/H~",
+  "upstream_nid": 1793917255441,
+  "status": "raw",
+  "text": "Prokaryotik 50S ribozomal alt birimindeki peptidil transferaz aktivitesini inhibe eden antibiyotik {{c1::kloramfenikol::Antibiyotik}}tir.",
+  "spot": "Kloramfenikol, 50S ribozom alt birimindeki peptidil transferaz aktivitesini inhibe ederek zincir uzamasını durdurur.",
+  "ayirici": [
+   {
+    "terim": "Klindamisin",
+    "aciklama": "50S'e bağlanıp translokasyonu engeller."
+   },
+   {
+    "terim": "Eritromisin",
+    "aciklama": "50S'e bağlanıp translokasyonu engeller."
+   }
+  ],
+  "kodlama": "Kloramfenikol = 50S = Peptidil transferaz",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-A5BD0CB1",
+  "anki_guid": "t`u3s|kGki",
+  "upstream_nid": 1793917975581,
+  "status": "raw",
+  "text": "Anaerob metabolizmaya sahip mikroorganizmalarda toksik ara ürünler oluşturarak DNA hasarı yapan ilaç {{c1::Metronidazol::Mikroorganizma / Virülans / Tanı}}'dir.",
+  "spot": "Redüksiyon sonrası oluşan radikaller DNA sarmalını kırar.",
+  "ayirici": [
+   {
+    "terim": "Metronidazol",
+    "aciklama": "Anaerobik bakterilere ve protozoalara etkilidir."
+   },
+   {
+    "terim": "Tinidazol",
+    "aciklama": "Benzer mekanizmaya sahiptir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-771F2966",
+  "anki_guid": "J0U;xTiyGV",
+  "upstream_nid": 1793917975615,
+  "status": "raw",
+  "text": "Bakteriyel folat sentezini inhibe eden, sülfonamid ve trimetoprim kombinasyonu ile çalışan ajan {{c1::Ko-trimoksazol::Mikroorganizma / Virülans / Tanı}}'dir.",
+  "spot": "Dihidrofolat redüktaz ve dihidropteroat sentetaz enzimlerini bloke eder.",
+  "ayirici": [
+   {
+    "terim": "Sülfonamidler",
+    "aciklama": "Dihidropteroat sentetazı inhibe eder."
+   },
+   {
+    "terim": "Trimetoprim",
+    "aciklama": "Dihidrofolat redüktazı inhibe eder."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-AC5442EA",
+  "anki_guid": "J9sF$}W?gY",
+  "upstream_nid": 1793917975648,
+  "status": "raw",
+  "text": "Tigesiklin, ribozomun {{c1::30S::Ribozom alt birimi}} alt birimine bağlanarak protein sentezini inhibe eden bir glisilsiklin türevidir.",
+  "spot": "Tetrasiklinlere dirençli bakterilerde bile etkinliğini korur.",
+  "ayirici": [
+   {
+    "terim": "Tigesiklin",
+    "aciklama": "MRSA ve VRE'ye etkilidir."
+   },
+   {
+    "terim": "Pseudomonas",
+    "aciklama": "Tigesiklinin spektrumunda yer almaz."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::02_Hücre_Organelleri_Hücre_İskeleti_ve_Hücre_Döngüsü",
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-EECDB81A",
+  "anki_guid": "pOtJKI-kM9",
+  "upstream_nid": 1793918021863,
+  "status": "raw",
+  "text": "Linezolid, bakteriyel protein sentezinin {{c1::başlangıç kompleksi::Biyolojik Süreç}} oluşumunu engelleyerek etki gösteren bir oksazolidinon türevidir.",
+  "spot": "Linezolid 50S ribozomal alt birime bağlanarak protein sentezinin başlangıç aşamasını durdurur.",
+  "ayirici": [
+   {
+    "terim": "Aminoglikozidler",
+    "aciklama": "30S alt birime bağlanarak etki eder."
+   },
+   {
+    "terim": "Makrolidler",
+    "aciklama": "50S alt birime bağlanarak translokasyonu engeller."
+   }
+  ],
+  "kodlama": "Linezolid = Başlangıç kompleksi, 50S inhibisyonu.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::06_Kan_ve_İmmün_Sistem_Fizyolojisi::02_Trombositler_Hemostaz_Koagülasyon_ve_Fibrinoliz",
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-8D78C708",
+  "anki_guid": "l4OX;Sg]eb",
+  "upstream_nid": 1793918072221,
+  "status": "raw",
+  "text": "Linezolid, {{c1::protein sentezi::Metabolik yol}} aşamasında 50S ribozomal alt birime bağlanarak etki gösteren bir oksazolidinon türevidir.",
+  "spot": "Bakteriyostatik etki gösterir ve özellikle gram pozitif dirençli enfeksiyonlarda tercih edilir.",
+  "ayirici": [
+   {
+    "terim": "Linezolid",
+    "aciklama": "Protein sentez inhibitörüdür."
+   },
+   {
+    "terim": "Hedef",
+    "aciklama": "50S ribozom alt birimi."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::06_Kan_ve_İmmün_Sistem_Fizyolojisi::02_Trombositler_Hemostaz_Koagülasyon_ve_Fibrinoliz",
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-3FDE0982",
+  "anki_guid": "J&t.o#6EN}",
+  "upstream_nid": 1793918215649,
+  "status": "raw",
+  "text": "Difteri taşıyıcılığının eradikasyonunda ve bulaşın önlenmesinde ilk tercih edilen antibiyotik {{c1::eritromisin::Mikroorganizma / Virülans / Tanı}}'dir.",
+  "spot": "Eritromisin, difteri toksini üreten bakterilerin protein sentezini durdurarak taşıyıcılığı ve bulaşmayı hızlıca sonlandırır.",
+  "ayirici": [
+   {
+    "terim": "Eritromisin",
+    "aciklama": "Difteri taşıyıcılığında ilk tercih edilen makrolid grubu antibiyotiktir."
+   },
+   {
+    "terim": "Azitromisin",
+    "aciklama": "Uzun yarı ömrü nedeniyle uyum sorunu olan hastalarda alternatif makroliddir."
+   },
+   {
+    "terim": "Klaritromisin",
+    "aciklama": "H. pylori eradikasyonunda kullanılan, güçlü enzim inhibitörü makroliddir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::02_Gram_Pozitif_Bakteriler::02_Enterococcus_Bacillus_Clostridium_Corynebacterium_ve_Listeria",
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-01E66D58",
+  "anki_guid": "Ox4Cw)Kx{#",
+  "upstream_nid": 1793918307068,
+  "status": "raw",
+  "text": "Prostatit olgularında, özellikle kronik seyirli olanlarda {{c1::florokinolonlar::Mikroorganizma / Virülans / Tanı}} prostat dokusuna iyi penetre oldukları için ilk tercih edilir.",
+  "spot": "Florokinolonlar yüksek doku penetrasyonu sayesinde prostat dokusunda etkili konsantrasyonlara kolayca ulaşabilmektedir.",
+  "ayirici": [
+   {
+    "terim": "TMP-SMX",
+    "aciklama": "Prostatit tedavisinde ikinci basamak veya alternatif seçenek olarak kullanılır."
+   },
+   {
+    "terim": "Doksisiklin",
+    "aciklama": "Kronik prostatit tedavisinde atipik etkenlere karşı tercih edilebilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-BE869F93",
+  "anki_guid": "xB2n(Z:sUh",
+  "upstream_nid": 1793918737229,
+  "status": "raw",
+  "text": "Veteriner hekimlerin kazara Brucella canlı aşı suşlarına maruz kalması (iğne batması veya göze sıçrama) sonrasında önerilen standart profilaksi rejimi {{c1::Doksisiklin ve rifampisin::Mikroorganizma / Virülans / Tanı}} kombinasyonudur.",
+  "spot": "Canlı aşı suşlarının konakta enfeksiyon başlatmasını önlemek amacıyla 6 hafta boyunca iki ilaçla profilaksi uygulanır.",
+  "ayirici": [
+   {
+    "terim": "Süre",
+    "aciklama": "En az 6 hafta profilaktik tedavi"
+   },
+   {
+    "terim": "Rejim",
+    "aciklama": "Doksisiklin + Rifampisin"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::03_Gram_Negatif_Bakteriler_Mikobakteriler_ve_Spiroketler::01_Neisseria_Haemophilus_Bordetella_Brucella_ve_Zoonozlar",
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-F2045769",
+  "anki_guid": "P[+0=]^NE#",
+  "upstream_nid": 1793918815281,
+  "status": "raw",
+  "text": "Tularemi tedavisinde ilk seçenek olan, ototoksisite ve nefrotoksisite riski yüksek aminoglikozit {{c1::streptomisin::İlaç / Reseptör / Etki}} iken, benzer endikasyonda kullanılan tetrasiklin grubu ajan {{c2::doksisiklin::İlaç / Reseptör / Etki}}'dir.",
+  "spot": "Streptomisin protein sentezini 30S alt birimine bağlanarak inhibe eden bakterisidal bir antibiyotiktir.",
+  "ayirici": [
+   {
+    "terim": "Streptomisin",
+    "aciklama": "Tularemi ve veba tedavisinde ilk seçenek aminoglikozit."
+   },
+   {
+    "terim": "Gentamisin",
+    "aciklama": "Geniş spektrumlu, hastane enfeksiyonlarında sık kullanılan aminoglikozit."
+   },
+   {
+    "terim": "Amikasin",
+    "aciklama": "En geniş spektrumlu, dirençli suşlara etkili aminoglikozit."
+   },
+   {
+    "terim": "Neomisin",
+    "aciklama": "Sadece lokal veya oral (barsak hazırlığı) kullanılan toksik aminoglikozit."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-830922EA",
+  "anki_guid": "r^J{ZUwYVS",
+  "upstream_nid": 1793918881596,
+  "status": "raw",
+  "text": "Kedi tırmığı hastalığının sebep olduğu subakut rejyonel lenfadenit tablolarının tedavisinde ve basiller anjiyomatoz kontrolünde ilk tercih edilen ajan {{c1::Doksisiklin::Antibiyotik}} olarak bilinir.",
+  "spot": "Hücre içi patojene karşı yüksek penetrasyon sağlayan tetrasiklin grubu antibiyotikler tercih edilir.",
+  "ayirici": [
+   {
+    "terim": "Doksisiklin",
+    "aciklama": "Hücre içine mükemmel penetre olur ve rickettsia/bartonella tedavisinde altın standarttır."
+   },
+   {
+    "terim": "Penisilinler",
+    "aciklama": "Hücre dışı duvar sentezini inhibe ettikleri için Bartonella lenfadenitinde yetersiz kalabilirler."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::03_Gram_Negatif_Bakteriler_Mikobakteriler_ve_Spiroketler::01_Neisseria_Haemophilus_Bordetella_Brucella_ve_Zoonozlar",
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-ECC69CE7",
+  "anki_guid": "BBDzHRiBvJ",
+  "upstream_nid": 1793919002897,
+  "status": "raw",
+  "text": "Özellikle asidik ortamlarda (intrasellüler makrofaj içinde) güçlü bakterisidal etki gösteren ve en önemli yan etkisi hiperürisemi (gut) ile hepatotoksisite olan antitüberküloz ilaç {{c1::pirazinamid::Mikroorganizma / Virülans / Tanı}}'dir.",
+  "spot": "Bakteriyel pirazinamidaz enzimi vasıtasıyla pirazinoik aside dönüştürülerek aktifleşir. Böbreklerde ürik asit atılımını yarışmalı olarak inhibe ederek ürik asit düzeyini yükseltir.",
+  "ayirici": [
+   {
+    "terim": "Pirazinamid",
+    "aciklama": "Hücre içi asidik ortamlarda (fagolizozom içinde) en yüksek aktiviteye sahip ilaçtır."
+   },
+   {
+    "terim": "Hiperürisemi",
+    "aciklama": "Gut artriti olan hastalarda atakları tetikleyebilir."
+   }
+  ],
+  "kodlama": "P = Pirazinamid = Pürin (Ürik asit)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-35D71367",
+  "anki_guid": "DARR}&P,RB",
+  "upstream_nid": 1793919175757,
+  "status": "raw",
+  "text": "Klamidya enfeksiyonlarının tedavisinde hücresel protein sentezini hedefleyen makrolidler veya {{c1::tetrasiklinler::İlaç sınıfı}} tercih edilmektedir.",
+  "spot": "Hücre içi yerleşimli oldukları için konak hücre membranını geçebilen ve bakteriyel ribozomal alt ünitelere bağlanarak protein sentezini inhibe eden lipofilik ilaçlar kullanılır.",
+  "ayirici": [
+   {
+    "terim": "Makrolidler / Tetrasiklinler",
+    "aciklama": "Klamidya gibi hücre içi bakterilerde ilk tercih"
+   },
+   {
+    "terim": "Beta-laktamlar",
+    "aciklama": "Klamidyalara karşı etkisizdir (hücre duvarı hedefleri yetersizdir)"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::06_Kan_ve_İmmün_Sistem_Fizyolojisi::02_Trombositler_Hemostaz_Koagülasyon_ve_Fibrinoliz",
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-30A9FB50",
+  "anki_guid": "mU}=xy7Tc7",
+  "upstream_nid": 1793952701723,
+  "status": "raw",
+  "text": "Kalsiyum şelasyonu yaparak fötusta kemik gelişim bozukluğu ve diş renk değişikliğine yol açtığı için gebelikte sıtma profilaksisinde kontrendike olan ilaç {{c1::doksisiklin::Mikroorganizma / Virülans / Tanı}}dir.",
+  "spot": "Doksisiklin kalsiyumla şelasyon yaparak fötusta kemik ve diş gelişimini bozduğu için gebelerde kullanılmaz.",
+  "ayirici": [
+   {
+    "terim": "Klorokin",
+    "aciklama": "Gebelerde sıtma profilaksisi ve tedavisinde güvenli kabul edilir."
+   },
+   {
+    "terim": "Meflokin",
+    "aciklama": "Gebeliğin ikinci ve üçüncü trimesterinde profilakside kullanılabilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-06674607",
+  "anki_guid": "pWv`F3j7|,",
+  "upstream_nid": 1793952841938,
+  "status": "raw",
+  "text": "Yağlı ve kötü kokulu ishal ile karakterize giardiyazis tedavisinde ilk sırada tercih edilen ve trofozoitlerin DNA yapısını hasara uğratarak etki gösteren antiparaziter ilaç {{c1::metronidazol::Mikroorganizma / Virülans / Tanı}}dir.",
+  "spot": "Metronidazol, anaerobik protozoonların hücre içi elektron transport sistemleriyle indirgenerek reaktif nitro radikalleri oluşturur ve DNA'yı parçalar.",
+  "ayirici": [
+   {
+    "terim": "Metronidazol",
+    "aciklama": "Giardia, Trichomonas ve Entamoeba tedavisinde ilk tercihtir."
+   },
+   {
+    "terim": "Nitazoksanit",
+    "aciklama": "Kriptosporidiyozis ve giardiyaziste alternatif bir seçenektir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-AD51F734",
+  "anki_guid": "uFa.^gxccr",
+  "upstream_nid": 1793952940166,
+  "status": "raw",
+  "text": "Metronidazol ve türevleri olan {{c1::5-nitroimidazol::İlaç grubu}} grubu ilaçlar, anaerobik mikroorganizmaların DNA'sına bağlanarak etki gösterir.",
+  "spot": "İlaç, anaerobik ortamda aktifleşerek DNA zincirlerinde kırılmalara ve hücre ölümüne neden olur.",
+  "ayirici": [
+   {
+    "terim": "Tinidazol",
+    "aciklama": "Daha uzun yarı ömürlü benzer bir nitroimidazol türevidir."
+   },
+   {
+    "terim": "Ornidazol",
+    "aciklama": "Benzer etki mekanizmasına sahip diğer bir nitroimidazol türevidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-DBC93B5B",
+  "anki_guid": "j1/V]YQbZ+",
+  "upstream_nid": 1793959111255,
+  "status": "raw",
+  "text": "Bir ilacın plasental bariyeri kolayca geçerek fetüse ulaşmasını zorlaştıran en önemli plazma parametresi ilacın {{c1::proteinlere yüksek oranda bağlanması::Plazma Parametresi}}'dir.",
+  "spot": "Plasentadan sadece serbest (bağlanmamış), lipofilik ve non-iyonize ilaç molekülleri pasif difüzyonla geçebilir. Plazma proteinine bağlı form geçemez.",
+  "ayirici": [
+   {
+    "terim": "Geçişi Kolaylaştıranlar",
+    "aciklama": "Yüksek lipofilisite, küçük moleküler ağırlık, düşük iyonizasyon"
+   },
+   {
+    "terim": "Geçişi Kısıtlayanlar",
+    "aciklama": "Yüksek protein bağlanması, büyük molekül boyutu, iyonize yapı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-01FED6C4",
+  "anki_guid": "O3v7+R&~;X",
+  "upstream_nid": 1793959199938,
+  "status": "raw",
+  "text": "Glomerüler filtrasyon ile atılan ilaçlar için {{c1::plazma proteinlerine bağlanma::Fizyolojik Süreç}} filtrasyon hızını sınırlayan temel faktördür.",
+  "spot": "Sadece serbest ilaç molekülleri glomerüler membrandan geçebilir.",
+  "ayirici": [
+   {
+    "terim": "Pasif difüzyon",
+    "aciklama": "Filtrasyon mekanizması"
+   },
+   {
+    "terim": "Protein bağı",
+    "aciklama": "Filtrasyon kısıtlayıcısı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-D2830917",
+  "anki_guid": "d?w.I81ZE=",
+  "upstream_nid": 1793959258001,
+  "status": "raw",
+  "text": "Glukokortikoidlerin etkilerinin ortaya çıkması için gen transkripsiyonu ve protein sentezi gerektiğinden, klinik yanıt {{c1::gecikmeli::Farmakodinamik özellik}} olarak gözlenir.",
+  "spot": "Glukokortikoidler nükleer reseptörlere bağlanarak spesifik gen bölgelerini modüle ederler.",
+  "ayirici": [
+   {
+    "terim": "İyon kanalları",
+    "aciklama": "Milisaniyeler içinde yanıt"
+   },
+   {
+    "terim": "G proteinli reseptörler",
+    "aciklama": "Saniyeler içinde yanıt"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-F4835489",
+  "anki_guid": "dNrWWM9deM",
+  "upstream_nid": 1793959631572,
+  "status": "raw",
+  "text": "Diyabetik nefropatisi olan ve proteinürisi saptanan hastalarda, böbrek koruyucu etkisi nedeniyle ilk tercih edilmesi gereken antihipertansif grup {{c1::ACE inhibitörleri::İlaç grubu}} veya {{c2::ARB::İlaç grubu}} sınıfıdır.",
+  "spot": "Efferent arteriyol dilatasyonu ile intraglomerüler basıncı düşürerek proteinüriyi azaltırlar.",
+  "ayirici": [
+   {
+    "terim": "ACE inhibitörleri",
+    "aciklama": "Bradikinin birikimi ile öksürük yapabilirler."
+   },
+   {
+    "terim": "ARB",
+    "aciklama": "Bradikinin metabolizmasını etkilemezler, öksürük yapmazlar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-1F9D8794",
+  "anki_guid": "h)WfbeF#Q*",
+  "upstream_nid": 1793959923345,
+  "status": "raw",
+  "text": "Oral antikoagülan tedavisinin etkisini potansiyelize eden, yani yıkımını yavaşlatan veya sentezini baskılayan {{c1::metronidazol::İlaç / Reseptör / Etki}}, CYP inhibitörü olarak görev yapar.",
+  "spot": "P450 enzim sisteminin baskılanması aktif molekül konsantrasyonunu artırarak kanama riskini tetikler.",
+  "ayirici": [
+   {
+    "terim": "Enzim İnhibitörleri",
+    "aciklama": "Etkiyi artırır"
+   },
+   {
+    "terim": "Enzim İndükleyicileri",
+    "aciklama": "Etkiyi azaltır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-79F5C013",
+  "anki_guid": "0mN=t3W=E",
+  "upstream_nid": 1793959955712,
+  "status": "raw",
+  "text": "Eritrosit yapımını uyaran rekombinant eritropoetin tedavisinin en sık görülen klinik advers etkisi {{c1::hipertansiyon::Kardiyovasküler yan etki}} tablosudur.",
+  "spot": "Eritropoetin, kan viskozitesini ve periferik vasküler direncizi artırarak kan basıncının yükselmesine neden olabilir.",
+  "ayirici": [
+   {
+    "terim": "G-CSF",
+    "aciklama": "Nötropeni tedavisinde kullanılır."
+   },
+   {
+    "terim": "Trombopoetin",
+    "aciklama": "Trombosit üretimini uyarır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-86C25ECD",
+  "anki_guid": "CoEp<88p1%",
+  "upstream_nid": 1793960883324,
+  "status": "raw",
+  "text": "Difteride toksinin etkisini nötralize etmek için {{c1::antitoksin::İlaç / Reseptör / Etki}} uygulanırken, bakteriyel eradikasyon için penisilin veya eritromisin tercih edilir.",
+  "spot": "Difteride asıl mortalite nedeni toksin olduğu için antitoksin tedavisi hayati önem taşır.",
+  "ayirici": [
+   {
+    "terim": "Eritromisin",
+    "aciklama": "Penisilin alerjisi olanlarda ilk seçenektir."
+   },
+   {
+    "terim": "Penisilin",
+    "aciklama": "Bakteriyel yükü azaltmak için kullanılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::02_Gram_Pozitif_Bakteriler::02_Enterococcus_Bacillus_Clostridium_Corynebacterium_ve_Listeria",
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-98C367D3",
+  "anki_guid": "n5i/0$%<%=",
+  "upstream_nid": 1793960883364,
+  "status": "raw",
+  "text": "Kolera tedavisinde sıvı ve elektrolit dengesinin sağlanmasının yanı sıra, {{c1::tetrasiklin::İlaç / Reseptör / Etki}} grubu antibiyotikler bakteriyel yükü azaltmak için kullanılır.",
+  "spot": "Tetrasiklinler, 30S ribozomal alt birimine bağlanarak bakteriyel protein sentezini inhibe ederler.",
+  "ayirici": [
+   {
+    "terim": "Doksisiklin",
+    "aciklama": "Böbrek yetmezliğinde doz ayarı gerektirmeyen tetrasiklin."
+   },
+   {
+    "terim": "Minosiklin",
+    "aciklama": "Vestibüler yan etkileri en sık görülen tetrasiklin."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-34051DDA",
+  "anki_guid": "pgALOY]te_",
+  "upstream_nid": 1793960943199,
+  "status": "raw",
+  "text": "{{c1::Tetrasiklinler::İlaç grubu}}, ribozomun {{c2::30S::Ribozomal alt birim}} alt birimine bağlanarak aminoaçil t-RNA'nın akseptör noktasına girişini engeller.",
+  "spot": "Protein sentezini ribozomal düzeyde bloke ederler.",
+  "ayirici": [
+   {
+    "terim": "Aminoglikozidler",
+    "aciklama": "30S alt birimine bağlanır ancak bakterisidaldir."
+   },
+   {
+    "terim": "Makrolidler",
+    "aciklama": "50S alt birimine bağlanır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::02_Hücre_Organelleri_Hücre_İskeleti_ve_Hücre_Döngüsü",
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-496F4D83",
+  "anki_guid": "iZ?Z~>i:h%",
+  "upstream_nid": 1793960943227,
+  "status": "raw",
+  "text": "{{c1::Tetrasiklinler::İlaç grubu}}, kalsiyum, magnezyum ve alüminyum gibi {{c2::iki değerlikli katyonlar::Kimyasal yapı}} ile şelat oluşturarak oral biyoyararlanımları azalır.",
+  "spot": "Tetrasiklinler, katyonlarla şelat oluşturarak emilimleri bozulan geniş spektrumlu antibiyotiklerdir.",
+  "ayirici": [
+   {
+    "terim": "Florokinolonlar",
+    "aciklama": "Katyonlarla şelat oluşturup emilimi azalan diğer grup."
+   },
+   {
+    "terim": "Makrolidler",
+    "aciklama": "Katyonlarla etkileşimi olmayan protein sentez inhibitörleri."
+   }
+  ],
+  "kodlama": "Tetrasiklin + Süt/Antiasit = Şelat (emilmez).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-790D1453",
+  "anki_guid": "gC/tmBB#H?",
+  "upstream_nid": 1793960943240,
+  "status": "raw",
+  "text": "{{c1::Doksisiklin::İlaç / Reseptör / Etki}}, yüksek lipofilik özelliği sayesinde {{c2::böbrek yetmezliği::Klinik durum}} olan hastalarda doz ayarlaması gerektirmeyen bir tetrasiklin türevidir.",
+  "spot": "Doksisiklin, yüksek lipofilik yapısı sayesinde karaciğerden atılan tek tetrasiklin türevidir.",
+  "ayirici": [
+   {
+    "terim": "Tetrasiklin",
+    "aciklama": "Böbrek yetmezliğinde doz ayarı gerektiren türev."
+   },
+   {
+    "terim": "Minosiklin",
+    "aciklama": "Karaciğerden atılan diğer tetrasiklin türevi."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-648FC6F0",
+  "anki_guid": "my@[fxl1Wk",
+  "upstream_nid": 1793960943254,
+  "status": "raw",
+  "text": "{{c1::Tetrasiklinler::İlaç grubu}}, çocuklarda {{c2::diş gelişimi::İlaç / Reseptör / Etki}} döneminde kullanıldığında kalsiyum ile şelat oluşturarak kalıcı renk değişikliğine neden olur.",
+  "spot": "Tetrasiklinler, kalsiyum ile şelat oluşturarak diş ve kemik dokusunda birikip renk değişikliği yaparlar.",
+  "ayirici": [
+   {
+    "terim": "Florokinolonlar",
+    "aciklama": "Çocuklarda kıkırdak hasarı yapabilen antibiyotikler."
+   },
+   {
+    "terim": "Aminoglikozidler",
+    "aciklama": "Çocuklarda ototoksisite riski taşıyan antibiyotikler."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-FED4A319",
+  "anki_guid": "u(7SlDsnw`",
+  "upstream_nid": 1793960943295,
+  "status": "raw",
+  "text": "{{c1::Siprofloksasin::İlaç / Reseptör / Etki}}, bakteriyel {{c2::DNA giraz::İlaç / Reseptör / Etki}} enzimini inhibe ederek DNA replikasyonunu durduran bir florokinolon türevidir.",
+  "spot": "Siprofloksasin, DNA girazı inhibe ederek bakteriyel DNA replikasyonunu ve transkripsiyonunu durdurur.",
+  "ayirici": [
+   {
+    "terim": "Levofloksasin",
+    "aciklama": "Solunum yolu florokinolonu, pnömokok etkinliği yüksek."
+   },
+   {
+    "terim": "Moksifloksasin",
+    "aciklama": "Anaerobik etkinliği olan, karaciğerden atılan florokinolon."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-D588DB14",
+  "anki_guid": "mcG&SGy<x|",
+  "upstream_nid": 1793960943322,
+  "status": "raw",
+  "text": "{{c1::Linezolid::İlaç / Reseptör / Etki}}, ribozomun {{c2::50S::Ribozomal alt birim}} alt birimine bağlanarak protein sentezini inhibe eden bir oksazolidinon türevidir.",
+  "spot": "Linezolid, 50S ribozomal alt birimine bağlanarak protein sentezini başlatan kompleksin oluşumunu engeller.",
+  "ayirici": [
+   {
+    "terim": "Kloramfenikol",
+    "aciklama": "50S'e bağlanıp peptidil transferazı inhibe eden ilaç."
+   },
+   {
+    "terim": "Makrolidler",
+    "aciklama": "50S'e bağlanıp translokasyonu engelleyen ilaçlar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-C3F44AF1",
+  "anki_guid": "n&eUIN>nkJ",
+  "upstream_nid": 1793960943336,
+  "status": "raw",
+  "text": "{{c1::Tetrasiklinler::İlaç grubu}}, yenidoğanlarda {{c2::psödotümör serebri::Klinik tablo}} gelişimi ile ilişkilendirilebilen yan etkilere sahiptir.",
+  "spot": "Tetrasiklinler, intrakraniyal basıncı artırarak yenidoğanlarda psödotümör serebri tablosuna yol açabilirler.",
+  "ayirici": [
+   {
+    "terim": "A Vitamini",
+    "aciklama": "Toksisitesinde psödotümör serebri yapan vitamin."
+   },
+   {
+    "terim": "Nalidiksik asit",
+    "aciklama": "Çocuklarda psödotümör serebri yapabilen kinolon."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-8A0E1867",
+  "anki_guid": "qxVb3Trc]0",
+  "upstream_nid": 1793960971597,
+  "status": "raw",
+  "text": "Bakteriyel ribozomun {{c1::50S::Ribozomal alt birim}} alt birimine bağlanarak protein sentezini inhibe eden ilaç grubu {{c2::makrolidler::Antibiyotik grubu}} olarak adlandırılır.",
+  "spot": "50S ribozomal alt birimine bağlanarak peptidil transferaz aktivitesini veya translokasyonu engellerler.",
+  "ayirici": [
+   {
+    "terim": "Makrolidler",
+    "aciklama": "Bakteriostatik etki gösterirler."
+   },
+   {
+    "terim": "Kloramfenikol",
+    "aciklama": "50S alt birimine bağlanır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::02_Hücre_Organelleri_Hücre_İskeleti_ve_Hücre_Döngüsü",
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-DE2A6DF4",
+  "anki_guid": "N$I+.9.9|>",
+  "upstream_nid": 1793960971611,
+  "status": "raw",
+  "text": "Yenidoğanlarda glukuronil transferaz enziminin yetersizliğine bağlı olarak gelişen, dolaşım kollapsı ve siyanozla seyreden tabloya {{c1::gri bebek sendromu::Klinik tablo}} denir.",
+  "spot": "Kloramfenikolün konjugasyonla metabolize edilememesi sonucu birikimi ve toksisitesi.",
+  "ayirici": [
+   {
+    "terim": "Kloramfenikol",
+    "aciklama": "Yenidoğanda toksik etki."
+   },
+   {
+    "terim": "Glukuronidasyon",
+    "aciklama": "Yenidoğanda düşük kapasiteli enzim."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-4CD66B5C",
+  "anki_guid": "wg;8)}P-u8",
+  "upstream_nid": 1793960971638,
+  "status": "raw",
+  "text": "Aminoglikozidlerin bakteriyel direnç mekanizmaları arasında en yaygın olanı, ilacı modifiye eden {{c1::asetilaz, adenilaz ve fosforilaz::Enzim grubu}} enzimlerinin üretilmesidir.",
+  "spot": "Bakteri tarafından üretilen bu enzimler, aminoglikozid molekülünü inaktive ederek ribozoma bağlanmasını engeller.",
+  "ayirici": [
+   {
+    "terim": "Aminoglikozidler",
+    "aciklama": "Protein sentezini inhibe eder."
+   },
+   {
+    "terim": "Direnç",
+    "aciklama": "Enzimatik inaktivasyon."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-F7B1A8C8",
+  "anki_guid": "CGHQ.Q/@U,",
+  "upstream_nid": 1793960971665,
+  "status": "raw",
+  "text": "Eritromisin, gastrointestinal sistemde {{c1::motilin::Reseptör/Peptid}} reseptörlerini uyararak prokinetik etki gösteren bir makrolid türevidir.",
+  "spot": "Düz kaslarda motilin reseptörlerini aktive ederek peristaltizmi hızlandırır.",
+  "ayirici": [
+   {
+    "terim": "Motilin",
+    "aciklama": "GIS motilitesini artırır."
+   },
+   {
+    "terim": "Prokinetik",
+    "aciklama": "Mide boşalmasını hızlandırır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::09_Gastrointestinal_Sistem_Fizyolojisi::01_GİS_Motilitesi_Enterik_Sinir_Sistemi_ve_GİS_Hormonları",
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-7DB24E87",
+  "anki_guid": "xvVr*fX=ms",
+  "upstream_nid": 1793960971706,
+  "status": "raw",
+  "text": "Aminoglikozidler, {{c1::beyin-omurilik sıvısı (BOS)::Anatomik bölge}} geçişlerinin çok kısıtlı olması nedeniyle menenjit tedavisinde sistemik olarak tercih edilmezler.",
+  "spot": "Molekülün polar yapısı ve düşük lipofilik özelliği kan-beyin bariyerini geçişi engeller.",
+  "ayirici": [
+   {
+    "terim": "Aminoglikozidler",
+    "aciklama": "Nefrotoksik ve ototoksiktir."
+   },
+   {
+    "terim": "BOS",
+    "aciklama": "İlaç geçişi zordur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-28606340",
+  "anki_guid": "O90C|X4q2c",
+  "upstream_nid": 1793961003203,
+  "status": "raw",
+  "text": "Aminoglikozidlerin en önemli iki doz kısıtlayıcı yan etkisi {{c1::nefrotoksisite::Böbrek yan etkisi}} ve {{c2::ototoksisite::Kulak yan etkisi}} olarak karşımıza çıkar.",
+  "spot": "Proksimal tübül hücrelerinde birikerek tübüler nekroza ve iç kulak yapılarında hasara yol açarlar.",
+  "ayirici": [
+   {
+    "terim": "Nefrotoksisite",
+    "aciklama": "Genellikle geri dönüşümlü"
+   },
+   {
+    "terim": "Ototoksisite",
+    "aciklama": "Genellikle geri dönüşümsüz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-40B66B23",
+  "anki_guid": "zT]4t5JMg<",
+  "upstream_nid": 1793961003217,
+  "status": "raw",
+  "text": "Aminoglikozidler, {{c1::nöromusküler blokaj::Sinir-kas kavşağı etkisi}} yaparak kas gevşeticilerin etkisini potansiyelize edebilir ve solunum paralizisine yol açabilirler.",
+  "spot": "Presinaptik bölgede asetilkolin salınımını azaltarak ve postsinaptik membranı stabilize ederek etki gösterirler.",
+  "ayirici": [
+   {
+    "terim": "Risk grubu",
+    "aciklama": "Myastenia gravis hastaları"
+   },
+   {
+    "terim": "Antidot",
+    "aciklama": "Kalsiyum glukonat"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-8E380884",
+  "anki_guid": "i/w]ETN>Xh",
+  "upstream_nid": 1793961003230,
+  "status": "raw",
+  "text": "Aminoglikozidlerin eliminasyonu büyük oranda {{c1::glomerüler filtrasyon::Böbrek atılım mekanizması}} ile gerçekleşir.",
+  "spot": "İlaçlar metabolize edilmeden idrarla değişmeden atılırlar.",
+  "ayirici": [
+   {
+    "terim": "Renal yetmezlik",
+    "aciklama": "Doz ayarlaması şart"
+   },
+   {
+    "terim": "Yarı ömür",
+    "aciklama": "Böbrek fonksiyonuna bağımlı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-D9D9D942",
+  "anki_guid": "cIhi_wF`vY",
+  "upstream_nid": 1793961003270,
+  "status": "raw",
+  "text": "Klindamisin kullanımına bağlı gelişen en ciddi yan etki, bağırsak florasının bozulması sonucu ortaya çıkan {{c1::psödomembranöz enterokolit::İlaç / Reseptör / Etki}} tablosudur.",
+  "spot": "Clostridioides difficile'nin aşırı çoğalması ve toksin üretimi ile karakterizedir.",
+  "ayirici": [
+   {
+    "terim": "Tedavi",
+    "aciklama": "Oral vankomisin veya metronidazol"
+   },
+   {
+    "terim": "Risk",
+    "aciklama": "Tüm geniş spektrumlu antibiyotiklerde mevcut"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::02_Gram_Pozitif_Bakteriler::02_Enterococcus_Bacillus_Clostridium_Corynebacterium_ve_Listeria",
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-FF800053",
+  "anki_guid": "l<w;$MuE^5",
+  "upstream_nid": 1793961003352,
+  "status": "raw",
+  "text": "Tetrasiklinler, kemik ve dişlerde {{c1::kalsiyum::İyon}} ile şelasyon oluşturarak birikim yaparlar.",
+  "spot": "Tetrasiklinler iki değerlikli katyonlarla şelat oluşturarak dişlerde renklenme ve kemik gelişiminde bozukluk yapar.",
+  "ayirici": [
+   {
+    "terim": "Florokinolonlar",
+    "aciklama": "Kıkırdak hasarı yaparlar, çocuklarda kullanımı kısıtlıdır."
+   },
+   {
+    "terim": "Aminoglikozidler",
+    "aciklama": "Nefrotoksisite ve ototoksisite ile karakterize bakterisid ilaçlardır."
+   }
+  ],
+  "kodlama": "Tetra-siklin = 4 halkalı + Sütle içilmez (şelasyon).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-AE5BF2C5",
+  "anki_guid": "r4q*5)w*pe",
+  "upstream_nid": 1793961031738,
+  "status": "raw",
+  "text": "Metronidazol, anaerobik bakteriler ve protozoalar tarafından aktive edilen, DNA yapısında {{c1::serbest oksijen radikalleri::Kimyasal yapı}} oluşturarak hasar veren bir ajandır.",
+  "spot": "Metronidazol anaerobik hücre içinde aktive olup serbest radikallerle DNA hasarı oluşturarak ölümü sağlar.",
+  "ayirici": [
+   {
+    "terim": "Tinidazol",
+    "aciklama": "Metronidazolden daha uzun yarı ömürlü ve daha iyi tolere edilir."
+   },
+   {
+    "terim": "Ornidazol",
+    "aciklama": "Benzer spektruma sahip, daha az yan etkili nitroimidazol türevidir."
+   }
+  ],
+  "kodlama": "Nitro-imidazol = Anaerobik ortamda aktifleşen DNA bombası.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-C4D1FAC8",
+  "anki_guid": "uxw[xQX~y8",
+  "upstream_nid": 1793961031749,
+  "status": "raw",
+  "text": "Yavaş asetilleyici genetik polimorfizme sahip bireylerde, {{c1::izoniazid::İlaç / Reseptör / Etki}} gibi ilaçların plazma yarı ömrü uzar ve toksik yan etki riski artar.",
+  "spot": "Yavaş asetilleyicilerde ilaç metabolizması yavaşladığı için plazma düzeyi artar ve toksisite riski yükselir.",
+  "ayirici": [
+   {
+    "terim": "Hızlı asetilleyiciler",
+    "aciklama": "İlacın etkinliğinin azalmasına ve tedavi başarısızlığına neden olabilir."
+   },
+   {
+    "terim": "N-asetiltransferaz",
+    "aciklama": "İlaçların metabolizmasından sorumlu genetik polimorfizm gösteren enzimdir."
+   }
+  ],
+  "kodlama": "Yavaş asetilleyici = Nöropati + Lupus riski artışı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-D1578577",
+  "anki_guid": "A0!3{@&|>$",
+  "upstream_nid": 1793961031787,
+  "status": "raw",
+  "text": "Siklohekzimid, {{c1::ökaryotik::Hücre tipi}} protein sentezini inhibe eden ancak klinik kullanımı olmayan bir antifungal ajandır.",
+  "spot": "Siklohekzimid ökaryotik ribozomlarda translokasyonu engelleyerek protein sentezini durduran toksik bir ajandır.",
+  "ayirici": [
+   {
+    "terim": "Kloramfenikol",
+    "aciklama": "Bakteriyel 50S ribozomunu inhibe eder, ökaryotik mitokondriyi etkileyebilir."
+   },
+   {
+    "terim": "Tetrasiklinler",
+    "aciklama": "Bakteriyel 30S ribozomunu inhibe ederek protein sentezini durdurur."
+   }
+  ],
+  "kodlama": "Siklo-hekzimid = Ökaryotik protein sentezi inhibitörü (klinik dışı).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-39B24A89",
+  "anki_guid": "hp-ouSM=_Z",
+  "upstream_nid": 1793961063205,
+  "status": "raw",
+  "text": "Tüberküloz tedavisinde görme keskinliğinde azalma ve diskromatopsi gibi oküler yan etkilere yol açabilen ajan {{c1::Etambutol::İlaç / Reseptör / Etki}} olarak bilinir.",
+  "spot": "İlacın retrobulber nörit yaparak optik sinir üzerinde toksik etki göstermesi sonucu renkli görme bozukluğu gelişir.",
+  "ayirici": [
+   {
+    "terim": "İzoniyazid",
+    "aciklama": "Periferik nöropati ve konvülziyon riski taşır."
+   },
+   {
+    "terim": "Rifampin",
+    "aciklama": "Vücut sıvılarında turuncu renk değişimi ve hepatotoksisite yapar."
+   }
+  ],
+  "kodlama": "Etambutol = E-göz (Eye) toksisitesi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-C09E5D26",
+  "anki_guid": "B!g`J-KzT8",
+  "upstream_nid": 1793961063260,
+  "status": "raw",
+  "text": "Tüberküloz ve cüzzam (lepra) tedavisinde ortak olarak kullanılan antitüberküloz ilaç {{c1::Rifampin::İlaç / Reseptör / Etki}}'dir.",
+  "spot": "DNA bağımlı RNA polimeraz enzimini inhibe ederek bakterisidal etki gösterir.",
+  "ayirici": [
+   {
+    "terim": "Klofazimin",
+    "aciklama": "Lepra tedavisinde kullanılan diğer bir ajandır."
+   },
+   {
+    "terim": "Dapson",
+    "aciklama": "Lepra tedavisinde ilk tercih edilen sülfonlardandır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-1F70C4DA",
+  "anki_guid": "c6%h;v3+Bo",
+  "upstream_nid": 1793961063314,
+  "status": "raw",
+  "text": "Pseudomembranöz enterokolit tedavisinde oral yolla kullanılan ve ilk tercih edilen ajan {{c1::Metronidazol::İlaç / Reseptör / Etki}}'dir.",
+  "spot": "Anaerobik ortamda aktifleşerek DNA hasarı yapar.",
+  "ayirici": [
+   {
+    "terim": "Fidaksomisin",
+    "aciklama": "Pseudomembranöz enterokolit tedavisinde kullanılan diğer bir ajandır."
+   },
+   {
+    "terim": "Vankomisin",
+    "aciklama": "Oral yolla sadece enterokolit tedavisinde kullanılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-97C0FB39",
+  "anki_guid": "IU(S{anBVy",
+  "upstream_nid": 1793961063328,
+  "status": "raw",
+  "text": "Aminoglikozidlerin en önemli yan etkileri arasında yer alan ve geri dönüşümsüz olabilen toksisite {{c1::Ototoksisite::Yan Etki}}'dir.",
+  "spot": "İç kulak tüylü hücrelerinde birikerek vestibüler ve koklear hasar yapar.",
+  "ayirici": [
+   {
+    "terim": "Nefrotoksisite",
+    "aciklama": "Genellikle geri dönüşümlü olan diğer önemli yan etkidir."
+   },
+   {
+    "terim": "Nöromüsküler blokaj",
+    "aciklama": "Yüksek dozlarda görülebilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-115EA928",
+  "anki_guid": "jV0-UG7pnB",
+  "upstream_nid": 1793961063355,
+  "status": "raw",
+  "text": "Dihidropteroat sentetaz enzimini inhibe ederek folat sentezini bozan antibiyotik grubu {{c1::Sülfonamidler::İlaç Grubu}}'dir.",
+  "spot": "PABA ile yarışmalı inhibisyon yaparak bakteriyostatik etki gösterir.",
+  "ayirici": [
+   {
+    "terim": "Trimetoprim",
+    "aciklama": "Dihidrofolat redüktaz enzimini inhibe eder."
+   },
+   {
+    "terim": "Kotrimoksazol",
+    "aciklama": "Sülfonamid ve trimetoprim kombinasyonudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-E1EABEB9",
+  "anki_guid": "olAnD_dx_o",
+  "upstream_nid": 1793961131761,
+  "status": "raw",
+  "text": "{{c1::Toksoplazmoz::Enfeksiyon}} tedavisinde {{c2::Pirimetamin + Sülfadiazin + Folinik asit::İlaç Kombinasyonu}} kombinasyonu kullanılır.",
+  "spot": "Pirimetamin ve sülfadiazin folat sentezini farklı basamaklarda inhibe ederek sinerjik etki gösterir.",
+  "ayirici": [
+   {
+    "terim": "Klindamisin",
+    "aciklama": "Toksoplazmozda sülfadiazin alerjisi olanlarda alternatif olarak kullanılır."
+   },
+   {
+    "terim": "Spiramisin",
+    "aciklama": "Gebelikte fetal geçişi önlemek için kullanılan makrolid antibiyotiktir."
+   }
+  ],
+  "kodlama": "Pirimetamin + Sülfa = Folat sentezi blokajı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-7E39189A",
+  "anki_guid": "O][exq[pDw",
+  "upstream_nid": 1793961183357,
+  "status": "raw",
+  "text": "{{c1::Karmustin::İlaç / Reseptör / Etki}}, antineoplastik ajanlar arasında {{c2::gecikmiş miyelosüpresyon::Yan etki}} yapmasıyla bilinen bir nitrozoüre türevidir.",
+  "spot": "Kemik iliği üzerindeki baskılayıcı etkisi geç ortaya çıkar ve uzun sürer.",
+  "ayirici": [
+   {
+    "terim": "Lomustin",
+    "aciklama": "Diğer nitrozoüre türevi"
+   },
+   {
+    "terim": "",
+    "aciklama": "Kan-beyin bariyerini geçebilirler"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-1FCA565A",
+  "anki_guid": "M!PE+9)-5W",
+  "upstream_nid": 1794003001832,
+  "status": "raw",
+  "text": "İnce barsak proksimalini tutan MALT lenfoma varyantı olan ve yoğun alfa ağır zincir üretimiyle karakterize Alfa ağır zincir hastalığının tedavisinde {{c1::tetrasiklin::Antibiyotik Tedavisi}} gibi {{c2::antibakteriyel ajanlar::Farmakolojik Sınıf}} büyük fayda sağlar.",
+  "spot": "IPSID (Alfa ağır zincir hastalığı), mukozal immün sistemin mikrobiyal antijenlere abartılı lenfoproliferatif yanıtı sonucu geliştiğinden antibiyotikler remisyon sağlayabilir.",
+  "ayirici": [
+   {
+    "terim": "Proteazom inhibitörleri",
+    "aciklama": "Multiple miyelom tedavisinde kullanılan antineoplastik ilaçlardır."
+   },
+   {
+    "terim": "Antikoagülanlar",
+    "aciklama": "Tromboz profilaksisinde kullanılan ajanlardır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A8D914FB",
+  "anki_guid": "NoDSnW3BWn",
+  "upstream_nid": 1794003879332,
+  "status": "raw",
+  "text": "QT aralığını uzatan ilaç grupları arasında {{c1::makrolidler::İlaç Grubu}}, {{c2::kinolonlar::İlaç Grubu}} ve sınıf 1a antiaritmikler yer alır.",
+  "spot": "Bu ilaçlar potasyum kanallarını bloke ederek repolarizasyonu geciktirir ve QT'yi uzatır.",
+  "ayirici": [
+   {
+    "terim": "Sınıf 1c Antiaritmikler",
+    "aciklama": "QT süresini belirgin şekilde etkilemezler."
+   },
+   {
+    "terim": "Sınıf 3 Antiaritmikler",
+    "aciklama": "QT uzatan en güçlü antiaritmik grup."
+   }
+  ],
+  "kodlama": "QT uzatanlar = Makrolid, Kinolon, 1a Antiaritmik.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-91AFE8E0",
+  "anki_guid": "NXJd43TE!(",
+  "upstream_nid": 1794004891604,
+  "status": "raw",
+  "text": "Tüberküloz tedavisinde kullanılan, fetusta kalıcı işitme kaybına ve ototoksisiteye yol açtığı için gebelikte kesinlikle kontrendike olan aminoglikozid antibiyotik {{c1::streptomisin::Klinik tanı / Belirteç / Tedavi}} dir.",
+  "spot": "30S ribozomal alt birimine bağlanarak bakteri protein sentezini bozar ve gebede ototoksiktir.",
+  "ayirici": [
+   {
+    "terim": "Streptomisin",
+    "aciklama": "Tüberküloz tedavisinde kullanılan ve fetusta 8. sinir hasarı yapan aminoglikoziddir."
+   },
+   {
+    "terim": "Gentamisin",
+    "aciklama": "Gram-negatif basillere karşı kullanılan sistemik aminoglikozid antibiyotiktir."
+   },
+   {
+    "terim": "Amikasin",
+    "aciklama": "Dirençli hastane enfeksiyonlarında tercih edilen geniş spektrumlu aminoglikoziddir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-3D7621BB",
+  "anki_guid": "p!<b.$6ot~",
+  "upstream_nid": 1794004891613,
+  "status": "raw",
+  "text": "Tüberküloz tedavisinde {{c1::izoniazid::Klinik tanı / Belirteç / Tedavi}} kullanımı sırasında gelişebilecek periferik nöropatiyi önlemek için {{c2::vitamin B6::Destek tedavisi}} eklenmelidir.",
+  "spot": "İzoniazid, piridoksin (B6) metabolizmasını bozarak nörotoksisiteye neden olur.",
+  "ayirici": [
+   {
+    "terim": "Etambutol",
+    "aciklama": "Kırmızı-yeşil diskromatopsi yapar."
+   },
+   {
+    "terim": "Pirazinamid",
+    "aciklama": "Hepatotoksisite riski taşır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar",
+   "tus_king::11_Kucuk_Stajlar::01_Nöroloji::03_Demiyelinizan_MS_Nöromüsküler_Kavşak_MG_ve_Periferik_Sinir_GBS_ALS_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-3CAAA1C5",
+  "anki_guid": "G#PC^zM!hm",
+  "upstream_nid": 1794004891632,
+  "status": "raw",
+  "text": "Tüberküloz tedavisinde kullanılan {{c1::pirazinamid::Klinik tanı / Belirteç / Tedavi}}, {{c2::ürik asit::Metabolit}} düzeyini artırarak gut atağını tetikleyebilir.",
+  "spot": "Böbrek tübüllerinden ürik asit atılımını inhibe eder.",
+  "ayirici": [
+   {
+    "terim": "Rifampisin",
+    "aciklama": "Hepatotoksisite yapar."
+   },
+   {
+    "terim": "İzoniazid",
+    "aciklama": "İlaç kaynaklı lupus yapabilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar",
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::01_SFT_Astım_KOAH_Bronşiektazi_ve_Solunum_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-EAE8D70E",
+  "anki_guid": "d*2t2<dpeC",
+  "upstream_nid": 1794004891655,
+  "status": "raw",
+  "text": "Tüberküloz tedavisinde {{c1::etambutol::Klinik tanı / Belirteç / Tedavi}}, {{c2::bakteriyostatik::Etki mekanizması}} etkili olan tek primer ilaçtır.",
+  "spot": "Diğer primer ilaçlar (izoniazid, rifampisin, pirazinamid) bakterisid etkilidir.",
+  "ayirici": [
+   {
+    "terim": "Streptomisin",
+    "aciklama": "Bakterisid etkilidir."
+   },
+   {
+    "terim": "Pirazinamid",
+    "aciklama": "Hücre içi basillere etkilidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar",
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::01_SFT_Astım_KOAH_Bronşiektazi_ve_Solunum_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-9BC824B3",
+  "anki_guid": "GeUM9N~Ezh",
+  "upstream_nid": 1794005011595,
+  "status": "raw",
+  "text": "Aspirasyon pnömonisi gelişen ve ağız hijyeni kötü olan hastalarda {{c1::klindamisin::Fizyolojik mekanizma / Yapı}} anaerobik enfeksiyonlara karşı tercih edilen {{c2::seçkin tedavi::Fizyolojik mekanizma / Yapı}} yöntemidir.",
+  "spot": "Klindamisin, diyafram üstü anaerobik enfeksiyonlarda etkili iken metronidazol diyafram altı anaerobik enfeksiyonlarda daha etkilidir.",
+  "ayirici": [
+   {
+    "terim": "Kolistin",
+    "aciklama": "Anaerobik etki yok"
+   },
+   {
+    "terim": "Levofloksasin",
+    "aciklama": "Zayıf anaerobik etki"
+   },
+   {
+    "terim": "Seftriakson",
+    "aciklama": "Anaerobik etkinlik zayıf"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar",
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::01_SFT_Astım_KOAH_Bronşiektazi_ve_Solunum_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-10527011",
+  "anki_guid": "dP1_ol=tL%",
+  "upstream_nid": 1794005439394,
+  "status": "raw",
+  "text": "Diyabetik gastroparezi tedavisinde motilin reseptörlerini uyararak mide motilitesini en güçlü artıran makrolid {{c1::eritromisin::İlaç / Reseptör / Etki}} dir.",
+  "spot": "Eritromisin motilin reseptör agonisti etkisiyle mide boşalmasını hızlandırarak gastroparezi semptomlarını düzeltir.",
+  "ayirici": [
+   {
+    "terim": "Eritromisin",
+    "aciklama": "En güçlü prokinetik etkili, CYP3A4'ü en çok inhibe eden makrolid."
+   },
+   {
+    "terim": "Klaritromisin",
+    "aciklama": "H. pylori eradikasyonunda kullanılan, asit direnci yüksek makrolid."
+   },
+   {
+    "terim": "Azitromisin",
+    "aciklama": "Yarı ömrü en uzun, doku penetrasyonu en yüksek makrolid."
+   },
+   {
+    "terim": "Telitromisin",
+    "aciklama": "Ketolid grubu, dirençli pnömonilerde kullanılan makrolid türevi."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-17439DAB",
+  "anki_guid": "f_G5WNA-7d",
+  "upstream_nid": 1794005851662,
+  "status": "raw",
+  "text": "Gut atağını tetikleyen faktörler arasında {{c1::alkol::Diyet}} tüketimi ve {{c2::pirazinamid::Klinik tanı / Belirteç / Tedavi}} kullanımı yer alır.",
+  "spot": "Bu ajanlar ürik asit atılımını azaltarak veya üretimini artırarak hiperürisemiye yol açar.",
+  "ayirici": [
+   {
+    "terim": "Düşük doz salisilat",
+    "aciklama": "Ürik asit atılımını azaltır."
+   },
+   {
+    "terim": "Siklosporin",
+    "aciklama": "Hiperürisemi yapabilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-2566044B",
+  "anki_guid": "LemAthBgz!",
+  "upstream_nid": 1794006091752,
+  "status": "raw",
+  "text": "İlaca bağlı özofajitin en sık nedenleri arasında {{c1::tetrasiklin::Klinik tanı / Belirteç / Tedavi}}, {{c2::klindamisin::Fizyolojik mekanizma / Yapı}} ve doksisiklin gibi antibiyotik türevleri yer almaktadır.",
+  "spot": "Bu ilaçlar doğrudan mukozal irritasyon yaparak ülserasyonlara ve odinofajiye neden olabilir.",
+  "ayirici": [
+   {
+    "terim": "Tetrasiklin",
+    "aciklama": "İlaç kaynaklı özofajit"
+   },
+   {
+    "terim": "Parasetamol",
+    "aciklama": "Özofajit riski düşüktür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-09876E0F",
+  "anki_guid": "m~FN-x$#Hp",
+  "upstream_nid": 1794006121800,
+  "status": "raw",
+  "text": "Helicobacter pylori tedavisinde PPI ile kullanılan, protein sentezini 50S alt birimine bağlanarak inhibe eden makrolid {{c2::klaritromisin ve amoksisilin::Klinik tanı / Belirteç / Tedavi}} grubudur.",
+  "spot": "Klaritromisin bakteri ribozomunun 50S alt birimine bağlanarak protein sentezini durdurur.",
+  "ayirici": [
+   {
+    "terim": "Klaritromisin",
+    "aciklama": "CYP3A4 inhibisyonu yapan ve H. pylori tedavisinde temel kullanılan makroliddir."
+   },
+   {
+    "terim": "Azitromisin",
+    "aciklama": "Doku penetrasyonu yüksek, yarı ömrü uzun olan ketotolid/makrolid türevidir."
+   },
+   {
+    "terim": "Eritromisin",
+    "aciklama": "Gastrointestinal motiliteyi artıran ve kolestatik hepatit yapabilen ilk kuşak makroliddir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::03_Gram_Negatif_Bakteriler_Mikobakteriler_ve_Spiroketler::02_Enterobacterales_Vibrio_Campylobacter_Helicobacter_ve_Pseudomonas",
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-4078B4F5",
+  "anki_guid": "j&cNK>?6P|",
+  "upstream_nid": 1794006241786,
+  "status": "raw",
+  "text": "Whipple hastalığının tedavisinde klinik remisyon sağlamak için öncelikle {{c1::trimetoprim-sulfametoksazol::Antibiyotik}} veya {{c2::tetrasiklin::Antibiyotik}} grubu ilaçlar tercih edilir.",
+  "spot": "Tropheryma whipplei bakteriyel bir etken olduğu için uzun süreli antibiyotik tedavisi gerektirir.",
+  "ayirici": [
+   {
+    "terim": "Kortikosteroid",
+    "aciklama": "Çölyak krizinde kullanılır."
+   },
+   {
+    "terim": "Folik asit",
+    "aciklama": "Sadece destek tedavisidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C62AF059",
+  "anki_guid": "cj2Tz*^~}s",
+  "upstream_nid": 1794006511589,
+  "status": "raw",
+  "text": "Latent tüberküloz enfeksiyonu olan çocuklarda, aktif hastalığa ilerlemeyi önlemek amacıyla {{c1::dokuz ay::Süre}} boyunca {{c2::izoniazid::Klinik tanı / Belirteç / Tedavi}} profilaksisi uygulanması standart yaklaşımdır.",
+  "spot": "İzoniazid, latent tüberkülozda basilin çoğalmasını engelleyerek aktif hastalığa geçişi durdurur.",
+  "ayirici": [
+   {
+    "terim": "Rifampin",
+    "aciklama": "Latent TB tedavisinde 4 ay süreyle kullanılan alternatif ilaçtır."
+   },
+   {
+    "terim": "Pirazinamid",
+    "aciklama": "Aktif TB tedavisinde kullanılır, latent tedavide yeri yoktur."
+   }
+  ],
+  "kodlama": "Latent TB = 9 ay İzoniazid.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar",
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::01_SFT_Astım_KOAH_Bronşiektazi_ve_Solunum_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-77CA52E8",
+  "anki_guid": "r7+k07?*h7",
+  "upstream_nid": 1794006511599,
+  "status": "raw",
+  "text": "{{c1::Mycobacterium avium-intracellulare::Klinik tanı / Belirteç / Tedavi}} enfeksiyonlarının tedavisinde {{c2::izoniazid ve pirazinamid::Klinik tanı / Belirteç / Tedavi}} dirençli oldukları için kullanılmamalıdır.",
+  "spot": "Bu atipik mikobakteri türü, standart tüberküloz ilaçlarının çoğuna doğal direnç göstermektedir.",
+  "ayirici": [
+   {
+    "terim": "M. tuberculosis",
+    "aciklama": "İzoniyazid ve pirazinamide duyarlı olan ana etkendir."
+   },
+   {
+    "terim": "M. leprae",
+    "aciklama": "Rifampisin ve dapson ile tedavi edilen lepra etkenidir."
+   }
+  ],
+  "kodlama": "Avium = A-tipik, V-erem (Tüberküloz) ilaçlarına dirençli",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::03_Gram_Negatif_Bakteriler_Mikobakteriler_ve_Spiroketler::03_Mikobakteriler_Spiroketler_Klamidya_Riketsiya_ve_Mikoplazma",
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-43D627B3",
+  "anki_guid": "J*#J;-FoSR",
+  "upstream_nid": 1794006511604,
+  "status": "raw",
+  "text": "{{c1::Rifampisin::Klinik tanı / Belirteç / Tedavi}}, {{c2::CYP450::Enzim Sistemi}} üzerinde güçlü bir indükleyici etki göstererek birlikte kullanılan ilaçların (varfarin, oral kontraseptif) metabolizmasını hızlandırır.",
+  "spot": "Karaciğer enzimlerini indükleyerek diğer ilaçların kanda hızla yıkılmasına ve etkisizleşmesine neden olur.",
+  "ayirici": [
+   {
+    "terim": "İzoniyazid",
+    "aciklama": "CYP450 enzimlerini inhibe ederek ilaç düzeylerini artırır."
+   },
+   {
+    "terim": "Klaritromisin",
+    "aciklama": "CYP3A4 enzimini inhibe eden güçlü bir makrolid antibiyotiktir."
+   }
+  ],
+  "kodlama": "Rifampisin = R-apid (hızlı) metabolizma, R-enk (turuncu) idrar",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar",
+   "tus_king::10_Kadin_Dogum::03_Reprodüktif_Endokrinoloji_İnfertilite_ve_Kontrasepsiyon::02_İnfertilite_Yardımcı_Üreme_Teknikleri_ve_Kontrasepsiyon"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-9907326A",
+  "anki_guid": "P1::;q]iop",
+  "upstream_nid": 1794006511609,
+  "status": "raw",
+  "text": "{{c1::Etambutol::Klinik tanı / Belirteç / Tedavi}} kullanımı sırasında gelişebilecek en önemli yan etki, {{c2::retrobulbar nörit::Oküler Yan Etki}} nedeniyle oluşan görme keskinliği azalmasıdır.",
+  "spot": "Optik sinirde toksik hasar yaparak renk görme bozukluğu ve görme kaybına yol açar.",
+  "ayirici": [
+   {
+    "terim": "İzoniyazid",
+    "aciklama": "Periferik nöropati ve B6 vitamini eksikliği yapar."
+   },
+   {
+    "terim": "Streptomisin",
+    "aciklama": "Ototoksisite ve vestibüler hasar ile karakterizedir."
+   }
+  ],
+  "kodlama": "Etambutol = E-ye (göz) toksik, E-n önemli yan etki",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-F399A096",
+  "anki_guid": "zckq]2`yxd",
+  "upstream_nid": 1794006541887,
+  "status": "raw",
+  "text": "Gebelerde asemptomatik bakteriüri saptanması durumunda, teratojenik etkileri nedeniyle {{c1::kinolonlar::İlaç Grubu}} kontrendikedir; tedavi için genellikle {{c2::beta-laktamlar::İlaç Grubu}} tercih edilir.",
+  "spot": "Gebelik fizyolojisi ve fetal gelişim üzerindeki yan etkiler nedeniyle antibiyotik seçimi kısıtlıdır.",
+  "ayirici": [
+   {
+    "terim": "Aminoglikozitler",
+    "aciklama": "Gebelikte önerilmez."
+   },
+   {
+    "terim": "Tetrasiklinler",
+    "aciklama": "Gebelikte önerilmez."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-2E6EBFA3",
+  "anki_guid": "Cf[iS`TCQw",
+  "upstream_nid": 1794006721767,
+  "status": "raw",
+  "text": "Cilt şarbonunda {{c1::malign püstül::Klinik Bulgular}} gelişir; sistemik tutulumu olmayan ve penisilin alerjisi olan hastalarda ilk tercih {{c2::doksisiklin veya siprofloksasin::Antibiyotik}} tedavisidir.",
+  "spot": "Şarbon toksinleri lokal doku nekrozuna ve ödeme yol açar.",
+  "ayirici": [
+   {
+    "terim": "Amoksisilin",
+    "aciklama": "Doğal cilt şarbonunda ilk tercihtir."
+   },
+   {
+    "terim": "Vankomisin",
+    "aciklama": "MRSA şüphesinde kullanılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::02_Gram_Pozitif_Bakteriler::02_Enterococcus_Bacillus_Clostridium_Corynebacterium_ve_Listeria",
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-DAB27C11",
+  "anki_guid": "C1.AdMM6!;",
+  "upstream_nid": 1794006751620,
+  "status": "raw",
+  "text": "Babesia microti tedavisinde ilk seçenek olan sinerjik kombinasyonlardan biri {{c1::klindamisin + kinin::İlaç Kombinasyonu}} iken, alternatif güvenli kombinasyon {{c2::atovakuon + azitromisin::İlaç Kombinasyonu}} dur.",
+  "spot": "Bu antiparaziter kombinasyonlar protozoonların enerji metabolizmasını ve protein sentezini bloke eder.",
+  "ayirici": [
+   {
+    "terim": "Klindamisin + Kinin",
+    "aciklama": "Babesiosis tedavisinde uzun süredir kullanılan klasik kombinasyondur."
+   },
+   {
+    "terim": "Atovakuon + Azitromisin",
+    "aciklama": "Daha az yan etki profiline sahip modern babesiosis tedavisidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::06_Parazitoloji::01_İntestinal_Ürogenital_ve_Kan_Doku_Protozoonları",
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-07CB690F",
+  "anki_guid": "PQ@L!?Yri!",
+  "upstream_nid": 1794006770610,
+  "status": "raw",
+  "text": "Riketsiyoz tedavisinde ilk seçenek {{c1::tetrasiklinler::Antibiyotik grubu}} olup, {{c2::sülfonamidler::Antibiyotik grubu}} üremeyi indüklediği için kontrendikedir.",
+  "spot": "Riketsiyalar obligat intrasellüler bakterilerdir ve tetrasiklinler bu hücre içi yerleşime karşı etkilidir.",
+  "ayirici": [
+   {
+    "terim": "Epidemik tifüs",
+    "aciklama": "R. prowazekii"
+   },
+   {
+    "terim": "Benekli ateş grubu",
+    "aciklama": "R. rickettsii"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-8BDF8F93",
+  "anki_guid": "Q8$o1W]@at",
+  "upstream_nid": 1794006816687,
+  "status": "raw",
+  "text": "Neonatal gonokokal konjonktivit profilaksisinde kullanılan %1'lik gümüş nitrat {{c1::%1'lik gümüş nitrat::Pediatrik sendrom / Bulgular}} iken, alternatif güvenli antibiyotikli pomad {{c2::%1'lik tetrasiklin::Pediatrik sendrom / Bulgular}} veya eritromisindir.",
+  "spot": "Göz yüzeyine uygulanan antiseptik ve antibiyotikler yenidoğanı körlükten korur.",
+  "ayirici": [
+   {
+    "terim": "Gümüş Nitrat",
+    "aciklama": "Kimyasal konjonktivit yapabilen klasik neonatal profilaksi ajanıdır."
+   },
+   {
+    "terim": "Tetrasiklin",
+    "aciklama": "Geniş spektrumlu ve güvenli profilaksi sağlayan merhemdir."
+   },
+   {
+    "terim": "Eritromisin",
+    "aciklama": "Klamidya ve gonokoklara karşı etkili yenidoğan göz pomadıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::03_Gram_Negatif_Bakteriler_Mikobakteriler_ve_Spiroketler::01_Neisseria_Haemophilus_Bordetella_Brucella_ve_Zoonozlar",
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-FABD0F80",
+  "anki_guid": "Qp#?yt(2J[",
+  "upstream_nid": 1794008551630,
+  "status": "raw",
+  "text": "Tüberküloz menenjit tedavisinde {{c1::Kloramfenikol::Pediatrik sendrom / Bulgular}} kullanılmaz çünkü mikobakterilere karşı {{c2::etkisizdir::Pediatrik sendrom / Bulgular}}.",
+  "spot": "Tüberküloz tedavisinde INH, rifampisin ve etambutol gibi spesifik antitüberküloz ajanlar esastır.",
+  "ayirici": [
+   {
+    "terim": "Streptomisin",
+    "aciklama": "Tüberküloz tedavisinde kullanılır"
+   },
+   {
+    "terim": "Etambutol",
+    "aciklama": "Komplikasyonları azaltmak için eklenir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-39908ABC",
+  "anki_guid": "L$435mAQ=x",
+  "upstream_nid": 1794009241793,
+  "status": "raw",
+  "text": "Tüberküloz tedavisinde kullanılan {{c1::pirazinamid::Pediatrik sendrom / Bulgular}}, yan etki olarak {{c2::artralji::Yan Etki}} (eklem ağrısı) yapabilen bir ajandır.",
+  "spot": "Pirazinamid, tüberküloz tedavisinde kullanılan birinci seçenek ilaçlardan biridir ve ürik asit metabolizmasını etkileyerek eklem ağrısına yol açabilir.",
+  "ayirici": [
+   {
+    "terim": "İzoniyazid",
+    "aciklama": "Periferik nöropati yapabilir"
+   },
+   {
+    "terim": "Etambutol",
+    "aciklama": "Optik nörit yapabilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar",
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::01_SFT_Astım_KOAH_Bronşiektazi_ve_Solunum_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-7A54F2D5",
+  "anki_guid": "xWxBT@jdQ[",
+  "upstream_nid": 1794009331602,
+  "status": "raw",
+  "text": "{{c1::Meningokoksemi::Pediatrik sendrom / Bulgular}} temaslılarında profilaksi amacıyla en sık {{c2::Rifampisin::Pediatrik sendrom / Bulgular}} tercih edilir.",
+  "spot": "Nazofarengeal taşıyıcılığı eradike ederek bulaşı engelleme mekanizması.",
+  "ayirici": [
+   {
+    "terim": "Alternatif",
+    "aciklama": "Siprofloksasin (yetişkinlerde)."
+   },
+   {
+    "terim": "Gebelik",
+    "aciklama": "Rifampisin ilk trimesterde kontrendikedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::03_Gram_Negatif_Bakteriler_Mikobakteriler_ve_Spiroketler::01_Neisseria_Haemophilus_Bordetella_Brucella_ve_Zoonozlar",
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-E8ADAD6E",
+  "anki_guid": "KXYfq&YD0}",
+  "upstream_nid": 1794012697019,
+  "status": "raw",
+  "text": "GİS ve GÜ cerrahi profilaksisinde enterokok kapsama amacıyla ampisilin ile birlikte kullanılan aminoglikozid {{c2::gentamisin::İlaç Kombinasyonu}} iken, ana ajan {{c1::ampisilin::İlaç Kombinasyonu}} dir.",
+  "spot": "Ampisilin ve gentamisin sinerjik etkiyle enterokokal endokarditi önler.",
+  "ayirici": [
+   {
+    "terim": "Gentamisin",
+    "aciklama": "Sinerji için ampisilinle kullanılan aminoglikozid antibiyotiktir."
+   },
+   {
+    "terim": "Amikasin",
+    "aciklama": "Geniş direnç profiline sahip güçlü aminoglikozittir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-BA20BFC0",
+  "anki_guid": "v]e7vSTccq",
+  "upstream_nid": 1794047718006,
+  "status": "raw",
+  "text": "Penisilinlerin etkisiz olduğu granüloma inguinale tedavisinde ilk tercih edilen makrolid {{c1::azitromisin::Obstetrik / Jinekolojik spot}} iken, alternatif 30S inhibitörü tetrasiklin türevi {{c2::doksiklin::Obstetrik / Jinekolojik spot}} tir.",
+  "spot": "Azitromisin hücre içine girerek etken bakterinin protein sentezini engeller.",
+  "ayirici": [
+   {
+    "terim": "Azitromisin",
+    "aciklama": "Hücre içi patojenlere etkili, tek doz kullanılabilen makroliddir."
+   },
+   {
+    "terim": "Doksisiklin",
+    "aciklama": "Geniş spektrumlu ve granüloma inguinale tedavisinde alternatif tetrasiklindir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-A9F8F7DA",
+  "anki_guid": "d7oLb:$@yS",
+  "upstream_nid": 1794050801825,
+  "status": "raw",
+  "text": "{{c1::Aminoglikozitler::İlaç grubu}} (streptomisin, gentamisin) ve {{c2::sisplatin::Klinik spot kavram}} gibi ajanlar iç kulaktaki tüy hücrelerine zarar vererek irreversibl sensorinöral işitme kaybına neden olabilir.",
+  "spot": "Ototoksik ilaçlar iç kulaktaki tüy hücrelerini tahrip ederek kalıcı işitme kaybı yapar.",
+  "ayirici": [
+   {
+    "terim": "Aspirin",
+    "aciklama": "Genellikle geri dönüşümlü, yüksek dozda tinnitus yapar."
+   },
+   {
+    "terim": "Loop Diüretikler",
+    "aciklama": "Geçici işitme kaybı ve tinnitus yapabilir."
+   }
+  ],
+  "kodlama": "Aminoglikozit = İç kulak zehri, kalıcı hasar.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-B9558AD3",
+  "anki_guid": "NdV8,lrRs_",
+  "upstream_nid": 1794051170872,
+  "status": "raw",
+  "text": "Genitoüriner tüberküloz tedavisinde kullanılan standart rejim içerisinde yer alan {{c1::INH + rifampisin + pirazinamid / etambutol::İlaç Kombinasyonu}} ilk aşamada tercih edilir.",
+  "spot": "Basillerin hızlı ve yavaş çoğul populasyonlarını eradike etmek için kombine antitüberküloz ajanlar kullanılır.",
+  "ayirici": [
+   {
+    "terim": "Kinolonlar",
+    "aciklama": "Bakteriyel üretrit tedavisinde kullanılır."
+   },
+   {
+    "terim": "Aminoglikozit",
+    "aciklama": "Renal abse tedavisinde eklenir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-033C81DF",
+  "anki_guid": "MoaD;8*4&f",
+  "upstream_nid": 1794053899331,
+  "status": "raw",
+  "text": "Anaerob mikroorganizmalar tarafından toksik ürünlere dönüştürülerek DNA zincirlerini kıran {{c1::Metronidazol::Mikroorganizma / Virülans / Tanı}}, öncelikle {{c2::anaerobik::Bakteri Grubu}} bakteriler ve protozoonlara etki eder.",
+  "spot": "Nitroimidazol türevidir ve anaerobik ortamda aktif metabolitlere dönüşür.",
+  "ayirici": [
+   {
+    "terim": "Aerob bakteriler",
+    "aciklama": "Nitroredüktaz eksikliği nedeniyle dirençlidir."
+   },
+   {
+    "terim": "",
+    "aciklama": "Alkol ile disülfiram etki yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-A3DE1594",
+  "anki_guid": "JZ1E{1iS9X",
+  "upstream_nid": 1794053899358,
+  "status": "raw",
+  "text": "Rifampisin, DNA bağımlı RNA polimeraz enzimini inhibe ederek {{c1::transkripsiyon::Nükleik Asit Sentezi}} basamağını bloke eder ve direnç gelişimine karşı {{c2::kombinasyon::Tedavi İlkesi}} şeklinde kullanılır.",
+  "spot": "Tüberküloz tedavisinin vazgeçilmez nükleik asit sentez inhibitörüdür.",
+  "ayirici": [
+   {
+    "terim": "Florokinolonlar",
+    "aciklama": "DNA giraz / topoisomeraz IV inhibitörüdür."
+   },
+   {
+    "terim": "Metronidazol",
+    "aciklama": "DNA iplikçiklerini kırar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-D68BC463",
+  "anki_guid": "w66,SwvkaJ",
+  "upstream_nid": 1794053920971,
+  "status": "raw",
+  "text": "{{c1::Kloramfenikol::Mikroorganizma / Virülans / Tanı}}, BOS geçişinin yüksek olması nedeniyle {{c2::menenjit::Klinik tablo / Hastalık}} tedavisinde, penisilin alerjisi olan hastalarda alternatif olarak değerlendirilebilir.",
+  "spot": "Ribozomal 50S alt birimine bağlanarak protein sentezini inhibe eder.",
+  "ayirici": [
+   {
+    "terim": "Kloramfenikol",
+    "aciklama": "BOS geçişi yüksek"
+   },
+   {
+    "terim": "Penisilin G",
+    "aciklama": "BOS geçişi inflamasyon varlığında artar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-DD961618",
+  "anki_guid": "nCl/Tin<>m",
+  "upstream_nid": 1794053951744,
+  "status": "raw",
+  "text": "{{c1::Makrolid, linkozamid ve streptogramin (MLS)::İlaç grubu}} direnci, bakteriyel ribozomun {{c2::23S rRNA::Moleküler yapı}} birimindeki adenin bazının dimetilasyonu sonucu gelişir.",
+  "spot": "Metilasyon, bu antibiyotiklerin ribozom üzerindeki bağlanma bölgesini sterik olarak kapatır.",
+  "ayirici": [
+   {
+    "terim": "MLS direnci",
+    "aciklama": "23S rRNA metilasyonu"
+   },
+   {
+    "terim": "Aminoglikozit direnci",
+    "aciklama": "Enzimatik inaktivasyon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::02_Hücre_Organelleri_Hücre_İskeleti_ve_Hücre_Döngüsü",
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-7B2C254B",
+  "anki_guid": "xJ9}h?8/18",
+  "upstream_nid": 1794053951776,
+  "status": "raw",
+  "text": "{{c1::Trimetoprim::İlaç grubu}} direnci, bakteriyel {{c2::dihidrofolat redüktaz::Enzim grubu}} enziminin mutasyonla değişmesi veya aşırı üretilmesi sonucu gelişir.",
+  "spot": "Bu enzim, dihidrofolatı tetrahidrofolata çevirerek DNA sentezi için gerekli folatı sağlar.",
+  "ayirici": [
+   {
+    "terim": "Trimetoprim",
+    "aciklama": "Dihidrofolat redüktaz inhibitörü"
+   },
+   {
+    "terim": "Sülfonamid",
+    "aciklama": "Dihidropteroat sentetaz inhibitörü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-6DE684D7",
+  "anki_guid": "p)T:<a?b=6",
+  "upstream_nid": 1794053951796,
+  "status": "raw",
+  "text": "{{c1::Linezolid::İlaç grubu}} direnci, bakteriyel ribozomun {{c2::23S rRNA::Moleküler yapı}} bölgesindeki mutasyonlar sonucu ilacın bağlanma bölgesinin değişmesiyle gelişir.",
+  "spot": "Ribozomal 23S rRNA bölgesindeki mutasyon, linezolidin bağlanma yerini değiştirerek direnç oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Aminoglikozit",
+    "aciklama": "30S alt birimine bağlanır."
+   },
+   {
+    "terim": "Makrolid",
+    "aciklama": "50S alt birimine bağlanır."
+   }
+  ],
+  "kodlama": "Linezolid = 23S rRNA mutasyonu.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::02_Hücre_Organelleri_Hücre_İskeleti_ve_Hücre_Döngüsü",
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-332C76C8",
+  "anki_guid": "PTH7dQGR!Z",
+  "upstream_nid": 1794053951801,
+  "status": "raw",
+  "text": "{{c1::Kloramfenikol::İlaç grubu}} direnci, bakterinin ürettiği {{c2::asetil transferaz::Enzim grubu}} enzimi ile ilacın inaktive edilmesi sonucu gelişir.",
+  "spot": "Asetillenmiş kloramfenikol, ribozomun peptidil transferaz bölgesine bağlanamaz.",
+  "ayirici": [
+   {
+    "terim": "Kloramfenikol",
+    "aciklama": "Peptidil transferaz inhibitörü"
+   },
+   {
+    "terim": "Aminoglikozit",
+    "aciklama": "Asetil transferaz ile inaktivasyon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-D4CA931C",
+  "anki_guid": "E+&(r[tcb$",
+  "upstream_nid": 1794054399066,
+  "status": "raw",
+  "text": "Tüberküloz tedavisinde kullanılan {{c1::izoniazid::Mikroorganizma / Virülans / Tanı}} ve {{c2::rifampisin::Mikroorganizma / Virülans / Tanı}} gibi ajanlar uzun süreli kombinasyon tedavisi gerektirir.",
+  "spot": "Mikobakteri hücre duvarı sentezini bozmak için uzun süreli kombine antibiyotik tedavisi zorunludur.",
+  "ayirici": [
+   {
+    "terim": "Rifampisin",
+    "aciklama": "RNA polimerazı inhibe eder."
+   },
+   {
+    "terim": "İzoniazid",
+    "aciklama": "Mikolik asit sentezini inhibe eder."
+   }
+  ],
+  "kodlama": "RIPE = Rifampisin, İzoniazid, Pirazinamid, Etambutol",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-A235EE45",
+  "anki_guid": "M*]>cLRQP>",
+  "upstream_nid": 1794054418972,
+  "status": "raw",
+  "text": "Tüberküloz tedavisinde kullanılan, ototoksisite ve nefrotoksisite riski taşıyan, gebelikte kontrendike {{c1::streptomisin::Aminoglikozid}} iken, diğer aminoglikozidler {{c2::gentamisin, amikasin, tobramisin::Diğer Aminoglikozidler}} dir.",
+  "spot": "Aminoglikozidler protein sentezini inhibe eden, bakterisidal etkili, nefrotoksik ve ototoksik antibiyotik grubudur.",
+  "ayirici": [
+   {
+    "terim": "Streptomisin",
+    "aciklama": "Tüberküloz tedavisinde kullanılan, ototoksisite riski en yüksek aminoglikoziddir."
+   },
+   {
+    "terim": "Gentamisin",
+    "aciklama": "Gram negatif enfeksiyonlarda en sık tercih edilen, nefrotoksik aminoglikoziddir."
+   },
+   {
+    "terim": "Amikasin",
+    "aciklama": "Dirençli gram negatif enfeksiyonlarda kullanılan, en geniş spektrumlu aminoglikoziddir."
+   },
+   {
+    "terim": "Tobramisin",
+    "aciklama": "Özellikle Pseudomonas aeruginosa enfeksiyonlarında etkili olan aminoglikoziddir."
+   }
+  ],
+  "kodlama": "Streptomisin = Tüberküloz (TBC) ile başlar.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-CB33F37B",
+  "anki_guid": "szgy/X]Ey.",
+  "upstream_nid": 1794054418995,
+  "status": "raw",
+  "text": "Tüberküloz tedavisinde kullanılan {{c1::etionamid::Mikroorganizma / Virülans / Tanı}}, yapısal olarak {{c2::izoniazid::Mikroorganizma / Virülans / Tanı}} ile benzerlik gösterir ve hepatotoksisite yapabilir.",
+  "spot": "Etionamid, izoniazid ile yapısal benzerliği nedeniyle benzer hepatotoksik yan etki profiline sahiptir.",
+  "ayirici": [
+   {
+    "terim": "İzoniazid",
+    "aciklama": "Hepatotoksisite ve nöropati yapar."
+   },
+   {
+    "terim": "Pirazinamid",
+    "aciklama": "Hepatotoksisite ve hiperürisemi yapar."
+   }
+  ],
+  "kodlama": "Etionamid = İzoniazid'in kuzeni",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-41F64C33",
+  "anki_guid": "MGhYHQ(Q.k",
+  "upstream_nid": 1794054542101,
+  "status": "raw",
+  "text": "Diş çekimi veya diş apselerinden sonra görülen beyin apselerinde ilk olarak akla gelmesi gereken {{c1::odontojenik anaerob bakteriler::Mikroorganizma / Virülans / Tanı}} olup, bu apselerin tedavisinde öncelikle {{c2::metronidazol::Mikroorganizma / Virülans / Tanı}} eklenmelidir.",
+  "spot": "Diş ve diş kökü kaynaklı enfeksiyonlar, lokal yayılım veya hematolojik yolla merkezi sinir sistemine ulaşarak beyin apsesi oluşturabilir.",
+  "ayirici": [
+   {
+    "terim": "Odontojenik abse",
+    "aciklama": "Ağız florası anaerobları sorumludur."
+   },
+   {
+    "terim": "Metronidazol",
+    "aciklama": "Anaerobik etkinlik için tercih edilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar",
+   "tus_king::11_Kucuk_Stajlar::02_Beyin_ve_Sinir_Cerrahisi_Nöroşirürji::02_Beyin_Tümörleri_Hidrosefali_Spinal_Travma_ve_Disk_Hernileri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-9756AAA5",
+  "anki_guid": "x{+3{3(-f3",
+  "upstream_nid": 1794055591289,
+  "status": "raw",
+  "text": "{{c1::Glomerüler filtrasyon::Renal atılım}}, sadece serbest ilaç molekülleri için geçerli olan {{c2::pasif difüzyon::Taşıma mekanizması}} temelli bir süreçtir.",
+  "spot": "Plazma proteinlerine bağlı ilaçlar glomerüler membrandan geçemez, sadece serbest fraksiyon süzülür.",
+  "ayirici": [
+   {
+    "terim": "Tübüler sekresyon",
+    "aciklama": "Aktif transport gerektirir."
+   },
+   {
+    "terim": "Tübüler reabsorpsiyon",
+    "aciklama": "Pasif veya aktif olabilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-F9CF7D9D",
+  "anki_guid": "p$n(t%b`h}",
+  "upstream_nid": 1794055631283,
+  "status": "raw",
+  "text": "{{c1::Simetidin::İlaç / Reseptör / Etki}} ve {{c2::Kloramfenikol::İlaç / Reseptör / Etki}}, mikrozomal enzimleri inhibe ederek birlikte kullanılan ilaçların toksisite riskini artırır.",
+  "spot": "Enzim inhibisyonu, metabolize edilen ilacın vücutta birikmesine ve yan etki potansiyelinin yükselmesine yol açar.",
+  "ayirici": [
+   {
+    "terim": "Simetidin",
+    "aciklama": "H2 reseptör blokörü olup enzim inhibisyonu yapar."
+   },
+   {
+    "terim": "Kloramfenikol",
+    "aciklama": "Antibiyotik olup enzim inhibisyonu yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-CD806C11",
+  "anki_guid": "NI03m1fYOc",
+  "upstream_nid": 1794055631311,
+  "status": "raw",
+  "text": "{{c1::Metronidazol::İlaç / Reseptör / Etki}}, birçok antibiyotik gibi {{c2::CYP450::İlaç / Reseptör / Etki}} enzimlerini inhibe ederek antikoagülanların metabolizmasını yavaşlatır ve etkisini artırır.",
+  "spot": "Enzim inhibisyonu sonucu antikoagülanların plazma düzeyi yükselir ve kanama riski oluşur.",
+  "ayirici": [
+   {
+    "terim": "Rifampin",
+    "aciklama": "Antikoagülan etkisini azaltır."
+   },
+   {
+    "terim": "Fenilbutazon",
+    "aciklama": "Antikoagülan etkisini artırır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-A4B8A15D",
+  "anki_guid": "d0$)qch0!&",
+  "upstream_nid": 1794056122613,
+  "status": "raw",
+  "text": "{{c1::Eritropoetin::İlaç / Reseptör / Etki}}, {{c2::JAK/STAT::Sinyal Yolu}} yolağı üzerinden etki ederek eritrosit üretimini ve proliferasyonunu uyarır.",
+  "spot": "Kronik böbrek yetmezliği anemisi ve kemoterapiye bağlı anemilerde eritrosit ihtiyacını azaltmak için kullanılır.",
+  "ayirici": [
+   {
+    "terim": "Darbepoetin alfa",
+    "aciklama": "Uzun etkili eritropoetin analoğu"
+   },
+   {
+    "terim": "Advers etki",
+    "aciklama": "Tromboembolik olaylar ve hipertansiyon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-87F5261D",
+  "anki_guid": "d`h1hZee@(",
+  "upstream_nid": 1794056306136,
+  "status": "raw",
+  "text": "{{c1::Metronidazol::İlaç / Reseptör / Etki}}, {{c2::sefalosporinler::İlaç / Reseptör / Etki}}, {{c3::klorpropamid::İlaç / Reseptör / Etki}} ve {{c4::tolbutamid::İlaç / Reseptör / Etki}} gibi ilaçlar, disülfiram reaksiyona yol açabilen ajanlardır.",
+  "spot": "Asetaldehit dehidrojenaz enzimini inhibe ederek alkol metabolizmasını bozup disülfiram reaksiyonuna yol açarlar.",
+  "ayirici": [
+   {
+    "terim": "Disülfiram",
+    "aciklama": "Alkol bağımlılığında bilerek kullanılan enzim inhibitörü."
+   },
+   {
+    "terim": "Fomepizol",
+    "aciklama": "Metanol zehirlenmesinde alkol dehidrojenazı inhibe eder."
+   }
+  ],
+  "kodlama": "Metronidazol = Alkolle birlikte yüz kızarması ve kusma yapar.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-F6A0A419",
+  "anki_guid": "ufB]z@U*?g",
+  "upstream_nid": 1794057491778,
+  "status": "raw",
+  "text": "Etambutol kullanımına bağlı gelişen {{c1::retrobulbar nörit::Oküler Yan Etki}}, {{c2::yeşil-kırmızı renk körlüğü::Klinik Bulgular}} ile karakterizedir.",
+  "spot": "Optik sinir üzerindeki toksik etki, doz bağımlı olarak görme keskinliğinde azalmaya yol açar.",
+  "ayirici": [
+   {
+    "terim": "Streptomisin",
+    "aciklama": "Vestibüler toksisite (8. kafa siniri)."
+   },
+   {
+    "terim": "Pirazinamid",
+    "aciklama": "Hiperürisemi ve gut."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-B0D8D855",
+  "anki_guid": "E*z:M&A[{`",
+  "upstream_nid": 1794059478964,
+  "status": "raw",
+  "text": "Tüberküloz tedavisinde kullanılan {{c1::pirazinamid::Pediatrik sendrom / Bulgular}}, yan etki olarak {{c2::hiperürisemi::Metabolik}} ve eklem ağrısına yol açabilir.",
+  "spot": "Pirazinamid, ürik asit atılımını azaltarak serum ürik asit düzeyini yükseltir ve gut atağını tetikleyebilir.",
+  "ayirici": [
+   {
+    "terim": "Etambutol",
+    "aciklama": "Optik nörit yan etkisi ile bilinen tüberküloz ilacı."
+   },
+   {
+    "terim": "İzoniyazid",
+    "aciklama": "Periferik nöropati ve hepatotoksisite ile seyreden ilaç."
+   }
+  ],
+  "kodlama": "PZA = Hiperürisemi + Hepatotoksisite.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-5DD00696",
+  "anki_guid": "u4sU];$O#9",
+  "upstream_nid": 1794060266781,
+  "status": "raw",
+  "text": "Meningokoksemi profilaksisinde temaslılara ve yakın çevredeki kişilere en çok tercih edilen antibiyotik {{c1::rifampisin::Profilaksi antibiyotiği}} olup bu ajan {{c2::izoniazid direnci::Pediatrik sendrom / Bulgular}} gelişimine karşı dikkatli kullanılmalıdır.",
+  "spot": "Oral kontraseptiflerin etkinliğini azaltabilir ve hepatotoksik etki gösterebilir.",
+  "ayirici": [
+   {
+    "terim": "Penisilin",
+    "aciklama": "Akut profilakside ilk tercih değildir."
+   },
+   {
+    "terim": "Ko-trimoksazol",
+    "aciklama": "Alternatif seçenekler arasında yer alır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-86C7A55F",
+  "anki_guid": "ra3u?8AH^~",
+  "upstream_nid": 1794658350891,
+  "status": "raw",
+  "text": "Antiasitler ile birlikte alındığında {{c1::şelat::İlaç / Reseptör / Etki}} oluşturarak absorbsiyonu azalan ilaçlar arasında {{c2::tetrasiklin ve kinolonlar::İlaç grubu}} yer alır.",
+  "spot": "Şelat oluşumu ilacın çözünürlüğünü ve bağırsaktan emilimini fiziksel olarak engeller.",
+  "ayirici": [
+   {
+    "terim": "İzoniazid",
+    "aciklama": "Şelat oluşumu ile emilimi azalır"
+   },
+   {
+    "terim": "Ketokonazol",
+    "aciklama": "Şelat oluşumu ile emilimi azalır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-EC390019",
+  "anki_guid": "k;uYSLFlH^",
+  "upstream_nid": 1794658361721,
+  "status": "raw",
+  "text": "İlaçların {{c1::lipofilitesi::Fizikokimyasal Özellik}} arttıkça, genellikle plazma proteinlerine bağlanma oranları ve {{c2::yarı ömürleri::Farmakokinetik}} uzar.",
+  "spot": "Lipofilik ilaçlar dokularda daha fazla depolanır ve eliminasyonları yavaşlar.",
+  "ayirici": [
+   {
+    "terim": "Hidrofilik ilaçlar",
+    "aciklama": "Genellikle düşük protein bağlanması gösterir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-DC0A09BA",
+  "anki_guid": "o`}W._Q%q`",
+  "upstream_nid": 1794658383571,
+  "status": "raw",
+  "text": "Genetik polimorfizmi nedeniyle {{c1::N-asetiltransferaz::İlaç / Reseptör / Etki}} aktivitesi düşük olan kişilerde {{c2::İzoniazid::İlaç / Reseptör / Etki}} kullanımı, ilacın yavaş metabolize olmasına ve toksisite riskinin artmasına neden olur.",
+  "spot": "Yavaş asetilleyicilerde ilaç birikimi klinik sorunlara yol açabilir.",
+  "ayirici": [
+   {
+    "terim": "N-asetilasyon ile metabolize olanlar",
+    "aciklama": "Sülfonamidler, Hidralazin, Prokainamid."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-B387371D",
+  "anki_guid": "I}=q``_io;",
+  "upstream_nid": 1794658411602,
+  "status": "raw",
+  "text": "Teofilin gibi terapötik penceresi dar ilaçların metabolizmasını {{c1::Siprofloksasin::İlaç / Reseptör / Etki}} inhibe ederek, serum düzeyinin yükselmesine ve {{c2::toksisiteye::Klinik Bulgusu}} neden olur.",
+  "spot": "Siprofloksasin, CYP1A2 enzimini inhibe ederek teofilinin klirensini azaltır.",
+  "ayirici": [
+   {
+    "terim": "Teofilin düzeyini artıranlar",
+    "aciklama": "Siprofloksasin, Eritromisin, Simetidin."
+   },
+   {
+    "terim": "Teofilin düzeyini azaltanlar",
+    "aciklama": "Rifampin, Sigara dumanı."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-D2C8205E",
+  "anki_guid": "n*^}Yem.cX",
+  "upstream_nid": 1794658411617,
+  "status": "raw",
+  "text": "Yavaş asetilleyici fenotipine sahip hastalarda {{c1::İzoniazid::İlaç / Reseptör / Etki}} kullanımı, ilacın metabolize edilememesi sonucu {{c2::periferik nöropati::Klinik Bulgusu}} riskini artırır.",
+  "spot": "N-asetiltransferaz (NAT2) enzimi, izoniazid ve hidralazin gibi ilaçların faz-2 metabolizmasından sorumludur.",
+  "ayirici": [
+   {
+    "terim": "Yavaş asetilleyicilerde görülenler",
+    "aciklama": "İzoniazid nöropatisi, Hidralazin lupus tablosu."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar",
+   "tus_king::11_Kucuk_Stajlar::01_Nöroloji::03_Demiyelinizan_MS_Nöromüsküler_Kavşak_MG_ve_Periferik_Sinir_GBS_ALS_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-7A6FE333",
+  "anki_guid": "v_b`B2%pN.",
+  "upstream_nid": 1794658411692,
+  "status": "raw",
+  "text": "Antiamip {{c1::Metronidazol::İlaç / Reseptör / Etki}}, mikrozomal enzimleri {{c2::inhibe::İlaç / Reseptör / Etki}} ederek disülfiram reaksiyonlara ve ilaç etkileşimlerine neden olur.",
+  "spot": "Metronidazol sitokrom P450 sistemini inhibe ederek alkol ve varfarin metabolizmasını olumsuz etkiler.",
+  "ayirici": [
+   {
+    "terim": "Metronidazol",
+    "aciklama": "Alkol ile disülfiram reaksiyon veren antiamip ilaçtır."
+   },
+   {
+    "terim": "Disülfiram",
+    "aciklama": "Aldehit dehidrojenazı inhibe ederek aketaldehit birikimi yapar."
+   },
+   {
+    "terim": "Ketokonazol",
+    "aciklama": "Mikrozomal enzimleri inhibe ederek ilaç düzeyini artıran antifungaldir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-ACA94E4D",
+  "anki_guid": "gOA,>>y$80",
+  "upstream_nid": 1794658530759,
+  "status": "raw",
+  "text": "Genital siğil tedavisinde topikal olarak kullanılan ve immün yanıtı uyaran imiquimod ilacının moleküler hedefi {{c1::TLR7::Toll-Like Reseptör Alt Tipi}} olarak bilinen reseptördür.",
+  "spot": "İmiquimod, Toll-like reseptör 7 agonisti olarak sitokin salınımını tetikler ve antiviral/antitumoral bağışıklık yanıtı oluşturur.",
+  "ayirici": [
+   {
+    "terim": "TLR7 Agonisti",
+    "aciklama": "İmiquimod (Kondiloma aküminata tedavisi)"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::02_Protein_Sentez_İnhibitörleri_Kinolonlar_Folat_ve_Antitüberküloz_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-777C8C71",
+  "anki_guid": "xAeW,DL0;@",
+  "upstream_nid": 1794673428542,
+  "status": "raw",
+  "text": "Sitokrom P450 enzim sistemini inhibe ederek ilaç etkileşimlerine yol açan; mide koruyucu {{c1::simetidin::İlaç / Reseptör / Etki}}, makrolid {{c2::eritromisin::İlaç / Reseptör / Etki}} ve antifungal {{c3::ketokonazol::İlaç / Reseptör / Etki}} gibi ajanlardır.",
+  "spot": "Bu ilaçlar karaciğerdeki metabolize edici enzimleri baskılayarak diğer ilaçların kan düzeylerini tehlikeli şekilde artırır.",
+  "ayirici": [
+   {
+    "terim": "Simetidin",
+    "aciklama": "H2 reseptör antagonisti olup güçlü bir CYP450 enzim inhibitörüdür."
+   },
+   {
+    "terim": "Eritromisin",
+    "aciklama": "CYP3A4 enzimini güçlü inhibe eden, motilin reseptörlerini uyaran makrolid antibiyotiktir."
+   },
+   {
+    "terim": "Ketokonazol",
+    "aciklama": "CYP450 enzimlerini inhibe eden, steroid sentezini baskılayan geniş spektrumlu antifungaldir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-41C53F57",
+  "anki_guid": "zfeRi~ek>i",
+  "upstream_nid": 1794673428559,
+  "status": "raw",
+  "text": "İzoniazid (INH) metabolizmasında sıra dışı bir yol izlenerek önce {{c1::asetillenme (Faz 2)::Reaksiyon tipi}} gerçekleşir, ardından {{c2::hidroliz (Faz 1)::Reaksiyon tipi}} ile metabolizma tamamlanır.",
+  "spot": "Normalde ilaçlar önce Faz 1 sonra Faz 2'ye girer, INH bu kuralın istisnasıdır.",
+  "ayirici": [
+   {
+    "terim": "N-asetiltransferaz",
+    "aciklama": "INH'nin asetillenmesinden sorumlu enzimdir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-723F532A",
+  "anki_guid": "M61Ogw7d;m",
+  "upstream_nid": 1794673428600,
+  "status": "raw",
+  "text": "Motilin reseptörlerini uyararak mide boşalmasını hızlandıran ancak gram negatif enterik bakterilere etkisiz olan makrolid {{c1::eritromisin::İlaç / Reseptör / Etki}}'dir.",
+  "spot": "50S ribozomal alt birime bağlanarak protein sentezini inhibe eder; spektrumu dar ve gram pozitiftir.",
+  "ayirici": [
+   {
+    "terim": "Eritromisin",
+    "aciklama": "En kısa etkili makrolid, CYP3A4 inhibitörü, gastrointestinal motiliteyi artırır."
+   },
+   {
+    "terim": "Azitromisin",
+    "aciklama": "Yarı ömrü en uzun, doku penetrasyonu yüksek, CYP enzimlerini etkilemeyen makrolid."
+   },
+   {
+    "terim": "Klaritromisin",
+    "aciklama": "H. pylori eradikasyonunda kullanılan, asit direncine sahip olan güçlü makrolid."
+   },
+   {
+    "terim": "Telitromisin",
+    "aciklama": "Ketolid grubu, dirençli pnömonilerde kullanılan ancak karaciğer toksisitesi yüksek ajan."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-FE1860EA",
+  "anki_guid": "Gavcv@pZVk",
+  "upstream_nid": 1794673428604,
+  "status": "raw",
+  "text": "Rifampisin, {{c1::CYP450::Enzim Sistemi}} üzerinde güçlü bir {{c2::indükleyici::Klinik tanı / Belirteç / Tedavi}} yaparak warfarin gibi ilaçların metabolizmasını hızlandırır.",
+  "spot": "Enzim indüksiyonu, birlikte kullanılan ilaçların plazma konsantrasyonunu düşürerek tedavi etkinliğini azaltır.",
+  "ayirici": [
+   {
+    "terim": "İzoniyazid",
+    "aciklama": "Enzim inhibitörüdür."
+   },
+   {
+    "terim": "Rifampisin",
+    "aciklama": "İdrar ve vücut sıvılarını turuncuya boyar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-276174D1",
+  "anki_guid": "MAyDSc,V.k",
+  "upstream_nid": 1794673428949,
+  "status": "raw",
+  "text": "{{c1::İzoniazid::İlaç / Reseptör / Etki}}, önce {{c2::asetilasyon::Faz 2 reaksiyonu}} ile metabolize edilir, ardından hidroliz ile atılır.",
+  "spot": "İzoniazid metabolizmasında Faz 2 reaksiyonu, Faz 1'den önce gerçekleşebilen nadir istisnalardandır.",
+  "ayirici": [
+   {
+    "terim": "İzoniazid",
+    "aciklama": "Asetilasyon öncelikli"
+   },
+   {
+    "terim": "Diğer çoğu ilaç",
+    "aciklama": "Faz 1 sonrası Faz 2"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-50EFEA19",
+  "anki_guid": "GJo9-zqJ9]",
+  "upstream_nid": 1794673429002,
+  "status": "raw",
+  "text": "Çoklu ilaç dirençli (MDR) tüberküloz tedavisinde {{c1::rifampin::Mikroorganizma / Virülans / Tanı}} ve {{c2::izoniazid::Mikroorganizma / Virülans / Tanı}} direnci eş zamanlı olarak mevcuttur.",
+  "spot": "MDR-TB, standart tedavi rejimlerinin başarısızlığına yol açan ciddi bir direnç paternidir.",
+  "ayirici": [
+   {
+    "terim": "XDR-TB",
+    "aciklama": "MDR'ye ek olarak florokinolon ve enjeksiyonluk ilaç direnci"
+   },
+   {
+    "terim": "Monodirenç",
+    "aciklama": "Sadece bir ilaca direnç"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-080E92DB",
+  "anki_guid": "J/at_d}FjB",
+  "upstream_nid": 1794673429015,
+  "status": "raw",
+  "text": "{{c1::Etambutol::Mikroorganizma / Virülans / Tanı}} kullanımı sırasında gelişebilecek en önemli yan etki {{c2::retrobulber nörit::Yan etki}} olup, renk körlüğü ile kendini gösterir.",
+  "spot": "Etambutol, optik sinir üzerinde toksik etki göstererek renk görme bozukluğuna yol açar.",
+  "ayirici": [
+   {
+    "terim": "İzoniyazid",
+    "aciklama": "Periferik nöropati yapar."
+   },
+   {
+    "terim": "Streptomisin",
+    "aciklama": "Ototoksisite ve nefrotoksisite yapar."
+   }
+  ],
+  "kodlama": "E = Eye (Göz) = Etambutol",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-B9D5F114",
+  "anki_guid": "wxKqJUB7L1",
+  "upstream_nid": 1794673429026,
+  "status": "raw",
+  "text": "{{c1::Linezolid::Mikroorganizma / Virülans / Tanı}}, {{c2::protein sentezi::Moleküler yapı / Protein}} basamağını inhibe ederek özellikle vankomisin dirençli gram pozitif enfeksiyonlarda kullanılan bir oksazolidinondur.",
+  "spot": "Ribozomun 50S alt birimine bağlanarak protein sentezini durdurur.",
+  "ayirici": [
+   {
+    "terim": "Streptograminler",
+    "aciklama": "Protein sentez inhibitörü."
+   },
+   {
+    "terim": "Sefalosporinler",
+    "aciklama": "Hücre duvarı sentez inhibitörü."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-EFA28347",
+  "anki_guid": "nPR3ySLlU5",
+  "upstream_nid": 1794673429089,
+  "status": "raw",
+  "text": "Postpartum endometrit tedavisinde anaerop kapsama için kullanılan lincosamid {{c1::klindamisin::İlaç / Reseptör / Etki}} ile kombine edilen aminoglikozit {{c2::gentamisin::İlaç / Reseptör / Etki}}'dir.",
+  "spot": "Postpartum endometrit, polimikrobiyal olduğu için klindamisin ve gentamisin kombinasyonu ile geniş spektrumlu tedavi edilir.",
+  "ayirici": [
+   {
+    "terim": "Gentamisin",
+    "aciklama": "Gram negatif kapsama için eklenen aminoglikozit."
+   },
+   {
+    "terim": "Amikasin",
+    "aciklama": "Dirençli gram negatif şüphesinde gentamisin yerine tercih edilebilir."
+   },
+   {
+    "terim": "Streptomisin",
+    "aciklama": "Tularemi ve veba dışında günümüzde nadiren kullanılan aminoglikozit."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-24BCF5A0",
+  "anki_guid": "b^8>:9(f1g",
+  "upstream_nid": 1794673429138,
+  "status": "raw",
+  "text": "Penisilin alerjisi olan hastalarda menenjit tedavisi gerektiğinde ilk tercih edilen ajan {{c1::Kloramfenikol::Pediatrik sendrom / Bulgular}} olmalıdır.",
+  "spot": "Kloramfenikol BOS'a iyi geçişi sayesinde penisilin dirençli veya alerjik durumlarda güvenle kullanılır.",
+  "ayirici": [
+   {
+    "terim": "Ampisilin",
+    "aciklama": "Penisilin grubu"
+   },
+   {
+    "terim": "Gentamisin",
+    "aciklama": "BOS'a geçişi çok azdır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-8050749F",
+  "anki_guid": "vpm!QuqMy0",
+  "upstream_nid": 1794673429150,
+  "status": "raw",
+  "text": "Bruselloz tedavisinde {{c1::rifampin + doksisiklin::Antibiyotik Kombinasyonu}} veya {{c2::streptomisin + doksisiklin::Antibiyotik Kombinasyonu}} en sık tercih edilen rejimlerdir.",
+  "spot": "Hücre içi yerleşim ve relaps riski nedeniyle kombine ve uzun süreli tedavi gereklidir.",
+  "ayirici": [
+   {
+    "terim": "Beta laktamlar",
+    "aciklama": "Brusella tedavisinde etkisizdir."
+   },
+   {
+    "terim": "Fusidik asit",
+    "aciklama": "Bruselloz tedavisinde yeri yoktur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-8734B437",
+  "anki_guid": "GfPg&<iPlH",
+  "upstream_nid": 1794673429167,
+  "status": "raw",
+  "text": "İdrar yollarında yeterli aktif konsantrasyona ulaşamadığı için akut sistit tedavisinde kontrendike olan makrolid {{c1::eritromisin::Klinik tanı / Belirteç / Tedavi}} iken, aynı grupta yer alıp solunum yolu enfeksiyonlarında kullanılan ajan {{c2::azitromisin::Makrolid Antibiyotik}} tir.",
+  "spot": "Eritromisin idrarla değişmeden atılmadığı için üriner sistem enfeksiyonlarında etkisiz kalır.",
+  "ayirici": [
+   {
+    "terim": "Eritromisin",
+    "aciklama": "İdrar konsantrasyonu düşük olan ve sistitte kullanılmayan makroliddir."
+   },
+   {
+    "terim": "Klaritromisin",
+    "aciklama": "Karaciğerde metabolize olan ve solunum yolu patojenlerine etkili makroliddir."
+   },
+   {
+    "terim": "Azitromisin",
+    "aciklama": "Dokularda uzun süre depolanan ve klamidya tedavisinde seçilen ajandır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-2E9F8F2C",
+  "anki_guid": "o_:1(oT;>E",
+  "upstream_nid": 1794673429184,
+  "status": "raw",
+  "text": "Güçlü CYP3A4 inhibitörü olup kolestatik tipte karaciğer hasarı ve sarılığa yol açabilen makrolid antibiyotik {{c2::eritromisin::Klinik tanı / Belirteç / Tedavi}} iken, aynı grupta yer alıp daha güvenli profil sunan ajan {{c1::azitromisin::Makrolid Antibiyotik}} tir.",
+  "spot": "Eritromisin hepatosit canalicular membranını etkileyerek kolestatik tipte ilaç hepatitine yol açar.",
+  "ayirici": [
+   {
+    "terim": "Eritromisin",
+    "aciklama": "Güçlü CYP inhibitörü ve en sık kolestatik hepatit yapan makroliddir."
+   },
+   {
+    "terim": "Klaritromisin",
+    "aciklama": "CYP3A4 inhibisyonu yapan ve QT uzamasına yol açabilen makroliddir."
+   },
+   {
+    "terim": "Azitromisin",
+    "aciklama": "Safra yoluyla atılan ve en az karaciğer enzim etkileşimi olan makroliddir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-054E3F47",
+  "anki_guid": "tMNivswE4Z",
+  "upstream_nid": 1794673429208,
+  "status": "raw",
+  "text": "Tüberküloz tedavisinde ikinci seçenek olarak kullanılan, ciddi nefrotoksisite ve irreversibl ototoksisite riski taşıyan aminoglikozid grubu antibiyotik {{c1::streptomisin::Klinik tanı / Belirteç / Tedavi}} dir.",
+  "spot": "Bakteriyel protein sentezini bozarken böbrek tübüllerinde birikerek nefrotoksisite ve iç kulakta ototoksisite yapar.",
+  "ayirici": [
+   {
+    "terim": "Streptomisin",
+    "aciklama": "Tüberküloz tedavisinde kullanılan, ototoksisite riski yüksek aminoglikoziddir."
+   },
+   {
+    "terim": "Gentamisin",
+    "aciklama": "Pseudomonas ve enterokok tedavisinde sinerji için kullanılan aminoglikoziddir."
+   },
+   {
+    "terim": "Tobramisin",
+    "aciklama": "Özellikle Pseudomonas aeruginosa enfeksiyonlarında etkili olan aminoglikoziddir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-86D5B683",
+  "anki_guid": "DNBNb=!9kr",
+  "upstream_nid": 1794673429249,
+  "status": "raw",
+  "text": "Hipomagnezemi etiyolojisinde {{c1::sisplatin::Klinik tanı / Belirteç / Tedavi}} ve {{c2::aminoglikozidler::Klinik tanı / Belirteç / Tedavi}} gibi ajanlar distal tübülde magnezyum kaybına neden olur.",
+  "spot": "Bu ilaçlar TRPM6 kanallarını inhibe ederek magnezyumun tübüler geri emilimini bozar.",
+  "ayirici": [
+   {
+    "terim": "Bartter sendromu",
+    "aciklama": "Hipomagnezemi yapabilir"
+   },
+   {
+    "terim": "Gitelman sendromu",
+    "aciklama": "Hipomagnezemi yapabilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-B95C87EA",
+  "anki_guid": "HqRXl$Dqi1",
+  "upstream_nid": 1794673429289,
+  "status": "raw",
+  "text": "Asparajinaz, lösemik hücrelerin ihtiyaç duyduğu {{c1::L-asparajin::Amino asit}} amino asidini kanda yıkarak protein sentezini durdurur.",
+  "spot": "Eksojen asparajin bağımlı tümör hücrelerinde açlık yaratarak apoptozu indükler.",
+  "ayirici": [
+   {
+    "terim": "Kullanım",
+    "aciklama": "Akut lenfoblastik lösemi (ALL)"
+   },
+   {
+    "terim": "Etki",
+    "aciklama": "Enzimatik yıkım"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-3ADC0EC2",
+  "anki_guid": "m[Kv7or!XM",
+  "upstream_nid": 1794673429292,
+  "status": "raw",
+  "text": "{{c1::Metronidazol::Antiparaziter İlaç}} anaerobik ortamlarda aktifleşerek DNA zincir kırılmasına yol açar.",
+  "spot": "Redüktif aktivasyon sonrası toksik ara ürünler DNA hasarı oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Yan etki",
+    "aciklama": "Metalik tat, disülfiram reaksiyon."
+   },
+   {
+    "terim": "Kontrendikasyon",
+    "aciklama": "Mesane atonisi yapmaz."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-766B045C",
+  "anki_guid": "IH+>]$^r;_",
+  "upstream_nid": 1794673429304,
+  "status": "raw",
+  "text": "Tüberküloz tedavisinde kullanılan ilaçlar arasında hepatotoksisite riski en düşük olan ajan {{c1::Etambutol::İlaç / Reseptör / Etki}}'dir.",
+  "spot": "Hepatik metabolizmaya girmeden büyük oranda böbrek yoluyla atılır.",
+  "ayirici": [
+   {
+    "terim": "Pirazinamid",
+    "aciklama": "Hepatotoksisite riski en yüksek olan antitüberküloz ilaçtır."
+   },
+   {
+    "terim": "Rifampin",
+    "aciklama": "Kolestatik hepatit yapabilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-E0C50CFB",
+  "anki_guid": "j)v;?Ep}>s",
+  "upstream_nid": 1794673429308,
+  "status": "raw",
+  "text": "Tetrasiklinler ve kinolon grubu antibiyotikler, {{c1::iki veya üç değerli metal iyonları::Kimyasal madde}} ile şelat oluşturarak gastrointestinal sistemden emilimlerinin azalmasına neden olurlar.",
+  "spot": "Kalsiyum, magnezyum, alüminyum ve demir gibi katyonlar, bu antibiyotiklerle kompleks oluşturarak çözünmeyen yapılar meydana getirir.",
+  "ayirici": [
+   {
+    "terim": "Antiasitler",
+    "aciklama": "Emilimi azaltır"
+   },
+   {
+    "terim": "Süt ürünleri",
+    "aciklama": "Tetrasiklin emilimini bozar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-00F95DD3",
+  "anki_guid": "c!]6?{^VQ-",
+  "upstream_nid": 1794673429312,
+  "status": "raw",
+  "text": "Metronidazol ve tinidazol, {{c1::anaerob::Bakteri grubu}} bakterilere ve protozoalara karşı etkili olan nitroimidazol türevleridir.",
+  "spot": "Nitroimidazoller anaerobik ortamda redüklenerek DNA zincir kırılmalarına ve hücre ölümüne yol açar.",
+  "ayirici": [
+   {
+    "terim": "Klindamisin",
+    "aciklama": "Anaerobik bakterilere etkili ancak protozoalara karşı etkisizdir."
+   },
+   {
+    "terim": "İyodokinol",
+    "aciklama": "Sadece lüminal amebiyaz tedavisinde kullanılan bir protozoa ilacıdır."
+   }
+  ],
+  "kodlama": "Metronidazol = Metalik tat + Alkolle disülfiram reaksiyon.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-47E79082",
+  "anki_guid": "zVxP(%hVM<",
+  "upstream_nid": 1794673429316,
+  "status": "raw",
+  "text": "Aminoglikozidlerin sistemik enfeksiyonlarda {{c1::parenteral::Uygulama yolu}} yolla verilmesi zorunludur çünkü gastrointestinal sistemden emilimleri yok denecek kadar azdır.",
+  "spot": "Moleküllerin yüksek polarite ve düşük lipofilik özellikleri emilimi kısıtlar.",
+  "ayirici": [
+   {
+    "terim": "Oral kullanım",
+    "aciklama": "Sadece lokal etki (bağırsak sterilizasyonu)"
+   },
+   {
+    "terim": "Dağılım",
+    "aciklama": "SSS'ye geçişi zayıf"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-B1361DD8",
+  "anki_guid": "cuapPbg$iR",
+  "upstream_nid": 1794673430182,
+  "status": "raw",
+  "text": "Gebelikte sıtma tedavisinde fetusun kemik gelişimini olumsuz etkilemesi ve dişlerde renk değişikliğine yol açması nedeniyle kesinlikle kullanılmaması gereken antibiyotik {{c1::doksisiklin::Mikroorganizma / Virülans / Tanı}}dir.",
+  "spot": "Kalsiyum iyonları ile şelat oluşturarak kemik ve diş matriksinde depolanır.",
+  "ayirici": [
+   {
+    "terim": "Doksisiklin",
+    "aciklama": "Kemik/diş toksisitesi nedeniyle gebelikte kontrendike"
+   },
+   {
+    "terim": "Klorokin",
+    "aciklama": "Gebelikte güvenle tercih edilebilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-8C7D80E2",
+  "anki_guid": "Fuv(-Ccv&#",
+  "upstream_nid": 1794673430211,
+  "status": "raw",
+  "text": "Bacteroides fragilis'in ürettiği beta-laktamaz enzimlerine bağlı gelişen penisilin direncini aşmak amacıyla tedavide ilk tercih edilen ajanlardan biri {{c1::Metronidazol::Antibiyotik}}'tir.",
+  "spot": "Mikroorganizmanın DNA sarmalını kırarak ölümüne yol açan bakterisidal etkili bir ilaçtır.",
+  "ayirici": [
+   {
+    "terim": "Metronidazol",
+    "aciklama": "Sadece anaeroplara etkilidir"
+   },
+   {
+    "terim": "Aminoglikozitler",
+    "aciklama": "Anaerop enfeksiyonlarda etkisizdir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-B3F49D71",
+  "anki_guid": "bWZ}1:L&Oz",
+  "upstream_nid": 1794673430215,
+  "status": "raw",
+  "text": "Hem izoniazid (INH) hem de rifampin direncinin birlikte bulunması durumu {{c1::çoklu ilaç direnci::Mikroorganizma / Virülans / Tanı}} olarak tanımlanır.",
+  "spot": "Tedavinin temelini oluşturan en güçlü iki bakterisidal ajana karşı direnç gelişmesi, tedavi süresinin uzamasına ve daha toksik ikinci basamak ilaçların kullanımına yol açar.",
+  "ayirici": [
+   {
+    "terim": "Tekli Direnç",
+    "aciklama": "Sadece tek bir tüberküloz ilacına direnç saptanması (Örn. tek başına INH direnci)."
+   },
+   {
+    "terim": "Çoklu İlaç Direnci (MDR)",
+    "aciklama": "En az INH ve Rifampin'e eş zamanlı direnç bulunması."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-D7A80578",
+  "anki_guid": "X3/JLTS-6",
+  "upstream_nid": 1794673430219,
+  "status": "raw",
+  "text": "Doz bağımlı retrobulber nörit, santral skotom ve kırmızı-yeşil renk körlüğü yapabilen, çocuklarda görme takibi zor olduğu için tercih edilmeyen bakteriyostatik antitüberküloz ilaç {{c1::etambutol::Mikroorganizma / Virülans / Tanı}}'dur.",
+  "spot": "Mikobakteri hücre duvarındaki arabinogalaktan sentezini yürüten arabinosil transferaz enzimini seçici olarak inhibe eder.",
+  "ayirici": [
+   {
+    "terim": "Etambutol",
+    "aciklama": "Birinci basamak antitüberküloz rejimlerindeki tek bakteriyostatik ilaçtır."
+   },
+   {
+    "terim": "Görme Yan Etkileri",
+    "aciklama": "Tedavi öncesi ve sırasında düzenli görme alanı ve renk görme testleri yapılmalıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-56D1E3A5",
+  "anki_guid": "O]5&V@6DqE",
+  "upstream_nid": 1794673430244,
+  "status": "raw",
+  "text": "Penisilin alerjisi olan hastalarda, beta-hemolitik streptokok enfeksiyonlarının tedavisinde alternatif olarak {{c1::makrolidler::Mikroorganizma / Virülans / Tanı}} grubu tercih edilir.",
+  "spot": "Makrolidler protein sentezini inhibe ederek beta-laktam alerjisi olanlarda güvenli alternatif oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Klindamisin",
+    "aciklama": "Protein sentezini engelleyen diğer alternatif ilaçtır."
+   },
+   {
+    "terim": "Sefalosporinler",
+    "aciklama": "Penisilin alerjisi varsa dikkatli kullanılmalıdır."
+   }
+  ],
+  "kodlama": "Makrolid = Penisilin alerjisi, protein sentezi inhibisyonu.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-180BDFB8",
+  "anki_guid": "P6!vD3Y3]A",
+  "upstream_nid": 1794673430248,
+  "status": "raw",
+  "text": "Bakteriyel protein sentezini 50S alt birimine bağlanarak engelleyen, MRSA ve VRE üzerinde etkili olan ilaç {{c1::Linezolid::Mikroorganizma / Virülans / Tanı}}'dir.",
+  "spot": "Linezolid, 50S alt birimine bağlanarak protein sentezini inhibe eder ve dirençli gram pozitifleri öldürür.",
+  "ayirici": [
+   {
+    "terim": "Linezolid",
+    "aciklama": "MRSA ve VRE tedavisinde kullanılan, kemik iliği baskılanması yapabilen oksazolidinon türevidir."
+   },
+   {
+    "terim": "Vankomisin",
+    "aciklama": "Hücre duvarı sentezini inhibe eden, MRSA tedavisinde altın standart glikopeptiddir."
+   },
+   {
+    "terim": "Daptomisin",
+    "aciklama": "Hücre membranını depolarize eden, VRE tedavisinde kullanılan lipopeptiddir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-A98C1732",
+  "anki_guid": "j8I{MojK_+",
+  "upstream_nid": 1794673430283,
+  "status": "raw",
+  "text": "Klorokin direncinin yaygın olduğu bölgelerde profilaksi amacıyla ilk tercih edilen ajan {{c1::Doksisiklin::Antibiyotik}} türevidir.",
+  "spot": "Sıtma parazitinin eritrosit içi formlarına karşı etkili bir protein sentez inhibitörüdür.",
+  "ayirici": [
+   {
+    "terim": "Klorokin",
+    "aciklama": "Eritrosit içi şizontisit"
+   },
+   {
+    "terim": "Primakin",
+    "aciklama": "Karaciğer hipnozoitlerine etkili"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-E4ADA19C",
+  "anki_guid": "p{,K6)<[Fd",
+  "upstream_nid": 1794673430310,
+  "status": "raw",
+  "text": "Tetrasiklin grubu antibiyotikler arasında eliminasyon yarılanma ömrü en uzun olan ajan {{c1::doksisiklin::İlaç / Reseptör / Etki}}'dır.",
+  "spot": "Bakteri ribozomunun 30S alt birimine bağlanarak protein sentezini geri dönüşümlü engeller.",
+  "ayirici": [
+   {
+    "terim": "Tetrasiklin",
+    "aciklama": "Kısa etkili olup böbrek yoluyla atılan klasik ajandır."
+   },
+   {
+    "terim": "Minosiklin",
+    "aciklama": "Lipofilik özelliği yüksek olup vestibüler yan etkilere neden olabilir."
+   }
+  ],
+  "kodlama": "Doksisiklin = Durable (Dayanıklı, uzun etkili, safra ile atılır).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-0A97D87F",
+  "anki_guid": "NxLWucfq{v",
+  "upstream_nid": 1794673430443,
+  "status": "raw",
+  "text": "Gentamisin, aminoglikozid grubu bir antibiyotik olup {{c1::anaerob::Bakteri Tipi}} bakterilere karşı terapötik bir etkisi yoktur.",
+  "spot": "Aminoglikozidlerin hücre içine girişi oksijene bağımlı aktif transport gerektirir.",
+  "ayirici": [
+   {
+    "terim": "Klindamisin",
+    "aciklama": "Anaerobik enfeksiyonlarda etkindir."
+   },
+   {
+    "terim": "Ornidazol",
+    "aciklama": "Anaerobik spektrumu geniştir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-47FA5754",
+  "anki_guid": "b77.]6$w->",
+  "upstream_nid": 1794673444433,
+  "status": "raw",
+  "text": "Herediter hemokromatoz gelişiminde en sık saptanan genetik mutasyon {{c1::C282Y::Gen Mutasyonu}} mutasyonudur.",
+  "spot": "HFE proteini bozukluğu sonucu demir emiliminin kontrolsüz artışı.",
+  "ayirici": [
+   {
+    "terim": "Hepsidin",
+    "aciklama": "Demir regülasyonunda anahtar"
+   },
+   {
+    "terim": "Ferroportin",
+    "aciklama": "Demir taşıyıcı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-488E84E0",
+  "anki_guid": "Nv<-qaSto&",
+  "upstream_nid": 1794673445081,
+  "status": "raw",
+  "text": "Etambutol kullanımı sırasında en sık görülen ve doz bağımlı olan ciddi yan etki {{c1::retrobulber nörit::Yan Etki}} tablosudur.",
+  "spot": "Etambutol, tüberküloz tedavisinde kullanılan, görme siniri üzerinde toksik etki yapabilen bir ilaçtır.",
+  "ayirici": [
+   {
+    "terim": "Etambutol",
+    "aciklama": "Retrobulber nörit yapan, doz bağımlı görme kaybı riski olan antitüberküloz."
+   },
+   {
+    "terim": "Rifampin",
+    "aciklama": "Vücut sıvılarını turuncuya boyayan, hepatotoksik antitüberküloz."
+   },
+   {
+    "terim": "İzoniazid",
+    "aciklama": "Periferik nöropati yapan, B6 vitamini eksikliği ile ilişkili antitüberküloz."
+   }
+  ],
+  "kodlama": "Etambutol = E-göz (Etambutol-göz).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-38D5666C",
+  "anki_guid": "Lj=q7]3f%n",
+  "upstream_nid": 1794673445090,
+  "status": "raw",
+  "text": "Kotrimoksazol kombinasyonunda yer alan {{c1::trimetoprim::Fizyolojik mekanizma / Yapı}}, bakteriyel {{c2::dihidrofolat redüktaz::Enzim}} enzimini inhibe ederek folik asit sentezini bloke eder.",
+  "spot": "Sülfonamidler dihidropteroat sentetazı, trimetoprim ise dihidrofolat redüktazı inhibe ederek ardışık iki basamakta sinerjik etki oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Sülfametoksazol",
+    "aciklama": "PABA analoğu"
+   },
+   {
+    "terim": "Trimetoprim",
+    "aciklama": "Folat metabolizması inhibitörü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-2ABFFBED",
+  "anki_guid": "Jc,Z.on-3a",
+  "upstream_nid": 1794673445136,
+  "status": "raw",
+  "text": "{{c1::Tetrasiklinler::İlaç grubu}}, {{c2::Riketsiya::Mikroorganizma}} enfeksiyonlarının tedavisinde ilk seçenek olarak kullanılan protein sentezi inhibitörü antibiyotiklerdir.",
+  "spot": "Tetrasiklinler, ribozomun 30S alt birimine bağlanarak bakteriyel protein sentezini durduran geniş spektrumlu ajanlardır.",
+  "ayirici": [
+   {
+    "terim": "Doksisiklin",
+    "aciklama": "Riketsiya ve Lyme hastalığında kullanılan, uzun etkili tetrasiklin."
+   },
+   {
+    "terim": "Tetrasiklin",
+    "aciklama": "Akne tedavisinde kullanılan, kısa etkili tetrasiklin."
+   },
+   {
+    "terim": "Tigesiklin",
+    "aciklama": "Tetrasiklinlere dirençli suşlarda kullanılan, glisilsiklin grubu ajan."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-34E66594",
+  "anki_guid": "dP[]v5FdHc",
+  "upstream_nid": 1794673448087,
+  "status": "raw",
+  "text": "Çoklu ilaç direnci (MDR) zemininde, herhangi bir florokinolona ek olarak amikasin, kanamisin veya kapreomisin gibi en az bir enjekte edilebilir ikinci basamak ilaca karşı da direnç bulunması durumuna {{c1::genişletilmiş ilaç direnci::Mikroorganizma / Virülans / Tanı}} denir.",
+  "spot": "Temel ilaçlara direnç geliştiren basillerin florokinolonlar ve parenteral aminoglikozitler gibi kritik ikinci basamak kurtarma ilaçlarına da dirençli hale gelmesiyle oluşur.",
+  "ayirici": [
+   {
+    "terim": "MDR-TB",
+    "aciklama": "INH + Rifampin direnci."
+   },
+   {
+    "terim": "XDR-TB",
+    "aciklama": "MDR + Florokinolon + En az bir enjekte edilebilir ikinci basamak ilaç direnci."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-3021E140",
+  "anki_guid": "jkga;kKwL`",
+  "upstream_nid": 1794673448092,
+  "status": "raw",
+  "text": "Alkali ortamdaki kavite içi lezyonlarda en aktif olan, protein sentezini (30S ribozomal alt birime bağlanarak) inhibe eden ve gebelerde teratojenik etkisi nedeniyle kullanılmayan aminoglikozit grubu ilaç {{c1::streptomisin::Fizyolojik mekanizma / Yapı}}'dir.",
+  "spot": "Dış ortamda ve alkali pH'ta hızlı çoğalan ekstrasellüler basillere karşı yüksek etkiye sahiptir. Fetal 8. kranial sinirde kalıcı hasar (ototoksisite) riski taşır.",
+  "ayirici": [
+   {
+    "terim": "Streptomisin",
+    "aciklama": "Kavite içi / alkali ortamda en etkilidir, gebelikte kontrendikedir."
+   },
+   {
+    "terim": "Pirazinamid",
+    "aciklama": "Hücre içi / asidik ortamda en etkilidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-869948BD",
+  "anki_guid": "M%fg)9}ps3",
+  "upstream_nid": 1794673448154,
+  "status": "raw",
+  "text": "Karbapenem tedavisi almakta olan yoğun bakım hastalarında fırsatçı enfeksiyonlara yol açan ve tedavisinde ilk tercih edilen ajan {{c1::trimetoprim-sülfametoksazol::Fizyolojik mekanizma / Yapı}} olan bakteri Stenotrophomonas maltophilia'dır.",
+  "spot": "İntrensek karbapenem direnci nedeniyle geniş spektrumlu karbapenem tedavisi altında florada seçilerek çoğalır.",
+  "ayirici": [
+   {
+    "terim": "S. maltophilia Tedavisi",
+    "aciklama": "TMP-SMX ilk tercihtir."
+   },
+   {
+    "terim": "P. aeruginosa Tedavisi",
+    "aciklama": "Seflazidim, piperasilin-tazobaktam veya karbapenemler tercih edilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-D67585E8",
+  "anki_guid": "NX.mKS(z[g",
+  "upstream_nid": 1794673464691,
+  "status": "raw",
+  "text": "Kistik fibrozisli hastada lavanta yeşili pigmentli ve amonyak kokulu koloniler {{c1::Stenotrophomonas maltophilia::Fizyolojik mekanizma / Yapı}} enfeksiyonunu düşündürür ve tedavide {{c2::trimetoprim-sülfametoksazol::Antibiyotik}} ilk tercihtir.",
+  "spot": "Bu bakteri, çoklu dirençli bir fırsatçı patojendir.",
+  "ayirici": [
+   {
+    "terim": "Pseudomonas",
+    "aciklama": "Genellikle yeşil pigmentlidir ancak amonyak kokusu S. maltophilia için daha karakteristiktir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::08. Kemoterapötikler (Antibiyotikler, Antiviral, Antifungal, Antineoplastik)::02. Protein Sentez İnhibitörleri, Kinolonlar, Folat ve Antitüberküloz İlaçlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

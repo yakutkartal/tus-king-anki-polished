@@ -1,0 +1,785 @@
+[
+ {
+  "id": "TK-FIZ-CCF77A5B",
+  "anki_guid": "A2+S:1-p]S",
+  "upstream_nid": 1793893165055,
+  "status": "raw",
+  "text": "Bir lizozomal depo hastalığı olan alfa-mannozidozda, hücre içi yıkımı engellenen temel makromolekül grubu {{c1::glikoprotein::Molekül grubu}} yapısıdır.",
+  "spot": "Lizozomal alfa-mannozidaz enzim eksikliği sonucu oligosakkaritlerin birikimi.",
+  "ayirici": [
+   {
+    "terim": "Glikolipid",
+    "aciklama": "Sfingolipid depo hastalıklarında birikir."
+   },
+   {
+    "terim": "Glikozaminoglikan",
+    "aciklama": "Mukopolisakkaridozlarda birikir."
+   }
+  ],
+  "kodlama": "Mannozidoz = Glikoprotein.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::03. Glikojen Metabolizması ve Glikojen Depo Hastalıkları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::03_Glikojen_Metabolizması_ve_Glikojen_Depo_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-2E1CD359",
+  "anki_guid": "oO$dJk7@F9",
+  "upstream_nid": 1793895695199,
+  "status": "raw",
+  "text": "Von Gierke hastalığında (Tip I Glikojen Depo) glukoz-6-fosfataz eksikliği sonucu hipoglisemi, laktik asidemi ve {{c1::hiperürisemi::Metabolik bulgu}} gelişir.",
+  "spot": "G6P birikimi pentoz fosfat yoluna kayar, riboz-5-fosfat artışı pürin yıkımını ve ürik asit üretimini tetikler.",
+  "ayirici": [
+   {
+    "terim": "Hipoürisemi",
+    "aciklama": "Yanlıştır, aksine ürik asit artar."
+   },
+   {
+    "terim": "Hiperlipidemi",
+    "aciklama": "Glikoliz artışı sonucu asetil-CoA birikimi ile oluşur."
+   }
+  ],
+  "kodlama": "Von Gierke = Ürik asit yüksekliği (Gut riski).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::03. Glikojen Metabolizması ve Glikojen Depo Hastalıkları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::03_Glikojen_Metabolizması_ve_Glikojen_Depo_Hastalıkları",
+   "tus_king::08_Pediatri::03_Genetik_ve_Kalıtsal_Metabolizma_Hastalıkları::02_Aminoasit_Organik_Asit_Üre_Döngüsü_ve_Karbonhidrat_Metabolizma_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-BEF529A0",
+  "anki_guid": "qR+(Ptf=gr",
+  "upstream_nid": 1793897651013,
+  "status": "raw",
+  "text": "Bir biyokimyasal testin sensitivitesi, {{c1::Doğru Pozitiflik / (Doğru Pozitiflik + Yanlış Negatiflik)::Oran}} formülü ile hesaplanır.",
+  "spot": "Sensitivite, hasta olanları yakalama kapasitesidir.",
+  "ayirici": [
+   {
+    "terim": "Spesifite",
+    "aciklama": "Doğru Negatiflik / (Doğru Negatiflik + Yanlış Pozitiflik)"
+   },
+   {
+    "terim": "PPV",
+    "aciklama": "Doğru Pozitiflik / (Doğru Pozitiflik + Yanlış Pozitiflik)"
+   }
+  ],
+  "kodlama": "Sensitivite = Hasta yakalama.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::03. Glikojen Metabolizması ve Glikojen Depo Hastalıkları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::03_Glikojen_Metabolizması_ve_Glikojen_Depo_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-DA2026E2",
+  "anki_guid": "yn&&$FIBbe",
+  "upstream_nid": 1793897715153,
+  "status": "raw",
+  "text": "Karaciğer yetmezliği olan hastalarda metabolize edilemeyen {{c1::Östrojen::Fizyolojik mekanizma / Yapı}} seviyelerinde artış görülür.",
+  "spot": "Karaciğer yetmezliğinde östrojen metabolize edilemediği için sistemik seviyeleri artar.",
+  "ayirici": [
+   {
+    "terim": "Hiperaldosteronizm",
+    "aciklama": "Karaciğerde aldosteron yıkımı azalır."
+   },
+   {
+    "terim": "Hiperinsülinemi",
+    "aciklama": "Karaciğerde insülin klirensi azalır."
+   }
+  ],
+  "kodlama": "Östrojen artışı = Jinekomasti, örümcek anjiyom.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::03. Glikojen Metabolizması ve Glikojen Depo Hastalıkları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::03_Glikojen_Metabolizması_ve_Glikojen_Depo_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-340F2246",
+  "anki_guid": "i:&.3wM#G_",
+  "upstream_nid": 1793898362447,
+  "status": "raw",
+  "text": "Glukagon, hepatik glikojenolizi ve glukoneogenezi {{c1::artırarak::Metabolik Etki}} kan şekerini yükseltir.",
+  "spot": "Glukagon, karaciğerdeki glikojen depolarını yıkarak kan şekerini yükselten bir hormondur.",
+  "ayirici": [
+   {
+    "terim": "İnsülin",
+    "aciklama": "Glikojen sentezini artırarak kan şekerini düşürür."
+   },
+   {
+    "terim": "Kortizol",
+    "aciklama": "Glukoneogenezi artırarak kan şekerini yükseltir."
+   }
+  ],
+  "kodlama": "Glukagon = Şeker yükseltici.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::03. Glikojen Metabolizması ve Glikojen Depo Hastalıkları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas",
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::03_Glikojen_Metabolizması_ve_Glikojen_Depo_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-6D7A1E83",
+  "anki_guid": "B?``^nl9`R",
+  "upstream_nid": 1793916127913,
+  "status": "raw",
+  "text": "Glikojen yıkımında görevli {{c1::glikojen fosforilaz::Enzim}}, glikojen zincirinin indirgen olmayan ucundan {{c2::glukoz-1-fosfat::Ürün}} koparır.",
+  "spot": "Reaksiyon, inorganik fosfat kullanarak glikozidik bağı kırar ve ATP harcamadan fosfatlı şeker üretir.",
+  "ayirici": [
+   {
+    "terim": "Piridoksal Fosfat (B6)",
+    "aciklama": "Glikojen fosforilazın zorunlu kofaktörüdür."
+   },
+   {
+    "terim": "Dallanma Noktası",
+    "aciklama": "Fosforilaz bu noktaya yaklaşınca durur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::03. Glikojen Metabolizması ve Glikojen Depo Hastalıkları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::03_Glikojen_Metabolizması_ve_Glikojen_Depo_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-B096EB9F",
+  "anki_guid": "Evj2s^I0L=",
+  "upstream_nid": 1793916146823,
+  "status": "raw",
+  "text": "Pompe hastalığında {{c1::lizozomal alfa 1-4 glikozidaz::Enzim / Metabolit / Molekül}} eksikliği nedeniyle dokularda glikojen birikimi olur ve özellikle kardiyomegali ile seyreden ciddi bir klinik tablo oluşur.",
+  "spot": "Lizozomal yıkım yolunun bozulması, glikojenin hücre içi organellerde birikmesine yol açar.",
+  "ayirici": [
+   {
+    "terim": "Kas tutulumu",
+    "aciklama": "Hipotoni ve kas güçsüzlüğü görülür."
+   },
+   {
+    "terim": "Prognoz",
+    "aciklama": "Genellikle erken çocukluk döneminde ölümcüldür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::03. Glikojen Metabolizması ve Glikojen Depo Hastalıkları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::02_Hücre_Organelleri_Hücre_İskeleti_ve_Hücre_Döngüsü",
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::03_Glikojen_Metabolizması_ve_Glikojen_Depo_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-DF38FDE5",
+  "anki_guid": "pHUH[I~]]p",
+  "upstream_nid": 1793916146834,
+  "status": "raw",
+  "text": "Cori hastalığında, glikojenin dallanma noktalarını yıkan {{c1::amilo-1,6-glikozidaz::Enzim / Metabolit / Molekül}} eksikliği mevcuttur.",
+  "spot": "Dallanmış glikojen yapısının tam yıkılamaması, anormal yapıda glikojen birikimine neden olur.",
+  "ayirici": [
+   {
+    "terim": "Klinik",
+    "aciklama": "Von Gierke'ye benzer ancak daha hafif seyreder."
+   },
+   {
+    "terim": "Karaciğer",
+    "aciklama": "Hepatomegali ve hipoglisemi görülebilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::03. Glikojen Metabolizması ve Glikojen Depo Hastalıkları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::03_Glikojen_Metabolizması_ve_Glikojen_Depo_Hastalıkları",
+   "tus_king::08_Pediatri::03_Genetik_ve_Kalıtsal_Metabolizma_Hastalıkları::02_Aminoasit_Organik_Asit_Üre_Döngüsü_ve_Karbonhidrat_Metabolizma_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-22B3DDB7",
+  "anki_guid": "g=&*c2e]Ou",
+  "upstream_nid": 1793916146878,
+  "status": "raw",
+  "text": "Glikojen sentaz enzimi {{c1::defosforile::Moleküler Durum}} formunda aktif, fosforile formda inaktiftir.",
+  "spot": "Glukagon ve epinefrin, cAMP üzerinden protein kinaz A'yı aktive ederek glikojen sentazı inaktive eder.",
+  "ayirici": [
+   {
+    "terim": "İnsülin",
+    "aciklama": "Glikojen sentazı aktive eder."
+   },
+   {
+    "terim": "Glukagon",
+    "aciklama": "Glikojenolizi uyarır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::03. Glikojen Metabolizması ve Glikojen Depo Hastalıkları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::03_Glikojen_Metabolizması_ve_Glikojen_Depo_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-6E1A46B5",
+  "anki_guid": "c]B1fyXMw2",
+  "upstream_nid": 1793916229298,
+  "status": "raw",
+  "text": "Tip 1 glikojen depo hastalığında (Von Gierke) karaciğerde glikoz-6-fosfataz eksikliği sonucu gelişen metabolik tablo {{c1::Açlık hipoglisemisi::Klinik Tablo}} ile karakterizedir.",
+  "spot": "Glikoz-6-fosfatın serbest glikoza dönüşememesi, glikojenoliz ve glukoneogenez yollarını bloke eder.",
+  "ayirici": [
+   {
+    "terim": "Von Gierke",
+    "aciklama": "Hepatomegali ve hipoglisemi."
+   },
+   {
+    "terim": "Pompe",
+    "aciklama": "Lizozomal alfa-glukozidaz eksikliği."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::03. Glikojen Metabolizması ve Glikojen Depo Hastalıkları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::03_Glikojen_Metabolizması_ve_Glikojen_Depo_Hastalıkları",
+   "tus_king::08_Pediatri::03_Genetik_ve_Kalıtsal_Metabolizma_Hastalıkları::02_Aminoasit_Organik_Asit_Üre_Döngüsü_ve_Karbonhidrat_Metabolizma_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-102E467B",
+  "anki_guid": "Fw<.&}d<<;",
+  "upstream_nid": 1793916249934,
+  "status": "raw",
+  "text": "Herediter fruktoz intoleransında görülen hipogliseminin temel mekanizması, biriken {{c1::fruktoz-1-fosfat::Metabolit}}in glikojen fosforilazı inhibe etmesidir.",
+  "spot": "Fruktoz-1-fosfat birikimi, fosfatı tüketerek glikojen fosforilazı inhibe eder ve glikojenolizi durdurur.",
+  "ayirici": [
+   {
+    "terim": "Galaktozemi",
+    "aciklama": "Galaktoz-1-fosfat birikimi ile karaciğer hasarı yapan hastalıktır."
+   },
+   {
+    "terim": "Glikojen depo hastalıkları",
+    "aciklama": "Glikojen metabolizmasındaki primer enzim eksiklikleridir."
+   }
+  ],
+  "kodlama": "F-1-P birikimi = Fosfat tuzağı = Hipoglisemi",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::03. Glikojen Metabolizması ve Glikojen Depo Hastalıkları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::03_Glikojen_Metabolizması_ve_Glikojen_Depo_Hastalıkları",
+   "tus_king::08_Pediatri::03_Genetik_ve_Kalıtsal_Metabolizma_Hastalıkları::02_Aminoasit_Organik_Asit_Üre_Döngüsü_ve_Karbonhidrat_Metabolizma_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-94996113",
+  "anki_guid": "&|NnGZV#X",
+  "upstream_nid": 1793916351346,
+  "status": "raw",
+  "text": "Hücre membranında fosfolipidlerin iç ve dış yaprakçıklar arasında yer değiştirmesini sağlayan enzimlere {{c1::Flippaz ve Floppaz::Enzim / Metabolit / Molekül}} denir.",
+  "spot": "Flippaz ve floppaz enzimleri fosfolipidlerin membran yaprakçıkları arasında yer değiştirmesini sağlar.",
+  "ayirici": [
+   {
+    "terim": "Skramblaz",
+    "aciklama": "ATP bağımsız, rastgele yer değiştirme sağlar."
+   },
+   {
+    "terim": "Fosfolipaz",
+    "aciklama": "Fosfolipidleri parçalayan enzimdir."
+   }
+  ],
+  "kodlama": "Flippaz = İçeri çevirir, Floppaz = Dışarı atar.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::03. Glikojen Metabolizması ve Glikojen Depo Hastalıkları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::03_Glikojen_Metabolizması_ve_Glikojen_Depo_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-F31CF8CC",
+  "anki_guid": "y&hvziCTC<",
+  "upstream_nid": 1793917075191,
+  "status": "raw",
+  "text": "{{c1::Cori::Enzim / Metabolit / Molekül}} hastalığında dallanmayı giderici enzim eksikliği nedeniyle anormal yapılı glikojen birikir.",
+  "spot": "Dallanmayı giderici enzim eksikliği glikojenin dış dallarının yıkılamamasına neden olur.",
+  "ayirici": [
+   {
+    "terim": "Von Gierke",
+    "aciklama": "Glikoz-6-fosfataz eksikliği ile karakterize tip 1 hastalıktır."
+   },
+   {
+    "terim": "Pompe",
+    "aciklama": "Lizozomal alfa-glukozidaz eksikliği ile karakterize tip 2 hastalıktır."
+   }
+  ],
+  "kodlama": "Cori = 'Dallanma' (debranching) enzimi eksikliği.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::03. Glikojen Metabolizması ve Glikojen Depo Hastalıkları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::03_Glikojen_Metabolizması_ve_Glikojen_Depo_Hastalıkları",
+   "tus_king::08_Pediatri::03_Genetik_ve_Kalıtsal_Metabolizma_Hastalıkları::02_Aminoasit_Organik_Asit_Üre_Döngüsü_ve_Karbonhidrat_Metabolizma_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-625FDFA2",
+  "anki_guid": "Cj}YG-j7tM",
+  "upstream_nid": 1793917646942,
+  "status": "raw",
+  "text": "İnsülin, glikojen sentezinden sorumlu {{c1::glikojen sentaz::Enzim}} enzimini defosforile ederek aktive eder.",
+  "spot": "İnsülin hakimiyetinde enzimler genellikle defosforile formda aktif, glukagon hakimiyetinde ise fosforile formda aktiftir.",
+  "ayirici": [
+   {
+    "terim": "Glikojen Sentaz",
+    "aciklama": "İnsülin ile aktive olur."
+   },
+   {
+    "terim": "Glikojen Fosforilaz",
+    "aciklama": "Glukagon ile aktive olur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::03. Glikojen Metabolizması ve Glikojen Depo Hastalıkları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas",
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::03_Glikojen_Metabolizması_ve_Glikojen_Depo_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-BC49DFBC",
+  "anki_guid": "jhZbY(O$aN",
+  "upstream_nid": 1793917706321,
+  "status": "raw",
+  "text": "Glukagon, karaciğerde {{c1::glikojenoliz::Metabolik yol}} ve glukoneogenezi uyararak kan şekerini yükseltir.",
+  "spot": "Glukagon, karaciğerde glikojen yıkımını artırarak kan şekerini yükseltir.",
+  "ayirici": [
+   {
+    "terim": "İnsülin",
+    "aciklama": "Glikojen sentezini artırarak kan şekerini düşürür."
+   },
+   {
+    "terim": "Epinefrin",
+    "aciklama": "Kas ve karaciğerde glikojenolizi uyarır."
+   }
+  ],
+  "kodlama": "Glukagon = Şeker yoksa devreye girer.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::03. Glikojen Metabolizması ve Glikojen Depo Hastalıkları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas",
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::03_Glikojen_Metabolizması_ve_Glikojen_Depo_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-3D8619F2",
+  "anki_guid": "F8aBM0o=hO",
+  "upstream_nid": 1794010321769,
+  "status": "raw",
+  "text": "Egzersizle tetiklenen kas krampları, miyoglobinüri ve 'ikinci rüzgar' fenomeni ile seyreden glikojen depo hastalığı {{c1::McArdle::Enzim / Metabolit / Molekül}} olup, eksik enzim {{c2::kas fosforilaz::Kas}}dir.",
+  "spot": "Kas dokusunda glikojen fosforilaz eksikliği sonucu egzersiz sırasında glikojen yıkımının bozulmasıdır.",
+  "ayirici": [
+   {
+    "terim": "Tip 1 (Von Gierke)",
+    "aciklama": "G6Paz eksikliği, hepatik tutulum."
+   },
+   {
+    "terim": "Tip 2 (Pompe)",
+    "aciklama": "Lizozomal alfa-glukozidaz eksikliği, kardiyak tutulum."
+   },
+   {
+    "terim": "Tip 5 (McArdle)",
+    "aciklama": "Kas fosforilaz eksikliği, kas tutulumu."
+   }
+  ],
+  "kodlama": "McArdle = 'M'cArdle 'M'uscle (Kas tutulumu).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::03. Glikojen Metabolizması ve Glikojen Depo Hastalıkları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::03_Glikojen_Metabolizması_ve_Glikojen_Depo_Hastalıkları",
+   "tus_king::08_Pediatri::03_Genetik_ve_Kalıtsal_Metabolizma_Hastalıkları::02_Aminoasit_Organik_Asit_Üre_Döngüsü_ve_Karbonhidrat_Metabolizma_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-66535DF8",
+  "anki_guid": "Ejf`J0mwKs",
+  "upstream_nid": 1794059081913,
+  "status": "raw",
+  "text": "Şiddetli açlık hipoglisemisi, laktik asidoz, hiperürisemi ve hepatomegali ile karakterize, glikojenoliz ve glukoneojenezin son basamağını engelleyen GSD Tip 1 hastalığı {{c1::Von Gierke hastalığı::Klinik tablo}} olup eksik olan enzim {{c2::Glikoz-6-fosfataz::Enzim}} dır.",
+  "spot": "Von Gierke hastalığı, glikoz-6-fosfataz eksikliği nedeniyle karaciğerden serbest glikoz salınımının imkansız hale gelmesiyle ağır hipoglisemi yapar.",
+  "ayirici": [
+   {
+    "terim": "Von Gierke Hastalığı (Tip I)",
+    "aciklama": "Glikoz-6-fosfataz eksik olup, belirgin laktik asidoz ve hipoglisemi ile karakterizedir."
+   },
+   {
+    "terim": "Pompe Hastalığı (Tip II)",
+    "aciklama": "Lizozomal asit maltoz eksik olup, kardiyomiyopati ve erken ölümle seyreder."
+   },
+   {
+    "terim": "Cori Hastalığı (Tip III)",
+    "aciklama": "Debranching (dal yıkıcı) enzim eksik olup, laktat birikimi olmayan hafif hipoglisemiyle gider."
+   },
+   {
+    "terim": "McArdle Hastalığı (Tip V)",
+    "aciklama": "Kas fosforilazı eksik olup, egzersizle tetiklenen kas krampları ve miyoglobinüriyle seyreder."
+   }
+  ],
+  "kodlama": "Gierke = Glikoz-6-fosfataz eksikliği.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::03. Glikojen Metabolizması ve Glikojen Depo Hastalıkları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::04_Karbonhidrat_Metabolizması::03_Glikojen_Metabolizması_ve_Glikojen_Depo_Hastalıkları",
+   "tus_king::08_Pediatri::03_Genetik_ve_Kalıtsal_Metabolizma_Hastalıkları::02_Aminoasit_Organik_Asit_Üre_Döngüsü_ve_Karbonhidrat_Metabolizma_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-DD5ACB85",
+  "anki_guid": ">.nt%[c7J",
+  "upstream_nid": 1794673434347,
+  "status": "raw",
+  "text": "Karaciğerde {{c1::beta-2::İlaç / Reseptör / Etki}} reseptörlerinin uyarılması glikojenoliz ve glukoneogenezi artırarak kan şekerini yükseltir.",
+  "spot": "Karaciğerdeki beta-2 reseptörler glikojen yıkımını hızlandırarak hiperglisemi oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Alfa-1 reseptör",
+    "aciklama": "Karaciğerde glikojenolizi artıran diğer sempatik reseptördür."
+   },
+   {
+    "terim": "İnsülin",
+    "aciklama": "Kan şekerini düşüren ana metabolik hormondur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::03. Glikojen Metabolizması ve Glikojen Depo Hastalıkları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-F4AB979D",
+  "anki_guid": "wyYxWtU9g#",
+  "upstream_nid": 1794673434486,
+  "status": "raw",
+  "text": "Glukagon etkisiyle aktive olan {{c1::protein kinaz A::Moleküler yapı / Protein}}, glikojen sentazı fosforilasyon ile inaktive ederken, glikojen fosforilazı aktive eder.",
+  "spot": "Bu zıt yönlü düzenleme, açlık durumunda glikojen yıkımını maksimize eder.",
+  "ayirici": [
+   {
+    "terim": "Glikojen sentaz",
+    "aciklama": "Fosforilasyonla inaktive olur."
+   },
+   {
+    "terim": "Glikojen fosforilaz",
+    "aciklama": "Fosforilasyonla aktive olur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::03. Glikojen Metabolizması ve Glikojen Depo Hastalıkları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-CC1147F5",
+  "anki_guid": "HKCp6:,vP/",
+  "upstream_nid": 1794673435275,
+  "status": "raw",
+  "text": "Glikojen sentezi için glukoz molekülleri önce {{c1::UDP-glukoz::Substrat}} formuna dönüştürülmelidir.",
+  "spot": "Bu aktivasyon basamağı, glikojen zincirine glukoz birimlerinin eklenmesi için gerekli enerjiyi sağlar.",
+  "ayirici": [
+   {
+    "terim": "Enerji kaynağı",
+    "aciklama": "UTP kullanılır."
+   },
+   {
+    "terim": "Primer",
+    "aciklama": "Glikojenin başlaması için glikojenin proteini gereklidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::03. Glikojen Metabolizması ve Glikojen Depo Hastalıkları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-9CB3D085",
+  "anki_guid": "nbFZv]i/*1",
+  "upstream_nid": 1794673435279,
+  "status": "raw",
+  "text": "Mc Ardle hastalığında iskelet kaslarında {{c1::glikojen fosforilaz::Enzim}} eksikliği nedeniyle egzersiz intoleransı ve miyoglobinüri izlenir.",
+  "spot": "Kas glikojeninin enerjiye dönüşümü engellenir, laktat seviyeleri egzersizle artış göstermez.",
+  "ayirici": [
+   {
+    "terim": "Semptom",
+    "aciklama": "Egzersiz sonrası kramplar ve ağrı."
+   },
+   {
+    "terim": "Laboratuvar",
+    "aciklama": "Egzersiz sonrası laktat artışı olmaz."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::03. Glikojen Metabolizması ve Glikojen Depo Hastalıkları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-A7960407",
+  "anki_guid": "y+[R[?2xQ=",
+  "upstream_nid": 1794673435449,
+  "status": "raw",
+  "text": "İnsülin, karaciğerde {{c1::glikojen sentaz::Enzim}} enzimini aktive ederek glikojen depolanmasını teşvik eder.",
+  "spot": "İnsülin, glikojen sentazın defosforile formunu aktive ederek glikojen sentezini hızlandırır.",
+  "ayirici": [
+   {
+    "terim": "Glikojen sentaz",
+    "aciklama": "İnsülin ile aktive olur"
+   },
+   {
+    "terim": "Glikojen fosforilaz",
+    "aciklama": "Glukagon ile aktive olur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::03. Glikojen Metabolizması ve Glikojen Depo Hastalıkları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-E95F8836",
+  "anki_guid": "k>%DKFw-=N",
+  "upstream_nid": 1794673435549,
+  "status": "raw",
+  "text": "Epinefrin etkisiyle kas dokusunda glikojen yıkımı uyarılırken, {{c1::protein fosfatazlar::Enzim Tipi}} aktivitesi inhibe edilerek fosforilasyonun devamlılığı sağlanır.",
+  "spot": "Fosforilaz kinazın aktif kalması için defosforilasyonun durdurulması gerekir.",
+  "ayirici": [
+   {
+    "terim": "Adenilat siklaz",
+    "aciklama": "cAMP üretir"
+   },
+   {
+    "terim": "Protein kinaz A",
+    "aciklama": "Fosforilasyon yapar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::03. Glikojen Metabolizması ve Glikojen Depo Hastalıkları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-E909ABD9",
+  "anki_guid": "iU).HJbm07",
+  "upstream_nid": 1794673435719,
+  "status": "raw",
+  "text": "İnsülin hormonu, glikojen fosforilaz enzimini inaktive ederek {{c1::glikojenoliz::Metabolik yol}} sürecini baskılar.",
+  "spot": "İnsülin, protein fosfataz 1'i aktive ederek glikojen fosforilazı defosforile eder ve inaktive eder.",
+  "ayirici": [
+   {
+    "terim": "Glikojenoliz",
+    "aciklama": "İnsülin ile inhibe edilir."
+   },
+   {
+    "terim": "Lipojenez",
+    "aciklama": "İnsülin ile stimüle edilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::03. Glikojen Metabolizması ve Glikojen Depo Hastalıkları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-EFCAA56C",
+  "anki_guid": "x;bR/:EXh$",
+  "upstream_nid": 1794673445560,
+  "status": "raw",
+  "text": "Diyabetik hastalarda beta blokör kullanımı, hipoglisemi semptomlarını maskelemesi ve {{c1::glikojenoliz::Metabolik süreç}} mekanizmasını bozması nedeniyle dikkat gerektirir.",
+  "spot": "Beta-2 blokajı, karaciğerde glikojenin glikoza dönüşümünü engelleyerek hipogliseminin düzelmesini geciktirir.",
+  "ayirici": [
+   {
+    "terim": "Hipoglisemi semptomları",
+    "aciklama": "Tremor ve taşikardi gibi sempatik uyarılar maskelenir."
+   },
+   {
+    "terim": "Terleme",
+    "aciklama": "Maskelenmeyen tek semptomdur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::03. Glikojen Metabolizması ve Glikojen Depo Hastalıkları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-8358BCEA",
+  "anki_guid": "r_?,`$R3&j",
+  "upstream_nid": 1794673449786,
+  "status": "raw",
+  "text": "Lizozomal depolanma gösteren tek glikojen depolama hastalığı olan {{c1::Pompe hastalığı::Klinik tablo / Hastalık}}, lizozomal alfa-1,4-glikozidaz (asit maltoz) eksikliği sonucu gelişir.",
+  "spot": "Lizozomal asit maltoz eksikliğinde kas ve kalpte glikojen birikir, kardiyomegali ve infantil ölüm görülür.",
+  "ayirici": [
+   {
+    "terim": "Tip I (Von Gierke)",
+    "aciklama": "Glukoz-6-Fosfataz eksiktir; şiddetli hipoglisemi, hiperürisemi ve hepatomegali yapar."
+   },
+   {
+    "terim": "Tip II (Pompe)",
+    "aciklama": "Lizozomal alfa-1,4-glikozidaz eksiktir; kardiyomegali, hipotoni ve lizozomal birikim görülür."
+   },
+   {
+    "terim": "Tip III (Cori/Forbes)",
+    "aciklama": "Dallanma bozan enzim (debrancher) eksiktir; Von Gierke'ye benzer ancak laktik asit normaldir."
+   },
+   {
+    "terim": "Tip IV (Andersen)",
+    "aciklama": "Dallandırıcı enzim eksiktir; infantil siroz ve erken ölümle seyreder."
+   },
+   {
+    "terim": "Tip V (McArdle)",
+    "aciklama": "Kas glikojen fosforilaz eksiktir; egzersizle kramp ve miyoglobinüri görülür, hipoglisemi olmaz."
+   },
+   {
+    "terim": "Tip VI (Hers)",
+    "aciklama": "Karaciğer glikojen fosforilaz eksiktir; hafif hepatomegali ve hipoglisemi yapar."
+   }
+  ],
+  "kodlama": "Pompe = Kalbi Pompalar (Kardiyomegali) + Lizozomal tek GDH.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::03. Glikojen Metabolizması ve Glikojen Depo Hastalıkları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-7FD0BAFF",
+  "anki_guid": "eJ2OT?Y`xg",
+  "upstream_nid": 1794673449791,
+  "status": "raw",
+  "text": "Açlıkta glukoneojenez ve glikojenolizin son basamağını engelleyen Glukoz-6-fosfataz eksikliğiyle seyreden Tip 1 glikojen depo hastalığı {{c1::Von Gierke::Enzim / Metabolit / Molekül}} hastalığıdır.",
+  "spot": "Glukoz-6-fosfataz eksikliği serbest glukoz çıkışını engeller; ağır hipoglisemi, laktik asidoz ve hiperürisemiye yol açar.",
+  "ayirici": [
+   {
+    "terim": "Tip IA (Von Gierke)",
+    "aciklama": "Glukoz-6-fosfataz eksikliği; şiddetli hipoglisemi, laktik asidoz, hiperürisemi ve hepatomegali görülür."
+   },
+   {
+    "terim": "Tip IB",
+    "aciklama": "Glukoz-6-fosfat translokaz eksikliği; Von Gierke bulgularına ek olarak nötropeni ve tekrarlayan enfeksiyonlar görülür."
+   },
+   {
+    "terim": "Tip III (Cori)",
+    "aciklama": "Dallanma bozan enzim eksikliği; laktik asidemi olmadan hepatomegali ve hafif hipoglisemi görülür."
+   },
+   {
+    "terim": "Tip V (McArdle)",
+    "aciklama": "Kas fosforilaz eksikliği; egzersiz intoleransı ve miyoglobinüri yapar, kan glukozu etkilenmez."
+   }
+  ],
+  "kodlama": "Von Gierke = G6Paz eksikliği, G-luko-6-fosfa-T-az (Tip 1).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::04. Karbonhidrat Metabolizması::03. Glikojen Metabolizması ve Glikojen Depo Hastalıkları",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

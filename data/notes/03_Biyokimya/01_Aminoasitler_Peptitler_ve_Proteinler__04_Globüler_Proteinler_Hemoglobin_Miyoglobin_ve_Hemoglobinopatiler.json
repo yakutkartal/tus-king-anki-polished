@@ -1,0 +1,2150 @@
+[
+ {
+  "id": "TK-BIY-7981FAA9",
+  "anki_guid": "hvBf=WAEUQ",
+  "upstream_nid": 1793887954969,
+  "status": "raw",
+  "text": "Karbonmonoksit zehirlenmesinde hemoglobinin oksijene olan ilgisinin artması, oksijen disosiasyon eğrisinin {{c1::sola::Yön}} kaymasına neden olur.",
+  "spot": "CO bağlandığında, diğer hem gruplarının O2'ye ilgisi artar (kooperatif bağlanma), bu da O2'nin dokuya salınmasını zorlaştırır.",
+  "ayirici": [
+   {
+    "terim": "Sağa kayma",
+    "aciklama": "O2 dokuya kolay bırakılır (Asidoz, Yüksek 2,3-BPG)"
+   },
+   {
+    "terim": "Sola kayma",
+    "aciklama": "O2 dokuya zor bırakılır (Alkaloz, CO, Fetal Hb)"
+   }
+  ],
+  "kodlama": "Sola kayma = 'S'ıkı tutma (Oksijeni bırakmaz).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-4B3FA11C",
+  "anki_guid": "Bd]1dnfpSE",
+  "upstream_nid": 1793889154876,
+  "status": "raw",
+  "text": "Orak hücreli anemide hemoglobinin beta zincirindeki 6. pozisyonda glutamik asit yerine valin geçmesi sonucu {{c1::hidrofobik::Kimyasal özellik}} etkileşimler artarak polimerizasyona yol açar.",
+  "spot": "Deoksijenize durumda valin kalıntıları dış yüzde hidrofobik cepler oluşturarak hemoglobinlerin polimerleşmesine sebep olur.",
+  "ayirici": [
+   {
+    "terim": "Hemoglobin C",
+    "aciklama": "Beta zinciri 6. pozisyonda glutamik asit yerine lizin geçmesiyle oluşur."
+   },
+   {
+    "terim": "Hemoglobin S",
+    "aciklama": "Beta zinciri 6. pozisyonda glutamik asit yerine valin geçmesiyle oluşur."
+   }
+  ],
+  "kodlama": "Valin = Hidrofobik vadi oluşturur ve polimerize eder.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-19C4B3F5",
+  "anki_guid": "IDD9-J%Mxc",
+  "upstream_nid": 1793895695145,
+  "status": "raw",
+  "text": "Eritrositlerde 2,3-bisfosfogliserat (2,3-BPG) düzeyi, kronik hipoksi durumunda oksijenin dokulara bırakılmasını kolaylaştırmak amacıyla {{c1::artış::Regülasyon}} gösterir.",
+  "spot": "2,3-BPG, deoksihemoglobinin beta zincirlerindeki pozitif yüklü ceplere bağlanarak stabilizasyon sağlar ve oksijen afinitesini düşürür.",
+  "ayirici": [
+   {
+    "terim": "HbF",
+    "aciklama": "2,3-BPG'ye düşük afinite"
+   },
+   {
+    "terim": "1,3-BPG",
+    "aciklama": "2,3-BPG sentez öncülü"
+   },
+   {
+    "terim": "Oksijen afinitesi",
+    "aciklama": "2,3-BPG ile ters orantılı"
+   }
+  ],
+  "kodlama": "Hipoksi = 2,3-BPG artışı = Sağ kayma.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::02_Gaz_Difüzyonu_V_Q_Oranı_O2_CO2_Taşınması_ve_Regülasyon",
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-B7DD1B5A",
+  "anki_guid": "A<v/$R|3zL",
+  "upstream_nid": 1793897919339,
+  "status": "raw",
+  "text": "Karbaminohemoglobin oluşumu, CO2'nin hemoglobinin N-terminaline bağlanmasıyla gerçekleşir ve bu durum oksijen disosiyasyon eğrisini {{c1::sağa::Yön}} kaydırır.",
+  "spot": "Bohr etkisi gereği, CO2 ve H+ artışı hemoglobinin oksijen afinitesini azaltır.",
+  "ayirici": [
+   {
+    "terim": "T formu",
+    "aciklama": "Stabilize olur."
+   },
+   {
+    "terim": "Tuz köprüsü",
+    "aciklama": "Oluşumu artar."
+   }
+  ],
+  "kodlama": "Karbaminohemoglobin = Sağa kayma.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::02_Gaz_Difüzyonu_V_Q_Oranı_O2_CO2_Taşınması_ve_Regülasyon",
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-4A672DD5",
+  "anki_guid": "k|<Q7W%7sN",
+  "upstream_nid": 1793898025251,
+  "status": "raw",
+  "text": "HbA1c oluşum sürecinde ilk basamakta {{c1::Schiff bazı::Kimyasal Ara Ürün}} oluşumu gerçekleşir, bunu takiben {{c1::Amadori düzenlenmesi::Kimyasal Süreç}} ile ketoamin yapısı meydana gelir.",
+  "spot": "Glikozun hemoglobinin N-terminal valin rezidüleri ile enzimatik olmayan glikasyonu.",
+  "ayirici": [
+   {
+    "terim": "Schiff bazı",
+    "aciklama": "Geri dönüşümlü ilk ürün"
+   },
+   {
+    "terim": "Ketoamin",
+    "aciklama": "Geri dönüşümsüz son ürün"
+   }
+  ],
+  "kodlama": "Sıralama: Schiff bazı -> Ketoamin",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-D557CAD3",
+  "anki_guid": "q!<2L@q_Z0",
+  "upstream_nid": 1793898389150,
+  "status": "raw",
+  "text": "Serum potasyum düzeyinin yalancı yüksekliği (pseudohiperkalemi) genellikle {{c1::in vitro hemoliz::Laboratuvar Hatası}} veya {{c2::uzun süreli turnike uygulaması::Laboratuvar Hatası}} kaynaklıdır.",
+  "spot": "Hücre içi potasyumun hücre dışına çıkması, serum ölçümünde potasyum değerini olduğundan yüksek gösterir.",
+  "ayirici": [
+   {
+    "terim": "Trombositopeni",
+    "aciklama": "Potasyumla doğrudan ilişkili değildir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-36883BCB",
+  "anki_guid": "t43@KqIE]{",
+  "upstream_nid": 1793898732053,
+  "status": "raw",
+  "text": "Prostat kanseri taramasında kullanılan ve spesifikliği yüksek olan tümör belirteci {{c1::prostat spesifik antijen::Belirteç}}'dir.",
+  "spot": "PSA, prostat epitel hücrelerinden salgılanan bir serin proteazdır.",
+  "ayirici": [
+   {
+    "terim": "Kalsitonin",
+    "aciklama": "Medüller tiroid kanseri"
+   },
+   {
+    "terim": "CA19-9",
+    "aciklama": "Pankreas kanseri"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-20CA97BD",
+  "anki_guid": "e)hl_2{lL%",
+  "upstream_nid": 1793900052132,
+  "status": "raw",
+  "text": "Hücre zarından en hızlı geçiş yapan madde {{c1::su::Madde}} molekülüdür ve bu geçiş genellikle {{c2::akuaporin::Kanal}} kanalları aracılığıyla gerçekleşir.",
+  "spot": "Su, ozmotik gradyan yönünde pasif olarak hareket eder.",
+  "ayirici": [
+   {
+    "terim": "Su",
+    "aciklama": "Akuaporin ile hızlı geçiş"
+   },
+   {
+    "terim": "Lipofilik maddeler",
+    "aciklama": "Zarın kendisinden geçiş"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-350B689F",
+  "anki_guid": "lAu&7CGg?*",
+  "upstream_nid": 1793900858664,
+  "status": "raw",
+  "text": "Kas dokusunda oksijen depolayan ve ihtiyaç anında oksidatif fosforilasyon için sunan protein {{c1::Miyoglobin::Protein}} molekülüdür.",
+  "spot": "Kırmızı kas liflerinde bulunan bu protein, oksijene yüksek afiniteyle bağlanarak depo görevi görür.",
+  "ayirici": [
+   {
+    "terim": "Hemoglobin",
+    "aciklama": "Kanda oksijen taşıyan dört alt birimli transport proteinidir."
+   },
+   {
+    "terim": "Nöroglobin",
+    "aciklama": "Sinir sisteminde oksijen dengesini koruyan özelleşmiş bir proteindir."
+   }
+  ],
+  "kodlama": "Miyoglobin = Kasın içindeki tek birimli oksijen tankı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-35CEFAE8",
+  "anki_guid": "t=#K4JIaxP",
+  "upstream_nid": 1793914792723,
+  "status": "raw",
+  "text": "Eritrositlerin oksijen taşıma kapasitesini belirleyen ve allosterik özellik gösteren protein {{c1::hemoglobin::Molekül}} olarak bilinir.",
+  "spot": "Hemoglobin, dört polipeptid zinciri ve dört hem grubundan oluşan sigmoidal eğriye sahip bir yapıdır.",
+  "ayirici": [
+   {
+    "terim": "Miyoglobin",
+    "aciklama": "Hiperbolik eğri"
+   },
+   {
+    "terim": "Hemoglobin",
+    "aciklama": "Sigmoidal eğri"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-3EF29F67",
+  "anki_guid": "gT[9^JuMn1",
+  "upstream_nid": 1793915395340,
+  "status": "raw",
+  "text": "Eritrosit içi {{c1::2,3-difosfogliserat::Molekül}} düzeyinin artması, hemoglobinin oksijene olan afinitesini azaltarak eğriyi sağa kaydırır.",
+  "spot": "Oksijenin dokulara bırakılmasını kolaylaştıran metabolik adaptasyon mekanizmasıdır.",
+  "ayirici": [
+   {
+    "terim": "Sağa Kayma",
+    "aciklama": "Asidoz, hipertermi, yüksek 2,3-DPG"
+   },
+   {
+    "terim": "Sola Kayma",
+    "aciklama": "Alkaloz, hipotermi, fetal hemoglobin"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-98437959",
+  "anki_guid": "b);R2*UM*b",
+  "upstream_nid": 1793915395443,
+  "status": "raw",
+  "text": "Egzersiz sırasında dokularda oluşan {{c1::ısı artışı::Metabolik Faktör}}, hemoglobin oksijen disosiasyon eğrisini sağa kaydırır.",
+  "spot": "Artan metabolik aktivite, dokuların oksijen ihtiyacını karşılamak için afiniteyi düşürür.",
+  "ayirici": [
+   {
+    "terim": "Egzersiz Etkisi",
+    "aciklama": "Asidoz, hipertermi ve 2,3-DPG artışı"
+   },
+   {
+    "terim": "Sonuç",
+    "aciklama": "Dokulara daha fazla oksijen sunumu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-650ADA8D",
+  "anki_guid": "fO1j,)ls{|",
+  "upstream_nid": 1793915421675,
+  "status": "raw",
+  "text": "Kanda hemoglobin miktarının normal olmasına rağmen, karbonmonoksit zehirlenmesi gibi durumlarda dokulara oksijen taşınmasının yetersiz kalması {{c1::iskemik::Hipoksi türü}} hipoksi olarak sınıflandırılır.",
+  "spot": "CO, hemoglobine oksijenden daha yüksek afinite ile bağlanarak oksijenin dokulara ulaşmasını engeller.",
+  "ayirici": [
+   {
+    "terim": "Anemik Hipoksi",
+    "aciklama": "Hemoglobin eksikliği."
+   },
+   {
+    "terim": "Histotoksik Hipoksi",
+    "aciklama": "Hücrelerin oksijeni kullanamaması."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-DBF4AE7B",
+  "anki_guid": "iac)%Osi-w",
+  "upstream_nid": 1793915421694,
+  "status": "raw",
+  "text": "Hemoglobin-Oksijen disosiasyon eğrisinin sağa kayması, hemoglobinin oksijene olan afinitesinin {{c1::azaldığını::Değişim yönü}} ve dokulara oksijen bırakılmasının kolaylaştığını gösterir.",
+  "spot": "Artan H+, artan CO2, artan ısı ve artan 2,3-DPG eğriyi sağa kaydırır.",
+  "ayirici": [
+   {
+    "terim": "Sağa Kayma",
+    "aciklama": "Dokulara oksijen sunumu artar."
+   },
+   {
+    "terim": "Sola Kayma",
+    "aciklama": "Dokulara oksijen sunumu azalır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-EF576886",
+  "anki_guid": "ml`XHU(U$;",
+  "upstream_nid": 1793915421703,
+  "status": "raw",
+  "text": "Yüksek irtifada yaşayanlarda veya kronik hipoksik durumlarda eritrosit içinde artan {{c1::2,3-DPG::Metabolit}}, hemoglobinin oksijene olan ilgisini azaltarak dokulara oksijen sunumunu artırır.",
+  "spot": "2,3-DPG, hemoglobinin oksijene olan ilgisini azaltarak dokulara oksijen salınımını kolaylaştırır.",
+  "ayirici": [
+   {
+    "terim": "Fetal Hemoglobin",
+    "aciklama": "2,3-DPG'ye düşük afiniteyle bağlanır (O2'yi sıkı tutar)."
+   },
+   {
+    "terim": "Alkaloz",
+    "aciklama": "Eğriyi sola kaydırarak O2 afinitesini artırır."
+   }
+  ],
+  "kodlama": "2,3-DPG artışı = Sağa kayma = O2 serbestleşmesi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-27ACC75B",
+  "anki_guid": "IR7Y#<(&-c",
+  "upstream_nid": 1793915982002,
+  "status": "raw",
+  "text": "Hemoglobinin yapısındaki demirin +2 değerlikten +3 değerliğe yükseltgenmesiyle oluşan ve oksijen taşıma kapasitesi olmayan form {{c1::methemoglobin::Protein}}'dir.",
+  "spot": "Demirin ferrik (+3) formuna yükseltgenmesiyle oluşan methemoglobin, oksijen bağlayamaz ve doku hipoksisi yapar.",
+  "ayirici": [
+   {
+    "terim": "Karboksihemoglobin",
+    "aciklama": "Karbonmonoksit bağlanmasıyla oluşur, oksijenin dokuya bırakılmasını engeller."
+   },
+   {
+    "terim": "Sülfhemoglobin",
+    "aciklama": "Sülfür bağlanmasıyla oluşan, oksijen taşımayan yeşil renkli hemoglobin türevidir."
+   }
+  ],
+  "kodlama": "Methemoglobinemi = Çikolata rengi kan ve siyanoz.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::02_Gaz_Difüzyonu_V_Q_Oranı_O2_CO2_Taşınması_ve_Regülasyon",
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-E6F1473C",
+  "anki_guid": "COUA_we+F7",
+  "upstream_nid": 1793916229250,
+  "status": "raw",
+  "text": "Hemoglobin A1c oluşumunda glikozun hemoglobinin N-terminal valin rezidüleri ile yaptığı enzimatik olmayan reaksiyona {{c1::Glikasyon::Biyokimyasal Süreç}} denir.",
+  "spot": "Glikozun amino grupları ile kondansasyonu sonucu önce Schiff bazı, ardından Amadori düzenlenmesi ile ketoamin oluşur.",
+  "ayirici": [
+   {
+    "terim": "Schiff bazı",
+    "aciklama": "İlk oluşan ara ürün."
+   },
+   {
+    "terim": "Amadori ürünü",
+    "aciklama": "Kararlı ketoamin yapısı."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-A2751C94",
+  "anki_guid": "z?,5n_=no5",
+  "upstream_nid": 1793916472847,
+  "status": "raw",
+  "text": "Membran proteinlerinin hücre içinde veya dışında belirli bir yöne doğru hareket etmesini sağlayan ancak flip-flop kadar yavaş olmayan hareket {{c1::Lateral difüzyon::Hareket}} hareketidir.",
+  "spot": "Membran akışkanlığı sayesinde proteinler ve lipidler membran düzleminde hızla yer değiştirebilirler.",
+  "ayirici": [
+   {
+    "terim": "Rotasyon",
+    "aciklama": "Kendi ekseni etrafında dönme"
+   },
+   {
+    "terim": "Flip-flop",
+    "aciklama": "Bir yapraktan diğerine geçiş"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-84DE910A",
+  "anki_guid": "u~aP!pS[$%",
+  "upstream_nid": 1793916516366,
+  "status": "raw",
+  "text": "Paroksismal noktürnal hemoglobinüri hastalığında, hücre yüzeyindeki proteinlerin membrana bağlanmasını sağlayan {{c1::GPI::Çapa proteini}} sentezi bozulmuştur.",
+  "spot": "PIG-A genindeki mutasyon, glikozilfosfatidilinositol (GPI) çapa sentezini engelleyerek CD55 ve CD59 gibi koruyucu proteinlerin kaybına yol açar.",
+  "ayirici": [
+   {
+    "terim": "Sonuç",
+    "aciklama": "Kompleman aracılı hemoliz"
+   },
+   {
+    "terim": "Tanı",
+    "aciklama": "Akış sitometrisi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler",
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-0E8777B9",
+  "anki_guid": "ALk.l|Yt<j",
+  "upstream_nid": 1793916554443,
+  "status": "raw",
+  "text": "Glukozun proteinlere enzimatik olmayan yollarla bağlanması sürecine {{c1::glikozilasyon::Biyokimyasal Süreç}} denir ve bu durumun uzun süreli göstergesi {{c2::HbA1c::Biyobelirteç}} düzeyidir.",
+  "spot": "Yüksek kan şekeri, proteinlerin amino grupları ile glukoz arasında Schiff bazı oluşumuna ve ardından ileri glikasyon son ürünlerine yol açar.",
+  "ayirici": [
+   {
+    "terim": "Fruktozamin",
+    "aciklama": "Kısa dönem glisemik kontrol"
+   },
+   {
+    "terim": "HbA1c",
+    "aciklama": "2-3 aylık glisemik kontrol"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-C616A378",
+  "anki_guid": "sk7gA;Tx`f",
+  "upstream_nid": 1793916569139,
+  "status": "raw",
+  "text": "Hemoglobinin oksijen bağlama eğrisi, dört alt birimin birbirini etkilemesi sonucu oluşan {{c1::sigmoidal::Eğri tipi}} bir yapı sergiler.",
+  "spot": "Hemoglobinin sigmoidal eğrisi, alt birimler arası kooperatif etkileşim sayesinde oksijenin kolayca alınıp bırakılmasını sağlar.",
+  "ayirici": [
+   {
+    "terim": "Miyoglobin",
+    "aciklama": "Hiperbolik eğriye sahip, oksijene yüksek afiniteli monomerik proteindir."
+   },
+   {
+    "terim": "Enzim Kinetiği",
+    "aciklama": "Allosterik enzimlerin substrat bağlanması da sigmoidal eğri çizer."
+   }
+  ],
+  "kodlama": "Sigmoidal = Kooperatif bağlanma = Hemoglobin.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-19B1635A",
+  "anki_guid": "J|~1hpA={h",
+  "upstream_nid": 1793916569154,
+  "status": "raw",
+  "text": "Fetal hemoglobin (HbF), beta zinciri yerine {{c1::gama::Globin zinciri}} zinciri içermesi nedeniyle 2,3-BPG'ye daha düşük afinite gösterir ve oksijeni daha sıkı bağlar.",
+  "spot": "HbF'in 2,3-BPG'ye düşük afinitesi, anneden fetüse oksijen transferini kolaylaştıran temel adaptasyondur.",
+  "ayirici": [
+   {
+    "terim": "HbA",
+    "aciklama": "2 alfa, 2 beta"
+   },
+   {
+    "terim": "HbF",
+    "aciklama": "2 alfa, 2 gama"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::02_Gaz_Difüzyonu_V_Q_Oranı_O2_CO2_Taşınması_ve_Regülasyon",
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-D318F862",
+  "anki_guid": "CPF-o:Z6Bv",
+  "upstream_nid": 1793916569162,
+  "status": "raw",
+  "text": "Bohr etkisi uyarınca, dokularda artan {{c1::karbondioksit ve hidrojen iyonu::Metabolik yan ürünler}} konsantrasyonu, hemoglobinin oksijen afinitesini azaltarak dokulara oksijen salınımını artırır.",
+  "spot": "Düşük pH ve yüksek pCO2, hemoglobinin T formuna geçişini teşvik ederek oksijen disosiyasyon eğrisini sağa kaydırır.",
+  "ayirici": [
+   {
+    "terim": "Sağ kayma",
+    "aciklama": "Oksijen salınımı artar"
+   },
+   {
+    "terim": "Sol kayma",
+    "aciklama": "Oksijen afinitesi artar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::02_Gaz_Difüzyonu_V_Q_Oranı_O2_CO2_Taşınması_ve_Regülasyon",
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-2FD54B61",
+  "anki_guid": "pH;mMi1u%J",
+  "upstream_nid": 1793916569201,
+  "status": "raw",
+  "text": "Hemoglobinin R (gevşek) formu, oksijene karşı {{c1::yüksek::Afinite düzeyi}} afiniteye sahip olup, oksijenin bağlanmasıyla stabilize olur.",
+  "spot": "Oksijenin bağlanması, hemoglobinin T formundan R formuna geçişini tetikleyerek diğer alt birimlerin oksijen bağlama kapasitesini artırır.",
+  "ayirici": [
+   {
+    "terim": "T formu",
+    "aciklama": "Deoksi-Hb, düşük afinite"
+   },
+   {
+    "terim": "R formu",
+    "aciklama": "Oksi-Hb, yüksek afinite"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-DECC60C1",
+  "anki_guid": "um>SQ|P-Zv",
+  "upstream_nid": 1793916569209,
+  "status": "raw",
+  "text": "Karbaminohemoglobin oluşumu, karbondioksitin hemoglobinin {{c1::N-terminal amino::Protein bölgesi}} gruplarına bağlanmasıyla gerçekleşir.",
+  "spot": "Karbaminohemoglobin, karbondioksitin hemoglobinin N-terminaline bağlanmasıyla oluşan taşıma formudur.",
+  "ayirici": [
+   {
+    "terim": "Karboksihemoglobin",
+    "aciklama": "Karbonmonoksitin hem grubuna bağlanmasıyla oluşan toksik formdur."
+   },
+   {
+    "terim": "Methemoglobin",
+    "aciklama": "Demirin ferrik (Fe3+) formuna yükseltgenmesiyle oluşan oksijen taşıyamayan formdur."
+   }
+  ],
+  "kodlama": "Karbamino = N-terminal = CO2 taşınması.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::02_Gaz_Difüzyonu_V_Q_Oranı_O2_CO2_Taşınması_ve_Regülasyon",
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-C44A6012",
+  "anki_guid": "fp^)HYT[(%",
+  "upstream_nid": 1793916569239,
+  "status": "raw",
+  "text": "Hemoglobinin oksijen disosiyasyon eğrisinin sola kayması, hemoglobinin oksijene olan afinitesinin {{c1::arttığını::Afinite yönü}} gösterir.",
+  "spot": "Sola kayma durumunda, hemoglobin oksijeni daha sıkı tutar ve dokulara bırakması zorlaşır.",
+  "ayirici": [
+   {
+    "terim": "Sola kayma nedenleri",
+    "aciklama": "Düşük pCO2, düşük 2,3-BPG, yüksek pH"
+   },
+   {
+    "terim": "Sağa kayma nedenleri",
+    "aciklama": "Yüksek pCO2, yüksek 2,3-BPG, düşük pH"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-C3AB2C98",
+  "anki_guid": "jPubHq5i0$",
+  "upstream_nid": 1793916583064,
+  "status": "raw",
+  "text": "Erişkin hemoglobininde (HbA) bulunan {{c1::2,3-bifosfogliserat::Molekül}} molekülü, beta zincirlerinin N-terminal uçlarına bağlanarak T formunu stabilize eder.",
+  "spot": "2,3-BPG, deoksihemoglobinin merkezindeki pozitif yüklü boşluğa yerleşerek oksijen afinitesini düşürür ve dokulara oksijen bırakılmasını kolaylaştırır.",
+  "ayirici": [
+   {
+    "terim": "HbA",
+    "aciklama": "2 alfa, 2 beta zinciri içerir"
+   },
+   {
+    "terim": "HbF",
+    "aciklama": "2 alfa, 2 gama zinciri içerir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-5D33EC0D",
+  "anki_guid": "rm$.0nFB*?",
+  "upstream_nid": 1793916583086,
+  "status": "raw",
+  "text": "Methemoglobinemi durumunda, hem grubundaki demir iyonu {{c1::ferro (Fe+2)::İyon durumu}} formundan ferri (Fe+3) formuna yükseltgenmiştir.",
+  "spot": "Fe+3 içeren methemoglobin, oksijeni geri dönüşümsüz olarak bağlayamaz ve doku hipoksisine neden olur.",
+  "ayirici": [
+   {
+    "terim": "Methemoglobin",
+    "aciklama": "Oksijen taşıyamaz"
+   },
+   {
+    "terim": "Tedavi",
+    "aciklama": "Metilen mavisi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::02_Gaz_Difüzyonu_V_Q_Oranı_O2_CO2_Taşınması_ve_Regülasyon",
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-D79C9959",
+  "anki_guid": "cvj8JV0Jgb",
+  "upstream_nid": 1793916583109,
+  "status": "raw",
+  "text": "Hemoglobinin oksijen bağlama kapasitesini etkileyen Bohr etkisi, ortamdaki {{c1::pH::Kimyasal parametre}} düşüşü ve CO2 artışı ile oksijen afinitesinin azalmasıdır.",
+  "spot": "Artan H+ iyonları, hemoglobinin histidin kalıntılarını protonlayarak T formunu stabilize eder ve oksijenin serbest bırakılmasını sağlar.",
+  "ayirici": [
+   {
+    "terim": "Bohr etkisi",
+    "aciklama": "Eğri sağa kayar"
+   },
+   {
+    "terim": "Haldane etkisi",
+    "aciklama": "Akciğerde gerçekleşir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::02_Gaz_Difüzyonu_V_Q_Oranı_O2_CO2_Taşınması_ve_Regülasyon",
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-FDC63E02",
+  "anki_guid": "=d2uWMuWi",
+  "upstream_nid": 1793916583125,
+  "status": "raw",
+  "text": "Miyoglobin, tek bir polipeptit zincirinden oluştuğu için {{c1::kooperatif::Kinetik özellik}} bağlanma özelliği göstermez ve hiperbolik bir oksijen disosiasyon eğrisine sahiptir.",
+  "spot": "Miyoglobin tek zincirli olduğu için oksijenle hiperbolik bir bağlanma eğrisi sergiler.",
+  "ayirici": [
+   {
+    "terim": "Hemoglobin",
+    "aciklama": "Dört zincirlidir, kooperatif bağlanma ile sigmoidal eğri çizer."
+   },
+   {
+    "terim": "Fetal Hemoglobin",
+    "aciklama": "2,3-BPG'ye düşük afinite ile yüksek oksijen tutar."
+   }
+  ],
+  "kodlama": "Miyoglobin = Monomer = Hiperbolik.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-7A472CBC",
+  "anki_guid": "zw_gGaRcg^",
+  "upstream_nid": 1793916583140,
+  "status": "raw",
+  "text": "Hemoglobinin T (gergin) formu, oksijene karşı {{c1::düşük::Sıfat}} afiniteye sahip olup, deoksihemoglobin olarak adlandırılır.",
+  "spot": "T formu, iyonik bağlarla stabilize edilmiştir ve oksijen bağlandığında R (relaks) formuna geçiş yaparak afiniteyi artırır.",
+  "ayirici": [
+   {
+    "terim": "T formu",
+    "aciklama": "Deoksi, düşük afinite"
+   },
+   {
+    "terim": "R formu",
+    "aciklama": "Oksi, yüksek afinite"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-2DA7A250",
+  "anki_guid": "uVSK#oIP]4",
+  "upstream_nid": 1793916583147,
+  "status": "raw",
+  "text": "Sülfohemoglobin, hemoglobinin kükürt içeren ilaçlarla etkileşimi sonucu oluşan ve oksijen taşıma kapasitesi {{c1::sıfır::Sayı}} olan bir formdur.",
+  "spot": "Sülfohemoglobin, hemoglobinin kükürtlü ilaçlarla değişimi sonucu oksijen taşıma yeteneğini tamamen kaybeder.",
+  "ayirici": [
+   {
+    "terim": "Methemoglobin",
+    "aciklama": "Demir oksitlenmiştir, metilen mavisi ile tedavi edilir."
+   },
+   {
+    "terim": "Karboksihemoglobin",
+    "aciklama": "CO bağlanmasıdır, %100 oksijen ile tedavi edilir."
+   }
+  ],
+  "kodlama": "Sülfohemoglobin = Geri dönüşümsüz oksijen kaybı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-79AC4DA4",
+  "anki_guid": "BUOeq_GfMW",
+  "upstream_nid": 1793916596163,
+  "status": "raw",
+  "text": "Eritrositlerde methemoglobin oluşumunu engelleyen ve demiri ferrik formdan ferro forma indirgeyen enzim {{c1::NADH-sitokrom b5 redüktaz::Enzim}}tir.",
+  "spot": "NADH-sitokrom b5 redüktaz, methemoglobini tekrar işlevsel ferro forma indirger.",
+  "ayirici": [
+   {
+    "terim": "NADPH-methemoglobin redüktaz",
+    "aciklama": "Alternatif, daha az etkili bir indirgeme yoludur."
+   },
+   {
+    "terim": "Glutatyon peroksidaz",
+    "aciklama": "Eritrositleri oksidatif hasardan koruyan enzimdir."
+   }
+  ],
+  "kodlama": "Methemoglobin (Fe3+) -> Hemoglobin (Fe2+).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::02_Gaz_Difüzyonu_V_Q_Oranı_O2_CO2_Taşınması_ve_Regülasyon",
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-6F34D7A8",
+  "anki_guid": "E:q2$Y2[Uw",
+  "upstream_nid": 1793916861083,
+  "status": "raw",
+  "text": "Haptoglobin, plazmada serbest {{c1::hemoglobin::Molekül}}i bağlayarak böbreklerden atılımını önler.",
+  "spot": "Damar içi hemoliz sırasında serbest kalan hemoglobini bağlayarak böbrek hasarını ve demir kaybını önler.",
+  "ayirici": [
+   {
+    "terim": "Hemopeksin",
+    "aciklama": "Haptoglobin tükendiğinde serbest hemi bağlayarak karaciğere taşıyan yedek proteindir."
+   },
+   {
+    "terim": "Ferritin",
+    "aciklama": "Hücre içinde demiri depolayan ve vücut demir depolarını yansıtan proteindir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-028A5502",
+  "anki_guid": "Nz%R}uTxF7",
+  "upstream_nid": 1793916921324,
+  "status": "raw",
+  "text": "Bir metabolik yolda hız kısıtlayıcı basamağı düzenleyen, genellikle son ürün tarafından inhibe edilen enzimler {{c1::allosterik::Enzim tipi}} enzimlerdir.",
+  "spot": "Allosterik enzimler, feedback inhibisyon ile metabolik akışı kontrol eder.",
+  "ayirici": [
+   {
+    "terim": "Kovalent modifikasyon",
+    "aciklama": "Enzimin fosforilasyonu ile aktivasyon/inaktivasyon."
+   },
+   {
+    "terim": "İndüksiyon",
+    "aciklama": "Enzim sentez hızının genetik düzeyde değişimi."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-999DBB0F",
+  "anki_guid": "s*4<NKRX;1",
+  "upstream_nid": 1793916941986,
+  "status": "raw",
+  "text": "Allosterik enzimlerde, substrat dışındaki bir molekülün enzime bağlanarak aktiviteyi değiştirmesine {{c1::heterotropik::Efektör Tipi}} etki denir.",
+  "spot": "Eğer efektör substratın kendisi ise buna homotropik etki adı verilir.",
+  "ayirici": [
+   {
+    "terim": "Pozitif efektör",
+    "aciklama": "Aktiviteyi artırır"
+   },
+   {
+    "terim": "Negatif efektör",
+    "aciklama": "Aktiviteyi azaltır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-3C9F9592",
+  "anki_guid": "BEL2$uj]<^",
+  "upstream_nid": 1793954108143,
+  "status": "raw",
+  "text": "Non-nükleozid revers transkriptaz inhibitörleri (NNRTI), revers transkriptaz enziminin {{c1::allosterik::Bölge}} bölgesine bağlanarak enzimin konformasyonunu değiştirir.",
+  "spot": "NNRTI'lar enzimin aktif bölgesine değil, allosterik bölgeye bağlanarak enzimi inaktive eder.",
+  "ayirici": [
+   {
+    "terim": "NRTI",
+    "aciklama": "Aktif bölgeye bağlanıp nükleozid yarışması yapan ilaçlar."
+   },
+   {
+    "terim": "İntegraz inhibitörleri",
+    "aciklama": "Viral DNA'nın genom entegrasyonunu bloke eden ajanlar."
+   }
+  ],
+  "kodlama": "NNRTI = Allosterik bölgeye 'N'okta atışı yapar.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-7AD5108F",
+  "anki_guid": "G<fiDYzs.Z",
+  "upstream_nid": 1793959272262,
+  "status": "raw",
+  "text": "Non-kompetitif antagonistler, reseptör üzerinde {{c1::allosterik::Reseptör bölgesi}} bir bölgeye bağlanarak agonistin reseptör aktivasyonunu geri dönüşümsüz olarak engeller.",
+  "spot": "Antagonist reseptörün konformasyonunu değiştirir veya aktif bölgeyi kalıcı bloke eder, agonist konsantrasyonu artsa bile yanıt düzelmez.",
+  "ayirici": [
+   {
+    "terim": "İrreversibl Bağlanma",
+    "aciklama": "Etki süresi reseptör turnover hızına bağlıdır."
+   },
+   {
+    "terim": "Allosterik İnhibisyon",
+    "aciklama": "Agonist ile yarışmaz."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-21AD24F4",
+  "anki_guid": "gVHeQ2!4Kt",
+  "upstream_nid": 1794002791888,
+  "status": "raw",
+  "text": "Tekrarlayıcı ağrılı krizler, izostenürik idrar varlığı ve renal papiller nekroz bulgularıyla başvuran bir hastada tüm hemoglobinopatilerin kesin tanısı için öncelikle {{c1::hemoglobin elektroforezi::Tanı testi}}, eritrosit membran defektlerinde ise {{c2::ozmotik frajilite testi::Klinik tanı / Belirteç / Tedavi}} yapılmalıdır.",
+  "spot": "Hemoglobinopatiler yapısal globin zincir bozuklukları olup elektroforez ile kesin olarak ayırt edilir.",
+  "ayirici": [
+   {
+    "terim": "Aktive protein C rezistansı",
+    "aciklama": "Tromboemboli öyküsünde araştırılır."
+   },
+   {
+    "terim": "Abdominal tomografi",
+    "aciklama": "Anemi yaklaşımında ilk tercih değildir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-1CDA0BE0",
+  "anki_guid": "Q,yd<Kh,,>",
+  "upstream_nid": 1794003721790,
+  "status": "raw",
+  "text": "Santral siyanoz; arteriyel {{c1::O2 satürasyonunun düşmesi::Klinik tanı / Belirteç / Tedavi}} veya {{c2::anormal hemoglobin (methemoglobinemi)::Klinik tanı / Belirteç / Tedavi}} varlığında mukozalarda da görülür.",
+  "spot": "Periferik siyanozda ise arteriyel satürasyon normaldir, sadece doku perfüzyonunun azaldığı bölgelerde (cilt) görülür.",
+  "ayirici": [
+   {
+    "terim": "Karbonmonoksit zehirlenmesi",
+    "aciklama": "Siyanoz yapmaz, kiraz kırmızısı renk yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::02_Gaz_Difüzyonu_V_Q_Oranı_O2_CO2_Taşınması_ve_Regülasyon",
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-E3D57B83",
+  "anki_guid": "CUOms+Hl|o",
+  "upstream_nid": 1794004141901,
+  "status": "raw",
+  "text": "Miyokard infarktüsünde en erken yükselen ve en erken normale dönen biyobelirteç {{c1::miyoglobin::Biyobelirteç}} iken, en geç normale dönen biyobelirteç {{c2::troponin T::Biyobelirteç}}tir.",
+  "spot": "Biyobelirteçlerin miyokard hasarı sonrası kana salınım ve temizlenme kinetikleri farklıdır.",
+  "ayirici": [
+   {
+    "terim": "CK-MB",
+    "aciklama": "Erken yükselen ancak miyoglobin kadar erken olmayan belirteçtir."
+   },
+   {
+    "terim": "LDH",
+    "aciklama": "En geç yükselen ve en geç normale dönen belirteçtir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::02_İskelet_Kası_Fizyolojisi_ve_Kasılma_Mekanizması",
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-975CCEFB",
+  "anki_guid": "jroR4vi&5I",
+  "upstream_nid": 1794004592018,
+  "status": "raw",
+  "text": "Hipoksemi olmadan hipoksiye neden olan durumlar arasında {{c1::anemiler::Klinik tanı / Belirteç / Tedavi}} ve {{c2::anormal hemoglobinler::Klinik tanı / Belirteç / Tedavi}} (karboksihemoglobin gibi) yer almaktadır.",
+  "spot": "Doku oksijenizasyonu sadece PaO2'ye değil, hemoglobinin oksijen taşıma kapasitesine ve afinitesine de bağlıdır.",
+  "ayirici": [
+   {
+    "terim": "Demir Eksikliği Anemisi",
+    "aciklama": "Hipoksemi yok, hipoksi var"
+   },
+   {
+    "terim": "Pnömokoksik Pnömoni",
+    "aciklama": "Hipoksemi ve hipoksi var"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-3C4D69B1",
+  "anki_guid": "vW[uftV&Bo",
+  "upstream_nid": 1794005981802,
+  "status": "raw",
+  "text": "Hepatit B taşıyıcısı olan bir hastada {{c1::Anti-HBs::Viral Belirteç}} pozitifliği, hastanın virüse karşı {{c2::bağışıklık::Klinik Durum}} kazandığını gösterir.",
+  "spot": "Anti-HBs pozitifliği, vücudun virüsü tanıdığını ve nötralize edici antikor geliştirdiğini gösterir.",
+  "ayirici": [
+   {
+    "terim": "Anti-HBc IgG",
+    "aciklama": "Geçirilmiş enfeksiyonu gösterir, aşıyla oluşan bağışıklıkta bulunmaz."
+   },
+   {
+    "terim": "Anti-HBc IgM",
+    "aciklama": "Akut enfeksiyonu gösteren, pencere döneminde tek belirteç olabilir."
+   }
+  ],
+  "kodlama": "Anti-HBs = 'S'onuçta bağışıklık kazandım, virüs bitti.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-7EF444C5",
+  "anki_guid": "KGIT4<p0*>",
+  "upstream_nid": 1794007220733,
+  "status": "raw",
+  "text": "Alfa talasemi homozigot formu olan {{c1::Hb Bart's::Hemoglobin Türü}} hidrops fetalis tablosuna yol açarken, {{c2::beta talasemi::Pediatrik sendrom / Bulgular}} intrauterin dönemde anemiye neden olmaz.",
+  "spot": "Beta globin zincirleri fetal dönemde henüz aktif olmadığından beta talasemi fetuste hidrops yapmaz.",
+  "ayirici": [
+   {
+    "terim": "Alfa talasemi",
+    "aciklama": "En sık hematolojik non-immün hidrops nedenidir."
+   },
+   {
+    "terim": "Parvovirus B19",
+    "aciklama": "En sık enfeksiyöz non-immün hidrops nedenidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-CC562D82",
+  "anki_guid": "O[cNWDYSNr",
+  "upstream_nid": 1794010441811,
+  "status": "raw",
+  "text": "Erişkin tipi hemoglobin olan {{c1::HbA::Hemoglobin}} yapısında 2 alfa ve 2 beta zinciri bulunurken, {{c2::HbA2::Hemoglobin}} yapısında 2 alfa ve 2 delta zinciri bulunur.",
+  "spot": "Globin zincirlerinin kombinasyonu hemoglobinin tipini ve fonksiyonel özelliklerini belirler.",
+  "ayirici": [
+   {
+    "terim": "HbF",
+    "aciklama": "2 alfa, 2 gama"
+   },
+   {
+    "terim": "Hb Gower 1",
+    "aciklama": "2 zeta, 2 epsilon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-F4991765",
+  "anki_guid": "g)/L3H@Ga=",
+  "upstream_nid": 1794010531633,
+  "status": "raw",
+  "text": "Beta talasemi majörde {{c1::hemoglobin elektroforezi::Pediatrik sendrom / Bulgular}} ile tanı konulurken, {{c2::DNA mutasyon analizi::Pediatrik sendrom / Bulgular}} alfa talasemi tanısında kullanılır.",
+  "spot": "Beta talasemi majörde hemoglobin elektroforezi ile HbF artışı görülürken, alfa talasemide genetik mutasyon analizi kesin tanıdır.",
+  "ayirici": [
+   {
+    "terim": "Demir Eksikliği",
+    "aciklama": "Elektroforez normaldir, ferritin düşüktür."
+   },
+   {
+    "terim": "Orak Hücreli Anemi",
+    "aciklama": "Elektroforezde HbS varlığı ile tanı konur."
+   }
+  ],
+  "kodlama": "Alfa talasemi = Elektroforez normal, genetik analiz şart.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-FB1C13DF",
+  "anki_guid": "ItrvPO^|um",
+  "upstream_nid": 1794010592064,
+  "status": "raw",
+  "text": "Beta talasemi majörde {{c1::HbA2::Hemoglobin tipi}} düzeyi artmış olarak saptanırken, herediter sferositozda bu değer {{c2::normal::Laboratuvar bulgusu}} sınırlardadır.",
+  "spot": "Beta talasemide globin zincir dengesizliği HbA2 artışına yol açarken, sferositozda hemoglobin yapısı normaldir.",
+  "ayirici": [
+   {
+    "terim": "Beta Talasemi Minör",
+    "aciklama": "HbA2 %3.5 üzerinde artışla karakterizedir."
+   },
+   {
+    "terim": "Demir Eksikliği",
+    "aciklama": "HbA2 düzeyi genellikle düşüktür veya normaldir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler",
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-4F4BF9EB",
+  "anki_guid": "vi(E^J3QK(",
+  "upstream_nid": 1794010621777,
+  "status": "raw",
+  "text": "Orak hücreli anemide {{c1::HbS::Hemoglobin}} molekülü, deoksijenize koşullarda {{c2::polimerize olarak::Patofizyoloji}} eritrositlerin deforme olmasına ve vazo-oklüzyona yol açar.",
+  "spot": "HbS'nin kristalize olması eritrosit ömrünü kısaltır ve mikrovasküler tıkanıklıklara neden olur.",
+  "ayirici": [
+   {
+    "terim": "Howell-Jolly cisimcikleri",
+    "aciklama": "Fonksiyonel aspleni göstergesi"
+   },
+   {
+    "terim": "Tanı",
+    "aciklama": "Hemoglobin elektroforezi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-11B8C5D5",
+  "anki_guid": "c.SxL*toVZ",
+  "upstream_nid": 1794010651759,
+  "status": "raw",
+  "text": "{{c1::Beta talasemi minör::Pediatrik sendrom / Bulgular}} hastalarında hemoglobin düzeyi genellikle {{c2::10-12 g/dL::Hemoglobin düzeyi}} civarında seyreden asemptomatik bir tablodur.",
+  "spot": "Beta talasemi minör, hafif mikrositer anemi ile seyreden genellikle asemptomatik bir taşıyıcılık durumudur.",
+  "ayirici": [
+   {
+    "terim": "Demir Eksikliği",
+    "aciklama": "Ferritin düşüktür, RDW yüksektir."
+   },
+   {
+    "terim": "Sideroblastik Anemi",
+    "aciklama": "Demir yüksektir, halkalı sideroblastlar görülür."
+   }
+  ],
+  "kodlama": "Talasemi minör = Hafif anemi + Yüksek eritrosit sayısı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler",
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-99F4A72B",
+  "anki_guid": "wxiQ)my-~y",
+  "upstream_nid": 1794010651763,
+  "status": "raw",
+  "text": "{{c1::Hemoglobin H hastalığı::Klinik tablo / Hastalık}} dört alfa globin geninden {{c2::üçünün::Genetik defekt}} delesyonu sonucu ortaya çıkan bir alfa talasemi formudur.",
+  "spot": "Beta globin zincirlerinin fazlalığı sonucu oluşan beta-4 tetramerleri (Hb H) oksidatif hasara yol açar.",
+  "ayirici": [
+   {
+    "terim": "Hb Barts",
+    "aciklama": "Dört alfa geninin tamamının delesyonu."
+   },
+   {
+    "terim": "Sessiz taşıyıcılık",
+    "aciklama": "Tek alfa geni delesyonu."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-87549A33",
+  "anki_guid": "GTWmFOa`(y",
+  "upstream_nid": 1794010651778,
+  "status": "raw",
+  "text": "{{c1::Hemoglobin Lepore::Pediatrik sendrom / Bulgular}} hastalığında delta ve beta globin genlerinin füzyonu sonucu {{c2::Hb A1::Hemoglobin tipi}} sentezinde azalma görülür.",
+  "spot": "Delta ve beta genlerinin füzyonu, normal HbA sentezini bozarak talasemi bir tablo oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Beta Talasemi",
+    "aciklama": "Beta globin sentezinin tamamen yokluğu veya azalmasıdır."
+   },
+   {
+    "terim": "HbH Hastalığı",
+    "aciklama": "Dört alfa globin geninin üçünün kaybıdır."
+   }
+  ],
+  "kodlama": "Lepore = Delta + Beta füzyonu.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-78287860",
+  "anki_guid": "s-k<m1]8|e",
+  "upstream_nid": 1794010651782,
+  "status": "raw",
+  "text": "{{c1::Beta talasemi intermedia::Pediatrik sendrom / Bulgular}} hastalarında hemoglobin düzeyi genellikle {{c2::6-8 g/dL::Hemoglobin düzeyi}} aralığında korunabilir.",
+  "spot": "Beta talasemi intermedia, majörden daha hafif seyreden ancak transfüzyon bağımlılığı değişken olan bir formdur.",
+  "ayirici": [
+   {
+    "terim": "Beta Talasemi Majör",
+    "aciklama": "Düzenli transfüzyon gerektiren ağır tablodur."
+   },
+   {
+    "terim": "Beta Talasemi Minör",
+    "aciklama": "Transfüzyon gerektirmeyen asemptomatik tablodur."
+   }
+  ],
+  "kodlama": "Intermedia = Majör ile Minör arası klinik.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler",
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-32ECF1C1",
+  "anki_guid": "kY{UEp!ZTo",
+  "upstream_nid": 1794010681775,
+  "status": "raw",
+  "text": "Orak hücreli anemide {{c1::beta globin::Pediatrik sendrom / Bulgular}} zincirinin 6. pozisyonunda glutamik asit yerine {{c2::valin::Amino asit}} geçişi sonucu HbS oluşur.",
+  "spot": "Otozomal resesif geçişli bu mutasyon, deoksijenize ortamda hemoglobinin polimerize olmasına yol açar.",
+  "ayirici": [
+   {
+    "terim": "HbS",
+    "aciklama": "Deoksijenize ortamda eritrosit şeklini bozar."
+   },
+   {
+    "terim": "Klinik",
+    "aciklama": "Kronik hemolitik anemi ve vazooklüzyon."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-86578449",
+  "anki_guid": "fqlHmCs$;N",
+  "upstream_nid": 1794051931026,
+  "status": "raw",
+  "text": "Standart resüsitasyona dirençli bupivakain kardiyotoksisitesinde ilk tercih edilecek spesifik tedavi ajanı {{c1::intravenöz lipid solüsyonu::Klinik spot kavram}} iken methemoglobinemi tedavisinde {{c2::metilen mavisi::Klinik spot kavram}} kullanılır.",
+  "spot": "Bupivakain miyosit membranlarındaki sodyum kanallarını bloke ederek şiddetli kardiyovasküler kollapsa neden olur; lipid emülsiyonu lipofilik ajanı bağlayarak dokulardan uzaklaştırır.",
+  "ayirici": [
+   {
+    "terim": "Metilen mavisi",
+    "aciklama": "Methemoglobinemi tedavisinde kullanılır."
+   },
+   {
+    "terim": "C vitamini",
+    "aciklama": "Antioksidan ve methemoglobinemi destek tedavisidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::07_Solunum_Sistemi_Fizyolojisi::02_Gaz_Difüzyonu_V_Q_Oranı_O2_CO2_Taşınması_ve_Regülasyon",
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-5951C17D",
+  "anki_guid": "hRe7quEuq$",
+  "upstream_nid": 1794052747986,
+  "status": "raw",
+  "text": "Erişkin kanda oksijen taşıyan hemoglobin molekülü {{c1::sigmoidal::Oksijen Disosiasyon Eğrisi}} disosiasyon eğrisi gösterirken, kas dokusunda bulunan myoglobin molekülü {{c2::hiperbolik::Oksijen Disosiasyon Eğrisi}} eğriye sahiptir.",
+  "spot": "Hemoglobin ve myoglobin arasındaki yapısal ve fonksiyonel farklar.",
+  "ayirici": [
+   {
+    "terim": "",
+    "aciklama": "Hb sigmoidal eğri çizer."
+   },
+   {
+    "terim": "",
+    "aciklama": "Myoglobin hiperbolik eğriye sahiptir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-FD522697",
+  "anki_guid": "jLWt@15Y#j",
+  "upstream_nid": 1794052770653,
+  "status": "raw",
+  "text": "İnsan kan parametrelerinden eritrosit sayısı ve hemoglobin değeri {{c1::cinsiyete göre değişiklik::Klinik Parametre}} gösterirken, plazma trombosit sayısı genellikle {{c2::cinsiyete göre değişmez::Klinik Parametre}} olarak sabit kalır.",
+  "spot": "Androjenlerin eritropoetin sentezini artırıcı etkisi nedeniyle erkeklerde eritrosit ve hemoglobin değerleri kadınlara göre daha yüksektir.",
+  "ayirici": [
+   {
+    "terim": "Eritrosit Sayısı",
+    "aciklama": "Kadın ve erkeklerde farklı referans aralığına sahiptir."
+   },
+   {
+    "terim": "Trombosit Sayısı",
+    "aciklama": "Cinsiyetler arasında anlamlı fark göstermez."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-8D0F3EBE",
+  "anki_guid": "QRA3D@k-8P",
+  "upstream_nid": 1794053400509,
+  "status": "raw",
+  "text": "Eritrositlerde glikolizin yan ürünü olan {{c1::2,3-bifosfogliserat::Metabolit}}, hemoglobinin oksijene olan {{c2::afinitesini::Fizyolojik Parametre}} azaltarak dokulara oksijen sunumunu kolaylaştırır.",
+  "spot": "2,3-BPG, hemoglobinin T (gergin) formuna bağlanarak oksijen disosiasyon eğrisini sağa kaydırır.",
+  "ayirici": [
+   {
+    "terim": "1,3-bifosfogliserat",
+    "aciklama": "Glikoliz ara ürünüdür."
+   },
+   {
+    "terim": "3-fosfogliserat",
+    "aciklama": "Glikoliz ara ürünüdür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-DABE0079",
+  "anki_guid": "KT(9Sg=62>",
+  "upstream_nid": 1794059859679,
+  "status": "raw",
+  "text": "{{c1::Alfa talasemi::Pediatrik sendrom / Bulgular}}, alfa globin genlerindeki {{c2::delesyon::Patofizyoloji}} sonucu oluşan ve mikrositer anemi ile prezente olan bir hemoglobinopatidir.",
+  "spot": "Dört alfa geninden kaçının silindiğine bağlı olarak klinik tablo değişkenlik gösterir.",
+  "ayirici": [
+   {
+    "terim": "Beta talasemi",
+    "aciklama": "Nokta mutasyonları sonucu oluşur."
+   },
+   {
+    "terim": "Fanconi Anemisi",
+    "aciklama": "Pansitopeni ve kromozom kırıkları."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-6526EB4F",
+  "anki_guid": "s2p=97Hdzo",
+  "upstream_nid": 1794059880814,
+  "status": "raw",
+  "text": "{{c1::Herediter persistan HbF sendromu::Pediatrik sendrom / Bulgular}} bir {{c2::hemoglobinopati::Hastalık grubu}} olup, erişkin dönemde HbF düzeyinin %30 civarında kalmasıyla seyreder.",
+  "spot": "Gama globin genlerinin susturulamaması sonucu fetal hemoglobin üretimi devam eder ancak klinik olarak benign seyreder.",
+  "ayirici": [
+   {
+    "terim": "Talasemi",
+    "aciklama": "Beta globin sentez azlığı"
+   },
+   {
+    "terim": "HbF persistanlığı",
+    "aciklama": "Genetik regülasyon bozukluğu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-FE124E34",
+  "anki_guid": "pj)slPh<zP",
+  "upstream_nid": 1794059880832,
+  "status": "raw",
+  "text": "{{c1::Orak hücreli anemi::Pediatrik sendrom / Bulgular}} hastalarında {{c2::deoksijenize ortam::Fizyolojik durum}} HbS'nin polimerize olmasına ve eritrositlerin oraklaşmasına neden olur.",
+  "spot": "Oraklaşan hücreler kapiller akımı tıkayarak vazo-oklüzif krizlere ve kronik hemolize yol açar.",
+  "ayirici": [
+   {
+    "terim": "Howell-Jolly cisimciği",
+    "aciklama": "Fonksiyonel aspleni göstergesi"
+   },
+   {
+    "terim": "Rulo oluşumu",
+    "aciklama": "Oraklaşmış hücrelerde görülmez"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-53DAF944",
+  "anki_guid": "f/$19Fee74",
+  "upstream_nid": 1794658541718,
+  "status": "raw",
+  "text": "Reseptör üzerinde agonist ve antagonist bağlanma bölgeleri dışındaki bir bölgeye bağlanarak reseptör aktivitesini artıran maddeler {{c1::allosterik aktivatör::İlaç / Reseptör / Etki}} olarak adlandırılır.",
+  "spot": "Allosterik aktivatörler potansiyalizasyona yol açarak doz-cevap eğrisinin sola kaymasını sağlar.",
+  "ayirici": [
+   {
+    "terim": "Allosterik Aktivatör",
+    "aciklama": "Reseptör aktivitesini artırır, doz-cevap eğrisi sola kayar."
+   },
+   {
+    "terim": "Allosterik İnhibitör",
+    "aciklama": "Reseptör aktivitesini baskılar."
+   },
+   {
+    "terim": "İrreversibl Antagonist",
+    "aciklama": "Emax değerini düşürür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-D1EE86E8",
+  "anki_guid": "CN;w-LQuA?",
+  "upstream_nid": 1794658571104,
+  "status": "raw",
+  "text": "Agonistle aynı reseptöre bağlanan fakat agonistin bağlanmasını engellemeden yanıtı artıran veya azaltan maddeler {{c1::Allosterik madde::Reseptör kavramı}} olarak adlandırılır ve bu durum reseptörde {{c2::konfigürasyon değişimi::İlaç / Reseptör / Etki}} oluşturur.",
+  "spot": "Allosterik modülatörler ortofosterik bölgeden farklı bir bölgeye bağlanarak etki gösterir.",
+  "ayirici": [
+   {
+    "terim": "",
+    "aciklama": "Allosterik inhibitörler reseptör konfigürasyonunu değiştirir."
+   },
+   {
+    "terim": "",
+    "aciklama": "Efikasiyi doğrudan etkileyebilirler."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-2D3F1276",
+  "anki_guid": "jI]df]G,`E",
+  "upstream_nid": 1794673433938,
+  "status": "raw",
+  "text": "{{c1::Beta-talasemi taşıyıcılığı::Pediatrik sendrom / Bulgular}} tanısında en önemli laboratuvar bulgusu {{c2::HbA2 düzeyinin %3.4'ün üzerinde::Tanısal parametre}} olmasıdır.",
+  "spot": "Beta globin zincir sentezindeki kısmi azalma, delta globin zincirlerinin göreceli artışına ve HbA2 yükselmesine neden olur.",
+  "ayirici": [
+   {
+    "terim": "Demir eksikliği",
+    "aciklama": "RDW artar, HbA2 normal veya düşük"
+   },
+   {
+    "terim": "Talasemi minör",
+    "aciklama": "RDW normal, HbA2 yüksek"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-20EAC818",
+  "anki_guid": "Cc1#EAJWwP",
+  "upstream_nid": 1794673434220,
+  "status": "raw",
+  "text": "{{c1::Talasemi majör::Pediatrik sendrom / Bulgular}}, 11. kromozom üzerindeki beta gen mutasyonları sonucu oluşan, {{c2::hemoglobin sentez kusuru::Pediatrik sendrom / Bulgular}} ile seyreden hemolitik bir anemidir.",
+  "spot": "Etkisiz eritropoez ve hemoliz sonucu medüller/ekstramedüller hematopoez artar, bu da kemik deformitelerine yol açar.",
+  "ayirici": [
+   {
+    "terim": "Fanconi anemisi",
+    "aciklama": "Pansitopeni ile seyreder."
+   },
+   {
+    "terim": "Diamond-Blackfan",
+    "aciklama": "Saf eritroid seri yetmezliği ile seyreder."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-1C5538AE",
+  "anki_guid": "BUVc7?4+Ir",
+  "upstream_nid": 1794673434311,
+  "status": "raw",
+  "text": "Alfa talasemi intermedia olarak bilinen ve eritrositlerde inklüzyon cismi oluşturan hemoglobin H hastalığında 4 adet {{c1::beta zinciri::Klinik tanı / Belirteç / Tedavi}} içeren tetramerler oluşurken, alfa talasemi majörde ise 4 adet {{c2::gama zinciri::Klinik tanı / Belirteç / Tedavi}} içeren Hb Barts meydana gelir.",
+  "spot": "Alfa globin zincirlerinin eksikliği durumunda, fazla kalan diğer globin zincirleri tetramer oluşturarak çöker.",
+  "ayirici": [
+   {
+    "terim": "Alfa zincirler",
+    "aciklama": "Normal hemoglobin yapısında bulunur."
+   },
+   {
+    "terim": "Delta zincirler",
+    "aciklama": "HbA2 yapısında yer alır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-7DBFD0C0",
+  "anki_guid": "D3wx+U@El}",
+  "upstream_nid": 1794673434371,
+  "status": "raw",
+  "text": "Talasemi minör tanısında periferik yaymada mikrositoz ve hipokromi izlenirken, elektroforezde {{c1::HbA2::Hemoglobin tipi}} düzeyinde artış saptanır.",
+  "spot": "Beta globin zincir sentezindeki azalma, HbA2 oranının kompanse edici artışına yol açar.",
+  "ayirici": [
+   {
+    "terim": "Demir eksikliği",
+    "aciklama": "Ferritin düşük, HbA2 normal veya düşük."
+   },
+   {
+    "terim": "Talasemi majör",
+    "aciklama": "HbF artışı, ağır anemi."
+   }
+  ],
+  "kodlama": "Mikrositoz + HbA2 > %3.5 = Talasemi minör.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-D9B6A2C6",
+  "anki_guid": "c7-EQGG95B",
+  "upstream_nid": 1794673434435,
+  "status": "raw",
+  "text": "Haptoglobin, hemoliz sonucu açığa çıkan {{c1::serbest hemoglobin::Molekül}} molekülünü bağlayarak böbrek hasarını önler.",
+  "spot": "Haptoglobin, serbest hemoglobini bağlayarak böbrek tübüllerinde birikip hasar yapmasını engeller.",
+  "ayirici": [
+   {
+    "terim": "Hemopeksin",
+    "aciklama": "Serbest hem molekülünü bağlayarak doku hasarını önler."
+   },
+   {
+    "terim": "Transferrin",
+    "aciklama": "Serbest demiri bağlayarak oksidatif stresi azaltır."
+   }
+  ],
+  "kodlama": "Haptoglobin = Hemoglobinin koruyucu kalkanı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-4CC1E76E",
+  "anki_guid": "vqGkwpz1KB",
+  "upstream_nid": 1794673434708,
+  "status": "raw",
+  "text": "Akut miyokard enfarktüsü sonrası serumda en erken yükselen ve en hızlı normale dönen kardiyak belirteç {{c1::miyoglobin::Kardiyak Belirteç}}tir.",
+  "spot": "Miyoglobin, küçük moleküler ağırlığı nedeniyle hasarlı miyokard dokusundan dolaşıma en hızlı salınan proteindir.",
+  "ayirici": [
+   {
+    "terim": "Troponin I ve T",
+    "aciklama": "Daha geç yükselir, daha uzun süre yüksek kalır."
+   },
+   {
+    "terim": "CK-MB",
+    "aciklama": "3-4 saatte yükselir, 2-3 günde normale döner."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-FD7C8656",
+  "anki_guid": "Da<:Es+WU~",
+  "upstream_nid": 1794673434829,
+  "status": "raw",
+  "text": "HbA1c, hemoglobinin beta zincirinin N-terminal valin kalıntısına {{c1::glukoz::Molekül}} molekülünün enzimatik olmayan yolla bağlanmasıyla oluşur.",
+  "spot": "HbA1c, hemoglobinin beta zincirine glukozun enzimatik olmayan glikasyonu ile oluşur.",
+  "ayirici": [
+   {
+    "terim": "Fruktozamin",
+    "aciklama": "Son 2-3 haftalık kan şekerini gösteren protein glikasyonudur."
+   },
+   {
+    "terim": "Glikozillenmiş Hemoglobin",
+    "aciklama": "Enzimatik yolla oluşan hatalı terminolojidir."
+   }
+  ],
+  "kodlama": "HbA1c = 3 aylık şeker hafızası.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-493100AE",
+  "anki_guid": "dEH%q$0}_<",
+  "upstream_nid": 1794673434837,
+  "status": "raw",
+  "text": "Fetal hemoglobinin (HbF) erişkin hemoglobinine göre oksijene olan afinitesinin daha yüksek olmasının temel nedeni, {{c1::2,3-bifosfogliserat::Molekül}} molekülüne olan düşük bağlanma kapasitesidir.",
+  "spot": "HbF yapısındaki gama zincirlerinde, beta zincirindeki histidin yerine serin bulunması, 2,3-BPG bağlanma bölgesindeki pozitif yükü azaltır.",
+  "ayirici": [
+   {
+    "terim": "HbF",
+    "aciklama": "Düşük 2,3-BPG afinitesi"
+   },
+   {
+    "terim": "HbA",
+    "aciklama": "Yüksek 2,3-BPG afinitesi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-C04CA7E5",
+  "anki_guid": "e(vv,roJS*",
+  "upstream_nid": 1794673434841,
+  "status": "raw",
+  "text": "Yüksek rakım ve kronik hipoksi durumlarında, eritrositlerde {{c1::2,3-bifosfogliserat::Molekül}} sentezi artarak oksijenin dokulara bırakılması kolaylaştırılır.",
+  "spot": "2,3-BPG, hemoglobinin oksijene olan ilgisini azaltarak dokulara oksijen salınımını kolaylaştırır.",
+  "ayirici": [
+   {
+    "terim": "1,3-BPG",
+    "aciklama": "Glikoliz ara ürünüdür, 2,3-BPG sentezi için öncül maddedir."
+   },
+   {
+    "terim": "2,3-BPG Mutaz",
+    "aciklama": "1,3-BPG'yi 2,3-BPG'ye dönüştüren eritrosit spesifik enzimdir."
+   }
+  ],
+  "kodlama": "Yüksek rakım = 2,3-BPG artışı = sağa kayma.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-AF26EE97",
+  "anki_guid": "ct[^Tcagr$",
+  "upstream_nid": 1794673435308,
+  "status": "raw",
+  "text": "Trikarboksilik asit döngüsünün hız kısıtlayıcı basamaklarından biri olan {{c1::İzositrat dehidrojenaz::Enzim / Metabolit / Molekül}} enzimi, yüksek {{c2::ATP/ADP::Enerji yükü}} oranı ile allosterik olarak inhibe edilir.",
+  "spot": "Hücredeki enerji yükü yüksek olduğunda döngü yavaşlatılarak gereksiz substrat oksidasyonu engellenir.",
+  "ayirici": [
+   {
+    "terim": "İnhibitörler",
+    "aciklama": "ATP, NADH"
+   },
+   {
+    "terim": "Aktivatörler",
+    "aciklama": "ADP, Kalsiyum"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-7AB3B6B8",
+  "anki_guid": "wFDHU~.v`Q",
+  "upstream_nid": 1794673435437,
+  "status": "raw",
+  "text": "Karbonmonoksit (CO) zehirlenmesinde hemoglobinin oksijene afinitesi artar ve disosiasyon eğrisi {{c1::sola::Yön}} kayar.",
+  "spot": "CO, hemoglobine oksijenden daha güçlü bağlanarak oksijenin dokulara bırakılmasını engeller.",
+  "ayirici": [
+   {
+    "terim": "Methemoglobinemi",
+    "aciklama": "Fe+3 oksidasyonu sonucu dokulara O2 sunumu azalır."
+   },
+   {
+    "terim": "2,3-DPG Artışı",
+    "aciklama": "O2 afinitesini azaltarak eğriyi sağa kaydırır."
+   }
+  ],
+  "kodlama": "CO = Sola kayma = Dokulara O2 gitmez.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-FC5065B7",
+  "anki_guid": "fxI:7<BqF2",
+  "upstream_nid": 1794673435441,
+  "status": "raw",
+  "text": "Fetal hemoglobinin (HbF) oksijene afinitesi, yetişkin hemoglobininden (HbA) daha {{c1::yüksektir::Fizyolojik Durum}}.",
+  "spot": "Bu durum, anneden fetüse oksijen transferini kolaylaştıran temel adaptasyondur.",
+  "ayirici": [
+   {
+    "terim": "HbF",
+    "aciklama": "2,3-DPG'ye zayıf bağlanır"
+   },
+   {
+    "terim": "HbA",
+    "aciklama": "2,3-DPG ile etkileşimi güçlüdür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-2CC0068F",
+  "anki_guid": "Mq^01Q%J3E",
+  "upstream_nid": 1794673450239,
+  "status": "raw",
+  "text": "Hemoglobinin yapısındaki demirin Fe+2'den Fe+3'e yükseltgenmesi sonucu oluşan ve oksijen taşıyamayan yapıya {{c1::methemoglobin::Enzim / Metabolit / Molekül}} denir.",
+  "spot": "Demirinferrik formuna oksidasyonu oksijen bağlanmasını engeller ve doku hipoksisine yol açar.",
+  "ayirici": [
+   {
+    "terim": "Hemoglobin (Fe+2)",
+    "aciklama": "Akciğerlerden dokulara etkin bir şekilde oksijen taşıyan indirgenmiş formdur."
+   },
+   {
+    "terim": "Methemoglobin (Fe+3)",
+    "aciklama": "Oksijen bağlayamayan ve siyanotik görünüme neden olan yükseltgenmiş formdur."
+   },
+   {
+    "terim": "Sitokrom C Redüktaz",
+    "aciklama": "Methemoglobini tekrar işlevsel Fe+2 formuna dönüştüren eritrosit enzimidir."
+   }
+  ],
+  "kodlama": "Fe+3 üçü seçmez, oksijen bağlanmaz.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-C14AAF2B",
+  "anki_guid": "n:w`sXHc}N",
+  "upstream_nid": 1794673465203,
+  "status": "raw",
+  "text": "Normal fiziksel şartlarda, arteriyel parsiyel oksijen basıncı 95 mmHg olan sağlıklı bir erişkinde pulse oksimetre ile ölçülen hemoglobin satürasyonu yaklaşık {{c1::yüzde 97::Oksijen satürasyonu}} düzeyindedir.",
+  "spot": "Oksijen-hemoglobin disosiyasyon eğrisinin plato fazı, 90-100 mmHg arasındaki oksijen basınçlarında satürasyonun yüksek kalmasını sağlar.",
+  "ayirici": [
+   {
+    "terim": "Anemi",
+    "aciklama": "Satürasyon yüzdesini değiştirmez, toplam oksijen içeriğini düşürür"
+   },
+   {
+    "terim": "Hipoksi",
+    "aciklama": "Satürasyonun düşmesi ile karakterizedir"
+   }
+  ],
+  "kodlama": "Plato fazı = Güvenli bölge",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::01. Aminoasitler, Peptitler ve Proteinler::04. Globüler Proteinler (Hemoglobin, Miyoglobin ve Hemoglobinopatiler)",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

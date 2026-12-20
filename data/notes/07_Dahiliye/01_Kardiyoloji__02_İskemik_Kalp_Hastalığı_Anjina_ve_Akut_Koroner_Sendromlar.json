@@ -1,0 +1,2028 @@
+[
+ {
+  "id": "TK-DAH-5FDC7C49",
+  "anki_guid": "K<.j5iXCxi",
+  "upstream_nid": 1793886787269,
+  "status": "raw",
+  "text": "Levotiroksin kullanan hastada TSH baskılanmış ancak serbest T3 ve T4 düzeyleri normal ise bu durum {{c1::iyatrojenik tirotoksikoz::Klinik tanı / Belirteç / Tedavi}} olarak adlandırılır.",
+  "spot": "Dışarıdan alınan hormonun TSH'ı baskılaması ancak tiroid bezinin aktif çalışmaması durumudur.",
+  "ayirici": [
+   {
+    "terim": "Graves",
+    "aciklama": "TSH düşük, T3/T4 yüksek"
+   },
+   {
+    "terim": "Subakut tiroidit",
+    "aciklama": "Ağrılı tiroid"
+   }
+  ],
+  "kodlama": "TSH düşük, T4 normal = İlaç fazlalığı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-112E29B8",
+  "anki_guid": "ETEJRP8-Jl",
+  "upstream_nid": 1793889629764,
+  "status": "raw",
+  "text": "Karın ağrısı atakları, nörolojik semptomlar ve idrar renginde koyulaşma ile seyreden, porfobilinojen deaminaz eksikliğine bağlı hastalık {{c1::Akut intermitant porfiria::Klinik tanı / Belirteç / Tedavi}} olarak tanımlanır.",
+  "spot": "Hem sentez yolundaki defekt sonucu toksik ara ürünlerin birikimi.",
+  "ayirici": [
+   {
+    "terim": "Ailevi Akdeniz ateşi",
+    "aciklama": "Serözit atakları ve ateş ile karakterizedir."
+   },
+   {
+    "terim": "Feokromasitoma",
+    "aciklama": "Hipertansiyon ve çarpıntı ön plandadır."
+   }
+  ],
+  "kodlama": "Karın ağrısı + Nörolojik + İdrar koyulaşması = Porfiria.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C5C49659",
+  "anki_guid": "Ea_Qb:]|Cg",
+  "upstream_nid": 1793892483728,
+  "status": "raw",
+  "text": "Sağ ventrikül enfarktüsünün eşlik ettiği inferior miyokart enfarktüslerinde, sağ ventrikülün ön yük (preload) bağımlılığı nedeniyle {{c1::nitratlar::İlaç grubu}} ve diüretikler gibi venöz dönüşü azaltan ajanlardan kesinlikle kaçınılmalıdır.",
+  "spot": "Sağ ventrikül infarktüsünde preload düşüşü kardiyak debiyi hızla çökertir; tedavi sıvı yüklemesidir.",
+  "ayirici": [
+   {
+    "terim": "Kontrendike",
+    "aciklama": "Nitrat, diüretik"
+   },
+   {
+    "terim": "Endike",
+    "aciklama": "IV sıvı yüklemesi, inotroplar"
+   }
+  ],
+  "kodlama": "Sağ ventrikül infarktüsü = Nitrat yasak, sıvı serbest.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::05_Kardiyovasküler_Sistem_Fizyolojisi::02_Kardiyak_Siklus_Kalp_Debisi_ve_Frank_Starling_Yasası",
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-B5644C06",
+  "anki_guid": "OI4TG`{t+T",
+  "upstream_nid": 1793894975187,
+  "status": "raw",
+  "text": "Koroner anjiyografisi normal olan ancak troponin yüksekliği ve EKG değişiklikleri ile başvuran hastalarda, miyokardit tanısını doğrulamak için altın standart görüntüleme yöntemi {{c1::kardiyak manyetik rezonans (CMR)::Görüntüleme}}'dir.",
+  "spot": "CMR, miyokardiyal ödem ve geç gadolinyum tutulumu ile inflamasyonu spesifik olarak gösterir.",
+  "ayirici": [
+   {
+    "terim": "PET",
+    "aciklama": "Sarkoidoz gibi infiltratif hastalıklarda daha değerlidir"
+   },
+   {
+    "terim": "Dobutamin stres eko",
+    "aciklama": "İskemi değerlendirmesinde kullanılır"
+   }
+  ],
+  "kodlama": "Normal koroner + Troponin yüksekliği = Miyokardit şüphesi = CMR",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-931F3754",
+  "anki_guid": "tkh1q%mU3>",
+  "upstream_nid": 1793895935217,
+  "status": "raw",
+  "text": "Ailesel multifokal ve bilateral papiller renal kitle saptanan hastalarda mutasyonun en sık görüldüğü gen {{c1::c-MET::Patolojik bulgu / Gen / Tümör}} proto-onkogenidir.",
+  "spot": "c-MET mutasyonu, herediter papiller renal hücreli karsinomun temel genetik belirleyicisidir.",
+  "ayirici": [
+   {
+    "terim": "WT1",
+    "aciklama": "Wilms tümörü"
+   },
+   {
+    "terim": "PKD1",
+    "aciklama": "Polikistik böbrek hastalığı"
+   }
+  ],
+  "kodlama": "Papiller renal = c-MET.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-2E4A6C56",
+  "anki_guid": "kKY),Exe?-",
+  "upstream_nid": 1793896175250,
+  "status": "raw",
+  "text": "Eritrosit transfüzyonu sonrası gelişen {{c1::posttransfüzyon purpurası::Hematolojik komplikasyon}}, akut değil, genellikle transfüzyondan 5-10 gün sonra ortaya çıkan geç bir komplikasyondur.",
+  "spot": "HPA-1a antijenine karşı gelişen alloantikorlar trombosit yıkımına yol açar.",
+  "ayirici": [
+   {
+    "terim": "TRALI",
+    "aciklama": "Akut akciğer hasarıdır."
+   },
+   {
+    "terim": "Febril Reaksiyon",
+    "aciklama": "En sık görülen akut transfüzyon reaksiyonudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-31299484",
+  "anki_guid": "KpIZrYwT1k",
+  "upstream_nid": 1793897881032,
+  "status": "raw",
+  "text": "Skrotal travma sonrası gelişen şişlik ve hassasiyette, testis bütünlüğünü değerlendirmek için ilk tercih edilecek yöntem {{c1::Doppler ultrasonografi::Görüntüleme}} yöntemidir.",
+  "spot": "Doppler ultrasonografi, testisin kanlanmasını ve bütünlüğünü değerlendirerek travma sonrası rüptürü dışlamada ilk basamaktır.",
+  "ayirici": [
+   {
+    "terim": "Testis torsiyonu",
+    "aciklama": "Doppler'de kan akımının azalması veya yokluğu ile tanınır."
+   },
+   {
+    "terim": "Epididimit",
+    "aciklama": "Doppler'de kan akımında artış (hiperemi) izlenir."
+   }
+  ],
+  "kodlama": "Skrotal travma = Doppler ile kanlanmaya bak.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-7CD634B9",
+  "anki_guid": "c)raQ9P>3r",
+  "upstream_nid": 1793898011000,
+  "status": "raw",
+  "text": "Asendan aortayı tutan ve akut başlangıçlı olan aort diseksiyonları, perikardiyal tamponad ve koroner arter tutulumu riski nedeniyle {{c1::Acil cerrahi::Tedavi Yaklaşımı}} gerektirir.",
+  "spot": "Aortik rüptür ve hayati organ perfüzyon bozukluğu riski.",
+  "ayirici": [
+   {
+    "terim": "İlgili Ayırıcı Kavram 1",
+    "aciklama": "Desendan aort diseksiyonu"
+   },
+   {
+    "terim": "İlgili Ayırıcı Kavram 2",
+    "aciklama": "Torakoabdominal diseksiyon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-3939F771",
+  "anki_guid": "L+X}$7~Z/N",
+  "upstream_nid": 1793898070947,
+  "status": "raw",
+  "text": "Geleneksel tedavilere yanıt vermeyen akut gut ataklarında, {{c1::Anti-IL-1::İlaç / Reseptör / Etki}} grubu biyolojik ajanlar tercih edilir.",
+  "spot": "İnflamatuvar sitokin kaskadını doğrudan bloke eder.",
+  "ayirici": [
+   {
+    "terim": "Kolşisin",
+    "aciklama": "Mikrotübül polimerizasyon inhibitörü"
+   },
+   {
+    "terim": "Anti-TNF",
+    "aciklama": "Romatoid artrit tedavisinde sık kullanılır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-8E5D086C",
+  "anki_guid": "bN&8.+Mp+s",
+  "upstream_nid": 1793898070996,
+  "status": "raw",
+  "text": "Gebelerde gelişen akut piyelonefrit tedavisinde kültür sonuçları çıkana kadar ampirik olarak {{c1::Seftriakson::Klinik tanı / Belirteç / Tedavi}} tercih edilir.",
+  "spot": "Geniş spektrumlu sefalosporin olması ve gebelikte güvenli profil.",
+  "ayirici": [
+   {
+    "terim": "Siprofloksasin",
+    "aciklama": "Gebelerde kıkırdak hasarı riski nedeniyle kaçınılır"
+   },
+   {
+    "terim": "Tetrasiklin",
+    "aciklama": "Dişlerde renk değişikliği yapar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-2565B936",
+  "anki_guid": "H><DQF4@/a",
+  "upstream_nid": 1793898071142,
+  "status": "raw",
+  "text": "Koroner stent uygulaması sonrası gelişen trombositopeni tablosunda, {{c1::heparin-trombosit faktör 4 (PF4)::Antijen}} kompleksine karşı oluşan antikorların varlığı tanıyı destekler.",
+  "spot": "Heparin kaynaklı trombositopeni (HIT), immün aracılı bir trombosit yıkımıdır.",
+  "ayirici": [
+   {
+    "terim": "Kemik iliği",
+    "aciklama": "HIT tanısında rutin değildir"
+   },
+   {
+    "terim": "Coombs",
+    "aciklama": "Otoimmün hemolitik anemide pozitiftir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-D01537BD",
+  "anki_guid": "ceY(R!,A.l",
+  "upstream_nid": 1793898115098,
+  "status": "raw",
+  "text": "Ayakta direkt batın grafisinde diyafragma altında serbest hava (pnömoperitoneum) izlenmesi, {{c1::içi boş organ perforasyonu::Anatomik yapı / Boşluk}} tanısı için acil cerrahi endikasyonudur.",
+  "spot": "Gastrointestinal sistemdeki perforasyon sonucu karın boşluğuna hava kaçması pnömoperitoneuma yol açar.",
+  "ayirici": [
+   {
+    "terim": "Subdiyafragmatik abse",
+    "aciklama": "Hava-sıvı seviyesi görülür ancak serbest hava yoktur."
+   },
+   {
+    "terim": "Chilaiditi sendromu",
+    "aciklama": "Kolonun karaciğer ile diyafram arasına girmesi."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-7EBA04B6",
+  "anki_guid": "f!DjjhkA7U",
+  "upstream_nid": 1793898291899,
+  "status": "raw",
+  "text": "Genişlemiş spektrumlu beta-laktamaz (ESBL) üreten E. coli enfeksiyonlarında ilk tercih edilen ajan {{c1::Ertapenem::Klinik tanı / Belirteç / Tedavi}}'tır.",
+  "spot": "Karbapenemler, ESBL üreten bakterilere karşı en stabil beta-laktam grubudur.",
+  "ayirici": [
+   {
+    "terim": "Sefuroksim",
+    "aciklama": "ESBL'ye dirençli değil"
+   },
+   {
+    "terim": "Amoksisilin",
+    "aciklama": "ESBL'ye dirençli değil"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-ANA-50966715",
+  "anki_guid": "tK5HCiQoo|",
+  "upstream_nid": 1793898968358,
+  "status": "raw",
+  "text": "Art. atlantooccipitalis'i stabilize eden herhangi bir {{c1::ligament::Fizyolojik mekanizma / Yapı}} bulunmamaktadır.",
+  "spot": "Art. atlantooccipitalis, atlas ile oksipital kemik arasında kurulan, başın fleksiyon-ekstansiyon hareketlerini sağlayan ve ligament desteği olmayan bir eklemdir.",
+  "ayirici": [
+   {
+    "terim": "Art. atlantooccipitalis",
+    "aciklama": "Başın 'evet' hareketini (fleksiyon-ekstansiyon) sağlar."
+   },
+   {
+    "terim": "Art. atlantoaxialis",
+    "aciklama": "Başın 'hayır' hareketini (rotasyon) sağlar."
+   },
+   {
+    "terim": "Membrana atlantooccipitalis anterior",
+    "aciklama": "Eklem kapsülünü destekleyen bir membrandır, ligament değildir."
+   }
+  ],
+  "kodlama": "Atlantooccipitalis = 'A-O' eklemi, ligament desteği yoktur.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-18D864BE",
+  "anki_guid": "I)XVmA,Q{-",
+  "upstream_nid": 1793959631811,
+  "status": "raw",
+  "text": "Varyant (prinzmetal) anjina tedavisinde ve yaşlı hastalarda izole sistolik hipertansiyonda ilk seçeneklerden biri {{c1::kalsiyum kanal blokörleri::İlaç grubu}}dur.",
+  "spot": "Vasküler düz kaslarda kalsiyum girişini engelleyerek vazodilatasyon sağlarlar.",
+  "ayirici": [
+   {
+    "terim": "Dihidropiridinler",
+    "aciklama": "Daha çok periferik vazodilatasyon yaparlar."
+   },
+   {
+    "terim": "Non-dihidropiridinler",
+    "aciklama": "Kalp hızı ve kontraktilitesi üzerine daha etkilidirler."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-003E44B7",
+  "anki_guid": "vBb{-a~1FM",
+  "upstream_nid": 1793959983190,
+  "status": "raw",
+  "text": "Akut koroner sendrom öyküsü olan hastalarda tromboz riskini azaltmak amacıyla kullanılan, parsiyel proteaz aktivörlü reseptör-1 yani {{c1::PAR-1::Reseptor}} üzerinden etki gösteren ajan {{c2::Vorapaksar::İlaç / Reseptör / Etki}} adını alır.",
+  "spot": "Trombinin platelet üzerindeki reseptörünü bloke ederek trombin kaynaklı agregasyonu engeller.",
+  "ayirici": [
+   {
+    "terim": "Kangrelor",
+    "aciklama": "P2P12 reseptör blokeri."
+   },
+   {
+    "terim": "Eptifibatid",
+    "aciklama": "GP IIb/IIIa inhibitörüdür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-EF4C478F",
+  "anki_guid": "w.e.qdq,2[",
+  "upstream_nid": 1794002851591,
+  "status": "raw",
+  "text": "Akut miyoblastik lösemi olgularında {{c1::NPM1 mutasyonu::Klinik tanı / Belirteç / Tedavi}} iyi prognostik kriterler arasında kabul edilirken, {{c2::FLT3 mutasyonu::Klinik tanı / Belirteç / Tedavi}} orta veya kötü risk grubunda yer alır.",
+  "spot": "AML'de sitogenetik ve moleküler mutasyonlar tedavi yanıtı ve sağkalım beklentisini belirlemede kritik öneme sahiptir.",
+  "ayirici": [
+   {
+    "terim": "RUNX1 mutasyonu",
+    "aciklama": "Kötü risk grubu mutasyon"
+   },
+   {
+    "terim": "ASXL1 mutasyonu",
+    "aciklama": "Kötü risk grubu mutasyon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-6A57760A",
+  "anki_guid": "D89XOcVb{S",
+  "upstream_nid": 1794003091644,
+  "status": "raw",
+  "text": "Anemisi olan bir hastada transfüzyon kararı verilirken eşik değer olarak genellikle hemoglobin düzeyinin {{c1::7 gram / desilitre::Laboratuvar Değeri}} altında olması veya {{c2::semptomatik::Klinik Durum}} varlığı esas alınır.",
+  "spot": "Kompansasyon mekanizmaları yetersiz kalan veya kritik eşik altına düşen hastalara eritrosit süspansiyonu verilmelidir.",
+  "ayirici": [
+   {
+    "terim": "Retikülositoz",
+    "aciklama": "Kemik iliği yanıtını gösterir, transendükte doğrudan karar verdirmez."
+   },
+   {
+    "terim": "Yaşlı hastalar",
+    "aciklama": "Kardiyak ek sorunlar nedeniyle eşik değer yükseltilebilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-E75D0546",
+  "anki_guid": "dA5;hgv$vB",
+  "upstream_nid": 1794003121789,
+  "status": "raw",
+  "text": "Transfüzyon sırasında en sık görülen ölümcül immünolojik olmayan akut komplikasyon {{c1::hacim yüklenmesi (TACO)::Komplikasyon}} tablosudur.",
+  "spot": "Hızlı ve fazla miktarda sıvı verilmesi kardiyak kapasiteyi aşarak akut pulmoner ödeme yol açar.",
+  "ayirici": [
+   {
+    "terim": "TRALI",
+    "aciklama": "Antinötrofil antikorlarına bağlı gelişir."
+   },
+   {
+    "terim": "Hemolitik reaksiyon",
+    "aciklama": "Genellikle immünolojik uyumsuzluktan kaynaklanır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-0BDF89A9",
+  "anki_guid": "q=j3S9c]JW",
+  "upstream_nid": 1794003213739,
+  "status": "raw",
+  "text": "Antrasiklinlere bağlı gelişen kardiyotoksisiteyi önlemek amacıyla kullanılan spesifik kardiyoprotektif antidot ajan {{c1::Deksprazoksan::Antidot}} ajanıdır.",
+  "spot": "Demir şelatörü olarak görev yaparak serbest radikal oluşumunu ve miyosit hasarını engeller.",
+  "ayirici": [
+   {
+    "terim": "Mesna",
+    "aciklama": "Siklofosfamid siklusunda sistiti önler."
+   },
+   {
+    "terim": "Nalokson",
+    "aciklama": "Opioid antidotudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-670DAAC7",
+  "anki_guid": "mFd{^b;r3c",
+  "upstream_nid": 1794003251797,
+  "status": "raw",
+  "text": "Nötropenik ateş yönetiminde hastanın risk grubunu belirlemek için {{c1::MASCC skorlama sistemi::Klinik tanı / Belirteç / Tedavi}} kullanılır ve skoru yüksek olan hastalar evde {{c2::ayaktan antibiyotik::Klinik tanı / Belirteç / Tedavi}} ile izlenebilir.",
+  "spot": "Klinik stabilite, komorbidite ve yaş gibi faktörler değerlendirilerek hastaneye yatış kararı verilir.",
+  "ayirici": [
+   {
+    "terim": "G-CSF",
+    "aciklama": "Rutin ampirik olarak önerilmez"
+   },
+   {
+    "terim": "PPD testi",
+    "aciklama": "Nötropenik ateşte ilk yapılacak tetkik değildir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-924D4073",
+  "anki_guid": "eE&l74<kYy",
+  "upstream_nid": 1794003251843,
+  "status": "raw",
+  "text": "Akut lenfoblastik lösemi hastasında kemoterapi sonrası gelişen nefes darlığı ve bilateral interstisiyel infiltrasyon varlığında en olası etken {{c1::Pneumocystis jiroveci::Mikroorganizma}} pnömonisidir.",
+  "spot": "Hücresel bağışıklığı baskılanmış hastalarda PJP pnömonisi tipik olarak kuru öksürük ve hızlı ilerleyen hipoksi yapar.",
+  "ayirici": [
+   {
+    "terim": "Akciğer tüberkülozudur",
+    "aciklama": "İnterstisiyel patern nadirdir"
+   },
+   {
+    "terim": "Lenfanjitis karsinomatoza",
+    "aciklama": "Ateş beklemez"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-FFBB8495",
+  "anki_guid": "tr*1Z{3Ey<",
+  "upstream_nid": 1794003571825,
+  "status": "raw",
+  "text": "Akut poststreptokoksik glomerülonefritte serumda {{c1::C3::Kompleman}} düzeyi düşerken, {{c2::C4::Kompleman}} düzeyi genellikle normal sınırlardadır.",
+  "spot": "Alternatif kompleman yolu aktivasyonu nedeniyle C3 tüketilir, ancak klasik yol sağlam olduğu için C4 normaldir.",
+  "ayirici": [
+   {
+    "terim": "Lupus Nefriti",
+    "aciklama": "Hem C3 hem C4 düzeyleri düşüktür."
+   },
+   {
+    "terim": "MPGN",
+    "aciklama": "Hem C3 hem C4 düzeyleri düşüktür."
+   }
+  ],
+  "kodlama": "Post-strep = C3 düşük, C4 normal (Alternatif yol).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A887BEE6",
+  "anki_guid": "YTjaN~QEl",
+  "upstream_nid": 1794003879292,
+  "status": "raw",
+  "text": "Akut miyokardit tanısında klinik ve EKG bulguları miyokard enfarktüsünü taklit edebileceğinden, kesin tanı için {{c1::kardiyak manyetik rezonans::Görüntüleme}} veya {{c2::miyokard biyopsisi::Tanı Yöntemi}} tercih edilir.",
+  "spot": "Kardiyak MR, iskemik ve non-iskemik miyokard hasarını ayırt etmede en duyarlı non-invaziv yöntemdir.",
+  "ayirici": [
+   {
+    "terim": "Troponin",
+    "aciklama": "Miyokard hasarını gösterir ancak etiyoloji ayrımı yapmaz"
+   },
+   {
+    "terim": "EKG",
+    "aciklama": "İskemi ile karışabilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-697603E4",
+  "anki_guid": "i~2}*Bfl9,",
+  "upstream_nid": 1794003879312,
+  "status": "raw",
+  "text": "Hipertrofik kardiyomiyopati tanısında ilk yapılması gereken tetkik {{c1::ekokardiyografi::Tanı Yöntemi}}dir; bu yöntemde {{c2::duvar kalınlığı > 15 mm::Klinik Kriter}} saptanması tanıyı destekler.",
+  "spot": "Genetik mutasyonlar sonucu oluşan sarkomerik disfonksiyon, ventriküler hipertrofiye ve diyastolik doluş bozukluğuna yol açar.",
+  "ayirici": [
+   {
+    "terim": "Perikardiyal efüzyon",
+    "aciklama": "Voltaj düşüklüğü"
+   },
+   {
+    "terim": "Obezite",
+    "aciklama": "Voltaj düşüklüğü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-35ABD72B",
+  "anki_guid": "j@.is<8Bb5",
+  "upstream_nid": 1794003879326,
+  "status": "raw",
+  "text": "PET BT, kardiyolojide özellikle {{c1::miyokard canlılığı::Klinik Durum}} ile {{c2::iskemik-nekrotik doku::Klinik Durum}} ayrımını yapmak için kullanılır.",
+  "spot": "Metabolik aktiviteyi ölçen PET, canlı miyokard dokusunu nekrotik dokudan ayırt etmede yüksek duyarlılığa sahiptir.",
+  "ayirici": [
+   {
+    "terim": "Çok kesitli BT",
+    "aciklama": "Pulmoner emboli tanısı"
+   },
+   {
+    "terim": "EKG",
+    "aciklama": "İskemi takibi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-DEB5E358",
+  "anki_guid": "c%dzY&KpGi",
+  "upstream_nid": 1794003901763,
+  "status": "raw",
+  "text": "Prinzmetal anjina tanısında koroner vazospazmı tetiklemek amacıyla kullanılan en hassas yöntem {{c1::Ergonovin provakasyon testi::Tanı Yöntemi}} olarak bilinir.",
+  "spot": "Ergonovin, koroner damarlarda vazokonstrüksiyon yaparak spazmı tetikleyen bir ajandır.",
+  "ayirici": [
+   {
+    "terim": "Asetilkolin",
+    "aciklama": "Prinzmetal tanısında kullanılan alternatif provakasyon ajanı."
+   },
+   {
+    "terim": "Adenozin",
+    "aciklama": "Koroner vazodilatasyon yapan, stres testinde kullanılan ajan."
+   }
+  ],
+  "kodlama": "Prinzmetal = Ergonovin ile spazm provakasyonu.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::01_Otakoidler_Histamin_Serotonin_Ergot_NSAİİ_DMARD_ve_Gut_İlaçları",
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-1A49ED21",
+  "anki_guid": "O(_8AiaXAy",
+  "upstream_nid": 1794004081812,
+  "status": "raw",
+  "text": "Stabil anjina pektoris ağrısı genellikle {{c1::efor::Provokasyon}} ile tetiklenir ve {{c2::istirahat veya nitrat::Klinik tanı / Belirteç / Tedavi}} ile kısa sürede düzelir.",
+  "spot": "Miyokardın oksijen ihtiyacının, aterosklerotik darlık nedeniyle artan ihtiyacı karşılayamaması sonucu oluşan geçici iskemidir.",
+  "ayirici": [
+   {
+    "terim": "Anstabil Anjina",
+    "aciklama": "İstirahatle geçmeyen, >20 dakika süren ağrı."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-BE5B9DD7",
+  "anki_guid": "nckJCL|`P`",
+  "upstream_nid": 1794004081831,
+  "status": "raw",
+  "text": "Akut koroner sendromun kesin tanısında {{c1::anamnez::Tanı Yöntemi}} ve klinik tablo en önemli belirleyicidir; biyobelirteçler ve EKG ise {{c2::ayırıcı tanı::Klinik Amaç}} için kullanılır.",
+  "spot": "Akut koroner sendrom spektrumu; USAP, NSTEMI ve STEMI tablolarını kapsar.",
+  "ayirici": [
+   {
+    "terim": "Ekokardiyografi",
+    "aciklama": "Duvar hareket bozukluklarını gösterir ancak spesifik değildir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-49E5FD5A",
+  "anki_guid": "u]MtaytY8",
+  "upstream_nid": 1794004081863,
+  "status": "raw",
+  "text": "Anterior miyokard infarktüsünde EKG'de {{c1::V1-V6::Derivasyon}} derivasyonlarında ST segment yükselmesi görülür ve sorumlu damar genellikle {{c2::LAD::Klinik tanı / Belirteç / Tedavi}}'dir.",
+  "spot": "LAD, sol ventrikülün ön duvarını ve septumun ön 2/3'ünü besleyen ana arterdir.",
+  "ayirici": [
+   {
+    "terim": "Lateral MI",
+    "aciklama": "V5, V6, I, aVL derivasyonları; sorumlu damar Cx."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::03_Kardiyovasküler_Sistem_Patolojisi::02_Kalp_Patolojisi_MI_Romatizmal_Kalp_Endokardit_Kardiyomiyopati",
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-B6E33E62",
+  "anki_guid": "jiomLqr/;C",
+  "upstream_nid": 1794004081867,
+  "status": "raw",
+  "text": "Inferior miyokard infarktüsünde EKG'de {{c1::II, III, aVF::Derivasyon}} derivasyonlarında ST yükselmesi izlenir ve genellikle {{c2::PDA::Klinik tanı / Belirteç / Tedavi}} tıkanıklığı sorumludur.",
+  "spot": "PDA, genellikle sağ koroner arterden (RCA) köken alır ve kalbin alt duvarını besler.",
+  "ayirici": [
+   {
+    "terim": "Sağ Ventrikül MI",
+    "aciklama": "V4R derivasyonunda ST yükselmesi görülür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar",
+   "tus_king::08_Pediatri::05_Pediatrik_Kardiyoloji::01_Fetal_Dolaşım_ve_Asiyanotik_Doğumsal_Kalp_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A6BC485A",
+  "anki_guid": "q,Y`A)=NX?",
+  "upstream_nid": 1794004111588,
+  "status": "raw",
+  "text": "Posterior miyokard enfarktüsünde EKG'de {{c1::V1-V2::Derivasyon}} derivasyonlarında {{c2::R dalgası yüksekliği::EKG bulgusu}} ve ST çökmesi izlenir.",
+  "spot": "Posterior duvarın beslenmesi genellikle sirkumfleks veya sağ koroner arterin distal dalları tarafından sağlanır, bu bölgedeki iskemi V1-V2'de ayna görüntüsü oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Anterior MI",
+    "aciklama": "V1-V6 ST elevasyonu"
+   },
+   {
+    "terim": "Posterior MI",
+    "aciklama": "V1-V2 R yüksekliği ve ST çökmesi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-588DB05F",
+  "anki_guid": "m*?5^G*PBD",
+  "upstream_nid": 1794004111613,
+  "status": "raw",
+  "text": "Akut ST elevasyonlu miyokard enfarktüsünde {{c1::trombolitik tedavi::Fizyolojik mekanizma / Yapı}} sadece {{c2::ST elevasyonu::EKG bulgusu}} olan hastalarda endikedir.",
+  "spot": "Trombolitikler fibrini parçalayarak tıkalı damarı açar, ancak Non-STEMI hastalarında kontrendikedir.",
+  "ayirici": [
+   {
+    "terim": "Tenekteplaz",
+    "aciklama": "Spesifik ve potent trombolitik"
+   },
+   {
+    "terim": "Streptokinaz",
+    "aciklama": "En az spesifik trombolitik"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-280E329E",
+  "anki_guid": "Gs>Gz(~@N9",
+  "upstream_nid": 1794004111623,
+  "status": "raw",
+  "text": "Dressler sendromu, miyokard enfarktüsünden {{c1::birkaç hafta::Zaman}} sonra gelişen {{c2::otoimmün perikardit::Klinik tanı / Belirteç / Tedavi}} tablosudur.",
+  "spot": "Nekrotik miyokard dokusuna karşı gelişen immün yanıt perikardiyal inflamasyona yol açar.",
+  "ayirici": [
+   {
+    "terim": "Erken perikardit",
+    "aciklama": "Enfarktüs sonrası ilk günler"
+   },
+   {
+    "terim": "Dressler sendromu",
+    "aciklama": "Enfarktüs sonrası 2-4. hafta"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::03_Kardiyovasküler_Sistem_Patolojisi::02_Kalp_Patolojisi_MI_Romatizmal_Kalp_Endokardit_Kardiyomiyopati",
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-8FB19D2C",
+  "anki_guid": "hAJ%~ob,J-",
+  "upstream_nid": 1794004141872,
+  "status": "raw",
+  "text": "Miyokard infarktüsü sonrası ilk 1-2 haftada gelişen {{c1::Dressler sendromu::Klinik tablo / Hastalık}}, otoimmün bir tablo olup tedavisinde {{c2::aspirin::Klinik tanı / Belirteç / Tedavi}} tercih edilmelidir.",
+  "spot": "Miyokard nekrozu sonrası gelişen immünolojik yanıt sonucu oluşan perikardit tablosudur.",
+  "ayirici": [
+   {
+    "terim": "Erken perikardit",
+    "aciklama": "MI sonrası ilk birkaç günde gelişir, NSAİD ve kolşisin ile tedavi edilir."
+   },
+   {
+    "terim": "Steroid/NSAİD kullanımı",
+    "aciklama": "Dressler sendromunda iyileşmeyi geciktirdiği için kontrendikedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::03_Kardiyovasküler_Sistem_Patolojisi::02_Kalp_Patolojisi_MI_Romatizmal_Kalp_Endokardit_Kardiyomiyopati",
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-F93E1304",
+  "anki_guid": "P]|uc|S.^r",
+  "upstream_nid": 1794004141877,
+  "status": "raw",
+  "text": "Miyokard infarktüsünü takip eden 3-6. günlerde gelişen, elektromekanik disosiyasyon ve tamponad bulguları ile seyreden mekanik komplikasyon {{c1::serbest duvar rüptürü::Klinik tanı / Belirteç / Tedavi}} olarak adlandırılır.",
+  "spot": "Nekrotik miyokard dokusunun intrakardiyak basınca dayanamayarak yırtılması sonucu perikardiyal boşluğa kan dolmasıdır.",
+  "ayirici": [
+   {
+    "terim": "Papiller kas rüptürü",
+    "aciklama": "Genellikle 2-7. günlerde gelişir, akut mitral yetmezlik ve pansistolik üfürüm yapar."
+   },
+   {
+    "terim": "Ventriküler septal rüptür",
+    "aciklama": "Yeni gelişen pansistolik üfürüm ve hemodinamik bozulma ile karakterizedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::03_Kardiyovasküler_Sistem_Patolojisi::02_Kalp_Patolojisi_MI_Romatizmal_Kalp_Endokardit_Kardiyomiyopati",
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-60184CE1",
+  "anki_guid": "nsR)C;Y[X<",
+  "upstream_nid": 1794004141886,
+  "status": "raw",
+  "text": "Sağ ventrikül infarktüsü eşlik eden inferior MI hastalarında, preload bağımlılığı nedeniyle {{c1::nitrat ve diüretik::Klinik tanı / Belirteç / Tedavi}} kullanımı kontrendikedir; tedavi {{c2::intravenöz sıvı yüklemesi::Klinik tanı / Belirteç / Tedavi}} ile başlar.",
+  "spot": "Sağ ventrikül infarktüsünde dolum basıncı düştüğü için preload desteği hayati önem taşır.",
+  "ayirici": [
+   {
+    "terim": "Sol Ventrikül MI",
+    "aciklama": "Nitrat ve diüretik ilk basamak tedavidir."
+   },
+   {
+    "terim": "Kardiyojenik Şok",
+    "aciklama": "İnotropik destek gerektirir."
+   }
+  ],
+  "kodlama": "Sağ MI = Nitrat verme, sıvı ver.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::05_Kardiyovasküler_Sistem_Fizyolojisi::02_Kardiyak_Siklus_Kalp_Debisi_ve_Frank_Starling_Yasası",
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-6FAA67E9",
+  "anki_guid": "wy{rc)T+`c",
+  "upstream_nid": 1794004141891,
+  "status": "raw",
+  "text": "Koroner arter by-pass cerrahisinde uzun dönem açıklık oranı en yüksek olan greft {{c1::internal mammarian arter::Damar}} iken, en sık kullanılan greft {{c2::safen ven::Damar}}dir.",
+  "spot": "Internal mammarian arterin nitrik oksit salınımı sayesinde aterom plak gelişimine karşı dirençli olmasıdır.",
+  "ayirici": [
+   {
+    "terim": "Gastroepiploik arter",
+    "aciklama": "Alternatif greft seçeneklerinden biridir."
+   },
+   {
+    "terim": "Radyal arter",
+    "aciklama": "Diğer bir arteriyel greft seçeneğidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-D88DB1F1",
+  "anki_guid": "DiLQ6(&h3a",
+  "upstream_nid": 1794004141896,
+  "status": "raw",
+  "text": "Miyokard infarktüsü sonrası {{c1::anstabil anjina::Klinik tanı / Belirteç / Tedavi}} varlığında, hastanın durumu stabilize edilmeden {{c2::kardiyak rehabilitasyon::Klinik tanı / Belirteç / Tedavi}} programına alınması kontrendikedir.",
+  "spot": "Eforun kısıtlanması gereken aktif iskemik süreçlerin rehabilitasyon sırasında ilerleme riski taşımasıdır.",
+  "ayirici": [
+   {
+    "terim": "Stabil kalp yetmezliği",
+    "aciklama": "Rehabilitasyon programına alınabilir."
+   },
+   {
+    "terim": "Aort diseksiyonu",
+    "aciklama": "Rehabilitasyon için uygun olmayan bir durumdur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-12135F0D",
+  "anki_guid": "rgVeI[c4uT",
+  "upstream_nid": 1794004141910,
+  "status": "raw",
+  "text": "Posterior miyokard infarktüsü şüphesinde, V1 derivasyonunda {{c1::R/S oranı > 1::EKG bulgusu}} saptanması durumunda tanı için {{c2::V7-V8-V9::EKG derivasyonu}} derivasyonları çekilmelidir.",
+  "spot": "Posterior duvarın elektriksel aktivitesinin V1'de resiprokal yansımasıdır.",
+  "ayirici": [
+   {
+    "terim": "V3R-V4R",
+    "aciklama": "Sağ ventrikül infarktüsü tanısında kullanılır."
+   },
+   {
+    "terim": "ST segment depresyonu",
+    "aciklama": "Posterior infarktüsün V1-V3'teki yansımasıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-D846C749",
+  "anki_guid": "F0fx/&jO5*",
+  "upstream_nid": 1794004321767,
+  "status": "raw",
+  "text": "Konjenital kalp hastalığı cerrahi olarak düzeltildikten sonra, endokardın tam iyileşmesi için gereken {{c1::6 ay::Süre}} boyunca dental girişimlerde {{c2::antibiyotik profilaksisi::Klinik Yaklaşım}} uygulanmalıdır.",
+  "spot": "Düzeltme sonrası endotelizasyonun tamamlanması ve enfeksiyon riskinin azalması için kritik bir iyileşme süreci gereklidir.",
+  "ayirici": [
+   {
+    "terim": "Fallot tetrolojisi",
+    "aciklama": "Profilaksi gerektirir"
+   },
+   {
+    "terim": "Başarıyla onarılmış ASD",
+    "aciklama": "Profilaksi gerektirmez"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-5846E6D9",
+  "anki_guid": "MM~GF?o6s9",
+  "upstream_nid": 1794004471594,
+  "status": "raw",
+  "text": "EKG'de epsilon dalgası izlenmesi {{c1::Aritmojenik sağ ventrikül kardiyomiyopatisi::Klinik tanı / Belirteç / Tedavi}} tanısı için oldukça spesifik bir bulgudur.",
+  "spot": "Sağ ventrikül miyokardının yağlı ve fibröz doku ile yer değiştirmesi sonucu geç ventriküler aktivasyon oluşur.",
+  "ayirici": [
+   {
+    "terim": "Hiperkalemi",
+    "aciklama": "Sivri T dalgası"
+   },
+   {
+    "terim": "Hipotermi",
+    "aciklama": "Osborne dalgası"
+   }
+  ],
+  "kodlama": "Epsilon dalgası = Sağ ventrikül tutulumu",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-643684D1",
+  "anki_guid": "nS#u{kJW0[",
+  "upstream_nid": 1794005131631,
+  "status": "raw",
+  "text": "Eaton-Lambert sendromunda kas güçsüzlüğü gün içinde {{c1::azalma::Klinik Seyir}} gösterirken, Myasthenia Gravis'te kas güçsüzlüğü {{c2::artma::Klinik Seyir}} eğilimindedir.",
+  "spot": "Eaton-Lambert presinaptik kalsiyum kanallarını etkiler, egzersizle asetilkolin salınımı artar.",
+  "ayirici": [
+   {
+    "terim": "Eaton-Lambert",
+    "aciklama": "Küçük hücreli kanser ilişkisi"
+   },
+   {
+    "terim": "Myasthenia Gravis",
+    "aciklama": "Timoma ilişkisi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-E70E0A02",
+  "anki_guid": "pcT$(G~2A#",
+  "upstream_nid": 1794005221780,
+  "status": "raw",
+  "text": "Kallmann sendromunda {{c1::GnRH nöronlarının::Klinik tanı / Belirteç / Tedavi}} göç bozukluğu sonucu hem {{c2::hipogonadotropik hipogonadizm::Klinik tanı / Belirteç / Tedavi}} hem de koku alma duyusunda kayıp (anozmi) görülür.",
+  "spot": "Embriyolojik gelişimde GnRH nöronları koku soğancığı ile birlikte göç eder.",
+  "ayirici": [
+   {
+    "terim": "Sheehan sendromu",
+    "aciklama": "Postpartum hipofiz infarktı."
+   },
+   {
+    "terim": "Lenfositik hipofizit",
+    "aciklama": "Otoimmün hipofiz yetmezliği."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-25DFCE63",
+  "anki_guid": "smfkw`~;We",
+  "upstream_nid": 1794005221790,
+  "status": "raw",
+  "text": "TSHoma ve Refetoff sendromu ayrımında {{c1::TSHoma::Klinik tanı / Belirteç / Tedavi}} hastalarında TSH alfa subüniti {{c2::yüksek::Laboratuvar}} saptanırken, Refetoff sendromunda normaldir.",
+  "spot": "TSHoma'da otonom TSH salgısı varken, Refetoff'ta tiroid hormon direnci nedeniyle feedback mekanizması bozulmuştur.",
+  "ayirici": [
+   {
+    "terim": "Aile öyküsü",
+    "aciklama": "Refetoff sendromunda sıktır."
+   },
+   {
+    "terim": "Stimülasyon testi",
+    "aciklama": "Refetoff'ta TSH yanıtı korunmuştur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-F9627945",
+  "anki_guid": "jld0@*i6v9",
+  "upstream_nid": 1794005641767,
+  "status": "raw",
+  "text": "{{c1::Cogan sendromu::Vaskülit}}, inflamatuar göz hastalığı ile {{c2::vestibüloakustik disfonksiyon::Klinik}} (vertigo, işitme kaybı, tinnitus) birlikteliği ile karakterizedir.",
+  "spot": "Değişken damar çaplarını tutabilen bir vaskülit olup aort ve aort kapağı tutulumu yapabilir.",
+  "ayirici": [
+   {
+    "terim": "İnterstisyel keratit",
+    "aciklama": "Göz tutulumu"
+   },
+   {
+    "terim": "Aortit",
+    "aciklama": "Büyük damar tutulumu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C47CE246",
+  "anki_guid": "fNK%<j/O$&",
+  "upstream_nid": 1794005641800,
+  "status": "raw",
+  "text": "{{c1::Buerger hastalığı::Vaskülit}}, sigara kullanımı ile ilişkili, {{c2::orta çaplı damarları::Anatomik bölge}} tutan ve ANCA negatifliği ile seyreden bir hastalıktır.",
+  "spot": "Distal ekstremite tutulumu ve iskemi ile karakterizedir.",
+  "ayirici": [
+   {
+    "terim": "Takayasu",
+    "aciklama": "Büyük damar tutulumu"
+   },
+   {
+    "terim": "Granülomatöz polianjit",
+    "aciklama": "ANCA pozitifliği"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-DBAA6569",
+  "anki_guid": "P>eGB;Jf-.",
+  "upstream_nid": 1794005821785,
+  "status": "raw",
+  "text": "İnflamatuar miyopatilerde {{c1::Anti-Jo1::Klinik tanı / Belirteç / Tedavi}} varlığı, {{c2::Antisentetaz sendromu::Klinik tablo / Hastalık}} tanısını destekler.",
+  "spot": "Miyozit, interstisyel akciğer hastalığı ve Raynaud fenomeni birlikteliği.",
+  "ayirici": [
+   {
+    "terim": "Anti-MDA5",
+    "aciklama": "Amiyopatik dermatomiyozit"
+   },
+   {
+    "terim": "Anti-TIF1",
+    "aciklama": "Kanser ilişkili miyozit"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-5C6B9EE1",
+  "anki_guid": "zP,7]V77RP",
+  "upstream_nid": 1794005851630,
+  "status": "raw",
+  "text": "Akut gut atağı sırasında {{c1::allopürinol::Klinik tanı / Belirteç / Tedavi}} tedavisine başlanması veya doz değişikliği yapılması önerilmez.",
+  "spot": "Ürik asit düzeyindeki ani değişimler, eklemdeki kristal çözünürlüğünü etkileyerek inflamasyonu şiddetlendirebilir.",
+  "ayirici": [
+   {
+    "terim": "Kolşisin",
+    "aciklama": "Akut atak tedavisinde kullanılır."
+   },
+   {
+    "terim": "Naproksen",
+    "aciklama": "Akut atak tedavisinde kullanılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-8BF7A3DE",
+  "anki_guid": "xh:*zee46h",
+  "upstream_nid": 1794005881800,
+  "status": "raw",
+  "text": "Tromboanjitis obliterans (Buerger hastalığı) {{c1::vazospastik::Patofizyoloji}} bir bozukluk değil, {{c2::inflamatuar vaskülit::Patofizyoloji}} tablosudur.",
+  "spot": "Buerger hastalığı, damar duvarında inflamasyonla seyreden tıkayıcı bir vaskülit tablosudur.",
+  "ayirici": [
+   {
+    "terim": "Takayasu",
+    "aciklama": "Büyük damarları tutan, nabızsızlık ile seyreden vaskülittir."
+   },
+   {
+    "terim": "PAN",
+    "aciklama": "Orta çaplı damarları tutan, renal tutulumlu vaskülittir."
+   }
+  ],
+  "kodlama": "Buerger = Sigara içen genç erkek + Distal iskemi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-AA2FA335",
+  "anki_guid": "ML)03=+d:v",
+  "upstream_nid": 1794006163294,
+  "status": "raw",
+  "text": "Üst gastrointestinal sistem endoskopisinin en önemli kontrendikasyonu hastanın {{c1::hemodinamik olarak stabil olmaması::Klinik Durum}} veya {{c2::akut miyokard enfarktüsü::Klinik Durum}} döneminde olmasıdır.",
+  "spot": "İşlem sırasında oluşabilecek stres ve sedasyon, kardiyovasküler sistem üzerinde ciddi riskler oluşturabilir.",
+  "ayirici": [
+   {
+    "terim": "Pilor obstrüksiyonu",
+    "aciklama": "Endoskopi için mutlak kontrendikasyon değildir."
+   },
+   {
+    "terim": "Sistemik enfeksiyon",
+    "aciklama": "İşlem için mutlak engel değildir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-4B3DBD1C",
+  "anki_guid": "h@{Xj8A5Wn",
+  "upstream_nid": 1794006183369,
+  "status": "raw",
+  "text": "Yalancı divertiküllerde divertikül duvarında {{c1::musküler tabaka::Klinik tanı / Belirteç / Tedavi}} bulunmaz, sadece {{c2::mukoza ve seroza::Klinik tanı / Belirteç / Tedavi}} tabakaları mevcuttur.",
+  "spot": "Gerçek divertiküller bağırsak duvarının tüm katlarını içerirken, yalancı divertiküller sadece mukoza ve serozadan oluşur.",
+  "ayirici": [
+   {
+    "terim": "Gerçek divertikül",
+    "aciklama": "Tüm katlar mevcuttur."
+   },
+   {
+    "terim": "Yalancı divertikül",
+    "aciklama": "Musküler tabaka eksiktir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-BF94753B",
+  "anki_guid": "qLy+AcFtkX",
+  "upstream_nid": 1794006211603,
+  "status": "raw",
+  "text": "İnvaziv ve inflamatuar karakterdeki ishallerde, ampirik antibiyotik başlama kararı için en değerli bulgu {{c1::gaitada lökosit::Tanısal Test}} varlığıdır.",
+  "spot": "Gaitada lökosit varlığı, mukozal invazyonu ve inflamatuar süreci gösteren en güvenilir göstergedir.",
+  "ayirici": [
+   {
+    "terim": "Ateş",
+    "aciklama": "Non-spesifik bir bulgudur."
+   },
+   {
+    "terim": "Gaitada eritrosit",
+    "aciklama": "İnvaziv süreci destekler ancak lökosit kadar değerli değildir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-0E9892B9",
+  "anki_guid": "A)$m3)fYc4",
+  "upstream_nid": 1794006241841,
+  "status": "raw",
+  "text": "Kısa bağırsak sendromunda rezeksiyon sonrası kalan segmentlerde adaptasyon süreci genellikle {{c1::6-12 ay::Süre}} içerisinde tamamlanır.",
+  "spot": "Bağırsak mukozası, emilim yüzeyini artırmak için hipertrofi ve hiperplazi yoluyla adapte olur.",
+  "ayirici": [
+   {
+    "terim": "Postop dönem",
+    "aciklama": "Hemen enteral beslenmeye başlanmalıdır."
+   },
+   {
+    "terim": "İleosekal valv",
+    "aciklama": "Bütünlüğü diyare şiddetini etkiler."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-06555FD4",
+  "anki_guid": "E];{%Q-s@@",
+  "upstream_nid": 1794006361796,
+  "status": "raw",
+  "text": "Endoskopik ultrasonografi (EUS), {{c1::submukozal lezyonların::Tanı Yöntemi}} değerlendirilmesinde ve {{c2::lokal lenf nodu biyopsisi::Tanı Yöntemi}} alınmasında en değerli yöntemdir.",
+  "spot": "EUS, yüksek frekanslı probu sayesinde lümen dışındaki organları ve duvar katmanlarını yüksek çözünürlükle görüntüler.",
+  "ayirici": [
+   {
+    "terim": "Radial EUS",
+    "aciklama": "Görüntüleme odaklı"
+   },
+   {
+    "terim": "Lineer EUS",
+    "aciklama": "İnce iğne aspirasyon biyopsisi (İİAB) odaklı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-BA9D0499",
+  "anki_guid": "M<Lm7+LDY@",
+  "upstream_nid": 1794006361801,
+  "status": "raw",
+  "text": "Akut kolesistitte sağ hipokondriumda lokalize, 30-60 dakika süren kolik tarzı ağrıya {{c1::ateş::Klinik Belirti}} ve {{c2::lökositoz::Laboratuvar}} eşlik eder.",
+  "spot": "Safra kesesi kanalının taşla tıkanması sonucu gelişen inflamasyon, tipik olarak yemek sonrası ağrı ve sistemik inflamasyon bulguları ile seyreder.",
+  "ayirici": [
+   {
+    "terim": "Karaciğer apsesi",
+    "aciklama": "Ateş, sağ üst kadran ağrısı, hepatomegali"
+   },
+   {
+    "terim": "Peptik ülser perforasyonu",
+    "aciklama": "Ani başlayan şiddetli karın ağrısı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-88A70346",
+  "anki_guid": "M`ViAkgMip",
+  "upstream_nid": 1794006391976,
+  "status": "raw",
+  "text": "Streptokoksik farenjit tanısında {{c1::McIsaac kriterleri::Tanı Skoru}} kullanılarak {{c2::ampirik antibiyotik::Tedavi Yaklaşımı}} kararı verilir.",
+  "spot": "Skor 4-5 olan hastalarda A grubu beta-hemolitik streptokok riski yüksek kabul edilir.",
+  "ayirici": [
+   {
+    "terim": "Öksürük yokluğu",
+    "aciklama": "McIsaac skorunda puan kazandırır"
+   },
+   {
+    "terim": "Yaş 3-14",
+    "aciklama": "McIsaac skorunda puan kazandırır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-ED6B3F8F",
+  "anki_guid": "xkWo|N1Pd+",
+  "upstream_nid": 1794006421777,
+  "status": "raw",
+  "text": "Akut tonsillofarenjitte {{c1::konjonktivit::Klinik Bulgular}} ve {{c2::öksürük::Klinik Bulgular}} varlığı, etkenin streptokokal değil viral olduğunu düşündüren önemli göstergelerdir.",
+  "spot": "Grup A streptokoklar genellikle konjonktivit veya öksürük yapmaz; bu bulgular adenovirüs gibi viral etkenleri işaret eder.",
+  "ayirici": [
+   {
+    "terim": "Eksüdatif tonsillit",
+    "aciklama": "Bakteriyel etkeni düşündürür"
+   },
+   {
+    "terim": "Ağrılı servikal LAP",
+    "aciklama": "Bakteriyel etkeni düşündürür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-BEB6D90E",
+  "anki_guid": "PY8sgtstZO",
+  "upstream_nid": 1794006571770,
+  "status": "raw",
+  "text": "Akut bakteriyel menenjitte BOS bulguları tipik olarak {{c1::nötrofil::Hücre tipi}} hakimiyeti, {{c2::düşük::Glukoz düzeyi}} glukoz ve yüksek protein ile karakterizedir.",
+  "spot": "Bakteriyel menenjitte BOS'ta mikroorganizmaların glukozu tüketmesi ve aktif transportun bozulması sonucu şeker düşer.",
+  "ayirici": [
+   {
+    "terim": "Viral menenjit",
+    "aciklama": "Lenfosit hakimiyeti ve normal glukoz düzeyi görülür."
+   },
+   {
+    "terim": "Tüberküloz menenjit",
+    "aciklama": "Lenfosit hakimiyeti ve düşük glukoz düzeyi görülür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-862B566E",
+  "anki_guid": "ChnD|~kzJ(",
+  "upstream_nid": 1794056711757,
+  "status": "raw",
+  "text": "Tromboanjitis obliterans (Buerger hastalığı) bir {{c1::vaskülit::Klinik tanı / Belirteç / Tedavi}} türüdür, ancak {{c2::vazospastik bozukluk::Klinik tanı / Belirteç / Tedavi}} olarak sınıflandırılmaz.",
+  "spot": "Genç erkek sigara içicilerinde orta ve küçük çaplı arterleri tutan inflamatuar bir süreçtir.",
+  "ayirici": [
+   {
+    "terim": "Raynaud hastalığı",
+    "aciklama": "Vazospastik bir bozukluktur"
+   },
+   {
+    "terim": "Akrosiyanoz",
+    "aciklama": "Vazospastik bozukluklar arasında yer alır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-02101FF2",
+  "anki_guid": "m/iQZ1~$N]",
+  "upstream_nid": 1794057038133,
+  "status": "raw",
+  "text": "{{c1::Akut aort diseksiyonu::Acil durum}} tedavisinde hedef {{c2::beta blokerler::İlaç grubu}} ile kalp hızını ve kan basıncını hızla düşürmektir.",
+  "spot": "Duvar stresini azaltmak için hem kan basıncı hem de kalp hızı (dP/dt) kontrol altına alınmalıdır.",
+  "ayirici": [
+   {
+    "terim": "Nitroprussid",
+    "aciklama": "Tek başına verilirse refleks taşikardi yaparak duvar stresini artırır."
+   },
+   {
+    "terim": "Metoprolol",
+    "aciklama": "Diseksiyonda vazodilatörlerle kombine edilmelidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-01D4C908",
+  "anki_guid": "ojg-Qyacw|",
+  "upstream_nid": 1794057067258,
+  "status": "raw",
+  "text": "Akut romatizmal ateşte {{c1::yatak istirahati::Klinik tanı / Belirteç / Tedavi}} süresi, hastanın {{c2::sedimentasyon hızı::Laboratuvar}} ve klinik bulgularının düzelmesine göre belirlenir.",
+  "spot": "İnflamasyonun aktif olduğu dönemde fiziksel aktivitenin kısıtlanması, miyokardiyal yükü azaltmak için kritiktir.",
+  "ayirici": [
+   {
+    "terim": "Artrit",
+    "aciklama": "Sedimentasyon düzelene kadar"
+   },
+   {
+    "terim": "Kardit",
+    "aciklama": "Taşikardi düzelene kadar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-3A3D2331",
+  "anki_guid": "vRt4~yMKVJ",
+  "upstream_nid": 1794057416355,
+  "status": "raw",
+  "text": "Yalancı divertiküllerde bağırsak duvarında {{c1::musküler tabaka::Klinik tanı / Belirteç / Tedavi}} bulunmazken, gerçek divertiküllerde duvarın {{c2::üç katmanı::Klinik tanı / Belirteç / Tedavi}} de mevcuttur.",
+  "spot": "Yalancı divertiküller mukoza ve submukozanın fıtıklaşmasıyken, gerçek divertiküller tüm duvar katlarını içerir.",
+  "ayirici": [
+   {
+    "terim": "Meckel Divertikülü",
+    "aciklama": "İleumda yer alan, tüm duvar katlarını içeren gerçek divertiküldür."
+   },
+   {
+    "terim": "Zenker Divertikülü",
+    "aciklama": "Özofagus üst kısmında oluşan, mukoza fıtıklaşması olan yalancı divertiküldür."
+   }
+  ],
+  "kodlama": "Yalancı = Kas tabakası yok (Mukoza + Submukoza).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-E888E8F8",
+  "anki_guid": "C1[*L_lra+",
+  "upstream_nid": 1794057416379,
+  "status": "raw",
+  "text": "İrritabl bağırsak sendromu tanısı için son üç ayda haftada en az bir gün karın ağrısı ve {{c1::defekasyonla ilişki::Klinik}} ile {{c2::dışkılama değişikliği::Klinik}} şarttır.",
+  "spot": "İBS tanısı, dışkılama ile rahatlayan karın ağrısı ve bağırsak alışkanlıklarındaki değişikliğe dayanır.",
+  "ayirici": [
+   {
+    "terim": "İnflamatuar Bağırsak Hastalığı",
+    "aciklama": "Kanlı dışkılama ve sistemik bulgularla İBS'den ayrılır."
+   },
+   {
+    "terim": "Çölyak Hastalığı",
+    "aciklama": "Malabsorbsiyon bulguları ile İBS'yi taklit edebilir."
+   }
+  ],
+  "kodlama": "İBS = Dışkılama ile düzelen ağrı + Alışkanlık değişimi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-AD257D4B",
+  "anki_guid": "jPo>h@@-9R",
+  "upstream_nid": 1794057579404,
+  "status": "raw",
+  "text": "Akut bakteriyel menenjitlerde {{c1::IgA1 proteaz::Enzim}} salgılanması, bakterinin {{c2::mengeöz bölge::Anatomik Bölge}} mukozal savunmasından kaçmasını sağlayan temel virülans faktörüdür.",
+  "spot": "Bakteriler, IgA1 proteaz enzimi ile mukozal yüzeylerdeki IgA antikorlarını parçalayarak kolonizasyon ve invazyon avantajı elde ederler.",
+  "ayirici": [
+   {
+    "terim": "Neisseria meningitidis",
+    "aciklama": "Kapsüllü, IgA proteaz pozitif"
+   },
+   {
+    "terim": "Streptococcus pneumoniae",
+    "aciklama": "Kapsüllü, IgA proteaz pozitif"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-4FF73BD0",
+  "anki_guid": "fA)R=oXi#6",
+  "upstream_nid": 1794057657531,
+  "status": "raw",
+  "text": "{{c1::İnce bazal membran hastalığı::Nefroloji}} tip 4 kollajenin {{c2::alfa 3 ve alfa 4::Genetik defekt}} zincir defekti ile ortaya çıkar.",
+  "spot": "Asemptomatik mikroskopik hematüri ile karakterize iyi seyirli bir hastalıktır.",
+  "ayirici": [
+   {
+    "terim": "Alport Sendromu",
+    "aciklama": "Tip 4 kollajen alfa 3, 4, 5 defekti"
+   },
+   {
+    "terim": "İnce Bazal Membran",
+    "aciklama": "Tip 4 kollajen alfa 3, 4 defekti"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-8C26C60A",
+  "anki_guid": "v%*$MySs7b",
+  "upstream_nid": 1794057819516,
+  "status": "raw",
+  "text": "Sellar diyaframın konjenital zayıflığı veya cerrahi/radyoterapi sonrası gelişen, pitüiter dokunun sellaya herniye olduğu duruma {{c1::Boş sella sendromu::Klinik tablo / Hastalık}} denir.",
+  "spot": "Pitüiter dokunun atrofiye uğraması sonucu sellanın boş görünmesi ve bazen benign intrakraniyal hipertansiyon ile birliktelik göstermesidir.",
+  "ayirici": [
+   {
+    "terim": "Kraniyofarenjiyom",
+    "aciklama": "Ratke kesesinden köken alan, suprasellar kalsifikasyon yapan çocukluk çağı tümörüdür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-6FA0095C",
+  "anki_guid": "lrhQgZiuUK",
+  "upstream_nid": 1794057819535,
+  "status": "raw",
+  "text": "TSH salgılayan adenom (TSHoma) ile {{c1::Refetoff sendromu::Klinik tablo / Hastalık}} ayırımında, TSH'ın stimülasyon testlerine yanıt vermesi {{c2::Refetoff sendromu::Klinik tablo / Hastalık}} için tipiktir.",
+  "spot": "TSHoma'da otonomik salgı olduğu için dış uyaranlara yanıt kaybolmuştur.",
+  "ayirici": [
+   {
+    "terim": "TSHoma",
+    "aciklama": "TSH ve alfa-subünit düzeyleri yüksektir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-62A9D2A6",
+  "anki_guid": "AP4-$kb8=8",
+  "upstream_nid": 1794057841278,
+  "status": "raw",
+  "text": "Akut karaciğer yetmezliğinde {{c1::koagülopati::Klinik Bulgular}} ve {{c2::ensefalopati::Klinik Bulgular}} tablonun en karakteristik özellikleridir.",
+  "spot": "Karaciğerin sentez fonksiyonlarının kaybı pıhtılaşma faktörlerinin azalmasına yol açar.",
+  "ayirici": [
+   {
+    "terim": "İntestinal perforasyon",
+    "aciklama": "Akut karaciğer yetmezliği bulgusu değildir."
+   },
+   {
+    "terim": "Hipoglisemi",
+    "aciklama": "Şiddetli hepatosellüler yetmezlikte görülür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-D273EA07",
+  "anki_guid": "t[XJOe+V>4",
+  "upstream_nid": 1794058001685,
+  "status": "raw",
+  "text": "Otozomal dominant geçiş gösteren ve gastrointestinal sistemde çok sayıda polip ile karakterize sendromlar grubuna {{c1::polipozis sendromları::Hastalık grubu}} adı verilmektedir.",
+  "spot": "Genetik mutasyonlar sonucu kolon mukozasında kontrolsüz epitel proliferasyonu gelişir.",
+  "ayirici": [
+   {
+    "terim": "FAP",
+    "aciklama": "APC geni mutasyonu, binlerce adenomatöz polip."
+   },
+   {
+    "terim": "Peutz-Jeghers",
+    "aciklama": "Hamartomatöz polipler ve mukokutanöz pigmentasyon."
+   }
+  ],
+  "kodlama": "Polipozis = Kanser riski yüksek.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::01_Kardiyoloji::02_İskemik_Kalp_Hastalığı_Anjina_ve_Akut_Koroner_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-6B1742C6",
+  "anki_guid": "ja1makIR1k",
+  "upstream_nid": 1794673427490,
+  "status": "raw",
+  "text": "İrritabl bağırsak sendromu (İBS) tanısı için son 3 ayda haftada en az bir gün karın ağrısına eşlik eden {{c1::defekasyon ile ilişki::Klinik}}, {{c2::dışkılama sıklığında değişiklik::Klinik}} veya dışkı şeklinde değişiklik olması gerekir.",
+  "spot": "İBS, organik bir yapısal bozukluk olmayan fonksiyonel bir bağırsak hastalığıdır.",
+  "ayirici": [
+   {
+    "terim": "Gastroparezi",
+    "aciklama": "Diyabet veya skleroderma ile ilişkilidir."
+   },
+   {
+    "terim": "Pilor kanalı obstrüksiyonu",
+    "aciklama": "Yemek sonrası kusma ile karakterizedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-87DC338C",
+  "anki_guid": "b$>1^;q~0*",
+  "upstream_nid": 1794673427771,
+  "status": "raw",
+  "text": "Akut miyokard enfarktüsü sonrası mortaliteyi azalttığı kanıtlanmış olan {{c1::ACE inhibitörleri::İlaç grubu}} ve {{c2::Beta blokörler::İlaç grubu}} rutin tedaviye eklenmelidir.",
+  "spot": "Bu ilaçlar ventriküler yeniden şekillenmeyi (remodeling) önleyerek sağkalımı belirgin şekilde artırır.",
+  "ayirici": [
+   {
+    "terim": "Diüretikler",
+    "aciklama": "Semptomları azaltır ancak mortaliteye etkisi yoktur."
+   },
+   {
+    "terim": "Digoksin",
+    "aciklama": "Semptomları azaltır ancak mortaliteyi değiştirmez."
+   }
+  ],
+  "kodlama": "ACEi + Beta blokör = Mortaliteyi azaltan ikili.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-573708F5",
+  "anki_guid": "D=8-GQd`)Q",
+  "upstream_nid": 1794673464640,
+  "status": "raw",
+  "text": "Travmatik bir olaydan sonra 1 ay içinde gelişen, olayı yeniden yaşama, kaçınma ve hiperarousal belirtileri {{c1::akut stres bozukluğu::Psikiyatrik Tanı}} tanısını düşündürür.",
+  "spot": "Travmaya karşı akut psikolojik yanıt.",
+  "ayirici": [
+   {
+    "terim": "TSSB",
+    "aciklama": "Belirtilerin 1 aydan uzun sürmesi."
+   },
+   {
+    "terim": "Uyum bozukluğu",
+    "aciklama": "Travmatik olmayan stresörler."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::01. Kardiyoloji::02. İskemik Kalp Hastalığı (Anjina ve Akut Koroner Sendromlar)",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

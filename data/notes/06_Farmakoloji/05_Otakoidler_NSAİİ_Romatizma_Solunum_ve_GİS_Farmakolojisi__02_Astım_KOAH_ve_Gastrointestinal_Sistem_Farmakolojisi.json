@@ -1,0 +1,1294 @@
+[
+ {
+  "id": "TK-DAH-3B030119",
+  "anki_guid": "ey@!w|[^~T",
+  "upstream_nid": 1793891799649,
+  "status": "raw",
+  "text": "Hepatik ensefalopatili hastada amonyak yükünü azaltmak için kullanılan {{c1::laktüloz::Klinik tanı / Belirteç / Tedavi}}, kolon pH'ını düşürerek amonyağın emilimini engeller.",
+  "spot": "Laktülozun bakteriyel metabolizması ile asidik ortam oluşturması.",
+  "ayirici": [
+   {
+    "terim": "Antibiyotikler",
+    "aciklama": "Üreaz üreten bakterileri azaltmak için kullanılır."
+   }
+  ],
+  "kodlama": "Laktüloz = Asidik kolon.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::05. Otakoidler, NSAİİ, Romatizma, Solunum ve GİS Farmakolojisi::02. Astım, KOAH ve Gastrointestinal Sistem Farmakolojisi",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::02_Astım_KOAH_ve_Gastrointestinal_Sistem_Farmakolojisi",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-60EF90E7",
+  "anki_guid": "s0vWd&7Ofs",
+  "upstream_nid": 1793897531173,
+  "status": "raw",
+  "text": "Metilksantin grubu ilaçların (teofilin) yan etkileri arasında bulantı, kusma ve konvülsiyon yer alırken, {{c1::sedasyon::Yan Etki}} beklenmez.",
+  "spot": "Teofilin fosfodiesteraz inhibitörü olup merkezi sinir sistemini uyarır, sedasyon yapmaz aksine ajitasyon yapar.",
+  "ayirici": [
+   {
+    "terim": "Beta-2 Agonistler",
+    "aciklama": "Taşikardi ve tremor yapan bronkodilatörler."
+   },
+   {
+    "terim": "Antikolinerjikler",
+    "aciklama": "Ağız kuruluğu ve idrar retansiyonu yapan bronkodilatörler."
+   }
+  ],
+  "kodlama": "Teofilin = Çay/Kahve gibi uyarıcı, sedasyon yapmaz.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::05. Otakoidler, NSAİİ, Romatizma, Solunum ve GİS Farmakolojisi::02. Astım, KOAH ve Gastrointestinal Sistem Farmakolojisi",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::02_Astım_KOAH_ve_Gastrointestinal_Sistem_Farmakolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-006FC37E",
+  "anki_guid": "I0k2R^BM1I",
+  "upstream_nid": 1793897670469,
+  "status": "raw",
+  "text": "Diyabetik gastroparezi tedavisinde kullanılan, dopamin D2 reseptör antagonisti ve 5-HT4 agonisti olan prokinetik ilaç {{c1::Metoklopramid::İlaç / Reseptör / Etki}}tir.",
+  "spot": "Üst gastrointestinal sistem motilitesini artırırken alt özofagus sfinkter basıncını yükselten prokinetik ajandır.",
+  "ayirici": [
+   {
+    "terim": "Domperidon",
+    "aciklama": "Kan-beyin bariyerini geçmeyen, ekstrapiramidal yan etkisi az olan antagonisttir."
+   },
+   {
+    "terim": "Eritromisin",
+    "aciklama": "Motilin reseptörlerini uyararak mide boşalmasını hızlandıran makrolid grubu antibiyotiktir."
+   }
+  ],
+  "kodlama": "Metoklopramid = Mideyi boşaltır, kusmayı D2 blokajıyla önler.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::05. Otakoidler, NSAİİ, Romatizma, Solunum ve GİS Farmakolojisi::02. Astım, KOAH ve Gastrointestinal Sistem Farmakolojisi",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::02_Astım_KOAH_ve_Gastrointestinal_Sistem_Farmakolojisi",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-505A67ED",
+  "anki_guid": "JVXj@Zc%6L",
+  "upstream_nid": 1793897735551,
+  "status": "raw",
+  "text": "Montelukast, lökotrien reseptörlerini bloke ederek astım tedavisinde kullanılan ve {{c1::LTD4::Reseptör Hedefi}} antagonisti olan bir ilaçtır.",
+  "spot": "Lökotrienlerin bronkokonstriktör ve inflamatuar etkilerini engeller.",
+  "ayirici": [
+   {
+    "terim": "Kromolin",
+    "aciklama": "Mast hücresi stabilizatörü."
+   },
+   {
+    "terim": "İpratropium",
+    "aciklama": "Muskarinik antagonist."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::05. Otakoidler, NSAİİ, Romatizma, Solunum ve GİS Farmakolojisi::02. Astım, KOAH ve Gastrointestinal Sistem Farmakolojisi",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::02_Astım_KOAH_ve_Gastrointestinal_Sistem_Farmakolojisi",
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::01_SFT_Astım_KOAH_Bronşiektazi_ve_Solunum_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-A34A8779",
+  "anki_guid": "lb>:hm.Z!H",
+  "upstream_nid": 1793897868855,
+  "status": "raw",
+  "text": "NSAİİ kaynaklı peptik ülser profilaksisinde kullanılan, mide asit salgısını azaltıp mukozal korumayı artıran PGE1 analoğu {{c1::Mizoprostol::İlaç / Reseptör / Etki}}tur.",
+  "spot": "Prostaglandin reseptörlerini aktive ederek sitoprotektif etki gösterir.",
+  "ayirici": [
+   {
+    "terim": "Dinoproston",
+    "aciklama": "PGE2 analoğu, servikal olgunlaşma"
+   },
+   {
+    "terim": "Alprostadil",
+    "aciklama": "PGE1 analoğu, duktus arteriozus açıklığı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::05. Otakoidler, NSAİİ, Romatizma, Solunum ve GİS Farmakolojisi::02. Astım, KOAH ve Gastrointestinal Sistem Farmakolojisi",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::02_Astım_KOAH_ve_Gastrointestinal_Sistem_Farmakolojisi",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::01_Özofagus_Mide_Peptik_Ülser_GİS_Kanama_Malabsorpsiyon_ve_İBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-DC2C71C1",
+  "anki_guid": "n(BNv?(/,m",
+  "upstream_nid": 1793897939136,
+  "status": "raw",
+  "text": "Konstipasyon baskın irritabl bağırsak sendromunda guanilil siklaz-C aktivatörü {{c1::Linaklotid::İlaç / Reseptör / Etki}} kullanılır.",
+  "spot": "İntraselüler cGMP artışı ile sıvı sekresyonu.",
+  "ayirici": [
+   {
+    "terim": "Alosetron",
+    "aciklama": "5-HT3 antagonisti (diyare için)"
+   },
+   {
+    "terim": "Loperamid",
+    "aciklama": "Opioid agonist"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::05. Otakoidler, NSAİİ, Romatizma, Solunum ve GİS Farmakolojisi::02. Astım, KOAH ve Gastrointestinal Sistem Farmakolojisi",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::02_Astım_KOAH_ve_Gastrointestinal_Sistem_Farmakolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-FA7C9F5F",
+  "anki_guid": "xN0!lzc>HA",
+  "upstream_nid": 1793898045689,
+  "status": "raw",
+  "text": "Klopidogrelin aktif metabolitine dönüşümünü sağlayan CYP2C19 enzimini inhibe ederek antitrombositik etkinliği azaltan ilaç {{c1::esomeprazol::İlaç grubu}}dur.",
+  "spot": "Esomeprazol CYP2C19 enzimini inhibe ederek klopidogrelin aktifleşmesini engeller.",
+  "ayirici": [
+   {
+    "terim": "Pantoprazol",
+    "aciklama": "CYP2C19 üzerine etkisi en az olan PPI'dır."
+   },
+   {
+    "terim": "Omeprazol",
+    "aciklama": "Klopidogrel etkinliğini azaltan diğer güçlü inhibitördür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::05. Otakoidler, NSAİİ, Romatizma, Solunum ve GİS Farmakolojisi::02. Astım, KOAH ve Gastrointestinal Sistem Farmakolojisi",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::02_Astım_KOAH_ve_Gastrointestinal_Sistem_Farmakolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-1BA805BE",
+  "anki_guid": "HHDfYD;pI3",
+  "upstream_nid": 1793898045753,
+  "status": "raw",
+  "text": "Peptik ülser tedavisinde kullanılan ve feçesi siyaha boyayarak gastrointestinal kanama ile karışabilen ilaç {{c1::bizmut subsitrat::İlaç grubu}}dur.",
+  "spot": "Bizmutun sülfür ile birleşmesi sonucu siyah renkli bizmut sülfür oluşur.",
+  "ayirici": [
+   {
+    "terim": "Sükralfat",
+    "aciklama": "Mukoza koruyucu"
+   },
+   {
+    "terim": "Mizoprostol",
+    "aciklama": "Prostaglandin analoğu"
+   }
+  ],
+  "kodlama": "Bizmut = Siyah dışkı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::05. Otakoidler, NSAİİ, Romatizma, Solunum ve GİS Farmakolojisi::02. Astım, KOAH ve Gastrointestinal Sistem Farmakolojisi",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::02_Astım_KOAH_ve_Gastrointestinal_Sistem_Farmakolojisi",
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::01_Özofagus_Mide_Peptik_Ülser_GİS_Kanama_Malabsorpsiyon_ve_İBH"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-0F28528C",
+  "anki_guid": "J5Q#4~E&jL",
+  "upstream_nid": 1793898441958,
+  "status": "raw",
+  "text": "Roflumilast, astım ve KOAH tedavisinde kullanılan bir {{c1::fosfodiesteraz-4::İlaç / Reseptör / Etki}} inhibitörüdür.",
+  "spot": "İntrasellüler cAMP düzeyini artırarak inflamatuar hücre aktivasyonunu ve bronşiyal daralmayı engeller.",
+  "ayirici": [
+   {
+    "terim": "Teofilin",
+    "aciklama": "Non-selektif PDE inhibitörü olup dar terapötik indekse sahiptir."
+   },
+   {
+    "terim": "Milrinon",
+    "aciklama": "Kalpte PDE-3 inhibisyonu yaparak pozitif inotropik etki gösterir."
+   }
+  ],
+  "kodlama": "Roflumilast = Respiratory Only Four (PDE-4 selektif).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::05. Otakoidler, NSAİİ, Romatizma, Solunum ve GİS Farmakolojisi::02. Astım, KOAH ve Gastrointestinal Sistem Farmakolojisi",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::02_Astım_KOAH_ve_Gastrointestinal_Sistem_Farmakolojisi",
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::01_SFT_Astım_KOAH_Bronşiektazi_ve_Solunum_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-16C9BCD4",
+  "anki_guid": "JJZ@JOVJ;:",
+  "upstream_nid": 1793898539222,
+  "status": "raw",
+  "text": "Sukralfat, mide asidi ile temas ettiğinde viskoz bir jel oluşturarak ülser yüzeyini kaplayan bir ajandır ve en sık görülen yan etkisi {{c1::konstipasyon::Yan Etki}} olarak bildirilmiştir.",
+  "spot": "Alüminyum hidroksit ve sülfatlı sükrozun polimerize olması.",
+  "ayirici": [
+   {
+    "terim": "Bizmut",
+    "aciklama": "Mide koruyucu, dışkıyı siyaha boyar"
+   },
+   {
+    "terim": "PPI",
+    "aciklama": "Asit salgısını baskılar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::05. Otakoidler, NSAİİ, Romatizma, Solunum ve GİS Farmakolojisi::02. Astım, KOAH ve Gastrointestinal Sistem Farmakolojisi",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::02_Astım_KOAH_ve_Gastrointestinal_Sistem_Farmakolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-06326EFA",
+  "anki_guid": "FO{`MJ![aj",
+  "upstream_nid": 1793959512276,
+  "status": "raw",
+  "text": "Dijital toksisitesinin klinik belirtileri arasında en erken görülenlerden biri {{c1::gastrointestinal::Sistem}} şikayetleridir.",
+  "spot": "Vagal sinir uyarımı ve doğrudan kemoreseptör tetikleme bölgesi etkisi ile bulantı ve kusmaya yol açar.",
+  "ayirici": [
+   {
+    "terim": "Dijital aritmileri",
+    "aciklama": "Toksisitenin geç dönem ve ciddi belirtisidir."
+   },
+   {
+    "terim": "Görme bozuklukları",
+    "aciklama": "Sarı-yeşil görme, dijital toksisitesinin tipik belirtisidir."
+   }
+  ],
+  "kodlama": "Dijital = Önce mideyi bozar, sonra kalbi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::05. Otakoidler, NSAİİ, Romatizma, Solunum ve GİS Farmakolojisi::02. Astım, KOAH ve Gastrointestinal Sistem Farmakolojisi",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::02_Astım_KOAH_ve_Gastrointestinal_Sistem_Farmakolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-2059AE33",
+  "anki_guid": "w}cM-)Rgeu",
+  "upstream_nid": 1793960011607,
+  "status": "raw",
+  "text": "Somatostatin analoğu olup akromegali tedavisinde kullanılan, özellikle pitüiter adenom boyutunu küçülten ve melanin salgılanmasını etkileyebilen ajan {{c1::oktreotid::İlaç / Reseptör / Etki}} türevidir.",
+  "spot": "Somatostatin reseptörlerini aktive ederek GH ve TSH salınımını baskılar.",
+  "ayirici": [
+   {
+    "terim": "Bromokriptin",
+    "aciklama": "Dopamin agonisti olup akromegalide kullanılır."
+   },
+   {
+    "terim": "Pegvisomant",
+    "aciklama": "GH reseptörünü bloke eder."
+   }
+  ],
+  "kodlama": "Oktreotid = Akromegali ve karsinoid sendrom tedavisi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::05. Otakoidler, NSAİİ, Romatizma, Solunum ve GİS Farmakolojisi::02. Astım, KOAH ve Gastrointestinal Sistem Farmakolojisi",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::02_Astım_KOAH_ve_Gastrointestinal_Sistem_Farmakolojisi",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-870C5FDD",
+  "anki_guid": "Kx*CE$e{v8",
+  "upstream_nid": 1793960732258,
+  "status": "raw",
+  "text": "Gastrointestinal sistemde peristaltik hareketleri düzenleyen ve 5-HT4 reseptörleri üzerinden etki eden ajanlar {{c1::prokinetik::İlaç Sınıfı}} olarak adlandırılır.",
+  "spot": "Enterik sinir sisteminde asetilkolin salınımını artırarak motiliteyi hızlandırırlar.",
+  "ayirici": [
+   {
+    "terim": "5-HT3",
+    "aciklama": "Kusma refleksi (kemoreseptör tetikleyici bölge)"
+   },
+   {
+    "terim": "5-HT4",
+    "aciklama": "Gastrointestinal motilite"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::05. Otakoidler, NSAİİ, Romatizma, Solunum ve GİS Farmakolojisi::02. Astım, KOAH ve Gastrointestinal Sistem Farmakolojisi",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::02_Astım_KOAH_ve_Gastrointestinal_Sistem_Farmakolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-32B9FB4D",
+  "anki_guid": "q8SrnGIO$k",
+  "upstream_nid": 1793960732459,
+  "status": "raw",
+  "text": "Kromolin sodyum ve nedokromil, mast hücre membranını stabilize ederek {{c1::degranülasyon::Hücresel Süreç}} sürecini ve mediatör salınımını engeller.",
+  "spot": "Profilaktik olarak kullanılırlar, akut astım atağını sonlandırmazlar.",
+  "ayirici": [
+   {
+    "terim": "Endikasyon",
+    "aciklama": "Astım profilaksisi"
+   },
+   {
+    "terim": "Etki",
+    "aciklama": "Histamin salınımının önlenmesi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::05. Otakoidler, NSAİİ, Romatizma, Solunum ve GİS Farmakolojisi::02. Astım, KOAH ve Gastrointestinal Sistem Farmakolojisi",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::02_Astım_KOAH_ve_Gastrointestinal_Sistem_Farmakolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-39F386D6",
+  "anki_guid": "Mw@^@-{}xX",
+  "upstream_nid": 1793960801694,
+  "status": "raw",
+  "text": "Lökotrien D4 reseptörlerini bloke ederek bronkokonstrüksiyonu engelleyen {{c1::montelukast::İlaç / Reseptör / Etki}} ve {{c2::zafirlukast::İlaç / Reseptör / Etki}}, astım profilaksisinde tercih edilen ajanlardır.",
+  "spot": "Lökotrien reseptörlerini bloke ederek astımda bronkokonstrüksiyonu ve inflamasyonu önlerler.",
+  "ayirici": [
+   {
+    "terim": "Zileuton",
+    "aciklama": "5-LOX enzimini inhibe ederek lökotrien sentezini durdurur."
+   },
+   {
+    "terim": "İnhale kortikosteroidler",
+    "aciklama": "Geniş spektrumlu anti-inflamatuar etkili astım ilaçlarıdır."
+   }
+  ],
+  "kodlama": "Montelukast = Astım profilaksisinde kullanılan lökotrien antagonisti.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::05. Otakoidler, NSAİİ, Romatizma, Solunum ve GİS Farmakolojisi::02. Astım, KOAH ve Gastrointestinal Sistem Farmakolojisi",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::02_Astım_KOAH_ve_Gastrointestinal_Sistem_Farmakolojisi",
+   "tus_king::07_Dahiliye::02_Göğüs_Hastalıkları::01_SFT_Astım_KOAH_Bronşiektazi_ve_Solunum_Enfeksiyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-ED87C8AA",
+  "anki_guid": "dST5r-EwMG",
+  "upstream_nid": 1793961262595,
+  "status": "raw",
+  "text": "{{c1::Omalizumab::İlaç / Reseptör / Etki}}, dolaşımdaki {{c2::IgE::İmmünglobulin}} antikorlarına bağlanarak mast hücresi aktivasyonunu engeller.",
+  "spot": "IgE'nin reseptörüne bağlanmasını önleyerek alerjik yanıtı bloke eder.",
+  "ayirici": [
+   {
+    "terim": "Astım",
+    "aciklama": "İnhale steroidlere yanıt vermeyen ciddi olgularda kullanılır."
+   },
+   {
+    "terim": "Kronik Ürtiker",
+    "aciklama": "Tedavi seçenekleri arasındadır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::05. Otakoidler, NSAİİ, Romatizma, Solunum ve GİS Farmakolojisi::02. Astım, KOAH ve Gastrointestinal Sistem Farmakolojisi",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::07_İmmünoloji::02_İmmünoglobulinler_Aşırı_Duyarlılıklar_ve_İmmün_Yetmezlikler",
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::02_Astım_KOAH_ve_Gastrointestinal_Sistem_Farmakolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-5E92A1E4",
+  "anki_guid": "xOcLAc;|sF",
+  "upstream_nid": 1793961363239,
+  "status": "raw",
+  "text": "Üserli bölgedeki nekrotik doku proteinleri ile elektrostatik bağ kurarak koruyucu polimerik bir bariyer oluşturan ve asit ortamda polimerleşen mukoza koruyucu ajanın etken maddesi {{c1::Sukralfat::İlaç / Reseptör / Etki}} bileşiğidir.",
+  "spot": "Üserli bölgedeki nekrotik proteinlerle bağ kurarak asit ortamda koruyucu polimerik bariyer oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Bizmut subsalisilat",
+    "aciklama": "Mukoza üzerinde koruyucu tabaka yapar ve dışkıyı siyahlaştırır."
+   },
+   {
+    "terim": "Omeprazol",
+    "aciklama": "Asit salgısını azaltarak etki gösteren PPI grubu ilaçtır."
+   }
+  ],
+  "kodlama": "Sukralfat = Alüminyum tuzları + Asit ortamda bariyer",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::05. Otakoidler, NSAİİ, Romatizma, Solunum ve GİS Farmakolojisi::02. Astım, KOAH ve Gastrointestinal Sistem Farmakolojisi",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::02_Astım_KOAH_ve_Gastrointestinal_Sistem_Farmakolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-84136C55",
+  "anki_guid": "Jaf^DP{?RB",
+  "upstream_nid": 1793961363252,
+  "status": "raw",
+  "text": "Gastrik mukozada bikarbonat ve mukus salgısını artıran, aynı zamanda mukozal kan akımını güçlendirerek sitoproteksiyon sağlayan PGE1 türevi sentetik ajan {{c1::Misoprostol::İlaç / Reseptör / Etki}} olarak bilinir.",
+  "spot": "NSAİİ kullanımına bağlı mide mukozası hasarını önlemede ilk tercih koruyucu ajandır.",
+  "ayirici": [
+   {
+    "terim": "Sukralfat",
+    "aciklama": "Fiziksel bariyer"
+   },
+   {
+    "terim": "Omeprazol",
+    "aciklama": "Asit baskılayıcı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::05. Otakoidler, NSAİİ, Romatizma, Solunum ve GİS Farmakolojisi::02. Astım, KOAH ve Gastrointestinal Sistem Farmakolojisi",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::02_Astım_KOAH_ve_Gastrointestinal_Sistem_Farmakolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-AB19194D",
+  "anki_guid": "dS_Gi/ew~U",
+  "upstream_nid": 1793961363266,
+  "status": "raw",
+  "text": "Kronik kabızlık tedavisinde bağırsak lümenine spesifik {{c1::klor kanal aktivatörü::İlaç Etki Mekanizması}} mekanizmasıyla sıvı sekresyonunu artırarak peristaltizmi stimüle eden prostanoid türevi ajan {{c2::Lubiproston::İlaç / Reseptör / Etki}} bileşiğidir.",
+  "spot": "Tip 2 klor kanallarını aktive ederek bağırsak içeriğinin su içeriğini ve geçişini kolaylaştırır.",
+  "ayirici": [
+   {
+    "terim": "Tegaserod",
+    "aciklama": "5-HT4 agonisti"
+   },
+   {
+    "terim": "Prukaloprid",
+    "aciklama": "Yüksek afiniteli 5-HT4 agonisti"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::05. Otakoidler, NSAİİ, Romatizma, Solunum ve GİS Farmakolojisi::02. Astım, KOAH ve Gastrointestinal Sistem Farmakolojisi",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::02_Astım_KOAH_ve_Gastrointestinal_Sistem_Farmakolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-82841BB6",
+  "anki_guid": "r{GL~nte:C",
+  "upstream_nid": 1793961363280,
+  "status": "raw",
+  "text": "Gastrointestinal sistemde 5-HT4 reseptörlerini yüksek afiniteyle aktive ederek kolon motilitesini ve boşalma hızını artıran, kardiyotoksik yan etki riski nedeniyle kısıtlı kullanılan prokinetik ajan {{c1::Prukaloprid::İlaç / Reseptör / Etki}} tir.",
+  "spot": "Enterik sinir sistemindeki serotonin reseptörlerini uyararak asetilkolin salınımını ve peristaltik dalgaları hızlandırır.",
+  "ayirici": [
+   {
+    "terim": "Metoklopramid",
+    "aciklama": "D2 reseptör blokajı"
+   },
+   {
+    "terim": "Domperidon",
+    "aciklama": "Periferik D2 blokeri"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::05. Otakoidler, NSAİİ, Romatizma, Solunum ve GİS Farmakolojisi::02. Astım, KOAH ve Gastrointestinal Sistem Farmakolojisi",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::02_Astım_KOAH_ve_Gastrointestinal_Sistem_Farmakolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-65A2298C",
+  "anki_guid": "nN!Cls=p#2",
+  "upstream_nid": 1793961363294,
+  "status": "raw",
+  "text": "Kan-beyin bariyerini geçemediği için ekstrapiramidal yan etkileri minimal olan, periferik dopamin D2 reseptör blokajı ve zayıf antiemetik etki gösteren prokinetik ilaç {{c1::Domperidon::İlaç / Reseptör / Etki}} tür.",
+  "spot": "Kemoreseptör tetikleyici bölgeyi periferik yoldan etkileyerek bulantı ve kusmayı engeller.",
+  "ayirici": [
+   {
+    "terim": "Metoklopramid",
+    "aciklama": "KBB'yi geçer, EPS yapar"
+   },
+   {
+    "terim": "Ondansetron",
+    "aciklama": "5-HT3 blokeri"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::05. Otakoidler, NSAİİ, Romatizma, Solunum ve GİS Farmakolojisi::02. Astım, KOAH ve Gastrointestinal Sistem Farmakolojisi",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::02_Astım_KOAH_ve_Gastrointestinal_Sistem_Farmakolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-B5EAE0B4",
+  "anki_guid": "e5kgJpA#P&",
+  "upstream_nid": 1793961363335,
+  "status": "raw",
+  "text": "Helikobakter pilori eradikasyon protokollerinde yer alan, antisekresuar yanında antimikrobiyal ve antisekretuvar mukozal koruma sağlayan, dışkıyı siyah renge boyayabilen bileşik {{c1::Bizmut subsalisilat::İlaç / Reseptör / Etki}} tir.",
+  "spot": "Bakteri hücre duvarına ve enzimlerine zarar vererek lokal antimikrobiyal etki gösterir.",
+  "ayirici": [
+   {
+    "terim": "Sukralfat",
+    "aciklama": "Sadece bariyer"
+   },
+   {
+    "terim": "Misoprostol",
+    "aciklama": "Prostaglandin analoğu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::05. Otakoidler, NSAİİ, Romatizma, Solunum ve GİS Farmakolojisi::02. Astım, KOAH ve Gastrointestinal Sistem Farmakolojisi",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::02_Astım_KOAH_ve_Gastrointestinal_Sistem_Farmakolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-16FBE77E",
+  "anki_guid": "O]G3I:B6tD",
+  "upstream_nid": 1793961391663,
+  "status": "raw",
+  "text": "Bağırsak hareketlerini artırarak {{c1::stimülan laksatif::İlaç / Reseptör / Etki}} etkisi gösteren {{c2::Bisakodil::İlaç / Reseptör / Etki}} antrakinon türevi bileşikler sınıfındadır.",
+  "spot": "Kolon mukozasının sinir uçlarını doğrudan irrite ederek peristaltik hareketleri hızlandırır.",
+  "ayirici": [
+   {
+    "terim": "Diğer Stimülanlar",
+    "aciklama": "Senna, kaskara sagrada ve hint yağı"
+   },
+   {
+    "terim": "Kontrendikasyon",
+    "aciklama": "Akut batın ve bağırsak tıkanıklığında kullanılmaz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::05. Otakoidler, NSAİİ, Romatizma, Solunum ve GİS Farmakolojisi::02. Astım, KOAH ve Gastrointestinal Sistem Farmakolojisi",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::02_Astım_KOAH_ve_Gastrointestinal_Sistem_Farmakolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-7D3C7B77",
+  "anki_guid": "Oy<jgD/xoO",
+  "upstream_nid": 1793961391806,
+  "status": "raw",
+  "text": "Substance P'nin {{c1::NK1 (Neurokinin-1)::İlaç / Reseptör / Etki}} reseptörlerini bloke ederek özellikle kemoterapiye bağlı gecikmiş kusmaları önleyen ilaç {{c2::Aprepitant::İlaç / Reseptör / Etki}} bileşiğidir.",
+  "spot": "Beyin sapındaki kusma merkezinde yer alan nörokinin reseptörlerini antagonize eder.",
+  "ayirici": [
+   {
+    "terim": "Metabolizma",
+    "aciklama": "Sitokrom P450 (CYP3A4) sistemi üzerinden metabolize olur"
+   },
+   {
+    "terim": "Endikasyon",
+    "aciklama": "Emetsjenik kemoterapi kürleri"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::05. Otakoidler, NSAİİ, Romatizma, Solunum ve GİS Farmakolojisi::02. Astım, KOAH ve Gastrointestinal Sistem Farmakolojisi",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::02_Astım_KOAH_ve_Gastrointestinal_Sistem_Farmakolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-5AED49B7",
+  "anki_guid": "q4o1F$_i=3",
+  "upstream_nid": 1793961391820,
+  "status": "raw",
+  "text": "Ozmotik laksatifler grubunda yer alan {{c1::Laktuloz::İlaç / Reseptör / Etki}}, kalın bağırsakta organik asitlere parçalanarak {{c2::su tutulumu::İlaç / Reseptör / Etki}} ve ozmotik basınç artışı sağlar.",
+  "spot": "Sindirilemeyen disakkarit yapısı sayesinde lümene su çeker ve feçes kıvamını yumuşatır.",
+  "ayirici": [
+   {
+    "terim": "Ek Endikasyon",
+    "aciklama": "Portal sistemik ensefalopatide amonyak atılımını kolaylaştırır"
+   },
+   {
+    "terim": "Diğer Ozmotik",
+    "aciklama": "Magnezyum hidroksit ve sorbitol"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::05. Otakoidler, NSAİİ, Romatizma, Solunum ve GİS Farmakolojisi::02. Astım, KOAH ve Gastrointestinal Sistem Farmakolojisi",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::02_Astım_KOAH_ve_Gastrointestinal_Sistem_Farmakolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-716C3532",
+  "anki_guid": "PP~%br}UJ[",
+  "upstream_nid": 1793961451622,
+  "status": "raw",
+  "text": "H2 reseptör blokörleri arasında en uzun etki süresine sahip olan {{c1::Famotidin::İlaç / Reseptör / Etki}}'dir.",
+  "spot": "H2 reseptör blokörleri arasında en uzun etki süresine ve en yüksek potentliğe sahiptir.",
+  "ayirici": [
+   {
+    "terim": "Simetidin",
+    "aciklama": "Enzim inhibisyonu yapan ve jinekomasti yapabilen H2 blokerdir."
+   },
+   {
+    "terim": "Ranitidin",
+    "aciklama": "Piyasadan çekilmiş klasik bir H2 reseptör antagonistidir."
+   }
+  ],
+  "kodlama": "Famotidin = En uzun etkili H2 bloker",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::05. Otakoidler, NSAİİ, Romatizma, Solunum ve GİS Farmakolojisi::02. Astım, KOAH ve Gastrointestinal Sistem Farmakolojisi",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::02_Astım_KOAH_ve_Gastrointestinal_Sistem_Farmakolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-9F0A9BE3",
+  "anki_guid": "xB={Poc7D.",
+  "upstream_nid": 1793961451677,
+  "status": "raw",
+  "text": "Metilksantin türevi olan {{c1::Teofilin::İlaç / Reseptör / Etki}}, fosfodiesteraz enzimini inhibe ederek bronkodilatasyon yapar.",
+  "spot": "Fosfodiesteraz enzimini inhibe ederek hücre içi cAMP düzeyini artırıp bronkodilatasyon yapar.",
+  "ayirici": [
+   {
+    "terim": "Roflumilast",
+    "aciklama": "KOAH tedavisinde kullanılan spesifik PDE-4 inhibitörüdür."
+   },
+   {
+    "terim": "Sildenafil",
+    "aciklama": "Fosfodiesteraz-5 enzimini inhibe eden vazodilatatördür."
+   }
+  ],
+  "kodlama": "Teofilin = PDE inhibitörü + Dar terapötik indeks",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::05. Otakoidler, NSAİİ, Romatizma, Solunum ve GİS Farmakolojisi::02. Astım, KOAH ve Gastrointestinal Sistem Farmakolojisi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::04_Özel_Duyu_Organları_Fizyolojisi::01_Görme_Fizyolojisi_Retina_Fototransdüksiyon_ve_Görme_Yolları",
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::02_Astım_KOAH_ve_Gastrointestinal_Sistem_Farmakolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-B8CCCCAA",
+  "anki_guid": "zI/c0CG<qr",
+  "upstream_nid": 1794055447562,
+  "status": "raw",
+  "text": "{{c1::Metoklopramid::İlaç / Reseptör / Etki}}, hem {{c2::D2 reseptör::İlaç / Reseptör / Etki}} blokajı hem de antidopaminerjik etkisiyle güçlü antiemetik özellik gösterir.",
+  "spot": "Metoklopramid, kemoreseptör tetikleme bölgesinde (CTZ) dopaminerjik sinyalleri inhibe ederek kusmayı önler.",
+  "ayirici": [
+   {
+    "terim": "Metoklopramid",
+    "aciklama": "Ekstrapiramidal yan etki riski var"
+   },
+   {
+    "terim": "Ondansetron",
+    "aciklama": "5-HT3 blokörü, EPS yapmaz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::05. Otakoidler, NSAİİ, Romatizma, Solunum ve GİS Farmakolojisi::02. Astım, KOAH ve Gastrointestinal Sistem Farmakolojisi",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::02_Astım_KOAH_ve_Gastrointestinal_Sistem_Farmakolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-4356D982",
+  "anki_guid": "yW~J]x,(7,",
+  "upstream_nid": 1794055447566,
+  "status": "raw",
+  "text": "{{c1::Kromolin sodyum::İlaç / Reseptör / Etki}} ve {{c2::Nedokromil::İlaç / Reseptör / Etki}}, mast hücre membranını stabilize ederek mediatör salınımını inhibe eden profilaktik ajanlardır.",
+  "spot": "Bu ajanlar, mast hücrelerinden histamin ve diğer inflamatuar mediatörlerin degranülasyonunu engelleyerek alerjik yanıtı baskılarlar.",
+  "ayirici": [
+   {
+    "terim": "Kromolin",
+    "aciklama": "Mast hücre stabilizatörü"
+   },
+   {
+    "terim": "Ketotifen",
+    "aciklama": "Hem stabilizatör hem H1 blokörü"
+   }
+  ],
+  "kodlama": "Kromolin = Mast hücre stabilizatörü + Sadece profilaksi",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::05. Otakoidler, NSAİİ, Romatizma, Solunum ve GİS Farmakolojisi::02. Astım, KOAH ve Gastrointestinal Sistem Farmakolojisi",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::02_Astım_KOAH_ve_Gastrointestinal_Sistem_Farmakolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-AEA32807",
+  "anki_guid": "m!C7ItBK*{",
+  "upstream_nid": 1794055481911,
+  "status": "raw",
+  "text": "{{c1::Oktreotid::İlaç / Reseptör / Etki}}, {{c2::Somatostatin::İlaç / Reseptör / Etki}} analoğu olup GH salınımını güçlü şekilde inhibe eder.",
+  "spot": "Somatostatin analoğu olarak büyüme hormonu ve diğer gastrointestinal hormonların salınımını inhibe eder.",
+  "ayirici": [
+   {
+    "terim": "Somatostatin",
+    "aciklama": "Doğal kısa etkili hormon."
+   },
+   {
+    "terim": "Pegvisomant",
+    "aciklama": "GH reseptör antagonisti olup GH etkisini bloke eder."
+   }
+  ],
+  "kodlama": "Oktreotid = Uzun etkili somatostatin analoğu.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::05. Otakoidler, NSAİİ, Romatizma, Solunum ve GİS Farmakolojisi::02. Astım, KOAH ve Gastrointestinal Sistem Farmakolojisi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::09_Gastrointestinal_Sistem_Fizyolojisi::01_GİS_Motilitesi_Enterik_Sinir_Sistemi_ve_GİS_Hormonları",
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::02_Astım_KOAH_ve_Gastrointestinal_Sistem_Farmakolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-CEBA380A",
+  "anki_guid": "PmZ/[oZN#.",
+  "upstream_nid": 1794055570533,
+  "status": "raw",
+  "text": "{{c1::Metoklopramid::İlaç / Reseptör / Etki}}, mide boşalmasını hızlandırarak oral yolla alınan ilaçların {{c2::absorbsiyon hızını::Farmakokinetik Parametre}} artırır.",
+  "spot": "Mide boşalma hızı, ilacın ince bağırsağa geçişini ve dolayısıyla sistemik dolaşıma emilimini doğrudan etkiler.",
+  "ayirici": [
+   {
+    "terim": "Bisakodil",
+    "aciklama": "Bağırsak motilitesini artırır"
+   },
+   {
+    "terim": "Propranolol",
+    "aciklama": "İnce bağırsak kan akımını azaltır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::05. Otakoidler, NSAİİ, Romatizma, Solunum ve GİS Farmakolojisi::02. Astım, KOAH ve Gastrointestinal Sistem Farmakolojisi",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::02_Astım_KOAH_ve_Gastrointestinal_Sistem_Farmakolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-A4A158C4",
+  "anki_guid": "h?[O.>Cn5g",
+  "upstream_nid": 1794056428879,
+  "status": "raw",
+  "text": "{{c1::Teofilin::İlaç / Reseptör / Etki}}, fosfodiesteraz enzimini inhibe ederek {{c2::bronş düz kası::Doku}} gevşemesi sağlar.",
+  "spot": "Fosfodiesteraz enzimini inhibe ederek hücre içi siklik AMP düzeyini artırır ve düz kasları gevşetir.",
+  "ayirici": [
+   {
+    "terim": "Roflumilast",
+    "aciklama": "Selektif PDE-4 inhibitörüdür, KOAH tedavisinde kullanılır."
+   },
+   {
+    "terim": "Sildenafil",
+    "aciklama": "PDE-5 inhibitörüdür, vazodilatasyon yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::05. Otakoidler, NSAİİ, Romatizma, Solunum ve GİS Farmakolojisi::02. Astım, KOAH ve Gastrointestinal Sistem Farmakolojisi",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::03_Düz_Kas_ve_Kalp_Kası_Fizyolojisi",
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::02_Astım_KOAH_ve_Gastrointestinal_Sistem_Farmakolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-D1FF7F14",
+  "anki_guid": "tSViU2FHn^",
+  "upstream_nid": 1794658331172,
+  "status": "raw",
+  "text": "Mide boşalmasını hızlandıran {{c1::Metoklopramid::İlaç ismi}}, ince bağırsaktaki geniş yüzey alanına ilacı daha hızlı ulaştırarak absorbsiyonu {{c2::arttırır::Etki yönü}}.",
+  "spot": "İnce bağırsak, absorbsiyon için en geniş yüzey alanına sahip bölgedir.",
+  "ayirici": [
+   {
+    "terim": "Absorbsiyonu azaltanlar",
+    "aciklama": "Bisakodil (laksatif), Propranolol (kan akımını azaltır)"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::05. Otakoidler, NSAİİ, Romatizma, Solunum ve GİS Farmakolojisi::02. Astım, KOAH ve Gastrointestinal Sistem Farmakolojisi",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::02_Astım_KOAH_ve_Gastrointestinal_Sistem_Farmakolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-1B7807F1",
+  "anki_guid": "f2.7,b10d/",
+  "upstream_nid": 1794658411592,
+  "status": "raw",
+  "text": "Mikrozomal enzim inhibisyonu yaparak {{c1::Simetidin::İlaç / Reseptör / Etki}} gibi ajanlar, substrat ilaçların metabolizmasını yavaşlatıp {{c2::toksisite riskinin artmasına::İlaç / Reseptör / Etki}} yol açarlar.",
+  "spot": "Enzim inhibisyonu, CYP enzimlerinin aktivitesini baskılayarak ilaçların plazma yarı ömrünü uzatır.",
+  "ayirici": [
+   {
+    "terim": "İnhibitörler",
+    "aciklama": "Simetidin, SSRI'lar, Kalsiyum kanal blokörleri, Disülfiram, Metronidazol, Makrolidler."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::05. Otakoidler, NSAİİ, Romatizma, Solunum ve GİS Farmakolojisi::02. Astım, KOAH ve Gastrointestinal Sistem Farmakolojisi",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::02_Astım_KOAH_ve_Gastrointestinal_Sistem_Farmakolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-D76100C1",
+  "anki_guid": "NdQvsSSM/(",
+  "upstream_nid": 1794658631129,
+  "status": "raw",
+  "text": "Gastrointestinal sistemde {{c1::M3::İlaç / Reseptör / Etki}} reseptörleri motiliteyi artırırken, sfinkterlerdeki M3 reseptörleri {{c2::gevşeme::İlaç / Reseptör / Etki}} sağlar.",
+  "spot": "GİS düz kaslarında M3 reseptörleri peristaltik hareketleri artırırken sfinkterlerde gevşeme yapar.",
+  "ayirici": [
+   {
+    "terim": "M3 reseptör (Kaslar)",
+    "aciklama": "Gastrointestinal sistem düz kaslarında tonüsü ve motiliteyi artırır."
+   },
+   {
+    "terim": "M3 reseptör (Sfinkterler)",
+    "aciklama": "Sindirim kanalında sfinkter tonüsünü azaltarak gevşeme sağlar."
+   },
+   {
+    "terim": "Sempatik sistem",
+    "aciklama": "Genellikle GİS motilitesini baskılayan ve sfinkterleri kasandır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::05. Otakoidler, NSAİİ, Romatizma, Solunum ve GİS Farmakolojisi::02. Astım, KOAH ve Gastrointestinal Sistem Farmakolojisi",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::02_Astım_KOAH_ve_Gastrointestinal_Sistem_Farmakolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-F8A09BD1",
+  "anki_guid": "Q94sV@sydt",
+  "upstream_nid": 1794673428363,
+  "status": "raw",
+  "text": "Sitotoksik ilaçlara bağlı gelişen gecikmiş kusma tedavisinde kullanılan nörokinin-1 reseptör antagonisti {{c1::aprepitant::İlaç / Reseptör / Etki}}'dir.",
+  "spot": "Substans P'nin NK1 reseptörlerine bağlanmasını engelleyerek kusma merkezini baskılar.",
+  "ayirici": [
+   {
+    "terim": "Ondansetron",
+    "aciklama": "5-HT3 antagonisti, akut kusmada etkilidir."
+   },
+   {
+    "terim": "Dronabinol",
+    "aciklama": "Kannabinoid reseptör agonisti, kemoterapiye bağlı kusmada kullanılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::05. Otakoidler, NSAİİ, Romatizma, Solunum ve GİS Farmakolojisi::02. Astım, KOAH ve Gastrointestinal Sistem Farmakolojisi",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::02_Astım_KOAH_ve_Gastrointestinal_Sistem_Farmakolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-ABAC0BC2",
+  "anki_guid": "OmC1,4#Zyx",
+  "upstream_nid": 1794673429126,
+  "status": "raw",
+  "text": "Lökotrien reseptör antagonistleri olan {{c1::montelukast::Pediatrik sendrom / Bulgular}} ve {{c2::zafirlukast::Pediatrik sendrom / Bulgular}}, özellikle astım ve alerjik rinit tedavisinde tercih edilir.",
+  "spot": "Sisteinil lökotrienlerin reseptörlerine bağlanmasını engelleyerek bronkokonstrüksiyonu ve inflamasyonu azaltırlar.",
+  "ayirici": [
+   {
+    "terim": "Zileuton",
+    "aciklama": "Lökotrien sentez inhibitörüdür."
+   },
+   {
+    "terim": "İnhaler steroidler",
+    "aciklama": "Astımın en etkili antiinflamatuar tedavisidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::05. Otakoidler, NSAİİ, Romatizma, Solunum ve GİS Farmakolojisi::02. Astım, KOAH ve Gastrointestinal Sistem Farmakolojisi",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::02_Astım_KOAH_ve_Gastrointestinal_Sistem_Farmakolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-4C5C766E",
+  "anki_guid": "H/n#k)WGY+",
+  "upstream_nid": 1794673429269,
+  "status": "raw",
+  "text": "Lökotrien reseptör antagonisti olan {{c1::montelukast::İlaç / Reseptör / Etki}}, özellikle aspirinle indüklenen astım tedavisinde tercih edilir.",
+  "spot": "Cysteinyl lökotrien reseptörlerini bloke ederek özellikle aspirin astımında tercih edilir.",
+  "ayirici": [
+   {
+    "terim": "Zileuton",
+    "aciklama": "5-lipoksijenaz enzimini inhibe ederek lökotrien sentezini durdurur."
+   },
+   {
+    "terim": "Zafirlukast",
+    "aciklama": "Benzer lökotrien reseptör antagonisti olup karaciğer toksisitesi riski vardır."
+   }
+  ],
+  "kodlama": "Montelukast = Aspirin astımı + Lökotrien blokajı",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::05. Otakoidler, NSAİİ, Romatizma, Solunum ve GİS Farmakolojisi::02. Astım, KOAH ve Gastrointestinal Sistem Farmakolojisi",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::02_Astım_KOAH_ve_Gastrointestinal_Sistem_Farmakolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-6F1A7782",
+  "anki_guid": "O#028|X~}@",
+  "upstream_nid": 1794673429277,
+  "status": "raw",
+  "text": "Parkinson hastalarında dopaminerjik etkinliği baskılamayan, mide asidini düşürürken ekstrapiramidal semptom tetiklemeyen histamin reseptör antagonisti {{c1::Famotidin::İlaç / Reseptör / Etki}} tir.",
+  "spot": "H2 reseptör blokörleri arasında MSS yan etkileri en az olanlardan biridir.",
+  "ayirici": [
+   {
+    "terim": "Simetidin",
+    "aciklama": "Antiandrojenik yan etki yapar"
+   },
+   {
+    "terim": "Metoklopramid",
+    "aciklama": "Parkinson'u kötüleştirir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::05. Otakoidler, NSAİİ, Romatizma, Solunum ve GİS Farmakolojisi::02. Astım, KOAH ve Gastrointestinal Sistem Farmakolojisi",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::02_Astım_KOAH_ve_Gastrointestinal_Sistem_Farmakolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-58F924A9",
+  "anki_guid": "D)ul]rUiuk",
+  "upstream_nid": 1794673429382,
+  "status": "raw",
+  "text": "Kemoterapiye bağlı gelişen bulantı ve kusmanın önlenmesinde kullanılan {{c1::aprepitant::İlaç / Reseptör / Etki}}, {{c2::nörokinin-1 (NK1)::İlaç / Reseptör / Etki}} reseptörlerini antagonize eder.",
+  "spot": "Substans P'nin NK1 reseptörüne bağlanmasını engelleyerek emetik sinyalleri baskılar.",
+  "ayirici": [
+   {
+    "terim": "Fosaprepitant",
+    "aciklama": "Aprepitantın ön ilacı"
+   },
+   {
+    "terim": "NK1 antagonisti",
+    "aciklama": "Merkezi etkili antiemetik"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::05. Otakoidler, NSAİİ, Romatizma, Solunum ve GİS Farmakolojisi::02. Astım, KOAH ve Gastrointestinal Sistem Farmakolojisi",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::02_Astım_KOAH_ve_Gastrointestinal_Sistem_Farmakolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-3FB20AFE",
+  "anki_guid": "Gi,T%OS?y~",
+  "upstream_nid": 1794673430174,
+  "status": "raw",
+  "text": "Anafilaksi tedavisinde mast hücre membranını stabilize eden ve degranülasyonu engelleyen {{c1::kromolin::Mikroorganizma / Virülans / Tanı}} kullanılabilir.",
+  "spot": "Kromolin, mast hücresi degranülasyonunu engelleyerek histamin salınımını durduran profilaktik bir ajandır.",
+  "ayirici": [
+   {
+    "terim": "Epinefrin",
+    "aciklama": "Mast hücresi stabilizasyonu değil, doğrudan vazokonstrüksiyon yapar."
+   },
+   {
+    "terim": "Antihistaminikler",
+    "aciklama": "Salınan histaminin reseptör etkisini bloke eder."
+   }
+  ],
+  "kodlama": "Kromolin = Mast hücresi stabilizatörü = Profilaksi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::05. Otakoidler, NSAİİ, Romatizma, Solunum ve GİS Farmakolojisi::02. Astım, KOAH ve Gastrointestinal Sistem Farmakolojisi",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::02_Astım_KOAH_ve_Gastrointestinal_Sistem_Farmakolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-52035807",
+  "anki_guid": "MY{rl5#l]T",
+  "upstream_nid": 1794673430286,
+  "status": "raw",
+  "text": "Klasik tedavilere dirençli ağır astım ve kronik ürtiker tedavisinde kullanılan anti-IgE monoklonal antikoru {{c1::Omalizumab::İlaç / Reseptör / Etki}}'dir.",
+  "spot": "Serbest IgE'ye bağlanarak mast hücresi aktivasyonunu önleme.",
+  "ayirici": [
+   {
+    "terim": "Etanersept",
+    "aciklama": "TNF-alfa inhibitörü"
+   },
+   {
+    "terim": "İnfliksimab",
+    "aciklama": "TNF-alfa inhibitörü"
+   }
+  ],
+  "kodlama": "Omalizumab = Anti-IgE",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::05. Otakoidler, NSAİİ, Romatizma, Solunum ve GİS Farmakolojisi::02. Astım, KOAH ve Gastrointestinal Sistem Farmakolojisi",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::02_Astım_KOAH_ve_Gastrointestinal_Sistem_Farmakolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-79659E03",
+  "anki_guid": "htj*/?}Pj{",
+  "upstream_nid": 1794673444865,
+  "status": "raw",
+  "text": "KOAH tedavisinde kullanılan {{c1::roflumilast::Fizyolojik mekanizma / Yapı}}, tip 4 fosfodiesteraz enzimini inhibe ederek anti-inflamatuar etki gösterir.",
+  "spot": "Hücre içi cAMP düzeylerini artırarak inflamatuar hücre aktivasyonunu baskılar.",
+  "ayirici": [
+   {
+    "terim": "Kullanım alanı",
+    "aciklama": "Kronik obstrüktif akciğer hastalığı."
+   },
+   {
+    "terim": "Etki",
+    "aciklama": "Hava yolu inflamasyonunu azaltır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::05. Otakoidler, NSAİİ, Romatizma, Solunum ve GİS Farmakolojisi::02. Astım, KOAH ve Gastrointestinal Sistem Farmakolojisi",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::02_Astım_KOAH_ve_Gastrointestinal_Sistem_Farmakolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-B3D329CF",
+  "anki_guid": "kvw*=:A!x#",
+  "upstream_nid": 1794673445202,
+  "status": "raw",
+  "text": "Astım tedavisinde kullanılan {{c1::zileuton::Fizyolojik mekanizma / Yapı}}, lökotrien sentezini başlatan {{c2::5-lipoksijenaz::Fizyolojik mekanizma / Yapı}} enzimini inhibe ederek etki gösterir.",
+  "spot": "Araşidonik asit metabolizmasında lökotrien sentez yolunun bloke edilmesi.",
+  "ayirici": [
+   {
+    "terim": "Montelukast",
+    "aciklama": "Lökotrien reseptör antagonisti"
+   },
+   {
+    "terim": "Zafirlukast",
+    "aciklama": "Lökotrien reseptör antagonisti"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::05. Otakoidler, NSAİİ, Romatizma, Solunum ve GİS Farmakolojisi::02. Astım, KOAH ve Gastrointestinal Sistem Farmakolojisi",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::02_Astım_KOAH_ve_Gastrointestinal_Sistem_Farmakolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-F59B1F8A",
+  "anki_guid": "A)i3jim|fa",
+  "upstream_nid": 1794673445232,
+  "status": "raw",
+  "text": "Diyabetik gastroparez tedavisinde prokinetik ve antiemetik etkileri nedeniyle {{c1::metoklopramid::Fizyolojik mekanizma / Yapı}} tercih edilir.",
+  "spot": "Dopamin D2 reseptör blokajı ve 5-HT4 reseptör agonizması ile gastrointestinal motiliteyi artırır.",
+  "ayirici": [
+   {
+    "terim": "5-HT3 antagonizmi",
+    "aciklama": "Antiemetik etki"
+   },
+   {
+    "terim": "D2 antagonizmi",
+    "aciklama": "Prokinetik etki"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::05. Otakoidler, NSAİİ, Romatizma, Solunum ve GİS Farmakolojisi::02. Astım, KOAH ve Gastrointestinal Sistem Farmakolojisi",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::02_Astım_KOAH_ve_Gastrointestinal_Sistem_Farmakolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-4AE7468B",
+  "anki_guid": "vrpX>Tn;`T",
+  "upstream_nid": 1794673445585,
+  "status": "raw",
+  "text": "Non-selektif beta blokörlerin astım hastalarında kontrendike olmasının temel nedeni {{c1::beta-2::Reseptör tipi}} reseptörlerinin blokajı sonucu oluşan bronkokonstriksiyondur.",
+  "spot": "Beta-2 reseptörleri bronş düz kaslarında gevşemeyi sağlar; bunların blokajı bronşiyal direnci artırır.",
+  "ayirici": [
+   {
+    "terim": "Beta-1 selektif ajanlar",
+    "aciklama": "Astımlı hastalarda daha güvenli kabul edilir."
+   },
+   {
+    "terim": "Non-selektif ajanlar",
+    "aciklama": "Periferik vazokonstriksiyon riski taşır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::06_Farmakoloji::05. Otakoidler, NSAİİ, Romatizma, Solunum ve GİS Farmakolojisi::02. Astım, KOAH ve Gastrointestinal Sistem Farmakolojisi",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::05_Otakoidler_NSAİİ_Romatizma_Solunum_ve_GİS_Farmakolojisi::02_Astım_KOAH_ve_Gastrointestinal_Sistem_Farmakolojisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

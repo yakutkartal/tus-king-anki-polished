@@ -1,0 +1,3635 @@
+[
+ {
+  "id": "TK-DAH-B90601C1",
+  "anki_guid": "dtAi1_S#v0",
+  "upstream_nid": 1793886787509,
+  "status": "raw",
+  "text": "Diyabetik nefropatili bir hastada idrarda {{c1::eritrosit silendirleri::Laboratuvar bulgusu}} görülmesi, tanının diyabetten ziyade bir glomerulonefrit lehine olduğunu düşündürür.",
+  "spot": "Diyabetik nefropati non-inflamatuvar bir süreçtir; aktif sediment (hematüri, silendirler) beklenmez.",
+  "ayirici": [
+   {
+    "terim": "Makroalbüminüri",
+    "aciklama": ">300 mg/gün proteinüri; aşikar nefropati evresidir."
+   },
+   {
+    "terim": "Kimmelstiel-Wilson",
+    "aciklama": "Diyabetik nefropatinin patognomonik nodüler skleroz bulgusudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-D463FC92",
+  "anki_guid": "kkn7:E35Aw",
+  "upstream_nid": 1793888434793,
+  "status": "raw",
+  "text": "Diyabetik hastada kolelitiazis, steatore ve diyabet triadı ile seyreden, karaciğer metastazları saptanan nöroendokrin tümör vakasında öncelikli tanı {{c1::somatostatinoma::Nöroendokrin tümör}} olmalıdır.",
+  "spot": "Somatostatinin insülin, glukagon ve pankreas enzim salgısını inhibe etmesi.",
+  "ayirici": [
+   {
+    "terim": "VIPoma",
+    "aciklama": "Sulu ishal, hipokalemi, aklorhidri."
+   },
+   {
+    "terim": "Glukagonoma",
+    "aciklama": "Nekrolitik migratuar eritem, diyabet."
+   }
+  ],
+  "kodlama": "Somatostatinoma = İnhibisyon (Diyabet + Safra taşı + Steatore).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::09_Gastrointestinal_Sistem_Fizyolojisi::01_GİS_Motilitesi_Enterik_Sinir_Sistemi_ve_GİS_Hormonları",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-8C9E957C",
+  "anki_guid": "t)vHHOEO]?",
+  "upstream_nid": 1793888434854,
+  "status": "raw",
+  "text": "Cushing sendromu tanısı kesinleşmiş bir hastada, ACTH bağımlı mı yoksa bağımsız mı olduğunu ayırt etmek için ilk yapılması gereken tetkik {{c1::plazma ACTH düzeyi::Hormon ölçümü}} ölçümüdür.",
+  "spot": "ACTH düzeyi baskılanmışsa adrenal kaynaklı, yüksek veya normal ise hipofizer/ektopik kaynaklı düşünülür.",
+  "ayirici": [
+   {
+    "terim": "Yüksek doz deksametazon",
+    "aciklama": "ACTH bağımlı Cushing'de ayırıcı tanı için kullanılır"
+   },
+   {
+    "terim": "Petrozal sinüs örneklemesi",
+    "aciklama": "İleri basamak tetkiktir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-D69918CF",
+  "anki_guid": "M,Un`#u|3$",
+  "upstream_nid": 1793896175225,
+  "status": "raw",
+  "text": "Diyabet, hiperpigmentasyon, artralji ve karaciğer enzim yüksekliği ile başvuran hastada ilk istenmesi gereken tarama testi {{c1::transferrin satürasyonu::Laboratuvar testi}} olmalıdır.",
+  "spot": "Herediter hemokromatozis, demirin dokularda (karaciğer, pankreas, eklem) birikerek fonksiyon bozukluğuna yol açmasıdır.",
+  "ayirici": [
+   {
+    "terim": "Transferrin satürasyonu",
+    "aciklama": "Hemokromatozis taramasında en duyarlı ilk testtir."
+   },
+   {
+    "terim": "Ferritin",
+    "aciklama": "Depo demirini gösterir, ancak inflamasyonda da yükselir."
+   }
+  ],
+  "kodlama": "Bronz diyabet = Hemokromatozis.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::02_Protein_Yapısı_Katlanması_ve_Plazma_Proteinleri",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-D56BB224",
+  "anki_guid": "nDenE/s<+8",
+  "upstream_nid": 1793896175325,
+  "status": "raw",
+  "text": "Feokromositoma tanısında plazma metanefrinlerin yüksek olması durumunda, tümörün lokalizasyonunu belirlemek için {{c1::abdominal BT veya MR::Görüntüleme yöntemi}} tercih edilir.",
+  "spot": "Adrenal bez kaynaklı kitlelerin anatomik görüntülenmesi cerrahi planlama için esastır.",
+  "ayirici": [
+   {
+    "terim": "Koroner anjiyografi",
+    "aciklama": "Hipertansiyonun kardiyak nedenleri için kullanılır."
+   },
+   {
+    "terim": "Plazma aldosteron",
+    "aciklama": "Conn sendromu için bakılır."
+   }
+  ],
+  "kodlama": "Feo = BT/MR ile yer bul.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::09_Endokrin_Sistem_Patolojisi::02_Adrenal_Korteks_Feokromositoma_Nöroblastom_Endokrin_Pankreas_ve_MEN",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-9F2FD3CA",
+  "anki_guid": "v4p:>EwQcm",
+  "upstream_nid": 1793897490963,
+  "status": "raw",
+  "text": "Paroksismal hipertansiyon, çarpıntı ve baş ağrısı triadı ile başvuran hastada idrarda {{c1::metanefrin::Klinik tanı / Belirteç / Tedavi}} yüksekliği {{c2::Feokromositoma::Tümör}} tanısını destekler.",
+  "spot": "Feokromositomada katekolamin metaboliti olan metanefrinlerin idrarda artışı tanı koydurucudur.",
+  "ayirici": [
+   {
+    "terim": "Karsinoid sendrom",
+    "aciklama": "İdrarda 5-HIAA artışı ile karakterizedir."
+   },
+   {
+    "terim": "Nöroblastoma",
+    "aciklama": "Çocuklarda görülen katekolamin salgılayan tümördür."
+   }
+  ],
+  "kodlama": "Feokromositoma = 10 kuralı (10% bilateral, 10% malign).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::09_Endokrin_Sistem_Patolojisi::02_Adrenal_Korteks_Feokromositoma_Nöroblastom_Endokrin_Pankreas_ve_MEN",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-6AEE43B2",
+  "anki_guid": "GN@v9]*:^E",
+  "upstream_nid": 1793897615204,
+  "status": "raw",
+  "text": "Hiperosmolar hiperglisemik sendromda serum bikarbonat düzeyi genellikle {{c1::>18 mEq/L::Laboratuvar değeri}} seviyesinde korunur; <15 mEq/L olması daha çok diyabetik ketoasidozu düşündürür.",
+  "spot": "İnsülinin ketogenezi baskılayacak kadar var olması ancak hiperglisemiyi kontrol edememesi.",
+  "ayirici": [
+   {
+    "terim": "Plazma glukozu",
+    "aciklama": "≥600 mg/dL"
+   },
+   {
+    "terim": "Efektif osmolalite",
+    "aciklama": "≥320 mOsm/kg"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-B7CA6866",
+  "anki_guid": "u`pZzGnWUp",
+  "upstream_nid": 1793897635146,
+  "status": "raw",
+  "text": "Feokromositoma tanısında altın standart, 24 saatlik idrarda {{c1::katekolamin ve metanefrin::Biyokimyasal belirteç}} düzeylerinin ölçülmesidir.",
+  "spot": "Feokromositoma, katekolamin üreten tümörlerin idrarda metanefrin olarak saptanmasıyla teşhis edilir.",
+  "ayirici": [
+   {
+    "terim": "Paraganglioma",
+    "aciklama": "Ekstra-adrenal yerleşimli katekolamin salgılayan tümörlerdir."
+   },
+   {
+    "terim": "Karsinoid Sendrom",
+    "aciklama": "5-HIAA artışı ile karakterize vazoaktif tümör."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-433B200F",
+  "anki_guid": "PTrc?i43t+",
+  "upstream_nid": 1793897670514,
+  "status": "raw",
+  "text": "İnce bağırsaklarda karbonhidrat emilimini geciktiren, alfa-glukozidaz enzim inhibitörü olan antidiyabetik {{c1::Akarboz::Klinik tanı / Belirteç / Tedavi}}tır.",
+  "spot": "Bağırsak fırçamsı kenarındaki enzimleri inhibe ederek kompleks şekerlerin glikoza parçalanmasını önleyen ilaçtır.",
+  "ayirici": [
+   {
+    "terim": "Miglitol",
+    "aciklama": "Akarboz gibi alfa-glukozidazı inhibe eden ancak sistemik emilimi olan ilaçtır."
+   },
+   {
+    "terim": "Metformin",
+    "aciklama": "Karaciğerde glukoneogenezi azaltan ve insülin direncini kıran ilk tercih antidiyabetiktir."
+   }
+  ],
+  "kodlama": "Akarboz = Atıştırma (tokluk) şekerini düşüren enzim engelleyici.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-035B2570",
+  "anki_guid": "G+GemKglQO",
+  "upstream_nid": 1793897670528,
+  "status": "raw",
+  "text": "Feokromositoma ile birlikte RET proto-onkogen mutasyonu (kodon 634) saptanan hastalarda {{c1::primer hiperparatiroidizm::Klinik tanı / Belirteç / Tedavi}} eşlik etmesi tipiktir (MEN 2A).",
+  "spot": "Multiple Endokrin Neoplazi tip 2A sendromu.",
+  "ayirici": [
+   {
+    "terim": "Medüller tiroid karsinomu",
+    "aciklama": "MEN 2A'nın bir diğer bileşeni"
+   },
+   {
+    "terim": "von Hippel-Lindau",
+    "aciklama": "Feokromositoma ile ilişkili diğer sendrom"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C0ECB6AE",
+  "anki_guid": "s~|uey}t=P",
+  "upstream_nid": 1793897881016,
+  "status": "raw",
+  "text": "Hiperglisemik hiperosmolar durumda (HHS), diyabetik ketoasidozun aksine {{c1::pH::Kan gazı parametresi}} genellikle 7.3'ün üzerindedir.",
+  "spot": "İnsülin eksikliği keton üretimine yetecek kadar az değildir, bu yüzden asidoz gelişmez.",
+  "ayirici": [
+   {
+    "terim": "Diyabetik Ketoasidoz",
+    "aciklama": "pH 7.3 altı ve belirgin ketonemi ile karakterize tablodur."
+   },
+   {
+    "terim": "Laktik Asidoz",
+    "aciklama": "Doku hipoksisi sonucu laktat birikimiyle gelişen yüksek anyon açıklı asidozdur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-56B17E7F",
+  "anki_guid": "Fbrb&rt9YS",
+  "upstream_nid": 1793897965507,
+  "status": "raw",
+  "text": "Diyabetik bir hastada nefropati etiyolojisinde diyabet dışı nedenleri düşündüren en önemli bulgu {{c1::makroskopik hematüri::Klinik Bulgusu}} varlığıdır.",
+  "spot": "Diyabetik nefropati tipik olarak mikroskopik hematüri yapmaz, makroskopik hematüri glomerüler dışı veya ciddi bir patolojiyi işaret eder.",
+  "ayirici": [
+   {
+    "terim": "Retinopati",
+    "aciklama": "Diyabetik nefropati ile koreledir"
+   },
+   {
+    "terim": "Hipertansiyon",
+    "aciklama": "Diyabetik nefropatide sıktır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-90AFC7E0",
+  "anki_guid": "I9X[9Hd5VF",
+  "upstream_nid": 1793898291999,
+  "status": "raw",
+  "text": "Metformin tedavisine rağmen glisemik kontrolü sağlanamayan ve obezitesi bulunan tip 2 diyabetli hastalarda kilo kaybını desteklemek amacıyla {{c1::GLP-1 reseptör agonisti::İlaç grubu}} tercih edilmelidir.",
+  "spot": "İnkretin mimetik etkisiyle insülin salınımını artırırken glukagonu baskılar ve mide boşalmasını geciktirerek tokluk hissi sağlar.",
+  "ayirici": [
+   {
+    "terim": "Pioglitazon",
+    "aciklama": "Kilo artışı yapar"
+   },
+   {
+    "terim": "Akarboz",
+    "aciklama": "Gastrointestinal yan etkileri fazladır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::06_Endokrin_Sistem_Farmakolojisi::02_Gonadal_Hormonlar_Antidiyabetikler_ve_Kemik_Kalsiyum_İlaçları",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-AEA35DF9",
+  "anki_guid": "y$lHoR%__X",
+  "upstream_nid": 1793898349074,
+  "status": "raw",
+  "text": "Feokromasitoma şüphesi olan hastalarda katekolamin sentez yollarını hedefleyen {{c1::123-I MIBG::Nükleer Tıp Görüntüleme}} sintigrafisi, tümörün lokalizasyonu için tercih edilen spesifik yöntemdir.",
+  "spot": "MIBG, norepinefrin analoğu olarak sempatik sinir uçları ve kromaffin hücreler tarafından aktif olarak tutulur.",
+  "ayirici": [
+   {
+    "terim": "99mTc-MIBI",
+    "aciklama": "Genellikle paratiroid ve miyokard perfüzyonunda kullanılır."
+   },
+   {
+    "terim": "99mTc-DMSA",
+    "aciklama": "Renal kortikal görüntülemede kullanılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-997AEDE7",
+  "anki_guid": "Qk$(q8tGB4",
+  "upstream_nid": 1793898461928,
+  "status": "raw",
+  "text": "Uzun süreli amenore ve panhipopitüitarizm öyküsü olan hastada, L-tiroksin replasmanı sonrası gelişen hipotansiyon ve hipoglisemi {{c1::adrenal yetmezlik::Endokrin Patoloji}} krizini düşündürmelidir.",
+  "spot": "Tiroid hormonu, kortizol metabolizmasını hızlandırarak gizli adrenal yetmezliği dekompanse eder.",
+  "ayirici": [
+   {
+    "terim": "Panhipopitüitarizm",
+    "aciklama": "Tüm hipofiz akslarının kaybı."
+   },
+   {
+    "terim": "Adrenal kriz",
+    "aciklama": "Acil glukokortikoid tedavisi gerektirir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-AFAB5475",
+  "anki_guid": "Le`OL&WGsw",
+  "upstream_nid": 1793898561798,
+  "status": "raw",
+  "text": "Multipl endokrin neoplazi tip 1 (MEN 1) sendromunda paratiroid, pankreas ve hipofiz bezleri tutulurken, {{c1::skuamöz hücreli deri kanserleri::Hastalık İlişkisi}} bu tabloya eşlik eden bir bulgu değildir.",
+  "spot": "MEN 1, MEN1 gen mutasyonu sonucu gelişen 3P (paratiroid, pankreas, pitüiter) sendromudur.",
+  "ayirici": [
+   {
+    "terim": "Yüz anjiyofibromları",
+    "aciklama": "Tüberoskleroz bulgusudur."
+   },
+   {
+    "terim": "Karsinoid tümörler",
+    "aciklama": "MEN 1'de görülebilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::09_Endokrin_Sistem_Patolojisi::02_Adrenal_Korteks_Feokromositoma_Nöroblastom_Endokrin_Pankreas_ve_MEN",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-7C477E90",
+  "anki_guid": "D1s]HrnKw#",
+  "upstream_nid": 1793915842404,
+  "status": "raw",
+  "text": "Diyabetes mellitus gibi kronik hiperglisemik durumlarda, glomerüler bazal membran kalınlaşması ve {{c1::mezangial proliferasyon::Fizyolojik mekanizma / Yapı}} sonucu filtrasyon katsayısı (Kf) değişir.",
+  "spot": "Mezangial proliferasyon, filtrasyon yüzey alanını azaltarak GFR'yi düşürür.",
+  "ayirici": [
+   {
+    "terim": "Bazal membran kalınlaşması",
+    "aciklama": "Filtrasyon bariyerini bozan patolojidir."
+   },
+   {
+    "terim": "Podosit kaybı",
+    "aciklama": "Proteinüriye neden olan yapısal hasardır."
+   }
+  ],
+  "kodlama": "Mezangial artış = Yüzey alanı kaybı, filtrasyon azalması.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::08_Böbrek_ve_Sıvı_Elektrolit_Fizyolojisi::01_Glomerüler_Filtrasyon_GFH_Renal_Kan_Akımı_ve_Klirens",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-CFDAE46F",
+  "anki_guid": "FJDlab:~ef",
+  "upstream_nid": 1793917612594,
+  "status": "raw",
+  "text": "Cushing sendromu tanısında kullanılan {{c1::deksametazon::Enzim / Metabolit / Molekül}} supresyon testi, hipotalamo-hipofizer-adrenal aksın negatif feedback mekanizmasını değerlendirir.",
+  "spot": "Ekzojen glukokortikoid verilmesi, normalde ACTH salınımını baskılayarak kortizol düzeyini düşürmelidir.",
+  "ayirici": [
+   {
+    "terim": "Test",
+    "aciklama": "Deksametazon supresyon"
+   },
+   {
+    "terim": "Amaç",
+    "aciklama": "Aksın baskılanabilirliğini ölçmek"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::06_Endokrin_Sistem_Farmakolojisi::01_Hipotalamus_Hipofiz_Tiroid_ve_Adrenal_Korteks_İlaçları",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-7F0994BB",
+  "anki_guid": "B6u8O|ejqu",
+  "upstream_nid": 1793917661913,
+  "status": "raw",
+  "text": "Oral glukoz tolerans testinde (OGTT) {{c1::120. dakika::Zaman}} kan glukoz düzeyi diyabet tanısı için kritiktir.",
+  "spot": "Diyabet tanısı için 2. saat glukoz değerinin 200 mg/dL ve üzerinde olması beklenir.",
+  "ayirici": [
+   {
+    "terim": "Açlık glukozu",
+    "aciklama": "126 mg/dL ve üzeri diyabet tanısı koydurur."
+   },
+   {
+    "terim": "Bozulmuş glukoz toleransı",
+    "aciklama": "141-199 mg/dL arası."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-C6BE962A",
+  "anki_guid": "b84#}P<-Kb",
+  "upstream_nid": 1793956681818,
+  "status": "raw",
+  "text": "Conn sendromunda (primer hiperaldosteronizm) adrenal korteksin {{c1::zona glomeruloza::Tabaka}} tabakasından kaynaklanan adenomlar, renin seviyesini baskılayarak hipertansiyon ve hipokalemiye yol açar.",
+  "spot": "Aldosteronun aşırı salınımı sodyum tutulumuna ve potasyum atılımına neden olur.",
+  "ayirici": [
+   {
+    "terim": "Zona fasikülat",
+    "aciklama": "Kortizol sentezi."
+   },
+   {
+    "terim": "Zona retikülaris",
+    "aciklama": "Androjen sentezi."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-A872DE89",
+  "anki_guid": "Av&yO/6(2M",
+  "upstream_nid": 1793959553102,
+  "status": "raw",
+  "text": "Diyabetik hastalarda {{c1::tiyazid::Diüretik grubu}} grubu diüretiklerin kullanımı, insülin direncini artırarak glukoz toleransında bozulmaya neden olabilir.",
+  "spot": "İnsülin salınımını baskılayıp insülin direncini artırarak kan şekerini yükselten diüretik grubudur.",
+  "ayirici": [
+   {
+    "terim": "Loop diüretikleri",
+    "aciklama": "Hiperglisemi yapma riski tiyazidlerden daha düşüktür."
+   },
+   {
+    "terim": "Spironolakton",
+    "aciklama": "Metabolik etkileri açısından daha güvenli kabul edilir."
+   }
+  ],
+  "kodlama": "Tiyazid = Şekeri bozar, lipidi artırır.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-67C960DA",
+  "anki_guid": "bb8}mz80J)",
+  "upstream_nid": 1793959553205,
+  "status": "raw",
+  "text": "Beta blokörler, diyabetik hastalarda {{c1::hipoglisemi::Klinik tablo}} semptomlarını maskeleyebilir.",
+  "spot": "Hipoglisemiye bağlı taşikardi ve titreme gibi uyarıcı belirtileri maskeleyerek tanıyı geciktirir.",
+  "ayirici": [
+   {
+    "terim": "Selektif Beta-1 blokörler",
+    "aciklama": "Hipoglisemi maskeleme riski daha düşüktür."
+   },
+   {
+    "terim": "Alfa blokörler",
+    "aciklama": "Hipoglisemi belirtilerini maskelemez."
+   }
+  ],
+  "kodlama": "Beta blokör = Hipoglisemiyi gizler, terlemeyi bırakmaz.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-04E4D844",
+  "anki_guid": "sK$bI8VfdW",
+  "upstream_nid": 1794003121877,
+  "status": "raw",
+  "text": "Von Hippel-Lindau hastalığı patogenezinden sorumlu olan tümör baskılayıcı gen {{c1::VHL::Klinik tanı / Belirteç / Tedavi}} olup en sık {{c2::renal hücreli karsinom::Malignite}} gelişimine neden olur.",
+  "spot": "Anjiyogenez yolaklarının aşırı aktivasyonu sonucu hemanjiyoblastom ve feokromositoma görülür.",
+  "ayirici": [
+   {
+    "terim": "RET",
+    "aciklama": "MEN sendromları yapar."
+   },
+   {
+    "terim": "WT1",
+    "aciklama": "Wilms tümörü yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-E83E980D",
+  "anki_guid": "srH&y$HGAu",
+  "upstream_nid": 1794003151641,
+  "status": "raw",
+  "text": "Pankreas kanserinin etiyolojisinde sigara, ailesel öykü ve diabetes mellitus yer alırken {{c1::Kronik proton pompa inhibitörü kullanımı::Risk Faktörü}} pankreas kanseri riskini artırmaz.",
+  "spot": "Duktal epitelden kaynaklanan adenokarsinomlarda PRSS1, BRCA1/2 ve STK11 gibi genetik mutasyonlar rol oynar.",
+  "ayirici": [
+   {
+    "terim": "BRCA2 mutasyonu",
+    "aciklama": "Pankreas kanseri riskini artıran kalıtsal faktörlerdendir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-E9FD6FFD",
+  "anki_guid": "lU@t@D<%RP",
+  "upstream_nid": 1794003213764,
+  "status": "raw",
+  "text": "Metastatik prostat kanseri tedavisinde kullanılan, steroid sentez basamağında rol alan CYP17 enzimini inhibe ederek adrenal yetmezlik yapabilen ajan {{c1::Abirateron asetat::Klinik tanı / Belirteç / Tedavi}} ajanıdır.",
+  "spot": "CYP17 inhibisyonu hem androjen hem de kortizol sentezini baskılayarak adrenal yetmezlik riski oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Enzalutamid",
+    "aciklama": "Androjen reseptörünü bloke eder."
+   },
+   {
+    "terim": "Bikalutamid",
+    "aciklama": "Androjen reseptör antagonistidir."
+   }
+  ],
+  "kodlama": "Abirateron = CYP17 inhibitörü = Kortizol düşüklüğü.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN",
+   "tus_king::11_Kucuk_Stajlar::08_Üroloji_ve_Çocuk_Cerrahisi::01_Ürolitiazis_BPH_Ürolojik_Kanserler_ve_Skrotal_Aciller"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-4261FC44",
+  "anki_guid": "lg)?%vnDgN",
+  "upstream_nid": 1794003301796,
+  "status": "raw",
+  "text": "{{c1::Armani-Ebstein lezyonu::Klinik tanı / Belirteç / Tedavi}}, {{c2::diabetes mellitus::Klinik tanı / Belirteç / Tedavi}} hastalarında tübüler epitel hücrelerinde glikojen birikimi ile oluşan vakuolize görünümdür.",
+  "spot": "Kontrolsüz diyabette proksimal tübül hücrelerinde glikojen depolanması gerçekleşir.",
+  "ayirici": [
+   {
+    "terim": "Nefrokalsinoz",
+    "aciklama": "Distal tübül hasarı"
+   },
+   {
+    "terim": "Fanconi",
+    "aciklama": "Proksimal tübül disfonksiyonu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::08_Böbrek_ve_Sıvı_Elektrolit_Fizyolojisi::02_Tübüler_Reabsorpsiyon_Sekresyon_ve_İdrarın_Konsantrasyonu",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-0EF005AA",
+  "anki_guid": "9WkEzFgMa",
+  "upstream_nid": 1794003361786,
+  "status": "raw",
+  "text": "İnsülin ve {{c1::beta-2 agonistler::Klinik tanı / Belirteç / Tedavi}}, potasyumun {{c2::hücre içine girişi::Hücre tipi}} üzerinden etki ederek serum potasyum düzeyini hızla düşürür.",
+  "spot": "Bu ajanlar Na-K ATPaz pompasını aktive ederek potasyumun hücre içine geçişini stimüle ederler.",
+  "ayirici": [
+   {
+    "terim": "Sodyum polistiren sülfonat",
+    "aciklama": "GIS'ten potasyum atar"
+   },
+   {
+    "terim": "Loop diüretikler",
+    "aciklama": "Böbrekten potasyum atar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-5B0292B0",
+  "anki_guid": "jj7ZouIY_k",
+  "upstream_nid": 1794003481765,
+  "status": "raw",
+  "text": "Radyokontrast nefropatisi riskini artıran faktörler arasında {{c1::diyabetik nefropati::Risk Faktörü}}, {{c2::ileri yaş::Risk Faktörü}}, kalp yetmezliği ve radyokontrast ile birlikte diüretik kullanımı yer alır.",
+  "spot": "Kontrast madde renal tübüllerde doğrudan toksik etki ve vazokonstrüksiyon yaparak akut böbrek hasarına yol açar.",
+  "ayirici": [
+   {
+    "terim": "Kontrast nefropatisi",
+    "aciklama": "Genellikle non-oligürik seyirlidir."
+   },
+   {
+    "terim": "Anüri",
+    "aciklama": "Kontrast nefropatisinde beklenmez, daha çok obstrüksiyon veya kortikal nekrozda görülür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-E67C852F",
+  "anki_guid": "bxp?GEevIV",
+  "upstream_nid": 1794003601762,
+  "status": "raw",
+  "text": "Diyabetik nefropatide klinik olarak saptanabilen ilk evre {{c1::mikroalbuminüri::Evre}} olup, bu aşamada {{c2::ACE inhibitörleri::Klinik tanı / Belirteç / Tedavi}} kullanımı progresyonu yavaşlatabilir.",
+  "spot": "Hiperfiltrasyon fazından sonra gelişen mikroalbuminüri, böbrek hasarının geri dönüşümsüz hale gelmeden önceki kritik dönemidir.",
+  "ayirici": [
+   {
+    "terim": "Hiperfiltrasyon fazı",
+    "aciklama": "GFR artışı ve böbrek büyümesi"
+   },
+   {
+    "terim": "Aşikar proteinüri evresi",
+    "aciklama": "Nefrotik sendrom gelişimi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-1A278D28",
+  "anki_guid": "HpIe[uq|kf",
+  "upstream_nid": 1794003639254,
+  "status": "raw",
+  "text": "Diyabetik nefropatide {{c1::nodüler glomerüloskleroz::Klinik tanı / Belirteç / Tedavi}} en özgün bulgu iken, {{c2::makroskobik hematüri::Klinik Bulgular}} beklenmeyen bir durumdur.",
+  "spot": "Diyabetik nefropati progresif bir süreç olup hiperfiltrasyon, mikroalbüminüri ve makroalbüminüri evrelerinden geçer.",
+  "ayirici": [
+   {
+    "terim": "Nodüler glomerüloskleroz",
+    "aciklama": "Kimmelstiel-Wilson lezyonları"
+   },
+   {
+    "terim": "Makroskobik hematüri",
+    "aciklama": "Genellikle glomerüler olmayan nedenleri düşündürür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-00D22924",
+  "anki_guid": "i]ETI9No$q",
+  "upstream_nid": 1794004021764,
+  "status": "raw",
+  "text": "{{c1::Addison hastalığı::Klinik tablo / Hastalık}} durumunda kortizol eksikliğine bağlı damar düz kaslarında {{c2::alfa adrenerjik reseptör::Klinik tanı / Belirteç / Tedavi}} ekspresyonu azalır ve hipotansiyon gelişir.",
+  "spot": "Kortizolün vasküler tonus üzerindeki permisif etkisi kaybolur.",
+  "ayirici": [
+   {
+    "terim": "Feokromasitoma",
+    "aciklama": "Katekolamin deşarjı"
+   },
+   {
+    "terim": "Conn Sendromu",
+    "aciklama": "Primer hiperaldosteronizm"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-0440F1F5",
+  "anki_guid": "n)Msz|g4P#",
+  "upstream_nid": 1794004051601,
+  "status": "raw",
+  "text": "Tip 1 diyabetli ve otonom nöropatisi olan hipertansif hastalarda {{c1::alfa blokörler::Klinik tanı / Belirteç / Tedavi}} kullanımı, ortostatik hipotansiyon ve taşikardi riski nedeniyle {{c2::uygunsuz::Klinik yaklaşım}} bir tercih olarak kabul edilir.",
+  "spot": "Alfa blokörler vazodilatasyon yaparak refleks taşikardiye ve kan basıncı dalgalanmalarına yol açar.",
+  "ayirici": [
+   {
+    "terim": "ACE inhibitörleri",
+    "aciklama": "Diyabetik hastalarda ilk tercih edilen antihipertansiflerdir."
+   },
+   {
+    "terim": "Beta blokörler",
+    "aciklama": "Diyabetiklerde maskeleme riski olsa da seçici olanlar kullanılabilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN",
+   "tus_king::11_Kucuk_Stajlar::01_Nöroloji::03_Demiyelinizan_MS_Nöromüsküler_Kavşak_MG_ve_Periferik_Sinir_GBS_ALS_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-BE8F1A75",
+  "anki_guid": "fx&e<xy5J[",
+  "upstream_nid": 1794004081774,
+  "status": "raw",
+  "text": "Diyabet hastaları, kardiyovasküler risk açısından {{c1::koroner arter hastalığı::Klinik Durum}} ile eşdeğer kabul edilerek tedavi edilmelidir.",
+  "spot": "Diyabetik hastalarda endotel disfonksiyonu ve yaygın vasküler hasar nedeniyle miyokard infarktüsü riski sağlıklı bireylere göre çok daha yüksektir.",
+  "ayirici": [
+   {
+    "terim": "Eşdeğer Risk Durumları",
+    "aciklama": "Diyabet, periferik arter hastalığı ve abdominal aort anevrizması."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::03_Kardiyovasküler_Sistem_Patolojisi::02_Kalp_Patolojisi_MI_Romatizmal_Kalp_Endokardit_Kardiyomiyopati",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-F66DF4D8",
+  "anki_guid": "KXw3sp`K9R",
+  "upstream_nid": 1794004081783,
+  "status": "raw",
+  "text": "Metabolik sendrom tanı kriterleri arasında {{c1::hipertansiyon::Klinik Bulgular}}, {{c2::hipertrigliseridemi::Laboratuvar}}, santral obezite, düşük HDL ve açlık kan şekeri yüksekliği yer alır.",
+  "spot": "İnsülin direnci zemininde gelişen bu tablo, kardiyovasküler hastalık ve tip 2 diyabet gelişimi için majör bir risk faktörüdür.",
+  "ayirici": [
+   {
+    "terim": "Metabolik Sendromda Olmayanlar",
+    "aciklama": "LDL yüksekliği ve hiperürisemi tanı kriteri değildir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-0BCF4C76",
+  "anki_guid": "L:V^^vLed]",
+  "upstream_nid": 1794005161784,
+  "status": "raw",
+  "text": "Hipofiz yetmezliği olan bir hastada tedavi planlanırken, adrenal kriz riskini önlemek için öncelikle {{c1::glukokortikoid::Klinik tanı / Belirteç / Tedavi}} replasmanı {{c2::tiroid hormonu::Klinik tanı / Belirteç / Tedavi}} replasmanından önce başlanmalıdır.",
+  "spot": "Tiroid hormonu metabolizmayı hızlandırarak mevcut subklinik adrenal yetmezliği akut krize sürükleyebilir.",
+  "ayirici": [
+   {
+    "terim": "Mineralokortikoid",
+    "aciklama": "Hipofiz yetmezliğinde genellikle replasmana gerek duyulmaz."
+   },
+   {
+    "terim": "Progesteron",
+    "aciklama": "Hipofiz yetmezliği tedavisinde yeri yoktur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::06_Endokrin_Sistem_Farmakolojisi::01_Hipotalamus_Hipofiz_Tiroid_ve_Adrenal_Korteks_İlaçları",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-B29E493C",
+  "anki_guid": "L}y{[yNW[v",
+  "upstream_nid": 1794005191894,
+  "status": "raw",
+  "text": "Cushing sendromu taramasında kullanılan {{c1::gece yarısı tükürük kortizolü::Tanısal Test}} ve {{c2::1 mg deksametazon süpresyon testi::Klinik tanı / Belirteç / Tedavi}} en güvenilir yöntemlerdir.",
+  "spot": "Kortizolün sirkadiyen ritminin bozulması ve negatif feedback mekanizmasının çalışmaması tanısal temeldir.",
+  "ayirici": [
+   {
+    "terim": "24 saatlik idrar metanefrin",
+    "aciklama": "Feokromositoma taramasıdır."
+   },
+   {
+    "terim": "İnsülin hipoglisemi testi",
+    "aciklama": "Hipofiz yetmezliği içindir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-BDFADE9C",
+  "anki_guid": "Q:As+V2*{N",
+  "upstream_nid": 1794005221765,
+  "status": "raw",
+  "text": "ACTH bağımlı Cushing sendromu etiyolojisinde hipofiz kaynaklı {{c1::Cushing hastalığı::Klinik tablo / Hastalık}} ile ektopik ACTH odağını ayırt etmede en güvenilir yöntem {{c2::inferior petrozal sinüs örneklemesi::Tanı Yöntemi}}dir.",
+  "spot": "Hipofiz kaynaklı adenomlarda ACTH salınımı santralde periferden daha yüksek saptanır.",
+  "ayirici": [
+   {
+    "terim": "Yüksek doz deksametazon testi",
+    "aciklama": "Ayırıcı tanıda kullanılır ancak güvenilirliği düşüktür."
+   },
+   {
+    "terim": "CRH stimülasyon testi",
+    "aciklama": "Cushing hastalığında ACTH yanıtı artar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-3FFFDD1F",
+  "anki_guid": "k25)>cZQ7P",
+  "upstream_nid": 1794005401769,
+  "status": "raw",
+  "text": "Açlık kan şekeri {{c1::100-125 mg/dL::Değer aralığı}} olan hastalarda {{c2::bozulmuş açlık glukozu::Klinik tanı / Belirteç / Tedavi}} tanısı konulur.",
+  "spot": "Açlık kan şekerinin normalden yüksek ancak diyabet sınırının altında olduğu prediyabetik evredir.",
+  "ayirici": [
+   {
+    "terim": "Bozulmuş glukoz toleransı",
+    "aciklama": "OGTT 2. saat değerinin 140-199 mg/dL olması."
+   },
+   {
+    "terim": "Tip 2 Diyabet",
+    "aciklama": "Açlık şekerinin 126 mg/dL veya üzerinde saptanması."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-326FFFBD",
+  "anki_guid": "LxeTnF7Ro`",
+  "upstream_nid": 1794005401774,
+  "status": "raw",
+  "text": "Oral glukoz tolerans testinde 2. saat kan şekeri {{c1::140-199 mg/dL::Değer aralığı}} olan hastalara {{c2::bozulmuş glukoz toleransı::Klinik tanı / Belirteç / Tedavi}} tanısı konulur.",
+  "spot": "Şeker yükleme testinde vücudun glukozu hücre içine alma kapasitesinin azaldığı prediyabetik durumdur.",
+  "ayirici": [
+   {
+    "terim": "Bozulmuş açlık glukozu",
+    "aciklama": "Sadece açlık şekerinin 100-125 mg/dL arasında olması."
+   },
+   {
+    "terim": "Gestasyonel diyabet",
+    "aciklama": "Gebelik sırasında ilk kez saptanan karbonhidrat intoleransı tablosudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-146C6EAB",
+  "anki_guid": "bi)DR2b0@b",
+  "upstream_nid": 1794005401779,
+  "status": "raw",
+  "text": "Diyabet tanısı için {{c1::HbA1c::Tanı kriteri}} değerinin {{c2::%6.5::Değer}} ve üzerinde olması yeterli bir kriterdir.",
+  "spot": "HbA1c, son 3 aylık ortalama kan şekeri düzeyini yansıtan enzimatik olmayan glikolizasyon ürünüdür.",
+  "ayirici": [
+   {
+    "terim": "Açlık kan şekeri",
+    "aciklama": ">=126 mg/dL"
+   },
+   {
+    "terim": "OGTT 2. saat",
+    "aciklama": ">=200 mg/dL"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-F56EEF4F",
+  "anki_guid": "CP8k|R]_|Q",
+  "upstream_nid": 1794005401799,
+  "status": "raw",
+  "text": "{{c1::Metformin::İlaç grubu}}, tip 2 diyabet tedavisinde ilk basamak ilaç olup temel etkisi {{c2::karaciğerde glukoneogenezi::Klinik tanı / Belirteç / Tedavi}} baskılamaktır.",
+  "spot": "Periferik insülin direncini azaltarak insülin duyarlılığını artırır.",
+  "ayirici": [
+   {
+    "terim": "Laktik asidoz",
+    "aciklama": "En ciddi yan etkisidir."
+   },
+   {
+    "terim": "B12 eksikliği",
+    "aciklama": "Uzun süreli kullanımda görülebilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::06_Endokrin_Sistem_Farmakolojisi::02_Gonadal_Hormonlar_Antidiyabetikler_ve_Kemik_Kalsiyum_İlaçları",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-0A30480B",
+  "anki_guid": "GO}+(dk@F",
+  "upstream_nid": 1794005401808,
+  "status": "raw",
+  "text": "Diyabetik hastalarda {{c1::kardiyovasküler hastalık::Komplikasyon}} riski yüksek olduğundan, rutin olarak her yıl {{c2::EKG::Tetkik}} çekilmelidir.",
+  "spot": "Diyabet, aterosklerotik süreçleri hızlandıran majör bir risk faktörüdür.",
+  "ayirici": [
+   {
+    "terim": "Nefropati taraması",
+    "aciklama": "BUN/Kreatinin ile yapılır."
+   },
+   {
+    "terim": "Retinopati taraması",
+    "aciklama": "Göz dibi muayenesi ile yapılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-F4C35B76",
+  "anki_guid": "i?N5aWGB>y",
+  "upstream_nid": 1794005401813,
+  "status": "raw",
+  "text": "Diyabetik hastalarda {{c1::trigliserit::Lipid hedefi}} düzeyi için tedavi hedefi {{c2::150 mg/dL::Değer}} altı olmalıdır.",
+  "spot": "Diyabetik hastalarda kardiyovasküler riski azaltmak için trigliserit düzeylerinin kontrol altında tutulması gerekir.",
+  "ayirici": [
+   {
+    "terim": "LDL hedefi",
+    "aciklama": "Çok yüksek riskli diyabetiklerde 55 mg/dL altı hedeflenir."
+   },
+   {
+    "terim": "HDL hedefi",
+    "aciklama": "Erkeklerde 40, kadınlarda 50 mg/dL üzeri olması istenir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-917453EE",
+  "anki_guid": "EX;izMI8T*",
+  "upstream_nid": 1794005401828,
+  "status": "raw",
+  "text": "Diyabetik gebelerde veya hızlı kan şekeri değişimlerinde HbA1c yerine {{c1::fruktozamin::Alternatif test}} veya {{c2::glikolize albumin::Alternatif test}} kullanılabilir.",
+  "spot": "Bu testler daha kısa süreli (2-3 hafta) kan şekeri regülasyonunu yansıtır.",
+  "ayirici": [
+   {
+    "terim": "HbA1c",
+    "aciklama": "3 aylık ortalamayı gösterir."
+   },
+   {
+    "terim": "C-peptid",
+    "aciklama": "Endojen insülin rezervini gösterir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::02_Protein_Yapısı_Katlanması_ve_Plazma_Proteinleri",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-6C56248E",
+  "anki_guid": "tFWR5FXXN;",
+  "upstream_nid": 1794005401833,
+  "status": "raw",
+  "text": "Diyabetik nefropati gelişen hastalarda {{c1::tuz alımı::Diyet önerisi}} kısıtlanmalı ve {{c2::protein::Diyet önerisi}} alımı dengelenmelidir.",
+  "spot": "Hipertansiyon ve böbrek yükünü azaltmak temel hedeftir.",
+  "ayirici": [
+   {
+    "terim": "Posa",
+    "aciklama": "Diyette artırılmalıdır."
+   },
+   {
+    "terim": "Basit şeker",
+    "aciklama": "Diyette kısıtlanmalıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::02_Gram_Pozitif_Bakteriler::01_Staphylococcus_ve_Streptococcus_Türleri",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-771CB777",
+  "anki_guid": "L&#:]gW-eC",
+  "upstream_nid": 1794005401837,
+  "status": "raw",
+  "text": "Tip 2 diyabetli hastalarda {{c1::DPP-IV inhibitörleri::İlaç grubu}}, kilo açısından {{c2::nötr::Klinik tanı / Belirteç / Tedavi}} etkiye sahip antidiyabetik ajanlardır.",
+  "spot": "İnkretin hormonlarının yıkımını engelleyerek insülin salınımını glukoz bağımlı artırırlar.",
+  "ayirici": [
+   {
+    "terim": "GLP-1 analogları",
+    "aciklama": "Kilo kaybı sağlar."
+   },
+   {
+    "terim": "Sülfonilüreler",
+    "aciklama": "Kilo artışı yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-5031B678",
+  "anki_guid": "kdcoN,H@Ez",
+  "upstream_nid": 1794005401842,
+  "status": "raw",
+  "text": "Diyabetik hastalarda {{c1::anemi::Durum}} veya {{c2::böbrek yetmezliği::Durum}} varlığında HbA1c sonuçları yanıltıcı olabilir.",
+  "spot": "Eritrosit ömrünün değişmesi veya glikasyon süreçlerinin bozulması HbA1c doğruluğunu etkiler.",
+  "ayirici": [
+   {
+    "terim": "Hızlı kan şekeri değişimi",
+    "aciklama": "HbA1c'yi güvenilmez kılar."
+   },
+   {
+    "terim": "Hemolitik anemi",
+    "aciklama": "HbA1c'yi düşürür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::04_Globüler_Proteinler_Hemoglobin_Miyoglobin_ve_Hemoglobinopatiler",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-800237A2",
+  "anki_guid": "KR![(^xBz`",
+  "upstream_nid": 1794005401847,
+  "status": "raw",
+  "text": "Tip 2 diyabet tedavisinde {{c1::SGLT2 inhibitörleri::İlaç grubu}}, glukozun böbrekten geri emilimini engelleyerek {{c2::glukozüri::Klinik tanı / Belirteç / Tedavi}} yoluyla kan şekerini düşürür.",
+  "spot": "İnsülin bağımsız bir mekanizma ile çalışırlar.",
+  "ayirici": [
+   {
+    "terim": "Metformin",
+    "aciklama": "İnsülin direncini azaltır."
+   },
+   {
+    "terim": "Sülfonilüre",
+    "aciklama": "İnsülin salınımını artırır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-2AE98660",
+  "anki_guid": ";NBg:7&L!",
+  "upstream_nid": 1794005401852,
+  "status": "raw",
+  "text": "Diyabetik hastalarda {{c1::Addison hastalığı::Klinik tablo / Hastalık}} varlığı, kortizol eksikliği nedeniyle {{c2::hipoglisemi::Klinik}} ataklarına yatkınlık oluşturur.",
+  "spot": "Kortizol, glukoneogenezi destekleyen ana kontr-insüliner hormondur.",
+  "ayirici": [
+   {
+    "terim": "Cushing sendromu",
+    "aciklama": "Hiperglisemi yapar."
+   },
+   {
+    "terim": "İnsülinoma",
+    "aciklama": "Hipoglisemi yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-50617D62",
+  "anki_guid": "nyZV!7&,Wc",
+  "upstream_nid": 1794005401857,
+  "status": "raw",
+  "text": "Diyabetik hastalarda {{c1::kardiyovasküler hastalık::Komplikasyon}}, {{c2::nefropati::Komplikasyon}} ve nöropati gibi kronik komplikasyonlar erken dönemde taranmalıdır.",
+  "spot": "Diyabetik komplikasyonlar genellikle tanı anında bile mevcut olabilir.",
+  "ayirici": [
+   {
+    "terim": "Retinopati",
+    "aciklama": "Göz dibi muayenesi."
+   },
+   {
+    "terim": "Periferik arter hastalığı",
+    "aciklama": "Nabız muayenesi."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN",
+   "tus_king::11_Kucuk_Stajlar::01_Nöroloji::03_Demiyelinizan_MS_Nöromüsküler_Kavşak_MG_ve_Periferik_Sinir_GBS_ALS_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-FC7B3F7A",
+  "anki_guid": "b}z(1e+0K8",
+  "upstream_nid": 1794005420113,
+  "status": "raw",
+  "text": "{{c1::Alfa-glukozidaz inhibitörleri::Klinik tanı / Belirteç / Tedavi}}, postprandiyal hiperglisemiyi bağırsak lümeninde {{c2::glukoz emilimini::Klinik tanı / Belirteç / Tedavi}} engelleyerek düşürürler.",
+  "spot": "Bağırsak enzimlerini bloke ederek kompleks karbonhidratların parçalanmasını ve emilimini yavaşlatıp tokluk şekerini düşürürler.",
+  "ayirici": [
+   {
+    "terim": "SGLT-2 inhibitörleri",
+    "aciklama": "Glukozun böbreklerden geri emilimini engelleyerek idrarla atılımını sağlarlar."
+   },
+   {
+    "terim": "DPP-4 inhibitörleri",
+    "aciklama": "İnkretin yıkımını azaltarak glukoz bağımlı insülin salınımını artırırlar."
+   }
+  ],
+  "kodlama": "Akarboz = Bağırsakta şeker emilimini durdurur.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-49EE1EC7",
+  "anki_guid": "KNV/EqP:TH",
+  "upstream_nid": 1794005420137,
+  "status": "raw",
+  "text": "{{c1::Somogy fenomeni::Klinik durum}}, gece oluşan {{c2::hipoglisemi::Klinik tanı / Belirteç / Tedavi}} sonrası sabah saatlerinde gelişen reaktif hiperglisemidir.",
+  "spot": "Gece insülin dozunun fazla gelmesi sonucu kontr-insüliner hormonların salınımı ile tetiklenir.",
+  "ayirici": [
+   {
+    "terim": "Şafak fenomeni",
+    "aciklama": "Gece insülin yetersizliği sonucu sabah hiperglisemisi"
+   },
+   {
+    "terim": "Somogy",
+    "aciklama": "Hipoglisemi sonrası reaktif hiperglisemi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-B9BC4D60",
+  "anki_guid": "n.<x{j[MXz",
+  "upstream_nid": 1794005420156,
+  "status": "raw",
+  "text": "Diyabetik ketoasidoz tedavisinde {{c1::potasyum::Elektrolit}} düzeyi {{c2::3.3 mEq/L::Değer}} altında ise insülin infüzyonuna başlanmamalıdır.",
+  "spot": "İnsülin potasyumu hücre içine soktuğu için, başlangıçta düşük olan potasyum hayati aritmi riskini artırır.",
+  "ayirici": [
+   {
+    "terim": "Sodyum bikarbonat",
+    "aciklama": "Sadece ağır asidoz (pH < 6.9) varlığında tedaviye eklenir."
+   },
+   {
+    "terim": "Serum fizyolojik",
+    "aciklama": "DKA tedavisinde volüm açığını kapatmak için ilk başlanacak sıvıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-F7063AD5",
+  "anki_guid": "lpZ$`$5KSI",
+  "upstream_nid": 1794005420161,
+  "status": "raw",
+  "text": "Diyabetik ketoasidoz tedavisinde {{c1::bikarbonat::Klinik tanı / Belirteç / Tedavi}} kullanımı, {{c2::beyin ödemi::Komplikasyon}} riskini artırabileceği için rutin önerilmez.",
+  "spot": "Hızlı pH yükselmesi serebral vazodilatasyona ve ödemin kötüleşmesine neden olabilir.",
+  "ayirici": [
+   {
+    "terim": "Mannitol",
+    "aciklama": "Beyin ödemi tedavisinde kullanılır"
+   },
+   {
+    "terim": "Hiperventilasyon",
+    "aciklama": "Beyin ödeminde serebral vazokonstrüksiyon için uygulanır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-CF69B277",
+  "anki_guid": "Kc!JL%$v!$",
+  "upstream_nid": 1794005439360,
+  "status": "raw",
+  "text": "Diyabetik ketoasidozda (DKA) serum bikarbonat düzeyi {{c1::15 mEq/L::Bikarbonat düzeyi}} altında beklenirken, hiperosmolar hiperglisemik durumda (HHD) genellikle {{c2::normal veya hafif düşük::Bikarbonat düzeyi}} izlenir.",
+  "spot": "DKA'da keton cisimciklerinin artışı metabolik asidoza yol açarken, HHD'de ketozis baskındır veya yoktur.",
+  "ayirici": [
+   {
+    "terim": "DKA",
+    "aciklama": "Yüksek anyon açıklı metabolik asidoz"
+   },
+   {
+    "terim": "HHD",
+    "aciklama": "Genellikle normal anyon açıklı tablo"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-8E7D7829",
+  "anki_guid": "N-4aX(tapt",
+  "upstream_nid": 1794005439364,
+  "status": "raw",
+  "text": "Hiperosmolar hiperglisemik durumda (HHD) plazma glukozu genellikle {{c1::600 mg/dL::Glukoz düzeyi}} üzerinde, efektif serum osmolalitesi ise {{c2::320 mOsm/kg::Osmolalite düzeyi}} üzerinde saptanır.",
+  "spot": "Ağır dehidratasyon ve ozmotik diürez sonucu gelişen şiddetli hiperglisemi ve hiperosmolarite tablosudur.",
+  "ayirici": [
+   {
+    "terim": "DKA",
+    "aciklama": "250-600 mg/dL glukoz"
+   },
+   {
+    "terim": "HHD",
+    "aciklama": "600-1200 mg/dL glukoz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-08F230AA",
+  "anki_guid": "h#<.aaBum[",
+  "upstream_nid": 1794005439379,
+  "status": "raw",
+  "text": "Diyabetik hastalarda 3. kranial sinir tutulumunda {{c1::pupil refleksleri::Otonom bulgu}} genellikle korunur, çünkü sinirin dış kısmındaki {{c2::pupillomotor lifler::Sinir lifi}} vazo nervorum ile beslenir.",
+  "spot": "İskemik nöropatide sinirin merkezindeki lifler etkilenirken, dıştaki lifler korunur.",
+  "ayirici": [
+   {
+    "terim": "Anevrizma basısı",
+    "aciklama": "Pupil tutulumu beklenir"
+   },
+   {
+    "terim": "İskemik nöropati",
+    "aciklama": "Pupil korunur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN",
+   "tus_king::11_Kucuk_Stajlar::01_Nöroloji::03_Demiyelinizan_MS_Nöromüsküler_Kavşak_MG_ve_Periferik_Sinir_GBS_ALS_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-7C07B5A6",
+  "anki_guid": "p$Z+JB~]3m",
+  "upstream_nid": 1794005439384,
+  "status": "raw",
+  "text": "Diyabetik nefropatinin mikroalbuminürik evresinde 24 saatlik idrarda albümin kaybı {{c1::30-300 mg::Albümin düzeyi}} arasında iken, aşikar proteinüri evresinde bu değer {{c2::300 mg::Albümin düzeyi}} üzerindedir.",
+  "spot": "Nefropati evrelemesi (Mogensen) GFR ve proteinüri miktarına göre yapılır.",
+  "ayirici": [
+   {
+    "terim": "Hiperfiltrasyon evresi",
+    "aciklama": "GFR artmış, proteinüri yok"
+   },
+   {
+    "terim": "İleri evre",
+    "aciklama": "Azotemi ve >3.5 g/gün proteinüri"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::01_Aminoasitler_Peptitler_ve_Proteinler::02_Protein_Yapısı_Katlanması_ve_Plazma_Proteinleri",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-19B4E5D3",
+  "anki_guid": "PVTJ@z;O8q",
+  "upstream_nid": 1794005439389,
+  "status": "raw",
+  "text": "İnsülin kullanan diyabetik bir hastada tekrarlayan hipoglisemi atakları gelişmesi durumunda {{c1::adrenal yetmezlik::Endokrin hastalık}} veya {{c2::böbrek yetmezliği::Klinik tanı / Belirteç / Tedavi}} insülin ihtiyacını azaltarak hipoglisemiye yol açabilir.",
+  "spot": "Böbrek insülinin ana yıkım yeridir; yetmezlikte insülin yarı ömrü uzar.",
+  "ayirici": [
+   {
+    "terim": "Cushing sendromu",
+    "aciklama": "İnsülin direncini artırır (hiperglisemi)"
+   },
+   {
+    "terim": "Akromegali",
+    "aciklama": "İnsülin direncini artırır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-B4338969",
+  "anki_guid": "lq:VGg#UF-",
+  "upstream_nid": 1794005439399,
+  "status": "raw",
+  "text": "Hiperosmolar hiperglisemik durumda (HHD) ilk tercih edilen sıvı tedavisi {{c1::izotonik sodyum klorür::Sıvı tedavisi}} olup, hastadaki ağır {{c2::dehidratasyon::Klinik durum}} düzeltilmelidir.",
+  "spot": "HHD'de ozmotik diürez nedeniyle ciddi sıvı kaybı vardır.",
+  "ayirici": [
+   {
+    "terim": "Ringer laktat",
+    "aciklama": "Genellikle ilk tercih değil"
+   },
+   {
+    "terim": "%5 Dekstroz",
+    "aciklama": "Hiperglisemiyi artırır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::02_Sinir_ve_Kas_Fizyolojisi::02_İskelet_Kası_Fizyolojisi_ve_Kasılma_Mekanizması",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-255E94E0",
+  "anki_guid": "xAg3h4Ix(k",
+  "upstream_nid": 1794005439404,
+  "status": "raw",
+  "text": "Diyabetik nefropatisi olan ve hipertansiyonu bulunan bir hastada tedaviye {{c1::ACE inhibitörü::Klinik tanı / Belirteç / Tedavi}} veya {{c2::anjiyotensin reseptör blokörü::Klinik tanı / Belirteç / Tedavi}} eklenmesi böbrek koruyucu etki sağlar.",
+  "spot": "Renin-anjiyotensin sistemi blokajı intraglomerüler basıncı düşürerek proteinüriyi azaltır.",
+  "ayirici": [
+   {
+    "terim": "Statin",
+    "aciklama": "Dislipidemi tedavisi"
+   },
+   {
+    "terim": "Metformin",
+    "aciklama": "Tip 2 DM ilk basamak"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::08_Böbrek_ve_Sıvı_Elektrolit_Fizyolojisi::01_Glomerüler_Filtrasyon_GFH_Renal_Kan_Akımı_ve_Klirens",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-2C09CEFF",
+  "anki_guid": "p$*D;hjn0Q",
+  "upstream_nid": 1794005470004,
+  "status": "raw",
+  "text": "Diyabetik nefropatinin mikroalbüminüri döneminde proteinüriyi azaltmak için ilk tercih edilen ilaç grupları {{c1::ACE inhibitörleri::Klinik tanı / Belirteç / Tedavi}} ve {{c2::anjiyotensin reseptör blokerleri::Klinik tanı / Belirteç / Tedavi}} olarak belirlenmiştir.",
+  "spot": "Bu ilaçlar intraglomerüler basıncı düşürerek hem antihipertansif hem de antiproteinürik etki gösterirler.",
+  "ayirici": [
+   {
+    "terim": "Finerenon",
+    "aciklama": "Non-steroid MRA, nefropati progresyonunu yavaşlatır."
+   },
+   {
+    "terim": "SGLT-2 inhibitörleri",
+    "aciklama": "Nefropati progresyonunu yavaşlatır ve albüminüriyi azaltır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-63ED0C19",
+  "anki_guid": "LDk3+_I}gk",
+  "upstream_nid": 1794005470009,
+  "status": "raw",
+  "text": "Diyabetik hastalarda alt ekstremite ülserlerinin gelişiminde en önemli faktör {{c1::anormal basınç dağılımı::Patofizyoloji}} ve buna bağlı gelişen {{c2::ağrı duyusu kaybı::Patofizyoloji}} olarak tanımlanır.",
+  "spot": "Nöropati nedeniyle ağrı duyusunun azalması, tekrarlayan travmaların fark edilmemesine ve ülserleşmeye yol açar.",
+  "ayirici": [
+   {
+    "terim": "Vasküler hastalık",
+    "aciklama": "Dolaşım yetmezliği ile iyileşmeyi bozar."
+   },
+   {
+    "terim": "Hipogamaglobulinemi",
+    "aciklama": "Diyabetik ayak için risk faktörü değildir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-4D21D168",
+  "anki_guid": "xe[lb5Nf10",
+  "upstream_nid": 1794005470023,
+  "status": "raw",
+  "text": "Bilinç değişikliği ile başvuran diyabetik hastada, kan şekeri ölçümü yapılmadan önce en sık görülen komplikasyon olan {{c1::hipoglisemi::Metabolik Durum}} düşünülmeli ve {{c2::serum glukoz düzeyi::Klinik tanı / Belirteç / Tedavi}} kontrol edilmelidir.",
+  "spot": "Diyabetik hastalarda insülin veya sülfonilüre kullanımı hipoglisemi riskini artırır.",
+  "ayirici": [
+   {
+    "terim": "Adrenerjik semptomlar",
+    "aciklama": "Taşikardi, terleme, titreme."
+   },
+   {
+    "terim": "Nöroglukopenik semptomlar",
+    "aciklama": "Konfüzyon, konvülziyon, koma."
+   }
+  ],
+  "kodlama": "Whipple triadı: Semptomlar + düşük glukoz + glukoz verince düzelme.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-86AB41E2",
+  "anki_guid": "LZK_PMz+lV",
+  "upstream_nid": 1794005470037,
+  "status": "raw",
+  "text": "Diyabetik hastalarda görülen {{c1::Charcot eklemi::Eklem}} ve {{c2::kalsifik periartrit::Klinik tanı / Belirteç / Tedavi}} diyabetin kas-iskelet sistemi üzerindeki kronik komplikasyonları arasında yer alır.",
+  "spot": "Diyabetik hastalarda glikozilasyon ürünlerinin birikimi eklem ve bağ dokusu sertliğine yol açar.",
+  "ayirici": [
+   {
+    "terim": "Cheiroartropati",
+    "aciklama": "Sınırlı eklem hareketi sendromudur."
+   },
+   {
+    "terim": "Dupuytren kontraktürü",
+    "aciklama": "Diyabetiklerde daha sık görülür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-03CA4942",
+  "anki_guid": "q<Adpfxg1E",
+  "upstream_nid": 1794005496526,
+  "status": "raw",
+  "text": "Gece yarısı hipoglisemisini takiben sabah hiperglisemisi gelişen {{c1::Somogy fenomeni::Klinik Durum}} tedavisinde {{c2::akşamki insülin dozunun azaltılması::Klinik tanı / Belirteç / Tedavi}} gerekir.",
+  "spot": "Gece hipoglisemisi, kontrinsüliner hormonların aşırı salgılanmasına ve sabah rebound hiperglisemiye yol açar.",
+  "ayirici": [
+   {
+    "terim": "Şafak fenomeni",
+    "aciklama": "Gece insülin eksikliği sonucu sabah hiperglisemisi"
+   },
+   {
+    "terim": "Şafak fenomeni tedavisi",
+    "aciklama": "Akşam insülin dozunun artırılması"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-7734148F",
+  "anki_guid": "xY5;{z|ZPF",
+  "upstream_nid": 1794005496531,
+  "status": "raw",
+  "text": "İnsülinoma şüphesi olan hastalarda tanı için {{c1::uzamış açlık testi::Tanı Yöntemi}} kullanılırken, tümörün lokalizasyonunda en etkili yöntem {{c2::intraoperatif pankreas USG::Görüntüleme}} yöntemidir.",
+  "spot": "İnsülinoma, kontrolsüz insülin salgısı ile karakterize bir nöroendokrin tümördür.",
+  "ayirici": [
+   {
+    "terim": "Diazoksid",
+    "aciklama": "Cerrahi yapılamayan hastalarda insülin salgısını azaltır"
+   },
+   {
+    "terim": "Streptozosin",
+    "aciklama": "İnsülinoma tedavisinde kullanılan kemoterapötik ajan"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::09_Endokrin_Sistem_Patolojisi::02_Adrenal_Korteks_Feokromositoma_Nöroblastom_Endokrin_Pankreas_ve_MEN",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-312AAD8F",
+  "anki_guid": "q>*#*z4muQ",
+  "upstream_nid": 1794005496550,
+  "status": "raw",
+  "text": "Adrenal kriz tablosunda {{c1::hipotansiyon::Klinik Bulgular}} ve {{c2::hiperkalemi::Elektrolit}} varlığı, acil müdahale gerektiren primer adrenal yetmezlik bulgularıdır.",
+  "spot": "Mineralokortikoid eksikliği, sodyum kaybı ve potasyum tutulumuna yol açarak vasküler kollapsa neden olur.",
+  "ayirici": [
+   {
+    "terim": "Eozinofili",
+    "aciklama": "Adrenal yetmezlikte beklenen hematolojik bulgu"
+   },
+   {
+    "terim": "Hiponatremi",
+    "aciklama": "Mineralokortikoid eksikliğine bağlı gelişir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-4700CF2A",
+  "anki_guid": "lG@~sK.!Bm",
+  "upstream_nid": 1794005496563,
+  "status": "raw",
+  "text": "Tip 1 otoimmün poliglandüler sendromda {{c1::Addison hastalığı::Endokrin Patoloji}} ile birlikte genellikle {{c2::mukokütanöz kandidiyazis::Enfeksiyon}} ve hipoparatiroidizm görülür.",
+  "spot": "Bu sendrom, birden fazla endokrin bezin otoimmün yıkımı ile karakterize genetik bir hastalıktır.",
+  "ayirici": [
+   {
+    "terim": "Tip 2 poliglandüler sendrom",
+    "aciklama": "Addison, DM tip 1 ve tiroidit birlikteliği"
+   },
+   {
+    "terim": "Triple A sendromu",
+    "aciklama": "Alakrima, akalazya ve adrenal yetmezlik"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN",
+   "tus_king::08_Pediatri::04_Pediatrik_Solunum_Enfeksiyon_Alerji_ve_İmmünoloji::03_Pediatrik_Alerji_ve_Primer_İmmün_Yetmezlikler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-FF88325D",
+  "anki_guid": "s!:`Swt5oZ",
+  "upstream_nid": 1794005521756,
+  "status": "raw",
+  "text": "Primer adrenal yetmezlik şüphesi olan hastalarda tanı koymak için ilk yapılması gereken tetkik {{c1::ACTH stimülasyon testi::Tanı Yöntemi}} olup, bu testte {{c2::kortizol::Klinik tanı / Belirteç / Tedavi}} düzeyindeki artışın yetersiz olması tanıyı doğrular.",
+  "spot": "Primer adrenal yetmezlikte adrenal korteks harabiyeti nedeniyle ekzojen ACTH verilmesine rağmen kortizol yanıtı oluşmaz.",
+  "ayirici": [
+   {
+    "terim": "İnsülin tolerans testi",
+    "aciklama": "Hipofiz rezervini ölçer."
+   },
+   {
+    "terim": "Metirapon testi",
+    "aciklama": "Hipofiz ACTH rezervini değerlendirir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-266B65AD",
+  "anki_guid": "x,a}Jeju5A",
+  "upstream_nid": 1794005521761,
+  "status": "raw",
+  "text": "Akut adrenal kriz tablosu ile başvuran hastada tedaviye başlamadan önce {{c1::intravenöz sıvı::Klinik tanı / Belirteç / Tedavi}} ve {{c2::kortikosteroid::Klinik tanı / Belirteç / Tedavi}} replasmanı eş zamanlı olarak uygulanmalıdır.",
+  "spot": "Adrenal krizde görülen ağır hipotansiyon ve elektrolit dengesizliği hayati risk taşır, tanı testleri beklenmemelidir.",
+  "ayirici": [
+   {
+    "terim": "Beta-bloker",
+    "aciklama": "Hiperkalemiyi kötüleştirebilir."
+   },
+   {
+    "terim": "İnsülin",
+    "aciklama": "Hipoglisemiyi derinleştirir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-4E76B43F",
+  "anki_guid": "oz~RR_g2@E",
+  "upstream_nid": 1794005521771,
+  "status": "raw",
+  "text": "Adrenal krizin en sık tetikleyicisi olan {{c1::enfeksiyon::Klinik Durum}}, hastada {{c2::gaita::Örnek}} incelemesinde lökosit görülmesi ile desteklenebilir.",
+  "spot": "Enfeksiyonlar vücudun kortizol ihtiyacını artırarak kompanse edilemeyen adrenal yetmezliği krize sokar.",
+  "ayirici": [
+   {
+    "terim": "Miksödem",
+    "aciklama": "Hipotermi ve bradikardi ile seyreder."
+   },
+   {
+    "terim": "Nörojenik şok",
+    "aciklama": "Hipotansiyon ile birlikte bradikardi beklenir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-1BAA9D93",
+  "anki_guid": "z9)Kmr+E2|",
+  "upstream_nid": 1794005521785,
+  "status": "raw",
+  "text": "Primer ve sekonder hiperaldosteronizm ayrımında en değerli belirteç {{c1::plazma renin aktivitesi::Laboratuvar}} ölçümüdür; primer formda {{c2::baskılanmış::Düzey}} renin beklenir.",
+  "spot": "Sekonder hiperaldosteronizmde renin, böbrek perfüzyonunun azalması gibi nedenlerle uyarılmıştır.",
+  "ayirici": [
+   {
+    "terim": "Aldosteron düzeyi",
+    "aciklama": "Her iki durumda da yüksek olabilir."
+   },
+   {
+    "terim": "İdrar dansitesi",
+    "aciklama": "Ayırıcı tanıda spesifik değildir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::08_Böbrek_ve_Sıvı_Elektrolit_Fizyolojisi::01_Glomerüler_Filtrasyon_GFH_Renal_Kan_Akımı_ve_Klirens",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-48826850",
+  "anki_guid": "f<heA6<RF-",
+  "upstream_nid": 1794005551604,
+  "status": "raw",
+  "text": "Ailevi hiperaldosteronizm tip 1'de {{c1::aldosteron sentaz geni::Enzim}} ile {{c2::kortizol sentez enzimi geni::Klinik tanı / Belirteç / Tedavi}} birleşerek ACTH kontrolüne girer.",
+  "spot": "Kimerik gen nedeniyle aldosteron üretimi ACTH ile uyarılır, bu yüzden glukokortikoid tedavisi ile baskılanabilir.",
+  "ayirici": [
+   {
+    "terim": "Tip 1",
+    "aciklama": "Glukokortikoid ile düzeltilebilir"
+   },
+   {
+    "terim": "Tip 2",
+    "aciklama": "Glukokortikoid ile baskılanamaz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::08_Böbrek_ve_Sıvı_Elektrolit_Fizyolojisi::02_Tübüler_Reabsorpsiyon_Sekresyon_ve_İdrarın_Konsantrasyonu",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-F08750EC",
+  "anki_guid": "kq%ZifB!)Y",
+  "upstream_nid": 1794005551610,
+  "status": "raw",
+  "text": "Feokromasitoma şüphesi olan hastada {{c1::24 saatlik idrarda metanefrin::Laboratuvar Testi}} veya {{c2::plazma fraksiyone metanefrin::Laboratuvar Testi}} düzeylerine bakılmalıdır.",
+  "spot": "Feokromasitomada katekolaminlerin (norepinefrin/epinefrin) metabolitleri olan metanefrinler sürekli veya ataklar halinde yüksek bulunur.",
+  "ayirici": [
+   {
+    "terim": "5-HIAA",
+    "aciklama": "Karsinoid sendrom tanısı"
+   },
+   {
+    "terim": "Serbest kortizol",
+    "aciklama": "Cushing sendromu taraması"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-9BEFF43D",
+  "anki_guid": "ByoKo^,1pm",
+  "upstream_nid": 1794005551615,
+  "status": "raw",
+  "text": "Feokromasitoma tedavisinde {{c1::alfa blokörler::Klinik tanı / Belirteç / Tedavi}} öncelikle kullanılmalıdır; {{c2::beta blokörler::Klinik tanı / Belirteç / Tedavi}} ise ancak alfa blokaj sağlandıktan sonra eklenmelidir.",
+  "spot": "Beta blokörlerin tek başına kullanımı, alfa reseptörler üzerinden vazokonstrüksiyonu artırarak hipertansif krizi tetikleyebilir.",
+  "ayirici": [
+   {
+    "terim": "Fentolamin",
+    "aciklama": "Alfa blokör"
+   },
+   {
+    "terim": "Labetalol",
+    "aciklama": "Hem alfa hem beta blokör"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-334AA8CD",
+  "anki_guid": "AS%fd?P(9t",
+  "upstream_nid": 1794005551640,
+  "status": "raw",
+  "text": "Feokromasitoma hastalarında {{c1::trisiklik antidepresanlar::Klinik tanı / Belirteç / Tedavi}} ve {{c2::guanitidin::Klinik tanı / Belirteç / Tedavi}} kullanımı katekolamin düzeylerini artırarak hipertansif krize yol açabilir.",
+  "spot": "Bazı ilaçlar geri alımı engelleyerek veya salınımı artırarak dolaşımdaki katekolaminleri tehlikeli düzeylere çıkarabilir.",
+  "ayirici": [
+   {
+    "terim": "Beta blokerler",
+    "aciklama": "Alfa blokaj yapılmadan verilirse vazokonstriksiyonla tansiyonu fırlatırlar."
+   },
+   {
+    "terim": "Metirosin",
+    "aciklama": "Tirozin hidroksilazı inhibe ederek katekolamin sentezini doğrudan azaltan ilaçtır."
+   }
+  ],
+  "kodlama": "TCA ve Guanitidin = Katekolamin fırtınasını tetikleyebilir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-6171319D",
+  "anki_guid": "Pvd<eekH*9",
+  "upstream_nid": 1794005551644,
+  "status": "raw",
+  "text": "Primer adrenal yetmezlik (Addison hastalığı) tanısında {{c1::ACTH uyarı testi::Klinik tanı / Belirteç / Tedavi}}, feokromasitoma tanısında ise {{c2::glukagon stimülasyon testi::Klinik tanı / Belirteç / Tedavi}} kullanılır.",
+  "spot": "Adrenal yetmezlikte kortizol yanıtı, feokromasitomada ise katekolamin deşarjı stimülasyon testleri ile değerlendirilir.",
+  "ayirici": [
+   {
+    "terim": "İnsülin tolerans testi",
+    "aciklama": "Hipofiz-adrenal aksını değerlendiren altın standart ama riskli testtir."
+   },
+   {
+    "terim": "Klonidin süpresyon testi",
+    "aciklama": "Feokromasitomada plazma normetanefrin düzeylerinin düşmemesi ile tanı koydurur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::03_Adrenal_Korteks_Adrenal_Medulla_ve_Endokrin_Pankreas",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-B6112B73",
+  "anki_guid": "A0o,c/Gl1o",
+  "upstream_nid": 1794005551654,
+  "status": "raw",
+  "text": "Hipertansiyon, hipokalemi ve düşük renin saptanan bir hastada {{c1::adrenal adenom::Klinik tanı / Belirteç / Tedavi}} primer hiperaldosteronizmi düşündürürken, {{c2::renal arter stenozu::Arter}} sekonder hiperaldosteronizmi düşündürür.",
+  "spot": "Primerde adrenal kaynaklı otonom salgı varken, sekonderde böbrek perfüzyon bozukluğuna yanıt olarak renin artmıştır.",
+  "ayirici": [
+   {
+    "terim": "Conn Sendromu",
+    "aciklama": "Aldosteron üreten adenom nedeniyle oluşan primer hiperaldosteronizm tablosudur."
+   },
+   {
+    "terim": "Liddle Sendromu",
+    "aciklama": "Düşük renin ve düşük aldosteron ile seyreden psödohiperaldosteronizmdir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::08_Böbrek_ve_Sıvı_Elektrolit_Fizyolojisi::01_Glomerüler_Filtrasyon_GFH_Renal_Kan_Akımı_ve_Klirens",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-96A35CCF",
+  "anki_guid": "CfNL$Ba^`9",
+  "upstream_nid": 1794005551659,
+  "status": "raw",
+  "text": "Düşük doz (1 mg) {{c1::deksametazon süpresyon testi::Klinik tanı / Belirteç / Tedavi}} Cushing sendromu taramasında, yüksek doz (8 mg) ise {{c2::ACTH bağımlı Cushing sendromları::Klinik tanı / Belirteç / Tedavi}} ayırıcı tanısında kullanılır.",
+  "spot": "Düşük doz testi kortizol otonomisini tararken, yüksek doz testi kaynağın hipofiz mi yoksa ektopik mi olduğunu ayırır.",
+  "ayirici": [
+   {
+    "terim": "Cushing Hastalığı",
+    "aciklama": "Hipofizer ACTH adenomuna bağlı olup yüksek doz deksametazonla baskılanır."
+   },
+   {
+    "terim": "Ektopik ACTH",
+    "aciklama": "Akciğer kanseri gibi odaklardan salınır ve yüksek dozla baskılanmaz."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-D09007B4",
+  "anki_guid": "CTr2Kak8K/",
+  "upstream_nid": 1794005581760,
+  "status": "raw",
+  "text": "{{c1::Feokromasitoma::Tümör}} şüphesi olan hastalarda ilk basamak tarama testi olarak {{c2::plazma metanefrin::Biyokimyasal test}} düzeyi bakılmalıdır.",
+  "spot": "Feokromasitoma, katekolamin salgılayan bir tümör olup metanefrinler katekolaminlerin metabolitidir ve tanısal duyarlılığı yüksektir.",
+  "ayirici": [
+   {
+    "terim": "Kromogranin A",
+    "aciklama": "Nöroendokrin tümör belirtecidir ancak feokromasitomada metanefrin kadar sensitif değildir."
+   },
+   {
+    "terim": "Glukagon provokasyon testi",
+    "aciklama": "Feokromasitoma tanısında kullanılır ancak beyin kanaması riski nedeniyle dikkatli olunmalıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-CEEAD78F",
+  "anki_guid": "H0RK8lma|=",
+  "upstream_nid": 1794005581766,
+  "status": "raw",
+  "text": "{{c1::MEN 1::Klinik tanı / Belirteç / Tedavi}} tablosunda yer alan {{c2::paratiroid adenomu::Endokrin patoloji}}, en sık görülen klinik bulgudur.",
+  "spot": "MEN 1 sendromu; paratiroid, hipofiz ve enteropankreatik tümörlerin birlikteliği ile karakterize otozomal dominant bir hastalıktır.",
+  "ayirici": [
+   {
+    "terim": "MEN 2A",
+    "aciklama": "Medüller tiroid karsinomu, feokromasitoma ve paratiroid adenomu birlikteliğidir."
+   },
+   {
+    "terim": "MEN 2B",
+    "aciklama": "Medüller tiroid karsinomu, feokromasitoma ve mukozal nörinomlar birlikteliğidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::09_Endokrin_Sistem_Patolojisi::01_Hipofiz_Tiroid_Tiroiditler_Karsinomlar_ve_Paratiroid_Patolojisi",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-E6ECA29A",
+  "anki_guid": "Rik>6xq=@a",
+  "upstream_nid": 1794005581776,
+  "status": "raw",
+  "text": "{{c1::MEN 2A::Klinik tanı / Belirteç / Tedavi}} hastalarında {{c2::RET protoonkogen::Klinik tanı / Belirteç / Tedavi}} mutasyonu saptanır ve bu durum medüller tiroid karsinomu riskini artırır.",
+  "spot": "RET mutasyonu, nöroendokrin dokuların proliferasyonuna yol açan tirozin kinaz reseptör aktivasyonuna neden olur.",
+  "ayirici": [
+   {
+    "terim": "MEN 2B",
+    "aciklama": "RET mutasyonu görülür ancak paratiroid adenomu beklenmez."
+   },
+   {
+    "terim": "MEN 1",
+    "aciklama": "'Menin' gen mutasyonu ile ilişkilidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::01_Tiroid_Nodülü_Tiroid_Kanserleri_ve_Tiroidektomi_Komplikasyonları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-F019AE03",
+  "anki_guid": "j?mX%CA$&T",
+  "upstream_nid": 1794005581781,
+  "status": "raw",
+  "text": "{{c1::PGO Tip 1::Klinik tanı / Belirteç / Tedavi}} hastalarında {{c2::AIRE gen::Klinik tanı / Belirteç / Tedavi}} mutasyonu sonucu mukokütanöz kandidiyazis, hipoparatiroidi ve Addison hastalığı üçlüsü görülür.",
+  "spot": "Poliglandüler otoimmün sendromlar, birden fazla endokrin organın otoimmün yıkımı ile karakterize tablolardır.",
+  "ayirici": [
+   {
+    "terim": "PGO Tip 2",
+    "aciklama": "Poligenik kalıtım gösterir, genellikle erişkin yaşta başlar ve Addison hastalığı ile tip 1 diyabet birlikteliği sıktır."
+   },
+   {
+    "terim": "Addison hastalığı",
+    "aciklama": "Her iki PGO tipinde de görülebilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::03_Merkezi_Sinir_Sistemi_ve_Otonom_Fizyoloji::03_Hipotalamus_Limbik_Sistem_Uyku_EEG_ve_Otonom_Sinir_Sistemi",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-E508C740",
+  "anki_guid": "dZV8I0A[9H",
+  "upstream_nid": 1794005903022,
+  "status": "raw",
+  "text": "Dupuytren kontraktürü, palmar fasyada fibroz proliferasyon sonucu gelişen ve {{c1::4. ve 5. parmaklarda::Anatomik Bölge}} fleksiyon deformitelerine yol açan bir durumdur.",
+  "spot": "Kronik karaciğer hastalıkları, diyabet ve uzun süreli immobilizasyon gibi durumlar fibrotik süreci tetikleyebilir.",
+  "ayirici": [
+   {
+    "terim": "Diabetes mellitus",
+    "aciklama": "Etiyolojik faktör"
+   },
+   {
+    "terim": "Diabetes insipidus",
+    "aciklama": "Etiyolojide rol oynamaz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-7AF38621",
+  "anki_guid": "B^=0GD?ut2",
+  "upstream_nid": 1794006061748,
+  "status": "raw",
+  "text": "Hepatosellüler karsinom gelişimini kolaylaştıran metabolik hastalıklar arasında {{c1::alfa-1 antitripsin eksikliği::Genetik hastalık}} ve {{c2::glikojen depo hastalıkları::Genetik hastalık}} yer alır.",
+  "spot": "Kronik karaciğer hasarı ve rejenerasyon nodüllerinin malign transformasyonu sonucu HCC gelişir.",
+  "ayirici": [
+   {
+    "terim": "HCC risk faktörü olmayanlar",
+    "aciklama": "Hepatit A, kavernöz hemanjiyom"
+   },
+   {
+    "terim": "HCC risk faktörü olanlar",
+    "aciklama": "MASH, aflatoksin, kronik alkol"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-0D5A4F76",
+  "anki_guid": "m2+J]LCe~4",
+  "upstream_nid": 1794006571780,
+  "status": "raw",
+  "text": "İntrakraniyal kitle etkisi veya {{c1::Cushing refleksi::Klinik tanı / Belirteç / Tedavi}} varlığında lomber ponksiyon yapılması {{c2::herniasyon::Komplikasyon}} riski nedeniyle sakıncalıdır.",
+  "spot": "Kafa içi basınç artışı olan hastalarda LP, beyin dokusunun foramen magnumdan fıtıklaşmasına yol açabilir.",
+  "ayirici": [
+   {
+    "terim": "Cushing refleksi",
+    "aciklama": "Bradikardi ve hipertansiyon ile karakterizedir."
+   },
+   {
+    "terim": "Dekortikasyon/Deserebrasyon",
+    "aciklama": "Ciddi kafa içi basınç artışı bulgularıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-6D53ADF5",
+  "anki_guid": "g_oZP@tzuc",
+  "upstream_nid": 1794006691601,
+  "status": "raw",
+  "text": "Diyabetik ayak enfeksiyonlarında IDSA sınıflamasına göre {{c1::orta derece::Sınıflama}} enfeksiyon tanımı, lezyon etrafında {{c2::2 cm'den büyük eritem::Klinik Bulgular}} varlığını gerektirir.",
+  "spot": "Enfeksiyonun derin dokulara (fasya, tendon, kemik) yayılımı ve sistemik bulguların yokluğu orta derece enfeksiyonu karakterize eder.",
+  "ayirici": [
+   {
+    "terim": "Hafif enfeksiyon",
+    "aciklama": "2 cm'den küçük eritem."
+   },
+   {
+    "terim": "Ciddi enfeksiyon",
+    "aciklama": "Sistemik inflamatuar yanıt bulguları eşlik eder."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-63337A7D",
+  "anki_guid": "ucxGsVr4zV",
+  "upstream_nid": 1794009931605,
+  "status": "raw",
+  "text": "Primer hiperaldosteronizm (Conn sendromu) tablosunda {{c1::hipertansiyon::Klinik Bulgusu}} ve {{c2::hipopotasemi::Elektrolit Bozukluğu}} eş zamanlı görülür.",
+  "spot": "Aldosteronun böbrek distal tübüllerinde sodyum tutulumu ve potasyum atılımını artırması sonucu oluşur.",
+  "ayirici": [
+   {
+    "terim": "Hiperkalemi",
+    "aciklama": "Adrenal yetmezlikte görülür."
+   },
+   {
+    "terim": "Düşük plazma renin",
+    "aciklama": "Primer hiperaldosteronizmde tipiktir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-5A93375A",
+  "anki_guid": "c}}PXBz<H9",
+  "upstream_nid": 1794013811797,
+  "status": "raw",
+  "text": "{{c1::MEN 2A ve MEN 2B::Cerrahi patoloji / Yaklaşım}} sendromlarının gelişiminden sorumlu olan temel genetik defekt {{c2::RET proto-onkojeni::Cerrahi patoloji / Yaklaşım}} mutasyonudur.",
+  "spot": "RET mutasyonu, hücre büyümesini kontrol eden tirozin kinaz reseptörünün sürekli aktif kalmasına neden olur.",
+  "ayirici": [
+   {
+    "terim": "BRAF",
+    "aciklama": "Papiller karsinomda görülen mutasyon tipidir."
+   },
+   {
+    "terim": "RAS",
+    "aciklama": "Foliküler karsinomda görülen mutasyon tipidir."
+   }
+  ],
+  "kodlama": "RET = MEN 2A ve 2B'nin ortak genetik kusurudur.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::02_İmmünopatoloji_ve_Neoplazi::02_Neoplazi_Karsinogenez_Onkojenler_ve_Tümör_Süpresör_Genler",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-4380EF1A",
+  "anki_guid": "qmc$?)n1I`",
+  "upstream_nid": 1794013861845,
+  "status": "raw",
+  "text": "{{c1::MEN 2B::Cerrahi patoloji / Yaklaşım}} hastalarında, MEN 2A'dan farklı olarak hiperparatiroidi görülmezken {{c2::marfanoid yapı ve mukozal nöromalar::Cerrahi patoloji / Yaklaşım}} karakteristik fizik muayene bulgularıdır.",
+  "spot": "MEN 2B'de görülen iskelet ve mukoza anormallikleri hastayı fiziksel olarak MEN 2A'dan ayırır.",
+  "ayirici": [
+   {
+    "terim": "MEN 2A",
+    "aciklama": "Hiperparatiroidi görülür ancak marfanoid yapı ve nöromalar izlenmez."
+   },
+   {
+    "terim": "Marfan Sendromu",
+    "aciklama": "Fibrillin-1 mutasyonuyla giden, tiroid kanseri içermeyen bağ dokusu hastalığı."
+   }
+  ],
+  "kodlama": "2B = Big lips (Nöromalar) + Bony (Marfanoid)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-DB4A30BC",
+  "anki_guid": "p,.N#n0n/E",
+  "upstream_nid": 1794013991829,
+  "status": "raw",
+  "text": "Cushing sendromunun en sık nedeni {{c1::iyatrojenik (eksojen steroid)::Etiyoloji}} iken, en sık endojen neden {{c2::Cushing hastalığı (hipofiz adenomu)::Etiyoloji}}'dır.",
+  "spot": "Dışarıdan alınan steroidler, hipotalamo-hipofizer aksı baskılayarak Cushing sendromuna yol açar.",
+  "ayirici": [
+   {
+    "terim": "Cushing Sendromu",
+    "aciklama": "Kortizol fazlalığı ile seyreden tüm klinik tablolardır."
+   },
+   {
+    "terim": "Cushing Hastalığı",
+    "aciklama": "Hipofiz adenomuna bağlı ACTH yüksekliğidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::09_Endokrin_Sistem_Patolojisi::01_Hipofiz_Tiroid_Tiroiditler_Karsinomlar_ve_Paratiroid_Patolojisi",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-548689CC",
+  "anki_guid": "H1BT22c%H(",
+  "upstream_nid": 1794013992062,
+  "status": "raw",
+  "text": "Adrenal insidentaloma saptanan bir hastada ilk adım {{c1::hormonal değerlendirme::İşlem}} yapılması ve kitlenin {{c2::feokromositoma::Cerrahi patoloji / Yaklaşım}} olup olmadığının dışlanmasıdır.",
+  "spot": "Adrenal kitlelerde öncelik, hayatı tehdit eden feokromositoma varlığını dışlamaktır.",
+  "ayirici": [
+   {
+    "terim": "Cushing Sendromu",
+    "aciklama": "Kilo artışı, stria ve hiperkortizolizm bulguları ile tanınır."
+   },
+   {
+    "terim": "Conn Sendromu",
+    "aciklama": "Hipertansiyon ve hipokalemi ile klinik tablo oluşturur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::09_Endokrin_Sistem_Patolojisi::02_Adrenal_Korteks_Feokromositoma_Nöroblastom_Endokrin_Pankreas_ve_MEN",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-3028C410",
+  "anki_guid": "FN1Q=UVV+v",
+  "upstream_nid": 1794013992073,
+  "status": "raw",
+  "text": "Feokromositoma tanısında en duyarlı tarama testi {{c1::24 saatlik idrarda metanefrin::Laboratuvar}} ve katekolamin düzeylerinin ölçülmesidir.",
+  "spot": "Metanefrinler katekolaminlerin stabil metabolitleridir ve tanısal duyarlılıkları daha yüksektir.",
+  "ayirici": [
+   {
+    "terim": "Tarama",
+    "aciklama": "24 saatlik idrar metanefrinleri"
+   },
+   {
+    "terim": "Alternatif",
+    "aciklama": "Plazma serbest metanefrinleri"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-D889608C",
+  "anki_guid": "EjpHfAa>Y",
+  "upstream_nid": 1794013992076,
+  "status": "raw",
+  "text": "Feokromositoma ile ilişkili genetik sendromlar arasında {{c1::MEN 2A/2B::Cerrahi patoloji / Yaklaşım}}, {{c2::Von Hippel-Lindau::Cerrahi patoloji / Yaklaşım}} ve Nörofibromatozis tip 1 yer alır.",
+  "spot": "Feokromositoma, bazı kalıtsal tümör sendromlarının adrenal komponenti olarak ortaya çıkar.",
+  "ayirici": [
+   {
+    "terim": "MEN 2A",
+    "aciklama": "Feo, medüller tiroid ve paratiroid hiperplazisi birlikteliğidir."
+   },
+   {
+    "terim": "MEN 2B",
+    "aciklama": "Feo, medüller tiroid ve mukozal nöromalar birlikteliğidir."
+   }
+  ],
+  "kodlama": "VHL, NF1, MEN 2A/2B = Feo sendromları.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN",
+   "tus_king::08_Pediatri::10_Çocuk_Nörolojisi_ve_Çocuk_Acil_Zehirlenmeler::01_Febril_Konvülziyon_Pediatrik_Epilepsi_Sendromları_ve_Nörokutanöz_Sendromlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-D1A05DBA",
+  "anki_guid": "n7^&%De6Uq",
+  "upstream_nid": 1794013992083,
+  "status": "raw",
+  "text": "Adrenal insidentalomalarda Cushing sendromu taraması için {{c1::düşük doz (1 mg) deksametazon supresyon testi::Laboratuvar}} tercih edilen ilk testtir.",
+  "spot": "Subklinik Cushing sendromunu yakalamak için spot kortizol yerine supresyon testleri kullanılır.",
+  "ayirici": [
+   {
+    "terim": "Cushing tarama",
+    "aciklama": "1 mg DST"
+   },
+   {
+    "terim": "Conn tarama",
+    "aciklama": "Aldosteron/Renin oranı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-F578BE60",
+  "anki_guid": "J?%`vU.&Y3",
+  "upstream_nid": 1794014021375,
+  "status": "raw",
+  "text": "Feokromositoma tanısında en yüksek duyarlılık ve özgüllüğe sahip laboratuvar testi {{c1::plazma metanefrin::Laboratuvar}} düzeylerinin ölçülmesidir.",
+  "spot": "Metanefrinler, katekolaminlerin sürekli yıkım ürünleri olduğu için tanısal değeri yüksektir.",
+  "ayirici": [
+   {
+    "terim": "Plazma Katekolamin",
+    "aciklama": "Kısa ömürlüdür, stresle dalgalanır, duyarlılığı düşüktür."
+   },
+   {
+    "terim": "İdrar VMA",
+    "aciklama": "Spesifitesi yüksektir ancak duyarlılığı metanefrinden düşüktür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN",
+   "tus_king::11_Kucuk_Stajlar::09_Halk_Sağlığı_Biyoistatistik_Radyoloji_Acil_Tıp_ve_Adli_Tıp::01_Halk_Sağlığı_Epidemiyoloji_ve_Biyoistatistik"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-B82DB2E6",
+  "anki_guid": "A<?A2f#*Si",
+  "upstream_nid": 1794014021384,
+  "status": "raw",
+  "text": "Dirençli hipertansiyon ve hipokalemi ile seyreden {{c1::Primer hiperaldosteronizm (Conn)::Cerrahi patoloji / Yaklaşım}} tablosunda {{c2::plazma renin::Laboratuvar}} aktivitesi baskılanmış olarak bulunur.",
+  "spot": "Aşırı aldosteron üretimi, negatif feedback mekanizmasıyla renin salgısını inhibe eder.",
+  "ayirici": [
+   {
+    "terim": "Aldosteron/Renin oranı",
+    "aciklama": "Tanıda >25-30 olması anlamlıdır."
+   },
+   {
+    "terim": "Hipernatremi",
+    "aciklama": "Genellikle hafiftir, ödem görülmez."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::08_Böbrek_ve_Sıvı_Elektrolit_Fizyolojisi::01_Glomerüler_Filtrasyon_GFH_Renal_Kan_Akımı_ve_Klirens",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-0DD95AAA",
+  "anki_guid": "dem-h&pcq7",
+  "upstream_nid": 1794041223792,
+  "status": "raw",
+  "text": "Açlık sonrası gelişen nöroglikopenik semptomlar, eş zamanlı glikoz düşük ölçümü ve oral/IV şeker ile semptomların gerilemesi olarak tanımlanan {{c1::Whipple triadı::Klinik Tablo}}, en sık {{c2::İnsülinoma::Tümör}} tanısında görülür.",
+  "spot": "İnsülinoma, insülin otonom salınımına bağlı olarak açlık durumunda derin hipoglisemiye neden olur. Whipple triadı bu tabloyu kesinleştiren temel klinik kriterdir.",
+  "ayirici": [
+   {
+    "terim": "İnsülinoma",
+    "aciklama": "Whipple triadı ve açlık hipoglisemisi ile seyreder."
+   },
+   {
+    "terim": "Glukagonoma",
+    "aciklama": "Hiperglisemi ve nekrolitik migratuar eritem ile karakterizedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN",
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::03_Pankreas_ve_Dalak_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-CCF107F0",
+  "anki_guid": "zdd-p:Q:,D",
+  "upstream_nid": 1794041285659,
+  "status": "raw",
+  "text": "Açlık hipoglisemisi, kan glukozu düşüklüğü ve glukoz verilmesiyle semptomların düzelmesi tablosu {{c1::Whipple triadı::Cerrahi patoloji / Yaklaşım}} olarak tanımlanır ve {{c2::insülinoma::Tümör}} göstergesidir.",
+  "spot": "İnsülinoma hastalarında kontrolsüz insülin deşarjı nöroglikopenik ve sempatoadrenal bulgulara yol açar; ekstrinsik glukoz verilmesi tabloyu hızla geriletir.",
+  "ayirici": [
+   {
+    "terim": "İnsülinoma",
+    "aciklama": "En sık görülen, en sık benign seyreden endokrin pankreas tümörüdür."
+   },
+   {
+    "terim": "Gastrinoma",
+    "aciklama": "MEN-1 ile en sık ilişkilendirilen malign endokrin pankreas tümörüdür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN",
+   "tus_king::09_Genel_Cerrahi::07_Karaciğer_Safra_Yolları_Pankreas_ve_Dalak_Cerrahisi::03_Pankreas_ve_Dalak_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-29A8FDC2",
+  "anki_guid": "rd[08&B|lR",
+  "upstream_nid": 1794055991803,
+  "status": "raw",
+  "text": "{{c1::Beta blokerler::İlaç / Reseptör / Etki}}, {{c2::diyabetes mellitus::İlaç / Reseptör / Etki}} hastalarında hipoglisemi semptomlarını maskeleyebileceği için dikkatli kullanılmalıdır.",
+  "spot": "Beta blokerler taşikardi ve tremor gibi sempatik uyarı semptomlarını maskeler.",
+  "ayirici": [
+   {
+    "terim": "ACE inhibitörleri",
+    "aciklama": "Diyabetik nefropatide koruyucudur, maskeleme yapmaz."
+   },
+   {
+    "terim": "Tiazidler",
+    "aciklama": "Hiperglisemi yapabilir, hipoglisemiyi maskelemez."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-D8300F48",
+  "anki_guid": "ddxKZ)W]J.",
+  "upstream_nid": 1794056061751,
+  "status": "raw",
+  "text": "{{c1::Diyabetik nefropati::İlaç / Reseptör / Etki}}, {{c2::ACE inhibitörleri::İlaç / Reseptör / Etki}} kullanımının en önemli endikasyonlarından biridir.",
+  "spot": "İntraglomerüler basıncı düşürerek proteinüriyi azaltır ve böbrek koruyucu etki gösterir.",
+  "ayirici": [
+   {
+    "terim": "Proteinüri",
+    "aciklama": "ACE inhibitörü ile azalır"
+   },
+   {
+    "terim": "Hiperkalemi",
+    "aciklama": "ACE inhibitörü yan etkisi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-08C3C431",
+  "anki_guid": "oFq}G9luTe",
+  "upstream_nid": 1794056617117,
+  "status": "raw",
+  "text": "Feokromasitoma şüphesinde {{c1::plazma metanefrin::Tanı Testi}} düzeyi yüksek duyarlılığa sahipken, {{c2::idrar metanefrin::Tanı Testi}} düzeyi yüksek özgüllüğe sahip bir tarama yöntemidir.",
+  "spot": "Katekolaminlerin metabolik ürünleri olan metanefrinlerin plazma ve idrardaki düzeyleri, tümörün otonomik aktivitesini yansıtır.",
+  "ayirici": [
+   {
+    "terim": "Kromogranin A",
+    "aciklama": "Nöroendokrin tümör belirteci"
+   },
+   {
+    "terim": "Glukagon provokasyon testi",
+    "aciklama": "Feokromasitoma tanısında kullanılır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-CCC5D16F",
+  "anki_guid": "c:ewikA&6Y",
+  "upstream_nid": 1794056617123,
+  "status": "raw",
+  "text": "MEN 1 sendromunda {{c1::MEN1::Klinik tanı / Belirteç / Tedavi}} mutasyonu görülürken, MEN 2A ve MEN 2B sendromlarında {{c2::RET::Klinik tanı / Belirteç / Tedavi}} proto-onkogen mutasyonu saptanır.",
+  "spot": "MEN 1 (menin geni) tümör baskılayıcı gen mutasyonu iken, RET mutasyonu tirozin kinaz aktivitesini artırarak onkojenik etki gösterir.",
+  "ayirici": [
+   {
+    "terim": "MEN 1",
+    "aciklama": "Paratiroid, pankreas, hipofiz"
+   },
+   {
+    "terim": "MEN 2A",
+    "aciklama": "Medüller tiroid, feokromasitoma, paratiroid"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-9FF3C206",
+  "anki_guid": "y@8f]AqyDB",
+  "upstream_nid": 1794056617144,
+  "status": "raw",
+  "text": "Primer hiperaldosteronizm tanısında {{c1::oral tuz yükleme::Tanı Testi}} testi kullanılırken, bu testin amacı {{c2::aldosteron::Klinik tanı / Belirteç / Tedavi}} sekresyonunun baskılanıp baskılanmadığını görmektir.",
+  "spot": "Otonom aldosteron salgısı, tuz yüklemesine rağmen baskılanmaz.",
+  "ayirici": [
+   {
+    "terim": "Fludrokortizon süpresyon testi",
+    "aciklama": "Alternatif tanı yöntemi"
+   },
+   {
+    "terim": "Bilateral adrenal hiperplazi",
+    "aciklama": "En sık neden"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::08_Böbrek_ve_Sıvı_Elektrolit_Fizyolojisi::02_Tübüler_Reabsorpsiyon_Sekresyon_ve_İdrarın_Konsantrasyonu",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-179577B2",
+  "anki_guid": "LgcPs74Wh]",
+  "upstream_nid": 1794056617149,
+  "status": "raw",
+  "text": "MEN 4 sendromu, MEN 1'e benzer şekilde paratiroid ve hipofiz adenomları ile seyreder ancak {{c1::CDKN1B::Klinik tanı / Belirteç / Tedavi}} mutasyonu ile karakterizedir.",
+  "spot": "MEN 4, MEN 1 ile benzer klinik tabloya sahip olmasına rağmen farklı genetik mutasyonla oluşur.",
+  "ayirici": [
+   {
+    "terim": "MEN 1",
+    "aciklama": "MENİN geni mutasyonu, paratiroid-hipofiz-pankreas üçlüsü."
+   },
+   {
+    "terim": "MEN 2",
+    "aciklama": "RET proto-onkogen mutasyonu, medüller tiroid karsinomu içerir."
+   }
+  ],
+  "kodlama": "MEN 4 = MEN 1 + CDKN1B mutasyonu.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-BD5828C9",
+  "anki_guid": "PBW$L6-rlR",
+  "upstream_nid": 1794056737716,
+  "status": "raw",
+  "text": "Hemokromatozis hastalarında deri pigmentasyonu ve pankreas tutulumu nedeniyle oluşan tabloya {{c1::bronz diyabet::Klinik tablo}} denir.",
+  "spot": "Demirin deri ve pankreas adacık hücrelerinde birikmesi sonucu gelişir.",
+  "ayirici": [
+   {
+    "terim": "Hipogonadizm",
+    "aciklama": "Hipofiz demir birikimine bağlı gelişir"
+   },
+   {
+    "terim": "Restriktif kardiyomiyopati",
+    "aciklama": "Kalp tutulumunun erken evresi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::06_Karaciğer_Safra_Yolları_ve_Pankreas_Patolojisi::01_Hepatitler_Siroz_Metabolik_Hastalıklar_ve_Karaciğer_Tümörleri",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-3FD997D4",
+  "anki_guid": "gxU,R!r3s]",
+  "upstream_nid": 1794056939809,
+  "status": "raw",
+  "text": "Primer hiperaldosteronizmde {{c1::yüksek::Laboratuvar}} serum aldosteron düzeyi ile birlikte {{c2::düşük::Laboratuvar}} serum renin düzeyi saptanır.",
+  "spot": "Aldosteron fazlalığı negatif feedback ile renin üretimini baskılar.",
+  "ayirici": [
+   {
+    "terim": "Bartter sendromu",
+    "aciklama": "Tuz kaybı nedeniyle hipertansiyon görülmez."
+   },
+   {
+    "terim": "Liddle sendromu",
+    "aciklama": "Mineralokortikoid fazlalığına benzer bulgular verir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::08_Böbrek_ve_Sıvı_Elektrolit_Fizyolojisi::01_Glomerüler_Filtrasyon_GFH_Renal_Kan_Akımı_ve_Klirens",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-82DDA192",
+  "anki_guid": "DIi{($+8!Z",
+  "upstream_nid": 1794056964967,
+  "status": "raw",
+  "text": "{{c1::Diyabetik nefropati::Klinik tanı / Belirteç / Tedavi}}, erken dönemde {{c2::mikroalbuminüri::Laboratuvar}} ile başlar ve ilerleyen evrelerde nodüler glomerüloskleroz (Kimmelstiel-Wilson) gelişir.",
+  "spot": "Hiperglisemi kaynaklı bazal membran kalınlaşması, glomerüler filtrasyon bariyerini bozarak proteinüriye yol açar.",
+  "ayirici": [
+   {
+    "terim": "Hipertansif Nefropati",
+    "aciklama": "Genellikle hyalin arteriyoloskleroz ile karakterizedir."
+   },
+   {
+    "terim": "Membranöz Nefropati",
+    "aciklama": "Nefrotik sendromun en sık primer nedenlerindendir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::07_Böbrek_ve_Üriner_Sistem_Patolojisi::01_Glomerüler_Hastalıklar_Nefrotik_ve_Nefritik_Sendromlar",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-09A97CA8",
+  "anki_guid": "yn_xhPbq}$",
+  "upstream_nid": 1794056964987,
+  "status": "raw",
+  "text": "{{c1::SGLT-2 inhibitörü::Klinik tanı / Belirteç / Tedavi}}, diyabetik hastalarda hem kardiyovasküler koruma hem de {{c2::nefropati progresyonunu yavaşlatma::Klinik tanı / Belirteç / Tedavi}} amacıyla kullanılır.",
+  "spot": "Glukozüri yaparak kan şekerini düşürür ve intraglomerüler basıncı azaltarak böbreği korur.",
+  "ayirici": [
+   {
+    "terim": "ACE inhibitörü",
+    "aciklama": "Mikroalbuminürili diyabetiklerde ilk tercih edilir."
+   },
+   {
+    "terim": "SGLT-2 inhibitörü",
+    "aciklama": "Diyabetik nefropati tedavisinde güncel koruyucu ajandır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::01_Hücre_Zarı_Taşıma_Mekanizmaları_ve_Hücrelerarası_Bağlantılar",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-4D5F5F72",
+  "anki_guid": "M&pG8rv<GV",
+  "upstream_nid": 1794057185254,
+  "status": "raw",
+  "text": "Hipofiz apopleksisi gelişen ve şok tablosunda olan hastada ilk tercih {{c1::yüksek doz steroid::Klinik tanı / Belirteç / Tedavi}} tedavisi iken, stabil hastalarda {{c2::transsfenoidal cerrahi::Klinik tanı / Belirteç / Tedavi}} dekompresyon önerilir.",
+  "spot": "Akut hipofiz kanaması hayatı tehdit eden sekonder adrenal yetmezlik şokuna yol açar.",
+  "ayirici": [
+   {
+    "terim": "Stabil apopleksi",
+    "aciklama": "Acil cerrahi dekompresyon yapılan gruptur."
+   },
+   {
+    "terim": "Sheehan sendromu",
+    "aciklama": "Postpartum dönemde görülen hipofiz infarktüsüdür."
+   }
+  ],
+  "kodlama": "Şoktaki apopleksi = Yüksek doz steroid",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-6236A3CE",
+  "anki_guid": "x7&v=x<#:^",
+  "upstream_nid": 1794057185271,
+  "status": "raw",
+  "text": "İnsülin tolerans testi, {{c1::hipoglisemi::Klinik tanı / Belirteç / Tedavi}} oluşturarak somatotrop ve kortikotrop hücrelerin rezervini ölçmek için kullanılan {{c2::provokatif::Tanı testi}} bir yöntemdir.",
+  "spot": "Kan şekeri 40 mg/dL altına düşürülerek hipofiz aksının yanıtı değerlendirilir.",
+  "ayirici": [
+   {
+    "terim": "İnsülin testi",
+    "aciklama": "BH ve ACTH yanıtı"
+   },
+   {
+    "terim": "TRH testi",
+    "aciklama": "Prolaktin ve TSH yanıtı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C027330D",
+  "anki_guid": "z+alx4djl}",
+  "upstream_nid": 1794057219502,
+  "status": "raw",
+  "text": "Cushing sendromu ayırıcı tanısında {{c1::metirapon testi::Tanı Yöntemi}}, hastanın {{c2::ACTH rezervini::Hormonal}} göstermek amacıyla kullanılan bir testtir.",
+  "spot": "11-beta hidroksilaz enzimini inhibe ederek kortizol sentezini baskılar.",
+  "ayirici": [
+   {
+    "terim": "Metirapon",
+    "aciklama": "Kortizol sentez inhibitörü"
+   },
+   {
+    "terim": "ACTH rezervi",
+    "aciklama": "Hipofiz fonksiyonunu değerlendirir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::06_Farmakoloji::06_Endokrin_Sistem_Farmakolojisi::01_Hipotalamus_Hipofiz_Tiroid_ve_Adrenal_Korteks_İlaçları",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-790FEB11",
+  "anki_guid": "ptGw<7)*Z,",
+  "upstream_nid": 1794057282913,
+  "status": "raw",
+  "text": "Diyabetik hastalarda periferik arter hastalığına bağlı gelişen kritik bacak iskemisinin klasik beşli bulgusu {{c1::pallor::Klinik tanı / Belirteç / Tedavi}}, {{c2::nabızsızlık::Klinik tanı / Belirteç / Tedavi}}, ağrı, parestezi ve soğukluktur.",
+  "spot": "Ateroskleroz sonucu gelişen damar tıkanıklığı, ekstremiteye giden kan akımını azaltarak iskemiye yol açar.",
+  "ayirici": [
+   {
+    "terim": "Raynaud fenomeni",
+    "aciklama": "Vazospazm kaynaklı renk değişimi."
+   },
+   {
+    "terim": "Buerger hastalığı",
+    "aciklama": "Sigara içen genç erkeklerde görülen vaskülit."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::03_Kardiyovasküler_Sistem_Patolojisi::01_Damar_Patolojisi_Anevrizmalar_ve_Vaskülitler",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-FF249AB3",
+  "anki_guid": "r*-{wncCn%",
+  "upstream_nid": 1794057282924,
+  "status": "raw",
+  "text": "Kontrolsüz diyabetik hastada nazal bölgede siyah nekrotik lezyon ve sinüs tutulumu varlığında öncelikle {{c1::mukormikozis::Fungal enfeksiyon}} düşünülmeli ve acil {{c2::amfoterisin B::Klinik tanı / Belirteç / Tedavi}} tedavisi başlanmalıdır.",
+  "spot": "Mukormikozis, invaziv fungal bir enfeksiyon olup doku invazyonu ve vasküler tromboz ile karakterizedir.",
+  "ayirici": [
+   {
+    "terim": "Aspergilloz",
+    "aciklama": "45 derece açıyla dallanan hifler."
+   },
+   {
+    "terim": "Mukormikozis",
+    "aciklama": "90 derece açıyla dallanan septasız hifler."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-0E63122F",
+  "anki_guid": "t7%!XCv@Kr",
+  "upstream_nid": 1794057538997,
+  "status": "raw",
+  "text": "İntrakraniyal basınç artış bulguları olan {{c1::papil ödemi::Fizik muayene}} veya {{c2::Cushing refleksi::Klinik tanı / Belirteç / Tedavi}} varlığında lomber ponksiyon kontrendikedir.",
+  "spot": "Kafa içi basınç farkı herniasyona yol açabileceği için görüntüleme yapılmadan LP uygulanmamalıdır.",
+  "ayirici": [
+   {
+    "terim": "Cushing refleksi",
+    "aciklama": "Bradikardi ve hipertansiyon ile karakterizedir."
+   },
+   {
+    "terim": "Herniasyon riski",
+    "aciklama": "LP öncesi mannitol veya hiperventilasyon ile basınç düşürülmelidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::05_Kardiyovasküler_Sistem_Fizyolojisi::03_Hemodinamik_Arteryel_Basınç_Regülasyonu_ve_Mikrodolaşım",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-0F3B78C7",
+  "anki_guid": "x5O{NdDk=S",
+  "upstream_nid": 1794057677940,
+  "status": "raw",
+  "text": "Taşma (overflow) inkontinansı, genellikle {{c1::BPH::Klinik tanı / Belirteç / Tedavi}} gibi çıkış obstrüksiyonları veya {{c2::diyabetik nöropati::Klinik tanı / Belirteç / Tedavi}} gibi detrüsör kasılma yetersizliği durumlarında görülür.",
+  "spot": "Mesanenin tam boşalamaması sonucu oluşan rezidüel idrar, mesane kapasitesini aşarak damlama şeklinde idrar kaçırmaya yol açar.",
+  "ayirici": [
+   {
+    "terim": "Urge inkontinans",
+    "aciklama": "Aşırı aktif mesane."
+   },
+   {
+    "terim": "Stres inkontinans",
+    "aciklama": "Pelvik taban zayıflığı."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN",
+   "tus_king::11_Kucuk_Stajlar::01_Nöroloji::03_Demiyelinizan_MS_Nöromüsküler_Kavşak_MG_ve_Periferik_Sinir_GBS_ALS_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-FE5FDA2F",
+  "anki_guid": "HG}vCZ4LB>",
+  "upstream_nid": 1794057697955,
+  "status": "raw",
+  "text": "Feokromasitoma hastalarında {{c1::alfa bloker::Klinik tanı / Belirteç / Tedavi}} tedavisi öncesinde {{c2::beta bloker::Klinik tanı / Belirteç / Tedavi}} verilmesi, katekolaminlerin alfa reseptörler üzerinden vazokonstrüksiyonu artırmasıyla hipertansif krizi tetikleyebilir.",
+  "spot": "Beta blokaj, vazodilatör olan beta-2 reseptörlerini kapatarak alfa-1 kaynaklı vazokonstrüksiyonu baskın hale getirir.",
+  "ayirici": [
+   {
+    "terim": "Labetolol",
+    "aciklama": "Hem alfa hem beta blokaj özelliği olduğu için güvenlidir"
+   },
+   {
+    "terim": "Propranolol",
+    "aciklama": "Saf beta bloker olduğu için tek başına kontrendikedir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-BF046865",
+  "anki_guid": "FRgqIx&=sY",
+  "upstream_nid": 1794057731770,
+  "status": "raw",
+  "text": "Kontrolsüz diyabet ve nötropeni zemininde gelişen {{c1::Mucormycosis::Mikroorganizma}}, damar invazyonu ile seyreden {{c2::rinoserebral::Anatomik Bölge}} nekrozlara yol açar.",
+  "spot": "Mukor, damar duvarlarını istila ederek doku nekrozuna ve hızlı yıkıma neden olur.",
+  "ayirici": [
+   {
+    "terim": "Aspergilloz",
+    "aciklama": "Daha yavaş ilerler ve halo bulgusu verir."
+   },
+   {
+    "terim": "Bakteriyel sinüzit",
+    "aciklama": "Nekroz yapmaz, antibiyotikle düzelir."
+   }
+  ],
+  "kodlama": "Diyabet + Nötropeni = Mukormikoz.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::05_Mikoloji_Mantarlar::02_Dimorfik_Sistemik_Mantarlar_ve_Fırsatçı_Mikozlar",
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-F2D446AD",
+  "anki_guid": "tuj3|R-<v2",
+  "upstream_nid": 1794057819506,
+  "status": "raw",
+  "text": "Cushing hastalığı ile ektopik ACTH sendromu ayırıcı tanısında altın standart yöntem {{c1::inferior petrozal sinüs örneklemesi::Tanı yöntemi}} işlemidir.",
+  "spot": "Hipofiz kaynaklı ACTH salgısı ile ektopik kaynaklı ACTH salgısını santral/periferik gradyan farkı ile ayırt eder.",
+  "ayirici": [
+   {
+    "terim": "Yüksek doz deksametazon",
+    "aciklama": "Hipofiz adenomlarında baskılanma beklenir ancak ektopik odaklarda genellikle baskılanmaz."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-E16C1A55",
+  "anki_guid": "xeOh79d]GC",
+  "upstream_nid": 1794057819525,
+  "status": "raw",
+  "text": "Schmidt sendromu, {{c1::adrenal yetmezlik::Klinik tanı / Belirteç / Tedavi}}, {{c2::Tip 1 diyabet::Klinik tanı / Belirteç / Tedavi}} ve otoimmün tiroidit birlikteliği ile karakterize bir tablodur.",
+  "spot": "Poliglandüler otoimmün sendrom tip 2 olarak da bilinir.",
+  "ayirici": [
+   {
+    "terim": "POEMS sendromu",
+    "aciklama": "Polinöropati, organomegali, endokrinopati, monoklonal gamopati ve cilt değişiklikleri ile seyreder."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-FAF43C0E",
+  "anki_guid": "u)FI.F1+Fu",
+  "upstream_nid": 1794673425801,
+  "status": "raw",
+  "text": "Nekrolitik migratuar eritem, diyabet ve kilo kaybı triadı {{c1::glukagonoma::Tümör}} tanısını akla getirmelidir.",
+  "spot": "Pankreas alfa hücrelerinden aşırı glukagon salınımı deri döküntüsü ve diyabete yol açar.",
+  "ayirici": [
+   {
+    "terim": "Somatostatinoma",
+    "aciklama": "Steatore ve safra taşı ile karakterizedir."
+   },
+   {
+    "terim": "VIPoma",
+    "aciklama": "Sulu ishal ve hipokalemi ile karakterizedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-EBE057F0",
+  "anki_guid": "m71dW7Kv?_",
+  "upstream_nid": 1794673427334,
+  "status": "raw",
+  "text": "MEN 2B sendromu, MEN 2A'dan farklı olarak {{c1::paratiroid adenomu::Klinik Bulgular}} içermez ancak {{c2::mukozal nörinomlar::Klinik Bulgular}} ve marfanoid habitus ile karakterizedir.",
+  "spot": "RET genindeki farklı mutasyonlar, MEN 2A ve 2B fenotiplerini belirler.",
+  "ayirici": [
+   {
+    "terim": "Medüller tiroid karsinomu",
+    "aciklama": "MEN 2A ve 2B'de ortak"
+   },
+   {
+    "terim": "Feokromasitoma",
+    "aciklama": "MEN 2A ve 2B'de ortak"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-29D53908",
+  "anki_guid": "Pjq_`?1UuZ",
+  "upstream_nid": 1794673427458,
+  "status": "raw",
+  "text": "İnsülin kullanan diyabetik hastada gece hipoglisemisini takiben sabah hiperglisemisi gelişmesi {{c1::Somogyi fenomeni::Klinik Tablo}} olarak adlandırılır.",
+  "spot": "Gece oluşan hipoglisemiye karşı kontra-regülatör hormonların (adrenalin, kortizol) aşırı salınımı sabah hiperglisemisine yol açar.",
+  "ayirici": [
+   {
+    "terim": "Dawn fenomeni",
+    "aciklama": "Gece hipoglisemisi olmadan sabah hiperglisemisi olmasıdır."
+   },
+   {
+    "terim": "Mauriac sendromu",
+    "aciklama": "Kötü kontrollü diyabette büyüme geriliği ve hepatomegali."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-20473300",
+  "anki_guid": "Jmf+`&<0A^",
+  "upstream_nid": 1794673427639,
+  "status": "raw",
+  "text": "Kontrolsüz diyabetik veya nötropenik hastalarda sinüs tutulumu ile seyreden invaziv fungal enfeksiyonlarda ilk akla gelen etken {{c1::Mukormikoz::Klinik tanı / Belirteç / Tedavi}} olmalıdır.",
+  "spot": "Mukormikoz doku invazyonu yapan, kalın ve septasız, 90 derece dallanan hiflerle karakterize bir tablodur.",
+  "ayirici": [
+   {
+    "terim": "Aspergilloz",
+    "aciklama": "Septalı ve 45 derece dallanan hifler görülür."
+   },
+   {
+    "terim": "Tedavi",
+    "aciklama": "Acil cerrahi debridman ve amfoterisin B."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-0D807A77",
+  "anki_guid": "K0%v.<#(ym",
+  "upstream_nid": 1794673428292,
+  "status": "raw",
+  "text": "Whipple triadı (açlık hipoglisemisi, semptomların glukoz alımıyla düzelmesi ve düşük plazma glukoz düzeyi) ile başvuran hastada en olası pankreatik nöroendokrin tümör {{c1::insülinoma::Tümör}} tanısıdır.",
+  "spot": "Pankreas beta hücrelerinden kontrolsüz insülin salınımı sonucu gelişen hiperinsülinemik hipoglisemi.",
+  "ayirici": [
+   {
+    "terim": "Gastrinoma",
+    "aciklama": "Zollinger-Ellison sendromu yapar."
+   },
+   {
+    "terim": "VIPoma",
+    "aciklama": "Sulu ishal ve hipokalemi ile karakterizedir."
+   }
+  ],
+  "kodlama": "Whipple triadı = İnsülinoma.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-B07F38C2",
+  "anki_guid": "xk4_O9xw[e",
+  "upstream_nid": 1794673433779,
+  "status": "raw",
+  "text": "Kontrolsüz diyabetik hastada gelişen rinoserebral mukormikozis tedavisinde ilk tercih edilen ajan {{c1::Lipozomal amfoterisin B::Klinik tanı / Belirteç / Tedavi}}'dir.",
+  "spot": "Ergosterol sentezini değil, doğrudan hücre membranındaki ergosterole bağlanarak por oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Vorikonazol",
+    "aciklama": "Aspergillus için tercih edilir"
+   },
+   {
+    "terim": "Flukonazol",
+    "aciklama": "Mukormikozda etkisizdir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-419D337D",
+  "anki_guid": "oMsIAjqScA",
+  "upstream_nid": 1794673443044,
+  "status": "raw",
+  "text": "Varikoselektomi operasyonu sonrası en sık görülen komplikasyon {{c1::Hidrosel::Komplikasyon}} iken, spermatosel bu cerrahinin beklenen bir komplikasyonu değildir.",
+  "spot": "Lenfatik drenajın bozulması sonucu tunika vajinalis içinde sıvı birikimi.",
+  "ayirici": [
+   {
+    "terim": "İlgili Ayırıcı Kavram 1",
+    "aciklama": "Testiküler atrofi"
+   },
+   {
+    "terim": "İlgili Ayırıcı Kavram 2",
+    "aciklama": "Varikosel nüksü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-2E2845EC",
+  "anki_guid": "H[5&VC2#8]",
+  "upstream_nid": 1794673443909,
+  "status": "raw",
+  "text": "Primer hiperaldosteronizm şüphesi olan (yüksek aldosteron/renin oranı) hastada tanıyı doğrulamak için yapılması gereken ilk fonksiyonel test {{c1::oral sodyum yükleme testi::Klinik tanı / Belirteç / Tedavi}} olmalıdır.",
+  "spot": "Aldosteronun sodyum yüklemesi ile baskılanamaması otonom üretimi kanıtlar.",
+  "ayirici": [
+   {
+    "terim": "Deksametazon testi",
+    "aciklama": "Cushing için"
+   },
+   {
+    "terim": "ACTH uyarı testi",
+    "aciklama": "Adrenal yetmezlik için"
+   }
+  ],
+  "kodlama": "Aldosteron otonomisi = Sodyum yüklemesi ile baskılanmaz.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::07_Dahiliye::05. Endokrinoloji ve Metabolizma::02. Adrenal Hastalıklar, Diabetes Mellitus, Hipoglisemi ve MEN",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

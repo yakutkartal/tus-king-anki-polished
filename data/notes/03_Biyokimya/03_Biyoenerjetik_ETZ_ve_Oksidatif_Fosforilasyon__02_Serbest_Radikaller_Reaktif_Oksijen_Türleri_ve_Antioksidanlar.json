@@ -1,0 +1,936 @@
+[
+ {
+  "id": "TK-BIY-8043355E",
+  "anki_guid": "gjOibYg3$a",
+  "upstream_nid": 1793887954953,
+  "status": "raw",
+  "text": "Tiroid folikül hücresinde iyodun oksidasyonu ve tiroglobulin üzerindeki tirozil kalıntılarına bağlanması {{c1::H2O2::Molekül}} varlığında gerçekleşir.",
+  "spot": "Tiroperoksidaz (TPO), hidrojen peroksit kullanarak iyodürü (I-) aktif iyot formuna yükseltger.",
+  "ayirici": [
+   {
+    "terim": "NADPH",
+    "aciklama": "H2O2 üretimi için gereklidir"
+   },
+   {
+    "terim": "Pendrin",
+    "aciklama": "İyodun lümene çıkış kanalı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::03. Biyoenerjetik, ETZ ve Oksidatif Fosforilasyon::02. Serbest Radikaller, Reaktif Oksijen Türleri ve Antioksidanlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::03_Biyoenerjetik_ETZ_ve_Oksidatif_Fosforilasyon::02_Serbest_Radikaller_Reaktif_Oksijen_Türleri_ve_Antioksidanlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-09EC1861",
+  "anki_guid": "mtyQ1/bAAk",
+  "upstream_nid": 1793897575336,
+  "status": "raw",
+  "text": "Selenosistein amino asidini kofaktör yapısında bulunduran enzimler arasında tiyoredoksin redüktaz, glutatyon peroksidaz ve {{c1::iyodotironin deiyodinaz::Enzim / Metabolit / Molekül}} yer alır.",
+  "spot": "Selenyum, bu enzimlerin aktif merkezinde redoks reaksiyonlarını katalize eder.",
+  "ayirici": [
+   {
+    "terim": "Hekzokinaz",
+    "aciklama": "Selenyum içermez"
+   },
+   {
+    "terim": "Glutatyon peroksidaz",
+    "aciklama": "Antioksidan savunma"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::03. Biyoenerjetik, ETZ ve Oksidatif Fosforilasyon::02. Serbest Radikaller, Reaktif Oksijen Türleri ve Antioksidanlar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::02_Tiroid_Paratiroid_Kalsitonin_ve_D_Vitamini_Fizyolojisi",
+   "tus_king::03_Biyokimya::03_Biyoenerjetik_ETZ_ve_Oksidatif_Fosforilasyon::02_Serbest_Radikaller_Reaktif_Oksijen_Türleri_ve_Antioksidanlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-6599CC9D",
+  "anki_guid": "ou5]SR^enF",
+  "upstream_nid": 1793898135266,
+  "status": "raw",
+  "text": "Elektron transfer zincirinde oksijenin tek elektron alarak ilk indirgendiği reaktif tür {{c1::süperoksit radikali::Molekül}}dir.",
+  "spot": "Oksijenin kısmi indirgenmesiyle oluşan süperoksit, hücre içi oksidatif hasarın ve serbest radikal zincirinin başlangıcıdır.",
+  "ayirici": [
+   {
+    "terim": "Süperoksit",
+    "aciklama": "O2'nin tek elektron alarak dönüştüğü ilk reaktif oksijen ürünüdür."
+   },
+   {
+    "terim": "Hidrojen peroksit",
+    "aciklama": "Süperoksit dismutaz (SOD) etkisiyle süperoksitten üretilen moleküldür."
+   },
+   {
+    "terim": "Hidroksil radikali",
+    "aciklama": "Fenton reaksiyonuyla oluşan en yıkıcı radikaldir."
+   }
+  ],
+  "kodlama": "Oksijen + 1e- = Süperoksit",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::03. Biyoenerjetik, ETZ ve Oksidatif Fosforilasyon::02. Serbest Radikaller, Reaktif Oksijen Türleri ve Antioksidanlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::03_Biyoenerjetik_ETZ_ve_Oksidatif_Fosforilasyon::02_Serbest_Radikaller_Reaktif_Oksijen_Türleri_ve_Antioksidanlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-2099FA55",
+  "anki_guid": "ALabL#YD&z",
+  "upstream_nid": 1793898522036,
+  "status": "raw",
+  "text": "Standart koşullar altında denge sabiti 1'den küçük olan bir reaksiyonun serbest enerji değişimi pozitif olup, reaksiyon {{c1::endergonik::Enerji Durumu}} olarak tanımlanır.",
+  "spot": "Pozitif serbest enerji değişimi, reaksiyonun kendiliğinden gerçekleşmesi için dışarıdan enerji alması gerektiğini gösterir.",
+  "ayirici": [
+   {
+    "terim": "Ekzergonik",
+    "aciklama": "Enerji açığa çıkaran, denge sabiti 1'den büyük reaksiyonlardır."
+   },
+   {
+    "terim": "Endergonik",
+    "aciklama": "Enerji tüketen, denge sabiti 1'den küçük reaksiyonlardır."
+   }
+  ],
+  "kodlama": "Endergonik = Enerji giren (pozitif delta G).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::03. Biyoenerjetik, ETZ ve Oksidatif Fosforilasyon::02. Serbest Radikaller, Reaktif Oksijen Türleri ve Antioksidanlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::03_Biyoenerjetik_ETZ_ve_Oksidatif_Fosforilasyon::02_Serbest_Radikaller_Reaktif_Oksijen_Türleri_ve_Antioksidanlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-D5C8E449",
+  "anki_guid": "cM#_XenYz(",
+  "upstream_nid": 1793898522165,
+  "status": "raw",
+  "text": "Cushing sendromu tanısında kullanılan 24 saatlik idrar testinde, kanda proteine bağlı olmayan {{c1::Serbest kortizol::Hormon Formu}} düzeyi ölçülür.",
+  "spot": "İdrardaki serbest kortizol, günlük toplam kortizol üretimini yansıtır.",
+  "ayirici": [
+   {
+    "terim": "24 saatlik idrar",
+    "aciklama": "Altın standartlardan biri"
+   },
+   {
+    "terim": "Serbest form",
+    "aciklama": "Biyolojik aktif"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::03. Biyoenerjetik, ETZ ve Oksidatif Fosforilasyon::02. Serbest Radikaller, Reaktif Oksijen Türleri ve Antioksidanlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::03_Biyoenerjetik_ETZ_ve_Oksidatif_Fosforilasyon::02_Serbest_Radikaller_Reaktif_Oksijen_Türleri_ve_Antioksidanlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-04A65F67",
+  "anki_guid": "t[;IjYQLg~",
+  "upstream_nid": 1793898732036,
+  "status": "raw",
+  "text": "Fagositoz sırasında süperoksit radikali {{c1::NADPH oksidaz::Enzim}} tarafından üretilirken, hipokloröz asit {{c1::miyeloperoksidaz::Enzim / Metabolit / Molekül}} tarafından sentezlenir.",
+  "spot": "Bu süreç oksidatif patlama olarak adlandırılır.",
+  "ayirici": [
+   {
+    "terim": "Süperoksit dismutaz",
+    "aciklama": "Süperoksiti H2O2'ye çevirir"
+   },
+   {
+    "terim": "NADPH oksidaz",
+    "aciklama": "Oksijen tüketimini başlatır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::03. Biyoenerjetik, ETZ ve Oksidatif Fosforilasyon::02. Serbest Radikaller, Reaktif Oksijen Türleri ve Antioksidanlar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::06_Kan_ve_İmmün_Sistem_Fizyolojisi::01_Eritropoez_Lökositler_ve_Kan_Grupları",
+   "tus_king::03_Biyokimya::03_Biyoenerjetik_ETZ_ve_Oksidatif_Fosforilasyon::02_Serbest_Radikaller_Reaktif_Oksijen_Türleri_ve_Antioksidanlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-9C129965",
+  "anki_guid": "u6{P.-8l~@",
+  "upstream_nid": 1793915981931,
+  "status": "raw",
+  "text": "İskemi reperfüzyon hasarı sırasında ksantin oksidaz enzimi tarafından üretilen ve doku hasarına yol açan temel radikal {{c1::süperoksit::Radikal}}'dir.",
+  "spot": "Ksantin oksidaz, hipoksik dokularda reperfüzyon sırasında süperoksit radikalleri üreterek oksidatif hasara neden olur.",
+  "ayirici": [
+   {
+    "terim": "NADPH oksidaz",
+    "aciklama": "Fagositoz sırasında süperoksit üreten temel enzimdir."
+   },
+   {
+    "terim": "Süperoksit dismutaz",
+    "aciklama": "Süperoksiti hidrojen perokside dönüştürerek detoksifiye eder."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::03. Biyoenerjetik, ETZ ve Oksidatif Fosforilasyon::02. Serbest Radikaller, Reaktif Oksijen Türleri ve Antioksidanlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::03_Biyoenerjetik_ETZ_ve_Oksidatif_Fosforilasyon::02_Serbest_Radikaller_Reaktif_Oksijen_Türleri_ve_Antioksidanlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-2CE99E49",
+  "anki_guid": "FEsxvfS9C8",
+  "upstream_nid": 1793915981943,
+  "status": "raw",
+  "text": "Fenton reaksiyonu ile hidrojen peroksitten oluşan ve biyolojik sistemlerdeki en tehlikeli radikal {{c1::hidroksil radikali::Enzim / Metabolit / Molekül}}'dir.",
+  "spot": "Geçiş metalleri (demir gibi) varlığında hidrojen peroksit, son derece reaktif olan hidroksil radikaline dönüşür.",
+  "ayirici": [
+   {
+    "terim": "Fenton reaksiyonu",
+    "aciklama": "Metal katalizli"
+   },
+   {
+    "terim": "Hidroksil radikali",
+    "aciklama": "En yüksek hasar potansiyeli"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::03. Biyoenerjetik, ETZ ve Oksidatif Fosforilasyon::02. Serbest Radikaller, Reaktif Oksijen Türleri ve Antioksidanlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::03_Biyoenerjetik_ETZ_ve_Oksidatif_Fosforilasyon::02_Serbest_Radikaller_Reaktif_Oksijen_Türleri_ve_Antioksidanlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-115580A0",
+  "anki_guid": "nGHTEyV1[`",
+  "upstream_nid": 1793916168436,
+  "status": "raw",
+  "text": "Nötrofillerde fagositoz sırasında oksijen tüketiminin ani artışına {{c1::respiratuar patlama::Enzim / Metabolit / Molekül}} denir.",
+  "spot": "Bu süreçte NADPH oksidaz enzimi, moleküler oksijeni süperoksit radikaline dönüştürerek mikrobisidal etki başlatır.",
+  "ayirici": [
+   {
+    "terim": "NADPH Oksidaz",
+    "aciklama": "Fagositoz sırasında aktive olur."
+   },
+   {
+    "terim": "Süperoksit Dismutaz",
+    "aciklama": "Süperoksiti hidrojen perokside dönüştürür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::03. Biyoenerjetik, ETZ ve Oksidatif Fosforilasyon::02. Serbest Radikaller, Reaktif Oksijen Türleri ve Antioksidanlar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::06_Kan_ve_İmmün_Sistem_Fizyolojisi::01_Eritropoez_Lökositler_ve_Kan_Grupları",
+   "tus_king::03_Biyokimya::03_Biyoenerjetik_ETZ_ve_Oksidatif_Fosforilasyon::02_Serbest_Radikaller_Reaktif_Oksijen_Türleri_ve_Antioksidanlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-A027A7DA",
+  "anki_guid": "Baaj.#bqhr",
+  "upstream_nid": 1793916503175,
+  "status": "raw",
+  "text": "Glutatyon, yapısında bulunan {{c1::sülfhidril (-SH)::Fonksiyonel Grup}} grubu sayesinde reaktif metabolitleri nötralize ederek detoksifikasyonda kritik rol oynar.",
+  "spot": "Glutatyon sülfhidril grubu sayesinde serbest radikalleri indirgeyerek hücreyi oksidatif hasardan korur.",
+  "ayirici": [
+   {
+    "terim": "Süperoksit dismutaz",
+    "aciklama": "Süperoksit radikallerini hidrojen perokside çeviren enzimdir."
+   },
+   {
+    "terim": "Katalaz",
+    "aciklama": "Hidrojen peroksidi su ve oksijene çeviren enzimdir."
+   }
+  ],
+  "kodlama": "Glutatyon = SH grubu ile antioksidan kalkan.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::03. Biyoenerjetik, ETZ ve Oksidatif Fosforilasyon::02. Serbest Radikaller, Reaktif Oksijen Türleri ve Antioksidanlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::03_Biyoenerjetik_ETZ_ve_Oksidatif_Fosforilasyon::02_Serbest_Radikaller_Reaktif_Oksijen_Türleri_ve_Antioksidanlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-8B88F1FE",
+  "anki_guid": "PPC:jr?3#]",
+  "upstream_nid": 1793916759468,
+  "status": "raw",
+  "text": "Porfirinlerin deri lezyonlarına ve fotosensitiviteye neden olmasının temel sebebi, {{c1::tetrapirol::Molekül}} halkasının ışığı absorbe ederek serbest radikaller oluşturmasıdır.",
+  "spot": "Tetrapirol halkaları ışığı absorbe ederek serbest radikaller oluşturur ve doku hasarı yapar.",
+  "ayirici": [
+   {
+    "terim": "Akut porfiriler",
+    "aciklama": "Nörolojik semptomlar ön plandadır."
+   },
+   {
+    "terim": "Kutanöz porfiriler",
+    "aciklama": "Fotosensitivite ve deri lezyonları ön plandadır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::03. Biyoenerjetik, ETZ ve Oksidatif Fosforilasyon::02. Serbest Radikaller, Reaktif Oksijen Türleri ve Antioksidanlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::03_Biyoenerjetik_ETZ_ve_Oksidatif_Fosforilasyon::02_Serbest_Radikaller_Reaktif_Oksijen_Türleri_ve_Antioksidanlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-3354C1AF",
+  "anki_guid": "jE[T^??M=w",
+  "upstream_nid": 1793916941539,
+  "status": "raw",
+  "text": "Ağır metallerin enzimlerin serbest sülfhidril (-SH) gruplarına kovalent bağlanması sonucu oluşan inhibisyon tipi genellikle {{c1::irreversibl::İnhibisyon Tipi}} karakterdedir.",
+  "spot": "Ağır metaller proteinin üç boyutlu yapısını bozarak veya aktif bölgeyi kalıcı olarak bloke ederek fonksiyon kaybına yol açar.",
+  "ayirici": [
+   {
+    "terim": "Kurşun",
+    "aciklama": "Aminolevulinat dehidrataz inhibisyonu"
+   },
+   {
+    "terim": "Cıva",
+    "aciklama": "Protein yapısını bozma"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::03. Biyoenerjetik, ETZ ve Oksidatif Fosforilasyon::02. Serbest Radikaller, Reaktif Oksijen Türleri ve Antioksidanlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::03_Biyoenerjetik_ETZ_ve_Oksidatif_Fosforilasyon::02_Serbest_Radikaller_Reaktif_Oksijen_Türleri_ve_Antioksidanlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-C4F4FA49",
+  "anki_guid": "L;Bn52g#40",
+  "upstream_nid": 1793917435451,
+  "status": "raw",
+  "text": "Tiroid hormon sentezinde iyotun tiroglobuline bağlanması ve iyotlanmış tirozinlerin eşleşmesi için {{c1::hidrojen peroksit::Enzim kofaktörü}} gereklidir.",
+  "spot": "Tiroid peroksidaz enzimi, iyodür oksidasyonunu ve organifikasyonu hidrojen peroksit varlığında gerçekleştirir.",
+  "ayirici": [
+   {
+    "terim": "Tiroid peroksidaz",
+    "aciklama": "İyot organifikasyonunu katalizleyen temel tiroid enzimidir."
+   },
+   {
+    "terim": "İyodotironin deiyodinaz",
+    "aciklama": "Periferde T4 hormonunu aktif T3 formuna dönüştürür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::03. Biyoenerjetik, ETZ ve Oksidatif Fosforilasyon::02. Serbest Radikaller, Reaktif Oksijen Türleri ve Antioksidanlar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::10_Endokrin_ve_Üreme_Sistemi_Fizyolojisi::02_Tiroid_Paratiroid_Kalsitonin_ve_D_Vitamini_Fizyolojisi",
+   "tus_king::03_Biyokimya::03_Biyoenerjetik_ETZ_ve_Oksidatif_Fosforilasyon::02_Serbest_Radikaller_Reaktif_Oksijen_Türleri_ve_Antioksidanlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-B9398B66",
+  "anki_guid": "cj|7dV|(+0",
+  "upstream_nid": 1793917466898,
+  "status": "raw",
+  "text": "Glutatyon peroksidaz enziminin yapısında yer alan ve eksikliğinde {{c1::Keşan hastalığı::Klinik tablo / Hastalık}} olarak bilinen miyopatinin görüldüğü eser element {{c2::selenyum::Element}}'dur.",
+  "spot": "Selenyum, glutatyon peroksidazın aktif merkezinde selenosistein amino asidi olarak bulunur.",
+  "ayirici": [
+   {
+    "terim": "Selenyum",
+    "aciklama": "Glutatyon peroksidaz kofaktörü"
+   },
+   {
+    "terim": "Demir",
+    "aciklama": "Katalaz kofaktörü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::03. Biyoenerjetik, ETZ ve Oksidatif Fosforilasyon::02. Serbest Radikaller, Reaktif Oksijen Türleri ve Antioksidanlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::03_Biyoenerjetik_ETZ_ve_Oksidatif_Fosforilasyon::02_Serbest_Radikaller_Reaktif_Oksijen_Türleri_ve_Antioksidanlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-A5F1690C",
+  "anki_guid": "fW%:,*W.F,",
+  "upstream_nid": 1793917466984,
+  "status": "raw",
+  "text": "Mitokondriyal süperoksit dismutaz enziminin kofaktörü {{c1::mangan::Element}}'dur.",
+  "spot": "Mitokondri iç zarı yakınında oluşan reaktif oksijen radikallerini temizleyen SOD enzimi manganez kullanır.",
+  "ayirici": [
+   {
+    "terim": "Manganez (Mn)",
+    "aciklama": "Mitokondriyal süperoksit dismutazın (SOD-2) yapısında bulunan kofaktördür."
+   },
+   {
+    "terim": "Çinko (Zn)",
+    "aciklama": "Sitoplazmik süperoksit dismutazın (SOD-1) yapısında bulunan kofaktördür."
+   }
+  ],
+  "kodlama": "Mitokondriyal SOD = Mn-SOD (M harfleri uyumludur).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::03. Biyoenerjetik, ETZ ve Oksidatif Fosforilasyon::02. Serbest Radikaller, Reaktif Oksijen Türleri ve Antioksidanlar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::02_Hücre_Organelleri_Hücre_İskeleti_ve_Hücre_Döngüsü",
+   "tus_king::03_Biyokimya::03_Biyoenerjetik_ETZ_ve_Oksidatif_Fosforilasyon::02_Serbest_Radikaller_Reaktif_Oksijen_Türleri_ve_Antioksidanlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-B55DC579",
+  "anki_guid": "HWzO@X~Bb!",
+  "upstream_nid": 1793917571856,
+  "status": "raw",
+  "text": "Glutatyon peroksidaz enzimi, {{c1::selenyum::Element}} mineralini kofaktör olarak kullanarak hücreyi oksidatif strese karşı korur.",
+  "spot": "Bu enzim, hidrojen peroksiti su ve oksijene indirgeyerek hücresel hasarı önler.",
+  "ayirici": [
+   {
+    "terim": "Selenofosfat sentetaz",
+    "aciklama": "Selenyum metabolizmasında görevlidir"
+   },
+   {
+    "terim": "Tiyoredoksin redüktaz",
+    "aciklama": "Selenosistein içeren bir diğer enzimdir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::03. Biyoenerjetik, ETZ ve Oksidatif Fosforilasyon::02. Serbest Radikaller, Reaktif Oksijen Türleri ve Antioksidanlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::03_Biyoenerjetik_ETZ_ve_Oksidatif_Fosforilasyon::02_Serbest_Radikaller_Reaktif_Oksijen_Türleri_ve_Antioksidanlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-CF217480",
+  "anki_guid": "nN)U+]k=_|",
+  "upstream_nid": 1793917686272,
+  "status": "raw",
+  "text": "İnsülin direnci olan hastalarda, adipoz dokuda {{c1::lipoliz::Metabolik süreç}} artarak serbest yağ asidi düzeylerinin yükselmesine neden olur.",
+  "spot": "Artan serbest yağ asitleri, kas dokusunda glukoz kullanımını engelleyerek insülin direncini derinleştirir.",
+  "ayirici": [
+   {
+    "terim": "İnsülin",
+    "aciklama": "Lipolizi inhibe eder."
+   },
+   {
+    "terim": "Glukagon",
+    "aciklama": "Lipolizi uyarır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::03. Biyoenerjetik, ETZ ve Oksidatif Fosforilasyon::02. Serbest Radikaller, Reaktif Oksijen Türleri ve Antioksidanlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::03_Biyoenerjetik_ETZ_ve_Oksidatif_Fosforilasyon::02_Serbest_Radikaller_Reaktif_Oksijen_Türleri_ve_Antioksidanlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-4427ACA7",
+  "anki_guid": "QoyVJ#TX[H",
+  "upstream_nid": 1793917721709,
+  "status": "raw",
+  "text": "Su molekülünün dipol karakteri ve yüksek dielektrik sabiti, molekülün {{c1::asimetrik::Moleküler Yapı}} yük dağılımından kaynaklanır.",
+  "spot": "Oksijen atomunun elektronegatifliği, hidrojen atomları ile yaptığı bağlarda elektronların oksijene doğru çekilmesine ve molekülün polar bir yapı kazanmasına neden olur.",
+  "ayirici": [
+   {
+    "terim": "Hidrojen Bağı",
+    "aciklama": "Su moleküllerini bir arada tutan zayıf etkileşim."
+   },
+   {
+    "terim": "Tetrahedral Geometri",
+    "aciklama": "Su molekülündeki atomların uzaydaki dizilimi."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::03. Biyoenerjetik, ETZ ve Oksidatif Fosforilasyon::02. Serbest Radikaller, Reaktif Oksijen Türleri ve Antioksidanlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::03_Biyoenerjetik_ETZ_ve_Oksidatif_Fosforilasyon::02_Serbest_Radikaller_Reaktif_Oksijen_Türleri_ve_Antioksidanlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-BECBA3E9",
+  "anki_guid": "e+*lAu(wJ|",
+  "upstream_nid": 1793917869070,
+  "status": "raw",
+  "text": "Zorunlu anaerob bakteriler, oksijenin toksik etkilerinden korunmak için {{c1::süperoksit dismutaz::Mikroorganizma / Virülans / Tanı}} ve {{c2::katalaz::Mikroorganizma / Virülans / Tanı}} enzimlerinden yoksundur.",
+  "spot": "Anaeroblar oksijenin toksik yan ürünlerini parçalayamadıkları için oksijenli ortamda yaşayamazlar.",
+  "ayirici": [
+   {
+    "terim": "Fakültatif anaeroblar",
+    "aciklama": "Oksijen varlığında da yaşayabilirler."
+   },
+   {
+    "terim": "Mikroaerofiller",
+    "aciklama": "Düşük oksijen konsantrasyonunda yaşarlar."
+   }
+  ],
+  "kodlama": "SOD ve Katalaz yokluğu = Oksijene ölümcül hassasiyet.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::03. Biyoenerjetik, ETZ ve Oksidatif Fosforilasyon::02. Serbest Radikaller, Reaktif Oksijen Türleri ve Antioksidanlar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::02_Hücre_Organelleri_Hücre_İskeleti_ve_Hücre_Döngüsü",
+   "tus_king::03_Biyokimya::03_Biyoenerjetik_ETZ_ve_Oksidatif_Fosforilasyon::02_Serbest_Radikaller_Reaktif_Oksijen_Türleri_ve_Antioksidanlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-2C57EE24",
+  "anki_guid": "gTJYK}VYVK",
+  "upstream_nid": 1793918108563,
+  "status": "raw",
+  "text": "Stafilokokların streptokoklardan ayrımında kullanılan, hidrojen peroksiti parçalayan temel enzim {{c1::Katalaz::Mikroorganizma / Virülans / Tanı}}'dir.",
+  "spot": "Stafilokokları (pozitif) streptokoklardan (negatif) ayırmak için kullanılan en temel ve ilk basamak enzim testidir.",
+  "ayirici": [
+   {
+    "terim": "Koagülaz",
+    "aciklama": "S. aureus'u (pozitif) diğer stafilokoklardan (negatif) ayıran test."
+   },
+   {
+    "terim": "Oksidaz",
+    "aciklama": "Neisseria ve Pseudomonas gibi gram negatifleri tanımlayan enzim testi."
+   }
+  ],
+  "kodlama": "Stafilokok (+) / Streptokok (-) ayrımı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::03. Biyoenerjetik, ETZ ve Oksidatif Fosforilasyon::02. Serbest Radikaller, Reaktif Oksijen Türleri ve Antioksidanlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::03_Biyoenerjetik_ETZ_ve_Oksidatif_Fosforilasyon::02_Serbest_Radikaller_Reaktif_Oksijen_Türleri_ve_Antioksidanlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-4A0267C6",
+  "anki_guid": "x4#l<xYbgJ",
+  "upstream_nid": 1793955481856,
+  "status": "raw",
+  "text": "İskemi-reperfüzyon hasarının temel mekanizması, dokuda biriken {{c1::serbest radikaller::Moleküler Mekanizma}} aracılığıyla hücresel membranların hasar görmesidir.",
+  "spot": "Oksijenin tekrar dokuya girişiyle birlikte aktive olan lökositler ve mitokondriyal disfonksiyon, oksidatif stresi artırır.",
+  "ayirici": [
+   {
+    "terim": "Kreatin kinaz artışı",
+    "aciklama": "Hücresel hasarın biyokimyasal göstergesi"
+   },
+   {
+    "terim": "Kalsiyum yüklenmesi",
+    "aciklama": "Hücre içi homeostazın bozulması"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::03. Biyoenerjetik, ETZ ve Oksidatif Fosforilasyon::02. Serbest Radikaller, Reaktif Oksijen Türleri ve Antioksidanlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::03_Biyoenerjetik_ETZ_ve_Oksidatif_Fosforilasyon::02_Serbest_Radikaller_Reaktif_Oksijen_Türleri_ve_Antioksidanlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-431E6619",
+  "anki_guid": "vm@{!|Emk{",
+  "upstream_nid": 1794004381755,
+  "status": "raw",
+  "text": "Dilate kardiyomiyopati etiyolojisinde besinsel eksikliklerden {{c1::tiamin::Besin}} ve {{c2::selenyum::Besin}} eksikliği önemli rol oynar.",
+  "spot": "Miyokardın enerji metabolizması için gerekli olan kofaktörlerin eksikliği kontraktilite kaybına ve dilatasyona yol açar.",
+  "ayirici": [
+   {
+    "terim": "Beriberi",
+    "aciklama": "Tiamin eksikliği, yüksek debili kalp yetmezliği ve periferik nöropati ile seyreder."
+   },
+   {
+    "terim": "Keshan Hastalığı",
+    "aciklama": "Selenyum eksikliğine bağlı endemik dilate kardiyomiyopati tablosudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::03. Biyoenerjetik, ETZ ve Oksidatif Fosforilasyon::02. Serbest Radikaller, Reaktif Oksijen Türleri ve Antioksidanlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::03_Biyoenerjetik_ETZ_ve_Oksidatif_Fosforilasyon::02_Serbest_Radikaller_Reaktif_Oksijen_Türleri_ve_Antioksidanlar",
+   "tus_king::07_Dahiliye::01_Kardiyoloji::03_Kalp_Yetmezliği_Kardiyomiyopatiler_ve_Sistemik_Hipertansiyon"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-06A76300",
+  "anki_guid": "JV<2({4]C]",
+  "upstream_nid": 1794052492397,
+  "status": "raw",
+  "text": "İskelet kasında uzun süreli ve hafif egzersizlerde temel enerji kaynağı olarak {{c1::serbest yağ asitleri::Fizyolojik mekanizma / Yapı}} ve glikojen oksidatif fosforilasyonla {{c2::aerobik yol::Fizyolojik mekanizma / Yapı}} üzerinden kullanılur.",
+  "spot": "Oksidatif fosforilasyon, uzun süreli egzersizlerde yağ asitlerini kullanarak ATP üretimini sağlar.",
+  "ayirici": [
+   {
+    "terim": "Glikoliz",
+    "aciklama": "Kısa süreli egzersizlerde glikozdan hızlı ATP üretir."
+   },
+   {
+    "terim": "Kreatin fosfat",
+    "aciklama": "İlk saniyelerde en hızlı enerji kaynağıdır."
+   }
+  ],
+  "kodlama": "Uzun süreli = Yağ asidi = Aerobik.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::03. Biyoenerjetik, ETZ ve Oksidatif Fosforilasyon::02. Serbest Radikaller, Reaktif Oksijen Türleri ve Antioksidanlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::03_Biyoenerjetik_ETZ_ve_Oksidatif_Fosforilasyon::02_Serbest_Radikaller_Reaktif_Oksijen_Türleri_ve_Antioksidanlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-6AB669BA",
+  "anki_guid": "y`,8Jr:*;-",
+  "upstream_nid": 1794053373555,
+  "status": "raw",
+  "text": "{{c1::Glutatyon peroksidaz::Enzim / Metabolit / Molekül}}, hidrojen peroksiti suya dönüştürürken {{c2::selenyum::Kofaktör}} mineralini kofaktör olarak kullanır.",
+  "spot": "Glutatyon peroksidaz, selenyum kofaktörü kullanarak hidrojen peroksiti zararsız suya dönüştürür.",
+  "ayirici": [
+   {
+    "terim": "Katalaz",
+    "aciklama": "Hidrojen peroksiti doğrudan su ve oksijene parçalar."
+   },
+   {
+    "terim": "Süperoksit dismutaz",
+    "aciklama": "Süperoksit radikalini peroksite dönüştürür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::03. Biyoenerjetik, ETZ ve Oksidatif Fosforilasyon::02. Serbest Radikaller, Reaktif Oksijen Türleri ve Antioksidanlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::03_Biyoenerjetik_ETZ_ve_Oksidatif_Fosforilasyon::02_Serbest_Radikaller_Reaktif_Oksijen_Türleri_ve_Antioksidanlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-E2B7EB65",
+  "anki_guid": "tw*casTF;f",
+  "upstream_nid": 1794053373560,
+  "status": "raw",
+  "text": "{{c1::Katalaz::Enzim / Metabolit / Molekül}}, yüksek konsantrasyondaki {{c2::hidrojen peroksiti::Molekül}} su ve oksijene parçalayarak detoksifiye eder.",
+  "spot": "Katalaz, yüksek konsantrasyonlu hidrojen peroksiti su ve oksijene parçalayarak hücreyi korur.",
+  "ayirici": [
+   {
+    "terim": "Glutatyon peroksidaz",
+    "aciklama": "Düşük peroksit düzeylerinde daha etkindir."
+   },
+   {
+    "terim": "Miyeloperoksidaz",
+    "aciklama": "Peroksiti hipokloröz asite dönüştürür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::03. Biyoenerjetik, ETZ ve Oksidatif Fosforilasyon::02. Serbest Radikaller, Reaktif Oksijen Türleri ve Antioksidanlar",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::02_Hücre_Organelleri_Hücre_İskeleti_ve_Hücre_Döngüsü",
+   "tus_king::03_Biyokimya::03_Biyoenerjetik_ETZ_ve_Oksidatif_Fosforilasyon::02_Serbest_Radikaller_Reaktif_Oksijen_Türleri_ve_Antioksidanlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-EA17B557",
+  "anki_guid": "f=<1Iw#T5:",
+  "upstream_nid": 1794053385616,
+  "status": "raw",
+  "text": "{{c1::Glutatyon redüktaz::Enzim}}, {{c2::NADPH::Koenzim}} kullanarak okside glutatyonu tekrar redükte forma dönüştürür.",
+  "spot": "Glutatyon redüktaz, NADPH kullanarak okside glutatyonu tekrar redükte forma çevirir.",
+  "ayirici": [
+   {
+    "terim": "G6PD",
+    "aciklama": "NADPH üreten pentoz fosfat yolu enzimidir."
+   },
+   {
+    "terim": "Glutatyon peroksidaz",
+    "aciklama": "Redükte glutatyonu kullanan enzimdir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::03. Biyoenerjetik, ETZ ve Oksidatif Fosforilasyon::02. Serbest Radikaller, Reaktif Oksijen Türleri ve Antioksidanlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::03_Biyoenerjetik_ETZ_ve_Oksidatif_Fosforilasyon::02_Serbest_Radikaller_Reaktif_Oksijen_Türleri_ve_Antioksidanlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-BC782ABB",
+  "anki_guid": "Bx(6@gE2k_",
+  "upstream_nid": 1794053386262,
+  "status": "raw",
+  "text": "{{c1::Fenton reaksiyonu::Enzim / Metabolit / Molekül}}, {{c2::demir::Metal}} iyonları varlığında hidrojen peroksiti en tehlikeli radikal olan hidroksil radikaline dönüştürür.",
+  "spot": "Serbest demir iyonlarının katalizlediği bu reaksiyon, hücresel oksidatif hasarın en önemli kaynağıdır.",
+  "ayirici": [
+   {
+    "terim": "Fenton reaksiyonu",
+    "aciklama": "Hidroksil radikali üretir"
+   },
+   {
+    "terim": "Haber-Weiss reaksiyonu",
+    "aciklama": "Süperoksit ve H2O2 etkileşimi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::03. Biyoenerjetik, ETZ ve Oksidatif Fosforilasyon::02. Serbest Radikaller, Reaktif Oksijen Türleri ve Antioksidanlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::03_Biyoenerjetik_ETZ_ve_Oksidatif_Fosforilasyon::02_Serbest_Radikaller_Reaktif_Oksijen_Türleri_ve_Antioksidanlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-662092E5",
+  "anki_guid": "zGDH0z+%*g",
+  "upstream_nid": 1794053759184,
+  "status": "raw",
+  "text": "Serbest oksijen varlığında yaşayamayan ancak toksik oksijen ürünlerini detoksifiye edemediği için ortamdaki süperoksit radikallerini parçalayacak {{c1::süperoksit dismutaz (SOD)::Mikroorganizma / Virülans / Tanı}} ve {{c2::katalaz enzimleri::Mikroorganizma / Virülans / Tanı}} içermeyen bakteriler zorunlu anaerop olarak sınıflandırılır.",
+  "spot": "Zorunlu anaeroplar, SOD ve katalaz enzimleri eksik olduğu için oksijenli ortamda yaşayamazlar.",
+  "ayirici": [
+   {
+    "terim": "Fakültatif Anaerop",
+    "aciklama": "Oksijenli ve oksijensiz ortamda üreyebilen bakterilerdir."
+   },
+   {
+    "terim": "Mikroaerofil",
+    "aciklama": "Düşük oksijen konsantrasyonunda üreyebilen bakterilerdir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::03. Biyoenerjetik, ETZ ve Oksidatif Fosforilasyon::02. Serbest Radikaller, Reaktif Oksijen Türleri ve Antioksidanlar",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::03_Biyoenerjetik_ETZ_ve_Oksidatif_Fosforilasyon::02_Serbest_Radikaller_Reaktif_Oksijen_Türleri_ve_Antioksidanlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-B3DC26D9",
+  "anki_guid": "p6p*>7x1,e",
+  "upstream_nid": 1794673434005,
+  "status": "raw",
+  "text": "Serbest oksijen radikallerini zararsız hale getiren enzimler arasında {{c1::süperoksit dismutaz::Patolojik bulgu / Gen / Tümör}}, {{c2::katalaz::Patolojik bulgu / Gen / Tümör}} ve {{c3::glutatyon peroksidaz::Patolojik bulgu / Gen / Tümör}} bulunur.",
+  "spot": "Bu enzimler serbest radikalleri nötralize ederek hücresel oksidatif hasarı önler.",
+  "ayirici": [
+   {
+    "terim": "Süperoksit Dismutaz",
+    "aciklama": "Süperoksit radikalini hidrojen perokside çevirir."
+   },
+   {
+    "terim": "Glutatyon Peroksidaz",
+    "aciklama": "Hidrojen peroksidi suya dönüştüren enzim."
+   }
+  ],
+  "kodlama": "Antioksidan savunma = SOD, Katalaz, Glutatyon.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::03. Biyoenerjetik, ETZ ve Oksidatif Fosforilasyon::02. Serbest Radikaller, Reaktif Oksijen Türleri ve Antioksidanlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-385F8CBC",
+  "anki_guid": "QQk<_bPS(c",
+  "upstream_nid": 1794673434080,
+  "status": "raw",
+  "text": "{{c1::Süperoksit dismutaz::Enzim / Metabolit / Molekül}}, {{c2::süperoksit radikali::Enzim / Metabolit / Molekül}}'ni hidrojen peroksit ve oksijene dönüştürerek hücreyi oksidatif hasardan korur.",
+  "spot": "Süperoksit radikallerinin dismutasyon reaksiyonunu katalizleyen temel savunma enzimidir.",
+  "ayirici": [
+   {
+    "terim": "Süperoksit dismutaz",
+    "aciklama": "Süperoksit radikalini temizler"
+   },
+   {
+    "terim": "Glutatyon peroksidaz",
+    "aciklama": "Hidrojen peroksiti temizler"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::03. Biyoenerjetik, ETZ ve Oksidatif Fosforilasyon::02. Serbest Radikaller, Reaktif Oksijen Türleri ve Antioksidanlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-EE95C940",
+  "anki_guid": "G~cp>}Oq<0",
+  "upstream_nid": 1794673434084,
+  "status": "raw",
+  "text": "{{c1::Süperoksit dismutaz::Enzim / Metabolit / Molekül}}, süperoksit radikalini {{c2::hidrojen peroksit::Molekül}} ve oksijene dönüştürerek hücreyi korur.",
+  "spot": "Süperoksit dismutaz, hücrenin ilk savunma hattında yer alan metal içeren bir enzimdir.",
+  "ayirici": [
+   {
+    "terim": "Süperoksit dismutaz",
+    "aciklama": "Bakır, çinko veya mangan içerir"
+   },
+   {
+    "terim": "Hidrojen peroksit",
+    "aciklama": "Katalaz ile parçalanır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::03. Biyoenerjetik, ETZ ve Oksidatif Fosforilasyon::02. Serbest Radikaller, Reaktif Oksijen Türleri ve Antioksidanlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-EE033F9B",
+  "anki_guid": "iO%<TMg_yt",
+  "upstream_nid": 1794673434375,
+  "status": "raw",
+  "text": "Major bir antioksidan olan {{c1::E vitamini::Patolojik bulgu / Gen / Tümör}}, serbest radikallerin neden olduğu lipid peroksidasyonunu engelleyerek hücre membranlarını korur.",
+  "spot": "Hücre membranlarındaki çoklu doymamış yağ asitlerini oksidatif hasardan koruyarak eritrositlerin hemolizini engeller.",
+  "ayirici": [
+   {
+    "terim": "Vitamin C",
+    "aciklama": "Suda çözünen ve E vitaminini rejenere ederek antioksidan kapasiteyi artıran vitamindir."
+   },
+   {
+    "terim": "Selenyum",
+    "aciklama": "Glutatyon peroksidaz enziminin yapısına katılarak E vitamini ile sinerjik çalışan mineraldir."
+   }
+  ],
+  "kodlama": "E vitamini = Eritrosit koruyucu ve En güçlü antioksidan.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::03. Biyoenerjetik, ETZ ve Oksidatif Fosforilasyon::02. Serbest Radikaller, Reaktif Oksijen Türleri ve Antioksidanlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-575A09E3",
+  "anki_guid": "Hx59kv*Z`i",
+  "upstream_nid": 1794673449086,
+  "status": "raw",
+  "text": "Hücre membranındaki çoklu doymamış yağ asitlerini serbest radikallerin oksidatif hasarına karşı koruyan en güçlü {{c1::lipofilik::Antioksidan Özelliği}} antioksidan {{c2::E vitamini::Enzim / Metabolit / Molekül}}'dir.",
+  "spot": "E vitamini (alfa-tokoferol) hücre zarında lipid peroksidasyon zincir reaksiyonunu keserek membran bütünlüğünü korur.",
+  "ayirici": [
+   {
+    "terim": "E Vitamini (Tokoferol)",
+    "aciklama": "Hücre membranındaki lipofilik zincir kırıcı en güçlü antioksidandır."
+   },
+   {
+    "terim": "C Vitamini (Askorbat)",
+    "aciklama": "Hidrofilik antioksidandır, E vitaminini rejenerasyona uğratarak tekrar aktifleştirir."
+   },
+   {
+    "terim": "Glutatyon Peroksidaz",
+    "aciklama": "Hücre içi H2O2'yi suya indirgeyen ve Selenyum içeren antioksidan enzimdir."
+   },
+   {
+    "terim": "Süperoksit Dismutaz (SOD)",
+    "aciklama": "Süperoksit radikalini H2O2 ve oksijene dönüştüren Bakır/Çinko veya Manganezli enzimdir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::03. Biyoenerjetik, ETZ ve Oksidatif Fosforilasyon::02. Serbest Radikaller, Reaktif Oksijen Türleri ve Antioksidanlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

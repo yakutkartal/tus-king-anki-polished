@@ -1,0 +1,622 @@
+[
+ {
+  "id": "TK-DAH-CE786013",
+  "anki_guid": "CMc9TX6(q=",
+  "upstream_nid": 1793891566985,
+  "status": "raw",
+  "text": "Mekanik ventilasyon sırasında intratorasik basıncın artması, venöz dönüşü azaltarak {{c1::Kalp debisi::Fizyolojik parametre}} üzerinde düşürücü etki yapar.",
+  "spot": "Pozitif basınçlı ventilasyon, sağ ventrikül ön yükünü azaltarak kardiyak outputu baskılar.",
+  "ayirici": [
+   {
+    "terim": "Dinamik hiperinflasyon",
+    "aciklama": "Oto-PEEP gelişimi ile ilişkilidir."
+   },
+   {
+    "terim": "Akciğer hasarı",
+    "aciklama": "Volütravma veya barotravma kaynaklıdır."
+   }
+  ],
+  "kodlama": "Pozitif basınç = Venöz dönüşte azalma = Kalp debisinde düşüş.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::09. Halk Sağlığı, Biyoistatistik, Radyoloji, Acil Tıp ve Adli Tıp::02. Radyoloji, Nükleer Tıp, Acil Tıp ve Adli Tıp",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::09_Halk_Sağlığı_Biyoistatistik_Radyoloji_Acil_Tıp_ve_Adli_Tıp::02_Radyoloji_Nükleer_Tıp_Acil_Tıp_ve_Adli_Tıp"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-EB9B301B",
+  "anki_guid": "Q(Y1pXkTL)",
+  "upstream_nid": 1793891799490,
+  "status": "raw",
+  "text": "Safra yollarının fizyolojik sekresyon ve boşalım fonksiyonlarını dinamik olarak değerlendirmek amacıyla kullanılan nükleer tıp yöntemi {{c1::HIDA sintigrafisi::Tanı Yöntemi}} olarak adlandırılır.",
+  "spot": "İminodiasetik asit türevlerinin hepatositler tarafından alınıp safra yollarına atılımının görüntülenmesi.",
+  "ayirici": [
+   {
+    "terim": "MRCP",
+    "aciklama": "Anatomik görüntüleme sağlar, fonksiyonel değildir."
+   },
+   {
+    "terim": "ERCP",
+    "aciklama": "Hem tanısal hem girişimseldir, invazivdir."
+   }
+  ],
+  "kodlama": "Fonksiyonel safra yolu görüntülemesi = HIDA.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::09. Halk Sağlığı, Biyoistatistik, Radyoloji, Acil Tıp ve Adli Tıp::02. Radyoloji, Nükleer Tıp, Acil Tıp ve Adli Tıp",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::09_Halk_Sağlığı_Biyoistatistik_Radyoloji_Acil_Tıp_ve_Adli_Tıp::02_Radyoloji_Nükleer_Tıp_Acil_Tıp_ve_Adli_Tıp"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-2815E5CD",
+  "anki_guid": "pgMx[H&,2_",
+  "upstream_nid": 1793897881011,
+  "status": "raw",
+  "text": "Perinatal ölüm hızı, ölü doğumlar ile yaşamın ilk {{c1::7::Süre}} günündeki ölümlerin toplamının, toplam doğumlara oranlanmasıyla hesaplanır.",
+  "spot": "Perinatal ölüm hızı, gebeliğin son dönemindeki kayıplar ile erken neonatal dönemdeki ölümleri kapsayan bir göstergedir.",
+  "ayirici": [
+   {
+    "terim": "Neonatal ölüm hızı",
+    "aciklama": "İlk 28 gün içindeki ölümleri kapsar."
+   },
+   {
+    "terim": "İnfant ölüm hızı",
+    "aciklama": "İlk 1 yıl içindeki ölümleri kapsar."
+   }
+  ],
+  "kodlama": "Perinatal = Ölü doğum + ilk 7 gün.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::09. Halk Sağlığı, Biyoistatistik, Radyoloji, Acil Tıp ve Adli Tıp::02. Radyoloji, Nükleer Tıp, Acil Tıp ve Adli Tıp",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::09_Halk_Sağlığı_Biyoistatistik_Radyoloji_Acil_Tıp_ve_Adli_Tıp::02_Radyoloji_Nükleer_Tıp_Acil_Tıp_ve_Adli_Tıp"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-D444E6BD",
+  "anki_guid": "Cf(!`>B;(0",
+  "upstream_nid": 1793898175326,
+  "status": "raw",
+  "text": "Temel yaşam desteği algoritmasında ilk adım {{c1::olay yeri güvenliğinin sağlanması::İlk Müdahale}} olarak belirlenmiştir.",
+  "spot": "Kurtarıcı ve hastanın güvenliği, tıbbi müdahaleden önce gelen en temel kuraldır.",
+  "ayirici": [
+   {
+    "terim": "ABCDE yaklaşımı",
+    "aciklama": "Güvenlik sonrası havayolu ve solunum kontrolü."
+   },
+   {
+    "terim": "İleri yaşam desteği",
+    "aciklama": "Güvenlik sonrası ritim analizi."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::09. Halk Sağlığı, Biyoistatistik, Radyoloji, Acil Tıp ve Adli Tıp::02. Radyoloji, Nükleer Tıp, Acil Tıp ve Adli Tıp",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::09_Halk_Sağlığı_Biyoistatistik_Radyoloji_Acil_Tıp_ve_Adli_Tıp::02_Radyoloji_Nükleer_Tıp_Acil_Tıp_ve_Adli_Tıp"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-EB21CF20",
+  "anki_guid": "v.zrF76)qR",
+  "upstream_nid": 1793898671233,
+  "status": "raw",
+  "text": "Demografik dönüşüm sürecinde pandemilerin azalması ve yaşam koşullarının iyileşmesi ile önce ölüm hızları düşer, doğum hızları ise daha geç dönemde azalır; bu nedenle {{c1::eş zamanlı::Klinik tanı / Belirteç / Tedavi}} azalma ifadesi yanlıştır.",
+  "spot": "Nüfus artış hızı, ölüm ve doğum hızları arasındaki farka bağlıdır.",
+  "ayirici": [
+   {
+    "terim": "İlk Aşama",
+    "aciklama": "Yüksek doğum/ölüm hızı"
+   },
+   {
+    "terim": "Son Aşama",
+    "aciklama": "Düşük doğum/ölüm hızı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::09. Halk Sağlığı, Biyoistatistik, Radyoloji, Acil Tıp ve Adli Tıp::02. Radyoloji, Nükleer Tıp, Acil Tıp ve Adli Tıp",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::09_Halk_Sağlığı_Biyoistatistik_Radyoloji_Acil_Tıp_ve_Adli_Tıp::02_Radyoloji_Nükleer_Tıp_Acil_Tıp_ve_Adli_Tıp"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-D1757052",
+  "anki_guid": "ncbdCX2mvb",
+  "upstream_nid": 1793898709174,
+  "status": "raw",
+  "text": "Kardiyak arrestin geri döndürülebilir nedenleri arasında {{c1::hipokinezi::Patofizyolojik Durum}} yer almaz.",
+  "spot": "Kardiyak arrestin geri döndürülebilir nedenleri 4H ve 4T ile kodlanır.",
+  "ayirici": [
+   {
+    "terim": "Hipovolemi",
+    "aciklama": "Arrestin en sık görülen geri döndürülebilir nedenidir."
+   },
+   {
+    "terim": "Hipoksi",
+    "aciklama": "Arrestin en sık görülen ikinci geri döndürülebilir nedenidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::09. Halk Sağlığı, Biyoistatistik, Radyoloji, Acil Tıp ve Adli Tıp::02. Radyoloji, Nükleer Tıp, Acil Tıp ve Adli Tıp",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::09_Halk_Sağlığı_Biyoistatistik_Radyoloji_Acil_Tıp_ve_Adli_Tıp::02_Radyoloji_Nükleer_Tıp_Acil_Tıp_ve_Adli_Tıp"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-8714E3FA",
+  "anki_guid": "P`aR12?%^c",
+  "upstream_nid": 1794049262073,
+  "status": "raw",
+  "text": "Pitüiter apopleksi şüphesi olan hastada acil ameliyat öncesi yapılması gereken en kritik işlem {{c1::kortizol::Klinik spot kavram}} replasmanının sağlanmasıdır.",
+  "spot": "Akut hemoraji gelişen hipofiz adenomlarında acil sıvı-elektrolit desteği ve hemen ardından eksik hormonların yerine konulması hayati önem taşır.",
+  "ayirici": [
+   {
+    "terim": "Diürez",
+    "aciklama": "Tedavi yaklaşımı değildir"
+   },
+   {
+    "terim": "Kardiyak testler",
+    "aciklama": "Öncelikli değildir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::09. Halk Sağlığı, Biyoistatistik, Radyoloji, Acil Tıp ve Adli Tıp::02. Radyoloji, Nükleer Tıp, Acil Tıp ve Adli Tıp",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::09_Halk_Sağlığı_Biyoistatistik_Radyoloji_Acil_Tıp_ve_Adli_Tıp::02_Radyoloji_Nükleer_Tıp_Acil_Tıp_ve_Adli_Tıp"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-AFD829AC",
+  "anki_guid": "cb/rUB:~}8",
+  "upstream_nid": 1794050503639,
+  "status": "raw",
+  "text": "Alma-Ata Bildirgesi'ne göre Temel Sağlık Hizmetleri'nin (TSH) dört ana felsefesinden ikisi {{c1::Sosyal Eşitlik::Klinik spot kavram}} ve {{c2::Öz Sorumluluk::Klinik spot kavram}}'dır.",
+  "spot": "Temel sağlık hizmetleri toplumun her kesimine eşit erişim ve bireysel katılımı esas alır.",
+  "ayirici": [
+   {
+    "terim": "Toplum Katılımı",
+    "aciklama": "Hizmetin planlanmasında halkın aktif rol almasıdır."
+   },
+   {
+    "terim": "Uygun Teknoloji",
+    "aciklama": "Maliyeti düşük ve uygulanabilir yöntemlerin seçilmesidir."
+   }
+  ],
+  "kodlama": "Alma-Ata = Eşitlik ve öz sorumluluk.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::09. Halk Sağlığı, Biyoistatistik, Radyoloji, Acil Tıp ve Adli Tıp::02. Radyoloji, Nükleer Tıp, Acil Tıp ve Adli Tıp",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::09_Halk_Sağlığı_Biyoistatistik_Radyoloji_Acil_Tıp_ve_Adli_Tıp::02_Radyoloji_Nükleer_Tıp_Acil_Tıp_ve_Adli_Tıp"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-4C80E54C",
+  "anki_guid": "q6VuS63mBI",
+  "upstream_nid": 1794050531606,
+  "status": "raw",
+  "text": "Hava kirliliğine bağlı bileşenler arasında insan yaşamını tehdit eden en tehlikeli madde {{c1::Kükürt dioksit (SO2)::Gaz}} olarak kabul edilir.",
+  "spot": "Kükürt dioksit solunum yollarında irritasyon yaparak kronik bronşit ve hava kirliliği ölümlerine yol açar.",
+  "ayirici": [
+   {
+    "terim": "Karbonmonoksit",
+    "aciklama": "Hemoglobine bağlanarak doku hipoksisi yapar."
+   },
+   {
+    "terim": "Azot dioksit",
+    "aciklama": "Akciğer ödemi ve bronşiolit yapar."
+   }
+  ],
+  "kodlama": "SO2 = Hava kirliliğinin en tehlikelisi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::09. Halk Sağlığı, Biyoistatistik, Radyoloji, Acil Tıp ve Adli Tıp::02. Radyoloji, Nükleer Tıp, Acil Tıp ve Adli Tıp",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::09_Halk_Sağlığı_Biyoistatistik_Radyoloji_Acil_Tıp_ve_Adli_Tıp::02_Radyoloji_Nükleer_Tıp_Acil_Tıp_ve_Adli_Tıp"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-D1DA3C1A",
+  "anki_guid": "rq&`gYl3:*",
+  "upstream_nid": 1794050531649,
+  "status": "raw",
+  "text": "İskelet sistemindeki {{c1::metastazlar::Klinik spot kavram}} ve aktif kemik lezyonlarının taranmasında en duyarlı nükleer tıp yöntemi {{c2::Kemik sintigrafisi::Yöntem}} tetkikidir.",
+  "spot": "Osteoblastik aktiviteyi gösteren radyoaktif madde tutulumu ile kemik metastazlarını erken evrede saptar.",
+  "ayirici": [
+   {
+    "terim": "PET-BT",
+    "aciklama": "Metabolik aktiviteyi gösterir, lityik lezyonlarda daha duyarlıdır."
+   },
+   {
+    "terim": "MRG",
+    "aciklama": "Kemik iliği infiltrasyonunu ve yumuşak doku yayılımını en iyi gösterir."
+   }
+  ],
+  "kodlama": "Sintigrafi = Osteoblastik aktivite (yapım) artışı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::09. Halk Sağlığı, Biyoistatistik, Radyoloji, Acil Tıp ve Adli Tıp::02. Radyoloji, Nükleer Tıp, Acil Tıp ve Adli Tıp",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::09_Halk_Sağlığı_Biyoistatistik_Radyoloji_Acil_Tıp_ve_Adli_Tıp::02_Radyoloji_Nükleer_Tıp_Acil_Tıp_ve_Adli_Tıp"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-6764ED0C",
+  "anki_guid": "j0vu3l+&w2",
+  "upstream_nid": 1794050561802,
+  "status": "raw",
+  "text": "Nükleer tıpta en sık kullanılan radyonüklid olan {{c1::Teknesyum-99m::Radyonüklid}}, yaklaşık {{c2::6 saat::Zaman}} yarılanma ömrüne sahip bir gama yayıcıdır.",
+  "spot": "İdeal enerji düzeyi ve kısa yarı ömrü sayesinde radyasyon dozunu minimize eden radyonükliddir.",
+  "ayirici": [
+   {
+    "terim": "İyot-131",
+    "aciklama": "Tedavi edici beta yayıcıdır, yarı ömrü 8 gündür."
+   },
+   {
+    "terim": "Flor-18",
+    "aciklama": "PET görüntülemede kullanılan pozitron yayıcı ajandır."
+   }
+  ],
+  "kodlama": "Tc-99m = 6 saat (6 rakamına odaklan).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::09. Halk Sağlığı, Biyoistatistik, Radyoloji, Acil Tıp ve Adli Tıp::02. Radyoloji, Nükleer Tıp, Acil Tıp ve Adli Tıp",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::09_Halk_Sağlığı_Biyoistatistik_Radyoloji_Acil_Tıp_ve_Adli_Tıp::02_Radyoloji_Nükleer_Tıp_Acil_Tıp_ve_Adli_Tıp"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-CD6C8AD7",
+  "anki_guid": "tW,)s.3*1R",
+  "upstream_nid": 1794050561874,
+  "status": "raw",
+  "text": "Feokromasitoma ve nöroblastoma gibi nöroendokrin tümörlerin görüntülenmesinde en uygun nükleer tıp yöntemi {{c1::I-123 MIBG::Görüntüleme Yöntemi}} sintigrafisidir.",
+  "spot": "MIBG, norepinefrin analoğudur ve sempatik sinir uçları ile kromaffin doku hücreleri tarafından tutulur.",
+  "ayirici": [
+   {
+    "terim": "Tc-99m MIBI",
+    "aciklama": "Miyokard perfüzyonunda kullanılır."
+   },
+   {
+    "terim": "Tc-99m HIDA",
+    "aciklama": "Safra yollarını gösterir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::09. Halk Sağlığı, Biyoistatistik, Radyoloji, Acil Tıp ve Adli Tıp::02. Radyoloji, Nükleer Tıp, Acil Tıp ve Adli Tıp",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::09_Halk_Sağlığı_Biyoistatistik_Radyoloji_Acil_Tıp_ve_Adli_Tıp::02_Radyoloji_Nükleer_Tıp_Acil_Tıp_ve_Adli_Tıp"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-1E6F62C8",
+  "anki_guid": "D{je#CjY[<",
+  "upstream_nid": 1794050636343,
+  "status": "raw",
+  "text": "Karaciğer hemanjiyomlarının manyetik rezonans görüntülemede dinamik fazlarda karakteristik olarak {{c1::periferal kontrastlanma::MRG Bulgusu}} ve {{c2::T2A sekansta hiperintens::MRG Bulgusu}} görünüm sergilemesi beklenir.",
+  "spot": "Damarsal yapıdaki kan havuzları nedeniyle kontrast madde periferden merkeze doğru dolar.",
+  "ayirici": [
+   {
+    "terim": "Hepatosellüler Karsinom",
+    "aciklama": "Arteriyel fazda hızlı kontrastlanıp venöz fazda yıkanır."
+   },
+   {
+    "terim": "Metastaz",
+    "aciklama": "Genellikle hedef tahtası görünümü verir."
+   }
+  ],
+  "kodlama": "Hemanjiom = Periferik dolum + T2'de parlak (ampul).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::09. Halk Sağlığı, Biyoistatistik, Radyoloji, Acil Tıp ve Adli Tıp::02. Radyoloji, Nükleer Tıp, Acil Tıp ve Adli Tıp",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::09_Halk_Sağlığı_Biyoistatistik_Radyoloji_Acil_Tıp_ve_Adli_Tıp::02_Radyoloji_Nükleer_Tıp_Acil_Tıp_ve_Adli_Tıp"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-D2916B25",
+  "anki_guid": "GoCI%nc#Qf",
+  "upstream_nid": 1794050681721,
+  "status": "raw",
+  "text": "Hodgkin lenfoma tanısı almış bir hastada {{c1::hastalık yaygınlığını ve evrelemesini::Klinik Amaç}} belirlemek için en uygun nükleer tıp yöntemi {{c2::F-18 FDG PET-BT::Görüntüleme Yöntemi}}'dir.",
+  "spot": "FDG PET-BT, glikoz metabolizmasını kullanarak lenfoma tutulumlarını ve uzak metastazları yüksek hassasiyetle gösterir.",
+  "ayirici": [
+   {
+    "terim": "Ga-68 DOTATATE",
+    "aciklama": "Nöroendokrin tümörler içindir."
+   },
+   {
+    "terim": "I-123 MIBG",
+    "aciklama": "Feokromositoma içindir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::09. Halk Sağlığı, Biyoistatistik, Radyoloji, Acil Tıp ve Adli Tıp::02. Radyoloji, Nükleer Tıp, Acil Tıp ve Adli Tıp",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::09_Halk_Sağlığı_Biyoistatistik_Radyoloji_Acil_Tıp_ve_Adli_Tıp::02_Radyoloji_Nükleer_Tıp_Acil_Tıp_ve_Adli_Tıp"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-A7D30318",
+  "anki_guid": "wrz]}%iQdL",
+  "upstream_nid": 1794050681746,
+  "status": "raw",
+  "text": "{{c1::Tc-99m MIBI::Radyonüklid Ajan}}, paratiroid adenomları ve {{c2::miyokard perfüzyonu::Klinik Değerlendirme}} incelemelerinde sıklıkla kullanılan bir radyonüklid maddedir.",
+  "spot": "Hücre içi mitokondri yoğunluğuna bağlı olarak tutulum gösteren bir sintigrafi ajanıdır.",
+  "ayirici": [
+   {
+    "terim": "Tc-99m MAA",
+    "aciklama": "Akciğer perfüzyonu içindir."
+   },
+   {
+    "terim": "Tc-99m HIDA",
+    "aciklama": "Hepatobiliyer sistem içindir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::09. Halk Sağlığı, Biyoistatistik, Radyoloji, Acil Tıp ve Adli Tıp::02. Radyoloji, Nükleer Tıp, Acil Tıp ve Adli Tıp",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::09_Halk_Sağlığı_Biyoistatistik_Radyoloji_Acil_Tıp_ve_Adli_Tıp::02_Radyoloji_Nükleer_Tıp_Acil_Tıp_ve_Adli_Tıp"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-53831933",
+  "anki_guid": "N,]I^xcLdf",
+  "upstream_nid": 1794050702687,
+  "status": "raw",
+  "text": "Ölüm sonrası hipostaza bağlı oluşan ölü lekeleri sırt üstü yatan cesetlerde bası gören yerlerde oluşmazken, {{c1::siyanür zehirlenmelerinde koyu pembemsi::Klinik spot kavram}} ve {{c2::potasyum klorat zehirlenmelerinde koyu çikolata renginde::Klinik spot kavram}} izlenir.",
+  "spot": "Ölü lekelerinin rengi kanda bulunan redükte hemoglobin miktarına ve zehirlerin kana etkisine göre değişiklik gösterir.",
+  "ayirici": [
+   {
+    "terim": "Karbonmonoksit zehirlenmesi",
+    "aciklama": "Ölü lekeleri parlak açık kırmızı renktedir"
+   },
+   {
+    "terim": "Donarak ölümler",
+    "aciklama": "Ölü lekeleri açık pembe renktedir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::09. Halk Sağlığı, Biyoistatistik, Radyoloji, Acil Tıp ve Adli Tıp::02. Radyoloji, Nükleer Tıp, Acil Tıp ve Adli Tıp",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::09_Halk_Sağlığı_Biyoistatistik_Radyoloji_Acil_Tıp_ve_Adli_Tıp::02_Radyoloji_Nükleer_Tıp_Acil_Tıp_ve_Adli_Tıp"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-A7114665",
+  "anki_guid": "e9J)8|e?k7",
+  "upstream_nid": 1794051068860,
+  "status": "raw",
+  "text": "Taş bağıntılı renal kolik şüphesiyle başvuran hastalarda tanı ve takip için en uygun görüntüleme yöntemi {{c1::kontrastsız spiral tomografi::Görüntüleme}} seçeneğidir.",
+  "spot": "BT, ürik asit dahil tüm taş türlerini yüksek hassasiyetle ve kontrast madde gerekmeden gösterir.",
+  "ayirici": [
+   {
+    "terim": "DÜS grafi",
+    "aciklama": "Radyolüsent taşları kaçırabilir"
+   },
+   {
+    "terim": "MR",
+    "aciklama": "Taş görüntülemede yetersiz kalır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::09. Halk Sağlığı, Biyoistatistik, Radyoloji, Acil Tıp ve Adli Tıp::02. Radyoloji, Nükleer Tıp, Acil Tıp ve Adli Tıp",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::09_Halk_Sağlığı_Biyoistatistik_Radyoloji_Acil_Tıp_ve_Adli_Tıp::02_Radyoloji_Nükleer_Tıp_Acil_Tıp_ve_Adli_Tıp"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-B61A01CE",
+  "anki_guid": "GGNfDBxY--",
+  "upstream_nid": 1794051556877,
+  "status": "raw",
+  "text": "Aort diseksiyonlarında tip A diseksiyonlar {{c1::asendan aorta::Anatomik Lokalizasyon}} tutulumu ile karakterizedir ve acil cerrahi müdahale gerektirir.",
+  "spot": "Proksimal aortun etkilenmesi aort yetmezliği ve kardiyak tamponad gibi ölümcül komplikasyon riskini katlanarak artırır.",
+  "ayirici": [
+   {
+    "terim": "Tip B Diseksiyon",
+    "aciklama": "Subklaviyan arterin distalinden başlar."
+   },
+   {
+    "terim": "Torasik Aorta",
+    "aciklama": "Sadece inen aortu kapsayabilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::09. Halk Sağlığı, Biyoistatistik, Radyoloji, Acil Tıp ve Adli Tıp::02. Radyoloji, Nükleer Tıp, Acil Tıp ve Adli Tıp",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::09_Halk_Sağlığı_Biyoistatistik_Radyoloji_Acil_Tıp_ve_Adli_Tıp::02_Radyoloji_Nükleer_Tıp_Acil_Tıp_ve_Adli_Tıp"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-E149B651",
+  "anki_guid": "P)wCTjj?Mx",
+  "upstream_nid": 1794051598011,
+  "status": "raw",
+  "text": "Toraks travması olan bir hastada {{c1::tansiyon pnömotoraks::Acil Patoloji}} saptanması durumunda mutlaka {{c2::acil cerrahi girişim::Medikal Yaklaşım}} uygulanmalıdır.",
+  "spot": "Valv mekanizmasıyla artan intraplevral basınç kardiyovasküler kollapsa ve hızla ölüme yol açar.",
+  "ayirici": [
+   {
+    "terim": "Sternum kırığı",
+    "aciklama": "Mediastinal komplikasyon yoksa acil cerrahi gerektirmez"
+   },
+   {
+    "terim": "Pulmoner kontüzyon",
+    "aciklama": "Medikal takip edilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::09. Halk Sağlığı, Biyoistatistik, Radyoloji, Acil Tıp ve Adli Tıp::02. Radyoloji, Nükleer Tıp, Acil Tıp ve Adli Tıp",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::09_Halk_Sağlığı_Biyoistatistik_Radyoloji_Acil_Tıp_ve_Adli_Tıp::02_Radyoloji_Nükleer_Tıp_Acil_Tıp_ve_Adli_Tıp"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-7A89BF57",
+  "anki_guid": "EDb{4W1@DT",
+  "upstream_nid": 1794051613295,
+  "status": "raw",
+  "text": "Toraks içinde sürekli biriken havanın mediasteni sağlam tarafa itmesiyle venöz dönüşü bozan duruma {{c1::tansiyon pnömotoraks::Klinik Tablo}} denir ve acil dekompresyon gerektirir.",
+  "spot": "Valv mekanizması nedeniyle plevral boşluğa giren hava dışarı çıkamaz, intraplevral basınç pozitifleşir ve mediastinal şift gelişir.",
+  "ayirici": [
+   {
+    "terim": "Masif hemotoraks",
+    "aciklama": "Plevral boşlukta kan birikmesidir."
+   },
+   {
+    "terim": "Şilotoraks",
+    "aciklama": "Plevral boşlukta lenfatik sıvı toplanmasıdır."
+   },
+   {
+    "terim": "Flatter",
+    "aciklama": "Mediastinal hareket ile karakterizedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::09. Halk Sağlığı, Biyoistatistik, Radyoloji, Acil Tıp ve Adli Tıp::02. Radyoloji, Nükleer Tıp, Acil Tıp ve Adli Tıp",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::09_Halk_Sağlığı_Biyoistatistik_Radyoloji_Acil_Tıp_ve_Adli_Tıp::02_Radyoloji_Nükleer_Tıp_Acil_Tıp_ve_Adli_Tıp"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-D265187D",
+  "anki_guid": "D`C,lcrA@6",
+  "upstream_nid": 1794052022074,
+  "status": "raw",
+  "text": "Kalbin organize elektriksel aktivitesine rağmen sol ventrikül pompalama yapamaması durumu {{c1::nabızsız elektriksel aktivite::Kardiyak Acil}} olarak tanımlanır.",
+  "spot": "Mekanik kontraktilitenin kaybolduğu ancak EKG'de elektriksel ritmin izlendiği durumlardır.",
+  "ayirici": [
+   {
+    "terim": "Hipoglisemi",
+    "aciklama": "Nabızsız elektriksel aktivite nedenidir."
+   },
+   {
+    "terim": "Hiperglisemi",
+    "aciklama": "Nabızsız elektriksel aktivite nedeni değildir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::09. Halk Sağlığı, Biyoistatistik, Radyoloji, Acil Tıp ve Adli Tıp::02. Radyoloji, Nükleer Tıp, Acil Tıp ve Adli Tıp",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::09_Halk_Sağlığı_Biyoistatistik_Radyoloji_Acil_Tıp_ve_Adli_Tıp::02_Radyoloji_Nükleer_Tıp_Acil_Tıp_ve_Adli_Tıp"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-8707C094",
+  "anki_guid": "KJTnn1o2Z_",
+  "upstream_nid": 1794052022126,
+  "status": "raw",
+  "text": "Kardiyak arrest tedavisinde geri döndürülebilir nedenler arasında yer alan {{c1::kardiyak tamponat::Klinik spot kavram}} perikardiyal boşlukta sıvı birikimi ile karakterizedir.",
+  "spot": "Kalbin doluşunu engelleyerek kardiyak debiyi sıfırlar ve nabızsız elektriksel aktiviteye neden olur.",
+  "ayirici": [
+   {
+    "terim": "Tansiyon pnömotoraks",
+    "aciklama": "Venöz dönüşü engelleyerek arrest yapar."
+   },
+   {
+    "terim": "Pulmoner emboli",
+    "aciklama": "Sağ ventrikül çıkışını tıkayarak arrest oluşturur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::11_Kucuk_Stajlar::09. Halk Sağlığı, Biyoistatistik, Radyoloji, Acil Tıp ve Adli Tıp::02. Radyoloji, Nükleer Tıp, Acil Tıp ve Adli Tıp",
+  "upstream_tags": [
+   "tus_king::11_Kucuk_Stajlar::09_Halk_Sağlığı_Biyoistatistik_Radyoloji_Acil_Tıp_ve_Adli_Tıp::02_Radyoloji_Nükleer_Tıp_Acil_Tıp_ve_Adli_Tıp"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

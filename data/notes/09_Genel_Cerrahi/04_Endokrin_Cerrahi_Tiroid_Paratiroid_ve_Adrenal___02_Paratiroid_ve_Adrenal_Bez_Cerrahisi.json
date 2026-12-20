@@ -1,0 +1,1349 @@
+[
+ {
+  "id": "TK-DAH-11F021F0",
+  "anki_guid": "A7JNaT7a/1",
+  "upstream_nid": 1793888674960,
+  "status": "raw",
+  "text": "Karaciğerin en sık görülen primer malign tümörü {{c1::hepatoselüler karsinom::Malignite}} iken, karaciğerde en sık rastlanan tümörler metastazlardır.",
+  "spot": "Portal dolaşım nedeniyle GİS maligniteleri (kolon vb.) en sık karaciğere metastaz yapar.",
+  "ayirici": [
+   {
+    "terim": "Adenom",
+    "aciklama": "Oral kontraseptif kullanımıyla ilişkili benign tümör"
+   },
+   {
+    "terim": "Hemanjiyom",
+    "aciklama": "Karaciğerin en sık benign tümörü"
+   }
+  ],
+  "kodlama": "Primer = HCC, Genel = Metastaz",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::02. Paratiroid ve Adrenal Bez Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::02_Paratiroid_ve_Adrenal_Bez_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-7208C463",
+  "anki_guid": "G9492>iFq<",
+  "upstream_nid": 1793889850646,
+  "status": "raw",
+  "text": "Kalsiyum metabolizmasının düzenlenmesinde kemik, böbrek, ince bağırsak, paratiroid bez ve tiroid bez rol alırken, {{c1::pankreas::Pediatrik sendrom / Bulgular}} bu süreçte doğrudan birincil düzenleyici değildir.",
+  "spot": "PTH, D vitamini ve kalsitonin ekseni.",
+  "ayirici": [
+   {
+    "terim": "Karaciğer",
+    "aciklama": "D vitamininin 25-hidroksilasyonunda görevlidir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::02. Paratiroid ve Adrenal Bez Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::02_Paratiroid_ve_Adrenal_Bez_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-5BB98EE4",
+  "anki_guid": "d_&2bY)9ur",
+  "upstream_nid": 1793897490972,
+  "status": "raw",
+  "text": "Hipotalamik disfonksiyon veya yetersizlik sonucu gelişen tiroid hormon eksikliği {{c1::tersiyer::Sınıflandırma}} hipotiroidizm olarak tanımlanır.",
+  "spot": "TRH (Tirotropin Salgılatıcı Hormon) eksikliği TSH ve dolayısıyla T3/T4 üretimini düşürür.",
+  "ayirici": [
+   {
+    "terim": "Primer Hipotiroidizm",
+    "aciklama": "Tiroid bezinin kendisinde hasar"
+   },
+   {
+    "terim": "Sekonder Hipotiroidizm",
+    "aciklama": "Hipofiz kaynaklı TSH eksikliği"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::02. Paratiroid ve Adrenal Bez Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::02_Paratiroid_ve_Adrenal_Bez_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-9E182040",
+  "anki_guid": "L9,*YIGk:,",
+  "upstream_nid": 1793897635159,
+  "status": "raw",
+  "text": "Primer hiperparatiroidizmde serum kalsiyumu yüksek, fosfat düşük ve {{c1::klor::Elektrolit}} düzeyi genellikle yüksek izlenir.",
+  "spot": "PTH'ın proksimal tübülde bikarbonat ve fosfat emilimini inhibe etmesi sonucunda renal tübüler asidoz tablosu oluşur ve serum klor/fosfat oranı 33'ün üzerine çıkar.",
+  "ayirici": [
+   {
+    "terim": "Primer hiperparatiroidizm",
+    "aciklama": "PTH yüksekliğine bağlı hiperkalsiyemi, hipofosfatemi ve hiperkloremik metabolik asidoz ile seyreder."
+   },
+   {
+    "terim": "Sekonder hiperparatiroidizm",
+    "aciklama": "Kronik böbrek yetmezliğine bağlı hipokalsiyemi ve hiperfosfatemiyi düzeltmek için PTH'ın kompansatuar artışıdır."
+   },
+   {
+    "terim": "Maligniteye bağlı hiperkalsiyemi",
+    "aciklama": "PTHrP salınımı veya kemik metastazına bağlı gelişir; serum kalsiyumu yüksek ancak baskılanmış PTH seviyesi görülür."
+   }
+  ],
+  "kodlama": "Primer Hiperparatiroidizm = Yüksek Kalsiyum + Düşük Fosfat + Yüksek Klor (Klor/Fosfat > 33)!",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::02. Paratiroid ve Adrenal Bez Cerrahisi",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::02_Paratiroid_ve_Adrenal_Bez_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-9ABCBF67",
+  "anki_guid": "z%Eq`O-9SN",
+  "upstream_nid": 1793897759978,
+  "status": "raw",
+  "text": "Adrenal insidentalomaların fonksiyonel olup olmadığını değerlendirmek için rutin olarak istenmemesi gereken test {{c1::spot idrarda kortizol::Laboratuvar Testi}} düzeyidir.",
+  "spot": "Adrenal korteks fonksiyonlarını değerlendirmek için 1 mg deksametazon supresyon testi altın standarttır.",
+  "ayirici": [
+   {
+    "terim": "Metanefrin",
+    "aciklama": "Feokromositoma taraması için kullanılır"
+   },
+   {
+    "terim": "Plazma Aldosteron/Renin",
+    "aciklama": "Primer hiperaldosteronizm taraması"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::02. Paratiroid ve Adrenal Bez Cerrahisi",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::02_Paratiroid_ve_Adrenal_Bez_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-FE48029B",
+  "anki_guid": "q^)Upm#%G2",
+  "upstream_nid": 1793897760028,
+  "status": "raw",
+  "text": "Attenüe familyal adenomatöz polipozis sendromunda APC mutasyonu görülme oranı %85'ten {{c1::daha düşük::Oran}} olarak bildirilmektedir.",
+  "spot": "Attenüe formlarda mutasyonlar genellikle APC geninin farklı bölgelerinde veya MYH geninde saptanır.",
+  "ayirici": [
+   {
+    "terim": "FAP",
+    "aciklama": "Otozomal dominant geçişli"
+   },
+   {
+    "terim": "HNPCC",
+    "aciklama": "Endometriyum kanseri ile birliktelik gösterir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::02. Paratiroid ve Adrenal Bez Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::02_Paratiroid_ve_Adrenal_Bez_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-B45889DE",
+  "anki_guid": "y&m(TNa!I&",
+  "upstream_nid": 1793898599094,
+  "status": "raw",
+  "text": "Portal hipertansiyonda gelişen portosistemik kollateral yollar arasında {{c1::paraumblikal venler::Klinik tanı / Belirteç / Tedavi}}, {{c2::koroner ven::Ven / Venöz sinüs}}, {{c3::Sappey venleri::Klinik tanı / Belirteç / Tedavi}} ve {{c4::Retzius venleri::Klinik tanı / Belirteç / Tedavi}} yer alırken, {{c5::Riolan arkı::Vasküler Yapı}} bu sistemin bir parçası değildir.",
+  "spot": "Riolan arkı, mezenterik dolaşımda kollateral bir damar yapısıdır.",
+  "ayirici": [
+   {
+    "terim": "Portosistemik Kollateral",
+    "aciklama": "Portal sistem ile sistemik venöz sistem arasındaki bağlantıdır."
+   },
+   {
+    "terim": "Riolan Arkı",
+    "aciklama": "Superior ve inferior mezenterik arterleri bağlar."
+   }
+  ],
+  "kodlama": "Riolan = Mezenterik",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::02. Paratiroid ve Adrenal Bez Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::02_Paratiroid_ve_Adrenal_Bez_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-4EF78CD7",
+  "anki_guid": "E7$L]dv9&^",
+  "upstream_nid": 1793914915417,
+  "status": "raw",
+  "text": "Zollinger-Ellison sendromunda, gastrin salgılayan tümör nedeniyle parietal hücreler sürekli uyarılır ve {{c1::hiperplazi::Fizyolojik mekanizma / Yapı}} gelişir.",
+  "spot": "Aşırı gastrin salgısı, parietal hücreleri sürekli uyararak mide asit salgılayan mukozada büyüme ve ülsere yol açar.",
+  "ayirici": [
+   {
+    "terim": "Pernisiyöz Anemi",
+    "aciklama": "Parietal hücre harabiyeti sonucu atrofi ve aklorhidri görülür."
+   },
+   {
+    "terim": "Gastrit",
+    "aciklama": "Helicobacter pylori enfeksiyonu veya inflamasyona bağlı mukoza hasardır."
+   }
+  ],
+  "kodlama": "Gastrinoma = Parietal hücre hiperplazisi ve peptik ülserler.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::02. Paratiroid ve Adrenal Bez Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::02_Paratiroid_ve_Adrenal_Bez_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-8A629BC6",
+  "anki_guid": "gogqBB8IFa",
+  "upstream_nid": 1794005371795,
+  "status": "raw",
+  "text": "Aç kemik sendromu, {{c1::paratiroid adenomu::Klinik tanı / Belirteç / Tedavi}} cerrahisi sonrası, {{c2::kalsiyum ve fosfatın::İyon}} kemik dokusuna hızla depolanmasıyla oluşur.",
+  "spot": "Postoperatif dönemde paratiroid hormonun ani düşüşü osteoblastik aktiviteyi baskın kılar.",
+  "ayirici": [
+   {
+    "terim": "Hipokalsemi",
+    "aciklama": "Sendromun temel laboratuvar bulgusudur."
+   },
+   {
+    "terim": "Hipofosfatemi",
+    "aciklama": "Kemik depolanması sonucu gelişir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::02. Paratiroid ve Adrenal Bez Cerrahisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::09_Endokrin_Sistem_Patolojisi::01_Hipofiz_Tiroid_Tiroiditler_Karsinomlar_ve_Paratiroid_Patolojisi",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::02_Paratiroid_ve_Adrenal_Bez_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-83AD2929",
+  "anki_guid": "r)Xk@F=pb-",
+  "upstream_nid": 1794012331613,
+  "status": "raw",
+  "text": "Genel popülasyonda hiperkalseminin en sık nedeni {{c1::primer hiperparatiroidizm::Cerrahi patoloji / Yaklaşım}} iken, hastanede yatan hastalarda en sık neden {{c2::maligniteler::Cerrahi patoloji / Yaklaşım}} olmaktadır.",
+  "spot": "Ambulatuar hastalar ile yatan hastalar arasında hiperkalsemi etiyolojisi farklılık gösterir.",
+  "ayirici": [
+   {
+    "terim": "Sarkoidoz",
+    "aciklama": "Granülomatöz hastalıklar grubunda yer alır"
+   },
+   {
+    "terim": "Süt-alkali sendromu",
+    "aciklama": "Aşırı antiasit kullanımına bağlı gelişir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::02. Paratiroid ve Adrenal Bez Cerrahisi",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::02_Paratiroid_ve_Adrenal_Bez_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-E53CEDB9",
+  "anki_guid": "jjwPoH!q$a",
+  "upstream_nid": 1794012331618,
+  "status": "raw",
+  "text": "Maligniteye bağlı humoral hiperkalsemi tablosunda tümör tarafından salgılanan {{c1::PTH protein::Cerrahi patoloji / Yaklaşım}} (PTHrP) aşırı osteoklastik aktiviteye yol açar.",
+  "spot": "Paratiroid hormon peptid salgılayan solid tümörler (özellikle skuamöz hücreli karsinomlar) kalsiyum yüksekliğine sebep olur.",
+  "ayirici": [
+   {
+    "terim": "Skuamöz hücreli kanser",
+    "aciklama": "PTHrP salınımının en sık görüldüğü kanser türüdür"
+   },
+   {
+    "terim": "Multipl miyelom",
+    "aciklama": "Kemik metastazı ile hiperkalsemi yapar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::02. Paratiroid ve Adrenal Bez Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::02_Paratiroid_ve_Adrenal_Bez_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-4C4AE2DA",
+  "anki_guid": "uQ-n!A@Zz4",
+  "upstream_nid": 1794013201763,
+  "status": "raw",
+  "text": "Atipik duktal hiperplazi tanısı alan olgularda kanser riskinin yüksek olması nedeniyle sonraki uygun yaklaşım biyopsi alanının {{c1::cerrahi eksizyonu::Fizyolojik mekanizma / Yapı}} şeklinde planlanmalıdır.",
+  "spot": "Atipik duktal hiperplazi odaklarında %20-30 oranında eşlik eden in situ veya invaziv duktal karsinom bulunabilmesi nedeniyle körlemesine takip yerine eksizyon gerekir.",
+  "ayirici": [
+   {
+    "terim": "Total mastektomi",
+    "aciklama": "Her olguda ilk seçenek değildir."
+   },
+   {
+    "terim": "Radyoterapi",
+    "aciklama": "İnvaziv veya in situ kanser kesinleşmeden adjuvan olarak uygulanmaz."
+   }
+  ],
+  "kodlama": "Atipik duktal hiperplazi cerrahi eksizyon kuralı",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::02. Paratiroid ve Adrenal Bez Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::02_Paratiroid_ve_Adrenal_Bez_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-BCAB91E0",
+  "anki_guid": "IHlZYg]QA0",
+  "upstream_nid": 1794013321860,
+  "status": "raw",
+  "text": "Ağır sistemik hastalıklarda görülen, periferik tiroid hormon dönüşümünün bozulduğu tablo {{c1::ötiroid hasta sendromu::Cerrahi patoloji / Yaklaşım}} olarak adlandırılır.",
+  "spot": "Non-tiroidal hastalık sendromunda T3 düşer, rT3 artar ancak TSH normal veya düşük sınırlarda kalır.",
+  "ayirici": [
+   {
+    "terim": "Ötiroid Hasta Sendromu",
+    "aciklama": "Periferik hormon dönüşüm bozukluğu"
+   },
+   {
+    "terim": "Hashimoto Tiroiditi",
+    "aciklama": "Otoimmün tiroid yetmezliği"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::02. Paratiroid ve Adrenal Bez Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::02_Paratiroid_ve_Adrenal_Bez_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-3E63EEED",
+  "anki_guid": "E8YB:;&~&(",
+  "upstream_nid": 1794013351615,
+  "status": "raw",
+  "text": "Tek bir hiperfonksiyonel nodülün hormon salgılamasına bağlı hipertiroidi tablosu {{c1::toksik adenom::Cerrahi patoloji / Yaklaşım}} veya diğer adıyla {{c2::Plummer hastalığı::Klinik tablo / Hastalık}} olarak bilinir.",
+  "spot": "Otonom adenom dışındaki parankim sıklıkla baskılanmış TSH nedeniyle atrofik seyreder.",
+  "ayirici": [
+   {
+    "terim": "Graves",
+    "aciklama": "Diffüz tutulum gösterir."
+   },
+   {
+    "terim": "Multinodüler guatr",
+    "aciklama": "Çok sayıda odaklar içerir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::02. Paratiroid ve Adrenal Bez Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::02_Paratiroid_ve_Adrenal_Bez_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-61E08174",
+  "anki_guid": "pOIUsxGF$J",
+  "upstream_nid": 1794013351619,
+  "status": "raw",
+  "text": "Hipofiz kaynaklı hormon yetersizliğine bağlı gelişen hipotiroidi tablosu {{c1::sekonder hipotiroidizm::Cerrahi patoloji / Yaklaşım}} olarak adlandırılırken, kökeni {{c2::hipotalamus::Cerrahi patoloji / Yaklaşım}} olanlar tersiyerdir.",
+  "spot": "Geri bildirim mekanizmaları ve trofik hormon eksiklikleri tablonun seviyesini belirler.",
+  "ayirici": [
+   {
+    "terim": "Primer hipotiroidizm",
+    "aciklama": "Artmış TSH ile karakterizedir."
+   },
+   {
+    "terim": "Tiroid hormon direnci",
+    "aciklama": "Tersiyer nedenlerdendir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::02. Paratiroid ve Adrenal Bez Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::02_Paratiroid_ve_Adrenal_Bez_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-624FF8DF",
+  "anki_guid": "DmZ1a1j]6~",
+  "upstream_nid": 1794013921772,
+  "status": "raw",
+  "text": "Hipertiroidi tanısı alan bir hastada cerrahi hazırlık aşamasında tiroid hiperaktivitesinin kontrolünü sağlamak amacıyla {{c1::Wolff-Chaikoff::Cerrahi patoloji / Yaklaşım}} etkisinden faydalanılarak {{c2::Propiltiourasil / Sodyum iyodür::Cerrahi patoloji / Yaklaşım}} tedavisi uygulanır.",
+  "spot": "Yüksek doz iyodür uygulaması tiroid hormon sentezini geçici olarak durdurarak akut tiroid bezini opere edilebilir hâle getirir.",
+  "ayirici": [
+   {
+    "terim": "Lugol solüsyonu",
+    "aciklama": "Cerrahi öncesi glandı küçültür"
+   },
+   {
+    "terim": "Tiroid atardamarı ligasyonu",
+    "aciklama": "Akut iskemiyi önler"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::02. Paratiroid ve Adrenal Bez Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::02_Paratiroid_ve_Adrenal_Bez_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-904AF517",
+  "anki_guid": "EtG%L,sru?",
+  "upstream_nid": 1794013921814,
+  "status": "raw",
+  "text": "Multipl endokrin neoplazi tip 1 hastalığında en erken ve en sık görülen paratiroid patolojisi {{c1::paratiroid hiperplazisi::Cerrahi patoloji / Yaklaşım}} durumudur.",
+  "spot": "MEN-1 hastalarında tüm paratiroid bezlerini tutan adenomatöz hiperplazi tablosu sıklıkla gelişir.",
+  "ayirici": [
+   {
+    "terim": "Paratiroid karsinomu",
+    "aciklama": "Çok nadir görülür"
+   },
+   {
+    "terim": "Soliter adenom",
+    "aciklama": "Sporadik vakalarda en sıktır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::02. Paratiroid ve Adrenal Bez Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::02_Paratiroid_ve_Adrenal_Bez_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-E5143A11",
+  "anki_guid": "e9Y9I]VW^s",
+  "upstream_nid": 1794013921823,
+  "status": "raw",
+  "text": "Primer hiperparatiroidi hastalarında radyolojik olarak en spesifik kemik bulgusu falankslarda görülen {{c1::subperiostal kemik resorpsiyonu::Radyolojik Bulgulu}} tablosudur.",
+  "spot": "Artmış PTH etkisi kemik yıkımını artırarak karakteristik iskelet bulgularının ortaya çıkmasına yol açar.",
+  "ayirici": [
+   {
+    "terim": "Osteoklastik brown tümör",
+    "aciklama": "Nadir bir komplikasyondur"
+   },
+   {
+    "terim": "Tuz biber kafatası",
+    "aciklama": "İleri dönemde izlenir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::02. Paratiroid ve Adrenal Bez Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::02_Paratiroid_ve_Adrenal_Bez_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-09960AC5",
+  "anki_guid": "E5m9c}+z4b",
+  "upstream_nid": 1794013960008,
+  "status": "raw",
+  "text": "Primer hiperparatiroidizm tanısında {{c1::Klor / Fosfat::Oran}} oranının {{c2::33::Sayı}} değerinden büyük olması oldukça spesifik ve tanısaldır.",
+  "spot": "Paratiroid hormonunun fosfatürik etkisi, serum klor/fosfat oranının yükselmesine neden olan temel mekanizmadır.",
+  "ayirici": [
+   {
+    "terim": "FHH",
+    "aciklama": "Kalsiyum/kreatinin klirens oranı 0.01'den düşüktür."
+   },
+   {
+    "terim": "Primer Hiperparatiroidizm",
+    "aciklama": "Kalsiyum/kreatinin klirens oranı 0.02'den yüksektir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::02. Paratiroid ve Adrenal Bez Cerrahisi",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::02_Paratiroid_ve_Adrenal_Bez_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-8AC1673B",
+  "anki_guid": "yGe9K>c^~R",
+  "upstream_nid": 1794013960013,
+  "status": "raw",
+  "text": "Primer hiperparatiroidizmde görülen asit-baz bozukluğu {{c1::hafif hiperkloremik metabolik asidoz::Bozukluk}} şeklindedir.",
+  "spot": "PTH'nın proksimal tübülde bikarbonat geri emilimini azaltması, hiperkloremik metabolik asidoza yol açar.",
+  "ayirici": [
+   {
+    "terim": "RTA Tip 2",
+    "aciklama": "Proksimal tübül defekti ile bikarbonat kaybı yaşanır."
+   },
+   {
+    "terim": "Primer Hiperparatiroidizm",
+    "aciklama": "PTH etkisiyle gelişen hafif asidoz tablosudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::02. Paratiroid ve Adrenal Bez Cerrahisi",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::02_Paratiroid_ve_Adrenal_Bez_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-0E87B4F2",
+  "anki_guid": "kUyzg}fM+T",
+  "upstream_nid": 1794013960017,
+  "status": "raw",
+  "text": "Primer hiperparatiroidizm vakalarının yaklaşık %85-90'ından {{c1::paratiroid adenomu::Cerrahi patoloji / Yaklaşım}} sorumluyken, %10-15 vakada {{c2::bez hiperplazisi::Anatomik yapı / Boşluk}} görülür.",
+  "spot": "Tek bez tutulumu adenom, tüm bezlerin büyümesi ise hiperplazi olarak tanımlanır.",
+  "ayirici": [
+   {
+    "terim": "Adenom",
+    "aciklama": "Genellikle tek bez tutulumu ile karakterize benign neoplazidir."
+   },
+   {
+    "terim": "Hiperplazi",
+    "aciklama": "Tüm bezlerin büyümesi ile seyreden genetik yatkınlıklı tablodur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::02. Paratiroid ve Adrenal Bez Cerrahisi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::09_Endokrin_Sistem_Patolojisi::01_Hipofiz_Tiroid_Tiroiditler_Karsinomlar_ve_Paratiroid_Patolojisi",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::02_Paratiroid_ve_Adrenal_Bez_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-7894F3FF",
+  "anki_guid": "c_nXF]l3hr",
+  "upstream_nid": 1794013960022,
+  "status": "raw",
+  "text": "Primer hiperparatiroidizmde kemik kaybı özellikle {{c1::kortikal::Kemik Tipi}} kemikte belirgindir ve en sık {{c2::distal radius::Anatomik Bölge}} ile femur boynunda saptanır.",
+  "spot": "PTH osteoklastik aktiviteyi uyararak kortikal kemik rezorpsiyonunu artırır.",
+  "ayirici": [
+   {
+    "terim": "Trabeküler kemik",
+    "aciklama": "Genellikle korunur veya daha az etkilenir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::02. Paratiroid ve Adrenal Bez Cerrahisi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::01_Kemikler_Osteoloji::01_Üst_Ekstremite_Kemikleri",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::02_Paratiroid_ve_Adrenal_Bez_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-FAEDCAFF",
+  "anki_guid": "FQg`^hY&_o",
+  "upstream_nid": 1794013960027,
+  "status": "raw",
+  "text": "Asemptomatik primer hiperparatiroidizmde cerrahi endikasyon için hastanın yaşının {{c1::50::Sayı}} altında olması yeterli bir kriterdir.",
+  "spot": "Genç hastalarda uzun dönem komplikasyon riskini azaltmak için cerrahi tedavi öncelikli tercih edilir.",
+  "ayirici": [
+   {
+    "terim": "Osteoporoz",
+    "aciklama": "T-skoru -2.5 altı cerrahi endikasyondur."
+   },
+   {
+    "terim": "Genç yaş",
+    "aciklama": "50 yaş altı asemptomatik olsa bile cerrahi endikasyondur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::02. Paratiroid ve Adrenal Bez Cerrahisi",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::02_Paratiroid_ve_Adrenal_Bez_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-D1ADCBFF",
+  "anki_guid": "A9_S4`-kuF",
+  "upstream_nid": 1794013960031,
+  "status": "raw",
+  "text": "Asemptomatik primer hiperparatiroidizmde serum kalsiyum düzeyinin normalin üst sınırından {{c1::1 mg/dL::Miktar}} daha yüksek olması mutlak cerrahi endikasyondur.",
+  "spot": "Serum kalsiyumunun belirgin yüksekliği, hedef organ hasarını önlemek adına cerrahi müdahale gerektirir.",
+  "ayirici": [
+   {
+    "terim": "FHH",
+    "aciklama": "Kalsiyum yüksekliği asemptomatiktir, cerrahi gerekmez."
+   },
+   {
+    "terim": "Primer Hiperparatiroidizm",
+    "aciklama": "Kalsiyum >1 mg/dL yüksekliği cerrahi endikasyondur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::02. Paratiroid ve Adrenal Bez Cerrahisi",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::02_Paratiroid_ve_Adrenal_Bez_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-18015511",
+  "anki_guid": "Bs:dWh4@M7",
+  "upstream_nid": 1794013960036,
+  "status": "raw",
+  "text": "Asemptomatik hastada kemik mineral dansitesinde {{c1::T-skoru::Ölçüm}} değerinin herhangi bir bölgede {{c2::-2.5::Sayı}} altında olması cerrahi gerektirir.",
+  "spot": "Kemik mineral yoğunluğunun düşüklüğü, paratiroid hormonunun kemik yıkımını artırdığının klinik göstergesidir.",
+  "ayirici": [
+   {
+    "terim": "Osteopeni",
+    "aciklama": "T-skoru -1 ile -2.5 arasındadır."
+   },
+   {
+    "terim": "Osteoporoz",
+    "aciklama": "T-skoru -2.5 altındadır, cerrahi endikasyondur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::02. Paratiroid ve Adrenal Bez Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::02_Paratiroid_ve_Adrenal_Bez_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-2102F7A4",
+  "anki_guid": "qpD,),xagS",
+  "upstream_nid": 1794013960041,
+  "status": "raw",
+  "text": "Paratiroid adenomlarının lokalizasyonunda en güvenilir ve duyarlı yöntem {{c1::Tc-99m Sestamibi sintigrafisi::Görüntüleme}} olup, {{c2::SPECT::Teknik}} ile birleştirildiğinde ektopik bezleri daha iyi gösterir.",
+  "spot": "Sestamibi, mitokondri yoğunluğu fazla olan paratiroid adenomlarında yüksek tutulum gösterir.",
+  "ayirici": [
+   {
+    "terim": "USG",
+    "aciklama": "Yüzeyel bezleri gösterir, ektopik bezlerde yetersizdir."
+   },
+   {
+    "terim": "Sestamibi",
+    "aciklama": "Ektopik bezleri ve mediastinal yerleşimi göstermede üstündür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::02. Paratiroid ve Adrenal Bez Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::02_Paratiroid_ve_Adrenal_Bez_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-EC67CECC",
+  "anki_guid": "k!e5Y@<ak3",
+  "upstream_nid": 1794013960045,
+  "status": "raw",
+  "text": "Paratirodektomi sonrası kalsiyumun hiç düşmemesi {{c1::persistan::Durum}} hiperparatiroidizm, 6 aylık normokalsemiden sonra tekrar yükselmesi {{c2::rekürens::Durum}} olarak tanımlanır.",
+  "spot": "Cerrahi sonrası kalsiyumun düşmemesi, adenomun çıkarılamadığını veya ektopik bez varlığını gösterir.",
+  "ayirici": [
+   {
+    "terim": "Persistan",
+    "aciklama": "Ameliyat sonrası kalsiyumun hiç düşmemesidir."
+   },
+   {
+    "terim": "Rekürens",
+    "aciklama": "6 ay normokalsemi sonrası kalsiyumun tekrar yükselmesidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::02. Paratiroid ve Adrenal Bez Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::02_Paratiroid_ve_Adrenal_Bez_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-373B553D",
+  "anki_guid": "vAm`k~:.Wn",
+  "upstream_nid": 1794013960074,
+  "status": "raw",
+  "text": "Multipl endokrin neoplazi tip-1 (MEN-1) sendromunda en sık görülen endokrin tümör {{c1::paratiroid tümörü::Cerrahi patoloji / Yaklaşım}} olup genellikle {{c2::multiglandüler::Tutulum}} özellik gösterir.",
+  "spot": "MEN-1 sendromunda paratiroid bezleri genellikle hiperplazik olup tüm bezler tutulur.",
+  "ayirici": [
+   {
+    "terim": "MEN-2A",
+    "aciklama": "Medüller tiroid kanseri ve feokromositoma ile birliktedir."
+   },
+   {
+    "terim": "MEN-1",
+    "aciklama": "Paratiroid, pankreas ve hipofiz tümörleri ile birliktedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::02. Paratiroid ve Adrenal Bez Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::02_Paratiroid_ve_Adrenal_Bez_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-A8C926AF",
+  "anki_guid": "v5Gp2g/M=Y",
+  "upstream_nid": 1794013960084,
+  "status": "raw",
+  "text": "Primer hiperparatiroidizmde {{c1::kalsiyum / kreatinin klerens::Oran}} oranının {{c2::0.02::Sayı}} üzerinde olması tanıyı destekler.",
+  "spot": "Kalsiyum/kreatinin klirens oranı, FHH ile primer hiperparatiroidizmi ayırmada kullanılır.",
+  "ayirici": [
+   {
+    "terim": "FHH",
+    "aciklama": "Oran 0.01'den düşüktür."
+   },
+   {
+    "terim": "Primer Hiperparatiroidizm",
+    "aciklama": "Oran 0.02'den yüksektir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::02. Paratiroid ve Adrenal Bez Cerrahisi",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::02_Paratiroid_ve_Adrenal_Bez_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-E2CD0490",
+  "anki_guid": "wOUsblnB6q",
+  "upstream_nid": 1794013992047,
+  "status": "raw",
+  "text": "Akut adrenal krizde kortizol eksikliği {{c1::hipoglisemi::Laboratuvar}}'ye, aldosteron eksikliği ise {{c2::hiperpotasemi::Laboratuvar}} ve hiponatremiye yol açar.",
+  "spot": "Aldosteron eksikliği, potasyumun atılamamasına ve sodyumun kaybedilmesine neden olur.",
+  "ayirici": [
+   {
+    "terim": "Addison Krizi",
+    "aciklama": "Kortizol ve aldosteron eksikliği ile seyreder."
+   },
+   {
+    "terim": "Conn Sendromu",
+    "aciklama": "Aldosteron fazlalığı ile hipertansiyon ve hipokalemi yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::02. Paratiroid ve Adrenal Bez Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::02_Paratiroid_ve_Adrenal_Bez_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-B23C68A5",
+  "anki_guid": "NW;vJ&zR[n",
+  "upstream_nid": 1794013992051,
+  "status": "raw",
+  "text": "Primer hiperaldosteronizmde (Conn) {{c1::hipernatremi::Elektrolit}} ve {{c2::hipopotasemi::Elektrolit}} ile birlikte plazma renin düzeyi baskılanmış olarak saptanır.",
+  "spot": "Aldosteron fazlalığı sodyumu tutar, potasyumu atar ve renin salgısını baskılar.",
+  "ayirici": [
+   {
+    "terim": "Cushing Sendromu",
+    "aciklama": "Hipertansiyon ve hipokalemiye ek olarak glukoz intoleransı görülür."
+   },
+   {
+    "terim": "Renal Arter Stenozu",
+    "aciklama": "Renin düzeyi yüksek seyreder, aldosteron sekonder artmıştır."
+   }
+  ],
+  "kodlama": "Conn = Hiper-Na, Hipo-K, Düşük Renin.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::02. Paratiroid ve Adrenal Bez Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::02_Paratiroid_ve_Adrenal_Bez_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-46E8DCFF",
+  "anki_guid": "wVcqV4!yxe",
+  "upstream_nid": 1794013992055,
+  "status": "raw",
+  "text": "Primer hiperaldosteronizm tanısında {{c1::plazma aldosteron / plazma renin::Oran}} oranının {{c2::25-30::Değer}} üzerinde olması tanısal değer taşır.",
+  "spot": "Renin düşük, aldosteron yüksek olduğu için bu oran belirgin şekilde yükselir.",
+  "ayirici": [
+   {
+    "terim": "Tanısal Oran",
+    "aciklama": "PAC/PRA > 25-30"
+   },
+   {
+    "terim": "En sık neden",
+    "aciklama": "Aldosteronoma (Adenom)"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::02. Paratiroid ve Adrenal Bez Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::02_Paratiroid_ve_Adrenal_Bez_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-59294287",
+  "anki_guid": ")47jsAdV_",
+  "upstream_nid": 1794013992065,
+  "status": "raw",
+  "text": "Hormonal olarak inaktif adrenal kitlelerde cerrahi (adrenalektomi) sınırı genellikle {{c1::4 cm::Boyut}} ve üzeri olarak kabul edilir.",
+  "spot": "Fonksiyonel olmayan adrenal kitlelerde 4 cm üzerindeki lezyonlar malignite riski nedeniyle çıkarılır.",
+  "ayirici": [
+   {
+    "terim": "Adrenal Adenom",
+    "aciklama": "Genellikle 4 cm altı, lipid zengini ve homojendir."
+   },
+   {
+    "terim": "Adrenal Karsinom",
+    "aciklama": "Genellikle 4 cm üstü, heterojen ve invazivdir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::02. Paratiroid ve Adrenal Bez Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::02_Paratiroid_ve_Adrenal_Bez_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-E0416F3D",
+  "anki_guid": "nkcb}nOQ@[",
+  "upstream_nid": 1794013992069,
+  "status": "raw",
+  "text": "Adrenal kitlelerde hipertansif kriz riskini önlemek için {{c1::feokromositoma::Cerrahi patoloji / Yaklaşım}} dışlanmadan {{c2::ince iğne aspirasyon biyopsisi::İşlem}} yapılması kesinlikle kontrendikedir.",
+  "spot": "Feokromositoma şüphesinde biyopsi, katekolamin deşarjı ile hipertansif krize yol açar.",
+  "ayirici": [
+   {
+    "terim": "Adrenal Adenom",
+    "aciklama": "Biyopsi gerekirse güvenle yapılabilir, kriz riski yoktur."
+   },
+   {
+    "terim": "Metastatik Kitle",
+    "aciklama": "Biyopsi tanıda yardımcıdır, feo dışlanmış olmalıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::02. Paratiroid ve Adrenal Bez Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::02_Paratiroid_ve_Adrenal_Bez_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-619D42D3",
+  "anki_guid": "O}cKUbHYJ~",
+  "upstream_nid": 1794013992080,
+  "status": "raw",
+  "text": "Adrenal insidentaloma takibinde, kitlenin 1 yıl içinde {{c1::1 cm::Boyut}}'den fazla büyümesi cerrahi {{c2::adrenalektomi::İşlem}} endikasyonudur.",
+  "spot": "Hızlı büyüme malignite lehine bir bulgudur ve hormonal inaktif olsa bile cerrahi gerektirir.",
+  "ayirici": [
+   {
+    "terim": "Takip",
+    "aciklama": "3-6 ayda bir görüntüleme"
+   },
+   {
+    "terim": "Cerrahi kriteri",
+    "aciklama": ">1 cm/yıl büyüme"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::02. Paratiroid ve Adrenal Bez Cerrahisi",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::02_Paratiroid_ve_Adrenal_Bez_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-D17348A4",
+  "anki_guid": "F7+]K!w1[E",
+  "upstream_nid": 1794014021393,
+  "status": "raw",
+  "text": "Endojen Cushing sendromunun en sık rastlanan nedeni {{c1::ACTH salgılayan hipofiz adenomu::Cerrahi patoloji / Yaklaşım}} olarak saptanır.",
+  "spot": "Hipofiz adenomu, ACTH aşırı salgısı ile adrenal korteksi sürekli uyarır.",
+  "ayirici": [
+   {
+    "terim": "Ektopik ACTH",
+    "aciklama": "Küçük hücreli akciğer kanseri gibi odaklardan salgılanır."
+   },
+   {
+    "terim": "Adrenal Adenom",
+    "aciklama": "ACTH bağımsız, doğrudan kortizol salgılar."
+   }
+  ],
+  "kodlama": "Cushing hastalığı = Hipofiz kaynaklı ACTH.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::02. Paratiroid ve Adrenal Bez Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::02_Paratiroid_ve_Adrenal_Bez_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-13C7EA8F",
+  "anki_guid": "OaZcl.9Q*,",
+  "upstream_nid": 1794014021398,
+  "status": "raw",
+  "text": "Bilgisayarlı tomografide rastlantısal olarak saptanan adrenal kitlelerin (insidentaloma) en sık nedeni {{c1::non-fonksiyonel adenom::Cerrahi patoloji / Yaklaşım}} tipidir.",
+  "spot": "Adrenal insidentaloma vakalarının çoğu benign, non-fonksiyonel adenomlardan oluşur.",
+  "ayirici": [
+   {
+    "terim": "Feokromositoma",
+    "aciklama": "İnsidentalomaların %5'ini oluşturur, mutlaka dışlanmalıdır."
+   },
+   {
+    "terim": "Adrenal Karsinom",
+    "aciklama": "Nadirdir, genellikle büyük ve invazivdir."
+   }
+  ],
+  "kodlama": "İnsidentaloma = Çoğu sessiz adenom.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::02. Paratiroid ve Adrenal Bez Cerrahisi",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN",
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::02_Paratiroid_ve_Adrenal_Bez_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-3F8C2BCC",
+  "anki_guid": "o.UXYPX4,B",
+  "upstream_nid": 1794014736059,
+  "status": "raw",
+  "text": "Karsinoid sendrom şüphesi bulunan hastaların idrar tetkiklerinde tanı doğrulaması amacıyla en güvenilir olarak {{c1::5-hidroksiindolasetik asit (5-HIAA)::Biyokimyasal Test}} düzeyine bakılır.",
+  "spot": "Serotoninin metabolik son ürünü olan bu molekül idrarla yüksek oranlarda atılmaktadır.",
+  "ayirici": [
+   {
+    "terim": "İdrar Metanefrin",
+    "aciklama": "Feokromositoma tanısında kullanılır"
+   },
+   {
+    "terim": "İdrar Vanilmandilik Asit",
+    "aciklama": "Nöral crest tümörlerinde bakılır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::02. Paratiroid ve Adrenal Bez Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::02_Paratiroid_ve_Adrenal_Bez_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-B400BAC4",
+  "anki_guid": "oY+7Y<;s^z",
+  "upstream_nid": 1794014851612,
+  "status": "raw",
+  "text": "Ülseratif kolitte cerrahi tedavi için en sık karşılaşılan endikasyon medikal {{c1::tedaviye direnç veya başarısızlık::Klinik Durum}} iken, Crohn hastalığında ise en sık cerrahi endikasyon {{c2::obstrüksiyon::Klinik Durum}} durumudur.",
+  "spot": "İki önemli inflamatuvar barsak hastalığının cerrahiye gidiş yolları ve primer mekanizmaları farklılık gösterir.",
+  "ayirici": [
+   {
+    "terim": "Ülseratif Kolit",
+    "aciklama": "Medikal direnç ve toksik megakolon"
+   },
+   {
+    "terim": "Crohn Hastalığı",
+    "aciklama": "Obstrüksiyon ve fistül"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::02. Paratiroid ve Adrenal Bez Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::02_Paratiroid_ve_Adrenal_Bez_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-38FF88B2",
+  "anki_guid": "CCBoBj;cY[",
+  "upstream_nid": 1794015061806,
+  "status": "raw",
+  "text": "Ailevi adenomatöz polipozis (FAP) hastalarında kolon dışı tutulumlar arasında en sık görülen oküler bulgu {{c1::konjenital bilateral retina pigment epitel hipertrofisi::Kolon Dışı Bulgudur}}, endokrin sistemde ise sıklıkla {{c2::adrenal adenomlar / kitleler::Kolon Dışı Bulgudur}} izlenir.",
+  "spot": "FAP, adenomatöz poliplerin yanı sıra çok sayıda ekstraintestinal bulgu ve malignite riski barındırır.",
+  "ayirici": [
+   {
+    "terim": "Desmoid tümör",
+    "aciklama": "Karın duvarı ve mezenterde görülen benign fibrotik kitlelerdir.<n>• Osteom: Mandibula ve kafatasında sıktır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::02. Paratiroid ve Adrenal Bez Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::02_Paratiroid_ve_Adrenal_Bez_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-73478234",
+  "anki_guid": "oFPF:W8`EA",
+  "upstream_nid": 1794015331624,
+  "status": "raw",
+  "text": "Amip apsesi tedavisinde primer etkili olan ilaç {{c1::metronidazol::Antiparaziter İlaç}} olup hem intestinal hem hepatik fazı kontrol altına alır.",
+  "spot": "Entamoeba histolytica trofozoitlerine karşı doku düzeyinde etkili sistemik antiparaziter ajandır.",
+  "ayirici": [
+   {
+    "terim": "Mebendazol",
+    "aciklama": "Kist hidatik tedavisinde kullanılır"
+   },
+   {
+    "terim": "Klindamisin",
+    "aciklama": "Anaerobik piyojenik abse ek tedavisi"
+   },
+   {
+    "terim": "Metisilin",
+    "aciklama": "Gram pozitif kok tedavisi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::02. Paratiroid ve Adrenal Bez Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::02_Paratiroid_ve_Adrenal_Bez_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-2728A3B0",
+  "anki_guid": "D40nB)FY_H",
+  "upstream_nid": 1794040418470,
+  "status": "raw",
+  "text": "Ultrasonografide duvarında karakteristik mikrokistler saptanan {{c1::adenomiyomatozis::Cerrahi patoloji / Yaklaşım}} lezyonlarında boyut {{c2::1 cm altı::Ölçü parametresi}} ve asemptomatik ise tedavi olmaksızın USG ile takip edilir.",
+  "spot": "Adenomiyomatozis, safra kesesi duvarında mikrokistlerle karakterize benign bir hiperplastik durumdur.",
+  "ayirici": [
+   {
+    "terim": "Porselen safra kesesi",
+    "aciklama": "Kalsifikasyon ile giden malignite riski yüksek durumdur."
+   },
+   {
+    "terim": "Kolesterol polibi",
+    "aciklama": "Safra kesesi duvarında lipid birikimidir."
+   }
+  ],
+  "kodlama": "Mikrokist = Adenomiyomatozis.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::02. Paratiroid ve Adrenal Bez Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::02_Paratiroid_ve_Adrenal_Bez_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-CE2B55E2",
+  "anki_guid": "B$+7xvqwI/",
+  "upstream_nid": 1794040556430,
+  "status": "raw",
+  "text": "Akut pankreatit etiyolojisinde yer almayan, pankreas inflamasyonuna yol açması beklenmeyen endokrin ve metabolik bozukluklar {{c1::Hipertiroidi::Cerrahi patoloji / Yaklaşım}} ve {{c2::Hiperürisemi::Metabolik durum}}'dur.",
+  "spot": "Hiperparatiroidi (hiperkalsemi üzerinden) pankreatit yaparken hipertiroidi veya ürik asit yüksekliği (hiperürisemi) pankreatit etiyolojisinde tanımlanmamıştır.",
+  "ayirici": [
+   {
+    "terim": "Pankreatit Yapanlar",
+    "aciklama": "Hiperkalsemi, Hiperlipidemi (Tip 1, 2, 5), Alkol."
+   },
+   {
+    "terim": "Pankreatit YAPMAYANLAR",
+    "aciklama": "Hipertiroidi, Hiperürisemi, Hipokalsemi (etken olarak)."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::02. Paratiroid ve Adrenal Bez Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::02_Paratiroid_ve_Adrenal_Bez_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-FD8EB417",
+  "anki_guid": "Q|/A1mu-)w",
+  "upstream_nid": 1794041591636,
+  "status": "raw",
+  "text": "Primer peritonit tanısını doğrulamada altın standart yöntem parasentez asit sıvısında {{c1::nötrofil sayısının 250/mm3 üzerinde::Laboratuvar eşik değeri}} olması ve kültürde tek suş üremesidir.",
+  "spot": "Nötrofil >250/mm³ monobakteriyel üreme ile birleştiğinde spontan bakteriyel peritoniti sekonder peritonitlerden ayırır.",
+  "ayirici": [
+   {
+    "terim": "Nötrofil >250/mm³ + Monomikrobiyal",
+    "aciklama": "Primer (Spontan) Peritonit"
+   },
+   {
+    "terim": "Polimikrobiyal + Yüksek Lökosit",
+    "aciklama": "Sekonder (Perforasyona bağlı) Peritonit"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::02. Paratiroid ve Adrenal Bez Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::02_Paratiroid_ve_Adrenal_Bez_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-40CF271D",
+  "anki_guid": "p*Zu}[*$,|",
+  "upstream_nid": 1794042572424,
+  "status": "raw",
+  "text": "Steroid kullanım geçmişi olan hastalarda perioperatif strese karşı olası anormal adrenal yanıtı önlemek ve hipotalamik-pitüiter-adrenal aksın durumunu belirlemek için {{c1::HPAA baskılanması::Endokrinoloji}} varlığı sorgulanmalıdır; baskılanma olmayanlarda {{c2::aynı dozun sürdürülmesi::Tedavi Yaklaşımı}} önerilir.",
+  "spot": "Süreden bağımsız olarak düşük doz steroid kullanan veya 3 haftadan kısa süreli kullananlarda tedavi kesilmeden devam edilir.",
+  "ayirici": [
+   {
+    "terim": "Baskılanma Yoksa",
+    "aciklama": "Aynı doz glukokortikoid sürdürülür"
+   },
+   {
+    "terim": "Baskılanma Varsa",
+    "aciklama": "Stres dozu hidrokortizon verilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::02. Paratiroid ve Adrenal Bez Cerrahisi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::04_Endokrin_Cerrahi_Tiroid_Paratiroid_ve_Adrenal::02_Paratiroid_ve_Adrenal_Bez_Cerrahisi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-68E66342",
+  "anki_guid": "uEFuX{EqY.",
+  "upstream_nid": 1794673425213,
+  "status": "raw",
+  "text": "Primer hiperparatiroidinin genel popülasyonda en sık nedeni tek bir bezin hastalandığı {{c1::paratiroid adenomu::Cerrahi patoloji / Yaklaşım}} tablosudur.",
+  "spot": "Olguların yüzde seksen ila doksanında tek paratiroid bezinde gelişen benign neoplazm sorumludur.",
+  "ayirici": [
+   {
+    "terim": "Paratiroid hiperplazisi",
+    "aciklama": "Çoklu bez tutulumu yapar"
+   },
+   {
+    "terim": "Paratiroid karsinomu",
+    "aciklama": "Yüzde birin altındadır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::02. Paratiroid ve Adrenal Bez Cerrahisi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-FE16EAA6",
+  "anki_guid": "MeHF,0HU_8",
+  "upstream_nid": 1794673425647,
+  "status": "raw",
+  "text": "Primer hiperparatiroidizmde en duyarlı görüntüleme yöntemi {{c1::Tc99m sestamibi::Görüntüleme}} sintigrafisidir.",
+  "spot": "Adenomatöz dokunun radyoaktif maddeyi tutması esasına dayanır.",
+  "ayirici": [
+   {
+    "terim": "Ultrasonografi",
+    "aciklama": "Anatomik lokalizasyon için kullanılır."
+   },
+   {
+    "terim": "BT",
+    "aciklama": "İkinci basamak görüntülemedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::02. Paratiroid ve Adrenal Bez Cerrahisi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-F037BDA3",
+  "anki_guid": "x:8mA5FhWK",
+  "upstream_nid": 1794673444533,
+  "status": "raw",
+  "text": "Kolanjiyokarsinom sınıflamasında sağ ve sol sekonder intrahepatik duktusların her ikisinin de tümör tarafından tutulması {{c1::Tip 4::Bismuth tipi}} olarak sınıflandırılır.",
+  "spot": "Bismuth-Corlette sınıflaması cerrahi rezektabiliteyi belirlemede kritik öneme sahiptir.",
+  "ayirici": [
+   {
+    "terim": "Tip 1",
+    "aciklama": "Bifurkasyona ulaşmamıştır."
+   },
+   {
+    "terim": "Tip 3a",
+    "aciklama": "Sadece sağ sekonder duktus tutulmuştur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::04. Endokrin Cerrahi (Tiroid, Paratiroid ve Adrenal)::02. Paratiroid ve Adrenal Bez Cerrahisi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

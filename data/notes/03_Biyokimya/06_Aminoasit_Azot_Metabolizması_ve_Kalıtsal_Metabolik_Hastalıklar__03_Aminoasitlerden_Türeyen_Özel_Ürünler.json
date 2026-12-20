@@ -1,0 +1,534 @@
+[
+ {
+  "id": "TK-BIY-1C0DC128",
+  "anki_guid": "O/Hyj5HQvF",
+  "upstream_nid": 1793898233883,
+  "status": "raw",
+  "text": "Cockroft-Gault formülü ile glomerüler filtrasyon hızı tahmin edilirken hastanın {{c1::yaş, cinsiyet ve serum kreatinin::Parametre}} değerleri kullanılır.",
+  "spot": "Kas kütlesi ve yaşa bağlı kreatinin üretimindeki değişimleri hesaba katar.",
+  "ayirici": [
+   {
+    "terim": "GFR",
+    "aciklama": "Böbrek süzme kapasitesidir"
+   },
+   {
+    "terim": "Albümin",
+    "aciklama": "Formülde doğrudan yer almaz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::03. Aminoasitlerden Türeyen Özel Ürünler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::03_Aminoasitlerden_Türeyen_Özel_Ürünler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-012F4244",
+  "anki_guid": "plhZ<Fu8$~",
+  "upstream_nid": 1793898389431,
+  "status": "raw",
+  "text": "S-adenozilmetionin (SAM), metilasyon reaksiyonlarında metil verici olarak görev yapar; kreatin sentezinde guanidinoasetatı {{c1::kreatin::Molekül}}'e dönüştürür.",
+  "spot": "SAM, biyolojik metilasyonların en aktif donörüdür.",
+  "ayirici": [
+   {
+    "terim": "Histamin",
+    "aciklama": "Histidinden sentezlenir"
+   },
+   {
+    "terim": "L-DOPA",
+    "aciklama": "Tirozinden sentezlenir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::03. Aminoasitlerden Türeyen Özel Ürünler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::03_Aminoasitlerden_Türeyen_Özel_Ürünler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-E02A6D21",
+  "anki_guid": "n;5U:iuB-t",
+  "upstream_nid": 1793898731953,
+  "status": "raw",
+  "text": "S-adenozilmetionin (SAM), metil grubu vericisi olarak kullanılır; ancak homosisteinden homosistin sentezinde {{c1::kullanılmaz::Metabolik Süreç}}.",
+  "spot": "SAM; epinefrin, melatonin ve kreatin sentezinde metil donörüdür.",
+  "ayirici": [
+   {
+    "terim": "Norepinefrin -> Epinefrin",
+    "aciklama": "SAM gerektirir"
+   },
+   {
+    "terim": "Fosfatidiletanolamin -> Fosfatidilkolin",
+    "aciklama": "SAM gerektirir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::03. Aminoasitlerden Türeyen Özel Ürünler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::03_Aminoasitlerden_Türeyen_Özel_Ürünler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-177EF156",
+  "anki_guid": "D4Qxz,-p.W",
+  "upstream_nid": 1793916810269,
+  "status": "raw",
+  "text": "Tirozin hidroksilaz enzimi, katekolaminlerin yüksek konsantrasyonu ile {{c1::feedback inhibisyon::Regülasyon}} mekanizması üzerinden baskılanır.",
+  "spot": "Katekolamin sentezinin hız kısıtlayıcı basamağı, son ürünlerin artışıyla kendi üretimini durdurur.",
+  "ayirici": [
+   {
+    "terim": "Fenilalanin Hidroksilaz",
+    "aciklama": "Fenilalanini tirozine dönüştüren ve eksikliğinde PKU gelişen enzimdir."
+   },
+   {
+    "terim": "Dopamin Beta-Hidroksilaz",
+    "aciklama": "Dopamini norepinefrine dönüştüren ve C vitamini gerektiren enzimdir."
+   }
+  ],
+  "kodlama": "Tirozin Hidroksilaz = Katekolamin sentezinin hız kısıtlayıcı basamağı",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::03. Aminoasitlerden Türeyen Özel Ürünler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::03_Aminoasitlerden_Türeyen_Özel_Ürünler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-6B9E3454",
+  "anki_guid": "xBsd:*SO+T",
+  "upstream_nid": 1793917435568,
+  "status": "raw",
+  "text": "Triptofandan serotonin sentezinde {{c1::tetrahidrobiyopterin::Kofaktör}} gereklidir.",
+  "spot": "Triptofan hidroksilaz enzimi, serotonin sentezinin ilk ve hız kısıtlayıcı basamağında tetrahidrobiyopterin kullanır.",
+  "ayirici": [
+   {
+    "terim": "Tetrahidrobiyopterin (BH4)",
+    "aciklama": "Triptofan ve tirozin hidroksilaz enzimlerinin ortak kofaktörüdür."
+   },
+   {
+    "terim": "Piridoksal fosfat (PLP)",
+    "aciklama": "Amino asitlerin dekarboksizasyon reaksiyonlarında kullanılan kofaktördür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::03. Aminoasitlerden Türeyen Özel Ürünler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::03_Aminoasitlerden_Türeyen_Özel_Ürünler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-34E72087",
+  "anki_guid": "gi/,q_1!CA",
+  "upstream_nid": 1793917482450,
+  "status": "raw",
+  "text": "Tirozin amino asidinden sentezlenen {{c1::katekolaminler::Enzim / Metabolit / Molekül}}, adrenal medullada depolanır ve sinirsel uyarı ile salınır.",
+  "spot": "Tirozin hidroksilaz enzimi, katekolamin sentezindeki hız kısıtlayıcı basamağı katalize eder.",
+  "ayirici": [
+   {
+    "terim": "Dopamin",
+    "aciklama": "Tirozin türevi"
+   },
+   {
+    "terim": "Epinefrin",
+    "aciklama": "Adrenal medulla ürünü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::03. Aminoasitlerden Türeyen Özel Ürünler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::03_Aminoasitlerden_Türeyen_Özel_Ürünler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-048C9BD1",
+  "anki_guid": "i20jP#-Uz0",
+  "upstream_nid": 1793917592385,
+  "status": "raw",
+  "text": "Katekolaminlerin inaktivasyonunda görev alan {{c1::monoamin oksidaz (MAO)::Enzim}} ve {{c2::katekol-O-metiltransferaz (KOMT)::Enzim / Metabolit / Molekül}} enzimleri, nihai ürün olarak {{c3::vanilmandelik asit (VMA)::Metabolit}} oluşumuna yol açar.",
+  "spot": "Katekolaminler MAO ve KOMT enzimleri ile parçalanarak idrarda VMA olarak atılır.",
+  "ayirici": [
+   {
+    "terim": "HVA",
+    "aciklama": "Dopamin yıkım ürünü olup feokromositomada VMA ile birlikte artar."
+   },
+   {
+    "terim": "Metanefrinler",
+    "aciklama": "Katekolaminlerin metillenmiş ara ürünleri olup tanısal değeri yüksektir."
+   }
+  ],
+  "kodlama": "VMA = Vanil (vanilya) + Mandelik (badem) kokulu idrar atığı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::03. Aminoasitlerden Türeyen Özel Ürünler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::03_Aminoasitlerden_Türeyen_Özel_Ürünler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-A95BFF9A",
+  "anki_guid": "Bn&]KA{rF*",
+  "upstream_nid": 1793917592417,
+  "status": "raw",
+  "text": "İdrarda VMA ve katekolamin analizi için örnek toplama sürecinde, idrarın {{c1::pH::Kimyasal Parametre}} değerinin {{c2::asidik::Kimyasal Özellik}} tutulması, analitlerin stabilitesi için zorunludur.",
+  "spot": "İdrar pH'ının 3'ün altında tutulması, katekolaminlerin oksidasyonunu ve bozunmasını engeller.",
+  "ayirici": [
+   {
+    "terim": "Hidroklorik asit",
+    "aciklama": "pH düşürücü koruyucu"
+   },
+   {
+    "terim": "VMA",
+    "aciklama": "Stabilite için asidik ortam şart"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::03. Aminoasitlerden Türeyen Özel Ürünler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::03_Aminoasitlerden_Türeyen_Özel_Ürünler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-AFECC803",
+  "anki_guid": "u*Pe*U^L6}",
+  "upstream_nid": 1793917592482,
+  "status": "raw",
+  "text": "Katekolamin sentez yolunda {{c1::tetrahidrobiyopterin::Kofaktör}}, tirozin hidroksilaz enzimi için vazgeçilmez bir kofaktördür.",
+  "spot": "Tirozin hidroksilaz enzimi katekolamin sentezinde tetrahidrobiyopterini kofaktör olarak kullanır.",
+  "ayirici": [
+   {
+    "terim": "Fenilalanin hidroksilaz",
+    "aciklama": "BH4 kullanan diğer önemli hidroksilasyon enzimidir."
+   },
+   {
+    "terim": "Triptofan hidroksilaz",
+    "aciklama": "Serotonin sentezinde BH4 bağımlı çalışır."
+   }
+  ],
+  "kodlama": "BH4 eksikliği = Fenilketonüri + Katekolamin/Serotonin eksikliği.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::03. Aminoasitlerden Türeyen Özel Ürünler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::03_Aminoasitlerden_Türeyen_Özel_Ürünler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-86E03773",
+  "anki_guid": "r{=x%q=7$",
+  "upstream_nid": 1793960763200,
+  "status": "raw",
+  "text": "Nitrik oksit (NO) sentezi, {{c1::L-arginin::Amino asit}} amino asidinin {{c2::nitrik oksit sentaz (NOS)::Enzim}} enzimi tarafından oksidasyonu ile gerçekleşir.",
+  "spot": "NOS enzimi, L-arginini L-sitrülin ve NO'ya dönüştürür; NO, düz kaslarda cGMP artışı ile gevşeme sağlar.",
+  "ayirici": [
+   {
+    "terim": "NOS izoformları",
+    "aciklama": "nNOS, iNOS, eNOS"
+   },
+   {
+    "terim": "cGMP",
+    "aciklama": "Düz kas gevşemesi mediatörü"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::03. Aminoasitlerden Türeyen Özel Ürünler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::03_Aminoasitlerden_Türeyen_Özel_Ürünler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-E12DEB4F",
+  "anki_guid": "c~O+&hbM08",
+  "upstream_nid": 1794053386330,
+  "status": "raw",
+  "text": "{{c1::Nitrik oksit::Molekül}}, {{c2::nitrik oksit sentaz::Enzim}} tarafından arjininden sentezlenen ve sinyal iletiminde rol oynayan bir radikaldir.",
+  "spot": "Arjinin aminoasidinden sentezlenen nitrik oksit, düz kas gevşemesi ve vazodilatasyon sağlayan gaz sinyal molekülüdür.",
+  "ayirici": [
+   {
+    "terim": "CO",
+    "aciklama": "Hem yıkımıyla oluşur, vazodilatasyon yapar."
+   },
+   {
+    "terim": "ANP",
+    "aciklama": "Atriyal natriüretik peptit, cGMP üzerinden vazodilatasyon yapar."
+   }
+  ],
+  "kodlama": "NO = Nitrik Oksit, damarı gevşetir, kanı rahatlatır.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::03. Aminoasitlerden Türeyen Özel Ürünler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::03_Aminoasitlerden_Türeyen_Özel_Ürünler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-6C66BEC1",
+  "anki_guid": "H^v6.]7rms",
+  "upstream_nid": 1794055713072,
+  "status": "raw",
+  "text": "Katekolamin sentezinde hız kısıtlayıcı basamak {{c1::tirozin hidroksilaz::Enzim}} enzimi tarafından gerçekleştirilir ve bu enzim için {{c2::tetrahidrobiopterin::Kofaktör}} gereklidir.",
+  "spot": "Katekolamin üretim hızını belirleyen bu enzim, tirozin molekülüne bir hidroksil grubu ekler.",
+  "ayirici": [
+   {
+    "terim": "DOPA Dekarboksilaz",
+    "aciklama": "L-Dopa'yı dopamine dönüştüren ve B6 vitamini kullanan enzim."
+   },
+   {
+    "terim": "PNMT",
+    "aciklama": "Noradrenalini adrenaline dönüştüren ve kortizol ile uyarılan enzim."
+   }
+  ],
+  "kodlama": "Tirozin Hidroksilaz = Katekolamin sentezinin hız kısıtlayıcı basamağı",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::03. Aminoasitlerden Türeyen Özel Ürünler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::03_Aminoasitlerden_Türeyen_Özel_Ürünler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-598E9729",
+  "anki_guid": "P(*7I%,LgN",
+  "upstream_nid": 1794055775455,
+  "status": "raw",
+  "text": "{{c1::Tirozin hidroksilaz::Enzim}}, katekolamin sentezinde {{c2::hız kısıtlayıcı::Enzim Özelliği}} basamağı katalize eden enzimdir.",
+  "spot": "Tirozin hidroksilaz, katekolamin sentez yolundaki ilk ve en yavaş basamağı katalize eder.",
+  "ayirici": [
+   {
+    "terim": "DOPA dekarboksilaz",
+    "aciklama": "DOPA'yı dopamine çeviren hızlı enzimdir."
+   },
+   {
+    "terim": "PNMT",
+    "aciklama": "Norepinefrini epinefrine çeviren son enzimdir."
+   }
+  ],
+  "kodlama": "Hız kısıtlayıcı = Tirozin hidroksilaz.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::03. Aminoasitlerden Türeyen Özel Ürünler",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::06_Aminoasit_Azot_Metabolizması_ve_Kalıtsal_Metabolik_Hastalıklar::03_Aminoasitlerden_Türeyen_Özel_Ürünler"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-2020219C",
+  "anki_guid": "mP27,+>(5]",
+  "upstream_nid": 1794673434351,
+  "status": "raw",
+  "text": "Katekolamin sentezindeki hız kısıtlayıcı basamak, tirozin hidroksilaz enzimi ile {{c1::DOPA::Ara Metabolit}} oluşumudur.",
+  "spot": "Tirozin hidroksilaz enzimi katekolamin sentez hızını belirleyen en önemli basamaktır.",
+  "ayirici": [
+   {
+    "terim": "DOPA dekarboksilaz",
+    "aciklama": "DOPA'yı dopamine dönüştüren enzimdir."
+   },
+   {
+    "terim": "Dopamin beta-hidroksilaz",
+    "aciklama": "Dopamini noradrenaline dönüştüren enzimdir."
+   }
+  ],
+  "kodlama": "TH = Tirozin Hidroksilaz = Hız kısıtlayıcı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::03. Aminoasitlerden Türeyen Özel Ürünler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-A13172AD",
+  "anki_guid": "DG+M~WL,~+",
+  "upstream_nid": 1794673435400,
+  "status": "raw",
+  "text": "Nitrik oksit sentezinde kullanılan ve FAD/FMN kofaktörlerini içeren enzim {{c1::nitrik oksit sentaz::Enzim}}'dır.",
+  "spot": "Nitrik oksit sentaz, arjinin ve oksijeni kullanarak vazodilatör olan nitrik oksidi sentezler.",
+  "ayirici": [
+   {
+    "terim": "eNOS",
+    "aciklama": "Endotel kaynaklı, vazodilatasyon sağlayan konstitütif enzimdir."
+   },
+   {
+    "terim": "iNOS",
+    "aciklama": "Makrofaj kaynaklı, inflamasyonda indüklenebilen savunma enzimidir."
+   }
+  ],
+  "kodlama": "NOS = Arjinin + O2 + NADPH + BH4 gerektirir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::03. Aminoasitlerden Türeyen Özel Ürünler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-F40653D5",
+  "anki_guid": "zp?.W5X=XD",
+  "upstream_nid": 1794673435577,
+  "status": "raw",
+  "text": "Triptofan amino asidi; serotonin, melatonin ve {{c1::nikotinik asit::Vitamin}} sentezinde öncü moleküldür.",
+  "spot": "Esansiyel bir amino asit olan triptofan; serotonin, melatonin nörotransmitterleri ve niasin vitamininin ortak sentez öncülüdür.",
+  "ayirici": [
+   {
+    "terim": "Triptofan",
+    "aciklama": "Serotonin, melatonin ve niasin (nikotinik asit) sentezini başlatan amino asittir."
+   },
+   {
+    "terim": "Tirozin",
+    "aciklama": "Dopamin, noradrenalin, adrenalin, tiroid hormonları ve melanin sentezinin öncülüdür."
+   }
+  ],
+  "kodlama": "Triptofan = Serotonin + Melatonin + Niasin",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::03. Aminoasitlerden Türeyen Özel Ürünler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-09A7CD00",
+  "anki_guid": "Af*8~c}xhh",
+  "upstream_nid": 1794673448814,
+  "status": "raw",
+  "text": "Dopaminin norepinefrine dönüşümünde görev alan {{c1::dopamin beta-hidroksilaz::Enzim}} enzimi, kofaktör olarak {{c2::askorbik asit (C vitamini)::Enzim / Metabolit / Molekül}} ve {{c3::bakır::Metal}} iyonuna ihtiyaç duyar.",
+  "spot": "Dopamin beta-hidroksilaz vezikül içinde dopamini norepinefrine dönüştürürken C vitamini ve bakır moleküllerini kofaktör kullanır.",
+  "ayirici": [
+   {
+    "terim": "Dopamin Beta-Hidroksilaz",
+    "aciklama": "Dopamini norepinefrine çevirir, C vitamini ve Bakır kullanır."
+   },
+   {
+    "terim": "Tyrosin Hidroksilaz",
+    "aciklama": "Tirozini DOPA'ya çeviren hız kısıtlayıcı enzimdir, Tetrahidrobiyopterin (BH4) kullanır."
+   },
+   {
+    "terim": "PNMT",
+    "aciklama": "Norepinefrini epinefrine çevirir, SAM (S-adenozilmetiyonin) kullanır."
+   },
+   {
+    "terim": "DOPA Dekarboksilaz",
+    "aciklama": "DOPA'yı dopamine çevirir, B6 vitamini (PLP) kullanır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::03. Aminoasitlerden Türeyen Özel Ürünler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-02752039",
+  "anki_guid": "xjf7h+TEFb",
+  "upstream_nid": 1794673449044,
+  "status": "raw",
+  "text": "Triptofan amino asidi, beyinde {{c1::serotonin::Nörotransmitter}} ve melatonin sentezinde öncü molekül olarak kullanılır.",
+  "spot": "Triptofanın hidroksilasyonu ve dekarboksilasyonu ile serotonin, ardından melatonin sentezlenir.",
+  "ayirici": [
+   {
+    "terim": "Serotonin",
+    "aciklama": "Vazokonstriktör, nörotransmitter"
+   },
+   {
+    "terim": "Melatonin",
+    "aciklama": "Sirkadiyen ritim düzenleyici"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::03. Aminoasitlerden Türeyen Özel Ürünler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-1FDC885F",
+  "anki_guid": "LXJ#`.1D%S",
+  "upstream_nid": 1794673450041,
+  "status": "raw",
+  "text": "Sperm ve spermidin sentezinde metil vericisi olarak kullanılan molekül {{c1::S-adenozilmetiyonin::Molekül}} bileşiğidir.",
+  "spot": "S-adenozilmetiyonin, metiyoninden köken alarak biyolojik metilasyon reaksiyonlarının temel vericisidir.",
+  "ayirici": [
+   {
+    "terim": "SAM (S-Adenozilmetiyonin)",
+    "aciklama": "Poliamin sentezinde ve transmetilasyon reaksiyonlarında ana metil vericisidir."
+   },
+   {
+    "terim": "Ornitin",
+    "aciklama": "Üre döngüsünde yer alan ve poliaminlerin öncül maddesi olan amino asittir."
+   },
+   {
+    "terim": "Dekarboksile SAM",
+    "aciklama": "Putresin molekülüne aminopropil grubu aktararak spermidin sentezini başlatır."
+   }
+  ],
+  "kodlama": "SAM = Metil taşıyan çanta (S-Adenozilmetiyonin).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::03_Biyokimya::06. Aminoasit Azot Metabolizması ve Kalıtsal Metabolik Hastalıklar::03. Aminoasitlerden Türeyen Özel Ürünler",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

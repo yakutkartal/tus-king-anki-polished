@@ -1,0 +1,4539 @@
+[
+ {
+  "id": "TK-DAH-B03502CF",
+  "anki_guid": "dw;XrlCVJ_",
+  "upstream_nid": 1793886787191,
+  "status": "raw",
+  "text": "HIV enfeksiyonunun tedavi yanıtını ve prognozunu izlemede kullanılan en duyarlı iki parametre {{c1::CD4+ T-lenfosit sayısı::Laboratuvar parametresi}} ve {{c2::plazma HIV-RNA düzeyi::Laboratuvar parametresi}}dir.",
+  "spot": "Viral yükün baskılanması ve immünolojik iyileşmenin takibi.",
+  "ayirici": [
+   {
+    "terim": "CD4+ T-hücre",
+    "aciklama": "İmmün yetmezlik derecesi"
+   },
+   {
+    "terim": "HIV-RNA",
+    "aciklama": "Viral replikasyon hızı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-F5D788AD",
+  "anki_guid": "j&hKL+xO-l",
+  "upstream_nid": 1793890554320,
+  "status": "raw",
+  "text": "Hepatit B tedavisinde kullanılan nükleozid analoğu revers transkriptaz inhibitörü {{c1::Lamivudin::Antiviral ilaç}} grubundadır.",
+  "spot": "Viral DNA polimeraz/revers transkriptaz enzimini inhibe ederek DNA sentezini durdurur.",
+  "ayirici": [
+   {
+    "terim": "Amantadin/Rimantadin",
+    "aciklama": "İnfluenza A M2 proteini inhibitörü"
+   },
+   {
+    "terim": "Vidarabin",
+    "aciklama": "Adenozin analoğu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar",
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::03_Antifungal_Antiviral_Antiparaziter_Antineoplastik_ve_İmmünsüpresif_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-4D219E7E",
+  "anki_guid": "hy0cp$&+m;",
+  "upstream_nid": 1793890554410,
+  "status": "raw",
+  "text": "Hepatit B virusunun replikasyonunu izlemek için kullanılan en duyarlı moleküler yöntem {{c1::HBV-DNA::Moleküler test}}tir.",
+  "spot": "Serumdaki viral yükün kantitatif ölçümü tedavi yanıtını belirler.",
+  "ayirici": [
+   {
+    "terim": "HBsAg",
+    "aciklama": "Enfeksiyon varlığı"
+   },
+   {
+    "terim": "Anti-HBs",
+    "aciklama": "Bağışıklık göstergesi"
+   }
+  ],
+  "kodlama": "HBV-DNA = Replikasyon göstergesi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-C1F3C667",
+  "anki_guid": "O`lfnf7Q@(",
+  "upstream_nid": 1793897491112,
+  "status": "raw",
+  "text": "Biyolojik ajanlar arasında sterilizasyon yöntemlerine karşı en yüksek direnç gösteren yapı {{c1::prion::Enfeksiyöz ajan}} proteinleridir.",
+  "spot": "Konformasyonel değişim gösteren yanlış katlanmış protein yapısıdır.",
+  "ayirici": [
+   {
+    "terim": "M. tuberculosis",
+    "aciklama": "Orta dirençli"
+   },
+   {
+    "terim": "Poliovirus",
+    "aciklama": "Düşük dirençli"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-2688565A",
+  "anki_guid": "NBq6~:|?$D",
+  "upstream_nid": 1793897591066,
+  "status": "raw",
+  "text": "İmmünsüpresif hastalarda veya hemodiyaliz hastalarında HCV enfeksiyonu varlığında bile {{c1::anti-HCV::Mikroorganizma / Virülans / Tanı}} saptanamaması immün yetmezlikten kaynaklanır.",
+  "spot": "İmmün yetmezlik durumlarında HCV enfeksiyonu olsa bile antikor yanıtı oluşmayacağı için anti-HCV negatif saptanabilir.",
+  "ayirici": [
+   {
+    "terim": "Pencere Dönemi",
+    "aciklama": "Enfeksiyonun erken evresinde antikorların henüz oluşmadığı dönemdir."
+   },
+   {
+    "terim": "Yalancı Negatiflik",
+    "aciklama": "Testin teknik duyarlılığının düşük olduğu durumdur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-321135FB",
+  "anki_guid": "jovnN!D2!b",
+  "upstream_nid": 1793897651038,
+  "status": "raw",
+  "text": "HIV ile enfekte hastalarda antiretroviral tedavi başarısını ve tedaviye yanıtı izlemek için kullanılan en güvenilir yöntem {{c1::Viral yük (HIV-RNA) ölçümü::Laboratuvar Testi}}'dir.",
+  "spot": "Plazma HIV-RNA düzeyi, tedavinin etkinliğini ve viral replikasyonun baskılanma derecesini doğrudan yansıtır.",
+  "ayirici": [
+   {
+    "terim": "p24 antijeni",
+    "aciklama": "Tanıda kullanılır, tedavi takibinde viral yük kadar duyarlı değildir."
+   },
+   {
+    "terim": "Western blot",
+    "aciklama": "Tanı doğrulama testidir."
+   }
+  ],
+  "kodlama": "Tedavi takibi = Viral yük",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-7078B129",
+  "anki_guid": "Fdw.z1#Q.K",
+  "upstream_nid": 1793897651045,
+  "status": "raw",
+  "text": "HIV pozitif anneden doğan bebeklerde maternal antikorların (IgG) geçişi nedeniyle, enfeksiyonu saptamak için kullanılan en duyarlı yöntem {{c1::PCR ile HIV-RNA::Moleküler Test}}'dir.",
+  "spot": "Yenidoğanda ELISA ile saptanan anti-HIV antikorları anneden geçen pasif bağışıklığı yansıttığı için enfeksiyonu ayırt etmede yetersizdir.",
+  "ayirici": [
+   {
+    "terim": "ELISA/Western blot",
+    "aciklama": "18 aydan küçük bebeklerde tanı koydurmaz."
+   },
+   {
+    "terim": "Viral kültür",
+    "aciklama": "Rutin tanı için pratik değildir."
+   }
+  ],
+  "kodlama": "Bebekte tanı = PCR",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-6F20086E",
+  "anki_guid": "mGYKA>Flnq",
+  "upstream_nid": 1793897868782,
+  "status": "raw",
+  "text": "Hepatit B enfeksiyonunda serumda bulunan filamantöz formdaki HBsAg partikülleri {{c1::S, M ve L::Protein}} glikoproteinlerini içerir.",
+  "spot": "Bu partiküller viral genom içermez, sadece yüzey antijenlerinden oluşur.",
+  "ayirici": [
+   {
+    "terim": "Dane partikülü",
+    "aciklama": "Enfeksiyöz, genom içerir"
+   },
+   {
+    "terim": "Küresel partikül",
+    "aciklama": "Sadece S proteini"
+   }
+  ],
+  "kodlama": "Filamantöz = S, M, L.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-26D2313A",
+  "anki_guid": "B-7fl/&3T-",
+  "upstream_nid": 1793898045236,
+  "status": "raw",
+  "text": "Kriyoglobulinemik vaskülit tip II tablosu ile en güçlü ilişkisi bulunan kronik viral enfeksiyon {{c1::Hepatit C virüsü::Klinik tablo / Hastalık}}'tür.",
+  "spot": "Hepatit C virüsü, kronik enfeksiyonla immün kompleks birikimine ve tip II kriyoglobulinemiye yol açar.",
+  "ayirici": [
+   {
+    "terim": "Hepatit B",
+    "aciklama": "Poliarteritis nodoza ile ilişkili sistemik vaskülit tablosu yapar."
+   },
+   {
+    "terim": "HIV",
+    "aciklama": "Vaskülitlerden ziyade fırsatçı enfeksiyonlar ve lenfoma ile ilişkilidir."
+   }
+  ],
+  "kodlama": "HCV = Cryo-globulinemi ve vaskülit ilişkisi çok güçlüdür.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-0C93C05F",
+  "anki_guid": "G.BP;%#l+*",
+  "upstream_nid": 1793898135442,
+  "status": "raw",
+  "text": "HTLV-1 enfeksiyonu; T-hücreli lösemi/lenfoma, miyelopati ve üveit ile ilişkilidir ancak {{c1::nefrit::Klinik tablo / Hastalık}} tablosuyla doğrudan bir ilişkisi yoktur.",
+  "spot": "HTLV-1, T-lenfositleri transforme eden bir retrovirüstür.",
+  "ayirici": [
+   {
+    "terim": "Paraparezi",
+    "aciklama": "Tropikal spastik paraparezi"
+   },
+   {
+    "terim": "Dermatit",
+    "aciklama": "HTLV-1 ile ilişkili olabilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-0D5631B3",
+  "anki_guid": "E,N}|<+e,0",
+  "upstream_nid": 1793898441594,
+  "status": "raw",
+  "text": "HIV şüpheli bir temastan sonra yapılan tarama testleri pozitif gelmesine rağmen doğrulama testinde negatif sonuç alınması, hastanın {{c1::akut enfeksiyon::Klinik Durum}} evresinde olabileceğini düşündürür ve {{c2::HIV RNA::Tanısal Test}} ile ileri inceleme gerektirir.",
+  "spot": "Pencere döneminde antikorlar henüz oluşmadığı için doğrulama testleri negatif gelebilir ancak viral yük yüksektir.",
+  "ayirici": [
+   {
+    "terim": "Yalancı Pozitiflik",
+    "aciklama": "Tarama testlerinde görülebilir"
+   },
+   {
+    "terim": "Doğrulama Testi",
+    "aciklama": "Antikor ayrımı yapan ELISA veya Western Blot"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-00DC6295",
+  "anki_guid": "kSi6fB8buf",
+  "upstream_nid": 1793898441602,
+  "status": "raw",
+  "text": "Dünya genelinde eradike edilen çiçek hastalığına karşı kullanılan aşı, {{c1::Vaccinia::Virus İsmi}} virusunu içermektedir.",
+  "spot": "Canlı atenüe bir virus aşısıdır, çapraz bağışıklık sağlar.",
+  "ayirici": [
+   {
+    "terim": "Monkeypox",
+    "aciklama": "Farklı bir orthopoxvirus"
+   },
+   {
+    "terim": "Tanapox",
+    "aciklama": "Yabani primatlardan bulaşır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-9B80B95D",
+  "anki_guid": "m0~J[YRERW",
+  "upstream_nid": 1793898441610,
+  "status": "raw",
+  "text": "Akut gastroenterit etkeni olan Norwalk virusunun laboratuvar tanısında en duyarlı yöntem dışkı örneğinden çalışılan {{c1::RT-PCR::Moleküler Yöntem}} yöntemidir.",
+  "spot": "Virusun hücre kültüründe üretilmesi oldukça zordur.",
+  "ayirici": [
+   {
+    "terim": "Dışkı",
+    "aciklama": "Temel örnek materyali"
+   },
+   {
+    "terim": "RT-PCR",
+    "aciklama": "RNA virusları için altın standart"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-BA88622D",
+  "anki_guid": "R:5i=)a4_",
+  "upstream_nid": 1793898622007,
+  "status": "raw",
+  "text": "HIV'in konak hücreye girişini CCR5 reseptörünü bloke ederek engelleyen ilaç {{c1::Maraviroc::Mikroorganizma / Virülans / Tanı}}'tır.",
+  "spot": "Maraviroc, HIV'in hücreye girişi için gerekli olan CCR5 reseptörünü bloke eder.",
+  "ayirici": [
+   {
+    "terim": "Enfuvirtid",
+    "aciklama": "gp41'e bağlanarak füzyonu engeller."
+   },
+   {
+    "terim": "Raltegravir",
+    "aciklama": "İntegraz enzimini inhibe eder."
+   }
+  ],
+  "kodlama": "Maraviroc = Giriş kapısını kilitleyen ilaç.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-39C2A6A7",
+  "anki_guid": "e696UCOey%",
+  "upstream_nid": 1793898641707,
+  "status": "raw",
+  "text": "Kronik hepatit C enfeksiyonunda tedavi planlaması ve süresinin belirlenmesi için {{c1::genotip tayini::Genetik analiz}} ve {{c2::viral yük tayini::Kantitatif analiz}} tetkiklerinin birlikte yapılması esastır.",
+  "spot": "Genotip, tedaviye yanıtı ve süreyi belirlerken, viral yük tedavi başarısının takibinde kullanılır.",
+  "ayirici": [
+   {
+    "terim": "Serotip tayini",
+    "aciklama": "Tedavi seçiminde primer belirleyici değildir."
+   },
+   {
+    "terim": "Antikor titresi",
+    "aciklama": "Enfeksiyonun kronikleştiğini veya tedavi yanıtını göstermede yetersizdir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-27A2FA83",
+  "anki_guid": "lHL.=6UQRw",
+  "upstream_nid": 1793916541196,
+  "status": "raw",
+  "text": "Prion hastalıklarında, normal hücresel prion proteininin (PrPc) patolojik {{c1::PrPsc::Protein İzomeri}} formuna dönüşmesi ile nörodejenerasyon başlar.",
+  "spot": "PrPsc, beta-tabakalı yapı zenginliği nedeniyle proteazlara dirençlidir ve hücre içinde birikerek spongiform ensefalopatiye yol açar.",
+  "ayirici": [
+   {
+    "terim": "PrPc",
+    "aciklama": "Normal, alfa-heliks yapıda, proteazlara duyarlı protein."
+   },
+   {
+    "terim": "PrPsc",
+    "aciklama": "Enfeksiyöz, beta-tabakalı, proteazlara dirençli izoform."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-BIY-3518C6FC",
+  "anki_guid": "P0%Z>wC/O)",
+  "upstream_nid": 1793917268843,
+  "status": "raw",
+  "text": "RNA'dan cDNA sentezlemek için kullanılan {{c1::ters transkriptaz::Enzim / Metabolit / Molekül}} enzimi, retrovirüslerde bulunan genetik bir mekanizmadır.",
+  "spot": "Bu enzim, mRNA kalıbını kullanarak komplementer DNA (cDNA) zinciri sentezler.",
+  "ayirici": [
+   {
+    "terim": "cDNA",
+    "aciklama": "İntron içermez."
+   },
+   {
+    "terim": "Vektör",
+    "aciklama": "Gen klonlamada DNA taşıyıcısıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-3163E0B5",
+  "anki_guid": "wHvZeIh]bC",
+  "upstream_nid": 1793917766891,
+  "status": "raw",
+  "text": "Prion hastalıklarında nöronal dokuda biriken patojenik {{c1::protein::Moleküler Yapı}}, normal hücresel izoformuna göre daha yüksek oranda {{c2::beta-yaprak::İkincil Yapı}} içeriğine sahiptir.",
+  "spot": "PrPSc, PrPC'nin konformasyonel değişimi ile oluşur; artan beta-yaprak yapısı proteini proteazlara dirençli ve agregasyona yatkın hale getirir.",
+  "ayirici": [
+   {
+    "terim": "PrPC",
+    "aciklama": "Alfa-heliks ağırlıklı, proteaz duyarlı"
+   },
+   {
+    "terim": "PrPSc",
+    "aciklama": "Beta-yaprak ağırlıklı, proteaz dirençli"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-CD1F48C0",
+  "anki_guid": "wnwnciYehD",
+  "upstream_nid": 1793917766902,
+  "status": "raw",
+  "text": "Prion hastalıklarının tanısında kesinleşmiş bir {{c1::serolojik test::Tanı Yöntemi}} bulunmamaktadır; çünkü bu ajanlar konak immün sisteminde herhangi bir {{c2::antikor::İmmün Yanıt}} yanıtı oluşturmazlar.",
+  "spot": "Prionlar protein yapısında olduğu için konak immün sisteminde antikor yanıtı oluşturmazlar.",
+  "ayirici": [
+   {
+    "terim": "Virüsler",
+    "aciklama": "Nükleik asit içerir ve güçlü antikor yanıtı oluşturur."
+   },
+   {
+    "terim": "Bakteriler",
+    "aciklama": "Hücre duvarı antijenleri ile immün yanıtı tetikler."
+   }
+  ],
+  "kodlama": "Prion = Antikor yok, seroloji yok.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-A637960B",
+  "anki_guid": "KSPALT!FF!",
+  "upstream_nid": 1793917766913,
+  "status": "raw",
+  "text": "İnsanlarda görülen {{c1::Creutzfeldt-Jakob::Mikroorganizma / Virülans / Tanı}} hastalığının sporadik, ailesel ve iyatrojenik olmak üzere üç farklı formda ortaya çıkması mümkündür.",
+  "spot": "PRNP gen mutasyonları kalıtsal formu, spontan konformasyonel değişimler sporadik formu, kontamine cerrahi aletler ise iyatrojenik formu tetikler.",
+  "ayirici": [
+   {
+    "terim": "Kuru",
+    "aciklama": "Yamyamlık ile bulaş"
+   },
+   {
+    "terim": "Fatal Familial Insomnia",
+    "aciklama": "PRNP mutasyonu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-B46B024D",
+  "anki_guid": "B7(sb[UUXK",
+  "upstream_nid": 1793917766968,
+  "status": "raw",
+  "text": "İnsan prion hastalıkları arasında yer alan {{c1::Gerstmann-Sträussler-Scheinker::Mikroorganizma / Virülans / Tanı}} sendromu, genellikle genetik geçişli bir PRNP mutasyonu ile ilişkilidir.",
+  "spot": "Gerstmann-Sträussler-Scheinker sendromu PRNP gen mutasyonu ile gelişen kalıtsal bir prion hastalığıdır.",
+  "ayirici": [
+   {
+    "terim": "Creutzfeldt-Jakob",
+    "aciklama": "Genellikle sporadik, nadiren iyatrojenik görülür."
+   },
+   {
+    "terim": "Kuru",
+    "aciklama": "Enfekte doku tüketimi ile bulaşan prion hastalığıdır."
+   }
+  ],
+  "kodlama": "GSS = Genetik PRNP mutasyonu.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-7EA37027",
+  "anki_guid": "rrtg>LSIp3",
+  "upstream_nid": 1793917766990,
+  "status": "raw",
+  "text": "Prionlar, konak hücrede {{c1::PRNP::Mikroorganizma / Virülans / Tanı}} geni tarafından kodlanan normal hücresel proteinin patojenik forma dönüşmesiyle çoğalırlar.",
+  "spot": "Prionlar PRNP geninin ürünü olan normal proteinin patojenik forma dönüşmesiyle çoğalırlar.",
+  "ayirici": [
+   {
+    "terim": "Replikasyon",
+    "aciklama": "Virüslerin nükleik asit kopyalamasıdır."
+   },
+   {
+    "terim": "Transkripsiyon",
+    "aciklama": "DNA'dan RNA sentezidir."
+   }
+  ],
+  "kodlama": "Prion = Protein dönüşümü (konformasyonel değişim).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-BDE97221",
+  "anki_guid": "p!(8e*}ay:",
+  "upstream_nid": 1793917767012,
+  "status": "raw",
+  "text": "Prion hastalıklarının klinik seyrinde en sık karşılaşılan nörolojik bulgular arasında {{c1::demans::Klinik Belirti}} ve {{c2::miyoklonus::Klinik Belirti}} yer almaktadır.",
+  "spot": "Prion hastalıkları ilerleyici demans ve istemsiz kas kasılmaları olan miyoklonus ile seyreder.",
+  "ayirici": [
+   {
+    "terim": "Alzheimer",
+    "aciklama": "Demans vardır ancak miyoklonus geç dönemde görülür."
+   },
+   {
+    "terim": "Huntington",
+    "aciklama": "Kore ve demans ile karakterizedir."
+   }
+  ],
+  "kodlama": "Demans + Miyoklonus = Prion.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-D21E4EE3",
+  "anki_guid": "qWD9iXdn63",
+  "upstream_nid": 1793917767034,
+  "status": "raw",
+  "text": "Prionların neden olduğu {{c1::bulaşıcı::Mikroorganizma / Virülans / Tanı}} hastalıklar, kontamine cerrahi aletler veya enfekte doku nakli ile iyatrojenik olarak geçebilir.",
+  "spot": "Prionlar cerrahi aletler veya doku nakli gibi yollarla iyatrojenik olarak bulaşabilir.",
+  "ayirici": [
+   {
+    "terim": "Vertikal Bulaş",
+    "aciklama": "Gebelik sırasında anneden bebeğe geçiştir."
+   },
+   {
+    "terim": "Vektörel Bulaş",
+    "aciklama": "Artropodlar aracılığıyla olan bulaşmadır."
+   }
+  ],
+  "kodlama": "İyatrojenik = Cerrahi aletle bulaş.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-655DE7FA",
+  "anki_guid": "t*,o2mRNN>",
+  "upstream_nid": 1793918201793,
+  "status": "raw",
+  "text": "Rhodococcus equi, özellikle {{c1::HIV::Bağışıklık Durumu}} pozitif hastalarda nekrotizan pnömoniye yol açabilen, gram pozitif kokobasil yapısında bir bakteridir.",
+  "spot": "İntraselüler yerleşim göstererek makrofajlar içinde hayatta kalma yeteneği.",
+  "ayirici": [
+   {
+    "terim": "Gram boyama",
+    "aciklama": "Gram pozitif kokobasil"
+   },
+   {
+    "terim": "Klinik",
+    "aciklama": "İmmün yetmezlikli hastalarda ciddi akciğer enfeksiyonu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-0AD08FCA",
+  "anki_guid": "H%eB6]$yhs",
+  "upstream_nid": 1793952071833,
+  "status": "raw",
+  "text": "Sarı pirinç hastalığına yol açarak renal tübüler hasarla karakterize nefropati tablosuna neden olan mikotoksin {{c1::sitrinin::Mikotoksin}}dir.",
+  "spot": "Mitokondriyal solunum zincirini bozarak proksimal tübül hücrelerinde oksidatif hasara neden olur.",
+  "ayirici": [
+   {
+    "terim": "Sitrinin",
+    "aciklama": "Sarı pirinç nefropatisi"
+   },
+   {
+    "terim": "Sitreoviridin",
+    "aciklama": "Kardiyak beriberi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-7155F845",
+  "anki_guid": "A)8I1/a5Sb",
+  "upstream_nid": 1793952606273,
+  "status": "raw",
+  "text": "Geniş spektrumlu triazol grubu bir antifungal olan vorikonazolün hastalarda en sık bildirdiği ve geçici olan karakteristik yan etkisi {{c1::Gece görüşü bozukluğu::Klinik Yan Etki}}dur.",
+  "spot": "Retina hücrelerindeki fonksiyonları geçici olarak etkileyerek ışık hassasiyeti ve görme değişikliklerine yol açar.",
+  "ayirici": [
+   {
+    "terim": "Ketokonazol",
+    "aciklama": "Jinekomasti ve adrenal yetmezlik yan etkisi gösterir."
+   },
+   {
+    "terim": "Vorikonazol",
+    "aciklama": "Görsel halüsinasyonlar ve görme bozuklukları yapabilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-178CDC53",
+  "anki_guid": "sFvR[5oAht",
+  "upstream_nid": 1793953111794,
+  "status": "raw",
+  "text": "Retroviridae ailesi dışındaki neredeyse tüm virüsler {{c1::haploid::Genetik Yapı}} genom yapısına sahipken, Retroviridae ailesi diploid genom içerir.",
+  "spot": "Retroviridae ailesi, iki adet pozitif polariteli RNA zinciri taşıyarak diploid genom yapısına sahiptir.",
+  "ayirici": [
+   {
+    "terim": "Orthomyxoviridae",
+    "aciklama": "Segmentli RNA yapısına sahip olup diploid değildir."
+   },
+   {
+    "terim": "Reoviridae",
+    "aciklama": "Çift zincirli RNA içeren segmentli virüs ailesidir."
+   }
+  ],
+  "kodlama": "Retro = İki kopya (diploid) ile geri dönüşüm sağlar.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-A58ECEA2",
+  "anki_guid": "wgasLAm2P2",
+  "upstream_nid": 1793953111865,
+  "status": "raw",
+  "text": "Borna virüsü ve retrovirüsler, konak hücrenin {{c1::nükleus::Hücre Bölümü}} içerisinde replikasyonlarını gerçekleştirebilen nadir RNA virüslerindendir.",
+  "spot": "Borna virüsü ve retrovirüsler, RNA genomlarını nükleusa taşıyarak orada replikasyonlarını gerçekleştirirler.",
+  "ayirici": [
+   {
+    "terim": "İnfluenza",
+    "aciklama": "RNA virüsü olmasına rağmen nükleusta replike olur."
+   },
+   {
+    "terim": "Picornaviridae",
+    "aciklama": "Sitoplazmada replike olan tipik RNA virüsleridir."
+   }
+  ],
+  "kodlama": "Borna ve Retro = Nükleusa giren istisnai RNA virüsleri.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-885C4D86",
+  "anki_guid": "z6)5$4~:|%",
+  "upstream_nid": 1793953141796,
+  "status": "raw",
+  "text": "Retroviridae ailesi, genomik RNA'sını konak DNA'sına entegre edebilmek için {{c1::revers transkriptaz::Mikroorganizma / Virülans / Tanı}} enzimini kullanır.",
+  "spot": "Revers transkriptaz, viral RNA'yı DNA'ya çevirerek konak genomuna entegrasyonu mümkün kılar.",
+  "ayirici": [
+   {
+    "terim": "DNA polimeraz",
+    "aciklama": "DNA'dan DNA sentezleyen standart replikasyon enzimidir."
+   },
+   {
+    "terim": "RNA polimeraz",
+    "aciklama": "DNA'dan mRNA sentezleyen transkripsiyon enzimidir."
+   }
+  ],
+  "kodlama": "Revers = RNA'dan DNA'ya tersine çalışan enzimdir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-851541D2",
+  "anki_guid": "QdCr2;*SGq",
+  "upstream_nid": 1793953531818,
+  "status": "raw",
+  "text": "Aşı sınıflandırmasında Hepatit A, kuduz ve Salk poliyomiyelit aşıları {{c1::Ölü (inaktif) viral aşılar::Aşı Sınıfı}} grubunda yer almaktadır.",
+  "spot": "İnaktif viral aşılarda patojen fiziksel veya kimyasal (örn. formalin) yöntemlerle replike olamayacak hale getirilir. Çoğalamadıkları için canlı atene aşılar gibi reaktivasyon riski taşımazlar, ancak rapel doz gereksinimleri daha yüksektir.",
+  "ayirici": [
+   {
+    "terim": "Canlı Atenüe Aşılar",
+    "aciklama": "MMR (Kızamık-Kızamıkçık-Kabakulak), Varisella, Sabin Polio, Rotavirüs, Sarı Humma."
+   },
+   {
+    "terim": "İnaktif (Ölü) Aşılar",
+    "aciklama": "Hepatit A, Kuduz, Salk Polio, İnfluenza (tüm virüs)."
+   },
+   {
+    "terim": "Rekombinant / Subünit Aşılar",
+    "aciklama": "Hepatit B (HBsAg), HPV (L1 VLP)."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-E2651B6B",
+  "anki_guid": "yi#V0LDj2r",
+  "upstream_nid": 1793953951719,
+  "status": "raw",
+  "text": "Hepatit C virüsünün konak hücreye girişinde {{c1::CD81::Mikroorganizma / Virülans / Tanı}} ve SR-B1 gibi moleküller kritik rol oynar.",
+  "spot": "HCV, CD81 ve SR-B1 reseptörlerini kullanarak hepatositlere özgül giriş yapar.",
+  "ayirici": [
+   {
+    "terim": "HBV",
+    "aciklama": "NTCP reseptörünü kullanarak karaciğere giriş yapar."
+   },
+   {
+    "terim": "HAV",
+    "aciklama": "HAVCR1 reseptörünü kullanarak karaciğere giriş yapar."
+   }
+  ],
+  "kodlama": "HCV = CD81 (C ve 81 harfleri).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-60819FEF",
+  "anki_guid": "vWY#2n8Z>i",
+  "upstream_nid": 1793954011642,
+  "status": "raw",
+  "text": "Dengue virüsü enfeksiyonu, {{c1::Aedes cinsi sivrisinekler::Vektör}} aracılığıyla insanlara bulaşır.",
+  "spot": "Dengue virüsü, Aedes sivrisineklerinin ısırmasıyla insanlara bulaşan bir flavivirüstür.",
+  "ayirici": [
+   {
+    "terim": "Zika",
+    "aciklama": "Aedes ile bulaşır, mikrosefali ile ilişkilidir."
+   },
+   {
+    "terim": "Chikungunya",
+    "aciklama": "Aedes ile bulaşır, şiddetli eklem ağrısı yapar."
+   }
+  ],
+  "kodlama": "Dengue = Kırık kemik ateşi, Aedes ile taşınır.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-3C1022AE",
+  "anki_guid": "u)$(d,iSRr",
+  "upstream_nid": 1793954011679,
+  "status": "raw",
+  "text": "Zika virüsü enfeksiyonu, gebelikte fetusta {{c1::mikrosefali::Nörolojik anomali}} gelişimine neden olabilen bir flavivirüstür.",
+  "spot": "Nörotropik virüs, fetal beyin dokusunda apoptozu tetikleyerek gelişimi durdurur.",
+  "ayirici": [
+   {
+    "terim": "Konjonktivit",
+    "aciklama": "Zika enfeksiyonunda görülen sık semptom"
+   },
+   {
+    "terim": "Artalji",
+    "aciklama": "Eklem ağrısı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-C15D24F1",
+  "anki_guid": "Ez/o)_v)gi",
+  "upstream_nid": 1793954011691,
+  "status": "raw",
+  "text": "Hepatit C virüsü, {{c1::RNA polimeraz::Enzim}} enziminin düşük sadakati nedeniyle yüksek mutasyon hızına sahiptir.",
+  "spot": "HCV RNA polimerazı hata düzeltme mekanizmasına sahip olmadığından sürekli mutasyon geçirir.",
+  "ayirici": [
+   {
+    "terim": "HIV",
+    "aciklama": "Reverse transkriptaz hatası nedeniyle yüksek mutasyon hızına sahiptir."
+   },
+   {
+    "terim": "İnfluenza",
+    "aciklama": "Segmentli yapısı nedeniyle antijenik kayma ve sapma yapar."
+   }
+  ],
+  "kodlama": "HCV = Yüksek mutasyon, aşı geliştirilemiyor.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-568539DF",
+  "anki_guid": "P?g=(m9^ww",
+  "upstream_nid": 1793954041754,
+  "status": "raw",
+  "text": "İnsan T-lenfotropik virüs tip 1 (HTLV-1) enfeksiyonu, erişkinlerde {{c1::T hücreli lösemi::Malignite}} tablosuna yol açabilen onkojenik bir retrovirüstür.",
+  "spot": "HTLV-1, enfekte T hücrelerinin kontrolsüz proliferasyonunu tetikleyerek malign transformasyona neden olur.",
+  "ayirici": [
+   {
+    "terim": "HTLV-1",
+    "aciklama": "Erişkin T hücreli lösemi/lenfoma"
+   },
+   {
+    "terim": "EBV",
+    "aciklama": "Burkitt lenfoma ve nazofarenks karsinomu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-3FB15184",
+  "anki_guid": "zm8CX-FLD&",
+  "upstream_nid": 1793954041779,
+  "status": "raw",
+  "text": "HIV'in konak hücre membranına füzyonunu gerçekleştiren viral yapı {{c1::gp41::Glikoprotein}} molekülüdür.",
+  "spot": "gp41, viral zarfın konak hücre zarıyla birleşmesini (füzyon) sağlayan transmembran proteindir.",
+  "ayirici": [
+   {
+    "terim": "gp120",
+    "aciklama": "Bağlanmayı sağlar."
+   },
+   {
+    "terim": "gp160",
+    "aciklama": "gp120 ve gp41'in öncülüdür."
+   }
+  ],
+  "kodlama": "41 = Füzyon (41 ile birleş).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-EC7D1291",
+  "anki_guid": "vYb7^nn[`O",
+  "upstream_nid": 1793954041792,
+  "status": "raw",
+  "text": "M-tropik HIV suşları, enfeksiyonun başlangıç aşamasında hedef hücre olarak {{c1::makrofaj::Hücre tipi}} üzerindeki CCR5 reseptörünü kullanır.",
+  "spot": "M-tropik HIV suşları, makrofajlardaki CCR5 koreseptörünü kullanarak hücreye giriş yapar.",
+  "ayirici": [
+   {
+    "terim": "T-tropik HIV",
+    "aciklama": "CXCR4 koreseptörünü kullanarak T hücrelerine girer."
+   },
+   {
+    "terim": "R5X4 HIV",
+    "aciklama": "Hem CCR5 hem CXCR4 kullanabilir."
+   }
+  ],
+  "kodlama": "M-tropik = Makrofaj, CCR5.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-6EA0A8A6",
+  "anki_guid": "N6-*S`[YG6",
+  "upstream_nid": 1793954041829,
+  "status": "raw",
+  "text": "AIDS hastalarında santral sinir sisteminde virüsün en önemli rezervuarı {{c1::mikroglial hücreler::Fizyolojik mekanizma / Yapı}} olarak kabul edilir.",
+  "spot": "HIV, merkezi sinir sisteminde mikroglial hücreleri enfekte ederek kalıcı bir rezervuar oluşturur.",
+  "ayirici": [
+   {
+    "terim": "JC Virüsü",
+    "aciklama": "Oligodendrositleri enfekte ederek PML yapar."
+   },
+   {
+    "terim": "CMV",
+    "aciklama": "Nöronları enfekte ederek ensefalit yapar."
+   }
+  ],
+  "kodlama": "Mikroglia = Beynin makrofajı, HIV'in evi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-399C51F8",
+  "anki_guid": "h}[R{4*7=|",
+  "upstream_nid": 1793954041842,
+  "status": "raw",
+  "text": "HTLV-1 enfeksiyonunun geç dönem komplikasyonlarından biri olan ve alt ekstremitelerde spastisite ile seyreden tablo {{c1::tropikal spastik paraparezi::Klinik tablo}} olarak adlandırılır.",
+  "spot": "HTLV-1'in nörotropik etkisi sonucu kronik miyelopati gelişebilir.",
+  "ayirici": [
+   {
+    "terim": "HTLV-1",
+    "aciklama": "Lösemi ve miyelopati"
+   },
+   {
+    "terim": "HIV",
+    "aciklama": "İmmün yetmezlik"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-3C13275D",
+  "anki_guid": "D-OO$Kl8z9",
+  "upstream_nid": 1793954041878,
+  "status": "raw",
+  "text": "HIV enfeksiyonunda konak genomuna entegrasyonu sağlayan viral enzim {{c1::integraz::Mikroorganizma / Virülans / Tanı}} olarak bilinir.",
+  "spot": "İntegraz enzimi, viral DNA'yı konak hücre genomuna kalıcı olarak entegre eder.",
+  "ayirici": [
+   {
+    "terim": "Revers transkriptaz",
+    "aciklama": "RNA'dan DNA sentezleyen, HIV replikasyonunun ilk basamağındaki enzim."
+   },
+   {
+    "terim": "Proteaz",
+    "aciklama": "Viral poliproteinleri parçalayarak yeni virionların olgunlaşmasını sağlayan enzim."
+   }
+  ],
+  "kodlama": "İntegraz = Genoma 'entegre' eden anahtar enzim.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-E554B68A",
+  "anki_guid": "l+mouv8f^g",
+  "upstream_nid": 1793954071606,
+  "status": "raw",
+  "text": "HIV enfeksiyonunun takibinde tedavi etkinliğini ve viral yükü belirlemek için en güvenilir yöntem {{c1::RT-PCR::Tanı yöntemi}} ile viral RNA miktarının ölçülmesidir.",
+  "spot": "RT-PCR, kanda dolaşan serbest virüs miktarını doğrudan kantitatif olarak saptar.",
+  "ayirici": [
+   {
+    "terim": "p24 antijeni",
+    "aciklama": "Erken dönem tanı"
+   },
+   {
+    "terim": "Western Blot",
+    "aciklama": "Doğrulama testi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-87602F52",
+  "anki_guid": "AHDq6]/cu_",
+  "upstream_nid": 1793954071669,
+  "status": "raw",
+  "text": "HIV enfeksiyonunun tanısında ilk adım olarak kullanılan tarama testleri {{c1::ELISA::Test yöntemi}} prensibiyle çalışır ve p24 antijeni ile anti-HIV antikorlarını saptar.",
+  "spot": "Yüksek duyarlılığa sahip tarama testleri, negatif sonuçla enfeksiyonu dışlamak için kullanılır.",
+  "ayirici": [
+   {
+    "terim": "Western Blot",
+    "aciklama": "Spesifik antikorları saptayan doğrulama testi"
+   },
+   {
+    "terim": "PCR",
+    "aciklama": "Viral nükleik asit saptayan kantitatif test"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-4A30E885",
+  "anki_guid": "KRgt:K^z/I",
+  "upstream_nid": 1793954106218,
+  "status": "raw",
+  "text": "HIV'in konak hücre yüzeyindeki {{c1::gp41::Viral protein}} glikoproteinine bağlanarak füzyonu engelleyen ajan {{c2::enfuvirtid::Mikroorganizma / Virülans / Tanı}} olarak adlandırılır.",
+  "spot": "Enfuvirtid, gp41'e bağlanarak HIV'in konak hücre zarıyla füzyonunu mekanik olarak engeller.",
+  "ayirici": [
+   {
+    "terim": "Maravirok",
+    "aciklama": "CCR5 reseptörünü bloke ederek giriş aşamasını engelleyen ilaç."
+   },
+   {
+    "terim": "İbalizumab",
+    "aciklama": "CD4 reseptörüne bağlanarak virüs girişini bloke eden monoklonal antikor."
+   }
+  ],
+  "kodlama": "Enfuvirtid = Füzyon inhibitörü (F harfi).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar",
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::03_Antifungal_Antiviral_Antiparaziter_Antineoplastik_ve_İmmünsüpresif_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-1388229D",
+  "anki_guid": "b*Ey!x!;D{",
+  "upstream_nid": 1793954108248,
+  "status": "raw",
+  "text": "HIV tedavisinde kullanılan {{c1::bevirimat::Mikroorganizma / Virülans / Tanı}}, viral gag proteininin işlenmesini engelleyerek {{c2::matürasyon::Viral döngü aşaması}} inhibitörü olarak sınıflandırılır.",
+  "spot": "Bevirimat, gag proteininin bölünmesini engelleyerek virüsün olgunlaşmasını ve enfektif olmasını durdurur.",
+  "ayirici": [
+   {
+    "terim": "Proteaz inhibitörleri",
+    "aciklama": "Gag-pol poliproteinlerini parçalayan enzimi bloke eder."
+   },
+   {
+    "terim": "Füzyon inhibitörleri",
+    "aciklama": "Virüsün hücreye girişini engelleyen erken dönem ilaçları."
+   }
+  ],
+  "kodlama": "Matürasyon = Olgunlaşma, gag proteini işlenmesi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-63D7EDCA",
+  "anki_guid": "ixI5GN~qSM",
+  "upstream_nid": 1793954108341,
+  "status": "raw",
+  "text": "HIV tedavisinde kullanılan {{c1::proteaz inhibitörleri::İlaç grubu}}, uzun süreli kullanımda {{c2::lipodistrofi::Yan etki}} ve metabolik bozukluklara yol açabilir.",
+  "spot": "İnsülin direnci ve yağ dokusu dağılımında değişikliklere neden olan metabolik yan etkiler gösterirler.",
+  "ayirici": [
+   {
+    "terim": "Proteaz inhibitörü",
+    "aciklama": "Metabolik yan etki"
+   },
+   {
+    "terim": "NRTI",
+    "aciklama": "Mitokondriyal toksisite"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-4438F581",
+  "anki_guid": "O3a->Sh*s0",
+  "upstream_nid": 1793954108355,
+  "status": "raw",
+  "text": "HIV tedavisinde kullanılan {{c1::zidovudin::Mikroorganizma / Virülans / Tanı}}, gebelerde vertikal geçişi azaltmak amacıyla kullanılan ilk {{c2::nükleozid revers transkriptaz inhibitörü::İlaç grubu}}dür.",
+  "spot": "Zidovudin, gebelerde vertikal geçişi önlemek için kullanılan ilk NRTI'dır.",
+  "ayirici": [
+   {
+    "terim": "Tenofovir",
+    "aciklama": "Gebelikte güvenli, hepatit B ve HIV tedavisinde kullanılan NRTI."
+   },
+   {
+    "terim": "Efavirenz",
+    "aciklama": "Teratojenik potansiyeli nedeniyle gebelikte kontrendike NNRTI."
+   }
+  ],
+  "kodlama": "Zidovudin = Gebede 'Z'irve tercih.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar",
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::03_Antifungal_Antiviral_Antiparaziter_Antineoplastik_ve_İmmünsüpresif_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-8BC60CB1",
+  "anki_guid": "k-ypdToM6y",
+  "upstream_nid": 1793954131608,
+  "status": "raw",
+  "text": "Hepatit B virüsünün enfektif olan tam virüs yapısına {{c1::Dane::Partikül}} partikülü denir.",
+  "spot": "Dane partikülü, HBV'nin tam genom içeren enfektif virion yapısıdır.",
+  "ayirici": [
+   {
+    "terim": "HBsAg partikülleri",
+    "aciklama": "Genom içermeyen, sadece yüzey antijeni taşıyan non-enfektif yapılar."
+   },
+   {
+    "terim": "HBcAg",
+    "aciklama": "Sadece virüs içinde bulunan, çekirdek antijeni."
+   }
+  ],
+  "kodlama": "Dane = 'D'olu (genomlu) enfektif partikül.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-BAACC4C2",
+  "anki_guid": "p>VQ|P}&+u",
+  "upstream_nid": 1793954131620,
+  "status": "raw",
+  "text": "Hepatit B virüsünde viral DNA polimeraz enzimi {{c1::HBcAg::Antijen}} içerisinde yer alır.",
+  "spot": "HBcAg, viral DNA polimerazı çevreleyen nükleokapsid yapısını oluşturur.",
+  "ayirici": [
+   {
+    "terim": "HBsAg",
+    "aciklama": "Virüsün dış zarında bulunan yüzey antijeni."
+   },
+   {
+    "terim": "HBeAg",
+    "aciklama": "Viral replikasyonun aktif olduğunu gösteren salgılanan antijen."
+   }
+  ],
+  "kodlama": "HBcAg = 'C'ore (çekirdek) protein.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-63D657F8",
+  "anki_guid": "iRDof!TWaW",
+  "upstream_nid": 1793954131707,
+  "status": "raw",
+  "text": "Hepatit B virüsünde HBsAg'nin üç farklı formu olan S, M ve L proteinlerinin sentezi için {{c1::S geni::Mikroorganizma / Virülans / Tanı}} bölgesi kullanılır.",
+  "spot": "S geni, HBV'nin yüzey antijenlerinin (HBsAg) sentezinden sorumlu temel gendir.",
+  "ayirici": [
+   {
+    "terim": "C geni",
+    "aciklama": "HBcAg ve HBeAg sentezinden sorumlu gen."
+   },
+   {
+    "terim": "P geni",
+    "aciklama": "DNA polimeraz ve revers transkriptaz sentezinden sorumlu gen."
+   }
+  ],
+  "kodlama": "S = 'S'urface (yüzey) antijeni.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-5542E213",
+  "anki_guid": "y8rZ#jn&fg",
+  "upstream_nid": 1793954131730,
+  "status": "raw",
+  "text": "Hepatit B virüsünün hepatosit yüzeyindeki reseptörlere bağlanmasını sağlayan temel yapı {{c1::Pre-S1::Protein}} proteinidir.",
+  "spot": "Pre-S1 proteini, HBV'nin hepatosit reseptörlerine bağlanmasını sağlayan kritik yapıdır.",
+  "ayirici": [
+   {
+    "terim": "HBsAg",
+    "aciklama": "Bağışıklık yanıtı oluşturan temel yüzey proteini."
+   },
+   {
+    "terim": "HBcAg",
+    "aciklama": "Virüsün iç yapısını oluşturan nükleokapsid proteini."
+   }
+  ],
+  "kodlama": "Pre-S1 = 'S'elamlaşma (bağlanma) proteini.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-E29D3DC4",
+  "anki_guid": "rEoe,+IcgQ",
+  "upstream_nid": 1793954131742,
+  "status": "raw",
+  "text": "Hepatit B enfeksiyonunda kronikleşme riski, enfeksiyonun kazanıldığı {{c1::yaş::Klinik}} ile ters orantılıdır.",
+  "spot": "Erken yaşta kazanılan HBV enfeksiyonlarında immün tolerans nedeniyle kronikleşme oranı çok yüksektir.",
+  "ayirici": [
+   {
+    "terim": "Erişkin HBV",
+    "aciklama": "%90'dan fazlası akut enfeksiyonu temizler."
+   },
+   {
+    "terim": "HCV",
+    "aciklama": "Yaştan bağımsız olarak %80 oranında kronikleşir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-9410F286",
+  "anki_guid": "KOY?gz8Cdz",
+  "upstream_nid": 1793954131754,
+  "status": "raw",
+  "text": "Hepatit B virüsünün bulaş yolları arasında {{c1::artropodlar::Vektör}} yer almaz.",
+  "spot": "HBV kan, cinsel yol ve dikey geçişle bulaşır, artropodlar vektörlük yapmaz.",
+  "ayirici": [
+   {
+    "terim": "HCV",
+    "aciklama": "Kan yoluyla bulaşır, artropod vektörü yoktur."
+   },
+   {
+    "terim": "HAV",
+    "aciklama": "Fekal-oral yolla bulaşır, artropod vektörü yoktur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-301A7594",
+  "anki_guid": "IGP2]^OyY]",
+  "upstream_nid": 1793954131768,
+  "status": "raw",
+  "text": "Hepatit B tedavisinde kullanılan en etkili ilaç gruplarından biri {{c1::nükleozid/nükleotid analogları::Moleküler dizi / Yapı}} grubudur.",
+  "spot": "Nükleozid analogları viral DNA polimerazı inhibe ederek HBV replikasyonunu durdurur.",
+  "ayirici": [
+   {
+    "terim": "İnterferon",
+    "aciklama": "İmmün modülasyonla etki eder, sınırlı kullanım alanı vardır."
+   },
+   {
+    "terim": "Tenofovir",
+    "aciklama": "Yüksek genetik bariyerli, ilk tercih edilen nükleotid analoğudur."
+   }
+  ],
+  "kodlama": "Nükleozid = DNA polimerazı durduran sahte tuğla.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-6D468CBE",
+  "anki_guid": "BLO3L%*)[t",
+  "upstream_nid": 1793954131780,
+  "status": "raw",
+  "text": "Hepatit B virüsünde HBeAg'nin varlığı, virüsün {{c1::yüksek replikasyon::Klinik}} düzeyinde olduğunu gösterir.",
+  "spot": "HBeAg, virüsün aktif çoğaldığını ve kanda yüksek viral yük olduğunu gösterir.",
+  "ayirici": [
+   {
+    "terim": "HBsAg",
+    "aciklama": "Enfeksiyon varlığını gösterir, replikasyon düzeyi hakkında bilgi vermez."
+   },
+   {
+    "terim": "Anti-HBe",
+    "aciklama": "Replikasyonun azaldığını ve infektivitenin düştüğünü gösterir."
+   }
+  ],
+  "kodlama": "HBeAg = E (Enfektif) ve E (En çok çoğalan).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-C409198D",
+  "anki_guid": "y>4]p}Cd?n",
+  "upstream_nid": 1793954162130,
+  "status": "raw",
+  "text": "Hepatit B virüs replikasyonunun en güvenilir ve doğrudan göstergesi serumda {{c1::HBV DNA::Moleküler Belirteç}} varlığıdır.",
+  "spot": "Viral genomun aktif kopyalanma hızını yansıtır.",
+  "ayirici": [
+   {
+    "terim": "HBeAg",
+    "aciklama": "İnfektiviteyi gösterir."
+   },
+   {
+    "terim": "Anti-HBe",
+    "aciklama": "Replikasyonun azaldığını gösterir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-35F55ACA",
+  "anki_guid": "fdePyrN0@6",
+  "upstream_nid": 1793954162178,
+  "status": "raw",
+  "text": "Hepatit B enfeksiyonunda iyileşme ve immünite kazanıldığının en kesin serolojik kanıtı {{c1::Anti-HBs::Mikroorganizma / Virülans / Tanı}} pozitifliğidir.",
+  "spot": "Anti-HBs pozitifliği, virüse karşı koruyucu antikor geliştiğini ve iyileşmeyi gösterir.",
+  "ayirici": [
+   {
+    "terim": "Anti-HBc",
+    "aciklama": "Enfeksiyonla karşılaşıldığını gösterir, koruyucu değildir."
+   },
+   {
+    "terim": "Anti-HBe",
+    "aciklama": "Viral replikasyonun azaldığını gösteren göstergedir."
+   }
+  ],
+  "kodlama": "Anti-HBs = S (Sağlık) ve S (Sonuç).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-8B6098A6",
+  "anki_guid": "bt]VdYqM;{",
+  "upstream_nid": 1793954162204,
+  "status": "raw",
+  "text": "Hepatit B enfeksiyonunda aktif viral replikasyonun ve yüksek infektivitenin göstergesi olan antijen {{c1::HBeAg::Antijen}}'dir.",
+  "spot": "HBeAg pozitifliği, virüsün yüksek hızla çoğaldığını ve bulaştırıcılığın fazla olduğunu gösterir.",
+  "ayirici": [
+   {
+    "terim": "Anti-HBe",
+    "aciklama": "Replikasyonun azaldığını ve bulaştırıcılığın düştüğünü gösterir."
+   },
+   {
+    "terim": "HBsAg",
+    "aciklama": "Sadece enfeksiyon varlığını gösterir, replikasyon hızıyla ilişkisizdir."
+   }
+  ],
+  "kodlama": "HBeAg = E (Enfektif) ve E (En çok çoğalan).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-A1C4AB6C",
+  "anki_guid": "yrh~`}:{`W",
+  "upstream_nid": 1793954162228,
+  "status": "raw",
+  "text": "Hepatit B enfeksiyonu ile ilişkili ekstrahepatik immün kompleks hastalıklarından biri olan {{c1::Poliarteritis Nodosa::Vaskülit}} tablosu gelişebilir.",
+  "spot": "HBV, immün kompleks birikimiyle sistemik vaskülit olan Poliarteritis Nodosa'ya yol açabilir.",
+  "ayirici": [
+   {
+    "terim": "Glomerülonefrit",
+    "aciklama": "HBV'nin neden olduğu diğer bir immün kompleks hastalığıdır."
+   },
+   {
+    "terim": "Kriyoglobulinemi",
+    "aciklama": "Genellikle HCV ile ilişkili immün kompleks tablosudur."
+   }
+  ],
+  "kodlama": "PAN = HBV ile ilişkili vaskülit.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-78E91F04",
+  "anki_guid": "f/P:X/|C>-",
+  "upstream_nid": 1793954162241,
+  "status": "raw",
+  "text": "Hepatit B virüsünün neden olduğu kronik enfeksiyon süreci, karaciğerde {{c1::Hepatosellüler Karsinom::Malignite}} gelişimi için en önemli risk faktörlerinden biridir.",
+  "spot": "Kronik HBV enfeksiyonu, hepatositlerde sürekli inflamasyonla siroz ve karsinom gelişimine yol açar.",
+  "ayirici": [
+   {
+    "terim": "HCV",
+    "aciklama": "Kronikleşme oranı HBV'den daha yüksek olan karsinojenik virüstür."
+   },
+   {
+    "terim": "HDV",
+    "aciklama": "HBV ile birlikte karsinom riskini belirgin şekilde artıran virüstür."
+   }
+  ],
+  "kodlama": "HBV = Kronik inflamasyon = Kanser riski.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-C5D9C14C",
+  "anki_guid": "P<hRHXZo,%",
+  "upstream_nid": 1793954162278,
+  "status": "raw",
+  "text": "Hepatit B virüsünün neden olduğu akut enfeksiyon tablosunda, karaciğer enzimlerinden en belirgin yükselen {{c1::ALT::Mikroorganizma / Virülans / Tanı}}'dir.",
+  "spot": "Akut HBV enfeksiyonunda hepatosit hasarına bağlı olarak ALT enzimi belirgin şekilde yükselir.",
+  "ayirici": [
+   {
+    "terim": "AST",
+    "aciklama": "Karaciğer dışında kas ve kalp dokusunda da bulunur."
+   },
+   {
+    "terim": "ALP",
+    "aciklama": "Kolestaz durumlarında daha belirgin yükselen bir enzimdir."
+   }
+  ],
+  "kodlama": "ALT = Karaciğer hasarının en spesifik göstergesi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-5794B3BD",
+  "anki_guid": "MPZR^h8@Xe",
+  "upstream_nid": 1793954181160,
+  "status": "raw",
+  "text": "Akut {{c1::Hepatit B::Enfeksiyon}} enfeksiyonunun serolojik göstergesi olarak kanda ilk saptanan ve pencere döneminde tek pozitif marker olma özelliği taşıyan antijen {{c2::HBsAg::Antijen}}'dır.",
+  "spot": "HBsAg, akut HBV enfeksiyonunda kanda saptanan ilk ve en temel antijendir.",
+  "ayirici": [
+   {
+    "terim": "Anti-HBc IgM",
+    "aciklama": "Pencere döneminde pozitif olabilen tek antikor belirtecidir."
+   },
+   {
+    "terim": "HBeAg",
+    "aciklama": "HBsAg'den sonra beliren replikasyon göstergesidir."
+   }
+  ],
+  "kodlama": "HBsAg = İlk çıkan, ilk saptanan.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-A9458B1D",
+  "anki_guid": "i>Z[$Q+Ykw",
+  "upstream_nid": 1793954181374,
+  "status": "raw",
+  "text": "Hepatit B tedavisinde kullanılan {{c1::Tenofovir::Mikroorganizma / Virülans / Tanı}} ve {{c2::Entekavir::Mikroorganizma / Virülans / Tanı}}, yüksek genetik bariyerleri nedeniyle ilk tercih edilen nükleozid/nükleotid analoglarıdır.",
+  "spot": "Tenofovir ve Entekavir, yüksek direnç bariyerleri nedeniyle HBV tedavisinde ilk tercihtir.",
+  "ayirici": [
+   {
+    "terim": "Lamivudin",
+    "aciklama": "Düşük direnç bariyeri nedeniyle artık ilk seçenek değildir."
+   },
+   {
+    "terim": "İnterferon",
+    "aciklama": "Yan etkileri nedeniyle kullanımı sınırlı olan bir seçenektir."
+   }
+  ],
+  "kodlama": "TE-TE (Tenofovir-Entekavir) = Tedavide Temel.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar",
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::03_Antifungal_Antiviral_Antiparaziter_Antineoplastik_ve_İmmünsüpresif_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-E95DBB5C",
+  "anki_guid": "D:M)&*Nd}7",
+  "upstream_nid": 1793954181387,
+  "status": "raw",
+  "text": "Hepatit B virüsünde {{c1::precore::Genetik Bölge}} mutasyonu, HBeAg sentezinin durmasına rağmen viral replikasyonun devam etmesine neden olur.",
+  "spot": "Precore mutasyonu, HBeAg sentezini durdurur ancak viral DNA replikasyonu devam eder.",
+  "ayirici": [
+   {
+    "terim": "Wild-type HBV",
+    "aciklama": "HBeAg sentezi ve replikasyon birlikte devam eder."
+   },
+   {
+    "terim": "İmmün tolerans evresi",
+    "aciklama": "HBeAg pozitif, ALT normal, replikasyon yüksektir."
+   }
+  ],
+  "kodlama": "Precore mutasyonu = HBeAg yok, virüs var.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-4AE042B3",
+  "anki_guid": "Q6JYPje:CU",
+  "upstream_nid": 1793954181413,
+  "status": "raw",
+  "text": "Hepatit A virüsü, fekal-oral yolla bulaşan ve kronikleşme eğilimi göstermeyen bir {{c1::RNA::Genom}} virüsüdür.",
+  "spot": "Hepatit A, fekal-oral yolla bulaşan, kronikleşmeyen, zarfsız bir RNA virüsüdür.",
+  "ayirici": [
+   {
+    "terim": "HBV",
+    "aciklama": "DNA virüsüdür, kronikleşme eğilimi gösterir."
+   },
+   {
+    "terim": "HCV",
+    "aciklama": "RNA virüsüdür, kronikleşme eğilimi çok yüksektir."
+   }
+  ],
+  "kodlama": "A = Akut, Asla kronikleşmez.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-EABFA958",
+  "anki_guid": "E.`ZHxT0S4",
+  "upstream_nid": 1793954181512,
+  "status": "raw",
+  "text": "Hepatit C virüsü, kronikleşme potansiyeli en yüksek olan ve genellikle {{c1::parenteral::Bulaş Yolu}} yolla bulaşan bir Flaviviridae üyesidir.",
+  "spot": "Yüksek mutasyon hızı nedeniyle kronik enfeksiyon ve siroz riski taşır.",
+  "ayirici": [
+   {
+    "terim": "Anti-HCV",
+    "aciklama": "Tarama testidir."
+   },
+   {
+    "terim": "HCV RNA",
+    "aciklama": "Kesin tanı ve tedavi takibinde kullanılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-E8E20FC2",
+  "anki_guid": "kOI=c:pI+6",
+  "upstream_nid": 1793954181612,
+  "status": "raw",
+  "text": "Hepatit E virüsü, özellikle {{c1::gebe::Hasta Grubu}} kadınlarda fulminan hepatit riski ile seyreden fekal-oral bulaşlı bir virüstür.",
+  "spot": "Gebeliğin üçüncü trimesterinde mortalite oranı belirgin şekilde artar.",
+  "ayirici": [
+   {
+    "terim": "HEV IgM",
+    "aciklama": "Akut enfeksiyonu gösterir."
+   },
+   {
+    "terim": "Genom",
+    "aciklama": "Tek zincirli RNA."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-758EF4B8",
+  "anki_guid": "CZ,M`io3f/",
+  "upstream_nid": 1793954181624,
+  "status": "raw",
+  "text": "HBsAg pozitif anneden doğan yenidoğana, doğumdan sonraki ilk 12 saat içinde {{c1::HBIG::İmmünolojik Ajan}} ve Hepatit B aşısı uygulanmalıdır.",
+  "spot": "Pasif ve aktif immünizasyonun birlikte yapılması vertikal geçişi %95 oranında engeller.",
+  "ayirici": [
+   {
+    "terim": "HBIG",
+    "aciklama": "Hemen koruma sağlar."
+   },
+   {
+    "terim": "Aşı",
+    "aciklama": "Uzun süreli bağışıklık oluşturur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-CB58E967",
+  "anki_guid": "G[LE72Y1NB",
+  "upstream_nid": 1793954201825,
+  "status": "raw",
+  "text": "Kronik Hepatit C tedavisinde kullanılan {{c1::sofosbuvir::Mikroorganizma / Virülans / Tanı}}, virüsün {{c2::NS5B::Mikroorganizma / Virülans / Tanı}} bölgesini hedefleyen bir polimeraz inhibitörüdür.",
+  "spot": "NS5B RNA bağımlı RNA polimeraz, HCV replikasyonu için kritik bir enzimdir.",
+  "ayirici": [
+   {
+    "terim": "NS5A inhibitörleri",
+    "aciklama": "Ledipasvir, Velpatasvir"
+   },
+   {
+    "terim": "Proteaz inhibitörleri",
+    "aciklama": "Glekaprevir, Grazoprevir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar",
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::03_Antifungal_Antiviral_Antiparaziter_Antineoplastik_ve_İmmünsüpresif_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-E6FCAD77",
+  "anki_guid": "F4O!.MtX1d",
+  "upstream_nid": 1793954201874,
+  "status": "raw",
+  "text": "HCV genomunda bulunan {{c1::IRES::Genetik Bölge}} bölgesi, viral proteinlerin translasyonunun başlamasında kritik bir rol oynar.",
+  "spot": "Internal Ribosome Entry Site, viral RNA'nın ribozoma bağlanmasını sağlar.",
+  "ayirici": [
+   {
+    "terim": "Yapısal proteinler",
+    "aciklama": "Core, E1, E2"
+   },
+   {
+    "terim": "Yapısal olmayan proteinler",
+    "aciklama": "NS3, NS4A, NS5A, NS5B"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-A3F249D2",
+  "anki_guid": "Gy[QRw)Jq)",
+  "upstream_nid": 1793954201886,
+  "status": "raw",
+  "text": "Hepatit C virüsü, {{c1::Flaviviridae::Virüs Ailesi}} ailesine ait, zarflı ve tek zincirli RNA yapısında bir virüstür.",
+  "spot": "HCV, Flaviviridae ailesinden, zarflı ve tek zincirli RNA yapısında bir virüstür.",
+  "ayirici": [
+   {
+    "terim": "HBV",
+    "aciklama": "Hepadnaviridae ailesinden, DNA yapısında bir virüstür."
+   },
+   {
+    "terim": "HAV",
+    "aciklama": "Picornaviridae ailesinden, zarfsız RNA virüsüdür."
+   }
+  ],
+  "kodlama": "HCV = Flaviviridae (Flavi = Sarı/Sarılık).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-6514288C",
+  "anki_guid": "JR+v7@CC5n",
+  "upstream_nid": 1793954201898,
+  "status": "raw",
+  "text": "HCV enfeksiyonu şüphesi olan bir hastada, anti-HCV testinin negatif gelmesi durumunda enfeksiyonu dışlamak için {{c1::HCV RNA::Moleküler Test}} bakılmalıdır.",
+  "spot": "İmmünsüprese hastalarda antikor yanıtı oluşmayabilir veya pencere döneminde olunabilir.",
+  "ayirici": [
+   {
+    "terim": "Pencere dönemi",
+    "aciklama": "Antikor negatif, RNA pozitif"
+   },
+   {
+    "terim": "İmmünsüpresyon",
+    "aciklama": "Antikor negatif"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-09CA2EA3",
+  "anki_guid": "Lnf>QGC!:/",
+  "upstream_nid": 1793954201937,
+  "status": "raw",
+  "text": "HCV enfeksiyonu için riskli bir cerrahi işlem sonrası, maruz kalan kişide {{c1::HCV RNA::Moleküler Test}} takibi 2-4 hafta içinde yapılmalıdır.",
+  "spot": "Erken tanı, tedaviye hızlı başlanması için önemlidir.",
+  "ayirici": [
+   {
+    "terim": "Anti-HCV",
+    "aciklama": "6 ay sonra kontrol"
+   },
+   {
+    "terim": "HCV RNA",
+    "aciklama": "Erken dönem tanı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-F5AB4532",
+  "anki_guid": "mJ.I(;~IG%",
+  "upstream_nid": 1793954201949,
+  "status": "raw",
+  "text": "Kronik HCV tedavisinde kullanılan {{c1::NS5A inhibitörleri::Mikroorganizma / Virülans / Tanı}}, viral replikasyon kompleksinin oluşumunu engelleyerek etki gösterir.",
+  "spot": "NS5A inhibitörleri, viral replikasyon kompleksini bozarak HCV'nin çoğalmasını engeller.",
+  "ayirici": [
+   {
+    "terim": "NS3/4A inhibitörleri",
+    "aciklama": "Viral proteazı inhibe ederek etki gösterir."
+   },
+   {
+    "terim": "NS5B inhibitörleri",
+    "aciklama": "Viral polimerazı inhibe ederek etki gösterir."
+   }
+  ],
+  "kodlama": "NS5A = Replikasyon kompleksini bozan ilaç.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-A0836825",
+  "anki_guid": "k{8=,$SZv0",
+  "upstream_nid": 1793954201961,
+  "status": "raw",
+  "text": "HBV enfeksiyonunda {{c1::lamivudin::Mikroorganizma / Virülans / Tanı}} kullanımı, yüksek direnç gelişimi riski nedeniyle günümüzde ilk seçenek olarak önerilmemektedir.",
+  "spot": "Lamivudin, düşük genetik bariyeri nedeniyle hızla direnç geliştirdiği için artık tercih edilmez.",
+  "ayirici": [
+   {
+    "terim": "Tenofovir",
+    "aciklama": "Yüksek genetik bariyerli, direnç gelişimi çok nadirdir."
+   },
+   {
+    "terim": "Entekavir",
+    "aciklama": "Yüksek genetik bariyerli, ilk seçeneklerden biridir."
+   }
+  ],
+  "kodlama": "Lamivudin = Dirençli, artık tercih edilmez.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar",
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::03_Antifungal_Antiviral_Antiparaziter_Antineoplastik_ve_İmmünsüpresif_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-74F19043",
+  "anki_guid": "K+EOhdJ7;Y",
+  "upstream_nid": 1793954229838,
+  "status": "raw",
+  "text": "Hepatit B virüsünün en küçük ve zarflı DNA virüsü olması, {{c1::HBsAg::Antijen}} proteininin yapısal bütünlüğünü korumasıyla ilişkilidir.",
+  "spot": "Hepatit B virüsü zarf yapısındaki bol miktarda HBsAg ile en küçük zarflı DNA virüsüdür.",
+  "ayirici": [
+   {
+    "terim": "HCV",
+    "aciklama": "Flaviviridae ailesinden zarflı pozitif sarmallı RNA virüsüdür."
+   },
+   {
+    "terim": "HDV",
+    "aciklama": "Çoğalmak için HBsAg zarfına ihtiyaç duyan defektif virüstür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-7E811CE9",
+  "anki_guid": "h?UNiOaZq_",
+  "upstream_nid": 1793954229888,
+  "status": "raw",
+  "text": "Ribavirin, geniş spektrumlu bir antiviral olup özellikle {{c1::HCV::Mikroorganizma / Virülans / Tanı}} ve RSV enfeksiyonlarında tedaviye ek olarak kullanılır.",
+  "spot": "Ribavirin guanozin analoğu olarak viral RNA polimerazı ve sentezi bozar.",
+  "ayirici": [
+   {
+    "terim": "Sofosbuvir",
+    "aciklama": "HCV RNA polimerazını inhibe eden nükleotid analogtur."
+   },
+   {
+    "terim": "Entekavir",
+    "aciklama": "HBV polimerazını hedefleyen nükleozid analogtur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-6C572EFA",
+  "anki_guid": "Jq)EF5{?Id",
+  "upstream_nid": 1793954941937,
+  "status": "raw",
+  "text": "Creutzfeldt-Jakob hastalığında beyinde biriken anormal protein {{c1::PrP (prion proteini)::Patolojik bulgu / Gen / Tümör}} olarak adlandırılır.",
+  "spot": "Normal hücresel prion proteininin (PrPc) patolojik konformasyona (PrPsc) dönüşmesi sonucu nörodejenerasyon gelişir.",
+  "ayirici": [
+   {
+    "terim": "Prion hastalıkları",
+    "aciklama": "Bulaşıcı spongiform ensefalopatiler"
+   },
+   {
+    "terim": "Nörodejenerasyon",
+    "aciklama": "Hızlı ilerleyen demans"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-E5677F70",
+  "anki_guid": "Kj}tfBMp?o",
+  "upstream_nid": 1793956562241,
+  "status": "raw",
+  "text": "Prion hastalıklarının patogenezinde, normal {{c1::PrPC::Protein}} proteininin, anormal ve proteazlara dirençli {{c2::PrPSc::Protein}} formuna dönüşümü esastır.",
+  "spot": "Hücre içi vakuolizasyon ve spongiform dejenerasyon, anormal protein birikimi sonucu nöronal kayıpla sonuçlanır.",
+  "ayirici": [
+   {
+    "terim": "Creutzfeldt-Jakob hastalığı",
+    "aciklama": "Hızlı ilerleyen demans ile karakterize prion hastalığı"
+   },
+   {
+    "terim": "Kuru",
+    "aciklama": "İnsanlarda görülen bir diğer spongiform ensefalopati"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-92BC3740",
+  "anki_guid": "iIzvc>L($u",
+  "upstream_nid": 1794003091639,
+  "status": "raw",
+  "text": "Kan bankacılığında vericilerden bulaşı önlemek amacıyla rutin olarak taranan viral markerlar arasında {{c1::HBsAg::Antijen}}, {{c2::Anti-HCV::Klinik tanı / Belirteç / Tedavi}} ve HIV antikorları yer alır.",
+  "spot": "Kan ürünlerinin güvenliğini artırmak için hepatit b, c, hiv ve sifiliz serolojileri standart olarak taranmaktadır.",
+  "ayirici": [
+   {
+    "terim": "Hepatit D virüsü",
+    "aciklama": "Defektif bir RNA virüsü olup HBV varlığında enfeksiyözdür."
+   },
+   {
+    "terim": "CMV",
+    "aciklama": "Rutin kan taramalarında her merkezde bakılmaz."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-01DD3021",
+  "anki_guid": "A7K$(vqWo~",
+  "upstream_nid": 1794003639296,
+  "status": "raw",
+  "text": "Kriyoglobulinemik nefrit, en sık {{c1::Hepatit C::Enfeksiyon}} enfeksiyonu ile ilişkili olup {{c2::düşük kompleman::Laboratuvar}} düzeyleri ile karakterizedir.",
+  "spot": "Hepatit C virüsü immün kompleksler oluşturarak glomerüllerde birikir ve kompleman sistemini aktive eder.",
+  "ayirici": [
+   {
+    "terim": "SLE Nefriti",
+    "aciklama": "ANA pozitifliği ve yüksek anti-dsDNA ile karakterizedir."
+   },
+   {
+    "terim": "Post-streptokoksik GN",
+    "aciklama": "Genellikle çocuklarda görülür ve ASO yüksekliği izlenir."
+   }
+  ],
+  "kodlama": "HCV + Düşük C4 + Palpabl purpura = Kriyoglobulinemi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-687B8EF7",
+  "anki_guid": "FfX=~lXM8_",
+  "upstream_nid": 1794005971653,
+  "status": "raw",
+  "text": "Hepatit A virüsü enfeksiyonunda bulaştırıcılığın en yüksek olduğu dönem, {{c1::semptomlar ortaya çıkmadan önceki::Klinik Dönem}} evredir.",
+  "spot": "HAV, fekal-oral yolla bulaşır ve semptomlar başlamadan hemen önce dışkı ile en yoğun şekilde atılır.",
+  "ayirici": [
+   {
+    "terim": "İnkübasyon süresi",
+    "aciklama": "15-50 gün."
+   },
+   {
+    "terim": "İlk saptanan antikor",
+    "aciklama": "Anti-HAV IgM."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-57A8747E",
+  "anki_guid": "zn2~HjV:ru",
+  "upstream_nid": 1794005971669,
+  "status": "raw",
+  "text": "Hepatit B enfeksiyonunda 'pencere dönemi', {{c1::HBsAg::Antijen}} negatifleşmesine rağmen henüz {{c2::Anti-HBs::Klinik tanı / Belirteç / Tedavi}} oluşmadığı serolojik boşluktur.",
+  "spot": "Bu dönemde virüsün yüzey antijeni temizlenmiş ancak henüz koruyucu antikorlar gelişmemiştir.",
+  "ayirici": [
+   {
+    "terim": "Anti-HBc IgM",
+    "aciklama": "Pencere döneminde pozitif kalan tek belirteçtir."
+   },
+   {
+    "terim": "HBV DNA",
+    "aciklama": "Bu dönemde genellikle negatif veya çok düşüktür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-F54D03AE",
+  "anki_guid": "tt(;flk_x;",
+  "upstream_nid": 1794005971673,
+  "status": "raw",
+  "text": "İnaktif Hepatit B taşıyıcılığında {{c1::ALT::Klinik tanı / Belirteç / Tedavi}} seviyeleri normal olup, {{c2::HBV DNA::Viral Belirteç}} düzeyi negatif veya çok düşüktür.",
+  "spot": "Virüs vücutta mevcuttur ancak karaciğerde aktif bir nekroinflamatuar süreç veya yüksek viral replikasyon yoktur.",
+  "ayirici": [
+   {
+    "terim": "HBeAg",
+    "aciklama": "İnaktif taşıyıcıda negatiftir."
+   },
+   {
+    "terim": "Anti-HBe",
+    "aciklama": "İnaktif taşıyıcıda pozitiftir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A099C07C",
+  "anki_guid": "e*,UN;Wv~-",
+  "upstream_nid": 1794005971678,
+  "status": "raw",
+  "text": "Gebelerde fulminan hepatit gelişme riski en yüksek olan virüs {{c1::Hepatit E::Klinik tablo / Hastalık}} iken, toplumda en sık fulminan hepatit nedeni {{c2::Hepatit B::Klinik tablo / Hastalık}} virüsüdür.",
+  "spot": "Hepatit E, gebelik döneminde immünolojik değişiklikler nedeniyle çok daha ağır ve mortal seyredebilir.",
+  "ayirici": [
+   {
+    "terim": "Hepatit A",
+    "aciklama": "Gebelerde fulminan seyir riski düşüktür."
+   },
+   {
+    "terim": "Delta süperenfeksiyonu",
+    "aciklama": "Fulminan hepatit riski yüksektir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-164270FE",
+  "anki_guid": "u`{8}t,Es)",
+  "upstream_nid": 1794005981748,
+  "status": "raw",
+  "text": "Kronik Hepatit B hastalarında {{c1::HBeAg::Viral Belirteç}} pozitifliği, virüsün {{c2::yüksek replikasyon::Patofizyoloji}} kapasitesini gösteren temel parametredir.",
+  "spot": "HBeAg pozitifliği, HBV virüsünün aktif olarak çoğaldığını ve bulaşıcılığın yüksek olduğunu gösterir.",
+  "ayirici": [
+   {
+    "terim": "Anti-HBe",
+    "aciklama": "Virüs replikasyonunun azaldığını ve serokonversiyonu gösteren göstergedir."
+   },
+   {
+    "terim": "HBV DNA",
+    "aciklama": "Virüs yükünü kantitatif olarak ölçen en hassas belirteçtir."
+   }
+  ],
+  "kodlama": "HBeAg = E harfi 'Enfeksiyöz' ve 'En yüksek replikasyon' demektir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-72D5CBEF",
+  "anki_guid": "cv6lK{Z%+a",
+  "upstream_nid": 1794005981760,
+  "status": "raw",
+  "text": "Kronik Hepatit B tedavisinde kullanılan en potent oral antiviral ajan {{c1::entekavir::Klinik tanı / Belirteç / Tedavi}}, HBV DNA düzeylerinde en hızlı {{c2::düşüş::Klinik Yanıt}} sağlayan ilaçtır.",
+  "spot": "Entekavir, HBV DNA polimerazı güçlü inhibe ederek viral yükü hızla baskılayan bir ajandır.",
+  "ayirici": [
+   {
+    "terim": "Tenofovir",
+    "aciklama": "Direnç gelişimi düşük, böbrek fonksiyonları izlenmesi gereken potent ilaçtır."
+   },
+   {
+    "terim": "Lamivudin",
+    "aciklama": "Direnç gelişimi çok yüksek olduğu için artık ilk seçenek değildir."
+   }
+  ],
+  "kodlama": "Entekavir = En potent, en hızlı düşüş sağlayan oral ajan.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C8C238EA",
+  "anki_guid": "c=U.>bYXD:",
+  "upstream_nid": 1794005981763,
+  "status": "raw",
+  "text": "İmmünsüpresif tedavi alacak {{c1::HBsAg::Viral Belirteç}} pozitif hastalarda, tedavi öncesi {{c2::antiviral profilaksi::Klinik tanı / Belirteç / Tedavi}} başlanması reaktivasyonu önlemek için zorunludur.",
+  "spot": "İmmünsüpresyon, baskılanmış HBV'nin kontrolsüzce çoğalmasına ve fulminan hepatite yol açabilir.",
+  "ayirici": [
+   {
+    "terim": "Anti-HBc Total",
+    "aciklama": "Geçirilmiş enfeksiyonu gösterir, immünsüpresyon öncesi mutlaka taranmalıdır."
+   },
+   {
+    "terim": "Anti-HBs",
+    "aciklama": "Bağışıklığı gösterir, reaktivasyon riski taşımayan güvenli gruptur."
+   }
+  ],
+  "kodlama": "HBsAg (+) ise immünsüpresyon öncesi mutlaka antiviral profilaksi başla.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-D51C0EF7",
+  "anki_guid": "uqkQ]QOn6G",
+  "upstream_nid": 1794005981788,
+  "status": "raw",
+  "text": "Hepatit C virüsü için {{c1::aşı::Profilaksi}} veya {{c2::immünglobulin::Profilaksi}} bulunmadığından, iğne batması sonrası sadece takip önerilir.",
+  "spot": "Hepatit C virüsünün yüksek mutasyon hızı nedeniyle henüz koruyucu bir aşı geliştirilememiştir.",
+  "ayirici": [
+   {
+    "terim": "Hepatit A Aşısı",
+    "aciklama": "İnaktif virüs içeren, yüksek koruyuculuğu olan aşıdır."
+   },
+   {
+    "terim": "Hepatit B Aşısı",
+    "aciklama": "Rekombinant HBsAg içeren, oldukça etkili koruyucu aşıdır."
+   }
+  ],
+  "kodlama": "HCV = Aşı yok, immünglobulin yok, sadece yakın takip.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-F841709F",
+  "anki_guid": "yVYTG6pf2Q",
+  "upstream_nid": 1794005981797,
+  "status": "raw",
+  "text": "Kronik Hepatit B tedavisinde {{c1::ALT::Klinik tanı / Belirteç / Tedavi}} yüksekliği ve {{c2::HBV DNA::Viral Belirteç}} düzeyi, tedavi endikasyonunu belirleyen temel parametrelerdir.",
+  "spot": "ALT yüksekliği karaciğer hasarını, HBV DNA ise viral replikasyon aktivitesini yansıtır.",
+  "ayirici": [
+   {
+    "terim": "HBeAg",
+    "aciklama": "Viral replikasyonun dolaylı göstergesi olan serolojik belirteçtir."
+   },
+   {
+    "terim": "Karaciğer Biyopsisi",
+    "aciklama": "ALT ve DNA sınırda ise inflamasyon derecesini belirlemek için kullanılır."
+   }
+  ],
+  "kodlama": "ALT + HBV DNA = Tedavi kararını veren ikili mekanizma.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-E5BCAE03",
+  "anki_guid": "vjH-XmkMvD",
+  "upstream_nid": 1794006631745,
+  "status": "raw",
+  "text": "HIV tedavisinde {{c1::Maravirok::Klinik tanı / Belirteç / Tedavi}} etki mekanizması olarak {{c2::CCR5::Kemokin reseptörü}} antagonistidir ve sadece bu reseptörü kullanan virüslerde etkilidir.",
+  "spot": "HIV virüsünün hücreye girişini sağlayan CCR5 reseptörünü bloke ederek enfeksiyonu engeller.",
+  "ayirici": [
+   {
+    "terim": "Enfuvirtid",
+    "aciklama": "gp41 füzyon proteinini bloke eden enjeksiyon ilacıdır."
+   },
+   {
+    "terim": "Raltegravir",
+    "aciklama": "Viral DNA'nın konak genomuna entegrasyonunu engelleyen ilaçtır."
+   }
+  ],
+  "kodlama": "Maravirok = M-erkez (CCR5) giriş kapısını kilitler",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar",
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::03_Antifungal_Antiviral_Antiparaziter_Antineoplastik_ve_İmmünsüpresif_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-232DE011",
+  "anki_guid": "zXEkc7d}ka",
+  "upstream_nid": 1794006631760,
+  "status": "raw",
+  "text": "HIV pozitif anneden doğan bebeklerde {{c1::18. aydan önce::Zamanlama}} yapılan {{c2::anti-HIV IgG::Serolojik test}} sonuçları anneden geçen antikorları yansıttığı için tanısal değildir.",
+  "spot": "Maternal antikorlar 18 aya kadar bebeğin kanında kalabilir.",
+  "ayirici": [
+   {
+    "terim": "18 ay altı tanı",
+    "aciklama": "HIV RNA veya DNA PCR."
+   },
+   {
+    "terim": "18 ay üstü tanı",
+    "aciklama": "Anti-HIV antikorları."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-78E94575",
+  "anki_guid": "qorE?{r_F0",
+  "upstream_nid": 1794006631769,
+  "status": "raw",
+  "text": "Kronik Hepatit B enfeksiyonunda {{c1::HBeAg::Viral belirteç}} pozitifliği, yüksek viral replikasyon ve {{c2::bulaştırıcılık::Klinik durum}} hızının yüksek olduğunu gösterir.",
+  "spot": "HBeAg, aktif viral çoğalmanın ve yüksek enfektivitenin göstergesidir.",
+  "ayirici": [
+   {
+    "terim": "HBeAg negatif",
+    "aciklama": "Düşük bulaştırıcılık."
+   },
+   {
+    "terim": "HBsAg",
+    "aciklama": "Enfeksiyon varlığı."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-575954AC",
+  "anki_guid": "ygCB15eoV[",
+  "upstream_nid": 1794006631778,
+  "status": "raw",
+  "text": "Hepatit B pencere döneminde {{c1::HBsAg::Antijen}} ve {{c2::Anti-HBs::Klinik tanı / Belirteç / Tedavi}} negatif iken, sadece Anti-HBC IgM pozitifliği saptanır.",
+  "spot": "HBsAg'nin kaybolduğu ancak Anti-HBs'nin henüz oluşmadığı serolojik geçiş dönemidir.",
+  "ayirici": [
+   {
+    "terim": "Akut dönem",
+    "aciklama": "HBsAg ve Anti-HBc IgM pozitifliği ile karakterizedir."
+   },
+   {
+    "terim": "Kronik dönem",
+    "aciklama": "HBsAg ve Anti-HBc IgG pozitifliği görülür."
+   }
+  ],
+  "kodlama": "Pencere = HBsAg yok, Anti-HBs yok, sadece Anti-HBc var",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-CF6BC0DD",
+  "anki_guid": "@)L&axd{X",
+  "upstream_nid": 1794006631783,
+  "status": "raw",
+  "text": "Hepatit C enfeksiyonunda {{c1::immün yetmezlik::Klinik durum}} veya {{c2::kriyoglobulinemi::Klinik durum}} varlığında anti-HCV antikorları saptanamayabilir.",
+  "spot": "Bağışıklık sisteminin baskılandığı durumlarda antikor üretimi yetersiz kalarak testlerde negatif sonuç verebilir.",
+  "ayirici": [
+   {
+    "terim": "Hepatit B",
+    "aciklama": "İmmün yetmezlikte HBsAg düzeyi artabilir."
+   },
+   {
+    "terim": "HIV",
+    "aciklama": "Antikor testi yerine PCR ile tanı konulması gerekir."
+   }
+  ],
+  "kodlama": "Kriyoglobulinemi = HCV ile ilişkili immün kompleks hastalığı",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-AD6C9BBA",
+  "anki_guid": "cnMon@h4Ft",
+  "upstream_nid": 1794006631788,
+  "status": "raw",
+  "text": "Hepatit D virüsü bir {{c1::virüsoid::Sınıflandırma}} olup, replikasyonu için mutlaka {{c2::Hepatit B::Yardımcı virüs}} varlığına ihtiyaç duyar.",
+  "spot": "HBsAg kılıfını kullanarak hücreye girer ve çoğalır.",
+  "ayirici": [
+   {
+    "terim": "Ko-enfeksiyon",
+    "aciklama": "HBV ile aynı anda."
+   },
+   {
+    "terim": "Süper-enfeksiyon",
+    "aciklama": "Kronik HBV üzerine."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-96B51709",
+  "anki_guid": "NRO;Jkvt~B",
+  "upstream_nid": 1794006631797,
+  "status": "raw",
+  "text": "HBsAg pozitif anneden doğan bebeklerde {{c1::Hepatit B aşısı::Profilaksi}} ve {{c2::Hepatit B immünglobulini::Profilaksi}} doğumdan hemen sonra uygulanmalıdır.",
+  "spot": "Dikey geçişi engellemek için hem aktif hem de pasif bağışıklama birlikte uygulanmalıdır.",
+  "ayirici": [
+   {
+    "terim": "Sadece aşı",
+    "aciklama": "Erişkinlerde rutin bağışıklama için yeterlidir."
+   },
+   {
+    "terim": "Sadece immünglobulin",
+    "aciklama": "Maruziyet sonrası kısa süreli koruma sağlar."
+   }
+  ],
+  "kodlama": "Bebek = Aşı + İmmünglobulin (ikisi birden)",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-1E4436D4",
+  "anki_guid": "gTSMs}eH$1",
+  "upstream_nid": 1794050503563,
+  "status": "raw",
+  "text": "Normal klorlama düzeylerine (0.5 PPM/L) dirençli olan ve bireysel klorlama ile inaktive edilemeyen ajanlar {{c1::Hepatit A::Klinik tablo / Hastalık}}, {{c2::Giardia ve Amip::Klinik spot kavram}} olarak bilinir.",
+  "spot": "Hepatit A virüsü ve kist formundaki parazitler, standart klor konsantrasyonlarına karşı yüksek direnç gösterir; inaktivasyon için daha yüksek doz veya uzun süre gerekir.",
+  "ayirici": [
+   {
+    "terim": "Klorlama direnci",
+    "aciklama": "Viral hepatit A, Giardia lamblia, Entamoeba histolytica."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-4D6BEF8E",
+  "anki_guid": "OHHgvcKdqA",
+  "upstream_nid": 1794052838534,
+  "status": "raw",
+  "text": "Yüksek endotelli venüller (HEV), lenf düğümlerinde dolaşan lenfositlerin kan dolaşımından {{c1::parakortikal alana::Lenf Düğümü Bölgesi}} geçişini sağlayan {{c2::özel postkapiller venüller::Damar Tipi}} olarak görev yapar.",
+  "spot": "HEV'ler kübik endotel hücrelerine sahip olup lenfosit homing mekanizmasında hayjatik rol oynamaktadır.",
+  "ayirici": [
+   {
+    "terim": "Lenf düğümü",
+    "aciklama": "HEV bulunur"
+   },
+   {
+    "terim": "Dalak ve timus",
+    "aciklama": "Tipik HEV içermez"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-95CF944E",
+  "anki_guid": "qlD%F&E#[{",
+  "upstream_nid": 1794053531708,
+  "status": "raw",
+  "text": "{{c1::Hepatit A::Klinik tablo / Hastalık}}, tek serotipli olması nedeniyle {{c2::antijenik varyasyon::Mikroorganizma / Virülans / Tanı}} göstermez ve kronikleşmez.",
+  "spot": "Hepatit A tek serotipli olduğu için antijenik varyasyon göstermez ve kalıcı bağışıklık bırakır.",
+  "ayirici": [
+   {
+    "terim": "Hepatit C",
+    "aciklama": "Yüksek mutasyonla antijenik varyasyon gösterip kronikleşir."
+   },
+   {
+    "terim": "Hepatit B",
+    "aciklama": "DNA virüsü olup kronikleşme potansiyeli yüksektir."
+   }
+  ],
+  "kodlama": "A = 'Akut' (Kronikleşmez, tek tip).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-07F3DF7D",
+  "anki_guid": "x-AqCC(oQj",
+  "upstream_nid": 1794053546915,
+  "status": "raw",
+  "text": "HIV enfeksiyonunda {{c1::gp120::Viral protein}} molekülü, hedef hücre yüzeyindeki {{c2::CD4::Mikroorganizma / Virülans / Tanı}} molekülüne bağlanarak enfeksiyon sürecini başlatır.",
+  "spot": "gp120, virüsün konak hücreye girişini sağlayan ana yüzey glikoproteinidir ve CD4 reseptörüne yüksek afinite gösterir.",
+  "ayirici": [
+   {
+    "terim": "gp41",
+    "aciklama": "Füzyon sürecinde görev alan transmembran proteinidir."
+   },
+   {
+    "terim": "CCR5",
+    "aciklama": "Makrofaj tropik virüslerin kullandığı ko-reseptördür."
+   }
+  ],
+  "kodlama": "gp120 = 120 kDa, CD4'e kilitlenir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-913BBC89",
+  "anki_guid": "z_|Au|[#^m",
+  "upstream_nid": 1794053546921,
+  "status": "raw",
+  "text": "HIV virüsünün {{c1::M-tropik::Virüs tipi}} suşları, enfeksiyonun erken dönemlerinde {{c2::CCR5::Ko-reseptör}} molekülünü kullanarak makrofajları enfekte eder.",
+  "spot": "M-tropik virüsler makrofajlarda replike olur ve genellikle hastalığın erken evrelerinde baskındır.",
+  "ayirici": [
+   {
+    "terim": "T-tropik virüsler",
+    "aciklama": "CXCR4 ko-reseptörünü kullanarak naif T-lenfositleri enfekte eder."
+   },
+   {
+    "terim": "V3 loop",
+    "aciklama": "Virüsün tropizmini belirleyen değişken bölgedir."
+   }
+  ],
+  "kodlama": "M-tropik = Makrofaj, T-tropik = T-lenfosit.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-110372B7",
+  "anki_guid": "pUy3lGanjc",
+  "upstream_nid": 1794053546926,
+  "status": "raw",
+  "text": "HIV ile enfekte hastalarda görülen {{c1::progresif demans::Klinik tablo}}, beyindeki {{c2::mikroglial hücreler::Fizyolojik mekanizma / Yapı}} tarafından salgılanan toksik faktörler sonucu gelişir.",
+  "spot": "HIV, merkezi sinir sistemine makrofajlar aracılığıyla girer ve mikroglial hücrelerde rezervuar oluşturarak nörodejenerasyona yol açar.",
+  "ayirici": [
+   {
+    "terim": "Toksoplazma ensefaliti",
+    "aciklama": "HIV hastalarında en sık görülen fokal kitle lezyonudur."
+   },
+   {
+    "terim": "Serebral lenfoma",
+    "aciklama": "HIV hastalarında görülen diğer bir kitle lezyonudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-A6776142",
+  "anki_guid": "ti]f]OVy%{",
+  "upstream_nid": 1794053546938,
+  "status": "raw",
+  "text": "HIV tanısında kullanılan {{c1::Western Blot::Doğrulama testi}}, ELISA ile saptanan {{c2::anti-HIV antikorları::Tanısal belirteç}} için özgüllüğü yüksek bir doğrulama yöntemidir.",
+  "spot": "ELISA tarama testi olarak kullanılır, Western Blot ise pozitifliği doğrulamak için tercih edilir.",
+  "ayirici": [
+   {
+    "terim": "PCR",
+    "aciklama": "Viral yükü ölçmek için kullanılır ve tedavi takibinde altın standarttır."
+   },
+   {
+    "terim": "p24 antijeni",
+    "aciklama": "Erken dönemde antikor oluşmadan önce saptanabilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-B276593E",
+  "anki_guid": "A{ToFK1U.4",
+  "upstream_nid": 1794053741556,
+  "status": "raw",
+  "text": "Hücresel form olan {{c1::PrP^C::İlaç/Protein}} molekülünün konformasyonel değişimi ile patojenik izoform olan {{c2::PrP^Sc::İlaç/Protein}} yapısına dönüşmesi temel prion patolojisidir.",
+  "spot": "Proteaza dirençli beta yaprak oranının artması ve sertleşmesi ile karakterize sinir sistemi dejenerasyonudur.",
+  "ayirici": [
+   {
+    "terim": "PrP^C",
+    "aciklama": "Alfa heliks ağırlıklı, normal hücresel izoform"
+   },
+   {
+    "terim": "PrP^Sc",
+    "aciklama": "Beta yaprak ağırlıklı, proteaza dirençli patojenik form"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-20852B5D",
+  "anki_guid": "oYcHTn}1Y[",
+  "upstream_nid": 1794053741561,
+  "status": "raw",
+  "text": "Prion hastalıklarının karakteristik nöropatolojik bulgusu olan beyin dokusunda vakuollü, {{c1::süngersi görünüm::Mikroorganizma / Virülans / Tanı}} ve {{c2::amiloid plaklar::Mikroorganizma / Virülans / Tanı}} oluşumu izlenir.",
+  "spot": "Striatum ve serebellum bölgelerinde yoğunlaşan protein birikimi nöron kaybına yol açar.",
+  "ayirici": [
+   {
+    "terim": "Spongiyiform değişiklik",
+    "aciklama": "Vakuollü mikroskopik görünüm"
+   },
+   {
+    "terim": "Amiloid plak",
+    "aciklama": "Patojenik protein birikimi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-7C5555EA",
+  "anki_guid": "hZ+yqN*#L=",
+  "upstream_nid": 1794053741565,
+  "status": "raw",
+  "text": "Spontan dönüşümle gelişen prion hastalıkları arasında {{c1::Creutzfeldt-Jakob hastalığı::Klinik tablo / Hastalık}}, {{c2::Gerstmann-Straussler-Scheinker hastalığı::Klinik tablo / Hastalık}} ve fatal familial insomni yer alır.",
+  "spot": "Genetik mutasyon veya spontan konformasyon değişimi ile ortaya çıkan fatal nörodejeneratif tablolardır.",
+  "ayirici": [
+   {
+    "terim": "CJH",
+    "aciklama": "Sporadik ve ailesel formları görülebilir"
+   },
+   {
+    "terim": "FFI",
+    "aciklama": "Uyku bozukluğu ve otonom disfonksiyon ile seyreder"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-B1F977D1",
+  "anki_guid": "nh>RNNPYJ9",
+  "upstream_nid": 1794053741569,
+  "status": "raw",
+  "text": "Bulaşıcı prion hastalıkları grubuna giren ve insan eti yenmesiyle yayılan historical örnek {{c1::Kuru hastalığı::Klinik tablo / Hastalık}} iken cerrahi kontaminasyonla bulaşan {{c2::iatrojenik Creutzfeldt-Jakob::Mikroorganizma / Virülans / Tanı}} formudur.",
+  "spot": "Dışarıdan alınan patojenik proteinlerin konak merkezi sinir sistemini enfekte etmesiyle gelişir.",
+  "ayirici": [
+   {
+    "terim": "Kuru",
+    "aciklama": "Yamyamlık ritüelleri ile bulaşan endemik tablo"
+   },
+   {
+    "terim": "İatrojenik CJH",
+    "aciklama": "Kontamine aletler ve dura greftleri ile bulaş"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-35C89ADB",
+  "anki_guid": "w`Uo6()?gS",
+  "upstream_nid": 1794053741578,
+  "status": "raw",
+  "text": "Prion proteinlerinin nükleik asit içermemesi nedeniyle konakta {{c1::immünolojik yanıt::Mikroorganizma / Virülans / Tanı}} oluşmaz ve {{c2::inflamasyon gelişimi::İmmünoloji}} görülmez.",
+  "spot": "Antikor üretiminin olmaması ve hücresel bağışıklığın uyarılamaması serolojik tanı yöntemlerini sınırlar.",
+  "ayirici": [
+   {
+    "terim": "İmmün yanıt yokluğu",
+    "aciklama": "Öz antikor olarak algılanma"
+   },
+   {
+    "terim": "İnflamasyon yokluğu",
+    "aciklama": "Klasik ensefalit tablosundan farkı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-37A05EE2",
+  "anki_guid": "vRJ.f/8|Gj",
+  "upstream_nid": 1794053741582,
+  "status": "raw",
+  "text": "61 yaşındaki erkekte hızlı gelişen demans ve serebellum bulguları ile karakterize, MR'da kortikal atrofisi olup inflamatuar bulgu içermeyen tanı {{c1::Creutzfeldt-Jakob hastalığı::Klinik tablo / Hastalık}} olarak bilinen {{c2::spongiyiform ensefalopati::Mikroorganizma / Virülans / Tanı}} tablosudur.",
+  "spot": "Hızlı ilerleyen nörodejeneratif demans tablosunda spongiyiform değişiklikler ön plandadır.",
+  "ayirici": [
+   {
+    "terim": "Kuru",
+    "aciklama": "Yamyamlık öyküsü olan spesifik coğrafi tablo"
+   },
+   {
+    "terim": "Subakut sklerozan panensefalit",
+    "aciklama": "Kızamık virüsü ilişkili inflamatuar tablo"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-3B24707C",
+  "anki_guid": "I~R-*moS>-",
+  "upstream_nid": 1794053741614,
+  "status": "raw",
+  "text": "Gen içermeyen ve konak hücreyi enfekte eden protein yapılı patojenler {{c1::prionlar::Patojen}} iken sadeceçıplak RNA içeren enfeksiyöz ajanlar {{c2::viroidler::Patojen}} olarak tanımlanır.",
+  "spot": "Atipik enfeksiyon etkenleri olup klasik mikroorganizma tanımlarına uymazlar.",
+  "ayirici": [
+   {
+    "terim": "Prionlar",
+    "aciklama": "Sadece protein yapısında, nükleik asitsiz ajan"
+   },
+   {
+    "terim": "Viroidler",
+    "aciklama": "Protein kılıfı olmayan çıplak RNA molekülleri"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-3FD2F2DA",
+  "anki_guid": "xmyHXdVO3I",
+  "upstream_nid": 1794054162681,
+  "status": "raw",
+  "text": "{{c1::Rhodococcus equi::Mikroorganizma / Virülans / Tanı}}, özellikle {{c2::HIV::İmmün Yetmezlik}} hastalarında nekrotizan pnömoni ve akciğer enfeksiyonlarına yol açan, toprak kaynaklı bir bakteridir.",
+  "spot": "İmmün yetmezlikli hastalarda fırsatçı enfeksiyonlara yol açan, toprak kaynaklı bir bakteridir.",
+  "ayirici": [
+   {
+    "terim": "Nocardia",
+    "aciklama": "HIV hastalarında pnömoni yapan diğer bir bakteridir."
+   },
+   {
+    "terim": "Mycobacterium",
+    "aciklama": "HIV hastalarında dissemine enfeksiyon yapabilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-651963EA",
+  "anki_guid": "lSTLj?ISaE",
+  "upstream_nid": 1794054828523,
+  "status": "raw",
+  "text": "Karaciğerde {{c1::Hepatit B::Viral Enfeksiyon}} ve {{c2::Hepatit C::Viral Enfeksiyon}} enfeksiyonları, hepatoselüler karsinom gelişimi için en önemli predispozan faktörlerdir.",
+  "spot": "Kronik inflamasyon ve hepatosit rejenerasyonu, DNA hasarını artırarak malign transformasyona zemin hazırlar.",
+  "ayirici": [
+   {
+    "terim": "Aflatoksin",
+    "aciklama": "P53 mutasyonu ile karsinogenez"
+   },
+   {
+    "terim": "Alkol",
+    "aciklama": "Siroz üzerinden karsinom riski"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-803BD525",
+  "anki_guid": "H[K{$VvUqV",
+  "upstream_nid": 1794054848602,
+  "status": "raw",
+  "text": "Creutzfeldt-Jakob hastalığında {{c1::PrPsc::Protein}} birikimi sonucu beyinde {{c2::spongiform dejenerasyon::Patolojik bulgu}} izlenir.",
+  "spot": "Normal hücresel prion proteininin (PrPc) anormal konformasyona (PrPsc) dönüşmesi, proteazlara dirençli agregatlar oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Kuru",
+    "aciklama": "Bir diğer prion hastalığı"
+   },
+   {
+    "terim": "Ailevi uyuksuzluk hastalığı",
+    "aciklama": "Prion kaynaklı nörodejeneratif tablo"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-DBA5B623",
+  "anki_guid": "NS$db}<&)9",
+  "upstream_nid": 1794055468565,
+  "status": "raw",
+  "text": "{{c1::Maravirok::İlaç / Reseptör / Etki}}, HIV'in konak hücreye girişi sırasında {{c2::CCR5::İlaç / Reseptör / Etki}} kemokin reseptörüne bağlanmasını bloke eder.",
+  "spot": "Viral giriş inhibitörü sınıfında yer alır ve CCR5 antagonistidir.",
+  "ayirici": [
+   {
+    "terim": "Enfuvirtid",
+    "aciklama": "gp41 füzyon inhibitörü"
+   },
+   {
+    "terim": "İbalizumab",
+    "aciklama": "CD4 monoklonal antikor"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar",
+   "tus_king::06_Farmakoloji::08_Kemoterapötikler_Antibiyotikler_Antiviral_Antifungal_Antineoplastik::03_Antifungal_Antiviral_Antiparaziter_Antineoplastik_ve_İmmünsüpresif_İlaçlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-6638AB2D",
+  "anki_guid": "P+KWI1[>X/",
+  "upstream_nid": 1794055481891,
+  "status": "raw",
+  "text": "{{c1::Pleriksafor::İlaç / Reseptör / Etki}}, {{c2::CXCR4::İlaç / Reseptör / Etki}} kemokin reseptörünü antagonize ederek kök hücre mobilizasyonunu sağlar.",
+  "spot": "CXCR4 reseptörünü bloke ederek kök hücrelerin kemik iliğinden periferik kana geçişini sağlar.",
+  "ayirici": [
+   {
+    "terim": "G-CSF",
+    "aciklama": "Kök hücre üretimini artıran büyüme faktörüdür."
+   },
+   {
+    "terim": "GM-CSF",
+    "aciklama": "Miyeloid seri hücre üretimini uyaran faktördür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar",
+   "tus_king::10_Kadin_Dogum::03_Reprodüktif_Endokrinoloji_İnfertilite_ve_Kontrasepsiyon::02_İnfertilite_Yardımcı_Üreme_Teknikleri_ve_Kontrasepsiyon"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C6662E57",
+  "anki_guid": "tqZ03b;<M1",
+  "upstream_nid": 1794057595175,
+  "status": "raw",
+  "text": "HCV enfeksiyonunun aktif replikasyonunu ve tedaviye yanıtın izlenmesini sağlayan en güvenilir laboratuvar parametresi {{c1::HCV RNA::Tanı Yöntemi}} düzeyidir.",
+  "spot": "Anti-HCV antikorları enfeksiyonun aktif olup olmadığını veya tedaviye yanıtı göstermez, sadece maruziyeti kanıtlar.",
+  "ayirici": [
+   {
+    "terim": "Anti-HCV",
+    "aciklama": "Maruziyet göstergesi"
+   },
+   {
+    "terim": "HCV RNA",
+    "aciklama": "Aktif replikasyon göstergesi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-E5E38D08",
+  "anki_guid": "I=0@Gryq;_",
+  "upstream_nid": 1794057841258,
+  "status": "raw",
+  "text": "Hepatit A enfeksiyonunda bulaştırıcılığın en yüksek olduğu dönem, {{c1::semptomlar başlamadan önceki::Dönem}} süreçtir.",
+  "spot": "Hepatit A virüsü, sarılık başlamadan hemen önce dışkı ile en yoğun atılır.",
+  "ayirici": [
+   {
+    "terim": "Hepatit B",
+    "aciklama": "Kan ve vücut sıvıları ile bulaşır."
+   },
+   {
+    "terim": "Hepatit C",
+    "aciklama": "Kronikleşme eğilimi çok yüksektir."
+   }
+  ],
+  "kodlama": "Semptom öncesi = En bulaşıcı dönem.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C77E3526",
+  "anki_guid": "O%0q-$GC~K",
+  "upstream_nid": 1794057841269,
+  "status": "raw",
+  "text": "Kronik HBV taşıyıcılığında {{c1::normal ALT::Laboratuvar}} değerleri ve {{c2::negatif HBV DNA::Laboratuvar}} sonuçları inaktif durumu destekler.",
+  "spot": "İnaktif taşıyıcılıkta virüs vücutta bulunur ancak replikasyon yapmaz ve karaciğer hasarı oluşturmaz.",
+  "ayirici": [
+   {
+    "terim": "Kronik aktif hepatit",
+    "aciklama": "Yüksek ALT ve yüksek HBV DNA."
+   },
+   {
+    "terim": "Prekor mutant",
+    "aciklama": "HBeAg negatif, Anti-HBe pozitif."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-C19D2D30",
+  "anki_guid": "G4pj^.&!dj",
+  "upstream_nid": 1794059545459,
+  "status": "raw",
+  "text": "HIV pozitif hastalarda {{c1::Hepatit B aşısı::Aşı}} kontrendike değildir ancak {{c2::Anti-HBs::Seroloji}} düzeyi kontrol edilerek koruyuculuk doğrulanmalıdır.",
+  "spot": "HIV pozitif çocuklarda immün yanıt zayıf olabileceğinden aşı sonrası koruyuculuk mutlaka serolojik olarak doğrulanmalıdır.",
+  "ayirici": [
+   {
+    "terim": "Hepatit A aşısı",
+    "aciklama": "HIV pozitiflerde iki doz şeklinde mutlaka uygulanması gereken inaktif aşıdır."
+   },
+   {
+    "terim": "BCG aşısı",
+    "aciklama": "HIV pozitif semptomatik çocuklarda dissemine enfeksiyon riski nedeniyle kontrendikedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::03_Hepatit_Virüsleri_HIV_Retrovirüsler_ve_Prionlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-0A97D411",
+  "anki_guid": "k*c-A%I%@a",
+  "upstream_nid": 1794673431511,
+  "status": "raw",
+  "text": "HIV tedavisinde kullanılan {{c1::Enfuvirtid::İlaç grubu}} etken maddesi, virüsün konak hücreye girişini engelleyen bir {{c2::füzyon inhibitörü::İlaç sınıfı}} olarak görev yapar.",
+  "spot": "Füzyon inhibitörleri, gp41'e bağlanarak virüsün hücre zarıyla birleşmesini bloke eder.",
+  "ayirici": [
+   {
+    "terim": "Zidovudin",
+    "aciklama": "Nükleozid revers transkriptaz inhibitörüdür."
+   },
+   {
+    "terim": "Raltegravir",
+    "aciklama": "İntegraz inhibitörüdür."
+   },
+   {
+    "terim": "Ritonavir",
+    "aciklama": "Proteaz inhibitörüdür."
+   }
+  ],
+  "kodlama": "Füzyon inhibitörü = gp41 hedefli.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-4BCE506D",
+  "anki_guid": "hnSl7ck02[",
+  "upstream_nid": 1794673431753,
+  "status": "raw",
+  "text": "HBsAg (+) anneden doğan bebeklere doğumdan sonraki ilk {{c1::12 saat::Zaman aralığı}} içinde {{c2::Hepatit B immünglobulini (HBIG)::Profilaksi}} ve {{c3::Hepatit B aşısı::Profilaksi}} uygulanmalıdır.",
+  "spot": "Vertikal geçişi engellemek için pasif ve aktif immünizasyon eş zamanlı yapılmalıdır.",
+  "ayirici": [
+   {
+    "terim": "Bebek ağırlığı",
+    "aciklama": "2000 gram altı ise aşı dozu sayılmaz"
+   },
+   {
+    "terim": "Aşı takvimi",
+    "aciklama": "0, 1 ve 6. aylar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C996D81F",
+  "anki_guid": "snvwX9`$T.",
+  "upstream_nid": 1794673431814,
+  "status": "raw",
+  "text": "HIV tedavisinde kullanılan {{c1::Enfuvirtid::Klinik tanı / Belirteç / Tedavi}}, virüsün {{c2::gp41::Viral protein}} yapısına bağlanarak konak hücre füzyonunu inhibe eden bir ajandır.",
+  "spot": "Viral zarf proteini gp41'e bağlanarak virüsün hücre içine girmesini fiziksel olarak engeller.",
+  "ayirici": [
+   {
+    "terim": "Maravirok",
+    "aciklama": "CCR5 reseptörüne bağlanan giriş inhibitörüdür."
+   },
+   {
+    "terim": "Proteaz İnhibitörleri",
+    "aciklama": "Viral proteinlerin olgunlaşmasını engelleyen ilaç grubudur."
+   }
+  ],
+  "kodlama": "Enfuvirtid = F-üzyon (füzyon) inhibitörü, gp41'e bağlanır",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-E45475E2",
+  "anki_guid": "b_LCW0HwzW",
+  "upstream_nid": 1794673431820,
+  "status": "raw",
+  "text": "HIV tedavisinde kullanılan ilaç sınıfları arasında {{c1::revers transkriptaz inhibitörleri::ilaç grubu}}, {{c2::proteaz inhibitörleri::ilaç grubu}} ve integraz inhibitörleri yer alır.",
+  "spot": "HIV replikasyon döngüsünün farklı basamaklarını hedefleyen kombine antiretroviral tedaviler kullanılır.",
+  "ayirici": [
+   {
+    "terim": "Helikaz inhibitörleri",
+    "aciklama": "HIV tedavisinde yeri yoktur"
+   },
+   {
+    "terim": "Füzyon inhibitörleri",
+    "aciklama": "HIV tedavisinde kullanılır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-30E7CFDA",
+  "anki_guid": "Mc,V8@Fj.3",
+  "upstream_nid": 1794673431835,
+  "status": "raw",
+  "text": "Gebelerde dikey geçiş riski en yüksek olan {{c1::Hepatit B::Enfeksiyon}} durumu, annenin {{c2::HBeAg::Viral Belirteç}} pozitif olmasıdır.",
+  "spot": "HBeAg, virüsün aktif replikasyonunu ve yüksek infektiviteyi gösteren bir antijendir.",
+  "ayirici": [
+   {
+    "terim": "HBeAg",
+    "aciklama": "Yüksek bulaş riski"
+   },
+   {
+    "terim": "Anti-HBe",
+    "aciklama": "Düşük bulaş riski"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-5AEA9B64",
+  "anki_guid": "e82L5)7-|2",
+  "upstream_nid": 1794673431847,
+  "status": "raw",
+  "text": "Kriyoglobulinemik vaskülit genellikle {{c1::hepatit C::Enfeksiyon}} virüsü enfeksiyonuna sekonder olarak gelişir.",
+  "spot": "Kriyoglobulinler, damar duvarında immün kompleks birikimine ve vaskülite neden olur.",
+  "ayirici": [
+   {
+    "terim": "Klasik poliarteritis nodoza",
+    "aciklama": "Glomerülonefrit yapmaz."
+   },
+   {
+    "terim": "Sjögren sendromu",
+    "aciklama": "Distal renal tübüler asidoz yapabilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-11781EFC",
+  "anki_guid": "CqzQ7b}x>x",
+  "upstream_nid": 1794673431922,
+  "status": "raw",
+  "text": "Herpes simpleks virüsünün (HSV) hücreye girişini engelleyen, viral glikoprotein {{c1::gp41::Protein}} yapısına bağlanan füzyon inhibitörü {{c2::enfuvirtid::İlaç / Reseptör / Etki}}'tir.",
+  "spot": "Enfuvirtid viral glikoprotein gp41'e bağlanarak virüsün konak hücre membranına füzyonunu engeller.",
+  "ayirici": [
+   {
+    "terim": "Maravirok",
+    "aciklama": "CCR5 reseptör antagonisti olarak virüsün girişini engeller."
+   },
+   {
+    "terim": "İbalizumab",
+    "aciklama": "CD4 reseptörüne bağlanarak virüsün girişini bloke eder."
+   }
+  ],
+  "kodlama": "Enfuvirtid = Füzyon inhibitörü (Enjeksiyon ile verilir).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-861FBDB1",
+  "anki_guid": "C?eHFA?QA*",
+  "upstream_nid": 1794673431991,
+  "status": "raw",
+  "text": "HIV virüsünün hedef hücrelere girişi için kullandığı kemokin reseptörleri {{c1::CXCR4 ve CCR5::Patolojik bulgu / Gen / Tümör}}'dür.",
+  "spot": "HIV virüsünün CD4 hücrelerine girişi için kullandığı spesifik kemokin reseptörleridir.",
+  "ayirici": [
+   {
+    "terim": "CCR3",
+    "aciklama": "Eozinofil aktivasyonunda rol alan kemokin reseptörü."
+   },
+   {
+    "terim": "CXCR2",
+    "aciklama": "Nötrofil kemotaksisinde rol alan kemokin reseptörü."
+   }
+  ],
+  "kodlama": "HIV = 'C'D4'e 'X' (CXCR4) ve 'C' (CCR5) ile girer.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-8C02255F",
+  "anki_guid": "nCK#KZ?FRz",
+  "upstream_nid": 1794673432061,
+  "status": "raw",
+  "text": "Kronik HBV taşıyıcısı olan bir hastada, HBsAg pozitifliği ile birlikte {{c1::Anti-HBe::Mikroorganizma / Virülans / Tanı}} pozitifliği, virüsün düşük replikasyon fazında olduğunu işaret eder.",
+  "spot": "Kronik HBV'de HBsAg ile birlikte Anti-HBe pozitifliği düşük replikasyon ve düşük bulaştırıcılık gösterir.",
+  "ayirici": [
+   {
+    "terim": "HBeAg pozitifliği",
+    "aciklama": "Yüksek viral replikasyon ve bulaştırıcılık gösterir."
+   },
+   {
+    "terim": "Anti-HBs pozitifliği",
+    "aciklama": "İyileşme ve koruyucu bağışıklık gösterir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-F5192B9B",
+  "anki_guid": "z>Ke]]nT|y",
+  "upstream_nid": 1794673432069,
+  "status": "raw",
+  "text": "Gebelik döneminde gelişen fulminan hepatit vakalarında, mortalite riski en yüksek olan etken {{c1::Hepatit E virüsü::Klinik tablo / Hastalık}} olarak kabul edilir.",
+  "spot": "Gebelikte Hepatit E enfeksiyonu ağır seyrederek yüksek oranda maternal mortaliteye yol açar.",
+  "ayirici": [
+   {
+    "terim": "Hepatit B",
+    "aciklama": "Gebe kalırsa fulminan hepatit riski artar."
+   },
+   {
+    "terim": "Hepatit A",
+    "aciklama": "Gebelikte genellikle hafif ve kendi kendine sınırlanır."
+   }
+  ],
+  "kodlama": "HEV = Hamilelerde En Vahşi fulminan hepatit.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-762C43C4",
+  "anki_guid": "h?o65+aN=x",
+  "upstream_nid": 1794673432073,
+  "status": "raw",
+  "text": "Sağlık personeline iğne batması sonrası, eğer personel daha önce aşılanmamışsa {{c1::Hepatit B immünglobulini (HBIG)::Klinik tablo / Hastalık}} ve {{c2::Hepatit B aşısı::Klinik tablo / Hastalık}} uygulanmalıdır.",
+  "spot": "Post-ekspozür profilaksisi, maruziyetten sonra mümkün olan en kısa sürede yapılmalıdır.",
+  "ayirici": [
+   {
+    "terim": "Anti-HBs > 10 mIU/mL",
+    "aciklama": "Koruyucu düzey"
+   },
+   {
+    "terim": "Aşı yanıtı yoksa",
+    "aciklama": "HBIG + Aşı tekrarı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-E6B893E0",
+  "anki_guid": "c##/l_^gTS",
+  "upstream_nid": 1794673432077,
+  "status": "raw",
+  "text": "Kronik Hepatit B hastalarında {{c1::HBeAg::Antijen}} pozitifliği, virüsün yüksek replikasyon kapasitesine ve bulaştırıcılığın fazla olduğuna işaret eder.",
+  "spot": "Kronik HBV'de HBeAg pozitifliği, virüsün yüksek replikasyon kapasitesini ve bulaştırıcılığı yansıtır.",
+  "ayirici": [
+   {
+    "terim": "Anti-HBe",
+    "aciklama": "Replikasyonun azaldığını ve bulaştırıcılığın düştüğünü gösterir."
+   },
+   {
+    "terim": "HBsAg",
+    "aciklama": "Kronik enfeksiyonun varlığını gösteren temel belirteçtir."
+   }
+  ],
+  "kodlama": "HBeAg = E (Enfektif) ve E (En çok çoğalan).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-865B4392",
+  "anki_guid": "kbQMW@YAlx",
+  "upstream_nid": 1794673432081,
+  "status": "raw",
+  "text": "Hepatit B enfeksiyonu tanısı konulan bir hastada, {{c1::Anti-HBe::Mikroorganizma / Virülans / Tanı}} pozitifliği viral replikasyonun azaldığını ve infektivitenin düştüğünü gösterir.",
+  "spot": "Anti-HBe, HBeAg'nin kaybolmasıyla gelişir ve viral replikasyonun baskılandığını gösterir.",
+  "ayirici": [
+   {
+    "terim": "HBeAg",
+    "aciklama": "Yüksek viral replikasyon ve infektiviteyi gösterir."
+   },
+   {
+    "terim": "Anti-HBs",
+    "aciklama": "Enfeksiyonun tamamen iyileştiğini gösteren koruyucu antikordur."
+   }
+  ],
+  "kodlama": "Anti-HBe = E (Eski) replikasyon, E (Emniyetli).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-C16D0C81",
+  "anki_guid": "xJeM[SS_`|",
+  "upstream_nid": 1794673432089,
+  "status": "raw",
+  "text": "Hepatit B virüsünün çekirdek (core) yapısında bulunan ve serumda serbest olarak saptanamayan antijen {{c1::HBcAg::Antijen}}'dir.",
+  "spot": "HBcAg virüsün çekirdeğinde yer alır ve serumda serbest olarak tespit edilemez.",
+  "ayirici": [
+   {
+    "terim": "HBsAg",
+    "aciklama": "Serumda kolayca saptanabilen yüzey antijenidir."
+   },
+   {
+    "terim": "HBeAg",
+    "aciklama": "Çekirdekten salgılanan ve serumda saptanabilen antijendir."
+   }
+  ],
+  "kodlama": "HBcAg = C (Core) yani çekirdek antijeni.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-C6DD33D9",
+  "anki_guid": "F,?hwZ@>iw",
+  "upstream_nid": 1794673432092,
+  "status": "raw",
+  "text": "Hepatit B virüsünün dış zar yapısını oluşturan ve enfeksiyonun varlığını kanıtlayan temel yüzey antijeni {{c1::HBsAg::Antijen}}'dir.",
+  "spot": "HBsAg, HBV'nin dış zarında bulunur ve enfeksiyonun varlığını kanıtlayan ilk belirteçtir.",
+  "ayirici": [
+   {
+    "terim": "HBcAg",
+    "aciklama": "Çekirdekte bulunur, kanda serbest olarak saptanamaz."
+   },
+   {
+    "terim": "HBeAg",
+    "aciklama": "Virüsün aktif replikasyonunu gösteren salgılanan antijendir."
+   }
+  ],
+  "kodlama": "HBsAg = S (Surface) yani yüzey antijeni.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-104FD85D",
+  "anki_guid": "s>MF2SRTQ1",
+  "upstream_nid": 1794673432096,
+  "status": "raw",
+  "text": "Hepatit B aşısı sonrası gelişen koruyucu antikor yanıtı sadece {{c1::Anti-HBs::Mikroorganizma / Virülans / Tanı}} pozitifliği ile değerlendirilir.",
+  "spot": "Aşı, HBsAg yüzey proteinine karşı bağışıklık yanıtı oluşturmayı hedefler.",
+  "ayirici": [
+   {
+    "terim": "Anti-HBc",
+    "aciklama": "Doğal enfeksiyonu gösterir."
+   },
+   {
+    "terim": "Anti-HBs",
+    "aciklama": "Aşı sonrası oluşur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-2B79BF5C",
+  "anki_guid": "kA(YL3699U",
+  "upstream_nid": 1794673432100,
+  "status": "raw",
+  "text": "Akut Hepatit B enfeksiyonunun erken döneminde, HBsAg henüz saptanabilir düzeye ulaşmadan önce gelişen serolojik gösterge {{c1::Anti-HBc IgM::İmmünglobulin}}'dir.",
+  "spot": "HBsAg'nin kanda tespit edilemediği ancak enfeksiyonun aktif olduğu bu sürece pencere dönemi adı verilir.",
+  "ayirici": [
+   {
+    "terim": "HBsAg",
+    "aciklama": "Enfeksiyonun varlığını gösterir."
+   },
+   {
+    "terim": "Anti-HBs",
+    "aciklama": "İmmüniteyi gösterir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-93BB6CA6",
+  "anki_guid": "bWiG]liAAJ",
+  "upstream_nid": 1794673432104,
+  "status": "raw",
+  "text": "Hepatit D virüsü, replikasyonunu tamamlayabilmek için yardımcı bir virüs olarak {{c1::Hepatit B::Klinik tablo / Hastalık}} virüsüne ihtiyaç duyar.",
+  "spot": "HDV, kendi zarfını oluşturamadığı için HBV'nin HBsAg'sini kullanarak replike olur.",
+  "ayirici": [
+   {
+    "terim": "HBV",
+    "aciklama": "Kendi başına enfeksiyon yapabilen bağımsız virüs."
+   },
+   {
+    "terim": "HCV",
+    "aciklama": "HBV'den bağımsız, kendi zarfını sentezleyen RNA virüsü."
+   }
+  ],
+  "kodlama": "HDV = 'D'efektif (yardımcıya muhtaç) virüs.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-0D54A69A",
+  "anki_guid": "j2>|B%HoC-",
+  "upstream_nid": 1794673432108,
+  "status": "raw",
+  "text": "Hepatit B virüsü genomu, insan virüsleri arasında bilinen en küçük {{c1::çift sarmallı DNA::Genom}} yapısına sahip olanlardan biridir.",
+  "spot": "HBV, kısmi çift sarmallı DNA genomuna sahip küçük bir hepadnavirüstür.",
+  "ayirici": [
+   {
+    "terim": "HCV",
+    "aciklama": "Flaviviridae ailesinden, tek sarmallı RNA virüsü."
+   },
+   {
+    "terim": "HDV",
+    "aciklama": "HBV'ye bağımlı, tek sarmallı RNA virüsü."
+   }
+  ],
+  "kodlama": "HBV = 'H'epatit 'B' DNA virüsü.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-6AF4C924",
+  "anki_guid": "lZV4Iahbi2",
+  "upstream_nid": 1794673432112,
+  "status": "raw",
+  "text": "Gebede Hepatit B vertikal geçiş riskini en çok artıran serolojik belirteç {{c1::HBeAg::Antijen}} pozitifliğidir.",
+  "spot": "HBeAg, yüksek viral replikasyonu ve vertikal geçiş riskini gösteren belirteçtir.",
+  "ayirici": [
+   {
+    "terim": "Anti-HBe",
+    "aciklama": "Replikasyonun azaldığını ve enfektivitenin düştüğünü gösterir."
+   },
+   {
+    "terim": "Anti-HBs",
+    "aciklama": "İyileşmeyi veya aşı sonrası bağışıklığı gösterir."
+   }
+  ],
+  "kodlama": "HBeAg = 'E'nfektif (bulaştırıcı) antijen.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-1FECE89E",
+  "anki_guid": "jII62;l@8r",
+  "upstream_nid": 1794673432141,
+  "status": "raw",
+  "text": "HIV ile enfekte anneden doğan bebeklerde, pasif geçişli maternal antikorların karışıklığını önlemek amacıyla {{c1::18. aydan sonra::Zaman dilimi}} yapılan anti-HIV testleri kesin tanı için kullanılır.",
+  "spot": "Maternal IgG antikorları plasenta yoluyla bebeğe geçer ve 18 aya kadar kalıcı olabilir.",
+  "ayirici": [
+   {
+    "terim": "İlk 18 ay",
+    "aciklama": "Virolojik testler (PCR) tercih edilir"
+   },
+   {
+    "terim": "18 ay sonrası",
+    "aciklama": "Serolojik testler (ELISA/Western Blot)"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-E52B7712",
+  "anki_guid": "n.)OY,wvcT",
+  "upstream_nid": 1794673432363,
+  "status": "raw",
+  "text": "HIV enfeksiyonunda viral replikasyonu durdurmak için kullanılan {{c1::proteaz inhibitörleri::İlaç grubu}}, viral poliproteinlerin işlenmesini engelleyerek etkili olur.",
+  "spot": "Proteaz enzimi, viral proteinlerin olgunlaşması için gereklidir; bu enzimin inhibisyonu enfeksiyöz virüs oluşumunu durdurur.",
+  "ayirici": [
+   {
+    "terim": "Proteaz inhibitörleri",
+    "aciklama": "Olgunlaşmayı engeller"
+   },
+   {
+    "terim": "Nükleozid analogları",
+    "aciklama": "Revers transkriptazı engeller"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-0809582F",
+  "anki_guid": "j(a~{oH%4A",
+  "upstream_nid": 1794673433414,
+  "status": "raw",
+  "text": "Makrofaj-tropik (M-tropik) HIV suşları, hücreye giriş yapabilmek için CD4 reseptörüne ek olarak {{c1::CCR5::Ko-reseptör}} molekülünü kullanır.",
+  "spot": "HIV, hücreye girmek için CD4 reseptörü ve CCR5 ko-reseptörünü kullanır.",
+  "ayirici": [
+   {
+    "terim": "CXCR4",
+    "aciklama": "T-tropik HIV suşlarının kullandığı diğer ko-reseptördür."
+   },
+   {
+    "terim": "Maravirok",
+    "aciklama": "CCR5 antagonisti olup HIV girişini engeller."
+   }
+  ],
+  "kodlama": "M-tropik = CCR5, T-tropik = CXCR4.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-886CFA8E",
+  "anki_guid": "k*+,<A%Og:",
+  "upstream_nid": 1794673433432,
+  "status": "raw",
+  "text": "Hepatit B enfeksiyonu sırasında serumda saptanan sferik ve tübüler yapılar, viral genom içermeyen ancak {{c1::HBsAg::Yüzey Antijeni}} yapısını yoğun şekilde barındıran partiküllerdir.",
+  "spot": "HBV replikasyonu sırasında üretilen fazla miktardaki yüzey antijenleri, enfeksiyöz olmayan partiküller halinde dolaşıma salınır.",
+  "ayirici": [
+   {
+    "terim": "Dane partikülü",
+    "aciklama": "Enfeksiyöz, HBV-DNA içerir"
+   },
+   {
+    "terim": "Sferik/Tübüler",
+    "aciklama": "Non-enfeksiyöz, genom içermez"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-42CC15D1",
+  "anki_guid": "iKUa0RV-%t",
+  "upstream_nid": 1794673433478,
+  "status": "raw",
+  "text": "Anti-HDV IgM pozitifliği saptanan bir hastada, eş zamanlı {{c1::Anti-HBc IgM::Serolojik Belirteç}} pozitifliği koenfeksiyonu, negatifliği ise süperenfeksiyonu gösterir.",
+  "spot": "Anti-HDV IgM pozitifliği, HDV enfeksiyonunun aktif olduğunu gösteren serolojik bir belirteçtir.",
+  "ayirici": [
+   {
+    "terim": "HBsAg",
+    "aciklama": "HBV varlığını gösterir, HDV için zorunludur."
+   },
+   {
+    "terim": "Anti-HBc IgG",
+    "aciklama": "Geçirilmiş HBV enfeksiyonunu gösterir."
+   }
+  ],
+  "kodlama": "HDV = HBV olmadan yaşayamaz, koenfeksiyon veya süperenfeksiyon.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-E0FA95AD",
+  "anki_guid": "x@${m=m|r;",
+  "upstream_nid": 1794673433814,
+  "status": "raw",
+  "text": "Kronik Hepatit B taşıyıcılığında serolojik profil {{c1::HBsAg (+), Anti-HBs (-), Anti-HBc (+)::Serolojik Profil}} şeklinde izlenir.",
+  "spot": "HBsAg'nin 6 aydan uzun süre pozitif kalması kronikleşmeyi, Anti-HBc IgG'nin varlığı ise enfeksiyonun geçmişini gösterir.",
+  "ayirici": [
+   {
+    "terim": "Anti-HBs (+)",
+    "aciklama": "İyileşme veya aşılanma."
+   },
+   {
+    "terim": "Anti-HBc (-)",
+    "aciklama": "Akut erken dönem veya hiç karşılaşmama."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-A22051DE",
+  "anki_guid": "H:`rGO<VT!",
+  "upstream_nid": 1794673433822,
+  "status": "raw",
+  "text": "Emzirme yoluyla anneden bebeğe geçişi kanıtlanmış olan retrovirus ailesi üyesi {{c1::İnsan T hücreli lösemi virusu::Klinik tablo / Hastalık}}tür.",
+  "spot": "Virusun anne sütündeki lenfositler aracılığıyla vertikal geçişi.",
+  "ayirici": [
+   {
+    "terim": "Parvovirus B19",
+    "aciklama": "Transplasental geçiş"
+   },
+   {
+    "terim": "HPV",
+    "aciklama": "Doğum kanalı geçişi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-C708B674",
+  "anki_guid": "vCe&P,z:Ry",
+  "upstream_nid": 1794673433877,
+  "status": "raw",
+  "text": "Akut viral hepatit şüphesi olan hastada ilk basamak tarama testleri {{c1::HBsAg, Anti-HCV, Anti-HAV IgM::Serolojik panel}} içermelidir.",
+  "spot": "Akut hepatit etiyolojisinde en sık HAV, HBV ve HCV taranmalıdır.",
+  "ayirici": [
+   {
+    "terim": "Anti-HAV IgM",
+    "aciklama": "Akut Hepatit A göstergesi"
+   },
+   {
+    "terim": "HBsAg",
+    "aciklama": "Aktif HBV enfeksiyonu"
+   }
+  ],
+  "kodlama": "Akut hepatit paneli = A, B, C.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-10A90308",
+  "anki_guid": "QJIc6DTP~H",
+  "upstream_nid": 1794673443808,
+  "status": "raw",
+  "text": "Hepatit B virusunda {{c1::precore::Genetik Bölge}} mutasyonu, HBeAg negatif kronik hepatit gelişiminden sorumludur.",
+  "spot": "HBeAg sentezinin durması ancak virus replikasyonunun devam etmesi.",
+  "ayirici": [
+   {
+    "terim": "Lamivudin direnci",
+    "aciklama": "Polimeraz geni mutasyonu"
+   },
+   {
+    "terim": "İnaktif taşıyıcılık",
+    "aciklama": "Mutasyonla doğrudan ilişkili değildir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-49CFA255",
+  "anki_guid": "o5bbeK9H9C",
+  "upstream_nid": 1794673446910,
+  "status": "raw",
+  "text": "Hepatit D virüsünün replikasyonu ve enfeksiyon oluşturabilmesi için {{c1::Hepatit B virüsü::Klinik tablo / Hastalık}} tarafından sağlanan yüzey antijenine mutlak gereksinimi vardır.",
+  "spot": "HDV, kendi genomunu paketlemek için HBV'nin HBsAg proteinini kullanan defektif bir RNA virüsüdür.",
+  "ayirici": [
+   {
+    "terim": "Ko-enfeksiyon",
+    "aciklama": "HBV ve HDV'nin aynı anda bulaşması"
+   },
+   {
+    "terim": "Süperenfeksiyon",
+    "aciklama": "Kronik HBV taşıyıcısına HDV eklenmesi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-93ABB8B1",
+  "anki_guid": "PRj3wH-Frs",
+  "upstream_nid": 1794673446918,
+  "status": "raw",
+  "text": "HCV enfeksiyonu, kronik inflamasyon ve hepatosit apoptozunu önleyerek {{c1::hepatosellüler karsinom::Kanser}} gelişimine zemin hazırlar.",
+  "spot": "Virüsün doğrudan onkojenik etkisi olmasa da kronik nekroinflamasyon ve siroz süreci maligniteyi tetikler.",
+  "ayirici": [
+   {
+    "terim": "HBV",
+    "aciklama": "Doğrudan onkojenik etki"
+   },
+   {
+    "terim": "HCV",
+    "aciklama": "İndirekt onkojenik etki"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-C8B1EB1F",
+  "anki_guid": "IUrM~2n?Xw",
+  "upstream_nid": 1794673446922,
+  "status": "raw",
+  "text": "HBsAg pozitif bir anneden doğan bebeklerde, doğumdan sonraki ilk 12-24 saat içinde {{c1::Hepatit B immünglobulini (HBIG)::Klinik tablo / Hastalık}} ve {{c2::Hepatit B aşısı::Klinik tablo / Hastalık}} eş zamanlı olarak uygulanmalıdır.",
+  "spot": "Vertikal geçişi önlemek için pasif ve aktif bağışıklama kombinasyonu gereklidir.",
+  "ayirici": [
+   {
+    "terim": "HBIG",
+    "aciklama": "Pasif bağışıklık"
+   },
+   {
+    "terim": "Aşı",
+    "aciklama": "Aktif bağışıklık"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-8C940EBC",
+  "anki_guid": "mod1W}/c}$",
+  "upstream_nid": 1794673446934,
+  "status": "raw",
+  "text": "Aşı sonrası bağışıklık gelişen bir bireyde sadece {{c1::Anti-HBs::Mikroorganizma / Virülans / Tanı}} pozitifliği saptanır.",
+  "spot": "Hepatit B aşısı ile sağlanan başarılı koruyucu bağışıklık göstergesidir.",
+  "ayirici": [
+   {
+    "terim": "Anti-HBs",
+    "aciklama": "Sadece aşılananlarda tek başına pozitif saptanan koruyucu antikordur."
+   },
+   {
+    "terim": "Anti-HBc",
+    "aciklama": "Aşı sonrasında kesinlikle negatif kalmaya devam eder."
+   },
+   {
+    "terim": "HBsAg",
+    "aciklama": "Aşı immünizasyonunda hiçbir zaman saptanmaz."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-EE03CA50",
+  "anki_guid": "g]mt)`C^u2",
+  "upstream_nid": 1794673446938,
+  "status": "raw",
+  "text": "Hepatit D virüsü, replikasyonu için mutlaka {{c1::Hepatit B::Klinik tablo / Hastalık}} yüzey antijenine (HBsAg) ihtiyaç duyan bir defektif RNA virüsüdür.",
+  "spot": "HDV, kendi zarfını sentezleyemez, HBV'nin zarf proteinlerini kullanır.",
+  "ayirici": [
+   {
+    "terim": "Ko-enfeksiyon",
+    "aciklama": "HBV ve HDV aynı anda bulaşır."
+   },
+   {
+    "terim": "Süper-enfeksiyon",
+    "aciklama": "Kronik HBV hastasına HDV bulaşmasıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-901CFB57",
+  "anki_guid": "o4D66^r$|x",
+  "upstream_nid": 1794673446942,
+  "status": "raw",
+  "text": "Hepatit B enfeksiyonunda pencere döneminde kanda saptanabilen tek serolojik belirteç {{c1::Anti-HBc IgM::Mikroorganizma / Virülans / Tanı}}'dir.",
+  "spot": "Hepatit B pencere döneminde saptanan tek serolojik belirteç anti-HBc IgM antikorudur.",
+  "ayirici": [
+   {
+    "terim": "HBsAg",
+    "aciklama": "İlk ortaya çıkan ve enfeksiyonu gösteren temel yüzey antijenidir."
+   },
+   {
+    "terim": "Anti-HBs",
+    "aciklama": "İyileşme ve bağışıklığı gösteren koruyucu antikordur."
+   },
+   {
+    "terim": "Anti-HBc IgM",
+    "aciklama": "Pencere döneminde saptanan tek serolojik belirteçtir."
+   },
+   {
+    "terim": "HBeAg",
+    "aciklama": "Aktif viral replikasyon ve yüksek bulaştırıcılık göstergesidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-F7D3C79F",
+  "anki_guid": "Q#Di%kyxde",
+  "upstream_nid": 1794673446947,
+  "status": "raw",
+  "text": "Hepatit B enfeksiyonu tanısında rutin olarak kullanılan serolojik belirteçler arasında {{c1::HBsAg::Antijen}} ve {{c1::Anti-HBc::Mikroorganizma / Virülans / Tanı}} yer alır.",
+  "spot": "Enfeksiyonun varlığını ve evresini belirlemek için temel paneli oluştururlar.",
+  "ayirici": [
+   {
+    "terim": "HBV DNA",
+    "aciklama": "Rutin taramada değil, tedavi takibinde kullanılır."
+   },
+   {
+    "terim": "HBeAg",
+    "aciklama": "İnfektivite takibinde kullanılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-E40BBF2D",
+  "anki_guid": "yaGS0dF}Q%",
+  "upstream_nid": 1794673446950,
+  "status": "raw",
+  "text": "Kronik Hepatit B taşıyıcılığında serolojik profilde {{c1::HBsAg::Antijen}} pozitif, Anti-HBs negatif ve Anti-HBc IgG pozitif olarak izlenir.",
+  "spot": "Enfeksiyonun 6 aydan uzun sürmesi kronikleşmeyi tanımlar.",
+  "ayirici": [
+   {
+    "terim": "Akut dönem",
+    "aciklama": "Anti-HBc IgM pozitif."
+   },
+   {
+    "terim": "İyileşme",
+    "aciklama": "Anti-HBs pozitif."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-D45FC930",
+  "anki_guid": "p{q9j4+~du",
+  "upstream_nid": 1794673446954,
+  "status": "raw",
+  "text": "Hepatit B virüsünün replikasyonu sırasında viral genomun sentezi için {{c1::Revers transkriptaz::Fizyolojik mekanizma / Yapı}} enzimi kullanılır.",
+  "spot": "Hepatit B virüsü, RNA genomunu çoğaltmak için revers transkriptaz aktivitesi kullanır.",
+  "ayirici": [
+   {
+    "terim": "DNA Polimeraz",
+    "aciklama": "Viral DNA sentezini gerçekleştiren temel enzimdir."
+   },
+   {
+    "terim": "Revers Transkriptaz",
+    "aciklama": "Pregenomik RNA'dan DNA sentezini katalize eder."
+   },
+   {
+    "terim": "Protein Kinaz",
+    "aciklama": "Viral kapsid fosforilasyonunda rol oynayan enzimdir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-30AEC6AA",
+  "anki_guid": "mPpBJE0!GH",
+  "upstream_nid": 1794673446958,
+  "status": "raw",
+  "text": "Akut Hepatit A enfeksiyonunun tanısında en güvenilir ve ilk bakılması gereken serolojik test {{c1::Anti-HAV IgM::Mikroorganizma / Virülans / Tanı}}'dur.",
+  "spot": "HAV enfeksiyonunda semptomlarla eş zamanlı olarak IgM tipi antikorlar yükselir.",
+  "ayirici": [
+   {
+    "terim": "Anti-HAV IgG",
+    "aciklama": "Geçirilmiş enfeksiyon veya bağışıklık"
+   },
+   {
+    "terim": "Anti-HBs",
+    "aciklama": "HBV bağışıklığı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-C3782546",
+  "anki_guid": "vW]T82Mw>*",
+  "upstream_nid": 1794673446962,
+  "status": "raw",
+  "text": "Hepatit B virüsünün serumda saptanan en küçük, küresel ve enfektif olmayan 22 nm çaplı yapılarına {{c1::HBsAg::Antijen}} partikülleri adı verilir.",
+  "spot": "HBsAg, virüsün zarf proteinlerini içeren ve replikasyon yeteneği olmayan fazla üretilmiş yüzey antijenleridir.",
+  "ayirici": [
+   {
+    "terim": "Dane Partikülü",
+    "aciklama": "Enfektif, 42 nm çaplı tam virüs yapısı"
+   },
+   {
+    "terim": "HBsAg",
+    "aciklama": "Enfektif olmayan, 22 nm çaplı küresel/filamentöz yapılar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-F758D599",
+  "anki_guid": "i[6bXJ7}&4",
+  "upstream_nid": 1794673446975,
+  "status": "raw",
+  "text": "HIV'in olgunlaşma (matürasyon) aşamasında viral poliproteinlerin bölünmesini engelleyen {{c1::proteaz inhibitörleri::İlaç grubu}} virüsün enfeksiyöz partikül oluşturmasını durdurur.",
+  "spot": "Proteaz inhibitörleri, viral poliproteinlerin bölünmesini engelleyerek olgunlaşmayı durdurur.",
+  "ayirici": [
+   {
+    "terim": "Atazanavir",
+    "aciklama": "Günde tek doz kullanılabilen boosted proteaz inhibitörüdür."
+   },
+   {
+    "terim": "Lopinavir",
+    "aciklama": "Ritonavir ile kombinasyon halinde kullanılan proteaz inhibitörüdür."
+   },
+   {
+    "terim": "Darunavir",
+    "aciklama": "Güçlü direnç profiline sahip ikinci kuşak proteaz inhibitörüdür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-014F4812",
+  "anki_guid": "ku6q3Kt|l+",
+  "upstream_nid": 1794673446987,
+  "status": "raw",
+  "text": "HIV'in konak hücreye girişi sırasında gp120 molekülünün {{c1::V3 loop::Viral protein bölgesi}} bölgesi, hedef hücre yüzeyindeki ko-reseptörlerle etkileşime girerek füzyonu başlatır.",
+  "spot": "gp120 üzerindeki V3 loop bölgesi, virüsün tropizmini (M-tropik veya T-tropik) belirleyen temel yapısal unsurdur.",
+  "ayirici": [
+   {
+    "terim": "CCR5",
+    "aciklama": "M-tropik virüsler için ko-reseptör"
+   },
+   {
+    "terim": "CXCR4",
+    "aciklama": "T-tropik virüsler için ko-reseptör"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-07C8EFEB",
+  "anki_guid": "FclQN:l$V#",
+  "upstream_nid": 1794673446995,
+  "status": "raw",
+  "text": "İleri evre HIV enfeksiyonlarında, virüsün T-tropik suşları hedef hücre olarak {{c1::T lenfosit::Hücre tipi}} üzerindeki CXCR4 reseptörünü tercih eder.",
+  "spot": "İleri evre HIV enfeksiyonlarında T-tropik suşlar CXCR4 koreseptörünü tercih eder.",
+  "ayirici": [
+   {
+    "terim": "CXCR4",
+    "aciklama": "İleri evrede T lenfositleri enfekte eden T-tropik koreseptördür."
+   },
+   {
+    "terim": "CCR5",
+    "aciklama": "Erken evrede makrofajları enfekte eden M-tropik koreseptördür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-36C83CBE",
+  "anki_guid": "LgeE-YN7W8",
+  "upstream_nid": 1794673446999,
+  "status": "raw",
+  "text": "İnsan T-hücreli lösemi virüsü (HTLV-1), {{c1::Retroviridae::Viral aile}} ailesine ait onkojenik bir virüstür.",
+  "spot": "Proviral DNA'nın konak genomuna entegrasyonu ile malign transformasyon gerçekleşir.",
+  "ayirici": [
+   {
+    "terim": "Papillomavirüs",
+    "aciklama": "Genital kanserlerle ilişkili DNA virüsü"
+   },
+   {
+    "terim": "EBV",
+    "aciklama": "Lenfomalarla ilişkili herpesvirüs"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::04_Mikrobiyoloji::04. Viroloji::03. Hepatit Virüsleri, HIV (Retrovirüsler) ve Prionlar",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

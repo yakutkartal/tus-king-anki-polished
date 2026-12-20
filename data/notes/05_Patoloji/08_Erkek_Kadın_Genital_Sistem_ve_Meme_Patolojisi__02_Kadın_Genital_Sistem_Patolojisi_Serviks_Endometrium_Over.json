@@ -1,0 +1,568 @@
+[
+ {
+  "id": "TK-DAH-28BE0A1C",
+  "anki_guid": "b^/7q@+C/P",
+  "upstream_nid": 1793888921747,
+  "status": "raw",
+  "text": "Serviks skuamöz hücreli karsinom gelişiminde immün yanıtı baskılayarak onkojenik virüsün kalıcılığını artıran en önemli çevresel karsinojen {{c1::sigara kullanımı::Risk Faktörü}} olarak kabul edilir.",
+  "spot": "Sigara dumanındaki karsinojenler servikal mukus içinde birikerek lokal immüniteyi bozar ve HPV klirensini geciktirir.",
+  "ayirici": [
+   {
+    "terim": "Obezite",
+    "aciklama": "Endometrium kanseri için risk faktörüdür."
+   },
+   {
+    "terim": "BRCA1",
+    "aciklama": "Over ve meme kanseri ile ilişkilidir."
+   }
+  ],
+  "kodlama": "Serviks = Sigara; Endometrium = Obezite.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::02. Kadın Genital Sistem Patolojisi (Serviks, Endometrium, Over)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::02_Kadın_Genital_Sistem_Patolojisi_Serviks_Endometrium_Over"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-C5095D2C",
+  "anki_guid": "r#4QC*I:b@",
+  "upstream_nid": 1793893391853,
+  "status": "raw",
+  "text": "Servikal epitelde nükleer atipi, polarite kaybı ve mitoz artışı ile karakterize, bazal membranı aşmamış prekanseröz lezyona {{c1::servikal intraepitelyal neoplazi::Patolojik bulgu / Gen / Tümör}} adı verilir.",
+  "spot": "HPV enfeksiyonu sonrası epitelde displastik değişikliklerin birikimi ile karakterizedir.",
+  "ayirici": [
+   {
+    "terim": "Adenokarsinom",
+    "aciklama": "İnvaziv bir süreçtir."
+   },
+   {
+    "terim": "Metaplazi",
+    "aciklama": "Adaptif bir süreçtir, atipi içermez."
+   }
+  ],
+  "kodlama": "CIN = İnvazyon yok, atipi var.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::02. Kadın Genital Sistem Patolojisi (Serviks, Endometrium, Over)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::02_Kadın_Genital_Sistem_Patolojisi_Serviks_Endometrium_Over"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-457E2FB2",
+  "anki_guid": "J,Ecw>7M0D",
+  "upstream_nid": 1793895935241,
+  "status": "raw",
+  "text": "Klasik seminom, testis maligniteleri arasında en sık görülen germ hücreli tümördür ve histolojik olarak overin {{c1::disgerminom::Tümör tipi}} ile benzerlik gösterir.",
+  "spot": "İlkel germ hücrelerinden köken alan, şeffaf sitoplazmalı tümör hücreleri.",
+  "ayirici": [
+   {
+    "terim": "Disgerminom",
+    "aciklama": "Overin seminom karşılığıdır."
+   },
+   {
+    "terim": "Yolk sak",
+    "aciklama": "AFP pozitifliği ile karakterizedir."
+   }
+  ],
+  "kodlama": "Seminom = Disgerminom.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::02. Kadın Genital Sistem Patolojisi (Serviks, Endometrium, Over)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::02_Kadın_Genital_Sistem_Patolojisi_Serviks_Endometrium_Over",
+   "tus_king::10_Kadin_Dogum::04_Jinekolojik_Onkoloji::03_Epitelyal_Germ_Hücreli_Seks_Kord_Over_Tümörleri_Vulva_ve_Trofoblastik_Hastalıklar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-7D7F6EE7",
+  "anki_guid": "uCC>yXQE/T",
+  "upstream_nid": 1793895935247,
+  "status": "raw",
+  "text": "Overde izlenen, şeffaf sitoplazmalı ve veziküle çekirdekli hücrelerden oluşan, immünohistokimyasal olarak {{c1::OCT4::İmmün belirteç}} pozitifliği gösteren tümör disgerminomdur.",
+  "spot": "Germ hücreli tümörlerin kök hücre belirteci olan transkripsiyon faktörünün ekspresyonu.",
+  "ayirici": [
+   {
+    "terim": "Koryokarsinom",
+    "aciklama": "Beta-hCG pozitifliği."
+   },
+   {
+    "terim": "Granüloza hücreli",
+    "aciklama": "Call-Exner cisimcikleri."
+   }
+  ],
+  "kodlama": "OCT4 = Disgerminom.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::02. Kadın Genital Sistem Patolojisi (Serviks, Endometrium, Over)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::02_Kadın_Genital_Sistem_Patolojisi_Serviks_Endometrium_Over",
+   "tus_king::10_Kadin_Dogum::04_Jinekolojik_Onkoloji::03_Epitelyal_Germ_Hücreli_Seks_Kord_Over_Tümörleri_Vulva_ve_Trofoblastik_Hastalıklar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-B00456B7",
+  "anki_guid": "Mo!.KdBa2a",
+  "upstream_nid": 1793897575179,
+  "status": "raw",
+  "text": "Solid over kitleleri ayırıcı tanısında {{c1::müsinöz tümör::Klinik tanı / Belirteç / Tedavi}} genellikle kistik yapıda olup solid komponenti nadirdir.",
+  "spot": "Müsinöz over tümörleri çok gözlü (multiloküler), içi jelatinöz sıvı dolu kistik yapıda dev kitleler oluşturma eğilimindedir ve solid komponent içeren epitelyal over kanserlerinden farklılık gösterir.",
+  "ayirici": [
+   {
+    "terim": "Müsinöz epitelyal tümörler",
+    "aciklama": "Genellikle çok büyük boyutlu, multiloküler kistik yapıda tümörlerdir; rüptüründe psödomiksoma peritonei gelişir."
+   },
+   {
+    "terim": "Seröz epitelyal tümörler",
+    "aciklama": "En sık görülen over malignitesidir; sıklıkla bilateral olup psammom cisimcikleri ve solid alanlar içerir."
+   },
+   {
+    "terim": "Brenner tümörü",
+    "aciklama": "Transizyonel (değişici) epitel içeren, stroma zenginliği nedeniyle belirgin solid yapıda olan benign over tümörüdür."
+   }
+  ],
+  "kodlama": "Müsinöz Tümör = Multiloküler Dev Kist + Psödomiksoma Peritonei Riski.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::02. Kadın Genital Sistem Patolojisi (Serviks, Endometrium, Over)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::02_Kadın_Genital_Sistem_Patolojisi_Serviks_Endometrium_Over"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-73734A00",
+  "anki_guid": "F=YQG.{C#G",
+  "upstream_nid": 1793898045316,
+  "status": "raw",
+  "text": "Overde foliküler yapılar içeren ve tiroglobulin pozitifliği saptanan kitle, ektopik tiroid dokusu içeren {{c1::Struma ovarii::Tümör}}'dir.",
+  "spot": "Struma ovarii, overde tiroid dokusu içeren ve hipertiroidi bulguları verebilen bir teratomdur.",
+  "ayirici": [
+   {
+    "terim": "İmmature Teratom",
+    "aciklama": "Nöroektodermal doku içeren, malign potansiyeli yüksek tümör."
+   },
+   {
+    "terim": "Disgerminom",
+    "aciklama": "Overin seminom karşılığı, LDH yüksekliği ile giden tümör."
+   }
+  ],
+  "kodlama": "Struma = Tiroid dokusu, Ovarii = Over yerleşimi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::02. Kadın Genital Sistem Patolojisi (Serviks, Endometrium, Over)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::02_Kadın_Genital_Sistem_Patolojisi_Serviks_Endometrium_Over"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-3A112DEF",
+  "anki_guid": "bV04RZtgYo",
+  "upstream_nid": 1793898441759,
+  "status": "raw",
+  "text": "Endometriozis odaklarında inflamasyonu ve ağrıyı tetikleyen, siklooksijenaz yoluyla sentezlenen temel mediyatör {{c1::Prostaglandin E2::Mediyatör}}'dir.",
+  "spot": "Prostaglandin E2, siklooksijenaz yoluyla üretilerek endometriozis dokusunda inflamasyon ve ağrı duyarlılığını artırır.",
+  "ayirici": [
+   {
+    "terim": "Tromboxan A2",
+    "aciklama": "Trombosit agregasyonunu sağlayan COX ürünü."
+   },
+   {
+    "terim": "Prostasiklin",
+    "aciklama": "Vazodilatasyon yapan ve agregasyonu engelleyen COX ürünü."
+   }
+  ],
+  "kodlama": "PGE2 = Ağrı ve inflamasyonun ana mediyatörü.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::02. Kadın Genital Sistem Patolojisi (Serviks, Endometrium, Over)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::02_Kadın_Genital_Sistem_Patolojisi_Serviks_Endometrium_Over",
+   "tus_king::10_Kadin_Dogum::01_Jinekolojik_Anatomi_Embriyoloji_Enfeksiyonlar_ve_Benign_Jinekoloji::02_Genital_Enfeksiyonlar_PİD_Endometriozis_Adenomiyozis_ve_Miyomlar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-CD209B1E",
+  "anki_guid": "g3&,Te3A1x",
+  "upstream_nid": 1793956771645,
+  "status": "raw",
+  "text": "Servikal intraepitelyal neoplazide (CIN) tanı, epitelin bazalinden yüzeyine doğru ilerleyen {{c1::nükleer atipi::Morfolojik bulgu}}, {{c2::mitotik aktivite artışı::Morfolojik bulgu}} ve polarite kaybı ile konur.",
+  "spot": "Displazi derecesi, epitelin ne kadarlık kısmının atipik hücrelerle dolduğuna göre (1/3, 2/3 veya tüm kat) belirlenir.",
+  "ayirici": [
+   {
+    "terim": "LSIL",
+    "aciklama": "CIN 1 (Hafif displazi)"
+   },
+   {
+    "terim": "HSIL",
+    "aciklama": "CIN 2-3 (Orta ve şiddetli displazi)"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::02. Kadın Genital Sistem Patolojisi (Serviks, Endometrium, Over)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::02_Kadın_Genital_Sistem_Patolojisi_Serviks_Endometrium_Over"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-BE5F6F6A",
+  "anki_guid": "C*Y6[s+?vr",
+  "upstream_nid": 1793956801824,
+  "status": "raw",
+  "text": "Leiomyomların patogenezinde en sık görülen sitogenetik değişiklik {{c1::MED12::Patolojik bulgu / Gen / Tümör}} mutasyonudur.",
+  "spot": "MED12 mutasyonu, düz kas hücrelerinin aşırı proliferasyonuna yol açarak leiomyom gelişimini başlatır.",
+  "ayirici": [
+   {
+    "terim": "Leiomyosarkom",
+    "aciklama": "Genellikle p53 ve RB1 mutasyonları ile karakterizedir."
+   },
+   {
+    "terim": "Endometrial polip",
+    "aciklama": "Genellikle HMGA2 translokasyonları ile ilişkilidir."
+   }
+  ],
+  "kodlama": "MED12 = Myometriumun En Derin 12. mutasyonu.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::02. Kadın Genital Sistem Patolojisi (Serviks, Endometrium, Over)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::02_Kadın_Genital_Sistem_Patolojisi_Serviks_Endometrium_Over"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-2D095272",
+  "anki_guid": "s:@]J<&_Iq",
+  "upstream_nid": 1793956801879,
+  "status": "raw",
+  "text": "Leiomyomların makroskobik görünümünde tipik olarak {{c1::girdapvari (whorled)::Morfoloji}} yapıda, gri-beyaz nodüller izlenir.",
+  "spot": "Düz kas hücrelerinin düzensiz proliferasyonu, makroskobik olarak belirgin girdapvari nodüler yapılar oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Adenomyozis",
+    "aciklama": "Myometrium içinde düzensiz endometrial gland odaklarıdır."
+   },
+   {
+    "terim": "Leiomyosarkom",
+    "aciklama": "Girdapvari yapıdan ziyade nekroz ve hemoraji izlenir."
+   }
+  ],
+  "kodlama": "Girdapvari = Leiomyomun parmak izi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::02. Kadın Genital Sistem Patolojisi (Serviks, Endometrium, Over)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::02_Kadın_Genital_Sistem_Patolojisi_Serviks_Endometrium_Over"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-55579D4D",
+  "anki_guid": "hf/Snf)fn>",
+  "upstream_nid": 1793956801920,
+  "status": "raw",
+  "text": "Leiomyomlar, nadiren de olsa {{c1::leiomyosarkom::Patolojik bulgu / Gen / Tümör}} formuna dönüşebilir ancak bu durum oldukça nadirdir.",
+  "spot": "Leiomyomlar benign tümörlerdir ve leiomyosarkoma dönüşüm klinik olarak son derece nadirdir.",
+  "ayirici": [
+   {
+    "terim": "Leiomyosarkom",
+    "aciklama": "De novo gelişen, nekroz ve atipi içeren malign tümördür."
+   },
+   {
+    "terim": "Endometrial stromal sarkom",
+    "aciklama": "Düz kas değil, stromal hücre kökenlidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::02. Kadın Genital Sistem Patolojisi (Serviks, Endometrium, Over)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::02_Kadın_Genital_Sistem_Patolojisi_Serviks_Endometrium_Over",
+   "tus_king::10_Kadin_Dogum::04_Jinekolojik_Onkoloji::02_Endometrial_Hiperplazi_Endometrium_Kanseri_ve_Uterus_Sarkomları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-50145FC7",
+  "anki_guid": "fj#OlGD*eD",
+  "upstream_nid": 1793956831776,
+  "status": "raw",
+  "text": "Matür kistik teratomlar (dermoid kist), overde en sık izlenen {{c1::germ hücreli::Tümör Grubu}} tümörlerdir.",
+  "spot": "Üç germ yaprağından (ektoderm, mezoderm, endoderm) köken alan dokuları barındırabilirler.",
+  "ayirici": [
+   {
+    "terim": "İçerik",
+    "aciklama": "Sebase materyal, saç, kıkırdak"
+   },
+   {
+    "terim": "Karyotip",
+    "aciklama": "Genellikle 46,XX"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::02. Kadın Genital Sistem Patolojisi (Serviks, Endometrium, Over)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::02_Kadın_Genital_Sistem_Patolojisi_Serviks_Endometrium_Over"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-4FE478E6",
+  "anki_guid": "P*}u/r3H88",
+  "upstream_nid": 1793956867164,
+  "status": "raw",
+  "text": "Germ hücreli tümörler içerisinde, sadece tiroid dokusuna doğru özelleşmiş diferansiyasyon gösteren monodermal teratom varyantına {{c1::struma ovarii::Spesifik tümör}} denir.",
+  "spot": "Germ hücrelerinin tek bir yöne (endodermal/tiroid) aşırı diferansiye olmasıyla karakterizedir; klinik olarak hipertiroidiye yol açabilir.",
+  "ayirici": [
+   {
+    "terim": "Dermoid Kist",
+    "aciklama": "Üç germ yaprağından köken alan matür dokular"
+   },
+   {
+    "terim": "Struma Ovarii",
+    "aciklama": "Sadece matür tiroid dokusu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::02. Kadın Genital Sistem Patolojisi (Serviks, Endometrium, Over)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::02_Kadın_Genital_Sistem_Patolojisi_Serviks_Endometrium_Over"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-461131EA",
+  "anki_guid": "uYS~F85s:V",
+  "upstream_nid": 1793956867208,
+  "status": "raw",
+  "text": "Granüloza hücreli tümörlerde çekirdeklerin ortasında izlenen uzunlamasına yarıklar, mikroskobik olarak {{c1::kahve çekirdeği::Görünüm}} bir morfoloji oluşturur.",
+  "spot": "Nükleer membran katlantıları ve oluklanmaların (grooving) tipik bir yansımasıdır.",
+  "ayirici": [
+   {
+    "terim": "Brenner Tümörü",
+    "aciklama": "Kahve çekirdeği nükleus izlenebilir"
+   },
+   {
+    "terim": "Granüloza Hücreli Tümör",
+    "aciklama": "Kahve çekirdeği nükleus izlenebilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::02. Kadın Genital Sistem Patolojisi (Serviks, Endometrium, Over)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::02_Kadın_Genital_Sistem_Patolojisi_Serviks_Endometrium_Over",
+   "tus_king::10_Kadin_Dogum::04_Jinekolojik_Onkoloji::03_Epitelyal_Germ_Hücreli_Seks_Kord_Over_Tümörleri_Vulva_ve_Trofoblastik_Hastalıklar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-5D8FD82F",
+  "anki_guid": "yy]S({C>3]",
+  "upstream_nid": 1793956951753,
+  "status": "raw",
+  "text": "Dermoid kist, testis içerisinde nadir görülen ve {{c1::matür::Doku tipi}} dokular içeren bir teratom formudur.",
+  "spot": "Dermoid kist, matür dokulardan oluşan ve testis içinde nadir görülen benign bir teratomdur.",
+  "ayirici": [
+   {
+    "terim": "Matür teratom",
+    "aciklama": "Postpubertal dönemde malignite potansiyeli taşır."
+   },
+   {
+    "terim": "İmatür teratom",
+    "aciklama": "Nöroektodermal doku içeren malign potansiyelli tümördür."
+   }
+  ],
+  "kodlama": "Dermoid = Matür = Benign.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::02. Kadın Genital Sistem Patolojisi (Serviks, Endometrium, Over)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::02_Kadın_Genital_Sistem_Patolojisi_Serviks_Endometrium_Over"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KAD-A4613893",
+  "anki_guid": "zRfOFfZ=KM",
+  "upstream_nid": 1794047933320,
+  "status": "raw",
+  "text": "Overin en sık torsiyone olan tümörü {{c1::dermoid kist::Over Tümörü}} olup, bu tümörler aynı zamanda {{c2::matür kistik teratom::Over Tümörü}} olarak da bilinir.",
+  "spot": "Dermoid kistler, yağ ve saç gibi ektodermal dokular içerebilir ve torsiyon riski nedeniyle cerrahi olarak çıkarılmalıdır.",
+  "ayirici": [
+   {
+    "terim": "Dermoid kist",
+    "aciklama": "En sık torsiyone olan tümör."
+   },
+   {
+    "terim": "Granüloza hücreli tümör",
+    "aciklama": "Torsiyon riski daha düşüktür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::02. Kadın Genital Sistem Patolojisi (Serviks, Endometrium, Over)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::02_Kadın_Genital_Sistem_Patolojisi_Serviks_Endometrium_Over"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-B8DE8517",
+  "anki_guid": "q]W%zm6Ea?",
+  "upstream_nid": 1794055051814,
+  "status": "raw",
+  "text": "Serviks biyopsisinde {{c1::desmoplastik stroma::Doku yapısı}} içinde {{c2::solid adalar ve keratin incileri::Histolojik bulgu}} görülmesi invaziv karsinomu düşündürür.",
+  "spot": "İnvaziv skuamöz hücreli karsinom, bazal membranı aşarak stromaya infiltre olur ve keratinizasyon gösterir.",
+  "ayirici": [
+   {
+    "terim": "Servikal polip",
+    "aciklama": "Benign büyüme"
+   },
+   {
+    "terim": "İn situ karsinom",
+    "aciklama": "Bazal membranı aşmamış lezyon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::02. Kadın Genital Sistem Patolojisi (Serviks, Endometrium, Over)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::02_Kadın_Genital_Sistem_Patolojisi_Serviks_Endometrium_Over"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-1646A81D",
+  "anki_guid": "q%u*-Sk%YR",
+  "upstream_nid": 1794055051829,
+  "status": "raw",
+  "text": "Pap smear incelemesinde {{c1::LSIL::Lezyon derecesi}} saptanan hastada, histopatolojik olarak {{c2::CIN I::Displazi derecesi}} beklenir.",
+  "spot": "Düşük dereceli skuamöz intraepitelyal lezyonlar, genellikle hafif displastik değişiklikleri temsil eder.",
+  "ayirici": [
+   {
+    "terim": "HSIL",
+    "aciklama": "CIN II veya CIN III"
+   },
+   {
+    "terim": "ASCUS",
+    "aciklama": "Önemi bilinmeyen atipik skuamöz hücreler"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::02. Kadın Genital Sistem Patolojisi (Serviks, Endometrium, Over)",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::08_Erkek_Kadın_Genital_Sistem_ve_Meme_Patolojisi::02_Kadın_Genital_Sistem_Patolojisi_Serviks_Endometrium_Over",
+   "tus_king::10_Kadin_Dogum::04_Jinekolojik_Onkoloji::01_HPV_Servikal_Tarama_Preinvaziv_Lezyonlar_CIN_ve_Serviks_Kanseri"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-12051ADB",
+  "anki_guid": "w9_RcAvc,Q",
+  "upstream_nid": 1794673430669,
+  "status": "raw",
+  "text": "Teratomlar içinde tiroid dokusu içeren ve hipertiroidi kliniği ile prezente olabilen alt tip {{c1::struma ovarii::Tümör Tipi}} olarak adlandırılır.",
+  "spot": "Struma ovarii, tiroid dokusu içeren teratomların hipertiroidi semptomları ile prezente olmasıdır.",
+  "ayirici": [
+   {
+    "terim": "Karsinoid tümör",
+    "aciklama": "İntraovaryan teratom içinde gelişip karsinoid sendrom yapar."
+   },
+   {
+    "terim": "Disgerminom",
+    "aciklama": "Germ hücreli tümördür, tiroid dokusu içermez."
+   }
+  ],
+  "kodlama": "Struma = Tiroid dokusu = Hipertiroidi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::02. Kadın Genital Sistem Patolojisi (Serviks, Endometrium, Over)",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-D3ABEB80",
+  "anki_guid": "l}!QI^?(ve",
+  "upstream_nid": 1794673445902,
+  "status": "raw",
+  "text": "Granüloza hücreli tümörlerin histopatolojik incelemesinde izlenen, ortasında asidofilik materyal bulunan küçük gland mikrofoliküler yapılara {{c1::Call-Exner cisimcikleri::Histopatolojik yapı}} adı verilir.",
+  "spot": "Tümör hücrelerinin folikül boşluklar etrafında dizilmesiyle oluşan karakteristik bir paternidir.",
+  "ayirici": [
+   {
+    "terim": "Schiller-Duval",
+    "aciklama": "Yolk sac tümörü"
+   },
+   {
+    "terim": "Call-Exner",
+    "aciklama": "Granüloza hücreli tümör"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::05_Patoloji::08. Erkek-Kadın Genital Sistem ve Meme Patolojisi::02. Kadın Genital Sistem Patolojisi (Serviks, Endometrium, Over)",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

@@ -1,0 +1,2457 @@
+[
+ {
+  "id": "TK-DAH-189CC38A",
+  "anki_guid": "g5HV%$RF<a",
+  "upstream_nid": 1793888674908,
+  "status": "raw",
+  "text": "Hematokezya (parlak kırmızı kanama) ile başvuran hemodinamisi instabil bir hastada, üst GİS kaynaklı masif kanamayı dışlamak için ilk yapılması gereken işlem {{c1::nasogastrik aspirasyon::Tanısal yöntem}} uygulamasıdır.",
+  "spot": "Hematokezyaların yaklaşık %10-15'i, mide veya duodenumdan kaynaklanan çok hızlı seyreden üst GİS kanamalarına bağlıdır.",
+  "ayirici": [
+   {
+    "terim": "Kolonoskopi",
+    "aciklama": "Stabil hastada alt GİS kanama odağını bulmak için seçkindir"
+   },
+   {
+    "terim": "Anjiyografi",
+    "aciklama": "Aktif kanama hızı >0.5 ml/dk ise endikedir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-67A77292",
+  "anki_guid": "HT0V^A:.{5",
+  "upstream_nid": 1793896175294,
+  "status": "raw",
+  "text": "Transfüzyon ilişkili akut akciğer hasarı (TRALI), transfüzyon sonrası ilk {{c1::6 saat::Zaman dilimi}} içerisinde gelişen non-kardiyojenik pulmoner ödem tablosudur.",
+  "spot": "Donör kaynaklı antikorların alıcı lökositlerini aktive etmesi sonucu pulmoner kapiller hasar oluşur.",
+  "ayirici": [
+   {
+    "terim": "Hipervolemi",
+    "aciklama": "TACO (Transfüzyon ilişkili dolaşım yüklenmesi) ile karışır."
+   },
+   {
+    "terim": "Febril reaksiyon",
+    "aciklama": "Genellikle ateş ile karakterizedir."
+   }
+  ],
+  "kodlama": "TRALI = 6 saat kuralı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum",
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-CE1A18C3",
+  "anki_guid": "eM>-Km5:b",
+  "upstream_nid": 1793897635114,
+  "status": "raw",
+  "text": "Kan transfüzyonu sonrası ilk 6 saat içinde gelişen dispne, hipoksemi ve akciğer grafisinde buzlu cam manzarası {{c1::TRALI::Transfüzyon reaksiyonu}} tanısını düşündürür.",
+  "spot": "Donör lökosit antikorlarının alıcı akciğer nötrofillerini aktive etmesi sonucu kapiller kaçak oluşur.",
+  "ayirici": [
+   {
+    "terim": "TACO",
+    "aciklama": "Kardiyojenik ödem"
+   },
+   {
+    "terim": "TRALI",
+    "aciklama": "Non-kardiyojenik ödem"
+   }
+  ],
+  "kodlama": "Buzlu cam = TRALI",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-3B443433",
+  "anki_guid": "O,Iu?K)_kQ",
+  "upstream_nid": 1793897759924,
+  "status": "raw",
+  "text": "EKG'de sivri T dalgaları ve geniş QRS kompleksi {{c1::hiperkalemi::Elektrolit Bozukluğu}} tablosunu işaret eder.",
+  "spot": "Hücre içi potasyumun hücre dışına çıkması (rabdomiyoliz, crush yaralanma) veya dışarıdan aşırı alım (transfüzyon) hiperkalemiye neden olur.",
+  "ayirici": [
+   {
+    "terim": "Metabolik alkaloz",
+    "aciklama": "Hipokalemi yapar"
+   },
+   {
+    "terim": "Hiperkalemi",
+    "aciklama": "Asidoz ile birliktelik gösterir"
+   }
+  ],
+  "kodlama": "Sivri T = Hiperkalemi",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-88249B3E",
+  "anki_guid": "Jd#E?PstHZ",
+  "upstream_nid": 1793897759951,
+  "status": "raw",
+  "text": "Sıvı resüsitasyonuna ve santral venöz basınç hedeflerine rağmen düzelmeyen septik şok tablosunda, vazopressör olarak ilk tercih edilmesi gereken ajan {{c1::noradrenalin::Klinik tanı / Belirteç / Tedavi}} infüzyonudur.",
+  "spot": "Septik şokta vazodilatasyon ve vasküler direnç kaybı baskın olduğundan, alfa-adrenerjik etkili ajanlar vasküler tonusu artırmak için kullanılır.",
+  "ayirici": [
+   {
+    "terim": "Dobutamin",
+    "aciklama": "İnotropik destek için kullanılır"
+   },
+   {
+    "terim": "Kristaloid",
+    "aciklama": "İlk basamak volüm replasmanı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C82759CB",
+  "anki_guid": "e3o3%oo^cp",
+  "upstream_nid": 1793898097429,
+  "status": "raw",
+  "text": "Gecikmiş hemolitik transfüzyon reaksiyonları genellikle {{c1::IgG::İmmünglobulin}} aracılı olup, direkt Coombs testi pozitifliği ile seyreder.",
+  "spot": "Daha önce alloimmünize olmuş hastada antijenle karşılaşma sonrası gelişen immün yanıt.",
+  "ayirici": [
+   {
+    "terim": "Akut Hemolitik Reaksiyon",
+    "aciklama": "IgM aracılı, intravasküler hemoliz"
+   },
+   {
+    "terim": "Haptoglobulin",
+    "aciklama": "Hemoliz sonucu azalır"
+   }
+  ],
+  "kodlama": "Gecikmiş reaksiyon = IgG.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik",
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-A9D443C6",
+  "anki_guid": "~NUJya?uo",
+  "upstream_nid": 1793898599110,
+  "status": "raw",
+  "text": "Reynold pentadı; {{c1::sarılık::Klinik Bulgusu}}, {{c2::sağ üst kadranda ağrı::Klinik Bulgusu}}, {{c3::ateş::Klinik Bulgusu}}, {{c4::mental durumda bozulma::Klinik Bulgusu}} ve {{c5::septik şok::Klinik Bulgusu}} bileşenlerinden oluşur.",
+  "spot": "Akut kolanjitin ağır formunu temsil eden bir tablodur.",
+  "ayirici": [
+   {
+    "terim": "Charcot Triadı",
+    "aciklama": "Sarılık, ağrı, ateş."
+   },
+   {
+    "terim": "Reynold Pentadı",
+    "aciklama": "Charcot + Şok + Mental durum değişikliği."
+   }
+  ],
+  "kodlama": "Pentad = Triad + Şok + Mental",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-7CD45617",
+  "anki_guid": "Kp<4PZb!U#",
+  "upstream_nid": 1794003091653,
+  "status": "raw",
+  "text": "Sık kan ürünü transfüzyonu yapılan hastalarda lökosit antijenlerine karşı gelişen alloimmünizasyonu önlemek ve platelet replasman başarısını artırmak için transfüzyon öncesi {{c1::lökosit filtresi::Tıbbi Cihaz}} kullanılmalıdır.",
+  "spot": "Lökositlerin uzaklaştırılması (lökoredüksiyon) febril non-hemolitik reaksiyonları ve alloimmünizasyonu engeller.",
+  "ayirici": [
+   {
+    "terim": "Yıkanmış eritrosit",
+    "aciklama": "IgA eksikliğinde anafilaksiyi önler."
+   },
+   {
+    "terim": "Işınlanmış kan",
+    "aciklama": "Graft versus host hastalığını önler."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-3FC6A1A5",
+  "anki_guid": "nGiLJnP%QX",
+  "upstream_nid": 1794010651773,
+  "status": "raw",
+  "text": "{{c1::Beta talasemi majör::Pediatrik sendrom / Bulgular}} hastalarında splenektomi endikasyonu, yıllık eritrosit transfüzyon ihtiyacının önceki gereksinime göre {{c2::%50'den fazla::Endikasyon kriteri}} artmasıdır.",
+  "spot": "Hipersplenizm gelişimi, transfüzyon ihtiyacını artıran mekanik ve immünolojik bir süreçtir.",
+  "ayirici": [
+   {
+    "terim": "Şiddetli lökopeni",
+    "aciklama": "Splenektomi endikasyonudur."
+   },
+   {
+    "terim": "Şiddetli trombositopeni",
+    "aciklama": "Splenektomi endikasyonudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::01_Anemiler_Demir_Eksikliği_Kronik_Hastalık_Megaloblastik_ve_Hemolitik",
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-28D5FB34",
+  "anki_guid": "eO?9]s0)8A",
+  "upstream_nid": 1794012061781,
+  "status": "raw",
+  "text": "Pediatrik yaş grubunda en sık görülen şok tipi {{c1::hipovolemik şok::Şok Tipi}} ik bunu sıklıkla {{c2::septik şok::Şok Tipi}} tablosu takip eder.",
+  "spot": "Gastroenterit ve kusma gibi sıvı kaybettiren durumlar çocuklarda en sık akut hacim kaybına ve dolaşım yetmezliğine yol açar.",
+  "ayirici": [
+   {
+    "terim": "Kardiyojenik şok",
+    "aciklama": "Kalp pompa yetmezliği ile görülür"
+   },
+   {
+    "terim": "Anafilaktik şok",
+    "aciklama": "Alerjik mekanizma ile gelişir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-E2C8527A",
+  "anki_guid": "o1!sO>{dY/",
+  "upstream_nid": 1794012091597,
+  "status": "raw",
+  "text": "Nörojenik şok, spinal kord hasarına bağlı {{c1::sempatik tonus::Sinir sistemi}} kaybı ile periferik vazodilatasyon ve buna ikincil {{c2::bradikardi::Pediatrik sendrom / Bulgular}} ile karakterizedir.",
+  "spot": "Nörojenik şokta hipovolemik şoktan farklı olarak vazodilatasyona rağmen sıcak ekstremiteler ve bradikardi görülür.",
+  "ayirici": [
+   {
+    "terim": "Nörojenik şok",
+    "aciklama": "Sıcak ekstremiteler ve bradikardi"
+   },
+   {
+    "terim": "Hipovolemik şok",
+    "aciklama": "Soğuk ekstremiteler ve taşikardi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-6818DF97",
+  "anki_guid": "Qk%HQaqlYJ",
+  "upstream_nid": 1794012211595,
+  "status": "raw",
+  "text": "Hemorajik şok tedavisinde volüm genişletici olarak kullanılan {{c1::dekstran::Koloid Sıvı}} ve {{c2::süksinillenmiş jelatin::Koloid Sıvı}} gibi ajanlar kan viskozitesini azaltır.",
+  "spot": "Dekstran ve jelatin gibi koloidler, kan viskozitesini düşürerek mikrosirkülasyonu etkileyebilir ve koagülasyonu bozabilir.",
+  "ayirici": [
+   {
+    "terim": "Albümin",
+    "aciklama": "Kan viskozitesini değiştirmez, onkotik basıncı artırır."
+   },
+   {
+    "terim": "HES (Hidroksietil nişasta)",
+    "aciklama": "Böbrek yetmezliği riski nedeniyle kullanımı kısıtlıdır."
+   }
+  ],
+  "kodlama": "Koloid = Viskozite düşer, kanama riski artar.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-6BF9AF15",
+  "anki_guid": "mgHVp51F.A",
+  "upstream_nid": 1794012241883,
+  "status": "raw",
+  "text": "Hiperkalsemide görülen tipik elektrokardiyofik bulgu {{c1::kısa QT intervali::EKG Bulgusu}} iken, hipokalsemide ise kardiyak iletimde {{c2::uzamış QT intervali::EKG Bulgusu}} izlenir.",
+  "spot": "Kalsiyum iyonları kardiyak aksiyon potansiyelinin plato fazını ve repolarizasyon süresini doğrudan etkiler.",
+  "ayirici": [
+   {
+    "terim": "Hipomagnezemi",
+    "aciklama": "Uzamış QT ve torsades de pointes yapar."
+   },
+   {
+    "terim": "Dijital etkisi",
+    "aciklama": "Kısa QT ve ST çökmesi yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-BED5C5B3",
+  "anki_guid": "IX%Q%hq4]*",
+  "upstream_nid": 1794012301788,
+  "status": "raw",
+  "text": "Kan transfüzyonu ve masif gastrointestinal kanama durumlarında hücre içi potasyumun dışarı çıkması nedeniyle {{c1::hiperpotasemi::Elektrolit Bozukluğu}} tablosu gelişebilir.",
+  "spot": "Eritrositlerin lizisi veya yıkımı sonucunda plazmaya bol miktarda potasyum salınımı gerçekleşir.",
+  "ayirici": [
+   {
+    "terim": "Metabolik alkaloz",
+    "aciklama": "Hipokalemiye zemin hazırlar."
+   },
+   {
+    "terim": "Metabolik asidoz",
+    "aciklama": "Hiperpotasemiye neden olur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-92690860",
+  "anki_guid": "Ki!,esGF`c",
+  "upstream_nid": 1794012361849,
+  "status": "raw",
+  "text": "Pulmoner patolojiler arasında yer alan {{c1::atelectazi::Pulmoner Patoloji}}, mukus tıkacı, pnömoni ve plevral effüzyon alveolar hipoventilasyona bağlı {{c2::respiratuar asidoz::Asit-Baz Bozukluğu}} yapar.",
+  "spot": "Alveolar ventilasyonun azalması, karbondioksitin vücutta birikerek karbonik asit oluşturmasına neden olur.",
+  "ayirici": [
+   {
+    "terim": "Metabolik asidoz",
+    "aciklama": "Bikarbonat azalması ile pH düşer."
+   },
+   {
+    "terim": "Mikst asidoz",
+    "aciklama": "Hem solunumsal hem metabolik bozukluktur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-CD245606",
+  "anki_guid": "f`Qjfu)$gu",
+  "upstream_nid": 1794012392268,
+  "status": "raw",
+  "text": "Kardiyak arrest gelişme riski en yüksek olan elektrolit bozukluğu {{c1::hipopotasemi::Elektrolit}} olup elektrokardiyografide {{c2::Q-T aralığında uzama::EKG Bulgusu}} ile karakterizedir.",
+  "spot": "Hücre membran potansiyelinin bozulması repolarizasyon sürelerini uzatarak ritim bozukluklarına zemin hazırlar.",
+  "ayirici": [
+   {
+    "terim": "Hiperpotasemi",
+    "aciklama": "Sivri T dalgaları yapar."
+   },
+   {
+    "terim": "Hipokalsemi",
+    "aciklama": "QT uzaması ile seyreder."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-AF2E8C67",
+  "anki_guid": "dHDRBC$Wm:",
+  "upstream_nid": 1794012481881,
+  "status": "raw",
+  "text": "Hemorajik şok geçiren bir hastada hipofiz-adrenal aksında şoka reaksiyon olarak düzeyi ilk yükselen mineralokortikoid etkili hormon {{c1::Aldosteron::Cerrahi patoloji / Yaklaşım}} maddesidir.",
+  "spot": "Renin-anjiyotensin sistemi aktivasyonuyla birlikte adrenal korteksten aldosteron salınımı hızla artar.",
+  "ayirici": [
+   {
+    "terim": "İnsülin",
+    "aciklama": "Stres yanıtında sekresyonu baskılanır."
+   },
+   {
+    "terim": "Seks Steroidleri",
+    "aciklama": "Akut şok yanıtında öncelikli artış göstermezler."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-FA8DC6FB",
+  "anki_guid": "eHnH-4oxou",
+  "upstream_nid": 1794012541983,
+  "status": "raw",
+  "text": "Septik şoktaki bir hastada travmadan 60 dakika sonra endoteliyal hücrelerden salınan ve 4 saat içinde maksimal düzeye ulaşan sitokin {{c1::İnterlökin-6 (IL-6)::Sitokin}} olarak bilinir.",
+  "spot": "IL-6, sepsis ve majör travma sonrasında sistemik inflamatuvar yanıtın şiddetini ve akut faz yanıtını gösteren en önemli sitokindir.",
+  "ayirici": [
+   {
+    "terim": "IL-6",
+    "aciklama": "Endotel hücrelerinden salınan ve gecikmiş pik yapan sitokin."
+   },
+   {
+    "terim": "IL-2",
+    "aciklama": "T lenfositlerden salınan lenfosit apoptoz regülasyonunda rol alan molekül."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-81638039",
+  "anki_guid": "A~O@C=TkT5",
+  "upstream_nid": 1794012542017,
+  "status": "raw",
+  "text": "Hipovolemik şokun geç dönemlerinde kompleman sisteminin patolojik olarak aktif olması sonucu kapiler geçirgenlikte artma, kapiler dolaşımın bozulması ve {{c1::lökosit birikimi::Patofizyoloji}} gibi hücresel hasar mekanizmaları tetiklenir.",
+  "spot": "Şok tablosu ilerledikçe gelişen iskemi-reperfüzyon ve kompleman aktivasyonu lizozomal enzimlerin salınımına ve hücre harabiyetine yol açar.",
+  "ayirici": [
+   {
+    "terim": "Sempatik aktivite",
+    "aciklama": "Hipovolemik şokta erken dönem kompansatuvar yanıt."
+   },
+   {
+    "terim": "Lizozomal enzim salınımı",
+    "aciklama": "Geç dönem hipovolemik şokta hücresel yıkım bulgusu."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-373DD0AC",
+  "anki_guid": "PUXW:d@w-N",
+  "upstream_nid": 1794012542023,
+  "status": "raw",
+  "text": "Klasik şok kliniği sınıf 3 hemorajik şokta ortaya çıkmaktadır ve kritik eşik {{c1::yüzde 30 kan kaybı::Kritik Eşik}} olarak tanımlanır; bu evrede hasta hipotansiftir ve nabız dakikada 120 üzerindedir.",
+  "spot": "Sınıf 3 hemorajik şokta kompanzasyon mekanizmaları yetersiz kalır; taşikardi, takipne ve oligüri belirginleşir.",
+  "ayirici": [
+   {
+    "terim": "Sınıf 3 hemorajik şok",
+    "aciklama": "%30-40 kan kaybı ve ortalama idrar çıkışının 5-15 mL/saat olması."
+   },
+   {
+    "terim": "Nabız basıncı",
+    "aciklama": "Kan kaybıyla birlikte daralan hemodinamik parametre."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-3C0C71BE",
+  "anki_guid": "iD+uI<Czma",
+  "upstream_nid": 1794012542029,
+  "status": "raw",
+  "text": "İntravasküler kan volümünün %30-40'ını kaybetmiş olan hemorajik şok hastasında nabız sayısı yüksek, sistolik basınç düşük, nabız basıncı düşük ve idrar çıkışı {{c1::azalmış (oligüri)::Klinik Bulgular}} düzeyindedir.",
+  "spot": "Evre 3 hemorajik şok tablosunda renal kan akımının azalmasına bağlı olarak idrar çıkışı saatte 5-15 mL civarına düşer.",
+  "ayirici": [
+   {
+    "terim": "İdrar çıkışı",
+    "aciklama": "40 mL/saat normal değer olup şokta ciddi oranda azalır."
+   },
+   {
+    "terim": "Takipne ve soluk ekstremite",
+    "aciklama": "Periferik vazokonstrüksiyon bulguları."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-1DC2569A",
+  "anki_guid": "IyrO2LuoU",
+  "upstream_nid": 1794012571807,
+  "status": "raw",
+  "text": "Hemorajik şok evrelemesinde Sınıf 1 ve Sınıf 2 tablolar arasında {{c1::nabız basıncı (pulsus presyon)::Cerrahi patoloji / Yaklaşım}} normal veya artmış kalırken, Sınıf 3 ve Sınıf 4 evrelerinde {{c2::daralmış veya düşük::Cerrahi patoloji / Yaklaşım}} seyreder.",
+  "spot": "Şok ilerledikçe sempatik aktivasyonla diyastolik basınç artar, nabız basıncı daralır.",
+  "ayirici": [
+   {
+    "terim": "Nörojenik şok",
+    "aciklama": "Bradikardi ve vazodilatasyon ile seyreder."
+   },
+   {
+    "terim": "Septik şok",
+    "aciklama": "Erken dönemde geniş nabız basıncı görülür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-1ED6A1E0",
+  "anki_guid": "wDU<cP*{>D",
+  "upstream_nid": 1794012571812,
+  "status": "raw",
+  "text": "Şiddetli hemorajik şok tablosunu temsil eden {{c1::Sınıf 4::Cerrahi patoloji / Yaklaşım}} hemorajik şok evresinde toplam kan kaybı oranı {{c2::yüzde 40'tan fazla::Cerrahi patoloji / Yaklaşım}} düzeyindedir.",
+  "spot": "Sınıf 4 şokta kan kaybı o kadar fazladır ki kardiyovasküler sistem çökmek üzeredir.",
+  "ayirici": [
+   {
+    "terim": "Sınıf 1 şok",
+    "aciklama": "%15 altı kayıp, vital bulgular normal."
+   },
+   {
+    "terim": "Sınıf 3 şok",
+    "aciklama": "%30-40 kayıp, belirgin taşikardi ve hipotansiyon."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-B639A8BA",
+  "anki_guid": "Mq`6bHG}+Z",
+  "upstream_nid": 1794012571816,
+  "status": "raw",
+  "text": "Hemorajik şokta klinik olarak belirgin şok tablosunun ve vital bulgu değişikliklerinin ortaya çıkması için kan hacmindeki azalmanın en az {{c1::yüzde 25-30::Cerrahi patoloji / Yaklaşım}} oranına ulaşması gerekir.",
+  "spot": "Vücut kompanzasyon mekanizmaları %25-30 kayba kadar tansiyonu korumaya çalışır.",
+  "ayirici": [
+   {
+    "terim": "Sınıf 1 şok",
+    "aciklama": "Kompanzasyon tamdır, bulgu vermez."
+   },
+   {
+    "terim": "Sınıf 2 şok",
+    "aciklama": "Taşikardi başlar, tansiyon korunur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-6D26DC35",
+  "anki_guid": "Ib9L9~58Yy",
+  "upstream_nid": 1794012571821,
+  "status": "raw",
+  "text": "Hemorajik şok ve hipovolemi durumlarında böbrek parankiminde gelişen en sık irreversibl parankimal lezyon {{c1::akut tübüler nekroz (ATN)::Cerrahi patoloji / Yaklaşım}} tablosudur.",
+  "spot": "Uzun süreli renal hipoperfüzyon, tübüler epitel hücrelerinde iskemik hasara ve dökülmelere yol açarak oligüri ve anüriye neden olur.",
+  "ayirici": [
+   {
+    "terim": "Prerenal azotemi",
+    "aciklama": "Geri dönüşümlü hipoperfüzyon"
+   },
+   {
+    "terim": "Akut tübüler nekroz",
+    "aciklama": "İskemik parankimal hasar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::02_Akut_Böbrek_Hasarı_ABH_ve_Kronik_Böbrek_Hastalığı_KBH",
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-6E5579E6",
+  "anki_guid": "C<gQq>F]SP",
+  "upstream_nid": 1794012571825,
+  "status": "raw",
+  "text": "Hemorajik şok gelişimine yanıt olarak aktive olan kontrinsülin (insülin karşıtı) sistemlerin aktivasyonu sonucunda hastada tipik olarak {{c1::hiperglisemi::Cerrahi patoloji / Yaklaşım}} tablosu gözlenir.",
+  "spot": "Kontrinsülin hormonlar, dokuların glikoz kullanımını azaltarak kan şekerini yükseltir.",
+  "ayirici": [
+   {
+    "terim": "Diyabetik ketoasidoz",
+    "aciklama": "İnsülin eksikliği ile hiperglisemi yapar."
+   },
+   {
+    "terim": "Stres hiperglisemisi",
+    "aciklama": "Travma sonrası geçici glikoz yüksekliğidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-55DAF2CF",
+  "anki_guid": "C{p*al[#Xl",
+  "upstream_nid": 1794012571844,
+  "status": "raw",
+  "text": "Kardiyojenik şok dışındaki tüm hipovolemik ve hemorajik şok tablolarında tedavinin en temel ilk basamağını uygun {{c1::sıvı replasmanı (resüsitasyon)::Cerrahi patoloji / Yaklaşım}} oluşturur.",
+  "spot": "Yetersiz doku perfüzyonunu düzeltmek için damar içine hızla izotonik sıvı verilmesi gerekir.",
+  "ayirici": [
+   {
+    "terim": "Kardiyojenik şok",
+    "aciklama": "Sıvı yüklenmesi riski nedeniyle kısıtlı sıvı tedavisi uygulanır."
+   },
+   {
+    "terim": "Anafilaktik şok",
+    "aciklama": "Sıvı resüsitasyonuna ek olarak acilen adrenalin verilmelidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-DD13792E",
+  "anki_guid": "MAFNsht/~#",
+  "upstream_nid": 1794012571848,
+  "status": "raw",
+  "text": "Akut hemorajik şok zemininde gelişen metabolik asidozu düzeltmek için ilk etapta dışarıdan sodyum bikarbonat vermek yerine {{c1::dengeli elektrolit solüsyonu ve kan transfüzyonu::Cerrahi patoloji / Yaklaşım}} ile doku perfüzyonu sağlanmalıdır.",
+  "spot": "Yeterli doku perfüzyonu sağlandığında biriken laktat karaciğerde hızla metabolize olur ve pH kendiliğinden normale döner.",
+  "ayirici": [
+   {
+    "terim": "NaHCO3 infüzyonu",
+    "aciklama": "İlk tercih değildir"
+   },
+   {
+    "terim": "Vazopresör",
+    "aciklama": "Perfüzyonu bozar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları",
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-17C296F3",
+  "anki_guid": "K!PnvDN+$q",
+  "upstream_nid": 1794012601783,
+  "status": "raw",
+  "text": "Hasar kontrol resüsitasyonunda masif transfüzyon gereksinimini yönetmek için eritrosit, taze donmuş plazma ve trombositler {{c1::1:1:1::Oran}} oranında verilmelidir.",
+  "spot": "Bu strateji koagülopatiyi önler ve koagülasyon faktörlerinin erken replasmanını sağlayarak travma kaynaklı ölümleri azaltır.",
+  "ayirici": [
+   {
+    "terim": "1",
+    "aciklama": "2:4 oranı: Yetersiz kalır"
+   },
+   {
+    "terim": "Kristaloid yüklenmesi",
+    "aciklama": "Asidozu derinleştirir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-4E08A022",
+  "anki_guid": "iTr-UQua0X",
+  "upstream_nid": 1794012601833,
+  "status": "raw",
+  "text": "Ciddi sepsiste yeterli sıvı resüsitasyonuna rağmen düzelmeyen hipotansiyon ve doku perfüzyon bozukluğunun devam etmesi durumuna {{c1::septik şok::Klinik Tablo}} denir.",
+  "spot": "Vasküler yatakta oluşan yaygın vazodilatasyon ve endotel hasarı sıvıya yanıt vermeyen dirençli hipotansiyona yol açar.",
+  "ayirici": [
+   {
+    "terim": "Ağır sepsis",
+    "aciklama": "Organ disfonksiyonu vardır"
+   },
+   {
+    "terim": "Kompanse şok",
+    "aciklama": "Kan basıncı normaldir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-817099CD",
+  "anki_guid": "l%w&f*,PJG",
+  "upstream_nid": 1794012601846,
+  "status": "raw",
+  "text": "Hemorajik şok tedavisinde başarılı bir resüsitasyon için kanamaya bağlı kaybedilen her mililitre kan için 3-4 mL dengeli {{c1::kristaloid solüsyonu::İlaç Tedavisi}} verilmelidir.",
+  "spot": "Kristaloidlerin bir kısmı intersellüler mesafeye dağıldığı için verilen miktar kan kaybından fazla olmalıdır.",
+  "ayirici": [
+   {
+    "terim": "Kolloid solüsyonlar",
+    "aciklama": "Farklı kinetiğe sahiptir"
+   },
+   {
+    "terim": "Hipertonik salin",
+    "aciklama": "Sınırlı endikedir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-5814082C",
+  "anki_guid": "KF`jA^cl)S",
+  "upstream_nid": 1794012622400,
+  "status": "raw",
+  "text": "Septik şok tablosunun başlangıç evresinde en sık karşılaşılan hemodinamik bozukluk {{c1::periferik vazodilatasyon::Cerrahi patoloji / Yaklaşım}} ve buna bağlı {{c2::düşük sistemik vasküler direnç::Cerrahi patoloji / Yaklaşım}} durumudur.",
+  "spot": "Proinflamatuar sitokinlerin etkisiyle damar tonusu kaybolur ve periferik direnç düşer.",
+  "ayirici": [
+   {
+    "terim": "Kardiyak Output",
+    "aciklama": "Erken dönemde artmıştır"
+   },
+   {
+    "terim": "Arteriyovenöz Oksijen Farkı",
+    "aciklama": "Erken dönemde azalmıştır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-57FBB78E",
+  "anki_guid": "Ol1v{6>!xs",
+  "upstream_nid": 1794012622408,
+  "status": "raw",
+  "text": "Septik şok hastalarında erken dönemde görülen solunum merkezi uyarılması sonucunda tipik olarak {{c1::respiratuar alkaloz::Cerrahi patoloji / Yaklaşım}} tablosu ile birlikte {{c2::hiperventilasyon::Cerrahi patoloji / Yaklaşım}} gelişir.",
+  "spot": "Erken sepsis tablosunda doku hipoksisine bağlı solunum merkezinin uyarılması sonucu derin ve hızlı nefes alma görülür.",
+  "ayirici": [
+   {
+    "terim": "Metabolik alkaloz",
+    "aciklama": "Kusma veya nazogastrik drenaj sonucu gelişen tabloudur."
+   },
+   {
+    "terim": "Santral sinir sistemi lezyonları",
+    "aciklama": "Doğrudan solunum merkezi stimülasyonu yapar."
+   }
+  ],
+  "kodlama": "Sepsis erken dönem: Ateş + Hiperventilasyon + Respiratuar alkaloz",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-9EDC4E32",
+  "anki_guid": "hZct!B2Eyd",
+  "upstream_nid": 1794012622416,
+  "status": "raw",
+  "text": "Septik şok tedavisinde sıvı resüsitasyonuna yanıt alınamadığında ilk tercih edilen vazopresör ajan {{c1::norepinefrin::Cerrahi patoloji / Yaklaşım}} iken, dirençli olgularda {{c2::vasopressin::Cerrahi patoloji / Yaklaşım}} eklenebilir.",
+  "spot": "Alfa-adrenerjik stimülasyon ile vasküler tonus tekrar sağlanmaya çalışılır.",
+  "ayirici": [
+   {
+    "terim": "Dobutamin",
+    "aciklama": "Kardiyak debi düşüklüğü devam ederse eklenir"
+   },
+   {
+    "terim": "Kortikosteroid",
+    "aciklama": "Dirençli şokta yedi gün süreyle verilebilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-2E8BF2E1",
+  "anki_guid": "D1Tr{9wl&p",
+  "upstream_nid": 1794012622430,
+  "status": "raw",
+  "text": "Hiperdinamik septik şok evresinde kalbin debisi normal veya yüksek olmasına rağmen, fonksiyonel miyokard depresyonu nedeniyle {{c1::atım hacmi::Cerrahi patoloji / Yaklaşım}} düşük kalırken cilt genellikle {{c2::sıcak ve kuru::Cerrahi patoloji / Yaklaşım}} bulunur.",
+  "spot": "Sıcak şok döneminde damar tonusu kaybolmuş ancak debi henüz düşmemiştir.",
+  "ayirici": [
+   {
+    "terim": "Soğuk Şok",
+    "aciklama": "Hipodinamik evrede periferik direnç artar ve cilt soğuktur"
+   },
+   {
+    "terim": "Laktik Asit",
+    "aciklama": "Erken dönemde normal veya hafif artmıştır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu",
+   "tus_king::11_Kucuk_Stajlar::03_Psikiyatri::01_Şizofreni_Psikotik_Bozukluklar_ve_Duygudurum_Bozuklukları_Depresyon_Bipolar"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-2F78C67E",
+  "anki_guid": "o=-;WAN-zi",
+  "upstream_nid": 1794012622438,
+  "status": "raw",
+  "text": "Septik şokta erken dönem resüsitasyonunda santral venöz basınç {{c1::8-12 mmHg::Cerrahi patoloji / Yaklaşım}} arasında tutulurken, ortalama arter basıncı en az {{c2::65 mmHg::Cerrahi patoloji / Yaklaşım}} olacak şekilde ayarlanmalıdır.",
+  "spot": "Hedeflenen hemodinamik parametreler doku perfüzyonunu garanti eder.",
+  "ayirici": [
+   {
+    "terim": "Laktat",
+    "aciklama": "Normalleştirilmesi hedeflenir"
+   },
+   {
+    "terim": "İdrar Çıkışı",
+    "aciklama": "Yeterli perfüzyon göstergesidir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-3B4EFA75",
+  "anki_guid": "Dg4ZMA.b_t",
+  "upstream_nid": 1794012622445,
+  "status": "raw",
+  "text": "Septik şokta TNF-alfa ve IL-1 gibi proinflamatuar sitokinler endotel hücrelerinden {{c1::nitrik oksit::Cerrahi patoloji / Yaklaşım}} salınımını artırarak derin {{c2::vazodilatasyon::Cerrahi patoloji / Yaklaşım}} tablosuna yol açar.",
+  "spot": "Güçlü bir vazodilatatör olan nitrik oksit damar direncini düşürür.",
+  "ayirici": [
+   {
+    "terim": "Prostaglandinler",
+    "aciklama": "Vasküler geçirgenliği artırır"
+   },
+   {
+    "terim": "İnsülin Direnci",
+    "aciklama": "Metabolik etkiler arasında görülür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-ACE8DA6C",
+  "anki_guid": "HR2*eG6#HK",
+  "upstream_nid": 1794012622452,
+  "status": "raw",
+  "text": "İlerlemiş hipodinamik septik şok tablosunda organ fonksiyonları bozulur, laktik asit düzeyi hızla artar ve {{c1::kalp debisi::Cerrahi patoloji / Yaklaşım}} düşerken periferik vasküler direnç {{c2::artmış::Cerrahi patoloji / Yaklaşım}} bulunur.",
+  "spot": "Geç dönemde miyokard rezervi tükenir ve vasküler yatak daralır.",
+  "ayirici": [
+   {
+    "terim": "Oligüri",
+    "aciklama": "Böbrek perfüzyon bozukluğunun bulgusudur"
+   },
+   {
+    "terim": "Asidoz",
+    "aciklama": "Bikarbonat düşüşüyle derinleşir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-4FCB1FE6",
+  "anki_guid": "dveyA.lY&Y",
+  "upstream_nid": 1794012622458,
+  "status": "raw",
+  "text": "Septik şok kılavuzlarına göre hastaya ilk üç saat içinde geniş spektrumlu antibiyotik başlanmalı ve hipotansiyon varlığında {{c1::30 ml/kg kristaloid::Cerrahi patoloji / Yaklaşım}} sıvı replasmanı {{c2::intravenöz::Cerrahi patoloji / Yaklaşım}} olarak tamamlanmalıdır.",
+  "spot": "Erken sıvı ve antibiyotik başlanması sağkalımı belirgin şekilde artırır.",
+  "ayirici": [
+   {
+    "terim": "Laktat Ölçümü",
+    "aciklama": "İlk üç saatte yapılmalıdır"
+   },
+   {
+    "terim": "Kan Kültürleri",
+    "aciklama": "Antibiyotikten önce alınmalıdır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-178732D7",
+  "anki_guid": "I0w>zjFy6>",
+  "upstream_nid": 1794012622465,
+  "status": "raw",
+  "text": "Septik şok patofizyolojisinde görülen hiperglisemi ve {{c1::insülin direnci::Cerrahi patoloji / Yaklaşım}} tablosu nedeniyle kan şekerinin {{c2::80-110 mg/dl::Cerrahi patoloji / Yaklaşım}} aralığında tutulması hedeflenebilir.",
+  "spot": "Stres yanıtı glikoz metabolizmasını bozar ve insülin gereksinimini artırır.",
+  "ayirici": [
+   {
+    "terim": "Kas Yıkımı",
+    "aciklama": "Kaşeksi ile sonuçlanır"
+   },
+   {
+    "terim": "Aminoasitler",
+    "aciklama": "Hepatik dolaşıma yönlendirilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-5E2BC99E",
+  "anki_guid": "z;Mt1OM(#l",
+  "upstream_nid": 1794012622471,
+  "status": "raw",
+  "text": "Septik şokta arteriyovenöz oksijen farkı tipik olarak {{c1::azalmış::Cerrahi patoloji / Yaklaşım}} iken, bu durumun tersine {{c2::hipovolemik şok::Cerrahi patoloji / Yaklaşım}} olgularında arteriyovenöz oksijen farkı artmıştır.",
+  "spot": "Septik şokta dokulara sunulan oksijen artmış debi nedeniyle tam tüketilemez.",
+  "ayirici": [
+   {
+    "terim": "Hiperdinamik Dönem",
+    "aciklama": "A-V O₂ farkının en belirgin azaldığı evredir"
+   },
+   {
+    "terim": "Kardiyak Output",
+    "aciklama": "Septik şokta sıklıkla yüksektir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-E43B46CC",
+  "anki_guid": "jI#Q;xlspX",
+  "upstream_nid": 1794012622477,
+  "status": "raw",
+  "text": "Septik şok tablosunda endotoksinlerin tetiklediği koagülasyon aktivasyonu sonucunda mikro sirkülasyonda yaygın {{c1::hiperkoagülabl durum::Cerrahi patoloji / Yaklaşım}} ve tromboz ile karakterize {{c2::yaygın damar içi pıhtılaşma::Cerrahi patoloji / Yaklaşım}} gelişebilir.",
+  "spot": "Enflamasyon hemostatik dengeyi bozarak tromboza zemin hazırlar.",
+  "ayirici": [
+   {
+    "terim": "Nötrofil Ekstravazasyonu",
+    "aciklama": "Dokulara göç artar"
+   },
+   {
+    "terim": "Adezyon Molekülleri",
+    "aciklama": "Ekspresyonları artar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::06_Hematoloji::02_Hemostaz_Bozuklukları_Lösemiler_Lenfomalar_ve_Multipl_Miyelom",
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-BB364F0C",
+  "anki_guid": "qXh)6PPwB;",
+  "upstream_nid": 1794012622489,
+  "status": "raw",
+  "text": "Septik şok tedavisinde sıvı ve vazopresörlere rağmen ortalama arter basıncı düzelmeyen ve adrenal yetmezlik şüphesi olan hastalara {{c1::hidrokortizon::Cerrahi patoloji / Yaklaşım}} tedavisi günlük en fazla {{c2::300 mg::Cerrahi patoloji / Yaklaşım}} dozunda eklenmelidir.",
+  "spot": "Refrakter septik şok tablolarında göreceli adrenal yetmezliği düzeltmek için düşük doz steroid replasmanı yapılır.",
+  "ayirici": [
+   {
+    "terim": "Akut adrenal kriz",
+    "aciklama": "Stres altında yeterli kortizol salgılanamaması durumudur."
+   },
+   {
+    "terim": "Cushing sendromu",
+    "aciklama": "Vücutta aşırı kortizol varlığıyla karakterize tablodur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::02_Adrenal_Hastalıklar_Diabetes_Mellitus_Hipoglisemi_ve_MEN",
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-2262B83C",
+  "anki_guid": "fOK,`;a`kQ",
+  "upstream_nid": 1794012622502,
+  "status": "raw",
+  "text": "Septik şokun ilerleyen hipodinamik evresinde kalbin pompa fonksiyonunun bozulmasıyla birlikte {{c1::kardiyak debi::Cerrahi patoloji / Yaklaşım}} düşerken, doku perfüzyonunun yetersizliği sonucunda {{c2::laktik asidoz::Cerrahi patoloji / Yaklaşım}} tablosu derinleşir.",
+  "spot": "Aerobik metabolizma yerini anaerobik solunuma bırakır.",
+  "ayirici": [
+   {
+    "terim": "Periferik Direnç",
+    "aciklama": "Bu evrede artmıştır"
+   },
+   {
+    "terim": "Cilt",
+    "aciklama": "Soğuk ve nemlidir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-A1764705",
+  "anki_guid": "N7Vs#Q6OYD",
+  "upstream_nid": 1794012622509,
+  "status": "raw",
+  "text": "Septik şok resüsitasyonunda sıvı yüklenmesine rağmen hipotansiyonu devam eden olgularda ilk tercih edilecek ilaç {{c1::norepinefrin::Cerrahi patoloji / Yaklaşım}} iken, kardiyak debi düşüklüğü eşlik ediyorsa tedaviye {{c2::dobutamin::Cerrahi patoloji / Yaklaşım}} eklenmelidir.",
+  "spot": "İnotropik destek miyokard kontraktilitesini artırarak doku perfüzyonunu düzeltir.",
+  "ayirici": [
+   {
+    "terim": "Dopamin",
+    "aciklama": "Alternatif inotrop olarak kullanılabilir"
+   },
+   {
+    "terim": "Vasopressin",
+    "aciklama": "İkinci basamak vazopresördür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-03EA95EE",
+  "anki_guid": "J9=HCW[ere",
+  "upstream_nid": 1794012652426,
+  "status": "raw",
+  "text": "Septik şok tedavisinde {{c1::bikarbonat::Tedavi Ajanı}} kullanımı rutin bir basamak olmayıp, sadece şiddetli {{c2::asidoz::Klinik Durum}} durumunda düşünülmelidir.",
+  "spot": "Gereksiz bikarbonat uygulaması hücre içi asidozu kötüleştirebilir ve paradoksal etkiler doğurabilir.",
+  "ayirici": [
+   {
+    "terim": "Sıvı resüsitasyonu",
+    "aciklama": "İlk basamak tedavidir."
+   },
+   {
+    "terim": "Vazopresörler",
+    "aciklama": "Hemodinamik stabilizasyon için eklenir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-6B428438",
+  "anki_guid": "C;y$}&<fA|",
+  "upstream_nid": 1794012652466,
+  "status": "raw",
+  "text": "Septik şok tanısı konulan hastada laktik asidozun düzeltilmesinde hücre membranındaki {{c1::Na+/K+-ATPaz::Enzim / Pompa}} aktivitesini düzenleyerek hücreyi koruyan ajan {{c2::epinefrin::İlaç Etken Maddesi}} veya norepinefrindir.",
+  "spot": "Bu katekolaminler hücresel iyon dengesini koruyarak şok tablosunun hücresel düzeyde yarattığı harabiyete direnç sağlar.",
+  "ayirici": [
+   {
+    "terim": "Dobutamin",
+    "aciklama": "İnotropik etkilidir."
+   },
+   {
+    "terim": "Kortizol",
+    "aciklama": "Anti-inflamatuar destek sağlar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-42DEC52B",
+  "anki_guid": "s{Z;z]_Muk",
+  "upstream_nid": 1794012652483,
+  "status": "raw",
+  "text": "Akut spinal kord yaralanması geçiren hastalarda görülen tek şok tipi olan {{c1::nörojenik şok::Şok Tipi}}, hipotansiyona eşlik eden tipik {{c2::bradikardi::Klinik Bulgusu}} ile karakterizedir.",
+  "spot": "Sempatik tonusun ani kaybı vazodilatasyon yaparken vagal tonusun baskın kalması kalp hızının yavaşlamasına neden olur.",
+  "ayirici": [
+   {
+    "terim": "Hipovolemik şok",
+    "aciklama": "Refleks taşikardi görülür."
+   },
+   {
+    "terim": "Septik şok",
+    "aciklama": "Hiperdinamik fazda taşikardi olur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-D425168D",
+  "anki_guid": "taKN`,8!k)",
+  "upstream_nid": 1794012652489,
+  "status": "raw",
+  "text": "Kardiyojenik şoku hipovolemik şoktan ayıran en önemli hemodinamik özellik; kardiyak debi düşük olmasına rağmen {{c1::CVP ve PAKB::Basınç Parametresi}} değerlerinin yüksek olmasıdır.",
+  "spot": "Kardiyojenik şokta miyokardın pompalama kusuru nedeniyle kalpte kan birikir ve dolum basınçları belirgin şekilde yükselir.",
+  "ayirici": [
+   {
+    "terim": "Hipovolemik şok",
+    "aciklama": "CVP ve PAKB düşüktür."
+   },
+   {
+    "terim": "Septik şok",
+    "aciklama": "Erken evrede CVP düşük olabilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-1C50F3BA",
+  "anki_guid": "uQW.bfTFdn",
+  "upstream_nid": 1794012652506,
+  "status": "raw",
+  "text": "Septik şoktaki temel stratejiler arasında enfeksiyonun kontrolü için antibiyotikler, erken sıvı resüsitasyonu ve {{c1::vazofaktör ilaçlar::Tedavi Grubu}} ile {{c2::kan şekeri kontrolü::Tedavi Bileşeni}} yer alır.",
+  "spot": "Sepsis tedavisinde erken sıvı desteği, uygun ampirik antibiyotikler ve kan basıncını düzenleyen vazopressörler kullanılır.",
+  "ayirici": [
+   {
+    "terim": "Anafilaktik şok tedavisi",
+    "aciklama": "Öncelikli olarak kas içine adrenalin uygulanır."
+   },
+   {
+    "terim": "Kardiyojenik şok tedavisi",
+    "aciklama": "İntatülasyon ve inotropik ajan desteği gerektirir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-125A9C4A",
+  "anki_guid": "gI&-r4R2U:",
+  "upstream_nid": 1794012652515,
+  "status": "raw",
+  "text": "Şok tiplerinden hipovolemik şokta nabız hızı {{c1::hızlı::Klinik Bulgusu}} iken, nörojenik şokta nabız hızı {{c2::yavaş::Klinik Bulgusu}} olarak izlenir.",
+  "spot": "Nörojenik şoktaki parasempatik dominasyon, diğer tüm şok tiplerinde görülen refleks taşikardi tablosundan bu yönüyle ayrılır.",
+  "ayirici": [
+   {
+    "terim": "Kardiyojenik şok",
+    "aciklama": "Nabız zayıf ve hızlıdır."
+   },
+   {
+    "terim": "Septik hiperdinamik şok",
+    "aciklama": "Nabız dolgun ve hızlıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-A49DE014",
+  "anki_guid": "w[j8w^Re=v",
+  "upstream_nid": 1794012671593,
+  "status": "raw",
+  "text": "Hemorajik şok patofizyolojisinde görev alan {{c1::atriumda bulunan volüm reseptörleri::Cerrahi patoloji / Yaklaşım}} kalp odacıkları basıncı ve duvar gerimine hassasiyet gösterirken, {{c2::aorta ve karotid cisimciktedir kemoreseptörler::Arter}} oksijen düzeyine hassasiyet gösterir.",
+  "spot": "Vücut volüm ve gaz değişikliklerini farklı reseptörler aracılığıyla algılayarak sempatik sinir sistemini aktive eder.",
+  "ayirici": [
+   {
+    "terim": "Spinotalamik trakt",
+    "aciklama": "Doku hasarı ağrısını iletir"
+   },
+   {
+    "terim": "Renin-anjiyotensin",
+    "aciklama": "Böbrek perfüzyon düşüşüyle uyarılır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::05_Dolaşım_ve_Lenfatik_Sistem_Anatomisi::01_Kalp_Boşlukları_Kapaklar_Perikard_ve_Koroner_Damarlar",
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-845C9885",
+  "anki_guid": "hcW?U;0vo|",
+  "upstream_nid": 1794012671603,
+  "status": "raw",
+  "text": "Hemorajik şokun şiddetini belirlemede en uygun ve güvenilir parametrelerden biri olan {{c1::asidemi::Klinik Parametre}} tablosu, doku hipoperfüzyonunun derecesini yansıtır.",
+  "spot": "Laktik asidoz gelişimi şokun derinliğini ve hücre düzeyindeki anaerobik metabolizmayı gösterir.",
+  "ayirici": [
+   {
+    "terim": "Serum sodyum",
+    "aciklama": "Şok şiddetinde direkt kullanılmaz"
+   },
+   {
+    "terim": "İdrar dansitesi",
+    "aciklama": "Değişkenlik gösterebilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-079AAECE",
+  "anki_guid": "o!xsyxffA+",
+  "upstream_nid": 1794012671607,
+  "status": "raw",
+  "text": "Septik şok tanısı konan bir hastada hemodinamik kontrol için yapılan sıvı resüsitasyonuna ve vazopresör başlanmasına rağmen durum düzelmiyorsa başlanması gereken tedavi seçeneği {{c1::steroid::İlaç Tedavisi}} olup, hedef {{c2::ortalama arter basıncının en az 65 mmHg::Arter}} olmasıdır.",
+  "spot": "Katekolaminlere dirençli septik şok vakalarında vasküler tonusu ve duyarlılığı artırmak için steroid eklenir.",
+  "ayirici": [
+   {
+    "terim": "Septik şok",
+    "aciklama": "Sıvı ve vazopresör yanıt alınamayan durumlardır."
+   },
+   {
+    "terim": "Anafileksi",
+    "aciklama": "Dirençli bronkospazm ve hipotansiyonda adrenalin kullanılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-2F09EEAE",
+  "anki_guid": "j/}PSJ&97G",
+  "upstream_nid": 1794012671612,
+  "status": "raw",
+  "text": "Septik şokta mortalitenin yüksek olacağını düşündüren önemli hücresel bulgulardan biri {{c1::periferik monositlerde aşırı nükleer faktör kappa-B::Hücresel Belirteç}} aktivasyonudur.",
+  "spot": "NF-kB aktivasyonu proinflamatuvar sitokin salınımını tetikleyerek organ hasarını derinleştirir.",
+  "ayirici": [
+   {
+    "terim": "Lenfosit artışı",
+    "aciklama": "İyileşme göstergesidir"
+   },
+   {
+    "terim": "Eozinofil düşüşü",
+    "aciklama": "Stres yanıtıdır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-595015E5",
+  "anki_guid": "Mt=uvDJyd~",
+  "upstream_nid": 1794012671616,
+  "status": "raw",
+  "text": "Kardiyojenik şok ile ilgili olarak kardiyendeksin {{c1::2.2 L/dak/m2::Kardiyak İndeks}} altında olması tanı kriterlerindendir ve en sık nedeni {{c2::akut miyokard enfarktüsüdür::Etiyoloji}}.",
+  "spot": "Miyokardın pompalama gücünün ani ve ciddi düşüşü kardiyojenik şoka neden olur.",
+  "ayirici": [
+   {
+    "terim": "Tansiyon pnömotoraks",
+    "aciklama": "Obstrüktif şok yapar"
+   },
+   {
+    "terim": "Perikardiyal tamponad",
+    "aciklama": "Sağ kalp doluşunu engeller"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-97D42DBD",
+  "anki_guid": "B1Z~C[Hx]P",
+  "upstream_nid": 1794012696977,
+  "status": "raw",
+  "text": "Preoperatif dönemde uygulanan kan transfüzyonu {{c1::IL-2::Sitokin}} düzeyini azaltarak {{c2::cerrahi alan enfeksiyonu::Fizyolojik mekanizma / Yapı}} riskini artırır.",
+  "spot": "Kan transfüzyonu immünomodülasyona neden olarak hücresel bağışıklığı baskılar ve enfeksiyon duyarlılığını artırır.",
+  "ayirici": [
+   {
+    "terim": "IL-2",
+    "aciklama": "Hücresel bağışıklığı uyaran temel sitokindir."
+   },
+   {
+    "terim": "Kan transfüzyonu",
+    "aciklama": "İmmün süpresyon yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-E0678B13",
+  "anki_guid": "zUpK_:vXXb",
+  "upstream_nid": 1794012781913,
+  "status": "raw",
+  "text": "Cerrahi hastalarında en sık görülen edinsel hemostaz bozukluğu {{c1::trombositopeni::Hastalık / Bozukluk}} olup masif kan transfüzyonu yapılanlarda da en sık bu tablo izlenir.",
+  "spot": "Tüketim, dilüsyon veya immün mekanizmalarla trombosit sayısının düşmesi en yaygın hemostaz problemidir.",
+  "ayirici": [
+   {
+    "terim": "Fibrinolyz artışı",
+    "aciklama": "İkincil nedenlerdendir."
+   },
+   {
+    "terim": "Protrombin zamanı uzaması",
+    "aciklama": "Genellikle koagülasyon faktör eksikliğinde görülür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-2DBE467B",
+  "anki_guid": "AI7e=%mgl/",
+  "upstream_nid": 1794012781989,
+  "status": "raw",
+  "text": "Masif kan transfüzyonu yapılan hastalarda koagülasyon faktör replasmanı ve özellikle {{c1::Faktör V ve VIII::Cerrahi patoloji / Yaklaşım}} eksikliğini gidermek için en uygun kan ürünü {{c2::taze donmuş plasma::Kan Ürünü}} (TDP) kullanılmalıdır.",
+  "spot": "TDP, tüm koagülasyon faktörlerini yeterli konsantrasyonda içeren en yaygın replasman ürünüdür.",
+  "ayirici": [
+   {
+    "terim": "Albümin",
+    "aciklama": "Volüm replasmanı içindir, faktör içermez."
+   },
+   {
+    "terim": "Kriyopresipitat",
+    "aciklama": "Fibrinojen ve Faktör VIII içerir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-CB814DDA",
+  "anki_guid": "Ah+UE3#d^J",
+  "upstream_nid": 1794012811800,
+  "status": "raw",
+  "text": "Masif transfüzyon yapılan hastalarda laboratuvar testlerinde saptanan pıhtılaşma bozukluğunu önlemek amacıyla {{c1::taze dommuş plazma::İlaç / Kan Ürün}} ve {{c2::faktor 5 ve faktor 8 replasmanı::Cerrahi patoloji / Yaklaşım}} uygulanması zorunludur.",
+  "spot": "Faktör 5 ve faktör 8 labil pıhtılaşma faktörleri olup banka kanında bulunmazlar; eksiklikleri koagülopatiye yol açar.",
+  "ayirici": [
+   {
+    "terim": "Eritrosit Süspansiyonu",
+    "aciklama": "Sadece eritromas sağlar, labil faktör içermez."
+   },
+   {
+    "terim": "Trombosit Süspansiyonu",
+    "aciklama": "Trombosit replasmanı için kullanılır, koagülasyon faktörlerini karşılamaz."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-22F17222",
+  "anki_guid": "rs!]+ByZ^j",
+  "upstream_nid": 1794012811805,
+  "status": "raw",
+  "text": "Kardiyopulmoner problemi bulunmayan genel cerrahi hastalarında eritrosit süspansiyonu transfüzyonu başlatılması için gereken hemoglobin eşik değeri {{c1::< 7 gr/dL::Kritik Eşik}} sınırının altındadır.",
+  "spot": "Kardiyak ve pulmoner komorbiditesi olmayan hastalarda daha yüksek hemoglobin seviyelerinde transfüzyon endikasyonu bulunmaz.",
+  "ayirici": [
+   {
+    "terim": "Kardiyopulmoner Problem Varsa",
+    "aciklama": "Transfüzyon eşik değeri < 8 gr/dL olarak uygulanır."
+   },
+   {
+    "terim": "Normal Sınırlar",
+    "aciklama": "10-12 gr/dL arası değerlerde transfüzyon gereksizdir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-C3680D2A",
+  "anki_guid": "N}YIUg&==a",
+  "upstream_nid": 1794012811829,
+  "status": "raw",
+  "text": "Transfüzyon sonrasında en sık görülen erken dönem komplikasyon {{c1::alerjik reaksiyon::Klinik Komplikasyon}} iken, en sık ölüm nedeni {{c2::transfüzyona bağlı akut akciğer hasarı::Klinik Komplikasyon}} tablosudur.",
+  "spot": "Alerjik reaksiyonlar genellikle hafif seyrederken TRALI ciddi mortalite ve morbidite ile karakterizedir.",
+  "ayirici": [
+   {
+    "terim": "Akut Hemolitik Reaksiyon",
+    "aciklama": "Ailevi/grup uyumsuzluğuna bağlıdır, sıklıkla mortal olabilir ancak en sık ölüm nedeni değildir."
+   },
+   {
+    "terim": "Febrile Reaksiyon",
+    "aciklama": "Sık görülür ancak ölümcül değildir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum",
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-2AEC49BB",
+  "anki_guid": "xw3.m1;f9q",
+  "upstream_nid": 1794012811834,
+  "status": "raw",
+  "text": "Eritrosit süspansiyonu transfüzyonu sonrasında görülen febrile non-hemolitik reaksiyonların en önemli nedeni donör lökositlerinin salgıladığı {{c1::sitokinler::İmmünolojik Faktör}} birikimidir.",
+  "spot": "Bu reaksiyonların önlenmesi amacıyla transfüzyon öncesinde lökositten arındırılmış (filtre edilmiş) eritrosit ürünleri tercih edilir.",
+  "ayirici": [
+   {
+    "terim": "Antikor Yanıtı",
+    "aciklama": "Alerjik reaksiyonlarda rol oynar."
+   },
+   {
+    "terim": "Bakteriyel Kontaminasyon",
+    "aciklama": "Septik reaksiyonlara yol açar, sitokin ilişkili değildir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-608DEA62",
+  "anki_guid": "L|0`MIFOw6",
+  "upstream_nid": 1794012811839,
+  "status": "raw",
+  "text": "Transfüzyona bağlı akut akciğer hasarı (TRALI) tablosunda alıcının lökositlerine karşı gelişen antikorlar {{c1::pulmoner mikro dolaşım::Anatomik Bölge}} içinde reaksiyona girerek alveoler boşluklara sıvı sızmasına neden olur.",
+  "spot": "TRALI tablosu kardiyojenik pulmoner ödem bulgusu olmaksızın non-kardiyojenik akciğer ödemi tablosu ile karakterizedir.",
+  "ayirici": [
+   {
+    "terim": "Kardiyojenik Ödem",
+    "aciklama": "Sol ventrikül yetmezliğine bağlı hidrostatik basınç artışı ile oluşur."
+   },
+   {
+    "terim": "Septik Şok",
+    "aciklama": "Farklı bir endotel hasarı mekanizmasıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum",
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-735E1EE2",
+  "anki_guid": "w3<[X9_8Nu",
+  "upstream_nid": 1794012811844,
+  "status": "raw",
+  "text": "Akut hemolitik transfüzyon reaksiyonlarının en tipik laboratuvar bulgularından biri böbrek tübüllerinde biriken {{c1::hemoglobinüri::Laboratuvar Bulgusu}} varlığıdır.",
+  "spot": "İntravasküler hemoliz sonucunda serbest kalan hemoglobin böbreklerden süzülerek idrar rengini koyulaştırır ve oligüriye neden olur.",
+  "ayirici": [
+   {
+    "terim": "Hiperglisemi",
+    "aciklama": "Hemolitik reaksiyonun doğrudan bulgusu değildir."
+   },
+   {
+    "terim": "Proteinüri",
+    "aciklama": "Tek başına spesifik transfüzyon bulgusu değildir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::07_Ürogenital_Sistem_ve_Pelvis_Tabanı_Anatomisi::01_Böbrekler_Üreter_Mesane_ve_Üretra",
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-513A2EA0",
+  "anki_guid": "BpKk|i1m+r",
+  "upstream_nid": 1794012841760,
+  "status": "raw",
+  "text": "Transfüzyondan 2 ila 10 gün sonra ortaya çıkan, ekstravasküler hemoliz ve indirekt hiperbilirubinemi ile karakterize geç komplikasyon {{c1::gecikmiş hemolitik transfüzyon reaksiyonu::Cerrahi patoloji / Yaklaşım}} olarak adlandırılır ve genellikle {{c2::Ig G::İmmünoglobulin}} aracılıdır.",
+  "spot": "Gecikmiş hemolitik transfüzyon reaksiyonları, primer yanıt dışındaki antijenlere karşı gelişen anamnez (hatırlama) cevabı sonucunda ekstravasküler yolla ortaya çıkar.",
+  "ayirici": [
+   {
+    "terim": "Doğrudan Coombs testi",
+    "aciklama": "Genellikle pozitiftir"
+   },
+   {
+    "terim": "Serum haptoglobin",
+    "aciklama": "Düzeyinde azalma görülür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-1A815E0E",
+  "anki_guid": "l`|Wq0Guh4",
+  "upstream_nid": 1794012841764,
+  "status": "raw",
+  "text": "Masif kan transfüzyonu yapılan hastalarda kanama eğiliminin en önemli nedeni transfüzyon yapılan kandaki {{c1::trombositler::Kan Bileşeni}} ve {{c2::faktor 5 ve 8::Cerrahi patoloji / Yaklaşım}} gibi labil faktörlerin azalmasıdır.",
+  "spot": "Depolanmış kan ürünlerinde trombositler işlevini yitirir ve labil koagülasyon faktörleri zamanla yıkılır, bu nedenle eritrit/tDP/trombosit oranı gözetilmelidir.",
+  "ayirici": [
+   {
+    "terim": "Faktör V ve VIII",
+    "aciklama": "Depolama ile hızla aktive olamayacak düzeye düşen labil faktörlerdir"
+   },
+   {
+    "terim": "Trombosit sayısı",
+    "aciklama": "50000 altına düştüğünde kanama riski artar"
+   }
+  ],
+  "kodlama": "Masif transfüzyonlarda 1:1:1 kuralı ile replasman yapılır.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-4071AC1C",
+  "anki_guid": "p(UkU]G}3u",
+  "upstream_nid": 1794012841769,
+  "status": "raw",
+  "text": "Cerrahide topikal hemostatik ajan olarak kullanılan maddelerin büyük çaplı damarlara ulaşması sonucunda {{c1::dissemine intravasküler koagülasyon::Cerrahi patoloji / Yaklaşım}} tablosuna neden olma riski yüksek olan preparat {{c2::trombin::Hemostatik Madde}} olarak bilinir.",
+  "spot": "Trombin, sistemik dolaşıma geçtiğinde yaygın mikroküme oluşumuna ve tüketim koagülasyonuna yol açabilir.",
+  "ayirici": [
+   {
+    "terim": "Fibrinojen",
+    "aciklama": "Tüketime bağlı olarak hızla düşer"
+   },
+   {
+    "terim": "aPTT ve PT",
+    "aciklama": "Tüketim nedeniyle belirgin şekilde uzar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-F97B2EA1",
+  "anki_guid": "KM-Qzj[wd9",
+  "upstream_nid": 1794012841788,
+  "status": "raw",
+  "text": "Tansiyon pnömotoraks patofizyolojisinde göğüs duvarı veya parankimal yaralanma {{c1::tek taraflı valv::Cerrahi patoloji / Yaklaşım}} mekanizmasıyla çalışır ve her nefes alışta plevral boşluktaki {{c2::hava::Plevral İçerik}} miktarının artmasına neden olur.",
+  "spot": "Artan basınç mediasteni sağlam tarafa iterek venöz dönüşü engeller ve obstrüktif şoka yol açar.",
+  "ayirici": [
+   {
+    "terim": "Açık pnömotoraks",
+    "aciklama": "Plevral boşluk ile dış ortam arasında direkt açık ilişki vardır"
+   },
+   {
+    "terim": "Basınçlı pnömotoraks",
+    "aciklama": "Dolgun boyun ve trakeal deviasyon görülür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-1AAE5A59",
+  "anki_guid": "zwVOJ]l*;Z",
+  "upstream_nid": 1794012841797,
+  "status": "raw",
+  "text": "Transfüzyona bağlı akut akciğer hasarı tablosunun gelişiminde en önemli etken donör plazmasındaki {{c1::antigranülosit antikorları::Cerrahi patoloji / Yaklaşım}} olup bu durum {{c2::pulmoner ödem::Klinik Komplikasyon}} tablosuna yol açar.",
+  "spot": "Alıcının lökositlerine karşı donör antikorlarının reaksiyona girmesiyle kapiller permeabilite artar ve non-kardiyojenik akciğer ödemi gelişir.",
+  "ayirici": [
+   {
+    "terim": "TRALI",
+    "aciklama": "Transfüzyondan sonraki ilk saatlerde hipoksi ve ateş ile kendini gösterir"
+   },
+   {
+    "terim": "FNHTR",
+    "aciklama": "Ateş ile karakterize daha hafif bir tablodur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::04_Solunum_Sistemi_Anatomisi::02_Trakea_Bronşlar_Akciğerler_Plevra_ve_Mediastinum",
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-AB8744EB",
+  "anki_guid": "Jj^?.zR[z`",
+  "upstream_nid": 1794012841807,
+  "status": "raw",
+  "text": "Masif kan transfüzyonu yapılan hastalarda sitratın kalsiyum iyonlarını bağlaması sonucunda erken dönemde {{c1::hipokalsemi::Elektrolit Bozukluğu}}, hücre yıkımı ve asidoza bağlı olarak ise geç dönemde {{c2::hiperpotasemi::Elektrolit Bozukluğu}} görülür.",
+  "spot": "Kan ürünlerindeki koruyucu solüsyonlar ve hücre içi potasyum sızıntısı bu elektrolit dengesizliklerinin temel nedenidir.",
+  "ayirici": [
+   {
+    "terim": "Hipotermi",
+    "aciklama": "Isıtılmamış kan verilmesiyle ortaya çıkar"
+   },
+   {
+    "terim": "Asidoz",
+    "aciklama": "Masif transfüzyon komplikasyonudur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::04_Nefroloji_ve_Sıvı_Elektrolit_Asit_Baz::01_Sıvı_Elektrolit_ve_Asit_Baz_Bozuklukları",
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-4B38B37D",
+  "anki_guid": "m8p1nZ!N{l",
+  "upstream_nid": 1794012879928,
+  "status": "raw",
+  "text": "Penetran toraks travmalarında solunum sıkıntısı ve mediasten kaymasına yol açan hayatı tehdit eden tablo {{c1::basınçlı pnömotoraks::Travma Bulgusu}} olup tedavisi acilen {{c2::göğüs tüpü takılması::Cerrahi patoloji / Yaklaşım}} ile yapılır.",
+  "spot": "Basınçlı pnömotoraks valv mekanizmasıyla plevral boşlukta hava biriktirerek karşı mediasten yapılarının itilmesine ve obstrüktif şoka yol açar.",
+  "ayirici": [
+   {
+    "terim": "Sıvı resüsitasyonu",
+    "aciklama": "Havayolu ve dekompresyon sonrası değerlendirilir."
+   },
+   {
+    "terim": "Perikardiyosentez",
+    "aciklama": "Tamponad şüphesinde uygulanır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-7947182C",
+  "anki_guid": "n$3XD__`0|",
+  "upstream_nid": 1794012961769,
+  "status": "raw",
+  "text": "Penetran toraks yaralanmalarında {{c1::1500 mL::Hacim}} üzeri ilk drenaj veya {{c2::200 mL/saat::Hız}} üzeri devam eden drenaj acil torakotomi endikasyonudur.",
+  "spot": "Masif hemotoraks tanımı, toraks boşluğunda hızlı kan birikimini ve cerrahi müdahale gerekliliğini ifade eder.",
+  "ayirici": [
+   {
+    "terim": "Torakotomi endikasyonu",
+    "aciklama": "Aort rüptürü"
+   },
+   {
+    "terim": "Torakotomi endikasyonu",
+    "aciklama": "Kardiyak tamponad"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-21C2B458",
+  "anki_guid": "DVaW}@+s-,",
+  "upstream_nid": 1794012992065,
+  "status": "raw",
+  "text": "Hasar kontrol laparotomisi yaklaşımında temel amaç, hastanın fizyolojik rezervini tüketen uzun süreli cerrahi yerine karnın açık bırakılması, hemostaz ve kontaminasyonun kontrol edilerek {{c1::asidoz::Klinik Tablo}}, {{c2::hipotermi::Klinik Tablo}} ve koagülopatiden oluşan ölüm üçlüsünün düzeltilmesidir.",
+  "spot": "Kritik fizyolojik tükenmişlik yaşayan travma hastalarında definitif cerrahi yerine yaşam kurtarıcı basamakların önceliklendirilmesidir.",
+  "ayirici": [
+   {
+    "terim": "Definitif Cerrahi",
+    "aciklama": "Stabil olmayan hastada mortaliteyi artırır."
+   },
+   {
+    "terim": "Hasar Kontrol",
+    "aciklama": "Fizyolojik rezervi korumayı hedefler."
+   }
+  ],
+  "kodlama": "Ölüm üçlüsü asidoz, hipotermi ve koagülopatidir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-C20A5995",
+  "anki_guid": "h7FK7,[;)S",
+  "upstream_nid": 1794015061826,
+  "status": "raw",
+  "text": "Mekanik intestinal obstrüksiyona neden olan çekal volvulus olgularında çekumda nekroz gelişmediği takdirde yapılması gereken en uygun cerrahi yaklaşım {{c1::sağ hemikolektomi::Cerrahi Girişim}} ile birlikte {{c2::primer anastomoz::Cerrahi Girişim}} uygulanmasıdır.",
+  "spot": "Çekal volvulus detorsiyonu yüksek nüks oranına sahip olduğu için rezeksiyon ve primer onarım şarttır.",
+  "ayirici": [
+   {
+    "terim": "Sigmoid volvulus",
+    "aciklama": "Erken evrede endoskopik detorsiyon yapılabilir.<n>• Kolostomi: Sadece perfore olgularda düşünülür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-BD13F2D2",
+  "anki_guid": "Cde_dIgjLF",
+  "upstream_nid": 1794015331605,
+  "status": "raw",
+  "text": "Portal vein sistemik tromboflebitini ifade eden ve portal ven içinde gaz görünümüne yol açan tablo {{c1::pileflebit::Klinik Tablo}} olarak adlandırılır.",
+  "spot": "İntraabdominal enfeksiyonların portal sisteme yayılması ve septik tromboz gelişmesi sonucunda radyografide portal vende gaz izlenir.",
+  "ayirici": [
+   {
+    "terim": "Portal hipertansiyon",
+    "aciklama": "Kronik vasküler direnç artışı"
+   },
+   {
+    "terim": "Nekrotizan enterokolit",
+    "aciklama": "İskemik bağırsak hastalığı"
+   },
+   {
+    "terim": "Pankreatit",
+    "aciklama": "Retroperitoneal inflamasyon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-E62AA4DA",
+  "anki_guid": "mi&cCTcpMN",
+  "upstream_nid": 1794015361801,
+  "status": "raw",
+  "text": "Hepatik adenom tanısı konulduğunda {{c1::perkütan biyopsi::Tanı yöntemi}} kontrendikedir çünkü lezyonun yapısı gereği kanama riski yüksektir.",
+  "spot": "Vaskülaritesi çok yüksek olan hepatik adenomlarda iğne biyopsisi intraperitoneal hemorajiye yol açabileceği için tercih edilmez.",
+  "ayirici": [
+   {
+    "terim": "FNH",
+    "aciklama": "Biyopsi gerekmez, radyoloji ile ayırt edilir"
+   },
+   {
+    "terim": "Hemanjiom",
+    "aciklama": "Biyopsi kanama riski nedeniyle yapılmaz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-19B6181F",
+  "anki_guid": "mhsl1;}n@N",
+  "upstream_nid": 1794041591581,
+  "status": "raw",
+  "text": "Warfarin kullanımı öyküsü olan ve hematom nedeniyle hemodinamisi instabil seyreden rektus kılıfı hematomlu hastada ilk yapılması gereken {{c1::Taze donmuş plazma transfüzyonu::Tedavi yaklaşımı}} ile antikoagülan etkinin hızla geri döndürülmesidir.",
+  "spot": "Yüksek INR ve kanaması olan stabil olmayan hastada öncelikli hedef antikoagülasyonu tersine çevirerek kanama diyatezini düzeltmektir.",
+  "ayirici": [
+   {
+    "terim": "TDP / K Vitamini",
+    "aciklama": "Antikoagülan etkiyi geri çevirir"
+   },
+   {
+    "terim": "Anjiografik Embolizasyon",
+    "aciklama": "Medikal tedaviye yanıtsız devam eden kanamada tercih edilir"
+   },
+   {
+    "terim": "Cerrahi Ligasyon",
+    "aciklama": "Embolizasyonun başarısız olduğu son seçenektir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::03_Kas_Sistemi_Fasyalar_ve_Üçgenler_Miyoloji::02_Sırt_Toraks_Diyafragma_Karın_Duvarı_ve_İnguinal_Kanal",
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-F6A6E358",
+  "anki_guid": "xnFI0QD=Zp",
+  "upstream_nid": 1794042634464,
+  "status": "raw",
+  "text": "Myokard rezervi düşük olan hastalarda ameliyat sonrası dönemde gelişen kalp yetmezliğinin en sık nedeni {{c1::volüm yüklenmesi::Kardiyak Komplikasyon}} durumudur.",
+  "spot": "Kardiyak rezervi sınırlı olan olgularda aşırı sıvı verilmesi veya böbrek atılımının yetersiz kalması akut kalp yetmezliğini tetikler.",
+  "ayirici": [
+   {
+    "terim": "Anestezik ajanlar",
+    "aciklama": "Aritmi veya miyokard depresyonu yapabilir ancak en sık neden değildir"
+   },
+   {
+    "terim": "Akciğer hastalığı",
+    "aciklama": "Sağ kalp yükünü artırır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-DF580764",
+  "anki_guid": "n6nmM4dQ^G",
+  "upstream_nid": 1794042634499,
+  "status": "raw",
+  "text": "Kalp dışı büyük cerrahi operasyon geçirecek hastalarda kardiyak risk faktörleri arasında yer alan {{c1::aspleni::Risk Faktörü}} durumunun varlığı kardiyak riski değil sepsis riskini artırır.",
+  "spot": "Dalağın olmaması özellikle kapsüllü bakteri enfeksiyonlarına karşı duyarlılığı ve sepsisi tetikler.",
+  "ayirici": [
+   {
+    "terim": "İskemik kalp hastalığı",
+    "aciklama": "Doğrudan kardiyak risktir"
+   },
+   {
+    "terim": "Diyabet",
+    "aciklama": "Vasküler riski artırır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-83D076C3",
+  "anki_guid": "G]Lj4tsE_f",
+  "upstream_nid": 1794042715887,
+  "status": "raw",
+  "text": "Artmış intraabdominal basınç durumunda kardiyak output, viseral kan akımı ve {{c1::akciğer kompliansı::Solunum Parametresi}} azalırken; tepe inspiratuar basınç artar.",
+  "spot": "Diyafragmanın yukarı itilmesi toraks içi basınçları artırır ve ventilasyonu zorlaştırır.",
+  "ayirici": [
+   {
+    "terim": "Azalanlar",
+    "aciklama": "Kardiyak output, atım hacmi, GFR"
+   },
+   {
+    "terim": "Artanlar",
+    "aciklama": "CVP, ICP, tepe havayolu basıncı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-BE76C895",
+  "anki_guid": "h>X)V*D_Jy",
+  "upstream_nid": 1794051476331,
+  "status": "raw",
+  "text": "Kardiyak kapak replasmanları sonrasında görülebilen komplikasyonlar arasında tromboembolizm, hemolitik anemi ve mekanik yetmezlik yer alırken, {{c1::miyokart enfarktüsü::Kardiyoloji}} riski {{c2::artmamıştır::Kardiyak Cerrahi}}.",
+  "spot": "Kapak cerrahisi koroner arterlerin bütünlüğünü bozmadığından, operasyona bağlı doğrudan MI riski artış göstermez.",
+  "ayirici": [
+   {
+    "terim": "Tromboembolizm",
+    "aciklama": "Mekanik kapaklarda ömür boyu antikoagülasyon gerektirir."
+   },
+   {
+    "terim": "Endokardit",
+    "aciklama": "Protez kapaklarda risk normal popülasyona göre yüksektir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-1E4563EA",
+  "anki_guid": "hr9E$e>#bK",
+  "upstream_nid": 1794051476342,
+  "status": "raw",
+  "text": "Kardiyopulmoner bypass operasyonları esnasında yeterli antikoagülasyon düzeyini takip etmek için kullanılan en uygun tetkik {{c1::aktif pıhtılaşma zamanı::Kardiyak Cerrahi}}, kısaltılmış adıyla {{c2::ACT::Kardiyak Cerrahi}} değeridir.",
+  "spot": "Ekstrakorporeal dolaşımda pıhtılaşmayı önlemek amacıyla heparin verilir ve ACT değerinin 400 saniyenin üzerinde tutulması sağlanır.",
+  "ayirici": [
+   {
+    "terim": "PTT / INR",
+    "aciklama": "Bypass sırasındaki yüksek doz heparin takibinde yetersiz kalır."
+   },
+   {
+    "terim": "ACT > 400 sn",
+    "aciklama": "Güvenli bypass için gereken eşik değerdir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-11BB9E94",
+  "anki_guid": "h.1S1xD,:V",
+  "upstream_nid": 1794052825086,
+  "status": "raw",
+  "text": "Tümör Nekroz Faktör-alfa (TNF-alfa), {{c1::Th1 lenfositler::Hücre tipi}} tarafından salgılanan ve yüksek miktarlarda ulaşıldığında {{c2::sepsis ve septik şok::Klinik Tablo}} tablosuna neden olabilen bir medyatördür.",
+  "spot": "TNF-alfa endotel hasarına yol açarak yaygın damar içi pıhtılaşması ve kardiyovasküler kollaps ile karakterize septik şok tablosunu tetikler.",
+  "ayirici": [
+   {
+    "terim": "Th1 Lenfosit",
+    "aciklama": "Hücresel immünite ana kaynağı"
+   },
+   {
+    "terim": "Septik Şok",
+    "aciklama": "Fatal sitokin fırtınası tablosu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-2B7D42C6",
+  "anki_guid": "bEEtC;U36!",
+  "upstream_nid": 1794056795480,
+  "status": "raw",
+  "text": "Pnömoni hastalarında {{c1::invazif mekanik ventilasyon::Yoğun bakım kriteri}} gereksinimi veya {{c2::vazopressör::Yoğun bakım kriteri}} ihtiyacı olan septik şok, doğrudan yoğun bakım ünitesine yatış için majör kriterdir.",
+  "spot": "Majör kriterlerden birinin varlığı, hastanın yoğun bakım ünitesinde takip edilmesi gerektiğini gösteren mutlak bir endikasyondur.",
+  "ayirici": [
+   {
+    "terim": "Majör kriterler",
+    "aciklama": "İnvazif ventilasyon, vazopressör ihtiyacı"
+   },
+   {
+    "terim": "Minör kriterler",
+    "aciklama": "Solunum sayısı, PaO2/FiO2 oranı, multilober infiltrasyon, konfüzyon, üre, lökopeni, trombositopeni, hipotermi, hipotansiyon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-312E67F7",
+  "anki_guid": "wLBdgRoQ?J",
+  "upstream_nid": 1794060390399,
+  "status": "raw",
+  "text": "Toraks travmalarına bağlı masif hemotoraksta göğüs tüpüyle drenaj yapıldıktan sonra ilk saatlerde devam eden kanama miktarı {{c1::saatte 200 ml üzeri::Klinik Kriter}} olduğunda acil {{c2::torakotomi::Cerrahi Girişim}} endikasyonu doğar.",
+  "spot": "Devam eden yüksek volümlü intratorasik kanamalar cerrahi hemostaz gerektirir.",
+  "ayirici": [
+   {
+    "terim": "Konservatif takip",
+    "aciklama": "Sadece düşük volümlü drenajlarda uygulanır."
+   },
+   {
+    "terim": "Embolizasyon",
+    "aciklama": "Uygun stabil olgularda alternatif olabilir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-2FB5AD8C",
+  "anki_guid": "Q7&K5Gn]P=",
+  "upstream_nid": 1794060410560,
+  "status": "raw",
+  "text": "Kardiyak tamponad tanısı için özellikle künt travma hastalarında {{c1::FAST::Görüntüleme Yöntemi}} ile karın sağ, sol üst kadran ve pelvis ile birlikte {{c2::perikardiyal boşluk::Anatomik Bölge}} değerlendirilir.",
+  "spot": "Perikardiyal alandaki minimal sıvılar dahi akut obstrüktif şok tablosuna yol açabileceği için odaklanmış ultrasonografi hayati önem taşır.",
+  "ayirici": [
+   {
+    "terim": "Masif hemotoraks",
+    "aciklama": "Toraks kavitelerinde 1500 mL üzeri kanama varlığıdır"
+   },
+   {
+    "terim": "Perikard tamponadı",
+    "aciklama": "100 mL gibi az miktarda kanla bile gelişebilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::01. Cerrahi Temel İlkeler: Sıvı-Elektrolit, Beslenme, Şok ve Transfüzyon::02. Şok, Hemostaz ve Kan Transfüzyonu",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::01_Cerrahi_Temel_İlkeler_Sıvı_Elektrolit_Beslenme_Şok_ve_Transfüzyon::02_Şok_Hemostaz_ve_Kan_Transfüzyonu"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

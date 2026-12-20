@@ -1,0 +1,4300 @@
+[
+ {
+  "id": "TK-DAH-248BF28D",
+  "anki_guid": "HKhnmLW<kG",
+  "upstream_nid": 1793887284973,
+  "status": "raw",
+  "text": "Kritik hastalarda mukoza perfüzyonunu azaltan asidoz, hipotermi ve {{c1::hipotansiyon::Klinik Parametre}} varlığı stres gastritine bağlı kanama riskini ciddi oranda tırmandırır.",
+  "spot": "Sistemik doku perfüzyon bozukluğu (şok/hipotansiyon) ve asidoz, gastrik mukoza kan akımını azaltarak protektif mukus-bikarbonat bariyerini bozar ve asit hasarına açık hale getirir.",
+  "ayirici": [
+   {
+    "terim": "Perfüzyon bozukluğu (Hipotansiyon/Asidoz)",
+    "aciklama": "Stres ülserasyonu riskini belirgin şekilde artırır."
+   },
+   {
+    "terim": "Ortalama Arteryel Basınç > 90 mmHg",
+    "aciklama": "Perfüzyonun yeterli olduğunu gösterir, kanama riskini artırmaz."
+   }
+  ],
+  "kodlama": "Düşük tansiyon + Asidoz = Mukoza iskemisi",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-5C6008AB",
+  "anki_guid": "F*j+2ltL%8",
+  "upstream_nid": 1793888674902,
+  "status": "raw",
+  "text": "Proksimal (yüksek seviyeli) ince bağırsak tıkanıklıklarında klinik tabloya en erken ve en baskın şekilde eşlik eden semptom {{c1::kusma::Klinik tanı / Belirteç / Tedavi}} olarak gözlenir.",
+  "spot": "Mide ve duodenum içeriğinin distal geçişi engellendiği için erken dönemde şiddetli kusma görülür, distansiyon ise minimaldir.",
+  "ayirici": [
+   {
+    "terim": "Distansiyon",
+    "aciklama": "Alçak seviyeli (distal) tıkanıklıklarda daha belirgindir"
+   },
+   {
+    "terim": "Obstipasyon",
+    "aciklama": "Tam tıkanıklıklarda gaz-gaita çıkışının olmamasıdır"
+   }
+  ],
+  "kodlama": "Yüksek tıkanıklık = Erken kusma / Alçak tıkanıklık = Belirgin şişkinlik",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-285727FE",
+  "anki_guid": "A0E$R7AkY6",
+  "upstream_nid": 1793888674965,
+  "status": "raw",
+  "text": "Bağırsak tıkanıklıklarında hem gaz hem de gaita çıkışının tamamen durması durumu {{c1::obstipasyon::Klinik tanı / Belirteç / Tedavi}} olarak tanımlanır.",
+  "spot": "Lümenin tam kat tıkanması sonucu distal bölgeye içerik geçişinin kesilmesidir.",
+  "ayirici": [
+   {
+    "terim": "Parsiyel Obstrüksiyon",
+    "aciklama": "Gaz çıkışı var, gaita çıkışı kısıtlıdır"
+   },
+   {
+    "terim": "Strangülasyon",
+    "aciklama": "Tıkanıklığa iskemi eşlik etmesidir"
+   }
+  ],
+  "kodlama": "Obstipasyon = Tam tıkanma",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-10A92EA4",
+  "anki_guid": "sJ9^F>psK5",
+  "upstream_nid": 1793891799600,
+  "status": "raw",
+  "text": "Hiperemesis gravidarum sonrası şiddetli kusmaya bağlı gelişen mukozal yırtılma sonucu oluşan üst GİS kanamasına {{c1::Mallory-Weiss yırtığı::Klinik tanı / Belirteç / Tedavi}} denir.",
+  "spot": "Gastroözofageal bileşkede oluşan longitudinal mukoza yırtığı.",
+  "ayirici": [
+   {
+    "terim": "Tedavi",
+    "aciklama": "Çoğu vaka spontan durur, destekleyici tedavi yeterlidir."
+   },
+   {
+    "terim": "Sengstaken-Blakemore",
+    "aciklama": "Özofagus varis kanamalarında kullanılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::01_Hücre_Hasarı_İnflamasyon_Onarım_ve_Hemodinamik_Bozukluklar::01_Hücresel_Adaptasyonlar_Hücre_Hasarı_Nekroz_Apoptoz_ve_Birikimler",
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-CA5CC7E0",
+  "anki_guid": "Qgl2xK45/d",
+  "upstream_nid": 1793897555294,
+  "status": "raw",
+  "text": "Koroziv madde alımı sonrası özofagus duvarında hava (pnömomediastinum) saptanması, perforasyonu gösterir ve acil {{c1::özofagogastrektomi::Cerrahi tedavi}} gerektirir.",
+  "spot": "Derin doku nekrozu ve perforasyon varlığında konservatif tedavi kontrendikedir.",
+  "ayirici": [
+   {
+    "terim": "Nazogastrik tüp",
+    "aciklama": "Perforasyon şüphesinde takılmaz"
+   },
+   {
+    "terim": "Steroid",
+    "aciklama": "Perforasyonda yeri yok"
+   }
+  ],
+  "kodlama": "Duvar içi hava = Perforasyon.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-54F2F634",
+  "anki_guid": "N$f=sx]!<N",
+  "upstream_nid": 1793897555300,
+  "status": "raw",
+  "text": "Gastroözofageal reflü hastalığının tanısında, özofagus alt ucundaki asit maruziyetini kantitatif olarak belirleyen altın standart yöntem {{c1::24 saatlik pH monitörizasyonu::Tanısal test}}dir.",
+  "spot": "Asit reflü ataklarının sıklığını ve süresini objektif olarak ölçer.",
+  "ayirici": [
+   {
+    "terim": "Endoskopi",
+    "aciklama": "Mukozal hasarı gösterir"
+   },
+   {
+    "terim": "Manometri",
+    "aciklama": "Motiliteyi değerlendirir"
+   }
+  ],
+  "kodlama": "Altın standart = pH metre.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-B2E84BD2",
+  "anki_guid": "vy?$P>EL?4",
+  "upstream_nid": 1793897759985,
+  "status": "raw",
+  "text": "Özofagus kanserinin tedavi öncesi evrelemesinde rutin olarak başvurulmayan moleküler inceleme {{c1::K-ras mutasyonu::Genetik Test}} analizidir.",
+  "spot": "Evreleme; tümörün derinliği, lenf nodu tutulumu ve uzak metastaz varlığını belirlemek için görüntüleme yöntemlerine dayanır.",
+  "ayirici": [
+   {
+    "terim": "EUS",
+    "aciklama": "T ve N evrelemesinde en hassas yöntem"
+   },
+   {
+    "terim": "PET-BT",
+    "aciklama": "Uzak metastaz taraması"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::02_İmmünopatoloji_ve_Neoplazi::02_Neoplazi_Karsinogenez_Onkojenler_ve_Tümör_Süpresör_Genler",
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-175B500A",
+  "anki_guid": "xG<XFgg7mG",
+  "upstream_nid": 1793897939032,
+  "status": "raw",
+  "text": "Lynch sendromunda en sık mutasyona uğrayan genlerden biri {{c1::MSH2::Patolojik bulgu / Gen / Tümör}} olup DNA mismatch repair sistemini bozar.",
+  "spot": "DNA mismatch repair genlerindeki mutasyon sonucu mikrosatellit instabilitesine ve kansere yol açan sendromdur.",
+  "ayirici": [
+   {
+    "terim": "FAP",
+    "aciklama": "APC gen mutasyonu ile binlerce polip gelişen sendromdur."
+   },
+   {
+    "terim": "Peutz-Jeghers",
+    "aciklama": "STK11 mutasyonu ile hamartomatöz poliplerle seyreden sendromdur."
+   }
+  ],
+  "kodlama": "Lynch = MSH2/MLH1 mutasyonu, DNA tamir defekti.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-F69AE8EE",
+  "anki_guid": "d|jffA$W2V",
+  "upstream_nid": 1793898097519,
+  "status": "raw",
+  "text": "Mide küçük kurvatur yerleşimli malign kitle için yapılan, mide gövdesinin bir kısmının çıkarılıp duodenuma anastomoz yapılmayan yöntem {{c1::Billroth II::Rekonstrüksiyon}}'dur.",
+  "spot": "Billroth II, mide rezeksiyonu sonrası mideyi jejunuma bağlayan bir rekonstrüksiyon yöntemidir.",
+  "ayirici": [
+   {
+    "terim": "Billroth I",
+    "aciklama": "Mideyi duodenuma bağlayan daha fizyolojik yöntemdir."
+   },
+   {
+    "terim": "Roux-en-Y",
+    "aciklama": "Reflü riskini azaltan daha kompleks bir anastomozdur."
+   }
+  ],
+  "kodlama": "Billroth II = Mide-Jejunum anastomozu.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-7B608FEA",
+  "anki_guid": "mh~RbeZ3.)",
+  "upstream_nid": 1793898097534,
+  "status": "raw",
+  "text": "Tip I mide ülseri, anatomik olarak {{c1::küçük kurvatur::Lokalizasyon}} yerleşimli olup genellikle hiposekresyon ile birliktedir.",
+  "spot": "Tip I ülser, mide asit sekresyonunun normal veya düşük olduğu küçük kurvatur yerleşimli ülserdir.",
+  "ayirici": [
+   {
+    "terim": "Tip II ülser",
+    "aciklama": "Mide ve duodenal ülser birlikteliği, yüksek asit."
+   },
+   {
+    "terim": "Tip III ülser",
+    "aciklama": "Prepilorik yerleşimli, yüksek asit ile birliktedir."
+   }
+  ],
+  "kodlama": "Tip I = Küçük kurvatur, düşük asit.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-01E5617C",
+  "anki_guid": "KUJ*L(aRy4",
+  "upstream_nid": 1793898291960,
+  "status": "raw",
+  "text": "Toksik megakolon gelişen ülseratif kolit hastalarında bağırsak perforasyonunu tetikleyebileceği için {{c1::Antikolinerjik::Klinik tanı / Belirteç / Tedavi}} kullanımı kontrendikedir.",
+  "spot": "Antikolinerjikler kolon motilitesini daha da azaltarak dilatasyonu artırır.",
+  "ayirici": [
+   {
+    "terim": "Kortikosteroid",
+    "aciklama": "Tedavide kullanılır"
+   },
+   {
+    "terim": "Anti-TNF",
+    "aciklama": "Tedavide kullanılır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-D90F8016",
+  "anki_guid": "A4xb0XGu_[",
+  "upstream_nid": 1793898441774,
+  "status": "raw",
+  "text": "İnce iğne aspirasyon biyopsisi ile foliküler adenom ve {{c1::Foliküler karsinom::Tiroid Kanseri}} ayrımı yapılamaz, çünkü ayrım için kapsül ve damar invazyonu görülmesi gerekir.",
+  "spot": "Sitolojik olarak her ikisi de benzer görünür.",
+  "ayirici": [
+   {
+    "terim": "Papiller karsinom",
+    "aciklama": "Nükleer özelliklerle tanınır"
+   },
+   {
+    "terim": "Medüller karsinom",
+    "aciklama": "Amiloid birikimi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-A4BBE9CC",
+  "anki_guid": "Q4GehIJT`0",
+  "upstream_nid": 1793898479079,
+  "status": "raw",
+  "text": "Çocuklarda gastroözofageal reflü hastalığının tanısında altın standart kabul edilen, asit ve non-asit reflü ataklarını ayırt edebilen yöntem {{c1::24 saatlik kombine pH-impedans monitörizasyonu::Tanısal Test}}'dur.",
+  "spot": "İmpedans ölçümü, pH'dan bağımsız olarak sıvı ve gaz reflüsünü saptayarak duyarlılığı artırır.",
+  "ayirici": [
+   {
+    "terim": "Baryumlu grafi",
+    "aciklama": "Anatomik anormallikleri saptar."
+   },
+   {
+    "terim": "Özofageal manometri",
+    "aciklama": "Motilite bozukluklarını değerlendirir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-F88DD7A4",
+  "anki_guid": "Lly1P*lxHJ",
+  "upstream_nid": 1793898499064,
+  "status": "raw",
+  "text": "Erken yaşta kolon kanseri gelişimi, ailede endometriyum ve mide kanseri öyküsü varlığında {{c1::Lynch sendromu::Genetik sendrom}} düşünülmelidir.",
+  "spot": "DNA mismatch repair genlerindeki mutasyonlar sonucu gelişen herediter non-polipozis kolorektal kanser.",
+  "ayirici": [
+   {
+    "terim": "Gardner sendromu",
+    "aciklama": "FAP varyantı, osteomlar"
+   },
+   {
+    "terim": "Peutz-Jeghers",
+    "aciklama": "Hamartomatöz polipler"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::02_İnce_ve_Kalın_Bağırsak_ile_Apendiks_Patolojisi",
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-507D1491",
+  "anki_guid": "PI&+S[35ow",
+  "upstream_nid": 1793898689218,
+  "status": "raw",
+  "text": "Crohn hastalığı gastrointestinal sistemin herhangi bir yerini tutabilse de en sık {{c1::terminal ileum::Anatomik bölge}} bölgesinde görülür.",
+  "spot": "Transmural inflamasyon ve atlamalı tutulum.",
+  "ayirici": [
+   {
+    "terim": "Rektum",
+    "aciklama": "Ülseratif kolitte daha sık"
+   },
+   {
+    "terim": "Duodenum",
+    "aciklama": "Daha nadir tutulum"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-851955E0",
+  "anki_guid": "k6H#Jo<7M[",
+  "upstream_nid": 1793914915301,
+  "status": "raw",
+  "text": "Mide asit salgısını uyaran {{c1::Gastrin::Fizyolojik mekanizma / Yapı}} hormonu, antrum bölgesindeki {{c2::G hücreleri::Fizyolojik mekanizma / Yapı}} tarafından sentezlenir.",
+  "spot": "Mide antrumundan salgılanan gastrin, parietal hücreleri uyararak asit salgısını artırır.",
+  "ayirici": [
+   {
+    "terim": "Somatostatin",
+    "aciklama": "D hücrelerinden salgılanarak asit salgısını baskılar."
+   },
+   {
+    "terim": "Histamin",
+    "aciklama": "ECL hücrelerinden salgılanarak asit üretimini uyarır."
+   }
+  ],
+  "kodlama": "G hücresi = Gastrin (Mide asit stimülatörü).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FIZ-43283DAD",
+  "anki_guid": "o*R3QL7?Mf",
+  "upstream_nid": 1793914946717,
+  "status": "raw",
+  "text": "İnce bağırsak mukozasında bulunmayan ve sadece mideye özgü olan hücre tipi {{c1::Paryetal hücre::Fizyolojik mekanizma / Yapı}}'dir.",
+  "spot": "Mide gövdesinde yer alıp hidroklorik asit ve intrinsik faktör salgılayan hücredir.",
+  "ayirici": [
+   {
+    "terim": "Şef hücre",
+    "aciklama": "Pepsinojen salgılayan mide mukozası hücresidir."
+   },
+   {
+    "terim": "G hücresi",
+    "aciklama": "Antrumda yerleşip gastrin hormonu üreten hücredir."
+   }
+  ],
+  "kodlama": "Paryetal = Prototip Asit üreticisi",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-5E25DD25",
+  "anki_guid": "eGe4/BOL6_",
+  "upstream_nid": 1793955211605,
+  "status": "raw",
+  "text": "E-kaderin proteinini kodlayan {{c1::CDH1::Patolojik bulgu / Gen / Tümör}} genindeki mutasyonlar, kalıtsal diffüz mide kanseri ve meme lobüler karsinomu ile ilişkilidir.",
+  "spot": "CDH1 mutasyonu E-kadherin kaybına yol açarak hücrelerin birbirinden ayrılmasına ve invazyonuna neden olur.",
+  "ayirici": [
+   {
+    "terim": "APC geni",
+    "aciklama": "FAP sendromu ve kolon kanseri ile ilişkili gen mutasyonudur."
+   },
+   {
+    "terim": "BRCA1",
+    "aciklama": "Meme ve over kanseri riskini artıran DNA onarım genidir."
+   }
+  ],
+  "kodlama": "CDH1 = Mide ve meme kanseri (diffüz/lobüler).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-06F6E16A",
+  "anki_guid": "Op-Cr=zBoH",
+  "upstream_nid": 1793955841827,
+  "status": "raw",
+  "text": "Şiddetli kusma sonrası gelişen özofagus distalindeki longitudinal mukoza yırtılmasına {{c1::Mallory-Weiss sendromu::Klinik tablo}} denir.",
+  "spot": "İntraabdominal basıncın ani artışı, gastroözofageal bileşkede mukozal laserasyona yol açar.",
+  "ayirici": [
+   {
+    "terim": "Boerhaave sendromu",
+    "aciklama": "Özofagus duvarının tam kat yırtılması"
+   },
+   {
+    "terim": "Mallory-Weiss",
+    "aciklama": "Sadece mukoza yırtığı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::01_Hücre_Hasarı_İnflamasyon_Onarım_ve_Hemodinamik_Bozukluklar::01_Hücresel_Adaptasyonlar_Hücre_Hasarı_Nekroz_Apoptoz_ve_Birikimler",
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-28893245",
+  "anki_guid": "G>Noxx<vbP",
+  "upstream_nid": 1793955871734,
+  "status": "raw",
+  "text": "Zenker divertikülü, {{c1::Killian üçgeni::Anatomik bölge}} olarak bilinen zayıf noktadan mukozanın dışarı doğru fıtıklaşması sonucu oluşur.",
+  "spot": "Krikofaringeus kasının diskoordinasyonu, lümen içi basıncı artırarak divertikül oluşumunu tetikler.",
+  "ayirici": [
+   {
+    "terim": "Traksiyon divertikülü",
+    "aciklama": "Genellikle lenf nodu inflamasyonu sonrası gelişir."
+   },
+   {
+    "terim": "Epifrenik divertikül",
+    "aciklama": "Distal özofagusta görülür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-225B86B5",
+  "anki_guid": "y8PMEV~k3?",
+  "upstream_nid": 1793955991622,
+  "status": "raw",
+  "text": "Duodenumun arka duvar ülserlerinde görülen şiddetli kanamaların en yaygın nedeni {{c1::Gastroduodenal arter::Arter}} erozyonudur.",
+  "spot": "Ülserin derinleşerek duodenumun hemen arkasından geçen büyük damar duvarını harap etmesi.",
+  "ayirici": [
+   {
+    "terim": "Arka duvar",
+    "aciklama": "Kanama riski yüksek."
+   },
+   {
+    "terim": "Ön duvar",
+    "aciklama": "Perforasyon riski yüksek."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-C07A25AA",
+  "anki_guid": "E>I8Gj=JHC",
+  "upstream_nid": 1793955991675,
+  "status": "raw",
+  "text": "Mide kanseri etiyolojisinde diyetle alınan {{c1::Nitritler::Kimyasal bileşik}}, mide lümeninde kanserojen nitrozaminlere dönüşerek risk artışına yol açar.",
+  "spot": "Tütsülenmiş ve tuzlanmış gıdalardaki koruyucuların DNA hasarı yapması.",
+  "ayirici": [
+   {
+    "terim": "Koruyucu faktör",
+    "aciklama": "Taze meyve ve sebze (C vitamini)."
+   },
+   {
+    "terim": "Risk faktörü",
+    "aciklama": "Sigara, düşük sosyoekonomik düzey."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-CA50E4F8",
+  "anki_guid": "b+nENv.ZM{",
+  "upstream_nid": 1793955991747,
+  "status": "raw",
+  "text": "Lenf nodu metastazı varlığından bağımsız olarak, tümörün sadece mukoza veya submukozada sınırlı kalması {{c1::Erken mide kanseri::Klinik evreleme}} olarak tanımlanır.",
+  "spot": "Tümörün muskularis propriaya henüz ulaşmamış olması.",
+  "ayirici": [
+   {
+    "terim": "Erken mide kanseri",
+    "aciklama": "Mukoza + Submukoza (LN +/-)."
+   },
+   {
+    "terim": "İlerlemiş mide kanseri",
+    "aciklama": "Muskularis propriaya penetrasyon."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::02_Mide_İnce_Bağırsaklar_Kolon_Apendiks_ve_Rektum",
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-5FA5A7F7",
+  "anki_guid": "b=D,8N`fOU",
+  "upstream_nid": 1793955991804,
+  "status": "raw",
+  "text": "Mide kanserinin sol supraklavikular lenf noduna metastaz yapması {{c1::Virchow nodülü::Eponim terim}} olarak adlandırılır.",
+  "spot": "Duktus torasikus yoluyla lenfatik drenajın supraklavikular bölgeye ulaşması.",
+  "ayirici": [
+   {
+    "terim": "Blumer rafı",
+    "aciklama": "Douglas çıkmazına (rektum önü) metastaz."
+   },
+   {
+    "terim": "Krukenberg",
+    "aciklama": "Over metastazı."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::01_Ağız_Tükrük_Bezleri_Özofagus_ve_Mide_Patolojisi",
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-8CAB7C83",
+  "anki_guid": "hV<}$.+Fg;",
+  "upstream_nid": 1794003121844,
+  "status": "raw",
+  "text": "Ailesel diffüz mide kanseri gelişiminden sorumlu olan genetik mutasyon {{c1::CDH1::Klinik tanı / Belirteç / Tedavi}} mutasyonudur ve {{c2::E-kadherin::Protein}} kaybına yol açar.",
+  "spot": "Hücreler arası yapışmanın bozulması infiltratif mide kanserine zemin hazırlar.",
+  "ayirici": [
+   {
+    "terim": "APC",
+    "aciklama": "Familyal adenomatöz polipozis yapar."
+   },
+   {
+    "terim": "ATM",
+    "aciklama": "Ataksi telenjiektazi ile ilişkilidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::02_İmmünopatoloji_ve_Neoplazi::02_Neoplazi_Karsinogenez_Onkojenler_ve_Tümör_Süpresör_Genler",
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-8AA58ED7",
+  "anki_guid": "lX%R_je6[;",
+  "upstream_nid": 1794003151617,
+  "status": "raw",
+  "text": "Mide kanseri tanısı ve takibinde kullanılan spesifik tümör belirteci {{c1::CA 72-4::Tümör Belirteci}} iken pankreas kanserinde en sık kullanılan belirteç {{c2::CA 19-9::Tümör Belirteci}}'dur.",
+  "spot": "Gastrointestinal sistem malignitelerinde farklı mukus ve hücre yüzey antijenleri salgılanarak kana karışır.",
+  "ayirici": [
+   {
+    "terim": "CA 15-3",
+    "aciklama": "Meme kanseri için kullanılır."
+   },
+   {
+    "terim": "CA 125",
+    "aciklama": "Over kanseri için kullanılır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-3C3DF2F7",
+  "anki_guid": "e;g{~s.[0/",
+  "upstream_nid": 1794006091757,
+  "status": "raw",
+  "text": "Mallory-Weiss yırtığı, genellikle {{c1::şiddetli kusma::Klinik Durum}} sonrası gelişen, özofagogastrik bileşkenin hemen altındaki {{c2::lineer mukoza::Klinik tanı / Belirteç / Tedavi}} yırtığıdır.",
+  "spot": "Şiddetli kusma sonrası oluşan özofagogastrik bileşke mukozal yırtığı Mallory-Weiss sendromudur.",
+  "ayirici": [
+   {
+    "terim": "Boerhaave Sendromu",
+    "aciklama": "Özofagusun tam kat perforasyonu ile seyreden acil cerrahi tablodur."
+   },
+   {
+    "terim": "Özofajit",
+    "aciklama": "Mukoza inflamasyonu sonucu gelişen, genellikle kronik seyirli tablodur."
+   }
+  ],
+  "kodlama": "Mallory-Weiss = Mukoza yırtığı + Hematemez + Kusma öyküsü.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-500CF2E5",
+  "anki_guid": "wx32@;7VZS",
+  "upstream_nid": 1794006091762,
+  "status": "raw",
+  "text": "Boerhaave sendromu, {{c1::özofagus perforasyonu::Patofizyoloji}} sonrası gelişen ve mediastinit ile seyreden, acil cerrahi gerektiren {{c2::hayatı tehdit edici::Klinik Durum}} bir tablodur.",
+  "spot": "Özofagusun tam kat yırtılması sonucu mediastene hava ve içerik kaçması Boerhaave sendromudur.",
+  "ayirici": [
+   {
+    "terim": "Mallory-Weiss",
+    "aciklama": "Sadece mukoza yırtığıdır, mediastinit yapmaz."
+   },
+   {
+    "terim": "Pnömotoraks",
+    "aciklama": "Akciğer kaynaklı hava kaçağıdır, özofagus perforasyonu ile ilişkisizdir."
+   }
+  ],
+  "kodlama": "Boerhaave = Kusma + Göğüs ağrısı + Mediastinal hava.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-B937A73B",
+  "anki_guid": "kqk}A6|m5V",
+  "upstream_nid": 1794006091778,
+  "status": "raw",
+  "text": "Boerhaave sendromunda tanı için ilk istenmesi gereken radyolojik test {{c1::PA akciğer grafisi::Tanı Yöntemi}} olup, {{c2::mediastende hava::Radyolojik Bulgular}} varlığı şüpheyi doğrular.",
+  "spot": "Mediastende hava varlığı Boerhaave sendromu için tanısal bir bulgudur.",
+  "ayirici": [
+   {
+    "terim": "Pnömoni",
+    "aciklama": "Akciğer parankiminde konsolidasyon ile seyreden enfeksiyondur."
+   },
+   {
+    "terim": "Aort Diseksiyonu",
+    "aciklama": "Mediastinal genişleme yapabilir ancak hava izlenmez."
+   }
+  ],
+  "kodlama": "Boerhaave = PA grafide mediastinal hava + Cerrahi acil.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-E44A23D8",
+  "anki_guid": "M>+Me^OPDe",
+  "upstream_nid": 1794006091783,
+  "status": "raw",
+  "text": "Zenker divertikülü, {{c1::krikofaringeal bölge::Klinik tanı / Belirteç / Tedavi}} kaynaklı olup, {{c2::üst özofagus sfinkteri::Klinik tanı / Belirteç / Tedavi}} disfonksiyonu zemininde gelişen bir pulsiyon divertikülüdür.",
+  "spot": "Krikofaringeal bölgedeki disfonksiyon sonucu oluşan divertikül Zenker divertikülüdür.",
+  "ayirici": [
+   {
+    "terim": "Epifrenik Divertikül",
+    "aciklama": "Özofagusun distalinde, akalazya ile ilişkili divertiküldür."
+   },
+   {
+    "terim": "Traksiyon Divertikülü",
+    "aciklama": "Genellikle orta özofagusta, lenfadenit sonrası gelişen divertiküldür."
+   }
+  ],
+  "kodlama": "Zenker = Üst sfinkter + Krikofaringeal + Halitozis.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::01_Ağız_Boşluğu_Dil_Tükrük_Bezleri_ve_Özofagus",
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-886499C0",
+  "anki_guid": "DE,sr?bEP2",
+  "upstream_nid": 1794012301799,
+  "status": "raw",
+  "text": "Fizyolojik koşullar altında kalsiyum metabolizmasının düzenlenmesinde aktif rol oynayan organlar arasında kemik, böbrek ve {{c1::ince bağırsak::Anatomik Organ}} yer alır.",
+  "spot": "Parathormon, kalsitonin ve D vitamini ekseninde bu üç organ kalsiyum homeostazını dengede tutar.",
+  "ayirici": [
+   {
+    "terim": "Karaciğer",
+    "aciklama": "Kalsiyum metabolizmasına doğrudan katılmaz."
+   },
+   {
+    "terim": "Pankreas",
+    "aciklama": "Kalsiyum dengesi üzerinde direkt etkili değildir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-C69E7623",
+  "anki_guid": "hJrW3)&?Iz",
+  "upstream_nid": 1794012421842,
+  "status": "raw",
+  "text": "Özofagus proksimal kısmını invaze eden ve endoskopi yapılamayan karsinom olgularında beslenme için en uygun yöntem {{c1::cerrahi gastrostomi::Fizyolojik mekanizma / Yapı}} veya {{c2::cerrahi jejunostomi::Fizyolojik mekanizma / Yapı}} uygulamasıdır.",
+  "spot": "Nazogastrik sonda ve perkütan endoskopik yöntemler geçiş darlığı veya tümör nedeniyle uygulanamaz.",
+  "ayirici": [
+   {
+    "terim": "PEG",
+    "aciklama": "Endoskopik geçiş gerektirir"
+   },
+   {
+    "terim": "Total parenteral",
+    "aciklama": "Son tercih olmalıdır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-4B550083",
+  "anki_guid": "v/P:]8Bego",
+  "upstream_nid": 1794012671598,
+  "status": "raw",
+  "text": "Klinikte kan kaybına bağlı olarak kardiyak debi ve doku perfüzyonu azalan hastada afferent uyarının devam ettiğini gösteren efferent sinyal iletim mediyatörü {{c1::adrenalin::Mediyatör}} olup, arteriollerdeki reseptörler üzerinden etki gösteren {{c2::alfa1-adrenerjik reseptörler::Cerrahi patoloji / Yaklaşım}} uyarılır.",
+  "spot": "Sempatik sistem aktivasyonu katekolamin salınımını artırarak vazokonstriksiyon ve taşikardi sağlar.",
+  "ayirici": [
+   {
+    "terim": "Beta blokerler",
+    "aciklama": "Şokta kontrendikedir"
+   },
+   {
+    "terim": "Asetilkolin",
+    "aciklama": "Parasempatik etki gösterir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-3C8C1F48",
+  "anki_guid": "r&A^Iuz._w",
+  "upstream_nid": 1794012781822,
+  "status": "raw",
+  "text": "Arteryal kanamalarda kayıp daha hızlı gerçekleştiği için hipotansiyon ve kompensatuvar mekanizmalar venöz kanamalara göre {{c1::daha erken::Zaman}} ortaya çıkar.",
+  "spot": "Arteryal sistemdeki yüksek basınç ve hız, hipotansiyon bulgularının çok daha akut ve belirgin görülmesine yol açar.",
+  "ayirici": [
+   {
+    "terim": "Venöz kanama",
+    "aciklama": "Valvüller ve doku desteği ile sınırlanmaya çalışılır."
+   },
+   {
+    "terim": "Arteryal kanama",
+    "aciklama": "Kompensasyon erken başlar ancak hızla decompansasyona gider."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-4206D711",
+  "anki_guid": "K!Sq`s:~0s",
+  "upstream_nid": 1794012992060,
+  "status": "raw",
+  "text": "Sol alt lobda solunum seslerinin alınamadığı ve göğüs içinde bağırsak ansa bulgularıyla karakterize travmatik durumda en olası tanı {{c1::sol diyafragma laserasyonu::Klinik Tanı}} olarak değerlendirilir.",
+  "spot": "Künt veya penetran göğüs-karın geçişi travmalarında diyafragma bütünlüğünün bozulması sonucu batın içi organlar toraksa herniye olabilir.",
+  "ayirici": [
+   {
+    "terim": "Pnömotoraks",
+    "aciklama": "Akciğer seslerinin alınamaması ile karışabilir ancak batın içi organ görünümü yoktur."
+   },
+   {
+    "terim": "Akciğer Kontüzyonu",
+    "aciklama": "Parankimal hasar olup ses azalması yapabilir fakat herniasyon görülmez."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-587CFF3C",
+  "anki_guid": "hc6@=/VBzM",
+  "upstream_nid": 1794013414364,
+  "status": "raw",
+  "text": "Hashimoto tiroiditi zemininde gelişen soliter nodüllerde olası neoplazi veya lenfoma gelişimini dışlamak için ilk yapılması gereken işlem {{c1::ince iğne aspirasyon biyopsisi::İşlem}} uygulamaktır.",
+  "spot": "Kronik lenfositik tiroidit zeminindeki net nodüllerde malignite ekarte edilmelidir.",
+  "ayirici": [
+   {
+    "terim": "Tiroid Sintigrafisi",
+    "aciklama": "Ötiroid Hashimoto olgularında ilk tercih değildir"
+   },
+   {
+    "terim": "Boyun MR",
+    "aciklama": "Rutin değerlendirmede yeri yoktur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-13D0AAB6",
+  "anki_guid": "f[#L^?*$va",
+  "upstream_nid": 1794013960050,
+  "status": "raw",
+  "text": "Persistan veya reküren hiperparatiroidizmde en sık saptanan ektopik paratiroid lokasyonu {{c1::paraözofageal oluk::Anatomik Bölge}} bölgesidir.",
+  "spot": "Embriyolojik göç sırasında bezlerin bu bölgede takılı kalması sıktır.",
+  "ayirici": [
+   {
+    "terim": "Mediasten",
+    "aciklama": "İkinci en sık ektopik bölgedir (%26)."
+   },
+   {
+    "terim": "İntratimik",
+    "aciklama": "Üçüncü sıradadır (%24)."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::05_Endokrinoloji_ve_Metabolizma::01_Hipotalamus_Hipofiz_Tiroid_ve_Paratiroid_Kalsiyum_Hastalıkları",
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-349FEF13",
+  "anki_guid": "l7z776KYy{",
+  "upstream_nid": 1794014021371,
+  "status": "raw",
+  "text": "Feokromositomada görülen klasik klinik triad {{c1::baş ağrısı::Cerrahi patoloji / Yaklaşım}}, {{c1::çarpıntı::Cerrahi patoloji / Yaklaşım}} ve {{c1::hipertansiyon::Cerrahi patoloji / Yaklaşım}} birlikteliğinden oluşur.",
+  "spot": "Katekolamin artışı sempatik sinir sistemini aşırı uyararak klasik triad oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Hipertiroidi",
+    "aciklama": "Çarpıntı ve terleme yapar ancak hipertansiyon daha az görülür."
+   },
+   {
+    "terim": "Esansiyel Hipertansiyon",
+    "aciklama": "Triadın diğer semptomları genellikle eşlik etmez."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-A2294741",
+  "anki_guid": "gU^h}iMHe0",
+  "upstream_nid": 1794014101790,
+  "status": "raw",
+  "text": "Alt özofagus sfinkterinin istirahat basıncı normal sınırlarda ortalama {{c1::15 mmHg::Basınç Değeri}} civarında seyreder.",
+  "spot": "AÖS tonusu mide içeriğinin özofagusa kaçışını engelleyen temel fizyolojik bariyeri oluşturur.",
+  "ayirici": [
+   {
+    "terim": "5 mmHg",
+    "aciklama": "Çok düşük olup GÖRE zemin hazırlar."
+   },
+   {
+    "terim": "40 mmHg",
+    "aciklama": "Akalazya hipertonik durumları düşündürür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-B97D5D7D",
+  "anki_guid": "sl*WBkYSV9",
+  "upstream_nid": 1794014101795,
+  "status": "raw",
+  "text": "Özofagusun orta kısmında yer alan anatomik darlıklardan biri olan ve sol ana bronşun baskısıyla oluşan yapı {{c1::arcus aortae::Anatomik Komşu}} komşuluğundadır.",
+  "spot": "Özofagus boyunca krikofaringeal bölge, aort basısı ve diyafram hiatusu olmak üzere üç fizyolojik darlık bölgesi bulunur.",
+  "ayirici": [
+   {
+    "terim": "Vena azygos",
+    "aciklama": "Özofagusa sağdan komşuluk yapar ancak baskı oluşturmaz."
+   },
+   {
+    "terim": "N. vagus",
+    "aciklama": "Seyir boyunca özofagusa eşlik eder."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-E0A4B3C1",
+  "anki_guid": "NolMm/a$oT",
+  "upstream_nid": 1794014101799,
+  "status": "raw",
+  "text": "Gastroözofageal reflü hastalığının en sık karşılaşılan ve tipik semptomu sternum arkasında hissedilen {{c1::retrosternal yanma::Klinik Semptom}} hissiyatıdır.",
+  "spot": "Mide asidinin özofagus mukozasını irrite etmesi sonucu tipik olarak retrosternal bölgede yanma ve ekşime ortaya çıkar.",
+  "ayirici": [
+   {
+    "terim": "Disfaji",
+    "aciklama": "GÖRH'ün en sık komplikasyonu olan özofajite bağlı gelişebilir."
+   },
+   {
+    "terim": "Ses kısıklığı",
+    "aciklama": "Atipik ekstrasözofageal bulgular arasındadır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-D93A045D",
+  "anki_guid": "iIb:*[J)8O",
+  "upstream_nid": 1794014131589,
+  "status": "raw",
+  "text": "Gastroözofageal reflü hastalığının en duyarlı ve kantitatif tanı yöntemi {{c1::24 saatlik pH monitorizasyonu::Tanı Yöntemi}}, anatomik değerlendirme ve displazi taraması için altın standart ise {{c2::üst GİS endoskopisi::Tanı Yöntemi}} olarak kabul edilir.",
+  "spot": "pH monitorizasyonu asit maruziyetini ölçerken, endoskopi mukoza hasarını ve anatomiyi doğrudan gösterir.",
+  "ayirici": [
+   {
+    "terim": "Manometri",
+    "aciklama": "Özofagus motilite bozukluklarını değerlendiren altın standarttır."
+   },
+   {
+    "terim": "Baryumlu grafi",
+    "aciklama": "Anatomik darlık ve hiatal herniyi gösteren ilk tetkiktir."
+   }
+  ],
+  "kodlama": "pH = Kantitatif, Endoskopi = Anatomik/Displazi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-F97CA768",
+  "anki_guid": "Q[N?hc9x#3",
+  "upstream_nid": 1794014131617,
+  "status": "raw",
+  "text": "Anti-reflü cerrahisinde alt özofagus sfinkter basıncını artırmak amacıyla yapılan fundoplikasyon ameliyatında {{c1::His açısı::Cerrahi patoloji / Yaklaşım}} onarılmalı ve sfinkterin yeterli kısmı karın içinde bırakılmalıdır.",
+  "spot": "Cerrahi yaklaşım reflüyü önlerken yutma fonksiyonunu korumayı hedefler.",
+  "ayirici": [
+   {
+    "terim": "Vagus sinirleri",
+    "aciklama": "Mutlaka korunmalıdır"
+   },
+   {
+    "terim": "Mide fundusu",
+    "aciklama": "Sfinkter çevresine sarılır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-D2D274C8",
+  "anki_guid": "O.6B5;M4|U",
+  "upstream_nid": 1794014131622,
+  "status": "raw",
+  "text": "Nissen fundoplikasyonu ameliyatı ile alt özofagus sfinkterinin manometrik basıncı, diyaframdaki özofagus geçiş yeri açıklığı ve {{c1::özofagusun karın içindeki boyu::Anatomik Parametre}} düzeltilebilmektedir.",
+  "spot": "Fundoplikasyon, alt özofagus sfinkter basıncını artırarak mide içeriğinin yukarı kaçışını mekanik olarak engeller.",
+  "ayirici": [
+   {
+    "terim": "Heller myotomisi",
+    "aciklama": "Akalazya tedavisinde sfinkter basıncını düşüren cerrahidir."
+   },
+   {
+    "terim": "Gastrik bypass",
+    "aciklama": "Reflüsü olan obez hastalarda tercih edilen cerrahidir."
+   }
+  ],
+  "kodlama": "Nissen = 360 derece tam sarma.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::01_Ağız_Boşluğu_Dil_Tükrük_Bezleri_ve_Özofagus",
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-718D55FB",
+  "anki_guid": "csuLS304Rx",
+  "upstream_nid": 1794014131626,
+  "status": "raw",
+  "text": "Kardianın yukarı doğru posterior mediastene yer değiştirmesi ile karakterize olan tip 1 hiatal herniye {{c1::sliding (kayıcı) herni::Cerrahi patoloji / Yaklaşım}}, sıklıkla {{c2::gastroözofageal reflü::Cerrahi patoloji / Yaklaşım}} ile birliktelik gösterir.",
+  "spot": "Kayıcı tip hernilerde gastroözofageal bileşke yukarı kayar ve reflü mekanizması bozulur.",
+  "ayirici": [
+   {
+    "terim": "Paraözofageal herni",
+    "aciklama": "Kardia yerinde kalır fundus herniye olur"
+   },
+   {
+    "terim": "Morgagni hernisi",
+    "aciklama": "Anterior diyafram defektidir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::01_Özofagus_Mide_Peptik_Ülser_GİS_Kanama_Malabsorpsiyon_ve_İBH",
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-C2625DDD",
+  "anki_guid": "h`3,k[dYm5",
+  "upstream_nid": 1794014131630,
+  "status": "raw",
+  "text": "Paraözofageal hiatal hernilerde en sık görülen akut komplikasyonlardan biri {{c1::inkarserasyon::Komplikasyon}} ve strangülasyon iken, {{c2::striktür::Komplikasyon}} genellikle kronik reflüye bağlı gelişir.",
+  "spot": "Paraözofageal hernide mide herni kesesinde sıkışıp kanlanması bozulabilir, striktür ise kronik inflamasyondur.",
+  "ayirici": [
+   {
+    "terim": "Sliding herni",
+    "aciklama": "Tip 1 hiatal herni, en sık görülen formdur."
+   },
+   {
+    "terim": "Volvulus",
+    "aciklama": "Midenin kendi etrafında dönmesi sonucu oluşan acil tablodur."
+   }
+  ],
+  "kodlama": "Paraözofageal = Cerrahi acil (inkarserasyon riski).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-F981D96C",
+  "anki_guid": "q=KRgDroj|",
+  "upstream_nid": 1794014131644,
+  "status": "raw",
+  "text": "Akalazya tedavisinde ilk seçeneklerden biri {{c1::balon dilatasyonu::Cerrahi patoloji / Yaklaşım}} veya botulinum toksin enjeksiyonu iken, dirençli olgularda altın standart cerrahi tedavi {{c2::Heller myotomisi::Cerrahi patoloji / Yaklaşım}} operasyonudur.",
+  "spot": "Heller myotomisi, alt özofagus sfinkter kaslarını keserek gıda geçişini kolaylaştıran cerrahi yöntemdir.",
+  "ayirici": [
+   {
+    "terim": "POEM",
+    "aciklama": "Endoskopik olarak yapılan myotomi işlemidir."
+   },
+   {
+    "terim": "Balon dilatasyon",
+    "aciklama": "Cerrahiye uygun olmayan hastalarda tercih edilir."
+   }
+  ],
+  "kodlama": "Heller = Myotomi (kas kesme).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-EBF0A6C1",
+  "anki_guid": "jvEs!vIbHd",
+  "upstream_nid": 1794014161773,
+  "status": "raw",
+  "text": "{{c1::Zenker divertikülü::Cerrahi patoloji / Yaklaşım}}, krikofaringeus kasının hemen üzerinde yer alan {{c2::Killian üçgeni::Anatomik bölge}} bölgesinde ortaya çıkar.",
+  "spot": "Krikofaringeus kasının zayıflığı, mukoza ve submukozanın dışarı doğru fıtıklaşmasına neden olur.",
+  "ayirici": [
+   {
+    "terim": "Epifrenik divertikül",
+    "aciklama": "Özofagusun alt kısmında görülen divertiküldür."
+   },
+   {
+    "terim": "Meckel divertikülü",
+    "aciklama": "İnce bağırsakta görülen gerçek divertiküldür."
+   }
+  ],
+  "kodlama": "Zenker = Killian üçgeni = Yutma güçlüğü.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-35262CC8",
+  "anki_guid": "wkVN#zvf[4",
+  "upstream_nid": 1794014161786,
+  "status": "raw",
+  "text": "Özofagus leiyomiyomunda lümene doğru büyüyen kitle için {{c1::endoskopik biyopsi::Girişim}}, ameliyat sonrası {{c2::mukoza kaçağı riski::Komplikasyon}} nedeniyle yapılmamalıdır.",
+  "spot": "Leiyomiyom submukozal yerleşimli olduğu için biyopsi mukoza bütünlüğünü bozar ve cerrahiyi zorlaştırır.",
+  "ayirici": [
+   {
+    "terim": "Adenokarsinom",
+    "aciklama": "Mukoza kaynaklıdır, biyopsi ile kolayca tanınır."
+   },
+   {
+    "terim": "Özofagus varisi",
+    "aciklama": "Biyopsi yapıldığında ciddi kanamaya yol açar."
+   }
+  ],
+  "kodlama": "Leiyomiyom = Biyopsi yapma (kaçağa yol açar).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-E044843E",
+  "anki_guid": "Q,/{tvt`&~",
+  "upstream_nid": 1794014161791,
+  "status": "raw",
+  "text": "{{c1::Helicobacter pylori::Cerrahi patoloji / Yaklaşım}} enfeksiyonu mide patolojilerine yol açarken, {{c2::özofagus kanseri::Cerrahi patoloji / Yaklaşım}} etiyolojisinde rol oynamaz.",
+  "spot": "H. pylori mide kanseri ve ülserle ilişkilidir ancak özofagus kanseriyle doğrudan ilişkisi yoktur.",
+  "ayirici": [
+   {
+    "terim": "HPV",
+    "aciklama": "Skuamöz hücreli özofagus kanseri ile ilişkilendirilebilir."
+   },
+   {
+    "terim": "EBV",
+    "aciklama": "Mide adenokarsinomu ile ilişkili olabilen bir virüstür."
+   }
+  ],
+  "kodlama": "H. pylori = Mide, Özofagus = Reflü/Alkol/Sigara.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::01_Ağız_Boşluğu_Dil_Tükrük_Bezleri_ve_Özofagus",
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-A59EAF71",
+  "anki_guid": "D6+}mr@IbV",
+  "upstream_nid": 1794014161800,
+  "status": "raw",
+  "text": "Özofagus kanserinin duvar invazyon derinliğini belirlemede {{c1::endoskopik ultrasonografi::Tetkik}}, {{c2::lokal evreleme::Cerrahi patoloji / Yaklaşım}} amacıyla en yüksek etkinliktedir.",
+  "spot": "Endoskopik ultrasonografi, tümörün duvar katlarını geçip geçmediğini göstererek evrelemeyi sağlar.",
+  "ayirici": [
+   {
+    "terim": "PET-CT",
+    "aciklama": "Uzak metastaz taraması için kullanılan yöntemdir."
+   },
+   {
+    "terim": "BT",
+    "aciklama": "Lenf nodu ve uzak organ metastazı için kullanılır."
+   }
+  ],
+  "kodlama": "EUS = Duvar invazyonu = Lokal evreleme.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::01_Ağız_Boşluğu_Dil_Tükrük_Bezleri_ve_Özofagus",
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-E2A9C78D",
+  "anki_guid": "qo2jUU,Gu@",
+  "upstream_nid": 1794014161810,
+  "status": "raw",
+  "text": "{{c1::İatrojenik perforasyonlar::Cerrahi patoloji / Yaklaşım}}, endoskopi işlemleri sırasında oluşup {{c2::özofagus perforasyonlarının en sık nedeni::Epidemiyoloji}} olarak bildirilmektedir.",
+  "spot": "Endoskopik aletlerin özofagus duvarını delmesi, en sık görülen perforasyon nedenidir.",
+  "ayirici": [
+   {
+    "terim": "Boerhaave sendromu",
+    "aciklama": "Şiddetli kusma sonrası oluşan spontan perforasyondur."
+   },
+   {
+    "terim": "Yabancı cisim",
+    "aciklama": "Özofagus perforasyonunun nadir nedenlerinden biridir."
+   }
+  ],
+  "kodlama": "İatrojenik = Endoskopi = En sık.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-A6DE6A2C",
+  "anki_guid": "um)%=SWxkf",
+  "upstream_nid": 1794014221752,
+  "status": "raw",
+  "text": "Özofagus perforasyonu şüphesi bulunan hastalarda tanıya yönelik ilk olarak {{c1::direkt toraks grafisi::Görüntüleme Yöntemi}} yapılmalıdır; ancak havayı ve retroperitonu en iyi gösteren yöntem {{c2::bilgisayarlı tomografi::Görüntüleme Yöntemi}}dir.",
+  "spot": "Özofagus perforasyonlarında erken tanı ve cerrahi tedavi hayat kurtarıcıdır.",
+  "ayirici": [
+   {
+    "terim": "Direkt Grafi",
+    "aciklama": "İlk tercih, subkütan amfizem ve pnömotoraksı gösterir."
+   },
+   {
+    "terim": "Bilgisayarlı Tomografi",
+    "aciklama": "Havayı ve retroperitonu en iyi gösterir."
+   },
+   {
+    "terim": "Özofagografi",
+    "aciklama": "Suda çözünen kontrast madde (gastrorafin) ile tanıyı destekler."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::01_Ağız_Boşluğu_Dil_Tükrük_Bezleri_ve_Özofagus",
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-C529E392",
+  "anki_guid": "ucA|E&|gs|",
+  "upstream_nid": 1794014221757,
+  "status": "raw",
+  "text": "Boerhaave sendromunda yırtık genellikle özofagogastrik bileşimin hemen proksimalinde, torakal özofagusta ve distal özofagusun {{c1::sol posterolateral duvarında::Anatomik Bölge}} oluşur ve {{c2::longitüdinaldir::Yırtık Özelliği}}.",
+  "spot": "Kusma, öğürme veya hıçkırma sonucu özofagus iç basıncının ani artışıyla tam kat yırtılma meydana gelir.",
+  "ayirici": [
+   {
+    "terim": "Mallory-Weiss",
+    "aciklama": "Sadece mukoza ve submukoza yırtılır."
+   },
+   {
+    "terim": "Boerhaave",
+    "aciklama": "Tam kat yırtılma ve mediastinit tablosu görülür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::01_Ağız_Boşluğu_Dil_Tükrük_Bezleri_ve_Özofagus",
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-0EDA14C7",
+  "anki_guid": "e_cv];^&S/",
+  "upstream_nid": 1794014221762,
+  "status": "raw",
+  "text": "Mallory-Weiss sendromu, gastroözofageal bileşimin hemen altında yerleşen kardianın küçük kurtavur tarafında daha sık olmak üzere {{c1::longitüdinal::Yırtık Özelliği}} mukoza ve submukoza {{c2::yırtıklarıdır::Cerrahi patoloji / Yaklaşım}}.",
+  "spot": "Şiddetli kusma ve öğürme atakları sonrasında mukozal bütünlüğün bozulmasıyla üst gastrointestinal sistem kanaması ortaya çıkar.",
+  "ayirici": [
+   {
+    "terim": "Mallory-Weiss",
+    "aciklama": "Mukoza ve submukoza yırtığıdır."
+   },
+   {
+    "terim": "Boerhaave Sendromu",
+    "aciklama": "Tam kat yırtılma görülür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::01_Hücre_Hasarı_İnflamasyon_Onarım_ve_Hemodinamik_Bozukluklar::01_Hücresel_Adaptasyonlar_Hücre_Hasarı_Nekroz_Apoptoz_ve_Birikimler",
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-F9FFEB58",
+  "anki_guid": "z29W+hr=IH",
+  "upstream_nid": 1794014221766,
+  "status": "raw",
+  "text": "Mallory-Weiss kanamaları genellikle kendiliğinden durur; ancak kanama devam ederse tanı ve tedavi girişimi öncelikle {{c1::endoskopi::Girişimsel Yöntem}} ile yapılmalı ve kanama arteriyel kaynaklı olduğu için {{c2::Sengstaken-Blakemore tüpü::Tedavi Aracı}} kullanılmamalıdır.",
+  "spot": "Kanama odaklarının endoskopik yöntemlerle (multipol elektrokoagülasyon, klips, band ligasyonu) tedavi edilmesi esastır.",
+  "ayirici": [
+   {
+    "terim": "Sengstaken-Blakemore",
+    "aciklama": "Varis kanamalarında etkindir, Mallory-Weiss kanamasını durdurmaz."
+   },
+   {
+    "terim": "Endoskopi",
+    "aciklama": "Hem tanı hem tedavi sağlar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::01_Hücre_Hasarı_İnflamasyon_Onarım_ve_Hemodinamik_Bozukluklar::01_Hücresel_Adaptasyonlar_Hücre_Hasarı_Nekroz_Apoptoz_ve_Birikimler",
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-CB777CC0",
+  "anki_guid": "dv;@p8d:3C",
+  "upstream_nid": 1794014221776,
+  "status": "raw",
+  "text": "Kostik madde içimi sonrasında özofagus yanığının kapsamını belirlemek ve acil ameliyat gerekliliğini saptamak için yapılacak en önemli işlem hasta stabil olur olmaz yapılan {{c1::erken endoskopi::Girişimsel Yöntem}} olup, bu işlem ilk {{c2::12 saat içinde::Zaman Aralığı}} gerçekleştirilmelidir.",
+  "spot": "Yanık derecesine göre (1. derece gözlem, 2-3. derece cerrahi/eksplorasyon) tedavi planı şekillenir.",
+  "ayirici": [
+   {
+    "terim": "Erken Endoskopi",
+    "aciklama": "İlk 12 saatte yapılmalıdır."
+   },
+   {
+    "terim": "Özofagografi",
+    "aciklama": "Akut dönemde perforasyon riski nedeniyle tercih edilmez."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-69FC18B0",
+  "anki_guid": "viRL5uK|tn",
+  "upstream_nid": 1794014221790,
+  "status": "raw",
+  "text": "Yutma başladığında alt özofagus sfinkterinin basıncındaki değişiklikte önce {{c1::basınç azalır::Fizyolojik Yanıt}}, ardından {{c2::peristaltik dalga ile artar::Fizyolojik Yanıt}}.",
+  "spot": "Normal yutma fizyolojisinde gevşeme ile gıdanın mideye geçişi sağlanır.",
+  "ayirici": [
+   {
+    "terim": "Gevşeme",
+    "aciklama": "Sfinkter tonusunun düşmesi."
+   },
+   {
+    "terim": "Kasılma",
+    "aciklama": "Gıda geçişi sonrası kapanma."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-0E9AE77B",
+  "anki_guid": "M^ho6BtM7D",
+  "upstream_nid": 1794014251576,
+  "status": "raw",
+  "text": "Akalazya tanısını kesin olarak doğrulayan manometrik bulgu {{c1::alt özofagus sfinkterinde gevşeme olmaması::Manometri bulgusu}} iken, {{c2::Heller miyotomi + fundoplikasyon::Cerrahi tedavi}} en etkili tedavi yöntemidir.",
+  "spot": "Akalazya, myenterik pleksustaki ganglion hücrelerinin kaybı sonucu peristaltizm kaybı ve sfinkter gevşeme kusuru ile oluşur.",
+  "ayirici": [
+   {
+    "terim": "Dorfundoplikasyon",
+    "aciklama": "Heller miyotomi sonrası reflüyü engellemek için eklenen cerrahi işlemdir."
+   },
+   {
+    "terim": "Botulinum toksini",
+    "aciklama": "Cerrahi adayı olmayan hastalarda geçici rahatlama sağlar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::01_Özofagus_Mide_Peptik_Ülser_GİS_Kanama_Malabsorpsiyon_ve_İBH",
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-722CC546",
+  "anki_guid": "lmrqxm9_|}",
+  "upstream_nid": 1794014251586,
+  "status": "raw",
+  "text": "Faringoözofageal bölgede, normal özofagusun tüm katlarını içermeyen yalancı bir divertikül olan {{c1::Zenker divertikülü::Cerrahi patoloji / Yaklaşım}}, sıklıkla {{c2::60 yaş üzerinde::Epidemiyoloji}} görülür.",
+  "spot": "Killian üçgeninden mukozanın herniasyonu ile gelişen Zenker divertikülü tipik olarak yaşlı popülasyonu etkiler.",
+  "ayirici": [
+   {
+    "terim": "Traksiyon divertikülü",
+    "aciklama": "Özofagus orta kısmında yerleşen gerçek divertiküldür."
+   },
+   {
+    "terim": "Epifrenik divertikül",
+    "aciklama": "Özofagus alt ucunda motilite bozukluklarına bağlı gelişir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-7323E440",
+  "anki_guid": "MI@;b:i>R>",
+  "upstream_nid": 1794014251590,
+  "status": "raw",
+  "text": "Kusma sonrasında aniden başlayan şiddetli göğüs ağrısı ve subkutan amfizem saptanan bir hastada öncelikle {{c1::Boerhaave sendromu::Klinik tablo / Hastalık}} düşünülmeli ve tanı için {{c2::suda çözünür kontrast madde::Görüntüleme}} ile özofagografi yapılmalıdır.",
+  "spot": "Spontan özofagus perforasyonu (Boerhaave) mediastinit ve septik şok riskinden dolayı acil yaklaşım gerektirir.",
+  "ayirici": [
+   {
+    "terim": "Mallory-Weiss yırtığı",
+    "aciklama": "Kusma sonrası midede kardia bileşkesinde mukozal yırtık ile karakterizedir."
+   },
+   {
+    "terim": "İatrojenik perforasyon",
+    "aciklama": "Endoskopi gibi girişimsel işlemler sonrasında en sık boyun bölgesinde krepitasyon yapar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-A74942C8",
+  "anki_guid": "CJ7xC-^D,[",
+  "upstream_nid": 1794014251595,
+  "status": "raw",
+  "text": "Çölyak trunkusun en sık rastlanan varyasyonunda ilk dalı {{c1::arteria gastrica sinistra::Arter}} iken, midenin en büyük ikinci arteriyel kaynağı {{c2::sağ gastroepiploik arter::Arter}} olarak bilinir.",
+  "spot": "Midenin vasküler beslenmesi çölyak trunkus ve dalları aracılığıyla zengin bir anastomoz ağı ile sağlanır.",
+  "ayirici": [
+   {
+    "terim": "Arteria splenica",
+    "aciklama": "Çölyak trunkusun ana dallarından biridir."
+   },
+   {
+    "terim": "Sağ gastrik arter",
+    "aciklama": "Hepatik arter proper dalından köken alır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-DBECB7B1",
+  "anki_guid": "ysnsWU+{i1",
+  "upstream_nid": 1794014251605,
+  "status": "raw",
+  "text": "Katı gıdaların mide boşalım yarı zamanı yaklaşık {{c1::4 saat::Süre}} iken, su veya izotonik salinin gastrik boşalması {{c2::12 dakika::Süre}} civarındadır.",
+  "spot": "Mide içeriğinin boşalma hızı gıdanın fiziksel formuna ve kimyasal kompozisyonuna bağlı olarak değişir.",
+  "ayirici": [
+   {
+    "terim": "Kolesistokinin",
+    "aciklama": "Fizyolojik dozlarda mide boşalmasını inhibe eder."
+   },
+   {
+    "terim": "Leptin",
+    "aciklama": "Mide boşalmasını düzenleyen anoreksijenik bir hormondur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-74148674",
+  "anki_guid": "DhXhNnnylJ",
+  "upstream_nid": 1794014281785,
+  "status": "raw",
+  "text": "Yaştan bağımsız olarak üst gastrointestinal sistem endoskopisi gerektiren alarm semptomları arasında kilo kaybı, disfaji, aneminin yanı sıra {{c1::tekrarlayan kusma::Klinik Semptom}} ve {{c2::palpabl kitle::Fizik Muayene Bulgusu}} yer alır.",
+  "spot": "Alarm semptomları, malignite veya ciddi patolojileri dışlamak için endoskopik incelemeyi zorunlu kılar.",
+  "ayirici": [
+   {
+    "terim": "Dispepsi",
+    "aciklama": "45 yaş üstünde alarm semptomu yoksa bile endoskopi önerilir."
+   },
+   {
+    "terim": "Gastrointestinal kanama",
+    "aciklama": "Her yaşta endoskopi endikasyonudur."
+   }
+  ],
+  "kodlama": "Alarm = Kilo kaybı, Disfaji, Anemi, Kitle.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-224B7F37",
+  "anki_guid": "O&)>jnY<(^",
+  "upstream_nid": 1794014281816,
+  "status": "raw",
+  "text": "Duodenal ülserlerde masif kanamaya en sık yol açan komşu damar yapısı {{c1::arteria gastroduodenale::Vasküler Yapı}}, ülserin en sık yerleştiği duvar ise {{c2::posterior duvar::Anatomik Komşuluk}} olarak bildirilmiştir.",
+  "spot": "Duodenal ülserler en sık anterior duvarda perfore olurken, masif kanama en sık posterior duvardaki ülserlerin gastroduodenal arteri erode etmesiyle meydana gelir.",
+  "ayirici": [
+   {
+    "terim": "Arteria gastroduodenale",
+    "aciklama": "Masif kanamanın ana kaynağıdır"
+   },
+   {
+    "terim": "Arteria pankreatikoduodenale inferior",
+    "aciklama": "Alternatif bir kaynak değildir"
+   },
+   {
+    "terim": "Posterior duvar",
+    "aciklama": "Kanama riskinin en yüksek olduğu yerdir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-2669A932",
+  "anki_guid": "ga$QAkaKQk",
+  "upstream_nid": 1794014314981,
+  "status": "raw",
+  "text": "Modifiye Johnson sınıflamasına göre mide korpusunun küçük kurvaturuna yerleşen peptik ülserler {{c1::Tip 1::Sınıflama}} olarak adlandırılır ve en sık görülen tiptir.",
+  "spot": "Asit salınım seviyeleri genellikle normal veya düşüktür.",
+  "ayirici": [
+   {
+    "terim": "Tip 2",
+    "aciklama": "Korpus ve duodenum birliktedir"
+   },
+   {
+    "terim": "Tip 3",
+    "aciklama": "Prepilorik yerleşimlidir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-574C1B31",
+  "anki_guid": "Q4[a:/8{6H",
+  "upstream_nid": 1794014315004,
+  "status": "raw",
+  "text": "Midenin en sık görülen premalign lezyonu {{c1::atrofik gastrit::Prekanseröz lezyon}} olup, mide kanserleri içinde en yüksek oranda bu zemin üzerinde gelişir.",
+  "spot": "Kronik inflamasyon mukozal atrofiserve intestinal metaplaziye yol açar.",
+  "ayirici": [
+   {
+    "terim": "Hiperplastik polip",
+    "aciklama": "Nadiren kanserleşir"
+   },
+   {
+    "terim": "Verrüköz gastrit",
+    "aciklama": "Düşük risklidir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-2C5113A1",
+  "anki_guid": "jE2Q=ys?d3",
+  "upstream_nid": 1794014315009,
+  "status": "raw",
+  "text": "İleri evre mide kanserinde tüm duvar katlarının tutularak mideyi matara şeklinde ridit ve diffüz tutmasına verilen klinik isim {{c1::linitis plastica::Kanser Morfolojisi}} olarak adlandırılır.",
+  "spot": "Borrmann tip 4 sınıflamasına uyan skirroz karsinom tablosudur.",
+  "ayirici": [
+   {
+    "terim": "Polipoid tip",
+    "aciklama": "Tip 1 lezyondur"
+   },
+   {
+    "terim": "Ülsere tip",
+    "aciklama": "Tip 2 ve 3 lezyonlardır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::02_Mide_İnce_Bağırsaklar_Kolon_Apendiks_ve_Rektum",
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-7BB0B499",
+  "anki_guid": "bj:1!,{HK1",
+  "upstream_nid": 1794014315015,
+  "status": "raw",
+  "text": "Mide epitelyal polipleri arasında maligniteye dönüşüm riski en yüksek olan grup {{c1::adenomatöz polip::Cerrahi patoloji / Yaklaşım}} iken, en sık görülen polip tipi ise {{c2::hiperplastik polip::Cerrahi patoloji / Yaklaşım}} şeklindedir.",
+  "spot": "Adenomatöz polipler displastik yapıları nedeniyle maligniteye dönüşme potansiyeli yüksek olan neoplazilerdir.",
+  "ayirici": [
+   {
+    "terim": "Hiperplastik polip",
+    "aciklama": "Malign potansiyeli yoktur, genellikle inflamatuar süreçle ilişkilidir."
+   },
+   {
+    "terim": "Fundik gland polibi",
+    "aciklama": "PPI kullanımıyla artar, malignite riski düşüktür."
+   }
+  ],
+  "kodlama": "Adeno = Aden (kötü) potansiyel, Hiper = Sadece çok sayıda.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-01428AF7",
+  "anki_guid": "b^@iQJLdZe",
+  "upstream_nid": 1794014315038,
+  "status": "raw",
+  "text": "Mide kanseri etiyolojisinde risk artırıcı faktörler arasında {{c1::Helicobacter pylori::Etyolojik Faktör}} enfeksiyonu ve {{c2::atrofik gastrit::Prekanseröz Lezyon}} yer alır.",
+  "spot": "Kronik mukozal hasar hücresel displaziye zemin hazırlar.",
+  "ayirici": [
+   {
+    "terim": "Aspirin kullanımı",
+    "aciklama": "Riski azaltabilir"
+   },
+   {
+    "terim": "C vitamini",
+    "aciklama": "Koruyucu etkilidir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::01_Hücre_Hasarı_İnflamasyon_Onarım_ve_Hemodinamik_Bozukluklar::01_Hücresel_Adaptasyonlar_Hücre_Hasarı_Nekroz_Apoptoz_ve_Birikimler",
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-4978E1BB",
+  "anki_guid": "j;,%kv^hKJ",
+  "upstream_nid": 1794014315043,
+  "status": "raw",
+  "text": "Modifiye Johnson sınıflandırmasında mide küçük kurvatur kardiya civarına yerleşen ülser tipi {{c1::Tip 4::Johnson Sınıflaması}} olarak adlandırılır.",
+  "spot": "Asit seviyeleri genellikle normal sınırlardadır.",
+  "ayirici": [
+   {
+    "terim": "Tip 1",
+    "aciklama": "Korpus küçük kurvatur"
+   },
+   {
+    "terim": "Tip 5",
+    "aciklama": "NSAİİ bağımlı yaygın"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-5A9A6E27",
+  "anki_guid": "zN*#xxV~`0",
+  "upstream_nid": 1794014471583,
+  "status": "raw",
+  "text": "Mide kanseri gelişimini önlemede {{c1::Asetilsalisilik asit (aspirin)::Cerrahi patoloji / Yaklaşım}} kullanımı ile birlikte {{c2::C vitamini::Cerrahi patoloji / Yaklaşım}} ve taze sebze-meyve tüketimi koruyucu kabul edilir.",
+  "spot": "Aspirin siklooksijenaz yolunu inhibe ederek mukozal proliferasyonu baskılar; antioksidan vitaminler ise serbest radikal hasarını ve karsinogenezi azaltır.",
+  "ayirici": [
+   {
+    "terim": "Yüksek tuz ve tütsülenmiş gıdalar",
+    "aciklama": "Karsinogenez riskini artırır"
+   },
+   {
+    "terim": "Taze sebze ve meyve",
+    "aciklama": "Nitrozamin oluşumunu baskılayarak korur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-B6ED9414",
+  "anki_guid": "FdfqEs6HxX",
+  "upstream_nid": 1794014471603,
+  "status": "raw",
+  "text": "Lauren sınıflamasına göre yaşlı erkeklerde ve distal yerleşimde sık rastlanan, prognozu görece daha iyi olan form {{c1::İntestinal tip::Histolojik tip}} mide kanseridir.",
+  "spot": "Çevresel faktörler ve H. pylori ilişkili atrofik gastrit/metaplazi basamaklarından köken alan glandüler yapı karsinomudur.",
+  "ayirici": [
+   {
+    "terim": "İntestinal tip",
+    "aciklama": "Epidemik, çevresel faktörlerle ilişkili, glandüler yapı, daha iyi prognoz"
+   },
+   {
+    "terim": "Diffüz tip",
+    "aciklama": "Endemik, genç kadınlarda sık, infiltratif/taşlı yüzük hücreli, kötü prognoz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::01_Ağız_Tükrük_Bezleri_Özofagus_ve_Mide_Patolojisi",
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-D0BEE3AC",
+  "anki_guid": "k@meOG?pFH",
+  "upstream_nid": 1794014471608,
+  "status": "raw",
+  "text": "Genç kadınlarda daha sık görülen, hücresel adezyon kaybı ile karakterize {{c1::Diffüz tip::Histolojik tip}} mide kanserinde temel genetik kusur {{c2::E-kadherin (CDH1)::Gen / Protein}} fonksiyon kaybıdır.",
+  "spot": "E-kadherin eksikliği gland oluşumunu engeller; hücreler kohezyonsuz olarak doku planlarına yayılır ve taşlı yüzük hücresi morfolojisi kazanır.",
+  "ayirici": [
+   {
+    "terim": "İntestinal tip",
+    "aciklama": "Korunmuş glandüler organizasyon, hematatojen metastaz baskın"
+   },
+   {
+    "terim": "Diffüz tip",
+    "aciklama": "Taşlı yüzük hücreleri, linitis plastika paterni, lenfatik ve peritoneal yayılım baskın"
+   }
+  ],
+  "kodlama": "Genç hasta + taşlı yüzük hücresi + E-kadherin kaybı = diffüz tip karsinom.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::02_İmmünopatoloji_ve_Neoplazi::02_Neoplazi_Karsinogenez_Onkojenler_ve_Tümör_Süpresör_Genler",
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-B892901A",
+  "anki_guid": "fX3!Pwp}pe",
+  "upstream_nid": 1794014471617,
+  "status": "raw",
+  "text": "Mide kanseri cerrahisinde D2 diseksiyon perigastrik nodlara ek olarak çölyak, hepatik ve splenik arter çevresini kapsarken, {{c1::Paraaortik::Lenf nodu istasyonu}} lenf nodları D2 sınırları dışında kalarak {{c2::D3 diseksiyon::Cerrahi patoloji / Yaklaşım}} kapsamına girer.",
+  "spot": "Mideyi besleyen primer ana vasküler dalların çevresi N2 düzeyidir; paraaortik lenf zinciri ise uzak sistemik drenaj kabul edilir.",
+  "ayirici": [
+   {
+    "terim": "D1 diseksiyon",
+    "aciklama": "Yalnızca midenin hemen bitişiğindeki perigastrik lenf nodları"
+   },
+   {
+    "terim": "D2 diseksiyon",
+    "aciklama": "Sol gastrik, common hepatik, çölyak ve splenik arter çevresi nodlar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::02_Mide_İnce_Bağırsaklar_Kolon_Apendiks_ve_Rektum",
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-27AD7183",
+  "anki_guid": "kdRlH;b}IL",
+  "upstream_nid": 1794014471622,
+  "status": "raw",
+  "text": "Erken mide kanseri tanımı, lenf nodu metastazı varlığına bakılmaksızın tümör infiltrasyonunun en derin {{c1::Submukoza::Histolojik tabaka}} tabakası ile sınırlı olması esasına dayanır.",
+  "spot": "Muskularis propriaya penetre olmayan lezyonlar erken evre kabul edilir; lenf nodu tutulumu olsa dahi histopatolojik derinlik kriteri değişmez.",
+  "ayirici": [
+   {
+    "terim": "Erken mide karsinomu",
+    "aciklama": "Mukoza ve submukoza ile sınırlı lezyonlar (T1)"
+   },
+   {
+    "terim": "İlerlemiş mide karsinomu",
+    "aciklama": "Muskularis propria (T2) ve daha derine invazyon gösteren lezyonlar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-1FA2407E",
+  "anki_guid": "qTUH=mEW)<",
+  "upstream_nid": 1794014471627,
+  "status": "raw",
+  "text": "Mide kanserinin TNM evrelemesinde tümörün subserozal bağ dokusuna invaze olması ancak visseral peritonu aşmaması {{c1::T3::TNM evresi}}, serozayı perfore etmesi ise {{c2::T4a::TNM evresi}} olarak sınıflandırılır.",
+  "spot": "Seroza penetrasyonu peritoneal dökülme riskini belirgin artıran bağımsız bir prognostik basamaktır.",
+  "ayirici": [
+   {
+    "terim": "T2",
+    "aciklama": "Muskularis propria invazyonu"
+   },
+   {
+    "terim": "T3",
+    "aciklama": "Subserozal bağ dokusu penetrasyonu"
+   },
+   {
+    "terim": "T4a",
+    "aciklama": "Seroza (visseral periton) invazyonu"
+   }
+  ],
+  "kodlama": "Subseroza = T3; serozayı perfore eden tümör = T4a.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::03_Karaciğer_Safra_Yolları_Pankreas_Dalak_ve_Periton",
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-B7D503DD",
+  "anki_guid": "o+;~SMY|3h",
+  "upstream_nid": 1794014471632,
+  "status": "raw",
+  "text": "Mide kanserinde bölgesel lenf nodu metastaz sayısına göre; 1-2 lenf nodu tutulumu {{c1::N1::Lenf nodu evresi}}, 3-6 lenf nodu tutulumu {{c2::N2::Lenf nodu evresi}} ve 7 veya üzeri nod tutulumu N3 olarak kodlanır.",
+  "spot": "Patolojik evrelemede tutulan lenf nodlarının mutlak sayısı prognoz ve adjuvan tedavi seçiminde kritik rol oynar.",
+  "ayirici": [
+   {
+    "terim": "N1",
+    "aciklama": "1-2 metastatik lenf nodu"
+   },
+   {
+    "terim": "N2",
+    "aciklama": "3-6 metastatik lenf nodu"
+   },
+   {
+    "terim": "N3",
+    "aciklama": "7 veya daha fazla metastatik lenf nodu"
+   }
+  ],
+  "kodlama": "TNM'de lenf nodu eşikleri: 1-2 (N1), 3-6 (N2), 7+ (N3).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::02_Mide_İnce_Bağırsaklar_Kolon_Apendiks_ve_Rektum",
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-D10043D3",
+  "anki_guid": "iMrXsI0S?=",
+  "upstream_nid": 1794014471638,
+  "status": "raw",
+  "text": "Mide kanserinin torasik duktus yoluyla sol supraklaviküler lenf noduna metastaz yapmasına {{c1::Virchow nodülü::Eponim bulgu}}, sol aksiller lenf noduna metastazına ise {{c2::Irish nodülü::Eponim bulgu}} adı verilir.",
+  "spot": "Gastrointestinal lenfatikler cisterna chyli ve duktus torasikus aracılığıyla sol vena subklaviyaya dökülürken supraklaviküler ve sol aksiller istasyonlara retrograd yayılım gösterir.",
+  "ayirici": [
+   {
+    "terim": "Virchow nodülü",
+    "aciklama": "Sol supraklaviküler metastaz"
+   },
+   {
+    "terim": "Irish nodülü",
+    "aciklama": "Sol aksiller lenf nodu metastazı"
+   }
+  ],
+  "kodlama": "Sol supraklaviküler = Virchow; sol aksiller = Irish.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-C310FFDD",
+  "anki_guid": "zSIBQDn![c",
+  "upstream_nid": 1794014471643,
+  "status": "raw",
+  "text": "Mide karsinomunun umblikus cildine metastazı sonucu gelişen sert kitle {{c1::Sister Mary Joseph nodülü::Eponim bulgu}}, over tutulumu ile karakterize peritoneal implantasyon ise {{c2::Krukenberg tümörü::Eponim bulgu}} olarak adlandırılır.",
+  "spot": "Peritoneal kavite içi dökülen hücreler Dependent alanlar olan over stromasına ve ligamantum falsiforme boyunca umblikal venöz kalıntılara implante olur.",
+  "ayirici": [
+   {
+    "terim": "Sister Mary Joseph",
+    "aciklama": "Umblikal metastaz nodülü"
+   },
+   {
+    "terim": "Krukenberg",
+    "aciklama": "Over metastazı (genellikle taşlı yüzük hücreli)"
+   }
+  ],
+  "kodlama": "Umblikusta palpabl kitle = Sister Mary Joseph nodülü (inoperabilite kriteri).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::05_Patoloji::05_Gastrointestinal_Sistem_Patolojisi::01_Ağız_Tükrük_Bezleri_Özofagus_ve_Mide_Patolojisi",
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-952C604A",
+  "anki_guid": "x<TH87U~~e",
+  "upstream_nid": 1794014471647,
+  "status": "raw",
+  "text": "Mide kanserinde peritoneal yüzeylerden rektouterin ya da rektovezikal fossaya dökülen hücrelerin pelvik muayenede kitle oluşturmasına {{c1::Blumer rafı::Eponim bulgu}} denir ve uzak metastaz bulgusudur.",
+  "spot": "Yerçekimi etkisiyle periton sıvısı içindeki malign hücreler Douglas boşluğuna yerleşerek pelvik peritonu infiltre eder.",
+  "ayirici": [
+   {
+    "terim": "Blumer rafı",
+    "aciklama": "Rektal tuşede palpe edilen rektal raf / pelvik taban implantasyonu"
+   },
+   {
+    "terim": "Karında palpabl kitle",
+    "aciklama": "Büyük primer tümöre bağlı olabilir, tek başına uzak metastaz kanıtı değildir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::03_Karaciğer_Safra_Yolları_Pankreas_Dalak_ve_Periton",
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-72A4FC1F",
+  "anki_guid": "nT4JaFXwI[",
+  "upstream_nid": 1794014471653,
+  "status": "raw",
+  "text": "Mide duvarının intramural diffüz infiltrasyonu sonucu lümenin daralması ve midenin distansiyon yeteneğini yitirmesi ile oluşan derimsi mide tablosuna {{c1::Linitis plastika::Patolojik terim}} denir.",
+  "spot": "Malign hücrelerin submukoza ve muskularis propria tabakalarında yoğun dezmoplastik reaksiyon başlatması midenin elastikiyetini tamamen bozar.",
+  "ayirici": [
+   {
+    "terim": "Linitis plastika",
+    "aciklama": "Mide duvarının diffüz intramural karsinomatöz infiltrasyonudur, uzak metastaz tanımı değildir"
+   },
+   {
+    "terim": "Krukenberg / Virchow",
+    "aciklama": "Tanımlanmış uzak organ/nod metastazlarıdır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-1CD6614F",
+  "anki_guid": "w|y6e?J_uR",
+  "upstream_nid": 1794014471657,
+  "status": "raw",
+  "text": "Midenin antrum veya küçük kurvatur distalinde yerleşmiş adenokarsinomlarında standart radikal cerrahi yaklaşım {{c1::Subtotal gastrektomi::Cerrahi işlem}} ile birlikte {{c2::D2 lenfadenektomi::Cerrahi işlem}} uygulanmasıdır.",
+  "spot": "Distal lokalizasyonlarda yeterli cerrahi sınır (en az 4-5 cm) sağlanabiliyorsa total gastrektomi yerine subtotal rezeksiyon morbiditeyi azaltır ve onkolojik güvenliği korur.",
+  "ayirici": [
+   {
+    "terim": "Proksimal/kardiya tümörleri",
+    "aciklama": "Genellikle total gastrektomi gerektirir"
+   },
+   {
+    "terim": "Distal/antral tümörler",
+    "aciklama": "Subtotal gastrektomi + gastrojejunostomi (Billroth II veya Roux-en-Y) ve D2 diseksiyon"
+   }
+  ],
+  "kodlama": "Antrum yerleşimli tümörde küratif standart: Subtotal gastrektomi + D2 diseksiyon.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-CF58E6C2",
+  "anki_guid": "C|+H5~t^xj",
+  "upstream_nid": 1794014471662,
+  "status": "raw",
+  "text": "Gastrektomi sonrası rekonstrüksiyonda mide güdüğünün doğrudan duodenuma anastomoz edilmesine {{c1::Billroth I::Cerrahi yöntem}}, bir jejunum ansına uç-yan anastomoz edilmesine ise {{c2::Billroth II::Cerrahi yöntem}} denir.",
+  "spot": "Billroth II anastomozunda duodenum kör kapatılır; bu durum afferent ans sendromu ve alkali reflü gastrit riskini beraberinde getirebilir.",
+  "ayirici": [
+   {
+    "terim": "Billroth I",
+    "aciklama": "Gastroduodenostomi (fizyolojik pasaj)"
+   },
+   {
+    "terim": "Billroth II",
+    "aciklama": "Gastrojejunostomi (duodenal güdük kör bırakılır)"
+   },
+   {
+    "terim": "Roux-en-Y",
+    "aciklama": "Alkali reflüyü önleyen Y biçimli jejunojejunostomi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::02_Mide_İnce_Bağırsaklar_Kolon_Apendiks_ve_Rektum",
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-6BEA4343",
+  "anki_guid": "d<,zS~03E{",
+  "upstream_nid": 1794014617078,
+  "status": "raw",
+  "text": "Gastrointestinal sistemin pacemaker hücreleri olan {{c1::Cajal intersitisyel hücresi::Cerrahi patoloji / Yaklaşım}}'nden köken alan malign mezenkimal tümör {{c2::Gastrointestinal stromal tümör::Tür}} olarak adlandırılır.",
+  "spot": "GIST olgularında en sık eksprese edilen ve tanısal değer taşıyan moleküler belirteçler c-kit (CD117) ve CD34'tür.",
+  "ayirici": [
+   {
+    "terim": "Leiomyom",
+    "aciklama": "Düz kas kökenli benign tümör"
+   },
+   {
+    "terim": "Adenokarsinom",
+    "aciklama": "Epitelyal kökenli malign tümör"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-DB909E49",
+  "anki_guid": "j43f0N<}a|",
+  "upstream_nid": 1794014617083,
+  "status": "raw",
+  "text": "Gastrointestinal stromal tümörlerin (GIST) en sık yerleştiği organ gastrointestinal sistemde {{c1::mide::Cerrahi patoloji / Yaklaşım}} iken, en sık görüldüğü bağırsak segmenti {{c2::jejenum-ileum::Cerrahi patoloji / Yaklaşım}} bölgesidir.",
+  "spot": "GIST olgularının yaklaşık üçte ikisi midede yerleşir ve sıklıkla submukozal gelişim gösterir.",
+  "ayirici": [
+   {
+    "terim": "Özofagus",
+    "aciklama": "GIST'in çok nadir yerleştiği üst GİS bölgesi"
+   },
+   {
+    "terim": "Rektum",
+    "aciklama": "Pelvik yerleşimli daha az sıklıkta görülen GIST bölgesi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-4277E803",
+  "anki_guid": "nSh_c.B7/`",
+  "upstream_nid": 1794014617109,
+  "status": "raw",
+  "text": "Postgastrektomi sendromlarından biri olan ve yemekten 2-3 saat sonra reaktif hipoglisemi ile karakterize tablo {{c1::geç dumping sendromu::Klinik sendrom}} olarak adlandırılır.",
+  "spot": "Hızlı gastric boşalma sonrası ani hiperglisemi ve ardından aşırı insülin salınımı reaktif hipoglisemiye yol açar.",
+  "ayirici": [
+   {
+    "terim": "Erken dumping",
+    "aciklama": "Yemekten hemen sonra ortaya çıkan hipovolemi ve GIS semptomları"
+   },
+   {
+    "terim": "Afferent loop sendromu",
+    "aciklama": "Safra stazı ve obstrüksiyon bulgusu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-242CDCF0",
+  "anki_guid": "v3~{5}hpm/",
+  "upstream_nid": 1794014617120,
+  "status": "raw",
+  "text": "Mide cerrahisi sonrasında rekürens ülserlerin sıklıkla geliştiği hat genellikle gastrojejunostomi anostomoz hattına komşu olan {{c1::efferent ansta::Cerrahi patoloji / Yaklaşım}} görülür.",
+  "spot": "Rekürens ülserlerin en yaygın klinik adı marjinal ülserdir ve genellikle asit sekresyon fazlalığı veya iskemiye bağlıdır.",
+  "ayirici": [
+   {
+    "terim": "Afferent ans",
+    "aciklama": "Safra ve pankreas sıvılarının aktığı kapalı kanal"
+   },
+   {
+    "terim": "Pilorik kanal",
+    "aciklama": "Gastrektomi ile ortadan kalkan bölge"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-89EFBFDB",
+  "anki_guid": "jN~DHOpGqK",
+  "upstream_nid": 1794014651658,
+  "status": "raw",
+  "text": "Yemeklerden sonra gelişen karın ağrısı ve gıda artığı içermeyen safralı kusmanın kusma ile rahatlaması, {{c1::afferent ans sendromu::Klinik tablo / Hastalık}} tablosunu düşündürürken, tedavi seçeneği {{c2::cerrahi eksplorasyon ve rekonstrüksiyon::Fizyolojik mekanizma / Yapı}} yaklaşımıdır.",
+  "spot": "Afferent ansın tıkanması sonucu biriken safra ve pankreas salgıları kusma ile boşalır.",
+  "ayirici": [
+   {
+    "terim": "Dumping sendromu",
+    "aciklama": "Safrasız kusma ve vazomotor semptomlar ön plandadır."
+   },
+   {
+    "terim": "Gastroparezi",
+    "aciklama": "Kusma gıda içerir, safralı değildir."
+   }
+  ],
+  "kodlama": "Safralı kusma = Afferent ans tıkanıklığı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-0DCCE873",
+  "anki_guid": "LPCU~,3A*6",
+  "upstream_nid": 1794014651756,
+  "status": "raw",
+  "text": "Modifiye Johnson sınıflandırmasına göre {{c1::tip 1::Ülser Tipi}} gastrik ülserler genellikle insisura angularis yerleşimli olup normal veya azalmış mide asiditesi ile ilişkilidir.",
+  "spot": "Tip 1 ülserler mide asiditesinin düşük olduğu bölgelerde mukoza defekti ile karakterizedir.",
+  "ayirici": [
+   {
+    "terim": "Tip 2 ülser",
+    "aciklama": "Korpus ülseri ile birlikte duodenal ülser eşlik eder."
+   },
+   {
+    "terim": "Tip 3 ülser",
+    "aciklama": "Prepilorik yerleşimlidir, yüksek asidite ile birliktedir."
+   }
+  ],
+  "kodlama": "Tip 1 = İnsisura, Tip 2 = İki yer (mide+duodenum).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-5A988CBD",
+  "anki_guid": "H=7L5W9HWD",
+  "upstream_nid": 1794014651768,
+  "status": "raw",
+  "text": "Mide kanserinde AJCC TNM sınıflandırma sistemine göre doğru nodal evreleme yapabilmek için incelenmesi gereken minimum lenf nodu sayısı {{c1::15::Sayısal Değer}} olarak belirlenmiştir.",
+  "spot": "Doğru evreleme için yeterli lenf nodu örneklemesi cerrahi kalitenin bir göstergesidir.",
+  "ayirici": [
+   {
+    "terim": "Kolon kanseri",
+    "aciklama": "En az 12 lenf nodu incelenmelidir."
+   },
+   {
+    "terim": "Meme kanseri",
+    "aciklama": "Sentinel lenf nodu biyopsisi ile evreleme yapılır."
+   }
+  ],
+  "kodlama": "Mide = 15, Kolon = 12.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::02_Mide_İnce_Bağırsaklar_Kolon_Apendiks_ve_Rektum",
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-C920EF75",
+  "anki_guid": "b}--h}r}wC",
+  "upstream_nid": 1794014651979,
+  "status": "raw",
+  "text": "Tüm mideyi tutarak duvar kalınlaşmasına ve linitis plastica görünümüne neden olan ileri evre mide karsinomu {{c1::Borrmann tip 4::Kanser Evresi}} olarak sınıflandırılır.",
+  "spot": "Blatchford skoru, hastanın endoskopi ihtiyacını belirlemek için kullanılan klinik bir araçtır.",
+  "ayirici": [
+   {
+    "terim": "Rockall skoru",
+    "aciklama": "Endoskopi sonrası mortalite riskini belirler."
+   },
+   {
+    "terim": "Glasgow-Blatchford",
+    "aciklama": "Endoskopi öncesi risk belirlemede kullanılır."
+   }
+  ],
+  "kodlama": "Blatchford = Kan üre + Nabız + Hemoglobin.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-B851CA66",
+  "anki_guid": "z&&=Ujqb6*",
+  "upstream_nid": 1794014651988,
+  "status": "raw",
+  "text": "Üst gastrointestinal sistem kanamalarında risk skorlaması yapmak amacıyla kullanılan Blatchford skorlama sisteminin parametrelerinden biri {{c1::kan üre azotu::Laboratuvar Testi}} ölçümüdür.",
+  "spot": "Kan üre azotu yüksekliği, üst GİS kanamasında sindirilen kan proteinlerinin emilimiyle doğrudan ilişkilidir.",
+  "ayirici": [
+   {
+    "terim": "Rockall Skoru",
+    "aciklama": "Endoskopi sonrası mortalite ve rekanama riskini belirlemek için kullanılır."
+   },
+   {
+    "terim": "Glasgow-Blatchford",
+    "aciklama": "Endoskopi öncesi acil müdahale gereksinimini öngören klinik skorlama sistemidir."
+   }
+  ],
+  "kodlama": "BUN artışı = Sindirilmiş kanın bağırsaktan emilimi demektir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-24F78A85",
+  "anki_guid": "slwh+(%H<,",
+  "upstream_nid": 1794014651996,
+  "status": "raw",
+  "text": "Mide polipleri arasında prekanseröz potansiyeli en yüksek olan ve adenomatöz karakter gösteren lezyonlar {{c1::adenom::Polip Tipi}} olarak adlandırılır.",
+  "spot": "Adenomatöz polipler, neoplastik değişim gösterdikleri için cerrahi olarak çıkarılmalıdır.",
+  "ayirici": [
+   {
+    "terim": "İnflamatuar polip",
+    "aciklama": "Malign potansiyeli yoktur, takip edilebilir."
+   },
+   {
+    "terim": "Hamartomatöz polip",
+    "aciklama": "Peutz-Jeghers sendromunda görülür, malignite riski düşüktür."
+   }
+  ],
+  "kodlama": "Adeno = Prekanseröz.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-9FAB327E",
+  "anki_guid": "ymdtUtDnc/",
+  "upstream_nid": 1794014652006,
+  "status": "raw",
+  "text": "Hiperozmolar gıdaların jejunuma hızlı geçişi ile karakterize olan ve postprandiyal vazomotor semptomlara yol açan klinik tablo {{c1::dumping sendromu::Klinik tablo / Hastalık}} olarak adlandırılır.",
+  "spot": "Hızlı mide boşalması sonucu ince bağırsakta ozmotik sıvı çekilmesi ve vazomotor yanıt oluşur.",
+  "ayirici": [
+   {
+    "terim": "Erken dumping",
+    "aciklama": "Yemekten 30 dk sonra, ozmotik etkiyle oluşur."
+   },
+   {
+    "terim": "Geç dumping",
+    "aciklama": "Yemekten 2 saat sonra, reaktif hipoglisemiyle oluşur."
+   }
+  ],
+  "kodlama": "Dumping = Hızlı geçiş, çarpıntı, terleme.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::02_Mide_İnce_Bağırsaklar_Kolon_Apendiks_ve_Rektum",
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-5E8931C4",
+  "anki_guid": "ksX]b)0:nj",
+  "upstream_nid": 1794014652011,
+  "status": "raw",
+  "text": "Japon mide kanser sınıflamasına göre 7 numaralı mide lenf nodu istasyonu doğrudan {{c1::sol gastrik arter::Vasküler Yapı}} komşuluğunda yer alır.",
+  "spot": "Lenf nodu istasyonları, mide kanseri cerrahisinde diseksiyon sınırlarını belirlemek için kullanılır.",
+  "ayirici": [
+   {
+    "terim": "3 numaralı istasyon",
+    "aciklama": "Küçük kurvatur lenf nodları."
+   },
+   {
+    "terim": "8 numaralı istasyon",
+    "aciklama": "Hepatik arter çevresi lenf nodları."
+   }
+  ],
+  "kodlama": "7 numara = Sol gastrik arter.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::02_Mide_İnce_Bağırsaklar_Kolon_Apendiks_ve_Rektum",
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-834784EA",
+  "anki_guid": "eT2CLvk=|*",
+  "upstream_nid": 1794014671745,
+  "status": "raw",
+  "text": "Gastrointestinal stromal tümörlerin primer cerrahi tedavisinde, metastatik durumlar hariç rutin {{c1::dönüşümlü lenf nodu diseksiyonu::Cerrahi Prosedür}} uygulanmaz ve en sık tutulan ekstra-gastrik odak {{c2::ince bağırsaklar::Anatomik Bölge}} olarak izlenir.",
+  "spot": "GIST olgularında lenfatik metastaz nadirdir, bu nedenle geniş lenfadenektomi rutin olarak endike değildir.",
+  "ayirici": [
+   {
+    "terim": "Mide GIST",
+    "aciklama": "En sık yerleşim yeridir."
+   },
+   {
+    "terim": "İrin/Metastaz",
+    "aciklama": "İnce bağırsaklar sıklıkla tutulur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-8BB6C31C",
+  "anki_guid": "fYcRRe?s]A",
+  "upstream_nid": 1794014671750,
+  "status": "raw",
+  "text": "Carney triadında yer alan kanser bileşenlerinden biri olan {{c1::gastrointestinal stromal tümör (GIST)::Cerrahi patoloji / Yaklaşım}}, genç kadınlarda sıklıkla gastrik yerleşim gösterir.",
+  "spot": "Carney triadı; gaster GIST, pulmoner kondrom ve ekstraserebral paragangliomadan oluşur.",
+  "ayirici": [
+   {
+    "terim": "Carney Triadı",
+    "aciklama": "GIST, Pulmoner Kondrom, Paragangliom."
+   },
+   {
+    "terim": "Mide Karsinoidi",
+    "aciklama": "Farklı sendromik birliktelikler gösterir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-42B55EA3",
+  "anki_guid": "mSmQ{.mG=x",
+  "upstream_nid": 1794014671774,
+  "status": "raw",
+  "text": "Yemekten kısa süre sonra gelişen çarpıntı, kramp tarzı karın ağrısı ve vasomotor bulgularla karakterize tablo {{c1::erken dumping sendromu::Postgastrektomi Komplikasyonu}} olarak tanımlanır.",
+  "spot": "Yüksek ozmolariteli gıdanın ince bağırsağa hızlı geçişi intravascular sıvı kaybına ve refleks sempatik aktivasyona yol açar.",
+  "ayirici": [
+   {
+    "terim": "Afferent Loop Sendromu",
+    "aciklama": "Safra kusması ile karakterizedir."
+   },
+   {
+    "terim": "Reaktif Hipoglisemi",
+    "aciklama": "Geç dönemde ortaya çıkar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-426DF791",
+  "anki_guid": "s6!2c@uy@_",
+  "upstream_nid": 1794014671793,
+  "status": "raw",
+  "text": "Hipergastrinemi tablosuna eşlik eden mide pH düşüşünün gözlenmediği durum {{c1::pilor obstrüksiyonu::Gastrik Patoloji}} olarak karşımıza çıkar.",
+  "spot": "Mide çıkış darlığı asit sekresyon mekanizmalarını ve gastrin düzeylerini sekonder olarak etkileyebilir.",
+  "ayirici": [
+   {
+    "terim": "Zollinger-Ellison",
+    "aciklama": "Yüksek gastrin ve düşük pH görülür."
+   },
+   {
+    "terim": "Atrofik Gastrit",
+    "aciklama": "Yüksek gastrin ve yüksek pH görülür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-0A15F018",
+  "anki_guid": "gh.2^R}[Sv",
+  "upstream_nid": 1794014671802,
+  "status": "raw",
+  "text": "Mide kanseri cerrahi tedavisinde onkolojik prensiplere uygun evreleme diseksiyonu için çıkarılması gereken minimum lenf nodu sayısı {{c1::15::Sayısal Değer}} olarak belirlenmiştir.",
+  "spot": "Yeterli evreleme ve N staging doğruluğu için en az on beş lenf nodunun incelenmesi şarttır.",
+  "ayirici": [
+   {
+    "terim": "D2 Diseksiyonu",
+    "aciklama": "Daha geniş lenfadenektomi alanını kapsar."
+   },
+   {
+    "terim": "Sentinel Nodbiyopsi",
+    "aciklama": "Mide kanserinde rutin değildir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-2BB03489",
+  "anki_guid": "x.Xyk~mxW:",
+  "upstream_nid": 1794014671807,
+  "status": "raw",
+  "text": "Japon Mide Kanseri Araştırma Derneği sınıflama sistemine göre 10. grup lenf nodu istasyonu anatomik olarak {{c1::splenik hilus::Anatomik Bölge}} bölgesinde yer alır.",
+  "spot": "Proksimal mide tümörlerinde dalak koruyucu veya splenektomi gerektiren diseksiyon alanıdır.",
+  "ayirici": [
+   {
+    "terim": "Çölyak Aks",
+    "aciklama": "9 numaralı lenf nodu istasyonudur."
+   },
+   {
+    "terim": "Hepatik Arter",
+    "aciklama": "12 numaralı istasyondur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::03_Karaciğer_Safra_Yolları_Pankreas_Dalak_ve_Periton",
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-6699DFA7",
+  "anki_guid": "B[MC.Q<dO5",
+  "upstream_nid": 1794014671821,
+  "status": "raw",
+  "text": "Bariatrik cerrahi sonrasında düzelmeyen yandaş tıbbi sorunlar arasında yer almayan ve obezite rejiminden bağımsız gelişebilen patoloji {{c1::Barrett özofagus::Cerrahi patoloji / Yaklaşım}} olmaktadır.",
+  "spot": "Barrett özofagus kronik reflü zemininde gelişir ancak obezite cerrahisi tek başına mevcut displaziyi geriletmez.",
+  "ayirici": [
+   {
+    "terim": "Tip 2 Diyabet",
+    "aciklama": "Kilo kaybı ile düzelir."
+   },
+   {
+    "terim": "Hipertansiyon",
+    "aciklama": "Biyometrik iyileşme gösterir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::01_Özofagus_Mide_Peptik_Ülser_GİS_Kanama_Malabsorpsiyon_ve_İBH",
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-CD4663B4",
+  "anki_guid": "GgB=MR+.Nj",
+  "upstream_nid": 1794014671826,
+  "status": "raw",
+  "text": "Bariatrik cerrahi prosedürleri arasında malabsorptif etkisi en yüksek olan ameliyat tipi {{c1::biliopankreatik diversiyon (BPD)::Cerrahi Yöntem}} olarak kabul edilir.",
+  "spot": "Gıda ile sindirim sıvı karışım mesafesinin çok kısaltılması nedeniyle emilim en üst düzeyde engellenir.",
+  "ayirici": [
+   {
+    "terim": "Sleeve Gastrektomi",
+    "aciklama": "Saf restriktiftir."
+   },
+   {
+    "terim": "Gastrik Banding",
+    "aciklama": "Restriktif gruptadır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-7515663C",
+  "anki_guid": "tu!}sef[Be",
+  "upstream_nid": 1794014671831,
+  "status": "raw",
+  "text": "Hem malabsorptif hem de restriktif mekanizmaları aynı anda bünyesinde barındırarak uzun dönem kilo kontrolü sağlayan bariatrik yöntem {{c1::Roux-en-Y gastrik by-pass::Cerrahi Yöntem}} olarak uygulanır.",
+  "spot": "Mide hacminin küçültülmesi ile beraber ince bağırsak by-pass'ı kombinasyon sunar.",
+  "ayirici": [
+   {
+    "terim": "İntragastrik Balon",
+    "aciklama": "Sadece restriktif geçici işlemdir."
+   },
+   {
+    "terim": "Gastrik Plikasyon",
+    "aciklama": "Restriktif prosedürdür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-11B55B28",
+  "anki_guid": "rIeJ|?HZwN",
+  "upstream_nid": 1794014690411,
+  "status": "raw",
+  "text": "Bariatrik cerrahi endikasyonları arasında vücut kitle indeksinin {{c1::35 kg/m2::Vücut Kitle İndeksi}} üzerinde olması ve buna eşlik eden {{c2::yandaş hastalık::Klinik Durum}} varlığı yer alır.",
+  "spot": "Bariatrik cerrahi kararı alınan olgularda psikiyatrik olarak sağlıklı olmak, yeme bozukluğu ve madde bağımlılığının bulunmaması mutlak koşullardandır.",
+  "ayirici": [
+   {
+    "terim": "",
+    "aciklama": "Vücut kitle indeksi >40 kg/m2 olanlar"
+   },
+   {
+    "terim": "",
+    "aciklama": "Vücut kitle indeksi 35-40 arasında olup obeziteye bağlı yandaş hastalığı bulunanlar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-B2922CB2",
+  "anki_guid": "y->+ErMv/]",
+  "upstream_nid": 1794014690563,
+  "status": "raw",
+  "text": "{{c1::Prader-Willi sendromu::Genetik Sendrom}}, sürekli yemek yeme dürtüsü nedeniyle bariatrik cerrahi için mutlak bir {{c2::kontrendikasyon::Klinik Durum}} teşkil eder.",
+  "spot": "Prader-Willi sendromu, sürekli yemek yeme dürtüsü ve zeka geriliği ile seyreden, bariatrik cerrahi açısından mutlak kontrendikasyon oluşturan genetik bir hastalıktır.",
+  "ayirici": [
+   {
+    "terim": "",
+    "aciklama": "Vücut kitle indeksinin aşırı yüksek olması"
+   },
+   {
+    "terim": "",
+    "aciklama": "18 yaşından küçük veya 65 yaşından büyük olmak"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-C28ACDC4",
+  "anki_guid": "do_?L0$mv%",
+  "upstream_nid": 1794014690657,
+  "status": "raw",
+  "text": "Morbid obezitenin patofizyolojisinde etkin olan ve mide oksintik hücrelerinden salgılanan iştah artırıcı hormon {{c1::Ghrelin::Cerrahi patoloji / Yaklaşım}} olarak adlandırılır.",
+  "spot": "Ghrelin, midede fundus ve oksintik hücrelerden salgılanan, iştahı artıran temel peptit yapılı bir hormondur.",
+  "ayirici": [
+   {
+    "terim": "Leptin",
+    "aciklama": "Tokluk hissi veren hormon"
+   },
+   {
+    "terim": "İnsülin",
+    "aciklama": "Pankreastan salınan metabolik hormon"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-0D45570D",
+  "anki_guid": "Db2UWqOP2o",
+  "upstream_nid": 1794014690662,
+  "status": "raw",
+  "text": "Prof. Dr. Nicola Scopinaro tarafından tanımlanan ve malabsorpsiyon esasına dayanan bariatrik girişim {{c1::biliopankreatik diversiyon::Cerrahi Yöntem}} adını alır.",
+  "spot": "Biliopankreatik diversiyon ameliyatı ilk defa Prof. Dr. Nicola Scopinaro tarafından tanımlanmış bir zayıflama prosedürüdür.",
+  "ayirici": [
+   {
+    "terim": "",
+    "aciklama": "Laparoskopik sleeve gastrektomi"
+   },
+   {
+    "terim": "",
+    "aciklama": "Vertikal bant gastroplasti"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-2655ACD5",
+  "anki_guid": "LAp#*w#*KB",
+  "upstream_nid": 1794014690671,
+  "status": "raw",
+  "text": "Crohn hastalığı gastrointestinal sistemde en sık {{c1::terminal ileum::Anatomik Bölge}} bölgesini tutar ve bu durum {{c2::rejyonel ileit::Alternatif İsim}} olarak da adlandırılır.",
+  "spot": "Crohn hastalığı en sık terminal ileum bölgesini tutar; bu nedenle klinik literatürde terminal ileit veya rejyonel ileit olarak da adlandırılır.",
+  "ayirici": [
+   {
+    "terim": "Rektum",
+    "aciklama": "Ülseratif kolitin ana yerleşim yeridir"
+   },
+   {
+    "terim": "Duodenum",
+    "aciklama": "Crohn nadiren tutar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-9A12BE15",
+  "anki_guid": "LmqvlovXI@",
+  "upstream_nid": 1794014690676,
+  "status": "raw",
+  "text": "İnce bağırsakta gözlenen Crohn hastalığının erken dönemdeki ilk patolojik bulgusu {{c1::aftöz ülserler::Patolojik Lezyon}} olarak kabul edilir.",
+  "spot": "İnce bağırsakta gözlenen Crohn hastalığının ilk patolojik lezyonu mukozada izlenen aftöz ülserlerdir.",
+  "ayirici": [
+   {
+    "terim": "Lineer ülserler",
+    "aciklama": "İlerleyen evrelerde görülür"
+   },
+   {
+    "terim": "Kaldırım taşı görünümü",
+    "aciklama": "Kronik fibrozis bulgusudur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-541AF559",
+  "anki_guid": "blTX~qlrvw",
+  "upstream_nid": 1794014710790,
+  "status": "raw",
+  "text": "Bakteriyel aşırı çoğalma ile seyreden kör ans sendromunda, mekanik darlık bulunmadığı için {{c1::kusma::Cerrahi patoloji / Yaklaşım}} diğer belirtilere göre çok daha nadir görülür.",
+  "spot": "Kör ans sendromu (intestinal staz), bağırsak içeriğinin geçiş alanı dışındaki segmentlerde bakterilerin aşırı çoğalması ve malabsorpsiyona yol açmasıdır.",
+  "ayirici": [
+   {
+    "terim": "İshal ve Kilo Kaybı",
+    "aciklama": "Sık görülür."
+   },
+   {
+    "terim": "Kusma",
+    "aciklama": "Mekanik obstrüksiyon olmadığı için nadirdir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::01_Özofagus_Mide_Peptik_Ülser_GİS_Kanama_Malabsorpsiyon_ve_İBH",
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-69AEFB9A",
+  "anki_guid": "dPQ>AI%Sp2",
+  "upstream_nid": 1794014710803,
+  "status": "raw",
+  "text": "İnce bağırsaklarda görülen divertiküller içerisinde tüm bağırsak duvar katlarını içeren en sık {{c1::gerçek divertikül::Cerrahi patoloji / Yaklaşım}} Meckel divertikülüdür.",
+  "spot": "Meckel divertikülü, tüm bağırsak katlarını içeren gerçek bir konjenital divertiküldür.",
+  "ayirici": [
+   {
+    "terim": "Zenker Divertikülü",
+    "aciklama": "Özofagus kaynaklı, mukoza ve submukozayı içeren yalancı divertikül."
+   },
+   {
+    "terim": "Kolon Divertikülü",
+    "aciklama": "Genellikle mukoza fıtıklaşması ile oluşan yalancı divertikül."
+   }
+  ],
+  "kodlama": "Meckel = Gerçek (tüm katlar) + Vitellin kalıntısı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-A9F2E719",
+  "anki_guid": "Pw;XWK/+LS",
+  "upstream_nid": 1794014736077,
+  "status": "raw",
+  "text": "Tüm gastrointestinal sistem adenokarsinomları değerlendirildiğinde en sık rektosigmoid bölgede görülürken, en nadir rastlandığı alan {{c1::ince bağırsaklar::Anatomik Bölge}} olarak bildirilmektedir.",
+  "spot": "İnce bağırsakların mukozal yüzey alanı çok geniş ve transit süresi hızlı olmasına rağmen adenokarsinom gelişimi şaşırtıcı derecede düşüktür.",
+  "ayirici": [
+   {
+    "terim": "Mide",
+    "aciklama": "Üst GİS adenokarsinom yerleşimidir"
+   },
+   {
+    "terim": "Rektum",
+    "aciklama": "Alt GİS malignitelerinin sık yeridir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-686CF41C",
+  "anki_guid": "pLo/scBxbj",
+  "upstream_nid": 1794014736101,
+  "status": "raw",
+  "text": "Terminal ileum rezeksiyonu yapılan hastalarda emilemeyen safra asitlerinin bağırsak lümenindeki kalsiyumu bağlaması sonucunda, serbest kalan oksalat emilimi artar ve {{c1::kalsiyum oksalat::Böbrek Taşı}} türünde taş oluşumu sıklığı artar.",
+  "spot": "Safra asitleri normalde kalsiyumu bağlayarak oksalatın bağırsaktan emilimini engeller, bu mekanizmanın bozulması taş riskini tetikler.",
+  "ayirici": [
+   {
+    "terim": "Ürik Asit Taşı",
+    "aciklama": "Gut ve metabolik bozukluklarda görülür"
+   },
+   {
+    "terim": "Sistein Taşı",
+    "aciklama": "Genetik amino asit transport kusurudur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-8D9F2B8A",
+  "anki_guid": "BT}/IwuR+8",
+  "upstream_nid": 1794014761774,
+  "status": "raw",
+  "text": "İnce bağırsak duvarındaki katmanlar incelendiğinde, anastomozun dayanıklılığını ve mekanik sağlamlığını doğrudan sağlayan en güçlü tabaka {{c1::Submukoza::Anatomik Tabaka}} olarak bilinir.",
+  "spot": "Submukoza, kollajen içeriği sayesinde dikiş tutan en güçlü bağırsak tabakasıdır.",
+  "ayirici": [
+   {
+    "terim": "Mukoza",
+    "aciklama": "Emilim ve salgı yapan en iç tabaka."
+   },
+   {
+    "terim": "Muskularis Propria",
+    "aciklama": "Peristaltizmi sağlayan ancak dikiş tutmayan tabaka."
+   }
+  ],
+  "kodlama": "Submukoza = Dikişin tutunduğu sağlam zemin.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-D47BBB2B",
+  "anki_guid": "l*GXJVX}!W",
+  "upstream_nid": 1794014761779,
+  "status": "raw",
+  "text": "İnce bağırsak fizyolojisinde peristaltik hareketleri inhibe ederek motiliteyi yavaşlatan nöropeptid bileşik {{c1::Nörotensin::Cerrahi patoloji / Yaklaşım}} iken, su atılımını artıran temel mediyatör {{c2::Serotonin::Nörotransmitter}} olarak etki gösterir.",
+  "spot": "Nörotensin motiliteyi baskılarken, serotonin bağırsak sekresyonunu ve motiliteyi artırır.",
+  "ayirici": [
+   {
+    "terim": "VIP",
+    "aciklama": "İnce bağırsakta su ve elektrolit sekresyonunu artıran hormon."
+   },
+   {
+    "terim": "Somatostatin",
+    "aciklama": "Tüm gastrointestinal hormonları inhibe eden mediyatör."
+   }
+  ],
+  "kodlama": "Nörotensin = Yavaşlatır, Serotonin = Hızlandırır.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-A0342008",
+  "anki_guid": "I{;Inb4p?{",
+  "upstream_nid": 1794014881779,
+  "status": "raw",
+  "text": "Bağırsak duvarında tümöre benzer inflamatuar kitle oluşturan amebik kolit komplikasyonuna {{c1::ameboma::Cerrahi patoloji / Yaklaşım}} adı verilir.",
+  "spot": "Entamoeba histolytica enfeksiyonunun nadir bir formu olup kolonda daralma ve karsinomu taklit eden kitleler oluşturabilir.",
+  "ayirici": [
+   {
+    "terim": "Giardia",
+    "aciklama": "Üst GI yerleşimlidir, kitle yapmaz"
+   },
+   {
+    "terim": "Ascaris",
+    "aciklama": "Mekanik obstrüksiyon yapar, kitle oluşturmaz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-2A676F99",
+  "anki_guid": "i.{.uN]w|-",
+  "upstream_nid": 1794015011835,
+  "status": "raw",
+  "text": "Gaitada gizli kan testlerinin aksine immünokimyasal gaita testlerinde hemoglobinin sağlam {{c1::globin::Moleküler Bölge}} kısmına karşı geliştirilen monoklonal veya poliklonal antikorlar kullanılır.",
+  "spot": "Bu yapısal özgüllük sayesinde alt gastrointestinal sistem dışı kaynaklı kanamalardan etkilenme oranı düşer.",
+  "ayirici": [
+   {
+    "terim": "Hem grubu",
+    "aciklama": "Geleneksel testlerin hedefidir"
+   },
+   {
+    "terim": "Peroksidaz aktivitesi",
+    "aciklama": "Geleneksel testlerin ölçtüğü parametredir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-DF494A3D",
+  "anki_guid": "u2y4u0h#fc",
+  "upstream_nid": 1794015091587,
+  "status": "raw",
+  "text": "Inen kolonda tıkayıcı tümörü bulunan mekanik bağırsak tıkanıklığında {{c1::ileoçekal valvin::Cerrahi patoloji / Yaklaşım}} çalışır durumda olması {{c2::kapalı loop::Cerrahi patoloji / Yaklaşım}} oluşmasına neden olur.",
+  "spot": "İleoçekal valvin kompetan olması, kolonik obstrüksiyonda çekumda basınç artışına ve perforasyona yol açar.",
+  "ayirici": [
+   {
+    "terim": "İnkompetan valv",
+    "aciklama": "Basınç ince bağırsağa kaçar, çekum perforasyonu azalır."
+   },
+   {
+    "terim": "Kapalı loop",
+    "aciklama": "Çekumda yüksek basınç ve iskemi riski."
+   }
+  ],
+  "kodlama": "Valv kapalı = Çekum patlar (Kapalı loop).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-A434E4B2",
+  "anki_guid": "eTH/LliKVf",
+  "upstream_nid": 1794015211613,
+  "status": "raw",
+  "text": "Ekstra mamyert Paget hastalığı vulva, skrotum gibi apokrin bez zengin bölgeleri tutarken, bu lezyonların patogenezinde sıklıkla altta yatan {{c1::gastrointestinal veya ürogenital::Sistem}} sistem tümörlerinin varlığı araştırılmalıdır.",
+  "spot": "Meme dışı Paget hastalığı in situ adenokarsinom karakterindedir ve gizli malignite riski taşır.",
+  "ayirici": [
+   {
+    "terim": "Deri melanomu",
+    "aciklama": "Pigmente lezyonlarla karışır."
+   },
+   {
+    "terim": "Basal hücreli karsinom",
+    "aciklama": "En sık görülen deri kanseridir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-2D9F6849",
+  "anki_guid": "Qem}[VY$n<",
+  "upstream_nid": 1794015241761,
+  "status": "raw",
+  "text": "Proksimal ince bağırsak tıkanıklıklarında erken ve sık ortaya çıkan bulgu {{c1::kusma::Cerrahi patoloji / Yaklaşım}} iken, distal bağırsak tıkanıklıklarında ön planda görülen bulgu {{c2::distansiyon::Cerrahi patoloji / Yaklaşım}} ve konstipasyondur.",
+  "spot": "Proksimal segmentlerin hızla dolması şiddetli kusmaya yol açarken, distal tıkanıklıklarda gaz-gaita çıkışının durması ve genişleme ön plandadır.",
+  "ayirici": [
+   {
+    "terim": "Hematemez",
+    "aciklama": "Üst gastrointestinal sistem kanamasını gösterir"
+   },
+   {
+    "terim": "Konstipasyon",
+    "aciklama": "Distal tıkanıklıklarda daha belirgindir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-9F6587B4",
+  "anki_guid": "D@q5iN8$Q8",
+  "upstream_nid": 1794015241807,
+  "status": "raw",
+  "text": "Yetişkinlerde ve özellikle gebelikte ince bağırsak tıkanıklığı gelişiminin obstetrik nedenler hariç en sık görülen mekanik nedeni {{c1::inkarsere kasık fıtıkları::Cerrahi patoloji / Yaklaşım}} iken, en sık genel cerrahi nedeni {{c2::geçmiş cerrahiye bağlı yapışıklıklar::Fizyolojik mekanizma / Yapı}} olarak bildirilmektedir.",
+  "spot": "İntraabdominal yapışıklıklar tüm ince bağırsak tıkanıklıklarının yarıdan fazlasından sorumlu temel etken konumundadır.",
+  "ayirici": [
+   {
+    "terim": "Crohn hastalığı",
+    "aciklama": "Kalın bağırsak obstrüksiyonlarının intramural nedenlerindendir"
+   },
+   {
+    "terim": "Radyasyon enteriti",
+    "aciklama": "Kronik yapışıklık ve darlık oluşturabilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-497BE478",
+  "anki_guid": "G%~0;LEr9`",
+  "upstream_nid": 1794015241812,
+  "status": "raw",
+  "text": "Gastrointestinal traktus içerisindeki kanamanın siyah renkli cıvık katran kıvamında melena olarak dışarı atılabilmesi için gereken en az kanama miktarı yaklaşık {{c1::50::Mililitre miktarı}} mililitredir.",
+  "spot": "Üst gastrointestinal sistem kaynaklı kanamaların sindirim enzimleriyle teması sonucu melena tablosu ortaya çıkar.",
+  "ayirici": [
+   {
+    "terim": "Hematokezya",
+    "aciklama": "Taze parlak kırmızı kan gelmesidir"
+   },
+   {
+    "terim": "Hematemez",
+    "aciklama": "Üst gastrointestinal sistemden kanlı kusmadır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-748DA518",
+  "anki_guid": "cQdj(Z$Ha",
+  "upstream_nid": 1794015241817,
+  "status": "raw",
+  "text": "Hematokezya şikayeti ile acil servise başvuran stabil hastalarda alt gastrointestinal sistemi üst sistem kanamalarından ayırmak ve lokalizasyon belirlemek için öncelikle {{c1::nazogastrik aspirasyon::Tanısal işlem}} yapılmalıdır.",
+  "spot": "NG sondadan safralı içerik gelmesi üst sistemi dışlar ve kanamanın ligamentum Treitz distalinden kaynaklandığını düşündürür.",
+  "ayirici": [
+   {
+    "terim": "Kolonoskopi",
+    "aciklama": "Alt GIS kanamalarında temel tanı yöntemidir"
+   },
+   {
+    "terim": "Anjiyografi",
+    "aciklama": "Masif kanamalarda tercih edilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-F386B82C",
+  "anki_guid": "I4@4#$R]E;",
+  "upstream_nid": 1794015241822,
+  "status": "raw",
+  "text": "Üst gastrointestinal sistem kanamalarının lokalizasyonunu ve tanısını netleştirmek amacıyla ilk seçilecek en güvenilir yöntem {{c1::endoskopi::Tanısal yöntem}} iken, alt GIS kanamalarında ilk yapılması gereken endoskopik işlem {{c2::rektosigmoidoskopik inceleme::Endoskopik işlem}} olabilmektedir.",
+  "spot": "Direkt görselleştirme ve erken müoterapi şansı tanı ve tedavide endoskopinin değerini artırır.",
+  "ayirici": [
+   {
+    "terim": "Nazogastrik sonda",
+    "aciklama": "Kanama seviyesini ayırt etmek için takılır"
+   },
+   {
+    "terim": "Selektif anjiyografi",
+    "aciklama": "Aktif masif kanamalarda kullanılır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-0F3505E9",
+  "anki_guid": "qEjNjX1@|#",
+  "upstream_nid": 1794015271620,
+  "status": "raw",
+  "text": "Nazogastrik sonda aspirasyonunda safralı veya beklemiş mide içeriği gelmesi, hastanın üst gastrointestinal sistem kanaması {{c1::geçirmediği::Klinik Durum}} anlamına gelir ve alt GIS odaklarına yönelimi sağlar.",
+  "spot": "Safranın varlığı pylor geçişini gösterir ve Treitz üstü aktif kanama ihtimalini dışlar.",
+  "ayirici": [
+   {
+    "terim": "Kanlı içerik",
+    "aciklama": "Üst GIS kanaması"
+   },
+   {
+    "terim": "Safralı içerik",
+    "aciklama": "Üst GIS kanaması yok"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-7A03DC36",
+  "anki_guid": "s*4&rOrE?*",
+  "upstream_nid": 1794015271634,
+  "status": "raw",
+  "text": "Gastrointestinal sistemin gizli kanamalarında en sık sebep {{c1::ince bağırsak kaynaklı lezyonlar::Gastrointestinal Hastalık}} olup, bunların içerisinde yetişkinlerde en sık görülen patoloji {{c2::anjiodisplaziler::Gastrointestinal Hastalık}} olarak saptanır.",
+  "spot": "Rutin üst ve alt endoskopi ile ulaşılamayan alanlardaki vasküler malformasyonlar gizli kanama ve demir eksikliği anemisi yapar.",
+  "ayirici": [
+   {
+    "terim": "Gizli Kanama",
+    "aciklama": "Rutin endoskopi ile görülemeyen odak"
+   },
+   {
+    "terim": "İnce Bağırsak",
+    "aciklama": "Anjiodisplazi en sık neden"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-7148C3A2",
+  "anki_guid": "z=<(+N[#o|",
+  "upstream_nid": 1794015271644,
+  "status": "raw",
+  "text": "Gastrik submukozada yerleşen ve masif üst gastrointestinal sistem kanamalarına neden olan anormal kalibreli submukozal arterler {{c1::Dieulafoy lezyonu::Gastrointestinal Hastalık}} olarak adlandırılır.",
+  "spot": "İnce dallar şeklinde ilerlemesi gereken arterin submukozada geniş kalarak erozyon yapması sonucu şiddetli kanama başlar.",
+  "ayirici": [
+   {
+    "terim": "Dieulafoy",
+    "aciklama": "Gastrik submukozada aberran büyük arter"
+   },
+   {
+    "terim": "Mallory-Weiss",
+    "aciklama": "Gastroözofageal birleşkede mukoza yırtığı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-395EFA47",
+  "anki_guid": "kvDb%.QNH}",
+  "upstream_nid": 1794015451663,
+  "status": "raw",
+  "text": "Portal hipertansiyon varlığında gelişen hepatofugal akım komponentleri arasında özofagus varisleri, rektal varisler ve {{c1::paraumbilikal varis::Kollateral damar}} yer alır.",
+  "spot": "Hepatofugal akım, portal hipertansiyonda kanın karaciğerden uzaklaşarak kollaterallere yönelmesidir.",
+  "ayirici": [
+   {
+    "terim": "Kaput meduza",
+    "aciklama": "Paraumbilikal venlerin genişlemesiyle oluşur."
+   },
+   {
+    "terim": "Splenomegali",
+    "aciklama": "Portal hipertansiyonun en sık görülen klinik bulgusudur."
+   }
+  ],
+  "kodlama": "Hepatofugal = Karaciğerden kaçış.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-EDBE6A8A",
+  "anki_guid": "H&EOooX9lt",
+  "upstream_nid": 1794015481792,
+  "status": "raw",
+  "text": "Özofagus varis kanamalarında acil ve geçici tamponad sağlayarak kanamayı durduran üç lümenli özel aparat {{c1::Sengstaken-Blakemore::Cerrahi patoloji / Yaklaşım}} isimli {{c2::balonlu tüp::Cerrahi patoloji / Yaklaşım}} sistemidir.",
+  "spot": "Mide ve özofagus balonları şişirilerek varis pakeleri mekanik olarak sıkıştırılır.",
+  "ayirici": [
+   {
+    "terim": "Levine",
+    "aciklama": "Nazogastrik beslenme tüpü"
+   },
+   {
+    "terim": "Foley",
+    "aciklama": "Üriner kateter"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-CE4D7201",
+  "anki_guid": "wo)H,:YuyB",
+  "upstream_nid": 1794015512202,
+  "status": "raw",
+  "text": "Tekrarlayan pankreatit öyküsü olan hastalarda gelişen {{c1::splenik ven trombozu::Ven / Venöz sinüs}} tablosu, sol taraflı portal hipertansiyona yol açarak {{c2::mide fundus varisleri::Cerrahi patoloji / Yaklaşım}} ve buna bağlı kanamalara neden olabilir.",
+  "spot": "Pankreas boyuncası arkasında uzanan splenik venin inflamatuar olaylar nedeniyle tıkanması sonucu sol taraflı (prehepatik) portal hipertansiyon ve gastrik varisler görülür.",
+  "ayirici": [
+   {
+    "terim": "Özofagus varisleri",
+    "aciklama": "Sol taraflı portal hipertansiyonda basınç normal olduğu için beklenmez"
+   },
+   {
+    "terim": "Portal vein trombozu",
+    "aciklama": "Yaygın portal tutulum yapar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-D587AE92",
+  "anki_guid": "HEQ3x?+>*$",
+  "upstream_nid": 1794015512221,
+  "status": "raw",
+  "text": "Sistik arter vakaların büyük çoğunluğunda {{c1::sağ hepatik arter::Damar}} kökenlidir ve cerrahi diseksiyonda Calot üçgeninde kritik öneme sahiptir.",
+  "spot": "Sistik arter %90 oranında sağ hepatik arterden çıkar; ayrıca sol hepatik, ana hepatik veya gastroduodenal arterden de kaynaklanabilir.",
+  "ayirici": [
+   {
+    "terim": "Sol gastrik arter",
+    "aciklama": "Çölyak trunkus ilk dalıdır, sistik arter kaynağı olmaz"
+   },
+   {
+    "terim": "Superior mezenterik arter",
+    "aciklama": "Replase sağ hepatik arter kökeni olabilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::03_Karaciğer_Safra_Yolları_Pankreas_Dalak_ve_Periton",
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-A377EF45",
+  "anki_guid": "em{w7EIe]{",
+  "upstream_nid": 1794041831790,
+  "status": "raw",
+  "text": "Şiddetli peritonit tabloları içinde sinsi klinik seyri nedeniyle tanıda gecikmeye yol açan ve mortalite oranı en yüksek olan patoloji {{c1::Nontravmatik ince bağırsak perforasyonu::Klinik tablo}}'dur.",
+  "spot": "İnce bağırsak içeriği nötr pH ve düşük bakteriyel yükle başladığından erken dönemde peritoneal irritasyonu silik yapabilir; tanı geciktikçe masif bakteriyel çoğalma ve ağır sepsis geliştirir.",
+  "ayirici": [
+   {
+    "terim": "Duodenal ülser perforasyonu",
+    "aciklama": "Erken dönemde şiddetli peritonit yapar (tahta karın)"
+   },
+   {
+    "terim": "Nontravmatik ince bağırsak perforasyonu",
+    "aciklama": "Tanısı en çok geciken ve mortalitesi en yüksek"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-524DAEFF",
+  "anki_guid": "lQaRi^wZ8&",
+  "upstream_nid": 1794042118737,
+  "status": "raw",
+  "text": "Fıtık kesesi içeriğinde bulunan bağırsak veya omentum dokusunun kan akımının mekanik basıyla engellenerek doku iskemisi ve nekroz gelişmesine {{c1::strangülasyon::Klinik durum}}, içeriğin karın içine geri itilememesine ise {{c2::inkarserasyon::Klinik durum}} adı verilir.",
+  "spot": "İnkarserasyon sadece mekanik redüksiyon yetersizliğini tanımlarken; venöz basının arteryel perfüzyonu aşması ve arteriyel oklüzyon eklenmesi dokuyu gangrene götüren strangülasyona neden olur.",
+  "ayirici": [
+   {
+    "terim": "Obstrüksiyonlu herni",
+    "aciklama": "Lümen tıkanıklığı vardır ancak dolaşım henüz tam bozulmamış olabilir."
+   },
+   {
+    "terim": "Redüktabl",
+    "aciklama": "Elle veya spontan batına dönebilen kese."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-24B8408D",
+  "anki_guid": "C^J<DTe3Qz",
+  "upstream_nid": 1794042531900,
+  "status": "raw",
+  "text": "Mide asit sıvısının aspirasyonu ile gelişen hastada oksijenasyon sağlanamazsa kısa sürede ARDS gelişebilir; bu durumda ilk yapılacak iş {{c1::hipoksinin düzeltilmesi::Tedavi yaklaşımı}} ve aspire edilen sıvının temizlenmesidir.",
+  "spot": "Akut akciğer hasarının ilerlemesini durdurmak için alveoler oksijen basıncının hızla normale getirilmesi ve havayolu temizliği hayati önem taşır.",
+  "ayirici": [
+   {
+    "terim": "Steroid başlanması",
+    "aciklama": "Tüm diğer tedaviler başarısız olursa düşünülür."
+   },
+   {
+    "terim": "Antibiyotik başlanması",
+    "aciklama": "Profilaktik olarak rutin verilmez."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-7F363B2A",
+  "anki_guid": "h=8{,I?>;1",
+  "upstream_nid": 1794042634505,
+  "status": "raw",
+  "text": "Yoğun bakımda yatan kritik hastalarda gastrointestinal sisteme etkiler arasında en sık görülen üst gis komplikasyonu {{c1::gis kanaması::GİS Komplikasyonu}} durumudur.",
+  "spot": "Stres ülserleri ve mukoza iskemi zemininde yoğun bakım hastalarında kanama riski belirgin artmıştır.",
+  "ayirici": [
+   {
+    "terim": "Akut akalkülöz kolesistit",
+    "aciklama": "Yoğun bakımda riski artan tablodur"
+   },
+   {
+    "terim": "Paralitik ileus",
+    "aciklama": "Motilite kaybı ile görülür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-6162C52F",
+  "anki_guid": "j*810$<#0M",
+  "upstream_nid": 1794054562557,
+  "status": "raw",
+  "text": "{{c1::Fumonisinler::Mikotoksin}}, mısır ve ürünlerinde bulunur ve {{c2::özofagus kanseri::Mikroorganizma / Virülans / Tanı}} ile ilişkilendirilir.",
+  "spot": "Fumonisinler mısırda üreyen mantarların toksinidir ve kronik alımı özofagus kanseri riskini artırır.",
+  "ayirici": [
+   {
+    "terim": "Aflatoksin",
+    "aciklama": "Aspergillus tarafından üretilen ve hepatosellüler karsinom yapan toksindir."
+   },
+   {
+    "terim": "Okratoksin",
+    "aciklama": "Aspergillus ve Penicillium kaynaklı olup nefrotoksisiteye neden olur."
+   }
+  ],
+  "kodlama": "Fumonisin = Mısırda bulunur, özofagusu kanser yapar.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::01_Anatomi::06_Sindirim_Sistemi_Anatomisi::01_Ağız_Boşluğu_Dil_Tükrük_Bezleri_ve_Özofagus",
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-58BA8C11",
+  "anki_guid": "Pi*Q3/u*z.",
+  "upstream_nid": 1794057394613,
+  "status": "raw",
+  "text": "Krikofarengeal kasın relaksasyon yetersizliği sonucu oluşan {{c1::Zenker divertikülü::Klinik tanı / Belirteç / Tedavi}}, tipik olarak {{c2::farenks::Anatomik bölge}} kaynaklı bir pulsiyon divertikülüdür.",
+  "spot": "Farengeal bölgedeki yüksek basınç, mukozanın zayıf noktadan dışarı doğru fıtıklaşmasına neden olur.",
+  "ayirici": [
+   {
+    "terim": "Schatzki halkası",
+    "aciklama": "Özofagogastrik bileşkede mukozal halka."
+   },
+   {
+    "terim": "Hiatus hernisi",
+    "aciklama": "Midenin diafragma üzerine çıkması."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-355B98A4",
+  "anki_guid": "wq^_B?j#|-",
+  "upstream_nid": 1794060390361,
+  "status": "raw",
+  "text": "Diyagnostik peritoneal lavaj (DPL) işleminde aspiratta {{c1::miks bakteriyel flora::Laboratuvar Bulgusu}} gelmesi, batın içerisinde {{c2::bağırsak içeriği::Patolojik Bulgusu}} olduğunu gösterir ve acil laparotomi endikasyonudur.",
+  "spot": "İçi boş organ perforasyonları batın içi kontaminasyona yol açar.",
+  "ayirici": [
+   {
+    "terim": "Berrak sıvı",
+    "aciklama": "Negatif lavaj bulgusudur."
+   },
+   {
+    "terim": "Kan varlığı",
+    "aciklama": "Hemorajik şok bulgusudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-025B43D3",
+  "anki_guid": "nU^|AA*S9N",
+  "upstream_nid": 1794060431017,
+  "status": "raw",
+  "text": "{{c1::Mide ve pankreas::Karın Bölgesi}} patolojileri {{c2::epigastrik bölge::Anatomik Bölge}} ağrısı ile kendini gösterir.",
+  "spot": "Viseral afferent liflerin omuriliğe giriş seviyesi nedeniyle üst gastrointestinal sistem patolojileri epigastriumda yansıma ağrısı oluşturur.",
+  "ayirici": [
+   {
+    "terim": "Sağ Üst Kadran",
+    "aciklama": "Safra kesesi ve karaciğer patolojileri"
+   },
+   {
+    "terim": "Sol Üst Kadran",
+    "aciklama": "Dalak patolojileri ve divertikülit"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-D594D9C1",
+  "anki_guid": "c8coE)*mwW",
+  "upstream_nid": 1794060431033,
+  "status": "raw",
+  "text": "{{c1::İnce bağırsak::Sindirim Sistemi}} patolojileri ve apandisitin erken aşaması {{c2::umbilikal bölge::Anatomik Bölge}} ağrısı verir.",
+  "spot": "Orta bağırsak kökenli yapılar periumbilikal bölgede visseral ağrı duyusuna sebep olur.",
+  "ayirici": [
+   {
+    "terim": "Suprapubik Bölge",
+    "aciklama": "Kolon ve rektum"
+   },
+   {
+    "terim": "Epigastrium",
+    "aciklama": "Mide patolojileri"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-3A9E5C86",
+  "anki_guid": "vUleu&DMfc",
+  "upstream_nid": 1794060431074,
+  "status": "raw",
+  "text": "Özofagusun orta kısmındaki ilk anatomik darlık {{c1::arkus aorta::Vasküler Yapı}} ve {{c2::sol ana bronş::Solunum Yapısı}} basısı ile oluşur.",
+  "spot": "Özofagus, komşu vasküler ve solunum yapıları nedeniyle anatomik darlıklar içerir.",
+  "ayirici": [
+   {
+    "terim": "İkinci darlık",
+    "aciklama": "Sol ana bronş ve arkus aorta basısı."
+   },
+   {
+    "terim": "Üçüncü darlık",
+    "aciklama": "Özofagusun diafragmadan geçtiği hiatus bölgesi."
+   }
+  ],
+  "kodlama": "Darlıklar = Krikoid, Aorta/Bronş, Diafragma.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-4B1EA16F",
+  "anki_guid": "db~48t;kj?",
+  "upstream_nid": 1794060431079,
+  "status": "raw",
+  "text": "Gastroözofageal reflü hastalığının en sık karşılaşılan semptomu {{c1::retrosternal yanma hissi::Klinik Belirti}} yani {{c2::heartburn::Klinik Terim}} durumudur.",
+  "spot": "Mide asidinin özofagus mukozasını irrite etmesiyle sternum arkasında yanma ve batma hissi ortaya çıkar.",
+  "ayirici": [
+   {
+    "terim": "Regürjitasyon",
+    "aciklama": "Mide içeriğinin ağza gelmesi"
+   },
+   {
+    "terim": "Disfaji ve Odinofaji",
+    "aciklama": "Komplikasyon olarak görülebilir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-F52C7DDF",
+  "anki_guid": "]Q>Gv9rJQ",
+  "upstream_nid": 1794060431084,
+  "status": "raw",
+  "text": "Gastroözofageal reflüde tanı için en duyarlı ve altın standart yöntem {{c1::24 saat pH monitorizasyonu::Tanı Yöntemi}} ve {{c2::impedans ölçümü::Tanı Yöntemi}} sistemidir.",
+  "spot": "Asit reflu epizotlarının süre ve sıklığını, semptomlarla korelasyonunu doğrudan kaydeder.",
+  "ayirici": [
+   {
+    "terim": "Endoskopi",
+    "aciklama": "Mukozal hasarı ve komplikasyonları değerlendirir"
+   },
+   {
+    "terim": "Baryumlu Grafik",
+    "aciklama": "Hiatal hernileri ve darlıkları gösterir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [
+   "tus_king::09_Genel_Cerrahi::05_Özofagus_Mide_ve_İnce_Bağırsak_Cerrahisi::01_Özofagus_ve_Mide_Cerrahisi_Bariatrik_Cerrahi"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-65070E2E",
+  "anki_guid": "en-^??1DVk",
+  "upstream_nid": 1794673425047,
+  "status": "raw",
+  "text": "Üst özofagus sfinkteri olan {{c1::ÜÖS::Cerrahi patoloji / Yaklaşım}} kasılması {{c2::krikofaringeus kası::Kas}} aktivitesiyle sağlanır.",
+  "spot": "Krikofaringeus kası, özofagusun girişini kapatarak hava yutulmasını engelleyen sfinkterdir.",
+  "ayirici": [
+   {
+    "terim": "Alt özofagus sfinkteri",
+    "aciklama": "Fizyolojik bir kapakçık olup kas yapısı yoktur."
+   },
+   {
+    "terim": "Diafragmatik kruslar",
+    "aciklama": "Özofagusun alt kısmını destekleyen dışsal yapı."
+   }
+  ],
+  "kodlama": "ÜÖS = Krikofaringeus (Kas).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-D9F498D5",
+  "anki_guid": "sX-zPyPA|M",
+  "upstream_nid": 1794673425150,
+  "status": "raw",
+  "text": "Fulminan kolit ve toksik megakolon tablosu bulunan aktif inflamatuvar bağırsak hastalarında perforasyon riskini artırdığı için {{c1::kolonoskopi::Girişimsel İşlem}} yapılması kesinlikle kontrendikedir.",
+  "spot": "İnflamasyon nedeniyle duvar direnci azalmış bağırsakta endoskopik hava insufflasyonu ve manipülasyonu kolayca yırtılmaya yol açar.",
+  "ayirici": [
+   {
+    "terim": "Açıklanmayan rektal kanama",
+    "aciklama": "Kolonoskopi endikasyonudur"
+   },
+   {
+    "terim": "Demir eksikliği anemisi",
+    "aciklama": "Kolonoskopi endikasyonudur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-168E424C",
+  "anki_guid": "I{f/wv-Y3n",
+  "upstream_nid": 1794673425181,
+  "status": "raw",
+  "text": "Mide kanserinde sol supraclaviküler lenf nodu metastazı {{c1::Virchow nodu::Lenf nodu}}, sol aksiller lenf nodu metastazı ise {{c2::Irish nodu::Lenf nodu}} olarak adlandırılır.",
+  "spot": "Mide kanserinin lenfatik yayılım yolları arasında uzak lenf nodu tutulumları önemli prognostik belirteçlerdir.",
+  "ayirici": [
+   {
+    "terim": "Sister Mary Joseph nodülü",
+    "aciklama": "Umbilikusta metastatik kitle"
+   },
+   {
+    "terim": "Krukenberg tümörü",
+    "aciklama": "Ovaryal metastaz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-37979CF7",
+  "anki_guid": "wd9wMmWpA_",
+  "upstream_nid": 1794673425193,
+  "status": "raw",
+  "text": "Özofagus perforasyonlarında cerrahi tedavinin temel prensipleri arasında perforasyonun kapatılması, kontamine alanın drenajı, hastanın beslenmesinin sağlanması ve {{c1::geniş spektrumlu antibiyotik tedavisi::Cerrahi patoloji / Yaklaşım}} yer alır; tedavide en önemli başarı faktörü ise cerrahinin ilk {{c2::24 saat içinde::Zaman Sınırı}} yapılmasıdır.",
+  "spot": "Erken onarım mediastinit ve ölüm riskini önemli ölçüde azaltır.",
+  "ayirici": [
+   {
+    "terim": "Drenaj",
+    "aciklama": "Kontamine alanın temizlenmesi."
+   },
+   {
+    "terim": "Erken Onarım",
+    "aciklama": "İlk 24 saat içinde yapılması en kritik prognostik faktördür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-26FAD4D4",
+  "anki_guid": "gu+lW2ia%2",
+  "upstream_nid": 1794673425672,
+  "status": "raw",
+  "text": "Mide kanserinin periumbilikal bölgeye metastaz yaparak nodüler kitle oluşturmasına {{c1::Sister Mary Joseph nodülü::Eponim terim}} denir.",
+  "spot": "Lenfatik veya venöz yolla göbek çevresine yayılım.",
+  "ayirici": [
+   {
+    "terim": "Virchow nodülü",
+    "aciklama": "Sol supraklavikular LN."
+   },
+   {
+    "terim": "Irish nodülü",
+    "aciklama": "Sol aksiller LN."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-2A27F059",
+  "anki_guid": "P_(2pqBk5n",
+  "upstream_nid": 1794673425785,
+  "status": "raw",
+  "text": "Mallory-Weiss yırtığı tanısında altın standart tanı yöntemi {{c1::endoskopi::Tanı yöntemi}} işlemidir.",
+  "spot": "Mallory-Weiss yırtığı, şiddetli kusma sonrası özofagogastrik bileşkede oluşan mukozal laserasyondur.",
+  "ayirici": [
+   {
+    "terim": "Boerhaave Sendromu",
+    "aciklama": "Özofagusun tam kat yırtılması, cerrahi acildir."
+   },
+   {
+    "terim": "Dieulafoy Lezyonu",
+    "aciklama": "Midede submukozal arterin kanamasıdır."
+   }
+  ],
+  "kodlama": "Kusma sonrası kanama = Mallory-Weiss.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-084F2D82",
+  "anki_guid": "ur9p@d;KTg",
+  "upstream_nid": 1794673443134,
+  "status": "raw",
+  "text": "Mallory-Weiss sendromunda kanama genellikle spontan durur, ancak devam eden kanamalarda {{c1::endoskopik::Tedavi yöntemi}} müdahaleler uygulanabilir.",
+  "spot": "Aşırı kusma sonrası özofagogastrik bileşkede mukozal yırtık.",
+  "ayirici": [
+   {
+    "terim": "Cerrahi",
+    "aciklama": "Nadiren gerekir"
+   },
+   {
+    "terim": "Epinefrin",
+    "aciklama": "Endoskopik hemostaz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::09_Genel_Cerrahi::05. Özofagus, Mide ve İnce Bağırsak Cerrahisi::01. Özofagus ve Mide Cerrahisi, Bariatrik Cerrahi",
+  "upstream_tags": [],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]

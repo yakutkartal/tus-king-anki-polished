@@ -1,0 +1,3374 @@
+[
+ {
+  "id": "TK-PED-03C08A45",
+  "anki_guid": "lW9iKE9/WO",
+  "upstream_nid": 1793888674804,
+  "status": "raw",
+  "text": "Ek gıdalara geçişle birlikte başlayan kronik ishal, büyüme geriliği ve kilo kaybı olan süt çocuğunda öncelikle {{c1::çölyak hastalığı::Gastrointestinal hastalık}} düşünülmelidir.",
+  "spot": "Gluten maruziyeti sonrası gelişen villöz atrofi ve malabsorbsiyon.",
+  "ayirici": [
+   {
+    "terim": "Çölyak",
+    "aciklama": "Gluten duyarlılığı"
+   },
+   {
+    "terim": "Kistik Fibrozis",
+    "aciklama": "Ter testi ile tanı"
+   },
+   {
+    "terim": "İnek sütü intoleransı",
+    "aciklama": "Genellikle daha erken yaşta başlar"
+   }
+  ],
+  "kodlama": "Ek gıda + ishal + büyüme duraklaması = Çölyak",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::01_Özofagus_Mide_Peptik_Ülser_GİS_Kanama_Malabsorpsiyon_ve_İBH",
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-B579B3E4",
+  "anki_guid": "L^?Po&}?J&",
+  "upstream_nid": 1793888674810,
+  "status": "raw",
+  "text": "Adölesan dönemde başlayan nörolojik bulgular, karaciğer enzim yüksekliği ve hepatomegali varlığında {{c1::Wilson hastalığı::Metabolik hastalık}} tanısı için serum seruloplazmin düzeyi bakılmalıdır.",
+  "spot": "Bakır metabolizması bozukluğu sonucu karaciğer ve bazal ganglionlarda bakır birikimi.",
+  "ayirici": [
+   {
+    "terim": "Seruloplazmin",
+    "aciklama": "Wilson tanısında ilk basamak"
+   },
+   {
+    "terim": "Alfa-1 Antitripsin",
+    "aciklama": "Karaciğer ve akciğer tutulumu"
+   }
+  ],
+  "kodlama": "Gençte karaciğer + nörolojik bulgu = Wilson",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-73833D1E",
+  "anki_guid": "os/S+rKaJY",
+  "upstream_nid": 1793893955079,
+  "status": "raw",
+  "text": "Üç aydan uzun süredir devam eden, basmakla solan, kaşıntılı ürtiker atakları {{c1::kronik idyopatik ürtiker::Pediatrik sendrom / Bulgular}} tanısını destekler.",
+  "spot": "Mast hücrelerinden histamin salınımının tetiklenmesi ancak spesifik bir alerjenin saptanamaması.",
+  "ayirici": [
+   {
+    "terim": "Ürtikerya pigmentoza",
+    "aciklama": "Mastositoz formudur, Darier bulgusu pozitiftir"
+   },
+   {
+    "terim": "Muckle-Wells",
+    "aciklama": "Otoinflamatuar sendrom"
+   }
+  ],
+  "kodlama": "6 haftadan uzun süren ürtiker = Kronik.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-D1872961",
+  "anki_guid": "B}+E8B}pvp",
+  "upstream_nid": 1793895215177,
+  "status": "raw",
+  "text": "Süt çocukluğu dönemindeki gastroözofageal reflü vakalarında, kronik asit maruziyetine bağlı gelişen metaplastik bir komplikasyon olan {{c1::Barrett özofagusu::Pediatrik sendrom / Bulgular}} görülme olasılığı oldukça düşüktür.",
+  "spot": "Süt çocuklarında özofagus mukozası asit hasarına karşı erişkinlere göre daha dirençlidir veya maruziyet süresi metaplazi gelişimi için yeterli değildir.",
+  "ayirici": [
+   {
+    "terim": "Barrett Özofagusu",
+    "aciklama": "Uzun süreli reflü sonucu skuamöz epitelin kolumnar epitele dönüşümü."
+   },
+   {
+    "terim": "Aspirasyon Pnömonisi",
+    "aciklama": "Reflünün en ciddi solunum sistemi komplikasyonudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-7F88917F",
+  "anki_guid": "v2P}Q~@fxC",
+  "upstream_nid": 1793897555245,
+  "status": "raw",
+  "text": "Gece ishali olmayan, pişik ve karın distansiyonu ile seyreden kronik ishalli çocukta, karbonhidrat malabsorpsiyonuna bağlı gelişen tablo {{c1::osmotik ishal::Pediatrik sendrom / Bulgular}}dir.",
+  "spot": "Karbonhidratların emilememesi lümende ozmotik yükü artırarak su çekilmesine neden olur.",
+  "ayirici": [
+   {
+    "terim": "Sekretuvar ishal",
+    "aciklama": "Gece de devam eder"
+   },
+   {
+    "terim": "Giardiazis",
+    "aciklama": "Kronik ishal nedenidir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-E3788F33",
+  "anki_guid": "u+I9R}F9t7",
+  "upstream_nid": 1793897615179,
+  "status": "raw",
+  "text": "Karaciğer fonksiyon bozukluğu, Coombs negatif hemolitik anemi ve nörolojik bulgularla seyreden bakır metabolizması bozukluğu {{c1::Wilson hastalığı::Klinik tablo / Hastalık}}'dir.",
+  "spot": "ATP7B gen mutasyonu sonucu bakırın safraya atılamayıp dokularda birikmesi.",
+  "ayirici": [
+   {
+    "terim": "SSPE",
+    "aciklama": "Kızamık sonrası gelişen nörodejeneratif süreç"
+   },
+   {
+    "terim": "Friedreich Ataksisi",
+    "aciklama": "Genetik ataksi tablosu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-C5C3C2D2",
+  "anki_guid": "h2vcTK0W,W",
+  "upstream_nid": 1793897670547,
+  "status": "raw",
+  "text": "Alfa-fetoprotein (AFP) yüksekliği en sık {{c1::gonadal germ hücreli tümör::Klinik tanı / Belirteç / Tedavi}} ve hepatosellüler karsinomda gözlenir.",
+  "spot": "Fetal dönemde karaciğer ve yolk kesesi tarafından üretilir.",
+  "ayirici": [
+   {
+    "terim": "Multipl miyelom",
+    "aciklama": "M proteini"
+   },
+   {
+    "terim": "Osteosarkom",
+    "aciklama": "Alkalen fosfataz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-7AE6032C",
+  "anki_guid": "fZv1%FJp9!",
+  "upstream_nid": 1793897670717,
+  "status": "raw",
+  "text": "Obezite; astım, polikistik over sendromu ve hipertansiyon gibi birçok kronik hastalık için önemli bir {{c1::Risk faktörü::Pediatrik sendrom / Bulgular}} oluşturur.",
+  "spot": "Obezite, kronik inflamatuar süreçleri tetikleyerek metabolik ve solunumsal hastalıkların gelişimi için zemin hazırlar.",
+  "ayirici": [
+   {
+    "terim": "Metabolik sendrom",
+    "aciklama": "Obezite, hipertansiyon ve dislipidemi birlikteliğidir."
+   },
+   {
+    "terim": "Tip 2 Diyabet",
+    "aciklama": "İnsülin direnci ile obezite arasında doğrudan ilişki vardır."
+   }
+  ],
+  "kodlama": "Obezite = İnflamasyon ve kronik hastalık tetikleyicisi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-6D8D2D2B",
+  "anki_guid": "jn1;%Zs7^a",
+  "upstream_nid": 1793898097263,
+  "status": "raw",
+  "text": "İdiyopatik nefrotik sendromda tromboz riskini artıran faktörler arasında antitrombin III kaybı, trombositoz ve hipovolemi yer alırken, {{c1::Faktör VIII::Pediatrik sendrom / Bulgular}} düzeyinin azalması beklenmez, aksine artış gösterir.",
+  "spot": "Hiperkoagülabilite, proteinüri ile antikoagülan proteinlerin kaybı ve karaciğerin prokoagülan protein sentezini artırmasıyla oluşur.",
+  "ayirici": [
+   {
+    "terim": "Antitrombin III",
+    "aciklama": "İdrarla atılır."
+   },
+   {
+    "terim": "Fibrinojen",
+    "aciklama": "Nefrotik sendromda artar."
+   }
+  ],
+  "kodlama": "Nefrotik sendrom = Hiperkoagülabilite",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-8D5BD33D",
+  "anki_guid": "I3ljv{NTd>",
+  "upstream_nid": 1793898190940,
+  "status": "raw",
+  "text": "Bebeklik döneminden itibaren devam eden, enfeksiyonlarla alevlenen bifazik stridor ve kronik öksürük varlığında, bronkodilatör yanıtı olmayan hastalarda {{c1::vasküler halka::Anatomik Patoloji}} düşünülmelidir.",
+  "spot": "Aort arkus anomalilerinin trakea ve özofagusu çevreleyerek bası yapması sonucu oluşan obstrüktif hava yolu semptomları.",
+  "ayirici": [
+   {
+    "terim": "Ayırıcı Tanı 1",
+    "aciklama": "Astım (Bronkodilatör yanıtı beklenir)"
+   },
+   {
+    "terim": "Ayırıcı Tanı 2",
+    "aciklama": "Yabancı cisim (Ani başlangıçlıdır)"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-B882A54D",
+  "anki_guid": "ep|Wb*zrfF",
+  "upstream_nid": 1793898441863,
+  "status": "raw",
+  "text": "İki aylık bebekte portal ödem, duktuler reaksiyon ve kolestaz varlığında öncelikle {{c1::ekstrahepatik biliyer atrezi::Patolojik bulgu / Gen / Tümör}} düşünülmelidir.",
+  "spot": "Safra yollarının tıkanıklığına bağlı sekonder karaciğer hasarı.",
+  "ayirici": [
+   {
+    "terim": "Gilbert",
+    "aciklama": "Hafif hiperbilirubinemi"
+   },
+   {
+    "terim": "Crigler-Najjar",
+    "aciklama": "Glukuronil transferaz eksikliği"
+   }
+  ],
+  "kodlama": "Bebek + Kolestaz",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-5F1A0589",
+  "anki_guid": "dp]qjB+D|_",
+  "upstream_nid": 1793898479087,
+  "status": "raw",
+  "text": "Yenidoğan döneminde başlayan kronik ishal etiyolojisinde en az olası olan, genellikle daha geç çocukluk döneminde semptomatik hale gelen durum {{c1::Konjenital sukroz izomaltaz eksikliği::Pediatrik sendrom / Bulgular}}'dir.",
+  "spot": "Sukroz ve izomaltaz enzimleri, ek gıdaya geçişle birlikte diyetle alınan disakkaritlerin sindirimi için gereklidir.",
+  "ayirici": [
+   {
+    "terim": "Mikrovillus inklüzyon hastalığı",
+    "aciklama": "Yenidoğan döneminde şiddetli diyare ile seyreder."
+   },
+   {
+    "terim": "Konjenital laktaz eksikliği",
+    "aciklama": "Doğumdan itibaren anne sütü alımıyla semptom verir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-D1D1F59B",
+  "anki_guid": "CPW*nTd643",
+  "upstream_nid": 1793898479173,
+  "status": "raw",
+  "text": "Alagille sendromu gibi kronik kolestazı olan hastalarda gelişen E vitamini eksikliğinde nörolojik bulgular izlenirken, {{c1::psödotümör serebri::Nörolojik Bulgular}} görülmesi beklenmez.",
+  "spot": "E vitamini eksikliği posterior kolon ve spinoserebellar traktus dejenerasyonuna yol açarak ataksi ve refleks kaybı yapar.",
+  "ayirici": [
+   {
+    "terim": "E Vitamini Eksikliği",
+    "aciklama": "Ataksi, arefleksi, oftalmopleji, nistagmus"
+   },
+   {
+    "terim": "Psödotümör Serebri",
+    "aciklama": "Genellikle A vitamini toksisitesi ile ilişkilidir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-B57A6720",
+  "anki_guid": "lv)6T+/bZ7",
+  "upstream_nid": 1793898581899,
+  "status": "raw",
+  "text": "Beslenme sonrası gelişen, bol, sulu ve köpüklü dışkılama ile karakterize kronik ishal tablosu {{c1::osmotik::İshal Tipi}} ishal mekanizması ile uyumludur.",
+  "spot": "Osmotik ishal, bağırsak lümeninde emilemeyen maddelerin su tutması sonucu oluşur.",
+  "ayirici": [
+   {
+    "terim": "Sekretuar ishal",
+    "aciklama": "Açlıkta devam eden, elektrolit kaybı ile giden ishal."
+   },
+   {
+    "terim": "Osmotik ishal",
+    "aciklama": "Açlıkta düzelen, emilim bozukluğu kaynaklı ishal."
+   }
+  ],
+  "kodlama": "Osmotik = Açlıkta düzelir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-FAR-04BF7DB4",
+  "anki_guid": "H.Fk)==>2F",
+  "upstream_nid": 1793960830581,
+  "status": "raw",
+  "text": "Çocuklarda viral enfeksiyonlar sırasında aspirin kullanımı, {{c1::Reye Sendromu::Klinik tablo / Hastalık}} olarak bilinen ve {{c2::karaciğer::İlaç / Reseptör / Etki}} ile beyin dokusunda ciddi hasarla seyreden tabloya zemin hazırlayabilir.",
+  "spot": "Mitokondriyal disfonksiyon sonucu gelişen akut ensefalopati ve hepatik steatoz ile karakterizedir.",
+  "ayirici": [
+   {
+    "terim": "Serebral ödem",
+    "aciklama": "En sık ölüm nedeni"
+   },
+   {
+    "terim": "Karaciğer nekrozu",
+    "aciklama": "Patolojik bulgu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::02_Solunum_Döküntü_GİS_ve_Zoonotik_RNA_Virüsleri",
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-AEB46FCB",
+  "anki_guid": "m@<d<73a~9",
+  "upstream_nid": 1794006991957,
+  "status": "raw",
+  "text": "Bilateral {{c1::koanal atrezi::Anomali}} varlığında, nazal yolla uygulanan {{c2::CPAP::Destek}} yöntemi hava geçişini sağlayamayacağı için kontrendikedir.",
+  "spot": "Bilateral koanal atrezide bebek zorunlu burun solunumu yaptığı için CPAP hava yolunu açamaz.",
+  "ayirici": [
+   {
+    "terim": "Pierre Robin Sekansı",
+    "aciklama": "Mikrognati ve glossoptozis nedeniyle üst hava yolu obstrüksiyonu yapar."
+   },
+   {
+    "terim": "Laringomalazi",
+    "aciklama": "İnspiratuvar stridor ile seyreden, genellikle benign seyirli anatomik anomalidir."
+   }
+  ],
+  "kodlama": "Bilateral atrezi = Ağızdan soluyamaz, acil entübasyon.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-D5E97C80",
+  "anki_guid": "C1{Pe#ru#p",
+  "upstream_nid": 1794007142001,
+  "status": "raw",
+  "text": "Rotor sendromunda idrar koproporfirin atılımı artmış olup, bilirubin düzeyleri {{c1::2-5 mg/dL::Bilirubin Seviyesi}} arasında saptanırken karaciğer fonksiyon testleri genellikle {{c2::normal::Laboratuvar Bulgusu}} bulunur.",
+  "spot": "Rotor sendromunda bilirubin atılım bozukluğu eşlik ederken karaciğer fonksiyon testleri genellikle normaldir.",
+  "ayirici": [
+   {
+    "terim": "Rotor Sendromu",
+    "aciklama": "Organik anion alım ve depolanma defektidir."
+   },
+   {
+    "terim": "Crigler-Najjar",
+    "aciklama": "Konjugasyon kusurudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-62BBF2C2",
+  "anki_guid": "F5:007}#XR",
+  "upstream_nid": 1794007220730,
+  "status": "raw",
+  "text": "Ödemli doğan bebekte karaciğer ve dalak büyüklüğü saptanıp {{c1::Direct Coombs testi::Pediatrik sendrom / Bulgular}} pozitif bulunduğunda öncelikli tanı {{c2::Rh uyuşmazlığı::Pediatrik sendrom / Bulgular}} düşülmelidir.",
+  "spot": "İmmün kökenli hidrops fetalis vakalarında maternal antikorlar fetal eritrositleri yıkar.",
+  "ayirici": [
+   {
+    "terim": "Alfa talasemi",
+    "aciklama": "Coombs testi genellikle negatiftir."
+   },
+   {
+    "terim": "Non-immün nedenler",
+    "aciklama": "Coombs testi ile ilişkisizdir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-21159F62",
+  "anki_guid": "vHg=48QjgH",
+  "upstream_nid": 1794007235753,
+  "status": "raw",
+  "text": "Yenidoğanın geç başlangıçlı hemorajik hastalığı etiyolojisinde en sık görülen doğumsal veya edinsel karaciğer ve safra yolu patolojisi {{c1::biliyer atrezi::Gastrointestinal Hastalık}} durumudur.",
+  "spot": "Safra akımının kesilmesi yağda eriyen vitaminlerin özellikle K vitamininin emilimini engeller.",
+  "ayirici": [
+   {
+    "terim": "Diğer Nedenler",
+    "aciklama": "Kistik fibrozis, kronik ishal, abetalipoproteinemi"
+   },
+   {
+    "terim": "Risk Faktörü",
+    "aciklama": "Anne sütü ile beslenme"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-09A2D961",
+  "anki_guid": "e521Qh=Wh@",
+  "upstream_nid": 1794007381806,
+  "status": "raw",
+  "text": "{{c1::Barakat sendromu::Klinik tablo / Hastalık}}, hipoparatiroidizm, sensörinörinöl işitme kaybı ve {{c2::renal hastalık::Sistem Tutulumu}} ile karakterize olan HDR sendromu olarak da bilinir.",
+  "spot": "GATA3 gen mutasyonu sonucu embriyonik dönemde böbrek, işitme ve paratiroid bez gelişimi kusura uğrar.",
+  "ayirici": [
+   {
+    "terim": "DiGeorge sendromu",
+    "aciklama": "Timus aplazisi ve hipokalsemi"
+   },
+   {
+    "terim": "Kearns-Sayre",
+    "aciklama": "Mitokondriyal myopati"
+   },
+   {
+    "terim": "Sanjad-Sakati",
+    "aciklama": "Konjenital hipoparatiroidizm"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-E94964ED",
+  "anki_guid": "jp5%^w#<x(",
+  "upstream_nid": 1794007531629,
+  "status": "raw",
+  "text": "{{c1::Ağız kenarında ve::Klinik Bulgusu}} perianal bölgede kronik dermatit gelişimine neden olan eser element {{c2::çinko::Eser Element}} eksikliğidir.",
+  "spot": "Çinko eksikliği büyümede azalma, dermatitis, immünitede bozulma ve akrodermatitis enteropatika tablosuna yol açar.",
+  "ayirici": [
+   {
+    "terim": "Bakır eksikliği",
+    "aciklama": "Mikrositer anemi ve nötropeni yapar"
+   },
+   {
+    "terim": "İyot eksikliği",
+    "aciklama": "Hipotiroidi ve guatr yapar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::01_Suda_ve_Yağda_Çözünen_Vitaminler_ile_Mineraller",
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-FED7AC23",
+  "anki_guid": "bRGH}m78Z4",
+  "upstream_nid": 1794007651584,
+  "status": "raw",
+  "text": "{{c1::Kronik Vitamin A toksikasyonu::Pediatrik sendrom / Bulgular}}, uzun kemiklerde periosteal yeni kemik oluşumu ve {{c2::hiperostoz::Klinik Bulgusu}} tablosuna neden olur.",
+  "spot": "Aşırı A vitamini, osteoblast aktivitesini uyararak periosteal kemik proliferasyonuna ve ağrılı hiperostoza yol açar.",
+  "ayirici": [
+   {
+    "terim": "D vitamini toksisitesi",
+    "aciklama": "Hiperkalsemi ve yumuşak doku kalsifikasyonu."
+   },
+   {
+    "terim": "Skorbüt",
+    "aciklama": "C vitamini eksikliği, periosteal kanama."
+   }
+  ],
+  "kodlama": "A vitamini = Hiperostoz + Fontanel kabarıklığı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-532B1CBE",
+  "anki_guid": "LSa)1/!5I{",
+  "upstream_nid": 1794007741943,
+  "status": "raw",
+  "text": "Vücuda inaktif formda alınan vitaminlerin aktif formuna dönüşebilmesi için sırasıyla önce {{c1::karaciğer::Pediatrik sendrom / Bulgular}} ve ardından {{c2::böbrek::Pediatrik sendrom / Bulgular}} organlarında metabolize edilmesi gerekir.",
+  "spot": "D vitamini öncül molekülleri karaciğerde hidroksilasyona uğradıktan sonra böbrekte son aktif formuna dönüştürülür.",
+  "ayirici": [
+   {
+    "terim": "D vitamini",
+    "aciklama": "Karaciğer ve böbrekte aktifleşir"
+   },
+   {
+    "terim": "K vitamini",
+    "aciklama": "Koagülasyon kofaktörüdür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-BA573D00",
+  "anki_guid": "v9f!}CP|#Q",
+  "upstream_nid": 1794007741952,
+  "status": "raw",
+  "text": "Diyetle alınan inaktif 7-dehidrokolesterol molekülü sırasıyla önce {{c1::deri ve karaciğer::Pediatrik sendrom / Bulgular}} dokularında, son aşamada ise {{c2::böbrek::Pediatrik sendrom / Bulgular}} dokusunda aktifleştirilir.",
+  "spot": "Ultraviyole ışın etkisiyle deride başlayan süreç karaciğer ve böbrek basamaklarıyla tamamlanır.",
+  "ayirici": [
+   {
+    "terim": "Deri",
+    "aciklama": "İlk fotoliz basamağı"
+   },
+   {
+    "terim": "Böbrek",
+    "aciklama": "Son hidroksilasyon basamağı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-EBF5E80D",
+  "anki_guid": "wWJY>BvJn~",
+  "upstream_nid": 1794007801787,
+  "status": "raw",
+  "text": "Uzun süreli total parenteral beslenme uygulanan hastalarda en sık görülen eser element eksikliği {{c1::çinko::Mineral}} eksikliği olup, eklenmediği takdirde {{c2::akrodermatitis enteropatika::Klinik sendrom}} tablosu gelişebilir.",
+  "spot": "TPN solüsyonlarında eser element eksiklikleri hızla metabolik bozukluklara ve cilt lezyonlarına yol açar.",
+  "ayirici": [
+   {
+    "terim": "Demir",
+    "aciklama": "TPN hastalarında akut eksikliği en sık görülen eser element değildir."
+   },
+   {
+    "terim": "İyot",
+    "aciklama": "Uzun süreli TPN'de çinkodan sonra ilk sırada eksikliği beklenmez."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::01_Suda_ve_Yağda_Çözünen_Vitaminler_ile_Mineraller",
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-6B1D8431",
+  "anki_guid": "zxsWAVVS5,",
+  "upstream_nid": 1794007801792,
+  "status": "raw",
+  "text": "Otozomal resesif geçişli olan {{c1::akrodermatitis enteropatika::Pediatrik sendrom / Bulgular}}, diyetle alınan çinkonun ince bağırsaklardan emilimindeki defekt sonucu ortaya çıkar ve {{c2::çinko::Mineral}} replasmanı ile tedavi edilir.",
+  "spot": "GİS emilim kusuru nedeniyle plazma çinko düzeyi düşer ve tipik mukokütanöz lezyonlar baş gösterir.",
+  "ayirici": [
+   {
+    "terim": "Bakır",
+    "aciklama": "Eksikliğinde Menkes hastalığı ve nörodejenerasyon görülür."
+   },
+   {
+    "terim": "Selenyum",
+    "aciklama": "Eksikliğinde Keshan hastalığı tablosu oluşur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::03_Biyokimya::08_Vitaminler_Mineraller_ve_Hormon_Biyokimyası::01_Suda_ve_Yağda_Çözünen_Vitaminler_ile_Mineraller",
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-1AC85F7D",
+  "anki_guid": "rCm$_m&M~a",
+  "upstream_nid": 1794007831629,
+  "status": "raw",
+  "text": "Çocukluk çağında kronik alımda diş etlerinde çizgilenme, kolik tarzı karın ağrısı, ekstansör kaslarda felçler ve bazofilik noktalama yapan ağır metal zehirlenmesi {{c1::kurşun zehirlenmesi::Toksikoloji}} tablosudur.",
+  "spot": "Kurşun heme sentezindeki enzimleri inhibe ederek hipokrom mikrositer anemiye ve nörotoksik etkilere yol açar.",
+  "ayirici": [
+   {
+    "terim": "Akut ensefalopati",
+    "aciklama": "İleri evre bulgusudur"
+   },
+   {
+    "terim": "Ekzoftalmus",
+    "aciklama": "Kurşun zehirlenmesinde görülmez"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-22EF96F6",
+  "anki_guid": "gWNWvH1M>O",
+  "upstream_nid": 1794007831657,
+  "status": "raw",
+  "text": "Kronik kurşun zehirlenmesinin iskelet sistemindeki en belirgin radyolojik bulgusu uzun kemiklerin metafizinde görülen yoğun sklerotik {{c1::kurşun çizgileri::Radyoloji}} varlığıdır.",
+  "spot": "Kurşun kalsiyum ile benzer metabolik yol izleyerek hızlı büyüyen kemik bölgelerinde uçlarda depolanır.",
+  "ayirici": [
+   {
+    "terim": "Kemik dansitesinde azalma",
+    "aciklama": "Osteoporoz bulgusudur"
+   },
+   {
+    "terim": "Periostal reaksiyon",
+    "aciklama": "Travma veya enfeksiyonda görülür"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-79049E70",
+  "anki_guid": "g@KARjbM9t",
+  "upstream_nid": 1794007861967,
+  "status": "raw",
+  "text": "Çocukluk çağında normal anyon açılı metabolik asidozun en sık nedenleri arasında gastrointestinal sistemden bikarbonat kaybına yol açan {{c1::ishal (diare)::Pediatrik sendrom / Bulgular}} ve proksimal/distal tübüler disfonksiyona neden olan {{c2::renal tübüler asidoz::Pediatrik sendrom / Bulgular}} bulunur.",
+  "spot": "Organik asit birikimi olmaksızın baz (HCO3) kaybı veya tübüler hidrojen atılım defekti normal anyon açılı asidoz yapar.",
+  "ayirici": [
+   {
+    "terim": "Laktik asidoz",
+    "aciklama": "Yüksek anyon açılı asidozdur."
+   },
+   {
+    "terim": "Renal tübüler asidoz",
+    "aciklama": "Normal anyon açılı asidozdur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-B268F79B",
+  "anki_guid": "L[?(aX4ON%",
+  "upstream_nid": 1794007891614,
+  "status": "raw",
+  "text": "{{c1::Siklik kusma sendromu::Klinik tablo / Hastalık}}, herhangi bir zamanda en az 5 atak veya son 6 ayda en az 2-3 atak geçirilmesi ile karakterizedir.",
+  "spot": "Çocukluk çağında epizodik ve stereotipik bulantı kusma atakları ile seyreden fonksiyonel gastrointestinal bozukluktur.",
+  "ayirici": [
+   {
+    "terim": "Siklik Kusma Tanı Kriteri",
+    "aciklama": "En az 5 atak veya son 6 ayda en az 2-3 atak"
+   },
+   {
+    "terim": "Ataklar Arası Süre",
+    "aciklama": "Tamamen sağlıklı dönemin olması gerekir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-2AEBCDF4",
+  "anki_guid": "MR)`X?P*us",
+  "upstream_nid": 1794007891623,
+  "status": "raw",
+  "text": "Kronik ve tekrarlayan karın ağrısı ile gelen çocukta {{c1::gece uykudan uyandıran ağrı::Pediatrik sendrom / Bulgular}}, ağrının {{c2::organik::Pediatrik sendrom / Bulgular}} kökenli olduğunu gösteren yüksek riskli bir bulgudur.",
+  "spot": "Fonksiyonel karın ağrılarında genellikle uyku bozulmaz, gece uyandıran ağrılar altta yatan organik patolojiyi düşündürür.",
+  "ayirici": [
+   {
+    "terim": "Organik Neden Bulgusu",
+    "aciklama": "Gece uykudan uyandıran ağrı"
+   },
+   {
+    "terim": "Fonksiyonel Neden Bulgusu",
+    "aciklama": "Periumbilikal ve normal büyüme"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-12198E25",
+  "anki_guid": "px<ES[[L-E",
+  "upstream_nid": 1794007891633,
+  "status": "raw",
+  "text": "Çocuklarda sık görülen fonksiyonel gastrointestinal bozukluklar arasında {{c1::abdominal migren::Pediatrik sendrom / Bulgular}} ve {{c2::siklik kusma sendromu::Klinik tablo / Hastalık}} yer alır.",
+  "spot": "Fonksiyonel gastrointestinal bozukluklar, yapısal bir patoloji olmaksızın tekrarlayan semptomlarla karakterize klinik tablolardır.",
+  "ayirici": [
+   {
+    "terim": "İBH (Crohn/Ülseratif Kolit)",
+    "aciklama": "İnflamasyon ve kanlı ishal ile giden hastalıklardır."
+   },
+   {
+    "terim": "Çölyak hastalığı",
+    "aciklama": "Gluten duyarlılığına bağlı malabsorbsiyon tablosudur."
+   }
+  ],
+  "kodlama": "Abdominal migren = Tekrarlayan karın ağrısı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-C5B41EAE",
+  "anki_guid": "iZ!kZNColS",
+  "upstream_nid": 1794007891651,
+  "status": "raw",
+  "text": "Çocukluk çağında 14 günden uzun süren ishaller {{c1::kronik ishal::Pediatrik sendrom / Bulgular}} olarak tanımlanırken {{c2::rotavirüs::Etken}} sıklıkla akut gastroenterit tablosu yapar.",
+  "spot": "Kronik ishal 14 günden uzun süren dışkılama değişikliği olup genellikle enfeksiyöz olmayan nedenleri düşündürür.",
+  "ayirici": [
+   {
+    "terim": "Akut gastroenterit",
+    "aciklama": "Genellikle 14 günden kısa süren enfeksiyöz ishaldir."
+   },
+   {
+    "terim": "İrritabl bağırsak sendromu",
+    "aciklama": "Kronik fonksiyonel ishal/kabızlık tablosudur."
+   }
+  ],
+  "kodlama": "14 gün = Kronik ishal sınırı.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-8704B41C",
+  "anki_guid": "u6BS.@[C<F",
+  "upstream_nid": 1794007891656,
+  "status": "raw",
+  "text": "İki yaş civarında sık görülen, kilo kaybı ve sistemik bulgu göstermeyen kronik ishal tablosu {{c1::toddler diaryası::Pediatrik sendrom / Bulgular}} olarak bilinen fonksiyonel diyardır.",
+  "spot": "Bağırsak motilitesinin artması veya diyet içerisindeki karbonhidrat/sıvı dengesi ile ilişkili olup iyi huyludur.",
+  "ayirici": [
+   {
+    "terim": "Toddler Diyaresi",
+    "aciklama": "Sistemik bulgusu olmayan fonksiyonel ishal"
+   },
+   {
+    "terim": "Çölyak Hastalığı",
+    "aciklama": "Malabsorpsiyon ve kilo kaybı yapar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-FBFBB537",
+  "anki_guid": "oJ4Gt|m/s0",
+  "upstream_nid": 1794007921770,
+  "status": "raw",
+  "text": "Doğuştan sonra ağızda bol sekresyon ve beslenmeyle birlikte siyanoz gelişen bebeklerde en sık görülen özofagus atrezi tipi, {{c1::proksimal atrezi ve distal trakeözofageal fistül::Pediatrik sendrom / Bulgular}} kombinasyonudur.",
+  "spot": "Bu tipte mideye hava kaçağı olurken, tükürük ve sekresyonlar kör sonlanan proksimal kesede birikir.",
+  "ayirici": [
+   {
+    "terim": "Proksimal atrezi + distal fistül",
+    "aciklama": "En sık görülen tip"
+   },
+   {
+    "terim": "İzole H tipi fistül",
+    "aciklama": "Daha geç ve hafif bulgu verir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-5A60D2AF",
+  "anki_guid": "b,/?3qZgSy",
+  "upstream_nid": 1794007921850,
+  "status": "raw",
+  "text": "Gastroözofageal reflü semptomları arasında yer almayan ve reflü etiyolojisinde bulunmayan klinik bulgu {{c1::ishal::GİS Hastalığı}} olarak kabul edilmektedir.",
+  "spot": "Reflü üst GİS ile ilgili bir motilite bozukluğudur ve alt sindirim kanalına ait ishal tablosuna yol açmaz.",
+  "ayirici": [
+   {
+    "terim": "Reflü bulguları",
+    "aciklama": "Kusma, apne, wheezing"
+   },
+   {
+    "terim": "İshal",
+    "aciklama": "Reflü semptomu değildir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-CE062830",
+  "anki_guid": "hP0Ul>37KB",
+  "upstream_nid": 1794008011605,
+  "status": "raw",
+  "text": "Yağ malabsorpsiyonu olan hastalarda {{c1::Biliyer atrezi::Pediatrik sendrom / Bulgular}} ve {{c2::Kistik fibrozis::Pediatrik sendrom / Bulgular}} gibi durumlarda safra tuzlarının veya pankreatik enzimlerin eksikliği temel patolojidir.",
+  "spot": "Yağların emilimi için safra tuzları ile misel formasyonu ve pankreatik lipaz aktivitesi şarttır.",
+  "ayirici": [
+   {
+    "terim": "Biliyer atrezi",
+    "aciklama": "Safra akışının engellenmesi"
+   },
+   {
+    "terim": "Kistik fibrozis",
+    "aciklama": "Ekzokrin pankreas yetmezliği"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-10377F7A",
+  "anki_guid": "tr$/{mG?R{",
+  "upstream_nid": 1794008041777,
+  "status": "raw",
+  "text": "Çölyak hastalığı için kesin tanı, {{c1::ince bağırsak biyopsisi::Tanı Yöntemi}} bulguları ile birlikte {{c2::glutensiz diyet::Pediatrik sendrom / Bulgular}} sonrası klinik düzelmenin gösterilmesiyle konulur.",
+  "spot": "Biyopside villöz atrofi ve kript hiperplazisi görülmesi, diyetle klinik ve histolojik iyileşme tanı kriteridir.",
+  "ayirici": [
+   {
+    "terim": "İnce bağırsak biyopsisi",
+    "aciklama": "Altın standart"
+   },
+   {
+    "terim": "Glutensiz diyet",
+    "aciklama": "Klinik remisyon kanıtı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-01788993",
+  "anki_guid": "iCQR//#N+l",
+  "upstream_nid": 1794008041793,
+  "status": "raw",
+  "text": "Mikrovillüs inklüzyon hastalığı, doğumdan hemen sonra başlayan {{c1::sekretuvar ishal::Klinik Bulgular}} ile karakterize olup, ışık mikroskobisinde {{c2::intraselüler inklüzyonlar::Pediatrik sendrom / Bulgular}} görülmesiyle tanı alır.",
+  "spot": "Konjenital bir enteropati olup fırçamsı kenar kaybı ve mukozal atrofi mevcuttur.",
+  "ayirici": [
+   {
+    "terim": "Sekretuvar ishal",
+    "aciklama": "Beslenmeden bağımsız ishal"
+   },
+   {
+    "terim": "İntraselüler inklüzyon",
+    "aciklama": "Tanısal histolojik bulgu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-4A495435",
+  "anki_guid": "D|hp#<,.~`",
+  "upstream_nid": 1794008041807,
+  "status": "raw",
+  "text": "Otoimmün enteropati, hayatın ilk 6 ayında başlayan kronik ishal ve {{c1::anti-enterosit antikorları::İmmünolojik Test}} pozitifliği ile karakterize, çölyaktan farklı olarak {{c2::intraepitelyal lenfosit artışı::Hücre tipi}} görülmeyen bir tablodur.",
+  "spot": "Lamina propriada kronik inflamasyon ve villöz atrofi mevcuttur.",
+  "ayirici": [
+   {
+    "terim": "Anti-enterosit antikor",
+    "aciklama": "Tanısal belirteç"
+   },
+   {
+    "terim": "İntraepitelyal lenfosit",
+    "aciklama": "Çölyakta artar, burada artmaz"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-952C7A28",
+  "anki_guid": "IuObg-YG.[",
+  "upstream_nid": 1794008071614,
+  "status": "raw",
+  "text": "{{c1::Sukroz-izomaltaz eksikliği::Pediatrik sendrom / Bulgular}}, genellikle ek besinlere geçişle birlikte {{c2::sukroz (çay şekeri)::Besin öğesi}} içeren gıdaların alımını takiben ishal ile ortaya çıkar.",
+  "spot": "Disakkaridaz eksikliği nedeniyle sindirilemeyen şekerler ozmotik ishal ve asidik dışkıya neden olur.",
+  "ayirici": [
+   {
+    "terim": "Tanı",
+    "aciklama": "Mukozal dokuda enzim aktivitesi ölçümü."
+   },
+   {
+    "terim": "Yenidoğan",
+    "aciklama": "Anne sütüyle beslenen bebekte görülmez."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-AA4AC594",
+  "anki_guid": "rBzEVFdSh^",
+  "upstream_nid": 1794008071624,
+  "status": "raw",
+  "text": "{{c1::Mikrovillus inklüzyon hastalığı::Klinik tablo / Hastalık}}, doğumdan itibaren başlayan şiddetli {{c2::sekretuar sulu ishal::Pediatrik sendrom / Bulgular}} ile karakterize konjenital bir enteropatidir.",
+  "spot": "İntestinal mukozal gelişimin bozulması sonucu ciddi malabsorpsiyon ve dehidratasyon gelişir.",
+  "ayirici": [
+   {
+    "terim": "Ayırıcı tanı",
+    "aciklama": "Tufting enteropati."
+   },
+   {
+    "terim": "Klinik",
+    "aciklama": "En şiddetli konjenital ishal nedenlerinden biridir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-F0342FA7",
+  "anki_guid": "K}Xu}ce.Q*",
+  "upstream_nid": 1794008071664,
+  "status": "raw",
+  "text": "{{c1::Tufting enteropati::Pediatrik sendrom / Bulgular}}, bağırsak epitelinde fokal villöz atrofi ve {{c2::sekretuar sulu ishal::Pediatrik sendrom / Bulgular}} ile seyreden konjenital bir enteropatidir.",
+  "spot": "Epitel hücrelerinin dizilimindeki bozukluklar (tufting) emilim yüzeyini azaltır.",
+  "ayirici": [
+   {
+    "terim": "Klinik",
+    "aciklama": "Şiddetli malabsorpsiyon."
+   },
+   {
+    "terim": "Ayırıcı tanı",
+    "aciklama": "Mikrovillus inklüzyon hastalığı."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-4F3B536E",
+  "anki_guid": "Bq|*~Eu1+*",
+  "upstream_nid": 1794008101769,
+  "status": "raw",
+  "text": "Doğumdan hemen sonra başlayan sulu ishal, asidik dışkı ve redüktan madde pozitifliği olan bebekte {{c1::glukoz-galaktoz malabsorpsiyonu::Pediatrik sendrom / Bulgular}} düşünülmelidir.",
+  "spot": "Barsak epitel hücrelerinde glukoz ve galaktoz transport defekti sonucu oluşur.",
+  "ayirici": [
+   {
+    "terim": "Fruktoz intoleransı",
+    "aciklama": "Fruktoz alımıyla başlar."
+   },
+   {
+    "terim": "Sukroz izomaltaz eksikliği",
+    "aciklama": "Sukroz alımıyla başlar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-F669A668",
+  "anki_guid": "rh)TK}[5(v",
+  "upstream_nid": 1794008101811,
+  "status": "raw",
+  "text": "Çocuklarda akut karaciğer yetmezliğinin en sık nedeni {{c1::yüksek doz asetaminofen::Toksik ajan}} kullanımıdır.",
+  "spot": "Asetaminofen, toksik metaboliti olan N-asetil p-benzokinonimin üzerinden hepatoselüler nekroz yapar.",
+  "ayirici": [
+   {
+    "terim": "Viral hepatitler",
+    "aciklama": "Akut yetmezlikte daha nadir neden."
+   },
+   {
+    "terim": "Wilson hastalığı",
+    "aciklama": "Kronik karaciğer hastalığı zemininde gelişir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-72925E41",
+  "anki_guid": "N9_@cU7)u~",
+  "upstream_nid": 1794008101816,
+  "status": "raw",
+  "text": "Reye sendromu, {{c1::salisilat::Pediatrik sendrom / Bulgular}} kullanımı sonrası gelişen {{c2::mitokondriyal hasar::Patofizyoloji}} ile karakterize bir tablodur.",
+  "spot": "Karaciğerde mikroveziküler yağlanma ve beyin ödemi ile seyreder.",
+  "ayirici": [
+   {
+    "terim": "İnfluenza",
+    "aciklama": "Reye sendromu ile ilişkili viral enfeksiyon."
+   },
+   {
+    "terim": "Varicella",
+    "aciklama": "Reye sendromu ile ilişkili viral enfeksiyon."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::02_Fizyoloji_Histo_Embriyo::01_Hücre_Fizyolojisi_ve_Genel_Histoloji::02_Hücre_Organelleri_Hücre_İskeleti_ve_Hücre_Döngüsü",
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-F5414C47",
+  "anki_guid": "x)uq>qk_.*",
+  "upstream_nid": 1794008101820,
+  "status": "raw",
+  "text": "Dubin-Johnson sendromunda {{c1::direkt hiperbilirubinemi::Laboratuvar bulgusu}} izlenirken, karaciğer biyopsisinde {{c2::pigment birikimi::Patolojik bulgu}} görülür.",
+  "spot": "Konjuge bilirubinin hepatositten safra kanaliküllerine atılımındaki defekt sonucu oluşur.",
+  "ayirici": [
+   {
+    "terim": "Gilbert sendromu",
+    "aciklama": "İndirekt hiperbilirubinemi."
+   },
+   {
+    "terim": "Crigler-Najjar",
+    "aciklama": "İndirekt hiperbilirubinemi."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-2B2C7D8A",
+  "anki_guid": "v|DaHhpxra",
+  "upstream_nid": 1794008131597,
+  "status": "raw",
+  "text": "Neonatal kolestaz ve akolik gaita ile başvuran bir bebekte, karaciğer ultrasonografisinde {{c1::triangular kord::Ultrasonografi bulgusu}} izlenmesi {{c2::biliyer atrezi::Pediatrik sendrom / Bulgular}} tanısını kuvvetlendirir.",
+  "spot": "Biliyer atrezi, erken müdahale edilmezse hızla siroza ilerleyen bir safra yolu obstrüksiyonudur.",
+  "ayirici": [
+   {
+    "terim": "Biliyer atrezi",
+    "aciklama": "Cerrahi acil."
+   },
+   {
+    "terim": "Neonatal hepatit",
+    "aciklama": "Medikal takip."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-8E2287CA",
+  "anki_guid": "M18nO_uw0n",
+  "upstream_nid": 1794008131602,
+  "status": "raw",
+  "text": "Çocukluk çağında karaciğer nakli gerektiren en sık metabolik hastalık {{c1::Wilson hastalığı::Klinik tablo / Hastalık}} değil, {{c2::biliyer atrezi::Pediatrik sendrom / Bulgular}} olarak kabul edilir.",
+  "spot": "Biliyer atrezi, çocuklarda karaciğer nakli endikasyonları arasında ilk sırada yer alır.",
+  "ayirici": [
+   {
+    "terim": "Wilson",
+    "aciklama": "Metabolik nakil endikasyonu."
+   },
+   {
+    "terim": "Biliyer atrezi",
+    "aciklama": "Anatomik nakil endikasyonu."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-6C742A1D",
+  "anki_guid": "o+uDvU9612",
+  "upstream_nid": 1794008161746,
+  "status": "raw",
+  "text": "Wilson hastalığı kesin tanısı için karaciğer biyopsisinde {{c1::1 gram::Kuru doku ağırlığı}} kuru dokuda {{c2::250 mikrogramdan fazla::Bakır miktarı}} bakır saptanması gerekir.",
+  "spot": "Bakırın hepatositlerde birikimi sonucu oluşan toksik hasar, biyopside kantitatif bakır ölçümü ile doğrulanır.",
+  "ayirici": [
+   {
+    "terim": "Serum serüloplazmin",
+    "aciklama": "Genellikle düşüktür"
+   },
+   {
+    "terim": "Göz muayenesi",
+    "aciklama": "Kayser-Fleischer halkası"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-34032D74",
+  "anki_guid": "Bhxdy4t<,.",
+  "upstream_nid": 1794008161751,
+  "status": "raw",
+  "text": "Neonatal kolestaz ve hepatomegali ile başvuran bir bebekte karaciğer biyopsisinde {{c1::periportal::Lokalizasyon}} yerleşimli {{c2::PAS (+) diastaz dirençli::Boyanma özelliği}} globüller saptanması {{c3::Alfa-1 antitripsin eksikliği::Pediatrik sendrom / Bulgular}} düşündürmelidir.",
+  "spot": "Hepatositlerde biriken anormal alfa-1 antitripsin proteinleri PAS pozitif globüller şeklinde izlenir.",
+  "ayirici": [
+   {
+    "terim": "Wolman hastalığı",
+    "aciklama": "Adrenal kalsifikasyon"
+   },
+   {
+    "terim": "Wilson hastalığı",
+    "aciklama": "Genellikle daha geç yaşta bulgu verir"
+   }
+  ],
+  "kodlama": "PAS (+) boyanma özelliği tanısal ipucudur.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-E0BA40D6",
+  "anki_guid": "b^mhV&-d|@",
+  "upstream_nid": 1794008161772,
+  "status": "raw",
+  "text": "Otoimmün hepatit tanısı alan çocuklarda ilk seçenek tedavi {{c1::Kortikosteroid::İlaç grubu}} olup, yanıtsız vakalarda {{c2::Azotiopürin::İlaç grubu}} eklenebilir.",
+  "spot": "Otoimmün süreç baskılanarak karaciğer hasarı durdurulmaya çalışılır.",
+  "ayirici": [
+   {
+    "terim": "Laboratuvar",
+    "aciklama": "Hipergammaglobulinemi görülür"
+   },
+   {
+    "terim": "Antikorlar",
+    "aciklama": "ANA, SMA, LKM"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-4390AB8A",
+  "anki_guid": "imW*e%wKP*",
+  "upstream_nid": 1794008161781,
+  "status": "raw",
+  "text": "Çocuklarda kronik hepatit etkenleri arasında karaciğerde {{c1::Steatoz (yağlanma)::Pediatrik sendrom / Bulgular}} gelişimi ile en güçlü ilişkisi olan virüs {{c2::Hepatit C::Klinik tablo / Hastalık}} virüsüdür.",
+  "spot": "Hepatit C, özellikle genotip 3 enfeksiyonlarında hepatik steatozu tetikleyerek fibrozis hızını artırır.",
+  "ayirici": [
+   {
+    "terim": "Hepatit A ve E",
+    "aciklama": "Steatozla ilişkili değildir"
+   },
+   {
+    "terim": "Hepatit B ve D",
+    "aciklama": "Siroz ve karsinom riski yüksektir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-FCCEBB69",
+  "anki_guid": "LjeY|)CF`G",
+  "upstream_nid": 1794008191966,
+  "status": "raw",
+  "text": "Çocuklarda gastroenteritin en sık etkeni olan {{c1::rotavirüs::Pediatrik sendrom / Bulgular}}, çift sarmallı {{c2::RNA::Genetik Materyal}} içeren zarfsız bir virüstür.",
+  "spot": "Rotavirüs, enterotoksin etki göstererek sekretuvar ishale yol açabilir.",
+  "ayirici": [
+   {
+    "terim": "Adenovirüs",
+    "aciklama": "Daha az sıklıkta gastroenterit etkeni"
+   },
+   {
+    "terim": "Rhinovirüs",
+    "aciklama": "Solunum yolu etkeni"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-63E57B34",
+  "anki_guid": "ALd!@)0<k{",
+  "upstream_nid": 1794008221761,
+  "status": "raw",
+  "text": "Çocuklarda {{c1::Trichuris trichura::Pediatrik sendrom / Bulgular}} enfeksiyonu, kronik bağırsak irritasyonu sonucu {{c2::rektal prolapsus::Klinik tablo}} tablosuna neden olabilir.",
+  "spot": "Trichuris trichura enfeksiyonu, rektal mukozada kronik irritasyon yaparak prolapsusa neden olur.",
+  "ayirici": [
+   {
+    "terim": "Enterobius vermicularis",
+    "aciklama": "Perianal kaşıntı ile seyreden paraziter enfeksiyon."
+   },
+   {
+    "terim": "Ascaris lumbricoides",
+    "aciklama": "İnce bağırsak tıkanıklığına yol açan paraziter enfeksiyon."
+   }
+  ],
+  "kodlama": "Trichuris = Rektal prolapsus.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-1883AD26",
+  "anki_guid": "M/rw7oYmZS",
+  "upstream_nid": 1794008251611,
+  "status": "raw",
+  "text": "Kronik pankreatit etiyolojisinde en sık görülen genetik mutasyonlardan biri {{c1::PRSS1::Pediatrik sendrom / Bulgular}} iken, juvenil vakalarda özellikle {{c2::SPINK1::Pediatrik sendrom / Bulgular}} mutasyonu ön plandadır.",
+  "spot": "Pankreatik enzimlerin erken aktivasyonu veya kanal obstrüksiyonları, kronik inflamasyon ve fibrozis sürecini tetikleyerek pankreatik yetmezliğe yol açar.",
+  "ayirici": [
+   {
+    "terim": "CTRC",
+    "aciklama": "Kimotripsin C gen mutasyonu kronik pankreatit nedenidir."
+   },
+   {
+    "terim": "CFTR",
+    "aciklama": "Kistik fibrozis gen mutasyonu pankreatik kanalları etkiler."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-B4E227CD",
+  "anki_guid": "o4uu9Z,]2<",
+  "upstream_nid": 1794008341918,
+  "status": "raw",
+  "text": "Çocuklarda konvülsiyon tedavisinde {{c1::salisilat::Pediatrik sendrom / Bulgular}} kullanımı, Reye sendromu riski nedeniyle {{c2::kontrendikedir::Klinik Yaklaşım}}.",
+  "spot": "Ateşli enfeksiyonlarda salisilat kullanımı toksik etkilere ve ensefalopatiye yol açabilir.",
+  "ayirici": [
+   {
+    "terim": "Karbamazepin",
+    "aciklama": "Konvülsiyon tedavisinde kullanılır"
+   },
+   {
+    "terim": "Fenitoin",
+    "aciklama": "Konvülsiyon tedavisinde kullanılır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-78BAA3FE",
+  "anki_guid": "E6_L2j=fr,",
+  "upstream_nid": 1794008341946,
+  "status": "raw",
+  "text": "{{c1::Lafora sendromu::Pediatrik sendrom / Bulgular}} hastalarında nöbetlere ek olarak {{c2::demans ve karaciğer yetmezliği::Klinik Bulgusu}} gelişebilir.",
+  "spot": "EEG'de fokal veya multifokal diken dalgaları izlenir, karaciğer biyopsisinde morfolojik değişiklikler saptanır.",
+  "ayirici": [
+   {
+    "terim": "Juvenil miyoklonik",
+    "aciklama": "Normal nörolojik muayene"
+   },
+   {
+    "terim": "Landau-Kleffner",
+    "aciklama": "Konuşma kaybı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-1FE95530",
+  "anki_guid": "iF<[uz.1b;",
+  "upstream_nid": 1794008821846,
+  "status": "raw",
+  "text": "Kalp yetmezliği olan çocuklarda {{c1::çomak parmak::Fizik Muayene}} ve {{c2::splenomegali::Fizik Muayene}} görülmesi beklenmez, bu bulgular daha çok kronik hipoksi veya enfeksiyonlara işaret eder.",
+  "spot": "Kalp yetmezliğinin temel bulguları konjesyon ve düşük debi belirtileridir.",
+  "ayirici": [
+   {
+    "terim": "Hepatomegali",
+    "aciklama": "Sağ kalp yetmezliğinde sık görülür."
+   },
+   {
+    "terim": "Takipne",
+    "aciklama": "Sol kalp yetmezliğinde sık görülür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-FA240CA3",
+  "anki_guid": "v;0:]sLej0",
+  "upstream_nid": 1794009001802,
+  "status": "raw",
+  "text": "Sternokleidomastoid kasın medialinde yerleşen ve zaman zaman dışarıya fistülize olan kitle varlığında akla gelmesi gereken tanı {{c1::brankial kist::Pediatrik sendrom / Bulgular}} olmalıdır.",
+  "spot": "Brankial kistler, embriyolojik brankial yarıkların kapanmaması sonucu boyun lateralinde oluşan kistik kitlelerdir.",
+  "ayirici": [
+   {
+    "terim": "Tiroglossal Kanal Kisti",
+    "aciklama": "Orta hatta yerleşen, yutkunmakla hareket eden kisttir."
+   },
+   {
+    "terim": "Dermoid Kist",
+    "aciklama": "Genellikle orta hatta, daha yüzeyel yerleşimli kitlelerdir."
+   }
+  ],
+  "kodlama": "Brankial = Lateral (SCM önü), Tiroglossal = Orta hat.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-07956609",
+  "anki_guid": "Le?2vm*aRs",
+  "upstream_nid": 1794009071538,
+  "status": "raw",
+  "text": "RSV sezonunda {{c1::palivizumab::Monoklonal antikor}} profilaksisi, özellikle {{c2::kronik akciğer hastalığı::Risk grubu}} olan prematüre bebeklere önerilir.",
+  "spot": "RSV monoklonal antikoru, yüksek riskli gruplarda ağır enfeksiyonu önlemek için kullanılır.",
+  "ayirici": [
+   {
+    "terim": "Trakeostomili bebekler",
+    "aciklama": "Profilaksi önerilmez"
+   },
+   {
+    "terim": "Sağlıklı bebekler",
+    "aciklama": "Profilaksi endikasyonu yoktur"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-9971DE02",
+  "anki_guid": "gTOd:~BmN3",
+  "upstream_nid": 1794009211586,
+  "status": "raw",
+  "text": "Kronik öksürük, balgam çıkarma ve çomak parmak bulguları ile karakterize, bronşların irreversibl dilatasyonu ile seyreden tablo {{c1::bronşiektazi::Pediatrik sendrom / Bulgular}} olarak tanımlanır.",
+  "spot": "Bronş duvarındaki elastik ve kas dokusunun kronik enfeksiyon veya obstrüksiyon sonucu harabiyeti ile oluşan kalıcı genişlemedir.",
+  "ayirici": [
+   {
+    "terim": "Kronik bronşit",
+    "aciklama": "Balgam ve öksürük vardır ancak bronş dilatasyonu yoktur."
+   },
+   {
+    "terim": "Amfizem",
+    "aciklama": "Hava yolu obstrüksiyonu ve radyolüsensi artışı ile karakterizedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-1ECD6BD1",
+  "anki_guid": "ox~fxR4b,$",
+  "upstream_nid": 1794009421806,
+  "status": "raw",
+  "text": "{{c1::İnvaziv pnömokok enfeksiyonu::Risk Grubu}} riski taşıyan immünkompetan çocuklar arasında {{c2::kronik kalp hastalığı, kronik akciğer hastalığı, BOS kaçağı ve koklear implant::Klinik Durum}} yer almaktadır.",
+  "spot": "Pnömokok kapsül polisakkaritleri, immün yetmezliği olan veya anatomik/fizyolojik bariyer bozukluğu olan hastalarda invaziv enfeksiyon riskini artırır.",
+  "ayirici": [
+   {
+    "terim": "Orak hücreli anemi",
+    "aciklama": "Fonksiyonel aspleni nedeniyle risklidir."
+   },
+   {
+    "terim": "Yenidoğanlar",
+    "aciklama": "İnvaziv pnömokok için yüksek risk grubu değildir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-14833F9C",
+  "anki_guid": "i+ht4NTycG",
+  "upstream_nid": 1794009481851,
+  "status": "raw",
+  "text": "İnaktif influenza aşısı {{c1::6 ay-18 yaş::Yaş Grubu}} arası tüm çocuklara, özellikle {{c2::kronik kardiyopulmoner hastalığı::Risk Grubu}} olanlara önerilir.",
+  "spot": "Yıllık rutin aşılanma, risk gruplarında komplikasyonları azaltmak için kritiktir.",
+  "ayirici": [
+   {
+    "terim": "Nazal influenza aşısı",
+    "aciklama": "2 yaşından itibaren uygulanır"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-E90D4585",
+  "anki_guid": "QT$(ELUz70",
+  "upstream_nid": 1794009512047,
+  "status": "raw",
+  "text": "Graft-versus-host hastalığı (GVHD), vericiye ait {{c1::T lenfositlerin::Hücre Tipi}} konakçının {{c2::MHC antijenlerine::Pediatrik sendrom / Bulgular}} karşı başlattığı immünolojik saldırı sonucu oluşur.",
+  "spot": "Allojenik kök hücre nakli sonrası gelişen, özellikle cilt, karaciğer ve gastrointestinal sistemi tutan bir komplikasyondur.",
+  "ayirici": [
+   {
+    "terim": "Class II MHC",
+    "aciklama": "GVHD patogenezinde ana hedef"
+   },
+   {
+    "terim": "IL-2, IL-4",
+    "aciklama": "T hücre aktivasyonunda rol oynayan sitokinler"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-992FA4EE",
+  "anki_guid": "rx7qZDV^u5",
+  "upstream_nid": 1794009541882,
+  "status": "raw",
+  "text": "Altı haftadan uzun süren ve haftada en az iki kez tekrarlayan ürtiker tablosuna {{c1::kronik idiyopatik ürtiker::Pediatrik sendrom / Bulgular}} adı verilir.",
+  "spot": "Mast hücrelerinin kronik aktivasyonu; vakaların yaklaşık yarısında otoimmün mekanizmalar rol oynar.",
+  "ayirici": [
+   {
+    "terim": "Akut ürtiker",
+    "aciklama": "6 haftadan kısa sürer"
+   },
+   {
+    "terim": "Ürtikeryal vaskülit",
+    "aciklama": "24 saatten uzun süren, morararak iyileşen lezyonlar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-32287837",
+  "anki_guid": "l}LTC`j!VP",
+  "upstream_nid": 1794009661853,
+  "status": "raw",
+  "text": "DRESS sendromu (Drug Rash with Eosinophilia and Systemic Symptoms) {{c1::geç tip (Tip 4)::Reaksiyon Tipi}} aşırı duyarlılık reaksiyonu olup, eşlik eden {{c2::HHV-6::Pediatrik sendrom / Bulgular}} enfeksiyonu risk faktörüdür.",
+  "spot": "İlaç kullanımı sonrası ateş, lenfadenopati, hepatosplenomegali ve eozinofili ile karakterize sistemik bir tablodur.",
+  "ayirici": [
+   {
+    "terim": "Sitotoksik reaksiyon",
+    "aciklama": "Tip 2 aşırı duyarlılık"
+   },
+   {
+    "terim": "Serum hastalığı",
+    "aciklama": "Tip 3 aşırı duyarlılık"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-F63DA56C",
+  "anki_guid": "C/ka1qKlT",
+  "upstream_nid": 1794010321784,
+  "status": "raw",
+  "text": "{{c1::Wilson::Pediatrik sendrom / Bulgular}} hastalığı, vücutta {{c2::bakır::Element}} birikimi ile karakterize olup karaciğer ve nörolojik bulgularla seyreder.",
+  "spot": "Bakırın safra ile atılamayıp karaciğer ve bazal ganglionlarda birikmesi doku hasarı ve nörolojik yıkıma yol açar.",
+  "ayirici": [
+   {
+    "terim": "Menkes Hastalığı",
+    "aciklama": "Bakır emilim bozukluğu sonucu saçlarda kırılganlık ve gelişme geriliği yapar."
+   },
+   {
+    "terim": "Hemokromatoz",
+    "aciklama": "Demir birikimi sonucu karaciğer sirozu ve bronz cilt rengi yapar."
+   }
+  ],
+  "kodlama": "Wilson = Bakır birikir, seruloplazmin düşer, Kayser-Fleischer halkası görülür.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-0A324417",
+  "anki_guid": "iE20=ev<Mo",
+  "upstream_nid": 1794010351676,
+  "status": "raw",
+  "text": "{{c1::Sükraz-izomaltaz eksikliği::Pediatrik sendrom / Bulgular}}'nda {{c2::disakkaridaz::Pediatrik sendrom / Bulgular}} eksikliği sonucu kronik osmotik diyare gelişir.",
+  "spot": "İnce bağırsak fırçamsı kenarındaki enzim eksikliği emilim bozukluğuna yol açar.",
+  "ayirici": [
+   {
+    "terim": "Laktoz intoleransı",
+    "aciklama": "Laktaz eksikliği"
+   },
+   {
+    "terim": "Galaktozemi",
+    "aciklama": "Galaktoz-1-fosfat üridil transferaz eksikliği"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-F61B63CE",
+  "anki_guid": "oy~Hjdnkwt",
+  "upstream_nid": 1794010351681,
+  "status": "raw",
+  "text": "{{c1::Laktoz intoleransı::Pediatrik sendrom / Bulgular}}'nda {{c2::laktaz::Pediatrik sendrom / Bulgular}} eksikliği nedeniyle süt ürünleri alımını takiben osmotik ishal görülür.",
+  "spot": "Laktaz eksikliği laktozun parçalanamayıp bağırsak lümeninde su çekmesi ve bakteriyel fermantasyonla gaz oluşumuna neden olur.",
+  "ayirici": [
+   {
+    "terim": "Çölyak Hastalığı",
+    "aciklama": "Gluten duyarlılığı ile villus atrofisi ve malabsorbsiyon yapar."
+   },
+   {
+    "terim": "İnek Sütü Proteini Alerjisi",
+    "aciklama": "İmmün yanıt sonucu kanlı dışkı ve kusma yapar."
+   }
+  ],
+  "kodlama": "Laktoz intoleransı = Süt içince şişkinlik, gaz ve ishal.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-B3B411C5",
+  "anki_guid": "v+|J[{zC#$",
+  "upstream_nid": 1794010410940,
+  "status": "raw",
+  "text": "GLUT-2 eksikliği olarak bilinen {{c1::Fanconi-Bickel sendromu::Klinik tablo / Hastalık}}, karaciğer ve böbrekte {{c2::glikoz ve galaktoz::Metabolit}} birikimi ile seyreder.",
+  "spot": "Glikoz ve galaktoz transportunun bozulması sonucu hepatomegali, nefromegali ve renal tübüler disfonksiyon gelişir.",
+  "ayirici": [
+   {
+    "terim": "Glikojen depo hastalığı tip 1",
+    "aciklama": "Laktik asidoz ve hiperürisemi eşlik eder."
+   },
+   {
+    "terim": "Fruktoz intoleransı",
+    "aciklama": "Fruktoz alımı sonrası semptomlar başlar."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-5EAA3207",
+  "anki_guid": "nJ^CpS)X$U",
+  "upstream_nid": 1794010531611,
+  "status": "raw",
+  "text": "Demir eksikliği anemisinde {{c1::serum demir::Pediatrik sendrom / Bulgular}} seviyesi düşer, {{c2::demir bağlama kapasitesi::Pediatrik sendrom / Bulgular}} ise artar.",
+  "spot": "Demir depoları tükendiğinde serum demiri düşerken, demir bağlama kapasitesi telafi amacıyla karaciğer tarafından artırılır.",
+  "ayirici": [
+   {
+    "terim": "Kronik Hastalık Anemisi",
+    "aciklama": "Serum demiri düşüktür ancak demir bağlama kapasitesi de düşüktür."
+   },
+   {
+    "terim": "Talasemi Taşıyıcılığı",
+    "aciklama": "Serum demiri normal veya yüksektir, demir bağlama kapasitesi normaldir."
+   }
+  ],
+  "kodlama": "Demir eksikliği = Demir düşük, TIBC yüksek.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-99B9E865",
+  "anki_guid": "ET%g?U6f,l",
+  "upstream_nid": 1794010561767,
+  "status": "raw",
+  "text": "Kronik kurşun zehirlenmesinde periferik yaymada görülen {{c1::bazofilik noktalanma::Laboratuvar Bulgusu}}, eritrosit içindeki {{c2::ribozomal RNA::Hücresel Yapı}} agregatlarını temsil eder.",
+  "spot": "Kurşun, pirimidin 5-nükleotidaz enzimini inhibe ederek ribozomal RNA'nın parçalanmasını engeller ve bazofilik noktalanmaya yol açar.",
+  "ayirici": [
+   {
+    "terim": "Miyelodisplastik Sendrom",
+    "aciklama": "Bazofilik noktalanma görülebilir ancak sitopeniler ön plandadır."
+   },
+   {
+    "terim": "Sideroblastik Anemi",
+    "aciklama": "Halka şeklindeki demir birikimi ile karakterizedir."
+   }
+  ],
+  "kodlama": "Bazofilik noktalanma = Kurşun zehirlenmesi veya talasemi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-0C1FBAB1",
+  "anki_guid": "om!I+V`GqL",
+  "upstream_nid": 1794010592040,
+  "status": "raw",
+  "text": "Herediter sferositozda görülen {{c1::pigment::Taş türü}} safra taşları, kronik hemoliz sonucu artan {{c2::indirekt bilirubin::Metabolit}} düzeylerine bağlı olarak gelişir.",
+  "spot": "Ekstravasküler hemoliz sonucu açığa çıkan bilirubin, karaciğerin konjugasyon kapasitesini aşarak safra çamuru ve taş oluşumuna neden olur.",
+  "ayirici": [
+   {
+    "terim": "Pigment taşı",
+    "aciklama": "Hemolitik anemiler"
+   },
+   {
+    "terim": "Kolesterol taşı",
+    "aciklama": "Metabolik hastalıklar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-9EBF3437",
+  "anki_guid": "dRyaw@mi~l",
+  "upstream_nid": 1794010651788,
+  "status": "raw",
+  "text": "{{c1::Desferroksamin::Pediatrik sendrom / Bulgular}} tedavisi, kronik transfüzyon programındaki hastalarda {{c2::hemosiderozis::Komplikasyon}} gelişimini önlemek amacıyla kullanılır.",
+  "spot": "Demir şelasyonu yaparak vücuttan fazla demirin atılımını sağlar.",
+  "ayirici": [
+   {
+    "terim": "Deferasiroks",
+    "aciklama": "Oral yolla kullanılan şelatör."
+   },
+   {
+    "terim": "Deferipron",
+    "aciklama": "Oral yolla kullanılan, agranülositoz riski olan şelatör."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-509C1EBA",
+  "anki_guid": "e7{eW|)XII",
+  "upstream_nid": 1794010681804,
+  "status": "raw",
+  "text": "Orak hücreli anemide kronik transfüzyon tedavisinin amacı Hb düzeyini {{c1::10 g/dL::Değer}} ve HbS oranını {{c2::%30::Oran}} altında tutmaktır.",
+  "spot": "HbS oranını düşürerek vazooklüzyon ve inme riskini azaltmak hedeflenir.",
+  "ayirici": [
+   {
+    "terim": "Vokselotor",
+    "aciklama": "Hemoglobin polimerizasyonunu inhibe eder."
+   },
+   {
+    "terim": "Crizanlizumab",
+    "aciklama": "P-selektin antikoru olarak vazooklüzyonu azaltır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-4626CE96",
+  "anki_guid": "r~9YvNHGF`",
+  "upstream_nid": 1794010711666,
+  "status": "raw",
+  "text": "Orak hücreli anemide {{c1::transkraniyal doppler (TCD)::Tanı Yöntemi}} kullanımı, inme riskini belirlemek ve {{c2::kronik transfüzyon::Pediatrik sendrom / Bulgular}} endikasyonunu saptamak için kritiktir.",
+  "spot": "TCD, serebral kan akım hızını ölçerek inme riskini belirleyen non-invaziv bir tarama yöntemidir.",
+  "ayirici": [
+   {
+    "terim": "Beyin MR/MRA",
+    "aciklama": "Mevcut inme veya vasküler yapıyı gösterir."
+   },
+   {
+    "terim": "Karotis Doppler",
+    "aciklama": "Ekstrakraniyal damar darlıklarını değerlendirir."
+   }
+  ],
+  "kodlama": "TCD = İnme riskini önceden haber verir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-3A652910",
+  "anki_guid": "Q@Ca*p)a?V",
+  "upstream_nid": 1794010801817,
+  "status": "raw",
+  "text": "{{c1::ABL::Onkogen}}, {{c2::BCR-ABL::Füzyon Geni}} füzyonu ile kronik myeloid lösemi (KML) patogenezinde rol oynayan bir proto-onkogendir.",
+  "spot": "Proto-onkogenlerin mutasyon veya translokasyon sonucu aşırı aktivasyonu, hücre proliferasyonunun kontrolsüz hale gelmesine neden olur.",
+  "ayirici": [
+   {
+    "terim": "RB1",
+    "aciklama": "Tümör süpresör gendir."
+   },
+   {
+    "terim": "VHL",
+    "aciklama": "Tümör süpresör gendir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-E4F15B1D",
+  "anki_guid": "Jqmnb?DTDH",
+  "upstream_nid": 1794010981784,
+  "status": "raw",
+  "text": "Çocuklarda vena kava superior sendromuna en sık neden olan malignite {{c1::lenfoblastik lenfoma::Malignite}} olup, genellikle {{c2::anterior mediastende::Anatomik Bölge}} yerleşir.",
+  "spot": "Lenfoblastik lenfoma anterior mediastende kitle yaparak vena kava superior sendromuna yol açar.",
+  "ayirici": [
+   {
+    "terim": "Timoma",
+    "aciklama": "Erişkinlerde sık, mediastinal kitle yapar."
+   },
+   {
+    "terim": "Hodgkin Lenfoma",
+    "aciklama": "Mediastinal kitle yapabilir ama daha yavaş seyreder."
+   }
+  ],
+  "kodlama": "Mediastinal kitle + VKS sendromu = Lenfoblastik lenfoma.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-B44EF02F",
+  "anki_guid": "xX}Qc41:y%",
+  "upstream_nid": 1794011005127,
+  "status": "raw",
+  "text": "Çocuklarda {{c1::Vena kava superior sendromu::Klinik Tablo}} tablosuna en sık yol açan malignite {{c2::Lenfoblastik lenfoma::Klinik tablo / Hastalık}} tipidir.",
+  "spot": "Ön mediastinal kitlelerin trakea ve damarlara basısı sonucu venöz dönüşün engellenmesiyle oluşur.",
+  "ayirici": [
+   {
+    "terim": "Burkitt lenfoma",
+    "aciklama": "Abdominal kitle ile başvurur"
+   },
+   {
+    "terim": "Timoma",
+    "aciklama": "Çocuklarda nadir mediastinal kitle"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-0B8D71DF",
+  "anki_guid": "GR#wmDJ2{U",
+  "upstream_nid": 1794011070162,
+  "status": "raw",
+  "text": "Çocukluk çağında {{c1::karaciğer::Pediatrik sendrom / Bulgular}} tümörlerinin %60'ı maligndir ve bunların büyük çoğunluğunu {{c2::hepatoblastom::Tümör}} oluşturur.",
+  "spot": "Hepatoblastom, çocukluk çağında en sık görülen primer malign karaciğer tümörüdür.",
+  "ayirici": [
+   {
+    "terim": "Hepatosellüler Karsinom",
+    "aciklama": "Genellikle siroz zemininde gelişen erişkin tümörüdür."
+   },
+   {
+    "terim": "Hemanjiyom",
+    "aciklama": "Karaciğerde en sık görülen benign vasküler lezyondur."
+   }
+  ],
+  "kodlama": "Hepatoblastom = Çocukluk çağı karaciğer malignitesi.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-94BDA441",
+  "anki_guid": "H6`XSs4OLf",
+  "upstream_nid": 1794011070167,
+  "status": "raw",
+  "text": "İnfantil fibrosarkom, {{c1::bir yaş altı::Yaş grubu}} çocuklarda sık görülen ve genellikle {{c2::ekstremite::Bölge}} yerleşimi gösteren bir yumuşak doku sarkomudur.",
+  "spot": "Yumuşak doku sarkomları içinde erken bebeklik döneminde karakteristik yerleşim gösterir.",
+  "ayirici": [
+   {
+    "terim": "Teratom",
+    "aciklama": "Germ hücreli tümör."
+   },
+   {
+    "terim": "Rabdomyosarkom",
+    "aciklama": "Baş-boyun yerleşimi sık."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-B0D3D7D1",
+  "anki_guid": "gxFm,OvLsH",
+  "upstream_nid": 1794011191984,
+  "status": "raw",
+  "text": "{{c1::IgA Nefropatisi::Pediatrik sendrom / Bulgular}}, çocuklarda en sık {{c2::tekrarlayan makroskopik hematüri::Pediatrik sendrom / Bulgular}} nedeni olan kronik glomerülonefrittir.",
+  "spot": "Mezangiumda IgA birikimi ve mezangial proliferasyon ile karakterizedir.",
+  "ayirici": [
+   {
+    "terim": "Henoch-Schönlein Vasküliti",
+    "aciklama": "IgA vasküliti olarak bilinir."
+   },
+   {
+    "terim": "APSGN",
+    "aciklama": "Genellikle tek atakla seyreder."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-EC9EFF94",
+  "anki_guid": "D*WN;85{+6",
+  "upstream_nid": 1794011251837,
+  "status": "raw",
+  "text": "Nefrotik sendromda {{c1::hiperlipidemi::Metabolik Durum}} gelişmesinin temel nedeni, {{c2::albümin kaybına::Patofizyoloji}} bağlı karaciğerin kompanzatuar lipoprotein sentezini artırmasıdır.",
+  "spot": "Onkotik basıncı korumak için karaciğerin artan protein sentezi, lipoproteinleri de beraberinde artırır.",
+  "ayirici": [
+   {
+    "terim": "Minimal Değişiklik",
+    "aciklama": "Seçici proteinüri ve iyi steroid yanıtı vardır."
+   },
+   {
+    "terim": "FSGS",
+    "aciklama": "Seçici olmayan proteinüri ve steroid direnci görülür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-D10E4A64",
+  "anki_guid": "M_T{SZn9Jc",
+  "upstream_nid": 1794011281779,
+  "status": "raw",
+  "text": "Nefrotik sendromda idrarla {{c1::antitrombin III::Protein}} kaybı, hastalarda {{c2::tromboz::Komplikasyon}} riskinde belirgin artışa neden olur.",
+  "spot": "Antikoagülan proteinlerin idrarla kaybı ve karaciğerde fibrinojen sentezinin artması hiperkoagülabiliteyi tetikler.",
+  "ayirici": [
+   {
+    "terim": "IgG kaybı",
+    "aciklama": "Enfeksiyon riskini artırır"
+   },
+   {
+    "terim": "Transferrin kaybı",
+    "aciklama": "Hipokrom mikrositer anemiye yol açar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-DA455C61",
+  "anki_guid": "A_|3XGV^ue",
+  "upstream_nid": 1794011371805,
+  "status": "raw",
+  "text": "Kronik böbrek yetmezliğinde {{c1::FGF-23::Protein}} düzeylerinin yükselmesi, {{c2::1-alfa hidroksilaz::Enzim}} aktivitesini baskılayarak D vitamini sentezini azaltır.",
+  "spot": "FGF-23, fosfat atılımını artırırken D vitamini aktivasyonunu sağlayan enzimi inhibe eder.",
+  "ayirici": [
+   {
+    "terim": "PTH",
+    "aciklama": "1-alfa hidroksilazı uyararak D vitamini sentezini artırır."
+   },
+   {
+    "terim": "Fosfat",
+    "aciklama": "Yüksekliği doğrudan 1-alfa hidroksilazı baskılayan bir faktördür."
+   }
+  ],
+  "kodlama": "FGF-23 = Fosfatı at, D vitaminini durdur.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-7013DAD1",
+  "anki_guid": "oj}2k=p`[f",
+  "upstream_nid": 1794011401801,
+  "status": "raw",
+  "text": "Kronik böbrek yetmezliğinde hipertansiyon tedavisinde ilk tercih edilen ilaç grupları {{c1::ACE inhibitörleri::Pediatrik sendrom / Bulgular}} ve {{c2::anjiyotensin II reseptör blokerleri::Pediatrik sendrom / Bulgular}} grubudur.",
+  "spot": "ACE inhibitörleri intraglomerüler basıncı düşürerek proteinüriyi ve böbrek hasarını azaltır.",
+  "ayirici": [
+   {
+    "terim": "Kalsiyum Kanal Blokerleri",
+    "aciklama": "İkinci basamak antihipertansif olarak kullanılır."
+   },
+   {
+    "terim": "Beta Blokerler",
+    "aciklama": "Kalp hızı yüksek olan hastalarda tercih edilir."
+   }
+  ],
+  "kodlama": "ACEi = Böbrek koruyucu (nefroprotektif).",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-2D685270",
+  "anki_guid": "IGK&eV_UlD",
+  "upstream_nid": 1794011401811,
+  "status": "raw",
+  "text": "Kronik böbrek yetmezliği olan çocuklarda {{c1::renal osteodistrofi::Pediatrik sendrom / Bulgular}} ve {{c2::metabolik asidoz::Pediatrik sendrom / Bulgular}} gelişimi sık görülür.",
+  "spot": "Böbrek fonksiyon kaybı fosfat atılımını bozar ve kalsiyum metabolizmasını etkileyerek kemik yapısını bozar.",
+  "ayirici": [
+   {
+    "terim": "Büyüme geriliği",
+    "aciklama": "Büyüme hormonu tedavisi gerekebilir"
+   },
+   {
+    "terim": "Anemi",
+    "aciklama": "Eritropoietin eksikliği"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-F5994BD3",
+  "anki_guid": "vT|J-66m8R",
+  "upstream_nid": 1794011431584,
+  "status": "raw",
+  "text": "Kronik böbrek yetmezliğinde anemi gelişmesinin en önemli nedeni {{c1::eritropoetin::Pediatrik sendrom / Bulgular}} üretiminin azalmasıdır, bu durumda tedavi {{c2::rekombinant eritropoetin::Pediatrik sendrom / Bulgular}} ile yapılır.",
+  "spot": "Böbrek parankim hasarı, eritropoetin sentezleyen peritübüler interstisyel hücrelerin kaybına ve buna bağlı eritropoez baskılanmasına yol açar.",
+  "ayirici": [
+   {
+    "terim": "Demir eksikliği",
+    "aciklama": "KBY'de anemiye eşlik edebilir, replasman gerekir."
+   },
+   {
+    "terim": "Kan transfüzyonu",
+    "aciklama": "KBY'de anemi tedavisinde son çaredir, kaçınılmalıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-A775D426",
+  "anki_guid": "r)@xReWN5_",
+  "upstream_nid": 1794012151819,
+  "status": "raw",
+  "text": "Parasetamol toksisitesinin karaciğer nekrozu riskini öngörmek ve antidot başlama kararını vermek için kan düzeyi en erken alımdan {{c1::4 saat::Zaman aralığı}} sonra ölçülmelidir.",
+  "spot": "İlacın sindirim kanalından tam absorbsiyonu ve maksimum plazma konsantrasyonuna ulaşması bu süreyi bulur.",
+  "ayirici": [
+   {
+    "terim": "2 Saat",
+    "aciklama": "Parasetamol için erken ölçüm toksisiteyi yansıtmaz."
+   },
+   {
+    "terim": "8 Saat",
+    "aciklama": "Tedavinin gecikebileceği riskli bir süredir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-GEN-B774ACC5",
+  "anki_guid": "vOW3(?@irl",
+  "upstream_nid": 1794014046188,
+  "status": "raw",
+  "text": "Çocuklarda karaciğer transplantasyonunun en sık endikasyonu {{c1::biliyer atrezi::Cerrahi patoloji / Yaklaşım}} iken, yetişkinlerde en sık neden {{c2::alkolik siroz::Cerrahi patoloji / Yaklaşım}}tır.",
+  "spot": "Biliyer atrezi neonatal kolestazın en sık cerrahi nedenidir; yetişkinlerde ise alkol ve viral hepatitler ön plandadır.",
+  "ayirici": [
+   {
+    "terim": "Yetişkin 2. Sık",
+    "aciklama": "Viral hepatitler (HCV/HBV)."
+   },
+   {
+    "terim": "Yetişkin 3. Sık",
+    "aciklama": "Hepatit C."
+   },
+   {
+    "terim": "Çocuk Diğer",
+    "aciklama": "Hepatoma, neonatal hepatit."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::07_Dahiliye::03_Gastroenteroloji_ve_Hepatoloji::02_Hepatitler_Siroz_Portal_HT_Safra_Yolları_ve_Pankreatit",
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-KUC-160FA732",
+  "anki_guid": "K{Ks{(.9sD",
+  "upstream_nid": 1794051801894,
+  "status": "raw",
+  "text": "Biliyer atrezinin tedavisinde altın standart cerrahi girişim olan ve ilk iki ay içinde uygulanması gereken yöntem {{c1::Kasai portoenterostomisi::Cerrahi Prosedür}} olarak adlandırılır.",
+  "spot": "Atretik safra yollarının çıkarılarak ince bağırsağın porta hepatise anastomoz edilmesi safra akışını sağlar.",
+  "ayirici": [
+   {
+    "terim": "Kolesistektomi",
+    "aciklama": "Safra kesesinin çıkarılmasıdır."
+   },
+   {
+    "terim": "Koledokoduodenostomi",
+    "aciklama": "Koledok kistlerinde uygulanır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PAT-5AA1F80D",
+  "anki_guid": "tAx^sCJD`A",
+  "upstream_nid": 1794055031465,
+  "status": "raw",
+  "text": "{{c1::Alagille sendromu::Klinik tablo / Hastalık}}, intrahepatik safra kanallarının {{c2::azlığı (paucity)::Patolojik bulgu / Gen / Tümör}} ve karakteristik yüz görünümü ile seyreden genetik bir hastalıktır.",
+  "spot": "JAG1 gen mutasyonu ile ilişkili olup, safra kanallarının gelişimsel eksikliği sonucu kolestaz gelişir.",
+  "ayirici": [
+   {
+    "terim": "Alagille sendromu",
+    "aciklama": "Safra kanalı azlığı."
+   },
+   {
+    "terim": "Konjenital hepatik fibrozis",
+    "aciklama": "Portal hipertansiyon ile prezente olur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-F5E0B377",
+  "anki_guid": "C(,*dS8i/y",
+  "upstream_nid": 1794058182986,
+  "status": "raw",
+  "text": "{{c1::Peutz-Jeghers sendromu::Klinik tablo / Hastalık}} vakalarında dudak ve ağız mukozasında {{c2::mukokutanöz pigmentasyon::Pediatrik sendrom / Bulgular}} izlenirken, polip tipi karakteristik olarak hamartomatöz yapıdadır.",
+  "spot": "STK11 mutasyonu ile ilişkili otozomal dominant geçişli bir sendromdur; gastrointestinal malignite riski belirgin artmıştır.",
+  "ayirici": [
+   {
+    "terim": "Juvenil Polipozis",
+    "aciklama": "Pigmentasyon izlenmez"
+   },
+   {
+    "terim": "Cronkhite-Canada",
+    "aciklama": "Edinsel, 40 yaş üstü başlangıç"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-A5650851",
+  "anki_guid": "OK:1=&41Yq",
+  "upstream_nid": 1794058415218,
+  "status": "raw",
+  "text": "{{c1::Wilson hastalığı::Metabolik hastalık}}, otozomal resesif geçiş gösterip {{c2::bakır birikimi::Pediatrik sendrom / Bulgular}} nedeniyle karaciğer ve bazal ganglionları tutar.",
+  "spot": "Genç hastalarda ilk bulgu karaciğer tutulumu iken, ilerleyen yaşlarda nörolojik ve psikiyatrik bulgular tablodan baskın hale gelir.",
+  "ayirici": [
+   {
+    "terim": "Kayser-Fleischer halkası",
+    "aciklama": "Korneada bakır depolanması ile ortaya çıkan tanısal bulgudur."
+   },
+   {
+    "terim": "Serum ceruloplazmin",
+    "aciklama": "Wilson hastalarında tipik olarak düşük saptanır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-3560F6B4",
+  "anki_guid": "QtURw@=zRz",
+  "upstream_nid": 1794058498026,
+  "status": "raw",
+  "text": "Kronik böbrek yetmezliği olan hastalarda eritropoetin tedavisine başlanmadan önce {{c1::ferritin::Laboratuvar}} değerinin >100 ng/mL ve {{c2::transferrin satürasyonu::Laboratuvar}} değerinin >%20 olması sağlanmalıdır.",
+  "spot": "Demir depoları yetersizken verilen EPO, eritropoezi efektif olarak uyaramaz; bu nedenle önce demir replasmanı gerekebilir.",
+  "ayirici": [
+   {
+    "terim": "Ferritin",
+    "aciklama": "Depo demiri göstergesi."
+   },
+   {
+    "terim": "Transferrin Satürasyonu",
+    "aciklama": "Kullanılabilir demir göstergesi."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-1F3A5C72",
+  "anki_guid": "LM|bP)))@p",
+  "upstream_nid": 1794058599641,
+  "status": "raw",
+  "text": "VIPoma tablosu klinik olarak sulu ishal ve hipokalemi ile karakterize olup aynı zamanda {{c1::aklorhidri::Mide Salgı Durumu}} bulgusunun eşlik etmesiyle diğer sekretuvar diyarelerden ayrılır.",
+  "spot": "Vazoaktif intestinal peptid salgılayan pankreas tümörleri bol sulu ishal ve mide asidi yokluğu yapar.",
+  "ayirici": [
+   {
+    "terim": "Gastrinoma",
+    "aciklama": "Aşırı asit salınımı ve peptik ülser yapar"
+   },
+   {
+    "terim": "İnsülinoma",
+    "aciklama": "Hipoglisemi atakları ile karakterizedir"
+   }
+  ],
+  "kodlama": "VIPoma triadı: sulu ishal, hipokalemi ve aklorhidridir.",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-E1C29365",
+  "anki_guid": "Mb(5_,lOk!",
+  "upstream_nid": 1794059081940,
+  "status": "raw",
+  "text": "Hipokalsemi ve hiperfosfatemi varlığında öncelikle {{c1::Hipoparatiroidi::Pediatrik sendrom / Bulgular}}, {{c2::Psödohipoparatiroidi::Pediatrik sendrom / Bulgular}} veya kronik böbrek yetmezliği düşünülmelidir.",
+  "spot": "PTH eksikliği veya direnci kalsiyum ve fosfor dengesini bozar.",
+  "ayirici": [
+   {
+    "terim": "Kalsiyopenik raşitizm",
+    "aciklama": "Kalsiyum düşük, fosfor düşük, ALP yüksek."
+   },
+   {
+    "terim": "Psödohipoparatiroidi",
+    "aciklama": "PTH düzeyi yüksek ancak doku direnci vardır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-B8FA2B07",
+  "anki_guid": "EFEqNp[`HI",
+  "upstream_nid": 1794059135758,
+  "status": "raw",
+  "text": "Alfa-fetoprotein yüksekliği {{c1::Hepatoblastom::Tümör}} ve {{c2::Yolk kesesi tümörü::Pediatrik sendrom / Bulgular}} tanısında izlem parametresidir.",
+  "spot": "Embriyonel kökenli tümörlerde ve karaciğer rejenerasyonunda serum düzeyleri artar.",
+  "ayirici": [
+   {
+    "terim": "Ataksi-telenjiektazi",
+    "aciklama": "AFP yüksekliği görülür"
+   },
+   {
+    "terim": "Wilms tümörü",
+    "aciklama": "AFP yüksekliği görülmez"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-2A2BA797",
+  "anki_guid": "y@G&h7aA-t",
+  "upstream_nid": 1794059218376,
+  "status": "raw",
+  "text": "Wilson hastalığı tanısında karaciğer biyopsisinde {{c1::250 mikrogram/gram::Bakır düzeyi}} üzerinde bakır birikimi saptanması {{c2::kesin tanı::Tanı yöntemi}} koydurucudur.",
+  "spot": "Karaciğerde bakırın atılamayıp birikmesi sonucu oluşan toksik hasarın kantitatif ölçümü.",
+  "ayirici": [
+   {
+    "terim": "Serum serüloplazmin",
+    "aciklama": "Tanıda yardımcıdır ancak kesin tanı koydurmaz."
+   },
+   {
+    "terim": "Görüntüleme",
+    "aciklama": "BT ve MR'ın kesin tanıdaki yeri sınırlıdır."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-34032D74-1794059218383",
+  "anki_guid": "n~-5<rg5Fo",
+  "upstream_nid": 1794059218383,
+  "status": "raw",
+  "text": "Neonatal kolestaz ve hepatomegali ile başvuran bir bebekte karaciğer biyopsisinde {{c1::periportal::Lokalizasyon}} yerleşimli {{c2::PAS (+) diastaz dirençli::Histopatoloji}} globüller görülmesi tipiktir.",
+  "spot": "Alfa-1 antitripsin proteininin hepatositlerde birikerek hasar oluşturması.",
+  "ayirici": [
+   {
+    "terim": "Wilson hastalığı",
+    "aciklama": "PAS (+) boyanma yapmaz."
+   },
+   {
+    "terim": "Wolman hastalığı",
+    "aciklama": "Adrenal kalsifikasyon ile karakterizedir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-B7D7684A",
+  "anki_guid": "Lvj!BF7ZU3",
+  "upstream_nid": 1794059234087,
+  "status": "raw",
+  "text": "Çocuklarda en sık görülen malign karaciğer tümörü {{c1::hepatoblastom::Tümör}} olup, tanıda {{c2::alfa-fetoprotein (AFP)::Laboratuvar}} yüksekliği oldukça değerlidir.",
+  "spot": "Hepatoblastom genellikle 3 yaş altı çocuklarda görülür ve cerrahi rezeksiyon temel tedavi yöntemidir.",
+  "ayirici": [
+   {
+    "terim": "Hemihipertrofi",
+    "aciklama": "Hepatoblastom ile ilişkili bulgu"
+   },
+   {
+    "terim": "Osteopeni",
+    "aciklama": "Hepatoblastom ile ilişkili bulgu"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-C314523E",
+  "anki_guid": "vce~6VH7E(",
+  "upstream_nid": 1794059234107,
+  "status": "raw",
+  "text": "Çocuklarda en sık görülen gastroenterit etkeni {{c1::rotavirüs::Pediatrik sendrom / Bulgular}} olup, kış aylarında {{c2::sekretuvar::İshal Tipi}} mekanizma ile ağır seyredebilir.",
+  "spot": "Rotavirüs, enterotoksin etki göstererek bağırsak epitelinde sıvı ve elektrolit kaybına yol açar.",
+  "ayirici": [
+   {
+    "terim": "Nazokomiyal enfeksiyon",
+    "aciklama": "Rotavirüs için sıktır"
+   },
+   {
+    "terim": "Çift sarmal RNA",
+    "aciklama": "Rotavirüsün genom yapısı"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-5E66B190",
+  "anki_guid": "qfj>E1XUkJ",
+  "upstream_nid": 1794059259305,
+  "status": "raw",
+  "text": "{{c1::Necator americanus::Pediatrik sendrom / Bulgular}} enfeksiyonu, deri yoluyla vücuda girerek ince bağırsaklarda yerleşir ve kronik {{c2::anemi::Klinik Bulgular}} tablosuna yol açar.",
+  "spot": "Parazit, bağırsak mukozasına tutunarak kan emer ve demir eksikliği anemisi ile büyüme geriliğine neden olur.",
+  "ayirici": [
+   {
+    "terim": "Ascaris lumbricoides",
+    "aciklama": "Bronşiyal semptomlar ve akut batın yapabilir."
+   },
+   {
+    "terim": "Trichuris trichura",
+    "aciklama": "Rektal prolapsus ile ilişkilidir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-1A0CFE72",
+  "anki_guid": "C1},n4eBj0",
+  "upstream_nid": 1794059563050,
+  "status": "raw",
+  "text": "Kronik ürtiker tanısı için lezyonların en az {{c1::6 hafta::Pediatrik sendrom / Bulgular}} boyunca sürmesi ve haftada en az {{c2::2 kez::Pediatrik sendrom / Bulgular}} tekrarlaması gerekir.",
+  "spot": "Kronik idiyopatik ürtiker, otoimmün mekanizmalarla ilişkili olabilen ve mast hücresi aktivasyonu ile karakterize bir durumdur.",
+  "ayirici": [
+   {
+    "terim": "Akut ürtiker",
+    "aciklama": "6 haftadan kısa süren lezyonlar"
+   },
+   {
+    "terim": "Ürtikeryal vaskülit",
+    "aciklama": "24 saatten uzun süren ve morararak iyileşen lezyonlar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-CC62CDF0",
+  "anki_guid": "n|@,!susNe",
+  "upstream_nid": 1794059563056,
+  "status": "raw",
+  "text": "Kronik idiyopatik ürtikerin otoimmün kökenli olup olmadığını anlamak için {{c1::otolog serum::Pediatrik sendrom / Bulgular}} ile yapılan {{c2::deri testi::Pediatrik sendrom / Bulgular}} kullanılır.",
+  "spot": "Hastanın kendi serumunda bulunan otoantikorların mast hücrelerini aktive etmesi testin pozitif çıkmasına neden olur.",
+  "ayirici": [
+   {
+    "terim": "Otolog serum testi",
+    "aciklama": "Otoimmünite göstergesi"
+   },
+   {
+    "terim": "Fiziksel ürtiker",
+    "aciklama": "Dış uyaranlarla tetiklenen ürtiker tipi"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-C43C7EC1",
+  "anki_guid": "ub(>z/B#a=",
+  "upstream_nid": 1794059979644,
+  "status": "raw",
+  "text": "Hepatoblastom ile karşılaştırıldığında {{c1::Hepatosellüler karsinom::Tümör}}, daha ileri yaşlarda (ortalama 12 yaş) görülür ve {{c2::Hepatit B::Etyoloji}} enfeksiyonu ile ilişkilidir.",
+  "spot": "Hepatosellüler karsinom genellikle kronik karaciğer hastalığı veya siroz zemininde gelişen pleomorfik hücreli bir malignitedir.",
+  "ayirici": [
+   {
+    "terim": "Hepatoblastom",
+    "aciklama": "Genellikle 0-3 yaş arası görülür."
+   },
+   {
+    "terim": "Hepatosellüler karsinom",
+    "aciklama": "Geniş pleomorfik tümör hücreleri ve dev hücreler içerir."
+   }
+  ],
+  "kodlama": "Hepatoblastom = Erken yaş, Hepatosellüler = Geç yaş",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-2B89AE75",
+  "anki_guid": "r*|%SfkiAn",
+  "upstream_nid": 1794060063766,
+  "status": "raw",
+  "text": "{{c1::Majeed sendromu::Klinik tablo / Hastalık}}, {{c2::LPIN2::Pediatrik sendrom / Bulgular}} mutasyonu sonucu gelişen, kronik rekürren multifokal osteomiyelit ve diseritropoietik anemi ile karakterize nadir bir tablodur.",
+  "spot": "LPIN2 gen mutasyonu, inflamatuvar sitokinlerin kontrolsüz salınımına ve kemik iliği tutulumuna yol açar.",
+  "ayirici": [
+   {
+    "terim": "Majeed sendromu",
+    "aciklama": "Kronik multifokal osteomiyelit"
+   },
+   {
+    "terim": "FMF",
+    "aciklama": "Erizipel eritem"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-5B4698D0",
+  "anki_guid": "L_]iq-Hxx6",
+  "upstream_nid": 1794060083993,
+  "status": "raw",
+  "text": "Bilirubin, plazmada {{c1::albumin::Taşıyıcı Protein}} ile bağlanarak karaciğer parankim hücrelerine taşınır ve burada {{c2::glukuronik asit::Konjugasyon}} ile konjuge edilir.",
+  "spot": "Eritrosit yıkımı sonucu açığa çıkan hem, biliverdin üzerinden bilirubine dönüşür.",
+  "ayirici": [
+   {
+    "terim": "Globulin",
+    "aciklama": "Bilirubin taşınmasında rol oynamaz"
+   },
+   {
+    "terim": "Kolesterol",
+    "aciklama": "Bilirubin metabolizması ile doğrudan ilişkili değildir"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-7F8F4779",
+  "anki_guid": "j:UJ*`K0{I",
+  "upstream_nid": 1794060144761,
+  "status": "raw",
+  "text": "Çocuklarda yüksek doz asetaminofen alımı sonrası gelişen akut karaciğer yetmezliği tedavisinde spesifik antidot olarak {{c1::N-asetil sistein::Antidot}} kullanılır ve bu madde vücutta {{c2::glutatyona::Metabolit}} dönüşerek koruma sağlar.",
+  "spot": "Toksik metabolit olan NAPQI glutatiyon ile konjuge edilerek zararsız hale getirilir.",
+  "ayirici": [
+   {
+    "terim": "Atropin",
+    "aciklama": "Organofosfat antidotudur."
+   },
+   {
+    "terim": "Nalokson",
+    "aciklama": "Opioid antidotudur."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-B9F0F38D",
+  "anki_guid": "i2Zco{6dVG",
+  "upstream_nid": 1794060144771,
+  "status": "raw",
+  "text": "Reye sendromu, viral enfeksiyon zemininde salisilat kullanımı sonrasında gelişen, karaciğerde non-inflamatuar yağ infiltrasyonu ile karakterize bir tablo olup klinikte {{c1::kusma ve huzursuzluk::Pediatrik sendrom / Bulgular}} ile {{c2::ensefalopati::Nörolojik bulgu}} ön plandadır.",
+  "spot": "Mitokondriyal hasar sonucu hiperamonyemi ve laktik asidoz tablosu gelişir.",
+  "ayirici": [
+   {
+    "terim": "Viralhepatit",
+    "aciklama": "İltihap ve nekroz ön plandadır."
+   },
+   {
+    "terim": "Reye sendromu",
+    "aciklama": "Non-inflamatuar yağlanma görülür."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::04_Mikrobiyoloji::04_Viroloji::02_Solunum_Döküntü_GİS_ve_Zoonotik_RNA_Virüsleri",
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-B08FCA9C",
+  "anki_guid": "D=I,.]M2W<",
+  "upstream_nid": 1794060144780,
+  "status": "raw",
+  "text": "Yenidoğan döneminde kolestaz tablosuna neden olabilen durumlar arasında galaktozemi, alfa-1 antitripsin eksikliği yanı sıra {{c1::biliyer atrezi::Anatomi bozukluğu}} ve {{c2::kistik fibrozis::Genetik hastalık}} yer alır.",
+  "spot": "Neonatal kolestaz erken tanı ve cerrahi müdahale gerektiren acil bir durumdur.",
+  "ayirici": [
+   {
+    "terim": "Wilson hastalığı",
+    "aciklama": "Yenidoğan döneminde değil geç dönemde bulgu verir."
+   },
+   {
+    "terim": "Biliyer atrezi",
+    "aciklama": "Erken cerrahi gerektirir."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-D5E3599C",
+  "anki_guid": "w<^#lv@Fud",
+  "upstream_nid": 1794673425982,
+  "status": "raw",
+  "text": "Çocuklarda portal ven trombozunun en sık görülen {{c1::intrahepatik postsünüzoidal::Patofizyoloji}} nedeni {{c2::venooklüziv hastalık::Pediatrik sendrom / Bulgular}} olarak tanımlanır.",
+  "spot": "Portal ven trombozu, portal venin tıkanmasıyla karakterize olup karaciğer parankimini doğrudan etkilemeyen vasküler bir patolojidir.",
+  "ayirici": [
+   {
+    "terim": "Budd-Chiari",
+    "aciklama": "Ekstrahepatik postsünüzoidal"
+   },
+   {
+    "terim": "Siroz",
+    "aciklama": "İntrahepatik sinüzoidal"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-0064D375",
+  "anki_guid": "NY9vg1lo<J",
+  "upstream_nid": 1794673425987,
+  "status": "raw",
+  "text": "Kronik respiratuvar alkalozda her 10 mmHg PCO2 düşüşü için {{c1::HCO3::elektrolit}} değerinin {{c2::4 mEq/L::miktar}} azalması beklenir.",
+  "spot": "Böbrekler, respiratuvar alkalozu kompanse etmek için bikarbonat atılımını artırarak pH'ı normale yaklaştırmaya çalışır.",
+  "ayirici": [
+   {
+    "terim": "Akut respiratuvar alkaloz",
+    "aciklama": "2 mEq/L azalma"
+   },
+   {
+    "terim": "Kronik respiratuvar alkaloz",
+    "aciklama": "4 mEq/L azalma"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-6A82CB01",
+  "anki_guid": "G}ZX0ZzshP",
+  "upstream_nid": 1794673425991,
+  "status": "raw",
+  "text": "Bilateral {{c1::koanal atrezi::Anatomik bozukluk}} olan yenidoğanlarda {{c2::CPAP::Solunum desteği}} uygulaması, nazal yolun kapalı olması nedeniyle teknik olarak mümkün değildir.",
+  "spot": "Koanal atrezi, nazal hava yolunun tam tıkanıklığıdır ve yenidoğanlar zorunlu burun solunumu yapar.",
+  "ayirici": [
+   {
+    "terim": "Pierre Robin sekansı",
+    "aciklama": "Mikrognati ve glossoptozis ile hava yolu tıkanıklığı."
+   },
+   {
+    "terim": "Trakeoözofageal fistül",
+    "aciklama": "Beslenme sonrası siyanoz ve öksürük ile karakterize tablo."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-4C668976",
+  "anki_guid": "KH6N>&-UlK",
+  "upstream_nid": 1794673426637,
+  "status": "raw",
+  "text": "İshal süresi 7-14 gün arasında olan vakalar {{c1::persistan ishal::Süre}}, 14 günden uzun süren vakalar ise {{c2::kronik ishal::Süre}} olarak sınıflandırılır.",
+  "spot": "İshalin süresi, akut, persistan ve kronik olarak sınıflandırılarak klinik yaklaşımı belirler.",
+  "ayirici": [
+   {
+    "terim": "Akut ishal",
+    "aciklama": "14 günden kısa süren ishal tablosu."
+   },
+   {
+    "terim": "Persistan ishal",
+    "aciklama": "7-14 gün arasında devam eden ishal süreci."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-A02D9A66",
+  "anki_guid": "Agl#LN1zpc",
+  "upstream_nid": 1794673427035,
+  "status": "raw",
+  "text": "Yenidoğan ekstrahepatik kolestazının en sık nedeni {{c1::biliyer atrezi::Anatomik Patoloji}} iken, aynı tabloya yol açabilen metabolik hastalıklar arasında galaktozemi ve {{c2::_tirozinemi::Metabolik Hastalık}} yer alır.",
+  "spot": "Safra yollarının ilerleyici yıkımı erken dönemde cerrahi müdahale gerektirir.",
+  "ayirici": [
+   {
+    "terim": "G6PD eksikliği",
+    "aciklama": "İndirek bilirubin artışı yapar"
+   },
+   {
+    "terim": "Alfa-1 antitripsin",
+    "aciklama": "İntrahepatik kolestaz yapar"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-DAH-732604E7",
+  "anki_guid": "h~H8R;LvTU",
+  "upstream_nid": 1794673427167,
+  "status": "raw",
+  "text": "Çocukluk çağında karaciğer transplantasyonunu gerektiren terminal dönem karaciğer yetmezliğinin en sık nedeni {{c1::biliyer atrezi::Klinik tanı / Belirteç / Tedavi}} olarak bildirilmektedir.",
+  "spot": "Ekstrahepatik safra yollarının progresif obstrüksiyonu ve buna bağlı gelişen sekonder biliyer siroz transplantasyon endikasyonudur.",
+  "ayirici": [
+   {
+    "terim": "Alagille Sendromu",
+    "aciklama": "Safra kanalı azlığı ile karakterize genetik hastalık"
+   },
+   {
+    "terim": "Viral Hepatit",
+    "aciklama": "Çocuklarda nadir nakil nedeni"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-PED-2C0BD9AF",
+  "anki_guid": "x2M_cdlMgi",
+  "upstream_nid": 1794673443519,
+  "status": "raw",
+  "text": "İnfluenza enfeksiyonu komplikasyonları açısından yüksek riskli gruplar arasında adölesan gebeler, 2 yaş altı çocuklar, morbid obezler ve {{c1::uzun süreli aspirin::Fizyolojik mekanizma / Yapı}} tedavisi alanlar yer alır.",
+  "spot": "Aspirin kullanımı, influenza sonrası Reye sendromu riski nedeniyle çocuklarda kontrendikedir.",
+  "ayirici": [
+   {
+    "terim": "Reye Sendromu",
+    "aciklama": "İnfluenza/Varisella sonrası aspirin kullanımı ile tetiklenen hepatik ensefalopati"
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ },
+ {
+  "id": "TK-MIK-13F6AB18",
+  "anki_guid": "t=?V&v4(+}",
+  "upstream_nid": 1794673447086,
+  "status": "raw",
+  "text": "Çocuklarda Influenza B veya Suçiçeği enfeksiyonu sırasında {{c1::Aspirin::Farmakolojik Ajan}} kullanılması, akut karaciğer yetmezliği ve ensefalopati ile karakterize {{c2::Reye sendromu::Klinik Tablo}}'na sebep olur.",
+  "spot": "Salisilatlar viral enfeksiyonla hasarlanan karaciğer hücrelerinde mitokondriyal beta-oksidasyon ve oksidatif fosforilasyonu bozarak toksik etki yaratır.",
+  "ayirici": [
+   {
+    "terim": "Reye Sendromu Bulguları",
+    "aciklama": "Hipoglisemi, hiperamonyemi, transaminaz yüksekliği, beyin ödemi."
+   },
+   {
+    "terim": "Kontrendikasyon",
+    "aciklama": "Çocuklarda viral tablolarda salisilat kullanımı."
+   }
+  ],
+  "kodlama": "",
+  "kisisel": "",
+  "tags": [],
+  "upstream_deck": "tus_king::08_Pediatri::06. Pediatrik Gastroenteroloji ve Hepatoloji::02. Kronik İshal, Çölyak, Biliyer Atrezi ve Pediatrik Karaciğer Hastalıkları",
+  "upstream_tags": [
+   "tus_king::08_Pediatri::06_Pediatrik_Gastroenteroloji_ve_Hepatoloji::02_Kronik_İshal_Çölyak_Biliyer_Atrezi_ve_Pediatrik_Karaciğer_Hastalıkları"
+  ],
+  "merged_from": [],
+  "merged_into": null,
+  "log": []
+ }
+]
