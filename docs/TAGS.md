@@ -48,3 +48,8 @@ Etiketlerde boşluk yok (`_` kullan), Türkçe karakter serbest.
 
 - `tus-king-polished::durum::raw|cleaned|audited|approved`
 - `tus-king-polished::upstream::...` (sadece hiç işlenmemiş `raw` notlarda, geçici)
+
+## 6. Örtüşme (kişisel çalışma önceliği — isteğe bağlı)
+
+- `tus-king-polished::ortusme::yerel` — Kullanıcının özel yerel destesinde (`tus-yerel-deste-private`) benzeri/karşılığı bulunan kartlara işlenir (Anki'de suspend edip sona bırakmak için).
+- Bu etiket **hiçbir özel kart metni içermez**. Dışa/upstream'e paylaşım için paket üretilirken `python3 scripts/build.py --version vX.Y --public` parametresi bu etiketi otomatik temizler.

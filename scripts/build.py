@@ -54,9 +54,11 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--version", required=True)
     ap.add_argument("--min-status", default="raw", choices=STATUSES[:4])
+    ap.add_argument("--deck-root", default=ROOT_TAG, help="Deste adı (ör. tus-king-polished veya TUS_Ana_Deste::02_tus-king-polished)")
+    ap.add_argument("--public", action="store_true", help="Kişisel/dahili ortusme etiketlerini temizle (dış paylaşım için)")
     a = ap.parse_args()
     min_i = STATUSES.index(a.min_status)
-    deck = genanki.Deck(DECK_ID, ROOT_TAG)
+    deck = genanki.Deck(DECK_ID, a.deck_root)
     count = 0
     for p in iter_files():
         for n in load_file(p):
@@ -65,7 +67,9 @@ def main():
             if STATUSES.index(n["status"]) < min_i:
                 continue
             tags = list(n.get("tags") or [])
-            if n["status"] == "raw" and not tags:
+            if a.public:
+                tags = [t for t in tags if "::ortusme::" not in t]
+            if n["status"] == "raw" and not [t for t in tags if "::konu::" in t]:
                 # henüz işlenmemiş: upstream konusunu geçici etiketle
                 up = n["upstream_deck"].split("::")[1:]
                 tags.append(f"{ROOT_TAG}::upstream::" + "::".join(s.replace(" ", "_") for s in up))

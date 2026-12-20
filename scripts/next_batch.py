@@ -24,6 +24,8 @@ def main():
     ap.add_argument("--size", type=int, default=40)
     ap.add_argument("--status", default="raw")
     ap.add_argument("--branch", default=None, help="örn. 04_Mikrobiyoloji")
+    ap.add_argument("--skip-tag", default=None, help="bu etiketi taşıyan notları atla (örn. tus-king-polished::ortusme::yerel)")
+    ap.add_argument("--only-tag", default=None, help="sadece bu etiketi taşıyan notları getir")
     ap.add_argument("--audit", action="store_true", help="orijinal (orig) hâli de ekle")
     a = ap.parse_args()
     batch = []
@@ -32,6 +34,11 @@ def main():
             continue
         for n in load_file(p):
             if n["status"] != a.status:
+                continue
+            ntags = n.get("tags") or []
+            if a.skip_tag and a.skip_tag in ntags:
+                continue
+            if a.only_tag and a.only_tag not in ntags:
                 continue
             item = {k: n.get(k) for k in EDIT_KEYS}
             item["_context"] = {k: n.get(k) for k in CTX_KEYS}

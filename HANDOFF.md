@@ -38,6 +38,6 @@
 
 ## Son oturum notu
 
-- 2026-12-20: Repo ve altyapı kuruldu. Sıradaki iş: ilk temizleme paketi
-  (`python3 scripts/next_batch.py --size 40`). İlk paketten sonra kullanıcıya
-  `build.py` ile küçük bir önizleme `.apkg` verip tasarımı onaylatmak iyi olur.
+- 2026-12-20: Repo ve altyapı kuruldu. İki desteli çalışma düzenine geçildi:
+  1. **Öncelik 1:** Özel repo `yakutkartal/tus-yerel-deste-private` (yerel deste — Anatomi hariç 10 ders).
+  2. **Öncelik 2:** Bu repo (`tus-king-anki-polished`). Yerel deste bitince `ortusme::yerel` işaretlenir; önce `--skip-tag tus-king-polished::ortusme::yerel` (Anatomi ve yerelde olmayanlar), en son `--only-tag tus-king-polished::ortusme::yerel` temizlenir. Dış paylaşım için `build.py --public` kullanılır.

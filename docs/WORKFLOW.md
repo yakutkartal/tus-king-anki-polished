@@ -73,10 +73,22 @@ python3 scripts/stats.py && git add -A && git commit -m "audit: N not" && git pu
 ## C. Sürüm çıkarma
 
 ```bash
-python3 scripts/build.py --version v0.X --min-status audited   # sadece denetlenmiş
-# veya tüm deste (işlenmemişler 'durum::raw' etiketiyle): --min-status raw
+# Kişisel çatı deste altına derleme (örtüşme etiketleri korunur — Anki'de suspend edebilirsin):
+python3 scripts/build.py --version v0.X --min-status audited --deck-root "TUS_Ana_Deste::02_tus-king-polished"
+
+# Dışa/topluluğa temiz paylaşım (ortusme::yerel etiketleri otomatik silinir):
+python3 scripts/build.py --version v0.X --min-status audited --public
 gh release create v0.X dist/tus-king-polished_v0.X.apkg -t "v0.X" -n "<değişiklik özeti>"
 ```
+
+## D. İki desteli çalışma sırası (yerel deste ile birlikte)
+
+1. Önce özel repo (`tus-yerel-deste-private`) temizlenir.
+2. Ardından o repodaki `match_overlap.py --tus-king ../tus-king-anki-polished --apply-tags` ile yerel destede karşılığı olan kartlar `tus-king-polished::ortusme::yerel` olarak işaretlenir.
+3. Bu repoda önce yerelde olmayan kartlar (özellikle Anatomi) işlenir:
+   `python3 scripts/next_batch.py --size 40 --skip-tag tus-king-polished::ortusme::yerel`
+4. En son örtüşen kartlar da temizlenir:
+   `python3 scripts/next_batch.py --size 40 --only-tag tus-king-polished::ortusme::yerel`
 
 Anki'de: Dosya → İçe Aktar. Aynı GUID'ler korunduğu için sonraki sürümler mevcut notları günceller,
 öğrenme geçmişi korunur. Çalışmayı `tag:tus-king-polished::durum::audited` filtresiyle sınırlayabilirsin.
